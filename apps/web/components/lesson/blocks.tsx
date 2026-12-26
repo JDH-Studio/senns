@@ -175,15 +175,18 @@ function LessonImage({ path, alt, caption }: { path: string; alt: string; captio
     );
   } else {
     content = (
-      // Signed URLs from private storage are short-lived and not configured as next/image remote patterns.
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={signed.data}
-        alt={alt}
-        loading="lazy"
-        onError={() => setBroken(true)}
-        className="picture-card h-auto w-full rounded-control border border-line"
-      />
+      // Page pictures hold small print, so a tap opens the picture alone, where it can be enlarged.
+      <a href={signed.data} target="_blank" rel="noreferrer" aria-label={`Open larger: ${alt}`} className="block rounded-control">
+        {/* Signed URLs from private storage are short-lived and not configured as next/image remote patterns. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={signed.data}
+          alt={alt}
+          loading="lazy"
+          onError={() => setBroken(true)}
+          className="picture-card h-auto w-full rounded-control border border-line"
+        />
+      </a>
     );
   }
 

@@ -7,10 +7,12 @@ import { useEditorialContext } from "./editorial-data";
 import { MaterialUploadPage } from "@/components/materials/material-upload-page";
 import ContentImportTool from "./content-import-tool";
 import { CourseBundleImport } from "./course-bundle-import";
+import { FolderUpload } from "./folder-upload";
 import { ReteachList } from "./reteach-list";
 
 const methods = [
-  { id: "files", label: "Files" },
+  { id: "folder", label: "Whole folders" },
+  { id: "files", label: "One file" },
   { id: "structured", label: "Lessons and questions" },
   { id: "bundle", label: "Course bundle" },
   { id: "again", label: "Rewrite past uploads" },
@@ -21,14 +23,14 @@ export function AdminImports() {
   const router = useRouter();
   const context = useEditorialContext();
   const course = p.get("course") ?? "";
-  const method = methods.find((item) => item.id === p.get("method"))?.id ?? "files";
+  const method = methods.find((item) => item.id === p.get("method"))?.id ?? (course ? "files" : "folder");
   return (
     <div className="admin-stack">
       <AdminPageHeader
         title="Uploads"
         description="Every way to add course content is here. It is all saved as drafts for review."
       />
-      <label className="max-w-md">
+      {method === "folder" ? null : <label className="max-w-md">
         Course
         <NativeSelect
           value={course}
@@ -45,7 +47,7 @@ export function AdminImports() {
             </option>
           ))}
         </NativeSelect>
-      </label>
+      </label>}
       <nav className="admin-tabs" aria-label="What to upload">
         {methods.map((item) => (
           <Link
@@ -58,7 +60,9 @@ export function AdminImports() {
         ))}
         <Link href="/admin/past-questions">Past papers</Link>
       </nav>
-      {method === "structured" ? (
+      {method === "folder" ? (
+        <FolderUpload />
+      ) : method === "structured" ? (
         <ContentImportTool />
       ) : method === "bundle" ? (
         <CourseBundleImport />

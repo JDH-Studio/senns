@@ -11,11 +11,12 @@ const usesOneSignal = Boolean(process.env.NEXT_PUBLIC_ONESIGNAL_APP_ID);
 /**
  * Tells the browser which places a page may load from or talk to. When a new outside service is added
  * (a player, a payment form, a sign-in button), add its address here or the browser blocks it.
+ * "wasm-unsafe-eval" lets the folder upload page read files on the admin's own computer; it does not allow eval.
  * Scripts stay "unsafe-inline" because Next.js puts small scripts inside pages that are built ahead of time.
  */
 const contentSecurityPolicy = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${usesOneSignal ? " https://cdn.onesignal.com" : ""}${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${usesOneSignal ? " https://cdn.onesignal.com" : ""}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
