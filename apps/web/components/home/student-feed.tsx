@@ -47,7 +47,7 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
   const isFirstDay = !picked && !courses.some((item) => item.lessons_completed > 0) && !lesson;
 
   if (!course) return <section className="home-continue">
-    <div data-tour="course">
+    <div>
       <SennsMotion name="look" className="size-24" />
       <h2>Choose your courses</h2>
       <Button asChild block><Link href="/onboarding/courses">Browse courses</Link></Button>
@@ -58,12 +58,12 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
   const total = course.lessons_total;
   // The suggested course comes first, so the one on the card is always in view.
   const chips = suggested ? [suggested, ...courses.filter((item) => item !== suggested)] : courses;
-  return <section className="home-study" data-tour="has-course">
+  return <section className="home-study">
     <h2 className="home-heading">{isFirstDay ? "Start studying" : "Continue studying"}</h2>
     {courses.length > 1 ? <div className="course-chips" role="group" aria-label="Choose a course">
       {chips.map((item) => <button key={item.offering_id} type="button" aria-pressed={item === course} aria-label={`${item.code}, ${item.title}`} onClick={() => setPicked(item.offering_id)}>{item.code}</button>)}
     </div> : null}
-    <div className="home-continue" data-tour="course" data-tone="blue">
+    <div className="home-continue" data-tone="blue">
       <h3>{lesson?.title || course.title}</h3>
       <p>{lesson ? course.title : total ? `${total} ${total === 1 ? "lesson" : "lessons"}` : "Lessons coming soon"}</p>
       {total ? <div className="home-progress">

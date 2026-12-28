@@ -39,7 +39,7 @@ export function ProfileSettings({ section, profile: p, registration, email, onCl
       <Group title="Delete account" note="We ask our support team to remove your profile, XP and history."><div className="group-body"><AccountDeletionDialog /></div></Group>
     </> : null}
     {section === "support" ? <Group>
-      <Row href="/home?tour=1" lead={<IconLead icon={Compass} tone="blue" />} title="Show me around" sub="Take the quick tour again" />
+      <Row href="/home?tour=1" lead={<IconLead icon={Compass} tone="blue" />} title="Show me around" sub="See the introduction again" />
       {p.roles.includes("admin") ? <Row href="/admin" lead={<IconLead icon={Shield} />} title="Admin" /> : null}
       <div className="group-body border-t border-line pt-5"><p>Something not working, or need a correction?</p><div><ReportDialog targetType="technical" triggerLabel="Contact support" title="Contact support" /></div></div>
     </Group> : null}

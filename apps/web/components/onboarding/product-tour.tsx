@@ -1,19 +1,37 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Check, Clock3 } from "lucide-react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
+import { GameIcon } from "@/components/play/game-icon";
 import { Button } from "@/components/ui/button";
+import { CourseTile, IconLead, Row, RowValue } from "@/components/ui/list";
 import styles from "./product-tour.module.css";
 
-const steps = [
-  { target: '[data-tour="home"]', title: "Welcome to Senns", text: "Your next lesson and your day live here. Let’s take a quick look." },
-  { target: '[data-tour="course"]', title: "Start with a course", text: "Open a course to find your lessons and learning materials.", empty: "Tap Browse courses to choose your courses and start learning." },
-  { target: 'nav[aria-label="Main"] a[href="/study"]', title: "Put it into practice", text: "Study has all your courses, with quizzes, mock exams, exam questions and flashcards." },
-  { target: '#plan-your-day', title: "Make a little plan", text: "Add your timetable, a task or a countdown for your next exam." },
-  { target: 'nav[aria-label="Main"] a[href="/battles"]', title: "Learn through play", text: "Find study battles and games in Play. You’re ready to explore." },
-] as const;
+const games = ["ayo", "words", "pour", "lights", "arrows", "pairs"] as const;
+/** The same four pages as the introduction in the mobile app (src/app/intro.tsx there). The pictures are examples. */
+const steps: { title: string; text: string; picture: ReactNode }[] = [
+  { title: "Learn your courses", text: "Short lessons for the courses you take. Senns remembers where you stopped.", picture: <div className={styles.box}>
+    <div className={styles.course}><CourseTile code="BIO 101" /><div><strong>General Biology I</strong><span className={styles.bar}><i /></span></div></div>
+    <Row lead={<span className="step-mark" data-state="completed"><Check size={16} strokeWidth={3} /></span>} title="What living things share" />
+    <Row lead={<span className="step-mark" data-state="completed"><Check size={16} strokeWidth={3} /></span>} title="Parts of a cell" />
+    <Row highlight lead={<span className="step-mark">3</span>} title="Cell membranes" trail={<RowValue strong>Continue</RowValue>} />
+  </div> },
+  { title: "Practise before the exam", text: "Take topic quizzes and timed mock exams, and see why each answer is right or wrong.", picture: <div className={`${styles.box} ${styles.quiz}`}>
+    <strong>Which part of the cell releases most of its energy?</strong>
+    <div className="answer"><span className="answer-letter">A</span><span className="answer-text">Nucleus</span></div>
+    <div className="answer" data-state="right"><span className="answer-letter"><Check size={17} strokeWidth={3} /></span><span className="answer-text">Mitochondrion</span></div>
+    <div className="answer"><span className="answer-letter">C</span><span className="answer-text">Ribosome</span></div>
+  </div> },
+  { title: "Plan your day", text: "Add your tasks and count down to your next exam, all on your Home page.", picture: <div className={styles.box}>
+    <Row lead={<span className="step-mark" />} title="Read cell division notes" trail={<RowValue>Today</RowValue>} />
+    <Row lead={<span className="step-mark" />} title="Finish GST 111 essay" trail={<RowValue>Tomorrow</RowValue>} />
+    <Row lead={<IconLead icon={Clock3} tone="amber" />} title="BIO 101 exam" trail={<RowValue strong>9 days left</RowValue>} />
+  </div> },
+  { title: "Learn through play", text: "Play games made from your courses, or battle a classmate on the same questions.", picture: <div className={`${styles.box} ${styles.games}`}>{games.map(game => <GameIcon key={game} game={game} />)}</div> },
+];
 
 export function ProductTour({ owner, ready }: { owner: string; ready: boolean }) {
   const router = useRouter();
@@ -22,9 +40,7 @@ export function ProductTour({ owner, ready }: { owner: string; ready: boolean })
   const [closed, setClosed] = useState(false);
   const [replay, setReplay] = useState(false);
   const [locallyDone, setLocallyDone] = useState(true);
-  const [position, setPosition] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
-  const card = useRef<HTMLElement>(null);
-  const previousFocus = useRef<HTMLElement | null>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
   const key = `scholau.tour.v1:${owner}`;
   const status = useQuery({
     queryKey: ["semms", "product-tour", owner],
@@ -58,40 +74,24 @@ export function ProductTour({ owner, ready }: { owner: string; ready: boolean })
     try { localStorage.setItem(key, "done"); } catch { /* Account persistence remains available. */ }
     finish.mutate();
     if (replay) router.replace("/home", { scroll: false });
-    previousFocus.current?.focus({ preventScroll: true });
   }
-  useEffect(() => {
-    if (!open) return;
-    previousFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-    card.current?.focus({ preventScroll: true });
-  }, [open]);
-  useEffect(() => {
-    if (!open) return;
-    const visibleTarget = () => Array.from(document.querySelectorAll<HTMLElement>((steps[step] ?? steps[0]).target)).find(node => node.getClientRects().length > 0);
-    const target = visibleTarget();
-    target?.scrollIntoView({ behavior: "instant", block: "center", inline: "nearest" });
-    function measure() {
-      const rect = visibleTarget()?.getBoundingClientRect();
-      setPosition(rect ? { top: rect.top - 4, left: rect.left - 4, width: rect.width + 8, height: rect.height + 8 } : null);
-    }
-    measure();
-    window.addEventListener("resize", measure);
-    window.addEventListener("scroll", measure, true);
-    const observer = new ResizeObserver(measure);
-    if (target) observer.observe(target);
-    return () => { observer.disconnect(); window.removeEventListener("resize", measure); window.removeEventListener("scroll", measure, true); };
-  }, [open, step]);
+  // The browser keeps the keyboard inside an open dialog and gives the focus back when it closes.
+  useEffect(() => { if (open && dialog.current && !dialog.current.open) { dialog.current.showModal(); dialog.current.focus(); } }, [open]);
   if (!open) return null;
-  const current = steps[step] ?? steps[0];
-  const noCourses = !document.querySelector('[data-tour="has-course"]');
-  return <>
-    {position ? <div aria-hidden className={styles.highlight} style={position} /> : null}
-    <section ref={card} tabIndex={-1} role="region" aria-label="Quick tour" className={styles.card}
-      style={position && position.top > window.innerHeight / 2 ? { top: "max(16px, env(safe-area-inset-top))", bottom: "auto" } : undefined}
-      onKeyDown={event => { if (event.key === "Escape") { event.stopPropagation(); dismiss(); } }}>
-      <div className={styles.meta}><span>{step + 1} of {steps.length}</span><button type="button" onClick={dismiss}>Skip</button></div>
-      <div aria-live="polite" aria-atomic="true"><h2>{current.title}</h2><p>{noCourses && "empty" in current ? current.empty : current.text}</p></div>
-      <div className={styles.actions}><Button size="sm" variant="ghost" disabled={step === 0} onClick={() => setStep(step - 1)}>Back</Button><Button size="sm" onClick={() => { if (step === steps.length - 1) dismiss(); else setStep(step + 1); }}>{step === steps.length - 1 ? "Start studying" : "Next"}</Button></div>
-    </section>
-  </>;
+  const current = steps[step] ?? steps[0]!;
+  const last = step === steps.length - 1;
+  return <dialog ref={dialog} tabIndex={-1} className={styles.tour} aria-label="Introduction to Senns" onCancel={event => { event.preventDefault(); dismiss(); }}>
+    <div className={styles.top}>
+      {step ? <button type="button" className="text-action" onClick={() => setStep(step - 1)}>Back</button> : <span />}
+      {last ? null : <button type="button" className="text-action" onClick={dismiss}>Skip</button>}
+    </div>
+    <div className={styles.page}>
+      <div className={styles.picture} aria-hidden>{current.picture}</div>
+      <div aria-live="polite" aria-atomic="true"><h2>{current.title}</h2><p>{current.text}</p></div>
+    </div>
+    <div className={styles.foot}>
+      <div className={styles.dots} role="img" aria-label={`Page ${step + 1} of ${steps.length}`}>{steps.map((item, index) => <i key={item.title} data-on={index === step || undefined} />)}</div>
+      <Button block onClick={() => { if (last) dismiss(); else setStep(step + 1); }}>{last ? "Start learning" : "Next"}</Button>
+    </div>
+  </dialog>;
 }

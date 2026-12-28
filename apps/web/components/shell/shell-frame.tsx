@@ -32,7 +32,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
       <div className="sidebar-footer"><Avatar name={displayName} path={avatarPath} size={40} /><div><strong>{displayName || "Your account"}</strong><Link href="/profile">View profile</Link></div></div>
     </aside>
     <div className="shell-body">
-      <header className={cn("app-header", isHome && "home-header")} data-tour={isHome ? "home" : undefined}>
+      <header className={cn("app-header", isHome && "home-header")}>
         {bar.back ? <BackButton href={bar.back} /> : null}
         {isHome ? <LogoMark className="header-greeting-mark" /> : null}
         <h1 className="screen-title">{isHome ? firstName ? `Hey, ${firstName}` : "Hey" : bar.title}</h1>
