@@ -101,6 +101,8 @@ export function createSemmsApi(supabase: AnySupabaseClient, options: SemmsApiOpt
     getWordHuntLessons: (courseId: string) => rpc<import("@semms/core").HuntLesson[]>("get_word_hunt_lessons_v1", { p_course_id: courseId }),
     finishWordHunt: (a: { id: string; courseId: string; round: number }) =>
       rpc<{ cleared: number[] }>("finish_word_hunt_v1", { p_id: a.id, p_course_id: a.courseId, p_round: a.round }),
+    finishCoursePairs: (a: { id: string; courseId: string; round: number }) =>
+      rpc<{ cleared: number[] }>("finish_course_pairs_v1", { p_id: a.id, p_course_id: a.courseId, p_level: a.round }),
     getPuzzleLibrary: () => rpc<import("@semms/core").PuzzleLibrary>("get_puzzle_library_v1"),
     savePuzzleRun: (a: { id: string; levelId: string; moves: number[] }) =>
       rpc<import("@semms/core").PuzzleRun>("save_puzzle_run_v1", { p_id: a.id, p_level_id: a.levelId, p_moves: a.moves }),

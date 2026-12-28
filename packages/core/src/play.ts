@@ -1,8 +1,8 @@
 import { boardComplete, isBoardGame, type BoardGame } from "./play-board";
 
 export type PuzzleGame = "arrows" | "pairs" | BoardGame;
-/** Word hunt: title and clues. Target: the number to make. Ayo: the computer player. */
-export interface PuzzleExtra { title?: string; clues?: string[]; target?: number; depth?: number; slip?: number }
+/** Word hunt: title and clues. Pairs from a course: the text on each card, and which cards are terms. Target: the number to make. Ayo: the computer player. */
+export interface PuzzleExtra { title?: string; clues?: string[]; cards?: string[]; terms?: number[]; target?: number; depth?: number; slip?: number }
 export interface PuzzleLevel { id: string; game: PuzzleGame; ordinal: number; version: number; width: number; cells: number[]; height?: number; paths?: number[][]; extra?: PuzzleExtra | null }
 /** Starts the id of a Word hunt made from a course, which is not one of the stored levels. */
 export const COURSE_HUNT = "course:";

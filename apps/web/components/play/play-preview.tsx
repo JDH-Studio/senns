@@ -17,7 +17,7 @@ export function PlayPreview({ game, initialLevel }: { game?: PuzzleGame; initial
       if (!response.ok) throw new Error("Run through the Play browser test.");
       return response.json();
     }
-    return { getHomeSummary: () => request("home"), getPuzzleLibrary: () => request("library"), getWordHuntCourses: () => request("courses"), finishWordHunt: (args: unknown) => request("finish", args), savePuzzleRun: (args: unknown) => request("save", args), getMyProfile: async () => ({ id: "play-preview", display_name: "Learner" }), getLeaderboard: () => request("leaderboard"), getBattleInvitations: () => request("invitations"), getMyLiveBattle: async () => null } as unknown as SemmsApi;
+    return { getHomeSummary: () => request("home"), getPuzzleLibrary: () => request("library"), getWordHuntCourses: () => request("courses"), finishWordHunt: (args: unknown) => request("finish", args), finishCoursePairs: (args: unknown) => request("finish-pairs", args), savePuzzleRun: (args: unknown) => request("save", args), getMyProfile: async () => ({ id: "play-preview", display_name: "Learner" }), getLeaderboard: () => request("leaderboard"), getBattleInvitations: () => request("invitations"), getMyLiveBattle: async () => null } as unknown as SemmsApi;
   });
   return <QueryClientProvider client={client}><SemmsApiProvider api={api}><ShellFrame pathname={game ? `/play/${game}` : "/battles"} displayName="Learner">{game ? <PuzzlePlayer game={game} userId="play-preview" initialLevel={initialLevel} /> : <PlayCatalog />}</ShellFrame></SemmsApiProvider></QueryClientProvider>;
 }

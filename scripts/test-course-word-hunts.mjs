@@ -3,6 +3,10 @@ import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import fs from "node:fs";
 import { createEditorialTestDatabase } from "./lib/editorial-test-db.mjs";
+import { courseQuestions, makePairs, pairTerms } from "../packages/core/src/course-play.ts";
+import { replayPuzzle } from "../packages/core/src/play.ts";
+import { ayoHint, ayoLegal, ayoPlay, ayoReply, ayoStart } from "../packages/core/src/play-board.ts";
+import { createPlayGameLevels } from "./play-game-levels.mjs";
 import { huntWords, makeHunts } from "../packages/core/src/word-hunt.ts";
 const common = new Set(/\("([a-z ]+)"\)/.exec(fs.readFileSync("apps/web/lib/common-words.ts", "utf8"))[1].split(" "));
 let checks = 0; const ok = (value, message) => { assert.ok(value, message); checks++; };
@@ -26,6 +30,33 @@ ok(makeHunts("c", lessons.slice(0, 0), common).length === 0, "no lessons, no puz
 const more = huntWords([...lessons, { title: "Osmosis", blocks: [{ type: "paragraph", text: "Osmosis is the movement of water across a membrane." }] }], common);
 ok(more.some(w => w.word === "OSMOSIS"), "a new lesson adds its words");
 
+// Pairs: a term and its own meaning, never two cards that could swap.
+const terms = pairTerms(lessons);
+ok(terms.length >= 12, `${terms.length} terms`);
+ok(new Set(terms.map(t => t.term.toLowerCase())).size === terms.length && new Set(terms.map(t => t.meaning.toLowerCase())).size === terms.length, "every card is different");
+for (const t of terms) ok(!t.meaning.toLowerCase().includes(t.term.toLowerCase()), `${t.term} is not in its own meaning`);
+const pairs = makePairs("c", lessons);
+assert.deepEqual(pairs, makePairs("c", lessons)); checks++;
+ok(pairs.length >= 2 && makePairs("c", lessons.slice(0, 0)).length === 0, "levels only when there are lessons");
+for (const level of pairs) {
+  const moves = level.extra.terms.flatMap(at => [at, level.cells.findIndex((value, i) => i !== at && value === level.cells[at])]);
+  for (let i = 0; i < moves.length; i += 2) ok(terms.some(t => t.term === level.extra.cards[moves[i]] && t.meaning === level.extra.cards[moves[i + 1]]), "a matched pair belongs together");
+  ok(replayPuzzle(level, moves).complete, "the level can be finished");
+}
+// Questions: the marked answer is the lesson's own.
+const questions = courseQuestions(lessons);
+ok(questions.length > 10, `${questions.length} questions`);
+for (const q of questions) ok(lessons.some(l => l.blocks.some(b => b.type === "checkpoint" && b.question === q.prompt && b.options[b.correct_index] === q.options[q.correct])) || terms.some(t => t.term === q.options[q.correct] && q.prompt.endsWith(t.meaning)), q.prompt);
+for (const level of createPlayGameLevels().filter(l => l.game === "ayo")) {
+  let state = ayoStart(level);
+  while (!state.over) {
+    const move = state.turn ? ayoReply(state, level.extra.depth, level.extra.slip) : ayoHint(state);
+    if (!state.turn) assert.ok(ayoLegal(state).includes(move));
+    state = ayoPlay(state, move);
+  }
+  ok(state.stores[0] > state.stores[1], `${level.id}: following the hints wins`);
+}
+
 const { db, login, rpc } = await createEditorialTestDatabase();
 try {
   const owner = async (sql, args = []) => { await db.exec("reset role"); return (await db.query(sql, args)).rows; };
@@ -48,12 +79,20 @@ try {
   await rpc("finish_word_hunt_v1", [randomUUID(), offering.course_id, 1]);
   ok(await xp() === 10, "no XP for playing the level again"); await login(student);
   assert.deepEqual((await rpc("get_word_hunt_courses_v1"))[0].cleared, [1]); checks++;
+  const pairRun = randomUUID();
+  assert.deepEqual((await rpc("finish_course_pairs_v1", [pairRun, offering.course_id, 1])).cleared, [1]); checks++;
+  await rpc("finish_course_pairs_v1", [pairRun, offering.course_id, 1]);
+  ok(await xp() === 20, "XP once for Pairs"); await login(student);
+  const both = (await rpc("get_word_hunt_courses_v1"))[0];
+  assert.deepEqual([both.cleared, both.pairs_cleared], [[1], [1]]); checks++;
+  for (const level of [0, 41, null]) await refused(rpc("finish_course_pairs_v1", [randomUUID(), offering.course_id, level]), "VALIDATION_FAILED");
   for (const round of [0, 41, null]) await refused(rpc("finish_word_hunt_v1", [randomUUID(), offering.course_id, round]), "VALIDATION_FAILED");
   await login(other);
   ok((await rpc("get_word_hunt_courses_v1")).length === 0, "nobody else's courses");
   await refused(rpc("get_word_hunt_lessons_v1", [offering.course_id]), "NOT_ENROLLED");
   await refused(rpc("finish_word_hunt_v1", [randomUUID(), offering.course_id, 1]), "NOT_ENROLLED");
+  await refused(rpc("finish_course_pairs_v1", [randomUUID(), offering.course_id, 1]), "NOT_ENROLLED");
   await db.exec("reset role");
-  for (const f of ["get_word_hunt_courses_v1()", "get_word_hunt_lessons_v1(uuid)", "finish_word_hunt_v1(uuid,uuid,integer)"]) ok(!(await owner(`select has_function_privilege('anon','public.${f}','execute') x`))[0].x, `${f} needs an account`);
-  console.log(`Course word hunts: ${checks} checks passed.`);
+  for (const f of ["finish_course_pairs_v1(uuid,uuid,integer)", "get_word_hunt_courses_v1()", "get_word_hunt_lessons_v1(uuid)", "finish_word_hunt_v1(uuid,uuid,integer)"]) ok(!(await owner(`select has_function_privilege('anon','public.${f}','execute') x`))[0].x, `${f} needs an account`);
+  console.log(`Games from courses: ${checks} checks passed.`);
 } finally { await db.close(); }

@@ -8,7 +8,7 @@ import { COURSE_HUNT, type PuzzleLevel } from "./play";
  */
 export interface HuntLesson { title: string; module?: string; blocks: LessonBlock[]; flashcards?: { front: string; back: string }[] }
 /** A course the student takes, with the rounds they have finished. */
-export interface HuntCourse { id: string; code: string; title: string; lessons: number; cleared: number[] }
+export interface HuntCourse { id: string; code: string; title: string; lessons: number; cleared: number[]; pairs_cleared?: number[] }
 export interface HuntWord { word: string; clue: string }
 
 export const HUNT_WORDS = 6;
@@ -17,7 +17,7 @@ export const HUNT_MAX_ROUNDS = 40;
 const BLANK = "_____";
 
 // Words about the lesson itself, or too vague to be an answer.
-const VAGUE = new Set(("about above after again also another answer answers because before below chapter chapters class clear common compare correct course courses different each every example examples exam exams explain "
+export const VAGUE = new Set(("about above after again also another answer answers because before below chapter chapters class clear common compare correct course courses different each every example examples exam exams explain "
   + "fact facts figure final find first focus following former formula general given gives good group handout important item items kind kinds known latter learn lecture lectures lecturer less lesson lessons list main many mark marks meaning means method "
   + "module more most name named need next note notes number numbers often only option options other others part parts person people place point points practice problem problems purpose question questions reason result results right same second section "
   + "sentence several show shows similar simple single some something source sources standard statement statements step steps student students study summary table teacher term terms text their them then there these they thing things third this those three through thus "
@@ -27,9 +27,9 @@ const LINK = "is|are|means|refers to|describes|studies|contains|consists of|occu
 const DEFINITION = new RegExp(`^(?:An?|The)?\\s*([A-Za-z]{4,9}) (?:${LINK})\\b`);
 const RUDE = /FUCK|SHIT|CUNT|DICK|COCK|TITS|PUSS|SLUT|RAPE|NUDE|ANUS|NIGG|WHORE|OLODO|MUMU|YANSH/;
 
-const stem = (word: string) => word.toLowerCase().replace(/(?:ies|y)$/, "i").replace(/(?:es|s|e)$/, "");
+export const stem = (word: string) => word.toLowerCase().replace(/(?:ies|y)$/, "i").replace(/(?:es|s|e)$/, "");
 
-function sentencesOf(lesson: HuntLesson): string[] {
+export function sentencesOf(lesson: HuntLesson): string[] {
   const texts: string[] = [];
   for (const block of lesson.blocks ?? []) {
     if (block.type === "paragraph") texts.push(block.text);
@@ -120,16 +120,21 @@ export function makeHunts(courseId: string, lessons: HuntLesson[], commonWords: 
   return huntRounds(huntWords(lessons, commonWords)).map((words, i) => buildHunt(`${COURSE_HUNT}${courseId}:${i + 1}:${code(words.map(item => item.word + item.clue).join())}`, i + 1, "", words));
 }
 
-/** Hides the words in a square of letters. The same round always gives the same square. */
-export function buildHunt(id: string, ordinal: number, title: string, words: HuntWord[]): PuzzleLevel {
+/** Random numbers that are always the same for the same text. */
+export function shuffler(text: string): (n: number) => number {
   let seed = 2166136261;
-  for (const letter of `${id}:${words.map(item => item.word).join()}`) seed = Math.imul(seed ^ letter.charCodeAt(0), 16777619);
-  const below = (n: number) => {
+  for (const letter of text) seed = Math.imul(seed ^ letter.charCodeAt(0), 16777619);
+  return n => {
     seed = (seed + 0x6D2B79F5) | 0;
     let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return Math.floor(((t ^ (t >>> 14)) >>> 0) / 4294967296 * n);
   };
+}
+
+/** Hides the words in a square of letters. The same round always gives the same square. */
+export function buildHunt(id: string, ordinal: number, title: string, words: HuntWord[]): PuzzleLevel {
+  const below = shuffler(`${id}:${words.map(item => item.word).join()}`);
   // Right and down first, then diagonals, then backwards too.
   const directions = [[1, 0], [0, 1], [1, 1], [1, -1], [-1, 0], [0, -1]].slice(0, ordinal <= 2 ? 2 : ordinal <= 5 ? 4 : 6) as [number, number][];
   const longest = Math.max(...words.map(item => item.word.length));

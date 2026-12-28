@@ -20,7 +20,7 @@ const games: { game: PuzzleGame; name: string; copy: string }[] = [
   { game: "pour", name: "Pour", copy: "Sort the colours into their tubes" },
   { game: "target", name: "Target", copy: "Use every number to make the target" },
   { game: "arrows", name: "Arrow maze", copy: "Clear the way, one arrow at a time" },
-  { game: "pairs", name: "Pairs", copy: "Turn over cards and find the matches" },
+  { game: "pairs", name: "Pairs", copy: "Match course terms with their meanings" },
 ];
 
 export function PlayCatalog() {
@@ -72,7 +72,7 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
             {open.length > 1 ? <div className="games-grid">
               {open.filter(item => item !== featured).map(item => <Link key={item.game} className="games-tile" href={`/play/${item.game}`} prefetch={false}>
                 <GameIcon game={item.game} />
-                <span><strong>{item.name}</strong><small>{item.game === "words" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
+                <span><strong>{item.name}</strong><small>{item.game === "words" || item.game === "pairs" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
               </Link>)}
             </div> : null}
             {library.isError ? <p className="group-note">The games are not loading right now. <button type="button" className="text-action" onClick={() => void library.refetch()}>Try again</button></p> : null}

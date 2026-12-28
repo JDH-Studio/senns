@@ -148,3 +148,4 @@ button.ayo-pit:not(:disabled):active svg { transform: scale(0.94); }
 @media (prefers-reduced-motion: reduce) {
   .board-stage, .board-stage *, .words-grid[data-miss] { animation: none !important; transition: none !important; }
 }
+button.ayo-pit[data-hint]:not(:disabled) svg { box-shadow: 0 0 0 5px var(--game-lit); animation: game-pulse 900ms ease infinite; }

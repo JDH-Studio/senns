@@ -1,10 +1,11 @@
 "use client";
 import { type CSSProperties, type KeyboardEvent, type PointerEvent, useEffect, useRef, useState } from "react";
-import { ayoLegal, ayoPlay, ayoReply, canUndo, calculate, OPERATIONS, puzzleReward, replayAyo, replayLights, replayPour, replayTarget, replayWords, solveLights, solvePour, solveTarget, targetMove, UNDO, type AyoFrame, type BoardGame, type PuzzleLevel } from "@semms/core";
+import { ayoHint, ayoLegal, ayoPlay, ayoReply, canUndo, calculate, OPERATIONS, puzzleReward, replayAyo, replayLights, replayPour, replayTarget, replayWords, solveLights, solvePour, solveTarget, targetMove, UNDO, type AyoFrame, type BoardGame, type PuzzleLevel } from "@semms/core";
 import { Button } from "@/components/ui/button";
 import { DoneTick } from "@/components/ui/done-tick";
 import { FooterBar } from "@/components/ui/list";
 import { EndTimer, Moves, type BoardProps } from "./board-parts";
+import type { CourseQuestions } from "./course-question";
 import { GameIcon } from "./game-icon";
 import { loadGameSounds, playGameSound, wakeGameSound } from "./game-sound";
 import { PourBoard } from "./pour-board";
@@ -59,12 +60,17 @@ function findHint(level: PuzzleLevel, moves: number[]): Omit<Hint, "at"> {
     const cells = [Math.floor(next / 32), Math.floor(next / 4) % 8];
     return { cells, text: `Try ${numbers[cells[0]!]} ${OPERATIONS[next % 4]} ${numbers[cells[1]!]}.` };
   }
+  if (level.game === "ayo") {
+    const pit = ayoHint(replayAyo(level, moves));
+    return { cells: [pit], text: `Try your hole ${pit + 1}.` };
+  }
   const found = replayWords(level, moves);
   const word = level.paths?.findIndex((_, i) => !found.includes(i)) ?? -1;
   return word < 0 ? stuck : { cells: [level.paths![word]![0]!], text: `The marked letter starts clue ${word + 1}.` };
 }
 
-export function BoardGamePlay({ level, moves, complete, play, restart, next, hasNext, best, saved, problem, sync, onResult }: {
+export function BoardGamePlay({ level, moves, complete, play, restart, next, hasNext, best, saved, problem, sync, onResult, questions }: {
+  questions?: CourseQuestions;
   level: PuzzleLevel; moves: number[]; complete: boolean; play: (move: number) => boolean; restart: () => void; next: () => void; hasNext: boolean; best?: number; saved: boolean; problem: string; sync?: () => void; onResult: () => void;
 }) {
   const game = level.game as BoardGame;
@@ -98,7 +104,10 @@ export function BoardGamePlay({ level, moves, complete, play, restart, next, has
       </> : <>
         <Button variant="outline" onClick={restart} disabled={!moves.length}>Restart</Button>
         {canUndo(game) ? <Button variant="outline" onClick={() => play(UNDO)} disabled={over || !undoable(moves)}>Undo</Button> : null}
-        {game !== "ayo" ? <Button variant="outline" onClick={() => setHint({ at: moves.length, ...findHint(level, moves) })} disabled={over}>Hint</Button> : null}
+        {game !== "ayo" || questions?.available ? <Button variant="outline" onClick={() => {
+          const show = () => setHint({ at: moves.length, ...findHint(level, moves) });
+          if (questions && !current) questions.ask("hint", show); else show();
+        }} disabled={over || ayo?.turn === 1}>Hint</Button> : null}
       </>}
     </FooterBar>
   </>;
@@ -309,7 +318,7 @@ function LiveRibbon({ from, to, width }: { from: number; to: number; width: numb
 /** Where the hand is, measured on the board. `flying` seeds are on their way to a player's pile. */
 interface Hand { x: number; y: number; count: number; flying?: boolean }
 
-function AyoBoard({ level, moves, play, locked, onEnd }: BoardProps & { onEnd: () => void }) {
+function AyoBoard({ level, moves, play, locked, hint, onEnd }: BoardProps & { onEnd: () => void }) {
   const [shown, setShown] = useState(moves.length);
   const [frame, setFrame] = useState<AyoFrame | null>(null);
   const [hand, setHand] = useState<Hand | null>(null);
@@ -391,7 +400,7 @@ function AyoBoard({ level, moves, play, locked, onEnd }: BoardProps & { onEnd: (
     const own = index < 6;
     const dropped = view.at === index && !frame?.captured && count > 0;
     const content = <><Seeds count={count} turn={index} dropped={dropped} /><b>{count}</b></>;
-    const common = { className: "ayo-pit", "data-pit": index, "data-touched": view.at === index || undefined, "data-captured": view.at === index && frame?.captured || undefined };
+    const common = { className: "ayo-pit", "data-pit": index, "data-hint": (settled && hint.includes(index)) || undefined, "data-touched": view.at === index || undefined, "data-captured": view.at === index && frame?.captured || undefined };
     return own
       ? <button key={index} type="button" {...common} disabled={!legal.includes(index)} aria-label={`Your hole ${index + 1}, ${count} seeds`} onClick={() => { wakeGameSound(); play(index); }}>{content}</button>
       : <span key={index} {...common} role="img" aria-label={`Computer's hole ${12 - index}, ${count} seeds`}>{content}</span>;

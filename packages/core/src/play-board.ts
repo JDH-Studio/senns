@@ -284,6 +284,12 @@ export function ayoReply(state: AyoState, depth: number, slip: number): number {
   return best;
 }
 
+/** A good move for the student: the computer's own thinking, with the board turned round. */
+export function ayoHint(state: AyoState): number {
+  const turned: AyoState = { ...state, pits: [...state.pits.slice(6), ...state.pits.slice(0, 6)], stores: [state.stores[1], state.stores[0]], turn: 1 };
+  return ayoReply(turned, 5, 0) - 6;
+}
+
 export function boardComplete(level: PuzzleLevel, moves: number[]): boolean {
   switch (level.game) {
     case "lights": return replayLights(level, moves).every(Boolean);

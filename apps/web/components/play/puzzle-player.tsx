@@ -19,7 +19,8 @@ import { ArrowGameChrome, useArrowSound } from "./arrow-game-chrome";
 import { BoardGamePlay, boardGameInfo } from "./board-games";
 import { loadGameSounds, playGameSound } from "./game-sound";
 import { CardFace, cardName } from "./card-face";
-import { CourseWordHunt } from "./course-word-hunt";
+import { CourseGames } from "./course-games";
+import { type CourseQuestions, useCourseQuestions } from "./course-question";
 
 const directions = ["↑", "→", "↓", "←"];
 const names = ["up", "right", "down", "left"];
@@ -90,7 +91,7 @@ function createArrowMaze(level: PuzzleLevel) {
 }
 
 export function PuzzlePlayer(props: { game: PuzzleGame; userId: string; initialLevel?: string }) {
-  return props.game === "words" ? <CourseWordHunt userId={props.userId} /> : <LibraryPlayer {...props} />;
+  return props.game === "words" || props.game === "pairs" ? <CourseGames game={props.game} userId={props.userId} initialLevel={props.initialLevel} /> : <LibraryPlayer {...props} />;
 }
 
 function LibraryPlayer({ game, userId, initialLevel }: { game: PuzzleGame; userId: string; initialLevel?: string }) {
@@ -102,6 +103,7 @@ function LibraryPlayer({ game, userId, initialLevel }: { game: PuzzleGame; userI
 
 function Levels({ game, userId, initialLevel, library }: { game: PuzzleGame; userId: string; initialLevel?: string; library: PuzzleLibrary }) {
   const levels = library.levels.filter(l => l.game === game);
+  const questions = useCourseQuestions(userId);
   const [selected, setSelected] = useState<string | null>(() => initialLevel ?? (isBoardGame(game) ? levels.find(l => !library.progress.some(p => p.level_id === l.id))?.id : null) ?? null);
   useEffect(() => {
     if (game !== "arrows" || initialLevel) return;
@@ -125,7 +127,8 @@ function Levels({ game, userId, initialLevel, library }: { game: PuzzleGame; use
       <ScreenBar title={isBoardGame(game) ? boardGameInfo[game].name : "Pairs"} back="/battles" />
       <ScreenActions><NativeSelect aria-label="Level" className="puzzle-level" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}</option>)}</NativeSelect></ScreenActions>
     </> : null}
-    <Game key={level.id} level={level} userId={userId} cloud={library.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) selectLevel(nextLevel.id); }} best={best} />
+    <Game key={level.id} level={level} userId={userId} cloud={library.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) questions.ask("next", () => selectLevel(nextLevel.id)); }} best={best} questions={questions} />
+    {questions.sheet}
   </div>;
 }
 
@@ -162,7 +165,7 @@ function ArrowMazeBoard({ level, state, move }: { level: PuzzleLevel; state: Ret
   </div>;
 }
 
-export function Game({ level, userId, cloud, hasNext, next, best, save }: { level: PuzzleLevel; save?: (run: PuzzleRun) => Promise<PuzzleRun>; userId: string; cloud?: PuzzleRun; hasNext: boolean; next: () => void; best?: number }) {
+export function Game({ level, userId, cloud, hasNext, next, best, save, questions }: { level: PuzzleLevel; questions?: CourseQuestions; save?: (run: PuzzleRun) => Promise<PuzzleRun>; userId: string; cloud?: PuzzleRun; hasNext: boolean; next: () => void; best?: number }) {
   const api = useSemmsApi();
   const qc = useQueryClient();
   const [run, setRun] = useState<LocalRun | null>(null);
@@ -266,14 +269,21 @@ export function Game({ level, userId, cloud, hasNext, next, best, save }: { leve
   if (!run) return <p className="puzzle-status">{status}</p>;
   const state = replayPuzzle(level, run.moves);
   function move(index: number) {
-    if (!run || paused || stopped.current || revealed.length || state.complete || (level.game === "arrows" && (run.mistakes ?? 0) >= 3)) return false;
+    const reading = Boolean(level.extra?.cards) && revealed.length > 0;
+    if (reading) {
+      // Two cards with words stay up long enough to read. The next tap turns them back sooner.
+      if (revealTimer.current) clearTimeout(revealTimer.current);
+      setRevealed([]);
+      if (revealed.includes(index)) return false;
+    }
+    if (!run || paused || stopped.current || (revealed.length && !reading) || state.complete || (level.game === "arrows" && (run.mistakes ?? 0) >= 3)) return false;
     try {
       const moves = [...run.moves, index];
       const result = replayPuzzle(level, moves);
       if (level.game === "pairs" && state.open !== null) {
         setRevealed([state.open, index]);
         if (level.cells[state.open] === level.cells[index]) playGameSound("found", { volume: 0.4 });
-        revealTimer.current = setTimeout(() => setRevealed([]), 950);
+        revealTimer.current = setTimeout(() => setRevealed([]), level.extra?.cards ? 3200 : 950);
       }
       setNotice(""); setHint(undefined);
       if (level.game === "pairs") playGameSound("card", { volume: 0.5 });
@@ -290,9 +300,12 @@ export function Game({ level, userId, cloud, hasNext, next, best, save }: { leve
   }
   if (isBoardGame(level.game)) return <>
     <BoardGameTools game={level.game} sound={sound} />
-    <BoardGamePlay key={run.id} level={level} moves={run.moves} complete={state.complete} play={move} restart={restart} next={next} hasNext={hasNext} best={best} saved={status.includes("verified")} problem={notice || (/pending|unavailable|conflict/i.test(status) ? status : "")} sync={/pending|conflict/i.test(status) ? () => void sync() : undefined} onResult={() => { if (state.complete) sound.play("clear"); setTimeout(() => resultShown.resolve(), 1400); }} />
+    <BoardGamePlay key={run.id} questions={questions} level={level} moves={run.moves} complete={state.complete} play={move} restart={restart} next={next} hasNext={hasNext} best={best} saved={status.includes("verified")} problem={notice || (/pending|unavailable|conflict/i.test(status) ? status : "")} sync={/pending|conflict/i.test(status) ? () => void sync() : undefined} onResult={() => { if (state.complete) sound.play("clear"); setTimeout(() => resultShown.resolve(), 1400); }} />
   </>;
-  if (level.game === "arrows") return <ArrowGameChrome level={level} remaining={level.cells.length - state.removed.length} lives={Math.max(0, 3 - (run.mistakes ?? 0))} complete={state.complete} paused={paused} status={notice || (/pending|unavailable|conflict/i.test(status) ? status : "")} hasNext={hasNext} next={next} restart={restart} pause={() => { setPaused(!paused); void sync(); }} muted={sound.muted} toggleSound={sound.toggle} hint={() => {
+  if (level.game === "arrows") return <ArrowGameChrome level={level} remaining={level.cells.length - state.removed.length} lives={Math.max(0, 3 - (run.mistakes ?? 0))} complete={state.complete} paused={paused} status={notice || (/pending|unavailable|conflict/i.test(status) ? status : "")} hasNext={hasNext} next={next} asking={questions?.open} byHand={questions?.available} winLife={questions?.available ? () => questions.ask("life", () => {
+    const now = latest.current;
+    if (now) { persist({ ...now, mistakes: Math.max(0, (now.mistakes ?? 0) - 1) }); setNotice("You won back a life."); }
+  }) : undefined} restart={restart} pause={() => { setPaused(!paused); void sync(); }} muted={sound.muted} toggleSound={sound.toggle} hint={() => {
     for (let index = 0; index < level.cells.length; index++) {
       if (state.removed.includes(index)) continue;
       try { replayPuzzle(level, [...run.moves, index]); setHint(index); setNotice("Try the highlighted arrow."); break; } catch { /* Keep looking for a clear exit. */ }
@@ -308,12 +321,14 @@ export function Game({ level, userId, cloud, hasNext, next, best, save }: { leve
       {state.complete ? <div className="pairs-message">
         <DoneTick />
         <h2>All pairs found</h2>
+        {level.extra?.cards ? <dl className="pairs-learned">{pairsOf(level).map(([term, meaning]) => <div key={term}><dt>{term}</dt><dd>{meaning}</dd></div>)}</dl> : null}
         <p>{puzzleReward(level)} XP the first time you clear this level. {status.includes("verified") ? "Your result is saved." : "Your result saves when you are online."}</p>
-      </div> : paused ? <div className="pairs-message"><h2>Paused</h2><p>Take your time. Your game is saved.</p></div> : <div className="puzzle-board" style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
+      </div> : paused ? <div className="pairs-message"><h2>Paused</h2><p>Take your time. Your game is saved.</p></div> : <div className="puzzle-board" data-text={level.extra?.cards ? level.width : undefined} style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
         {level.cells.map((cell, i) => {
           const matched = state.matched.includes(i);
+          const text = level.extra?.cards?.[i];
           const faceUp = matched || state.open === i || revealed.includes(i);
-          return <button key={i} type="button" className="puzzle-cell" style={{ "--wait": `${(i % level.width + Math.floor(i / level.width)) * 28}ms` } as CSSProperties} data-up={faceUp || undefined} data-matched={matched} disabled={matched || state.open === i || state.complete || revealed.length > 0} aria-label={`Card ${i + 1}${faceUp ? `, ${cardName(cell)}${matched ? ", matched" : ""}` : ", face down"}`} onClick={() => move(i)}><span className="card-turn" aria-hidden><i /><CardFace value={cell} /></span></button>;
+          return <button key={i} type="button" className="puzzle-cell" style={{ "--wait": `${(i % level.width + Math.floor(i / level.width)) * 28}ms` } as CSSProperties} data-up={faceUp || undefined} data-matched={matched} disabled={matched || state.open === i || state.complete || (revealed.length > 0 && !text)} aria-label={`Card ${i + 1}${faceUp ? `, ${text ?? cardName(cell)}${matched ? ", matched" : ""}` : ", face down"}`} onClick={() => move(i)}><span className="card-turn" aria-hidden><i />{text ? <TextCard text={text} term={level.extra!.terms!.includes(i)} /> : <CardFace value={cell} />}</span></button>;
         })}
       </div>}
       <p className="pairs-status" role="status">{notice || status}{/pending|conflict/i.test(status) ? <button type="button" className="text-action ml-3" onClick={() => void sync()}>Save now</button> : null}</p>
@@ -323,6 +338,15 @@ export function Game({ level, userId, cloud, hasNext, next, best, save }: { leve
       {state.complete ? <Button onClick={next} disabled={!hasNext}>{hasNext ? "Next level" : "All levels complete"}</Button> : <Button onClick={() => { setPaused(!paused); void sync(); }}>{paused ? "Continue" : "Pause"}</Button>}
     </FooterBar>
   </>;
+}
+
+const pairsOf = (level: PuzzleLevel) => (level.extra?.terms ?? []).map(at => {
+  const meaning = level.cells.findIndex((value, i) => i !== at && value === level.cells[at]);
+  return [level.extra!.cards![at]!, level.extra!.cards![meaning]!] as const;
+});
+
+function TextCard({ text, term }: { text: string; term: boolean }) {
+  return <span className="card-face card-text" data-term={term || undefined} style={{ "--longest": Math.max(...text.split(/[ -]/).map(word => word.length)) } as CSSProperties}><span>{text}</span></span>;
 }
 
 function BoardGameTools({ game, sound }: { game?: keyof typeof boardGameInfo; sound: ReturnType<typeof useArrowSound> }) {

@@ -23,3 +23,4 @@ export * from "./lecturer-quiz-editor";
 export * from "./lecturer-quiz-shuffle";
 export * from "./cgpa";
 export * from "./word-hunt";
+export * from "./course-play";
