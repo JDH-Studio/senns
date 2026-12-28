@@ -1,0 +1,1424 @@
+{
+ "id": "phy-108-exam-questions",
+ "courseCode": "PHY 108",
+ "courseLabel": "General Practical Physics II",
+ "kind": "practice",
+ "title": "PHY 108 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PHY 108",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "phy-108-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "In an experiment on how the length of a wire affects its resistance, which quantity must be kept constant?",
+   "options": [
+    "The thickness of the wire",
+    "The resistance of the wire",
+    "The number of readings already taken",
+    "The length of the wire"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It also affects the resistance.",
+    "1": "This is the variable that is measured.",
+    "2": "This is not a variable in the experiment.",
+    "3": "This is the variable that is changed."
+   },
+   "solution": {
+    "text": "It also affects the resistance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Why is the switch opened between readings in an experiment with a resistance wire?",
+   "options": [
+    "To reset the metre rule",
+    "To keep the wire from heating up",
+    "To increase the voltage of the cell",
+    "To make the wire longer"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A rule has nothing to reset.",
+    "1": "Heating changes the resistance of most wires.",
+    "2": "Opening the switch does not do this.",
+    "3": "The length does not depend on the switch."
+   },
+   "solution": {
+    "text": "Heating changes the resistance of most wires.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A vernier caliper shows 3.4 cm on the main scale, and the 6th vernier line is in line. What is the reading?",
+   "options": [
+    "4.0 cm",
+    "3.64 cm",
+    "3.46 cm",
+    "3.406 cm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The vernier part is 0.06 cm, not 0.6 cm.",
+    "1": "The digits have been exchanged.",
+    "2": "3.4 + 6 × 0.01 = 3.46.",
+    "3": "Each vernier division counts 0.01 cm, not 0.001 cm."
+   },
+   "solution": {
+    "text": "3.4 + 6 × 0.01 = 3.46.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A micrometer with a pitch of 0.5 mm and 50 thimble divisions shows 6.5 mm on the sleeve and 12 on the thimble. What is the reading?",
+   "options": [
+    "6.62 mm",
+    "7.70 mm",
+    "6.512 mm",
+    "6.12 mm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "6.5 + 12 × 0.01 = 6.62.",
+    "1": "Each division counts 0.01 mm, not 0.1 mm.",
+    "2": "Each thimble division counts 0.01 mm, not 0.001 mm.",
+    "3": "The half millimetre on the sleeve was left out."
+   },
+   "solution": {
+    "text": "6.5 + 12 × 0.01 = 6.62.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "A micrometer reads −0.02 mm when closed. It shows 1.35 mm for a wire. What is the correct diameter?",
+   "options": [
+    "1.33 mm",
+    "1.37 mm",
+    "1.35 mm",
+    "0.02 mm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sign of the zero error was not used.",
+    "1": "1.35 − (−0.02) = 1.37.",
+    "2": "The zero error was not corrected.",
+    "3": "This is only the size of the zero error."
+   },
+   "solution": {
+    "text": "1.35 − (−0.02) = 1.37.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Why is the diameter of a wire measured in two directions at right angles?",
+   "options": [
+    "To measure its length",
+    "To make the wire thinner",
+    "The wire may not be perfectly round",
+    "To remove the zero error"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This gives only the diameter.",
+    "1": "Measuring does not do this.",
+    "2": "The mean is then closer to the true value.",
+    "3": "This error stays in every reading."
+   },
+   "solution": {
+    "text": "The mean is then closer to the true value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Which table heading is written correctly?",
+   "options": [
+    "s",
+    "time",
+    "time = seconds",
+    "time / s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The quantity is missing.",
+    "1": "The unit is missing.",
+    "2": "A heading is not an equation.",
+    "3": "It gives the quantity and the unit."
+   },
+   "solution": {
+    "text": "It gives the quantity and the unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "How many significant figures has 0.0506?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A zero between other digits counts.",
+    "1": "The zeros in front do not count.",
+    "2": "The 5, the 0 between and the 6 count.",
+    "3": "The zero just after the decimal point does not count."
+   },
+   "solution": {
+    "text": "The 5, the 0 between and the 6 count.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The mass of a block is 25.0 g and its volume is 9.3 cm³. How should its density be given?",
+   "options": [
+    "2.688172 g/cm³",
+    "2.69 g/cm³",
+    "3 g/cm³",
+    "2.7 g/cm³"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The data do not support so many digits.",
+    "1": "This has more figures than the volume allows.",
+    "2": "This throws away a figure that is known.",
+    "3": "The volume has two significant figures, so the answer has two."
+   },
+   "solution": {
+    "text": "The volume has two significant figures, so the answer has two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A thermometer always reads 2 °C too high. What kind of error is this?",
+   "options": [
+    "Systematic",
+    "Random",
+    "A blunder",
+    "Parallax"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Every reading is shifted in the same direction.",
+    "1": "Random errors scatter both ways.",
+    "2": "It is a fixed fault of the instrument.",
+    "3": "This comes from the position of the eye."
+   },
+   "solution": {
+    "text": "Every reading is shifted in the same direction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which method reduces random errors?",
+   "options": [
+    "Using the same wrong scale each time",
+    "Taking only one reading",
+    "Correcting for the zero error",
+    "Taking the mean of many readings"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This gives a systematic error.",
+    "1": "Then the scatter cannot be seen or reduced.",
+    "2": "This removes a systematic error.",
+    "3": "Values above and below partly cancel."
+   },
+   "solution": {
+    "text": "Values above and below partly cancel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Readings of a length are 5.01, 5.02 and 5.01 cm. The true length is 5.60 cm. How are the readings described?",
+   "options": [
+    "Accurate and precise",
+    "Neither precise nor accurate",
+    "Precise but not accurate",
+    "Accurate but not precise"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "They are not near the true value.",
+    "1": "They do lie close together.",
+    "2": "They lie close together but far from the true value.",
+    "3": "They are not near the true value."
+   },
+   "solution": {
+    "text": "They lie close together but far from the true value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "What causes a parallax error?",
+   "options": [
+    "Reading a scale with the eye at an angle",
+    "A worn end of a rule",
+    "A weak battery",
+    "A change in temperature"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The mark seems to lie at another place on the scale.",
+    "1": "This gives a zero error.",
+    "2": "This does not affect how a scale is read.",
+    "3": "This is another source of error."
+   },
+   "solution": {
+    "text": "The mark seems to lie at another place on the scale.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Timings are 15.2, 15.6, 15.4, 15.3 and 15.5 s. What is the mean, with half the range as uncertainty?",
+   "options": [
+    "(15.4 ± 0.2) s",
+    "(15.2 ± 0.4) s",
+    "(15.4 ± 0.4) s",
+    "(15.6 ± 0.2) s"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The sum is 77.0, and 77.0 ÷ 5 = 15.4. Half of the range is 0.2.",
+    "1": "This uses the smallest value as the mean.",
+    "2": "This uses the full range.",
+    "3": "This uses the largest value as the mean."
+   },
+   "solution": {
+    "text": "The sum is 77.0, and 77.0 ÷ 5 = 15.4. Half of the range is 0.2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "What is the percentage uncertainty of (40.0 ± 0.2) cm?",
+   "options": [
+    "2%",
+    "0.2%",
+    "5%",
+    "0.5%"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not 0.2 ÷ 40.0 × 100.",
+    "1": "This is the absolute uncertainty in cm.",
+    "2": "This is ten times too large.",
+    "3": "0.2 ÷ 40.0 × 100 = 0.5."
+   },
+   "solution": {
+    "text": "0.2 ÷ 40.0 × 100 = 0.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "A student measures a resistance as 4.75 Ω. The accepted value is 5.00 Ω. What is the percentage error?",
+   "options": [
+    "95%",
+    "5%",
+    "0.25%",
+    "25%"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the ratio of the two values.",
+    "1": "0.25 ÷ 5.00 × 100 = 5.",
+    "2": "This is the difference in ohms.",
+    "3": "This is five times too large."
+   },
+   "solution": {
+    "text": "0.25 ÷ 5.00 × 100 = 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Two lengths are (8.0 ± 0.1) cm and (5.0 ± 0.1) cm. What is their difference with its uncertainty?",
+   "options": [
+    "(3.0 ± 0.1) cm",
+    "(3.0 ± 0.0) cm",
+    "(3.0 ± 0.2) cm",
+    "(13.0 ± 0.2) cm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Both uncertainties must be included.",
+    "1": "Uncertainties do not cancel.",
+    "2": "Uncertainties are added in a subtraction.",
+    "3": "This is the sum of the lengths."
+   },
+   "solution": {
+    "text": "Uncertainties are added in a subtraction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The radius of a ball has an uncertainty of 2%. What is the percentage uncertainty of its volume?",
+   "options": [
+    "8%",
+    "6%",
+    "4%",
+    "2%"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This works out 2³, but the percentage must be multiplied by 3.",
+    "1": "The volume depends on r³, so 3 × 2% = 6%.",
+    "2": "This is right for r².",
+    "3": "The power 3 was left out."
+   },
+   "solution": {
+    "text": "The volume depends on r³, so 3 × 2% = 6%.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "V has an uncertainty of 2% and I has one of 3%. What is the largest percentage uncertainty of R = V/I?",
+   "options": [
+    "1.5%",
+    "1%",
+    "6%",
+    "5%"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They are not divided.",
+    "1": "They are not subtracted.",
+    "2": "They are not multiplied.",
+    "3": "Percentage uncertainties are added in a division."
+   },
+   "solution": {
+    "text": "Percentage uncertainties are added in a division.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "How much of the graph paper should the plotted points fill?",
+   "options": [
+    "It does not matter",
+    "More than half in both directions",
+    "Only the lowest line",
+    "One small corner"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A small graph gives a poor gradient.",
+    "1": "This makes the graph easier to read accurately.",
+    "2": "The graph would be flat.",
+    "3": "Reading errors would be large."
+   },
+   "solution": {
+    "text": "This makes the graph easier to read accurately.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Which scale is easiest to use on graph paper with ten small squares in each large square?",
+   "options": [
+    "One large square for 0.7 A",
+    "One large square for 0.3 A",
+    "One large square for 0.2 A",
+    "A different scale for each square"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Each small square is 0.07 A, which is awkward.",
+    "1": "Each small square is 0.03 A, which is awkward.",
+    "2": "Each small square is then 0.02 A.",
+    "3": "The scale must be even."
+   },
+   "solution": {
+    "text": "Each small square is then 0.02 A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Theory says that a line passes through the origin, but the best-fit line misses it clearly. What should you do?",
+   "options": [
+    "Draw the best-fit line and look for a systematic error",
+    "Leave out the graph",
+    "Force the line through the origin",
+    "Move the points"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The gap is information about the experiment.",
+    "1": "The graph is part of the result.",
+    "2": "This hides the error.",
+    "3": "This is dishonest."
+   },
+   "solution": {
+    "text": "The gap is information about the experiment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Which two points should be used to find the gradient of a best-fit line?",
+   "options": [
+    "Any two points off the line",
+    "Two points far apart on the line",
+    "Two points close together on the line",
+    "The first two readings in the table"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "They do not belong to the line.",
+    "1": "A large triangle makes reading errors small.",
+    "2": "Reading errors then matter more.",
+    "3": "They may not lie on the line."
+   },
+   "solution": {
+    "text": "A large triangle makes reading errors small.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "A line passes through (2.0, 5.0) and (6.0, 17.0). What is its gradient?",
+   "options": [
+    "12.0",
+    "0.33",
+    "3.0",
+    "2.8"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the change in y only.",
+    "1": "This is upside down.",
+    "2": "(17.0 − 5.0) ÷ (6.0 − 2.0) = 12.0 ÷ 4.0 = 3.0.",
+    "3": "This is 17.0 ÷ 6.0, which uses only one point."
+   },
+   "solution": {
+    "text": "(17.0 − 5.0) ÷ (6.0 − 2.0) = 12.0 ÷ 4.0 = 3.0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "A line has a gradient of 4.0 and passes through (3.0, 14.0). What is its intercept on the y axis?",
+   "options": [
+    "12.0",
+    "14.0",
+    "26.0",
+    "2.0"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is only the product mx.",
+    "1": "This is the y value at x = 3.0.",
+    "2": "This adds when it should subtract.",
+    "3": "c = 14.0 − 4.0 × 3.0 = 2.0."
+   },
+   "solution": {
+    "text": "c = 14.0 − 4.0 × 3.0 = 2.0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "What does the area under a graph of force against extension give?",
+   "options": [
+    "The period of oscillation",
+    "The work done in stretching",
+    "The spring constant",
+    "The mass of the spring"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The graph does not give this directly.",
+    "1": "Force times distance is work.",
+    "2": "This is the gradient.",
+    "3": "The graph does not give this."
+   },
+   "solution": {
+    "text": "Force times distance is work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "For s = ½gt² from rest, which graph is a straight line?",
+   "options": [
+    "s against t",
+    "s against 1/t",
+    "s² against t",
+    "s against t²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is a curve.",
+    "1": "This is a curve.",
+    "2": "This is a curve.",
+    "3": "Its gradient is g/2."
+   },
+   "solution": {
+    "text": "Its gradient is g/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "For y = kxⁿ, what is the gradient of a graph of log y against log x?",
+   "options": [
+    "n",
+    "k",
+    "log k",
+    "1/n"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "log y = n log x + log k.",
+    "1": "The intercept is log k.",
+    "2": "This is the intercept.",
+    "3": "This would be the gradient of log x against log y."
+   },
+   "solution": {
+    "text": "log y = n log x + log k.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "In exponential decay, ln N is plotted against t. What is the gradient?",
+   "options": [
+    "N₀",
+    "λt",
+    "ln N₀",
+    "−λ"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The intercept is ln N₀.",
+    "1": "The gradient does not contain t.",
+    "2": "This is the intercept.",
+    "3": "ln N = ln N₀ − λt."
+   },
+   "solution": {
+    "text": "ln N = ln N₀ − λt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "To which point is the length of a simple pendulum measured?",
+   "options": [
+    "The bottom of the bob",
+    "The end of the bench",
+    "The top of the bob",
+    "The centre of the bob"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The length would be too long by the radius.",
+    "1": "This has nothing to do with the pendulum.",
+    "2": "The radius would be left out.",
+    "3": "The mass of the bob acts there."
+   },
+   "solution": {
+    "text": "The mass of the bob acts there.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A pendulum makes 20 full swings in 36.0 s. What is T²?",
+   "options": [
+    "1.80 s²",
+    "3.24 s²",
+    "3.60 s²",
+    "64.8 s²"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is T, not T².",
+    "1": "T = 36.0 ÷ 20 = 1.80 s, and 1.80² = 3.24.",
+    "2": "This doubles T when it should be squared.",
+    "3": "This is 36.0² ÷ 20. Divide by 20 before you square."
+   },
+   "solution": {
+    "text": "T = 36.0 ÷ 20 = 1.80 s, and 1.80² = 3.24.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The gradient of T² against l is 4.00 s² m⁻¹. What is g? (π² = 9.87)",
+   "options": [
+    "2.47 m s⁻²",
+    "39.5 m s⁻²",
+    "4.00 m s⁻²",
+    "9.87 m s⁻²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The factor 4 was left out.",
+    "1": "The gradient was not used.",
+    "2": "This is the gradient.",
+    "3": "g = 4π² ÷ 4.00 = 39.48 ÷ 4.00 = 9.87."
+   },
+   "solution": {
+    "text": "g = 4π² ÷ 4.00 = 39.48 ÷ 4.00 = 9.87.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A student counts \"one\" when the stopwatch is started and stops at \"twenty\". The time is divided by 20. How does this affect the period?",
+   "options": [
+    "It is not affected",
+    "It is too large",
+    "It is exactly doubled",
+    "It is too small"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "One swing is missing.",
+    "1": "The time of 19 swings is divided by 20, so it is too small.",
+    "2": "The error is about 5%.",
+    "3": "Only 19 swings were timed."
+   },
+   "solution": {
+    "text": "Only 19 swings were timed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "What happens to the period of a simple pendulum when the mass of the bob is doubled and the length stays the same?",
+   "options": [
+    "It stays the same",
+    "It halves",
+    "It becomes four times as long",
+    "It doubles"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The mass is not in T = 2π√(l/g).",
+    "1": "The period does not depend on the mass.",
+    "2": "The period does not depend on the mass.",
+    "3": "The period does not depend on the mass."
+   },
+   "solution": {
+    "text": "The mass is not in T = 2π√(l/g).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A load of 4.0 N stretches a spring by 8.0 cm. What is the spring constant?",
+   "options": [
+    "32 N/m",
+    "2.0 N/m",
+    "0.50 N/m",
+    "50 N/m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This multiplies when it should divide.",
+    "1": "This divides the wrong way round.",
+    "2": "This is the value in N/cm with the wrong unit.",
+    "3": "4.0 ÷ 0.080 = 50."
+   },
+   "solution": {
+    "text": "4.0 ÷ 0.080 = 50.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Why are readings taken again while masses are removed from a spring?",
+   "options": [
+    "To change the value of g",
+    "To make the spring stronger",
+    "To check that the spring returns to its first length",
+    "To find the mass of the rule"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "g stays the same.",
+    "1": "Unloading does not do this.",
+    "2": "If it does not, it was stretched too far.",
+    "3": "This is a different experiment."
+   },
+   "solution": {
+    "text": "If it does not, it was stretched too far.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A graph of T² against m for a mass on a spring does not pass through the origin. What is the most likely reason?",
+   "options": [
+    "The value of g is wrong",
+    "The graph paper is too large",
+    "The spring obeys Hooke's law",
+    "The mass of the spring was left out"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The period of a mass on a spring does not depend on g.",
+    "1": "This does not shift a line.",
+    "2": "This would not shift the line.",
+    "3": "Part of the spring's mass moves with the load."
+   },
+   "solution": {
+    "text": "Part of the spring's mass moves with the load.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A stone of 60 g raises the water in a measuring cylinder from 50 cm³ to 74 cm³. What is its density?",
+   "options": [
+    "0.81 g/cm³",
+    "0.40 g/cm³",
+    "2.5 g/cm³",
+    "1.2 g/cm³"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This uses the final volume of 74 cm³.",
+    "1": "This is upside down.",
+    "2": "60 ÷ 24 = 2.5.",
+    "3": "This uses the first volume of 50 cm³."
+   },
+   "solution": {
+    "text": "60 ÷ 24 = 2.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A uniform metre rule balances at the 40 cm mark when a 50 g mass hangs at the 20 cm mark. What is the mass of the rule?",
+   "options": [
+    "100 g",
+    "50 g",
+    "200 g",
+    "25 g"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "50 × 20 = m × 10, so m = 100.",
+    "1": "The distances from the pivot are not equal.",
+    "2": "The distances are 20 cm and 10 cm, so the ratio is 2 and not 4.",
+    "3": "This turns the ratio upside down."
+   },
+   "solution": {
+    "text": "50 × 20 = m × 10, so m = 100.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "In the falling ball experiment, how can you check that the ball has reached terminal velocity?",
+   "options": [
+    "It floats",
+    "The liquid changes colour",
+    "It covers equal distances in equal times",
+    "It gets faster and faster"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It would then not fall.",
+    "1": "This does not show speed.",
+    "2": "Its speed is then steady.",
+    "3": "Its speed is then not steady."
+   },
+   "solution": {
+    "text": "Its speed is then steady.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "What happens to the viscosity of glycerol when it is warmed?",
+   "options": [
+    "It stays exactly the same",
+    "It decreases",
+    "It increases",
+    "It becomes zero at once"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It changes a lot with temperature.",
+    "1": "The liquid flows more easily.",
+    "2": "This is true of gases, not of liquids like glycerol.",
+    "3": "It falls but does not vanish."
+   },
+   "solution": {
+    "text": "The liquid flows more easily.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "How should an ammeter be connected to measure the current in a wire?",
+   "options": [
+    "In parallel with the voltmeter",
+    "In series with the wire",
+    "In parallel with the wire",
+    "Across the cell alone"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It would not measure the current in the wire.",
+    "1": "The same current then flows through both.",
+    "2": "Its low resistance would draw a large current.",
+    "3": "This could damage the meter."
+   },
+   "solution": {
+    "text": "The same current then flows through both.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A graph of R against l for a wire has a gradient of 5.0 Ω m⁻¹. The cross-section is 2.0 × 10⁻⁷ m². What is the resistivity?",
+   "options": [
+    "4.0 × 10⁻⁸ Ω m",
+    "5.0 Ω m",
+    "2.5 × 10⁷ Ω m",
+    "1.0 × 10⁻⁶ Ω m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides the area by the gradient.",
+    "1": "The area was not used.",
+    "2": "This divides by the area.",
+    "3": "ρ = gradient × A = 5.0 × 2.0 × 10⁻⁷."
+   },
+   "solution": {
+    "text": "ρ = gradient × A = 5.0 × 2.0 × 10⁻⁷.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Which wire is best for a resistance experiment in which heating must not matter?",
+   "options": [
+    "Constantan",
+    "Iron",
+    "Tungsten",
+    "Copper"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Its resistance hardly changes with temperature.",
+    "1": "Its resistance rises with temperature.",
+    "2": "Its resistance rises clearly when it gets hot.",
+    "3": "Its resistance rises with temperature."
+   },
+   "solution": {
+    "text": "Its resistance hardly changes with temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Contact resistance adds the same small amount to every value of R. How does this affect a graph of R against l?",
+   "options": [
+    "The line becomes a curve",
+    "The gradient doubles",
+    "The line moves up, but its gradient does not change",
+    "The line is not affected at all"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It stays straight.",
+    "1": "A constant does not change the gradient.",
+    "2": "A constant amount is added to each point.",
+    "3": "It no longer passes through the origin."
+   },
+   "solution": {
+    "text": "A constant amount is added to each point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "A cell has an e.m.f. of 1.50 V and an internal resistance of 0.40 Ω. What is the voltage across it when it delivers 0.50 A?",
+   "options": [
+    "1.30 V",
+    "1.70 V",
+    "0.20 V",
+    "1.50 V"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "V = E − Ir = 1.50 − 0.50 × 0.40 = 1.30.",
+    "1": "The lost voltage must be subtracted.",
+    "2": "This is only the lost voltage.",
+    "3": "Some voltage is lost inside the cell."
+   },
+   "solution": {
+    "text": "V = E − Ir = 1.50 − 0.50 × 0.40 = 1.30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A metre bridge balances at 60.0 cm from the left end, with X in the left gap and 8.0 Ω in the right gap. What is X?",
+   "options": [
+    "4.8 Ω",
+    "12.0 Ω",
+    "5.3 Ω",
+    "20.0 Ω"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides by 100 and not by 40.0.",
+    "1": "X = 8.0 × 60.0 ÷ 40.0 = 12.0.",
+    "2": "The ratio is upside down.",
+    "3": "This is 8.0 × 100 ÷ 40.0."
+   },
+   "solution": {
+    "text": "X = 8.0 × 60.0 ÷ 40.0 = 12.0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Why should the balance point of a metre bridge be near the middle of the wire?",
+   "options": [
+    "The galvanometer works only there",
+    "The current is zero in the wire there",
+    "The percentage uncertainty of the result is then smallest",
+    "The wire is thicker there"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It works at any point.",
+    "1": "Current flows along the whole wire.",
+    "2": "Neither length is short.",
+    "3": "The wire is uniform."
+   },
+   "solution": {
+    "text": "Neither length is short.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Two cells balance at 50.0 cm and 40.0 cm on the same potentiometer wire. The first has an e.m.f. of 1.50 V. What is the e.m.f. of the second?",
+   "options": [
+    "1.40 V",
+    "1.20 V",
+    "1.88 V",
+    "0.80 V"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The lengths give a ratio, not a difference.",
+    "1": "1.50 × 40.0 ÷ 50.0 = 1.20.",
+    "2": "The ratio is upside down.",
+    "3": "This is only the ratio of the lengths."
+   },
+   "solution": {
+    "text": "1.50 × 40.0 ÷ 50.0 = 1.20.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "What is the time constant of a 500 µF capacitor and a 20 kΩ resistor?",
+   "options": [
+    "10 s",
+    "25 s",
+    "10 000 s",
+    "0.025 s"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2.0 × 10⁴ × 5.0 × 10⁻⁴ = 10.",
+    "1": "This is not R × C.",
+    "2": "The prefixes were not changed correctly.",
+    "3": "This divides when it should multiply."
+   },
+   "solution": {
+    "text": "2.0 × 10⁴ × 5.0 × 10⁻⁴ = 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The voltage across a discharging capacitor falls from 12 V to 6 V in 15 s. How long does it take to fall from 12 V to 3 V?",
+   "options": [
+    "45 s",
+    "60 s",
+    "22.5 s",
+    "30 s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is for three halvings, to 1.5 V.",
+    "1": "This is for four halvings, to 0.75 V.",
+    "2": "The fall is not linear.",
+    "3": "It halves twice, and each halving takes 15 s."
+   },
+   "solution": {
+    "text": "It halves twice, and each halving takes 15 s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "About what percentage of the starting voltage is left on a capacitor after one time constant?",
+   "options": [
+    "37%",
+    "63%",
+    "50%",
+    "0%"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "e⁻¹ is about 0.37.",
+    "1": "This is the part that has been lost.",
+    "2": "This is after 0.693 of a time constant.",
+    "3": "The voltage falls to zero only after a very long time."
+   },
+   "solution": {
+    "text": "e⁻¹ is about 0.37.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "In the dice model, 180 dice are thrown and those that show a six are removed. About how many are expected to be left after one throw?",
+   "options": [
+    "174",
+    "150",
+    "90",
+    "30"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "One sixth of 180 is 30, not 6.",
+    "1": "Five sixths of 180 is 150.",
+    "2": "On average only one sixth is removed.",
+    "3": "This is the number removed."
+   },
+   "solution": {
+    "text": "Five sixths of 180 is 150.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A counter shows 330 counts per minute near a source and 30 without it. After 4 hours it shows 105. What is the half-life?",
+   "options": [
+    "1 hour",
+    "8 hours",
+    "2 hours",
+    "4 hours"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This would need four halvings.",
+    "1": "The time must be divided by 2, not multiplied.",
+    "2": "300 falls to 75, which is two half-lives in 4 hours.",
+    "3": "Two halvings took place in this time."
+   },
+   "solution": {
+    "text": "300 falls to 75, which is two half-lives in 4 hours.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "What fraction of a radioactive sample is left after four half-lives?",
+   "options": [
+    "0",
+    "1/4",
+    "1/16",
+    "1/8"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Some of the sample is still left.",
+    "1": "This is after two half-lives.",
+    "2": "½ multiplied by itself four times is 1/16.",
+    "3": "This is after three half-lives."
+   },
+   "solution": {
+    "text": "½ multiplied by itself four times is 1/16.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Why is the background count subtracted from a reading?",
+   "options": [
+    "It is always negative",
+    "It increases the half-life of the source",
+    "It makes the counter faster",
+    "It does not come from the source"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A count is never negative.",
+    "1": "The half-life does not change.",
+    "2": "It has no effect on the speed of the counter.",
+    "3": "It comes from rocks, the air and space."
+   },
+   "solution": {
+    "text": "It comes from rocks, the air and space.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A student finds g = (9.7 ± 0.2) m s⁻². What is the best statement about the accepted value of 9.8 m s⁻²?",
+   "options": [
+    "The result agrees within its uncertainty",
+    "The result is wrong",
+    "The accepted value is wrong",
+    "No comparison is possible"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "9.8 lies between 9.5 and 9.9.",
+    "1": "The accepted value lies within the range.",
+    "2": "The two agree.",
+    "3": "The uncertainty allows a comparison."
+   },
+   "solution": {
+    "text": "9.8 lies between 9.5 and 9.9.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Which graph shows that y is directly proportional to x?",
+   "options": [
+    "A horizontal line",
+    "A straight line through the origin",
+    "A straight line that cuts the y axis at 5",
+    "A curve through the origin"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "y does not depend on x.",
+    "1": "If x doubles, y doubles.",
+    "2": "This is linear but not proportional.",
+    "3": "y does not change in step with x."
+   },
+   "solution": {
+    "text": "If x doubles, y doubles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A spring was tested up to 5 N. A student extends the line to predict the extension at 40 N. What is the main risk?",
+   "options": [
+    "The unit of force changes",
+    "Interpolation is always wrong",
+    "The spring may not obey Hooke's law at 40 N",
+    "The line cannot be drawn longer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The unit stays the same.",
+    "1": "This is not interpolation.",
+    "2": "This is extrapolation, beyond the tested range.",
+    "3": "It can be drawn, but it may not be true."
+   },
+   "solution": {
+    "text": "This is extrapolation, beyond the tested range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which precaution is written best?",
+   "options": [
+    "I was careful",
+    "I read the pointer at eye level to avoid parallax",
+    "I did the experiment well",
+    "I used a ruler"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It does not say what was done.",
+    "1": "It gives an action and a reason.",
+    "2": "This is a judgement, not a precaution.",
+    "3": "It gives no reason."
+   },
+   "solution": {
+    "text": "It gives an action and a reason.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which of these belongs in the conclusion of a report?",
+   "options": [
+    "The steps of the method",
+    "All raw readings",
+    "A list of the apparatus",
+    "The final result with its uncertainty, compared with the expected value"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These belong in the procedure.",
+    "1": "These belong in the results.",
+    "2": "This belongs at the start.",
+    "3": "It answers the aim."
+   },
+   "solution": {
+    "text": "It answers the aim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q62",
+   "type": "written",
+   "prompt": "Describe an experiment to find g with a simple pendulum. Include the measurements, the graph, how g is found, and three precautions with reasons.",
+   "marks": 15,
+   "rubric": "Hang a small, heavy bob on a light thread from a firm clamp. Measure l from the support to the centre of the bob. Pull it aside by a small angle and let go. Time 20 full swings, counting from zero as the bob passes a mark at its lowest point. Repeat, take the mean, and divide by 20 to get T. Do this for at least six lengths. Table: l / m, two times / s, mean time / s, T / s, T² / s². Plot T² against l. It is a straight line with gradient 4π²/g, so g = 4π² ÷ gradient. Precautions: a small angle, because the formula holds only for small angles. Many swings, to reduce the effect of reaction time. A firm support, so that the length does not change. Also avoid parallax and swinging in a circle.",
+   "solution": {
+    "text": "Hang a small, heavy bob on a light thread from a firm clamp. Measure l from the support to the centre of the bob. Pull it aside by a small angle and let go. Time 20 full swings, counting from zero as the bob passes a mark at its lowest point. Repeat, take the mean, and divide by 20 to get T. Do this for at least six lengths. Table: l / m, two times / s, mean time / s, T / s, T² / s². Plot T² against l. It is a straight line with gradient 4π²/g, so g = 4π² ÷ gradient. Precautions: a small angle, because the formula holds only for small angles. Many swings, to reduce the effect of reaction time. A firm support, so that the length does not change. Also avoid parallax and swinging in a circle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q63",
+   "type": "written",
+   "prompt": "In an experiment with a wire, these values were found: l = 0.20, 0.40, 0.60, 0.80, 1.00 m and R = 1.1, 2.1, 3.1, 4.1, 5.1 Ω. (a) Find the gradient of R against l. (b) Find the intercept, and suggest what it means. (c) The cross-section is 1.0 × 10⁻⁷ m². Find the resistivity.",
+   "marks": 10,
+   "rubric": "(a) Gradient = (5.1 − 1.1) ÷ (1.00 − 0.20) = 4.0 ÷ 0.80 = 5.0 Ω m⁻¹. (b) c = 1.1 − 5.0 × 0.20 = 0.1 Ω. This is probably contact resistance at the clips and leads, because it is the same for every length. (c) Resistivity = gradient × area = 5.0 × 1.0 × 10⁻⁷ = 5.0 × 10⁻⁷ Ω m.",
+   "solution": {
+    "text": "(a) Gradient = (5.1 − 1.1) ÷ (1.00 − 0.20) = 4.0 ÷ 0.80 = 5.0 Ω m⁻¹. (b) c = 1.1 − 5.0 × 0.20 = 0.1 Ω. This is probably contact resistance at the clips and leads, because it is the same for every length. (c) Resistivity = gradient × area = 5.0 × 1.0 × 10⁻⁷ = 5.0 × 10⁻⁷ Ω m.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q64",
+   "type": "written",
+   "prompt": "Explain the difference between random and systematic errors. Give two examples of each, and say how each can be reduced.",
+   "marks": 10,
+   "rubric": "Random errors make readings scatter above and below the true value. Examples: reaction time with a stopwatch, and judging between scale marks. They are reduced by repeating and taking the mean, by timing many swings, or by drawing a best-fit line. Systematic errors shift all readings in the same direction. Examples: the zero error of a micrometer, and a wrongly calibrated meter. Repeating does not help. Check and correct the zero, calibrate the instrument against a standard, or change the method. Readings with only a systematic error can be precise but not accurate.",
+   "solution": {
+    "text": "Random errors make readings scatter above and below the true value. Examples: reaction time with a stopwatch, and judging between scale marks. They are reduced by repeating and taking the mean, by timing many swings, or by drawing a best-fit line. Systematic errors shift all readings in the same direction. Examples: the zero error of a micrometer, and a wrongly calibrated meter. Repeating does not help. Check and correct the zero, calibrate the instrument against a standard, or change the method. Readings with only a systematic error can be precise but not accurate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q65",
+   "type": "written",
+   "prompt": "A cylinder has a mass of (120 ± 1) g, a length of (5.0 ± 0.1) cm and a diameter of (2.0 ± 0.1) cm. Calculate its density and the uncertainty of the density. (π = 3.142)",
+   "marks": 12,
+   "rubric": "Volume = π × 2.0² × 5.0 ÷ 4 = 15.71 cm³. Density = 120 ÷ 15.71 = 7.64 g/cm³. Percentage uncertainties: mass 1 ÷ 120 × 100 = 0.83%. Length 0.1 ÷ 5.0 × 100 = 2%. Diameter 0.1 ÷ 2.0 × 100 = 5%, and it is squared, so 10%. Sum: 0.83 + 2 + 10 = 12.8%. Uncertainty: 12.8% of 7.64 is about 1.0 g/cm³. Density = (7.6 ± 1.0) g/cm³. The diameter gives the largest part, so it should be measured with a finer instrument.",
+   "solution": {
+    "text": "Volume = π × 2.0² × 5.0 ÷ 4 = 15.71 cm³. Density = 120 ÷ 15.71 = 7.64 g/cm³. Percentage uncertainties: mass 1 ÷ 120 × 100 = 0.83%. Length 0.1 ÷ 5.0 × 100 = 2%. Diameter 0.1 ÷ 2.0 × 100 = 5%, and it is squared, so 10%. Sum: 0.83 + 2 + 10 = 12.8%. Uncertainty: 12.8% of 7.64 is about 1.0 g/cm³. Density = (7.6 ± 1.0) g/cm³. The diameter gives the largest part, so it should be measured with a finer instrument.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe how to find the e.m.f. and internal resistance of a cell with a voltmeter, an ammeter and a variable resistor. Say how the graph is used.",
+   "marks": 10,
+   "rubric": "Connect the cell, switch, ammeter and variable resistor in series. Connect the voltmeter across the cell. Close the switch, read V and I, and open it again, so that the cell does not run down. Change the resistor to get at least six pairs of values. Plot V against I. From V = E − Ir the line is straight and slopes down. The intercept on the V axis is E, and the size of the gradient is r. Precautions: avoid parallax, correct any zero error of the meters, and avoid large currents for a long time.",
+   "solution": {
+    "text": "Connect the cell, switch, ammeter and variable resistor in series. Connect the voltmeter across the cell. Close the switch, read V and I, and open it again, so that the cell does not run down. Change the resistor to get at least six pairs of values. Plot V against I. From V = E − Ir the line is straight and slopes down. The intercept on the V axis is E, and the size of the gradient is r. Precautions: avoid parallax, correct any zero error of the meters, and avoid large currents for a long time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-108-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain how 100 dice can be used to model radioactive decay. Say how the half-life is found, and give two ways in which the model is like real decay and one in which it is different.",
+   "marks": 10,
+   "rubric": "Throw all the dice and remove those that show a six. Count those left, and throw them again. Repeat for about 12 throws. Plot the number left against the number of throws and draw a smooth curve. The half-life is the number of throws needed for the number to fall to one half. Read it from several starting points and take the mean. It should be about 3.8 throws. Like real decay: nobody can say which die will be removed next, and on average the same fraction goes in each throw. Different: there are only 100 dice, but a real sample has a huge number of nuclei, so its curve is much smoother. Also, throws happen in steps, but real decay goes on all the time.",
+   "solution": {
+    "text": "Throw all the dice and remove those that show a six. Count those left, and throw them again. Repeat for about 12 throws. Plot the number left against the number of throws and draw a smooth curve. The half-life is the number of throws needed for the number to fall to one half. Read it from several starting points and take the mean. It should be about 3.8 throws. Like real decay: nobody can say which die will be removed next, and on average the same fraction goes in each throw. Different: there are only 100 dice, but a real sample has a huge number of nuclei, so its curve is much smoother. Also, throws happen in steps, but real decay goes on all the time.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2352 @@
+[
+ {
+  "logical_key": "phy108-m1-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 1,
+  "module_title": "Measuring and recording",
+  "lesson_position": 1,
+  "title": "Before you start: planning and safety",
+  "objective": "Plan an experiment with clear variables and work safely with electricity and other hazards.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the course asks of you"
+   },
+   {
+    "type": "paragraph",
+    "text": "By the end of PHY 108 you should be able to measure physical quantities, record data in good tables, judge the errors, plot and read graphs, and draw a conclusion that the numbers support. Every experiment here trains these five skills."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Variables"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Independent variable: the one you choose and change.",
+     "Dependent variable: the one you measure as a result.",
+     "Controlled variables: all others that could affect the result. Keep them the same."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Plan at least six values of the independent variable, spread evenly over as wide a range as the apparatus allows. This gives a graph that you can trust."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Safety"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Electricity: build the circuit with the switch open. Ask for a check before you close it. Never touch mains wiring.",
+     "Hot wires: open the switch between readings, because a hot wire burns you and its resistance changes.",
+     "Stretched wires and springs: wear eye protection, and keep your feet away from the space below hanging masses.",
+     "Lasers: never look into the beam or at its reflection from a mirror.",
+     "Radioactive sources: handled only by trained staff, with tongs, kept far from the body and for a short time."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Naming the variables",
+    "text": "You want to know how the length of a wire affects its resistance. Independent: length. Dependent: resistance. Controlled: the material, the thickness and the temperature of the wire."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A student changes the mass on a spring and measures the extension. Which is the dependent variable?",
+    "options": [
+     "The mass",
+     "The extension",
+     "The type of spring",
+     "The room"
+    ],
+    "correct_index": 1,
+    "explanation": "It is measured as a result of the change.",
+    "option_explanations": {
+     "0": "This is chosen by the student.",
+     "1": "It is measured as a result of the change.",
+     "2": "This is kept the same.",
+     "3": "This is not a variable in the experiment."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Change one variable, measure one, keep the rest the same. Take six or more values over a wide range. Check the circuit before you switch on."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the independent variable?",
+    "back": "The one you choose and change.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a controlled variable?",
+    "back": "One that you keep the same.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many values should you plan for a graph?",
+    "back": "At least six, over a wide range.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why open the switch between readings?",
+    "back": "To keep the wire from getting hot.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why stay clear of hanging masses?",
+    "back": "They can fall on your feet.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m1-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 1,
+  "module_title": "Measuring and recording",
+  "lesson_position": 2,
+  "title": "Vernier caliper and micrometer",
+  "objective": "Read both instruments correctly and correct for zero error.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Vernier caliper"
+   },
+   {
+    "type": "paragraph",
+    "text": "A common vernier caliper reads to 0.1 mm (0.01 cm). Its outer jaws measure the outside of an object, its inner jaws the inside of a tube, and its rod the depth of a hole."
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Read the main scale just before the zero of the vernier scale.",
+     "Find the vernier line that is exactly in line with a line of the main scale.",
+     "Multiply its number by 0.01 cm, and add it to the main scale reading."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "A caliper reading",
+    "problem": "The main scale shows 2.3 cm just before the vernier zero. The 7th vernier line is in line. Find the reading.",
+    "steps": [
+     {
+      "calculation": "7\\times 0.01=0.07",
+      "explanation": "Vernier part, in cm."
+     },
+     {
+      "calculation": "2.3+0.07=2.37",
+      "explanation": "Add it to the main scale part."
+     }
+    ],
+    "answer": "2.37\\ \\mathrm{cm}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Micrometer screw gauge"
+   },
+   {
+    "type": "paragraph",
+    "text": "The usual micrometer has a screw that moves 0.5 mm for each full turn, and a thimble with 50 divisions. Each division is 0.5 ÷ 50 = 0.01 mm. Turn the ratchet until it clicks, so that the pressure is the same each time."
+   },
+   {
+    "type": "worked_example",
+    "title": "A micrometer reading",
+    "problem": "The sleeve shows 4.5 mm, and the thimble line is at 28. Find the reading.",
+    "steps": [
+     {
+      "calculation": "28\\times 0.01=0.28",
+      "explanation": "Thimble part, in mm."
+     },
+     {
+      "calculation": "4.5+0.28=4.78",
+      "explanation": "Add it to the sleeve part."
+     }
+    ],
+    "answer": "4.78\\ \\mathrm{mm}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Zero error"
+   },
+   {
+    "type": "paragraph",
+    "text": "Close the instrument with nothing in it. If it does not read zero, note the reading with its sign. Correct reading = observed reading − zero error."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Using the sign",
+    "text": "A micrometer reads +0.03 mm when closed. A wire gives 0.56 mm. The true diameter is 0.56 − 0.03 = 0.53 mm. If the closed reading were −0.03 mm, the true value would be 0.56 + 0.03 = 0.59 mm."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which instrument is best for the diameter of a thin wire?",
+    "options": [
+     "Metre rule",
+     "Vernier caliper",
+     "Micrometer screw gauge",
+     "Measuring tape"
+    ],
+    "correct_index": 2,
+    "explanation": "It reads to 0.01 mm.",
+    "option_explanations": {
+     "0": "It reads only to about 1 mm.",
+     "1": "It reads to 0.1 mm, which is a large part of a thin diameter.",
+     "2": "It reads to 0.01 mm.",
+     "3": "It is for long distances."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Caliper: main scale + line × 0.01 cm. Micrometer: sleeve + thimble × 0.01 mm. Subtract the zero error with its sign."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Smallest division of a common micrometer?",
+    "back": "0.01 mm.",
+    "tag": "focus"
+   },
+   {
+    "front": "Smallest reading of a common vernier caliper?",
+    "back": "0.1 mm (0.01 cm).",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you correct for zero error?",
+    "back": "Observed reading minus zero error, with its sign.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use the ratchet?",
+    "back": "To press with the same force each time.",
+    "tag": "focus"
+   },
+   {
+    "front": "How should you measure the diameter of a wire?",
+    "back": "At several places and in two directions at right angles, then take the mean.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m1-l3-20261228",
+  "course_code": "PHY 108",
+  "module_position": 1,
+  "module_title": "Measuring and recording",
+  "lesson_position": 3,
+  "title": "Tables and significant figures",
+  "objective": "Build a clear results table, and give numbers with a sensible number of figures.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A good table"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Draw it before you begin.",
+     "Head each column with quantity / unit, for example \"length / cm\". Then write only numbers below.",
+     "Put the independent variable first, then repeated readings, then the mean, then calculated values.",
+     "Give all raw readings from one instrument to the same number of decimal places: 20.0, 25.0, 30.0, and not 20, 25, 30.0.",
+     "Never rub out a reading. Cross it out with one line, and write the new one beside it."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Significant figures"
+   },
+   {
+    "type": "paragraph",
+    "text": "Count from the first digit that is not zero. 0.0450 has three significant figures: the zeros in front do not count, but the last one does. In multiplication and division, give the answer with as many significant figures as the least precise value has. Keep extra digits while you calculate, and round only at the end."
+   },
+   {
+    "type": "worked_example",
+    "title": "Rounding a result",
+    "problem": "A block has a mass of 84.6 g and a volume of 31.2 cm³. Find its density.",
+    "steps": [
+     {
+      "calculation": "\\frac{84.6}{31.2}=2.7115\\ldots",
+      "explanation": "Mass over volume, in g/cm³."
+     },
+     {
+      "calculation": "2.7115\\ldots\\approx 2.71",
+      "explanation": "Both values have three significant figures."
+     }
+    ],
+    "answer": "2.71\\ \\mathrm{g\\ cm^{-3}}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Repeated readings"
+   },
+   {
+    "type": "paragraph",
+    "text": "Take the mean of repeated readings. If one is far from the others, measure again and find out why. Leave a reading out only if you have a reason, such as a slip, and say so in your report."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which row is written well?",
+    "text": "Row A: 40 cm, 12.7, 12.65, 13 s. Row B: 40.0 cm, 12.7 s, 12.6 s, 12.7 s. In row A the number of decimal places changes. Row B is right for the readings, but its units belong in the column heads and not in every cell."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How many significant figures has 0.00320?",
+    "options": [
+     "2",
+     "3",
+     "5",
+     "6"
+    ],
+    "correct_index": 1,
+    "explanation": "The 3, the 2 and the last 0 count.",
+    "option_explanations": {
+     "0": "The last zero counts too.",
+     "1": "The 3, the 2 and the last 0 count.",
+     "2": "The zeros in front do not count.",
+     "3": "The zeros in front do not count."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Quantity and unit in the heading, equal decimal places in a column, and no more significant figures in the answer than the data allow."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How is a column headed?",
+    "back": "Quantity / unit.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many significant figures has 0.0450?",
+    "back": "Three.",
+    "tag": "focus"
+   },
+   {
+    "front": "When do you round?",
+    "back": "At the end of the calculation.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do you do with a wrong entry?",
+    "back": "Cross it out with one line and write the new one beside it.",
+    "tag": "focus"
+   },
+   {
+    "front": "What comes first in a table?",
+    "back": "The independent variable.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m2-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 2,
+  "module_title": "Errors",
+  "lesson_position": 1,
+  "title": "Random and systematic errors",
+  "objective": "Name the type of an error and choose the right way to reduce it.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two kinds"
+   },
+   {
+    "type": "paragraph",
+    "text": "Random errors make readings scatter above and below the true value. Causes are small changes in the surroundings, and judgement in reading or timing. Systematic errors push all readings in the same direction. Causes are zero errors, wrongly calibrated instruments, and a wrong method."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Random: take the mean of several readings, or plot a graph and draw a best-fit line.",
+     "Systematic: repeating does not help. Check the zero, calibrate, change the method, or allow for it in the calculation."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Precise is not the same as accurate"
+   },
+   {
+    "type": "paragraph",
+    "text": "Precise readings lie close together. Accurate readings lie close to the true value. An instrument with a zero error can give readings that are precise but not accurate."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Common errors in the laboratory"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Parallax: the eye is not straight in front of the mark. Look at right angles to the scale. On a meter with a mirror, line up the needle with its image.",
+     "Reaction time: starting and stopping a stopwatch late or early. Time many swings and divide.",
+     "Heating of a wire while current flows.",
+     "Friction and air resistance."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "A blunder, such as reading 53 as 35, is not an error in this sense. Repeat the reading."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which kind of error?",
+    "text": "A metre rule has lost its first 2 mm, and a student measures from the worn end as if it were zero. Every length is wrong by the same amount in the same direction. This is systematic. The cure is to start from the 10.0 cm mark and subtract."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Four timings of a fall are 1.21, 1.19, 1.20 and 1.20 s, but the true time is 1.45 s. How are the readings best described?",
+    "options": [
+     "Accurate and precise",
+     "Precise but not accurate",
+     "Accurate but not precise",
+     "Neither accurate nor precise"
+    ],
+    "correct_index": 1,
+    "explanation": "They lie close together but far from the true value.",
+    "option_explanations": {
+     "0": "They are far from the true value.",
+     "1": "They lie close together but far from the true value.",
+     "2": "They are not close to the true value.",
+     "3": "They do lie close together."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Random errors scatter and are reduced by averaging. Systematic errors shift everything and must be found and removed."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which kind of error does averaging reduce?",
+    "back": "Random.",
+    "tag": "focus"
+   },
+   {
+    "front": "What kind of error is a zero error?",
+    "back": "Systematic.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does precise mean?",
+    "back": "The readings lie close together.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you avoid parallax?",
+    "back": "Look at right angles to the scale.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why time 20 swings and not one?",
+    "back": "The error from reaction time is shared among 20.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m2-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 2,
+  "module_title": "Errors",
+  "lesson_position": 2,
+  "title": "Uncertainty and percentage error",
+  "objective": "Calculate absolute, fractional and percentage uncertainty.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Writing a result"
+   },
+   {
+    "type": "paragraph",
+    "text": "A result is written as value ± uncertainty, with a unit: for example (25.4 ± 0.1) cm. The uncertainty says how far the true value may reasonably be from your value. Give it to one significant figure (two at most), and round the value to the same decimal place."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Finding the uncertainty"
+   },
+   {
+    "type": "list",
+    "items": [
+     "One reading: at least half of the smallest division. For a length you read both ends, so many laboratories use a full division. Follow the rule that your laboratory gives.",
+     "Repeated readings: a simple estimate is half of the range, (largest − smallest) ÷ 2."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Repeated readings",
+    "problem": "Five timings are 20.1, 20.4, 20.2, 20.3 and 20.0 s. Give the result.",
+    "steps": [
+     {
+      "calculation": "\\frac{20.1+20.4+20.2+20.3+20.0}{5}=20.2",
+      "explanation": "Mean, in seconds."
+     },
+     {
+      "calculation": "\\frac{20.4-20.0}{2}=0.2",
+      "explanation": "Half of the range."
+     }
+    ],
+    "answer": "(20.2\\pm 0.2)\\ \\mathrm{s}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Percentage uncertainty and percentage error"
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{percentage uncertainty}=\\frac{\\text{uncertainty}}{\\text{value}}\\times 100\\%",
+    "reading": "It compares the uncertainty with the size of the value."
+   },
+   {
+    "type": "paragraph",
+    "text": "Percentage error is different. It compares your result with an accepted value: (difference ÷ accepted value) × 100%."
+   },
+   {
+    "type": "worked_example",
+    "title": "Percentage error",
+    "problem": "A student finds g = 9.6 m s⁻². The accepted value is 9.8 m s⁻². Find the percentage error.",
+    "steps": [
+     {
+      "calculation": "9.8-9.6=0.2",
+      "explanation": "Difference."
+     },
+     {
+      "calculation": "\\frac{0.2}{9.8}\\times 100\\approx 2.0",
+      "explanation": "As a percentage of the accepted value."
+     }
+    ],
+    "answer": "\\text{about}\\ 2.0\\%"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "The same uncertainty, a different effect",
+    "text": "A rule can be read to ±0.1 cm. For a length of 100.0 cm this is 0.1%. For a length of 2.0 cm it is 5%. So measure long lengths, or use a finer instrument for short ones."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A mass is (50.0 ± 0.5) g. What is its percentage uncertainty?",
+    "options": [
+     "0.5%",
+     "1%",
+     "10%",
+     "0.01%"
+    ],
+    "correct_index": 1,
+    "explanation": "0.5 ÷ 50.0 × 100 = 1.",
+    "option_explanations": {
+     "0": "This is the absolute uncertainty in grams.",
+     "1": "0.5 ÷ 50.0 × 100 = 1.",
+     "2": "This is ten times too large.",
+     "3": "This is the fraction 0.01 with a % sign."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Value ± uncertainty with a unit. Percentage uncertainty compares with your own value. Percentage error compares with the accepted value."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How do you find percentage uncertainty?",
+    "back": "Uncertainty ÷ value × 100%.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find percentage error?",
+    "back": "Difference from the accepted value ÷ accepted value × 100%.",
+    "tag": "focus"
+   },
+   {
+    "front": "A simple estimate of uncertainty from repeats?",
+    "back": "Half of the range.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many significant figures should an uncertainty have?",
+    "back": "One, or two at most.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes the percentage uncertainty of a length small?",
+    "back": "A long length or a finer instrument.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m2-l3-20261228",
+  "course_code": "PHY 108",
+  "module_position": 2,
+  "module_title": "Errors",
+  "lesson_position": 3,
+  "title": "Combining uncertainties",
+  "objective": "Find the uncertainty of a result that is calculated from several measurements.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two simple rules"
+   },
+   {
+    "type": "paragraph",
+    "text": "These rules give the largest likely uncertainty, which is what most first-year laboratories ask for."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Adding or subtracting: add the absolute uncertainties.",
+     "Multiplying or dividing: add the percentage uncertainties.",
+     "Powers: multiply the percentage uncertainty by the power. For d², double it. For √x, halve it."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "A difference",
+    "problem": "A spring has a length of (12.0 ± 0.1) cm. With a load its length is (15.5 ± 0.1) cm. Find the extension.",
+    "steps": [
+     {
+      "calculation": "15.5-12.0=3.5",
+      "explanation": "Extension, in cm."
+     },
+     {
+      "calculation": "0.1+0.1=0.2",
+      "explanation": "Add the uncertainties, even though the lengths are subtracted."
+     }
+    ],
+    "answer": "(3.5\\pm 0.2)\\ \\mathrm{cm}"
+   },
+   {
+    "type": "worked_example",
+    "title": "A density",
+    "problem": "A cube has a mass with an uncertainty of 1%, and a side with an uncertainty of 2%. Find the percentage uncertainty of the density.",
+    "steps": [
+     {
+      "calculation": "\\rho=\\frac{m}{L^{3}}",
+      "explanation": "The side is raised to the power 3."
+     },
+     {
+      "calculation": "3\\times 2=6",
+      "explanation": "Percentage uncertainty of the volume."
+     },
+     {
+      "calculation": "1+6=7",
+      "explanation": "Add that of the mass."
+     }
+    ],
+    "answer": "7\\%"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Find the weakest measurement"
+   },
+   {
+    "type": "paragraph",
+    "text": "The calculation shows where to put your effort. In the density example, a better balance would hardly help. A finer measurement of the side would. The quantity with the highest power usually needs the most care."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "A more advanced rule",
+    "text": "If the errors are random and independent, they can be combined as the square root of the sum of the squares. This gives a smaller value. Use it only if your laboratory manual says so."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Area of a wire",
+    "text": "The diameter of a wire is known to 3%. Its cross-section is πd²/4, so its uncertainty is 2 × 3 = 6%. The numbers π and 4 are exact and add nothing."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The length of a pendulum has an uncertainty of 1% and its period one of 2%. What is the percentage uncertainty of g = 4π²l/T²?",
+    "options": [
+     "3%",
+     "5%",
+     "2%",
+     "4%"
+    ],
+    "correct_index": 1,
+    "explanation": "1 + 2 × 2 = 5.",
+    "option_explanations": {
+     "0": "The period is squared, so its uncertainty counts twice.",
+     "1": "1 + 2 × 2 = 5.",
+     "2": "Both quantities must be included.",
+     "3": "This leaves out the length."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Add absolute uncertainties for sums and differences, and percentage uncertainties for products and quotients. Multiply by the power."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Rule for adding or subtracting?",
+    "back": "Add the absolute uncertainties.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rule for multiplying or dividing?",
+    "back": "Add the percentage uncertainties.",
+    "tag": "focus"
+   },
+   {
+    "front": "Percentage uncertainty of d² if d has 3%?",
+    "back": "6%.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do exact numbers such as π add uncertainty?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which measurement needs the most care?",
+    "back": "Usually the one with the highest power or the largest percentage uncertainty.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m3-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 3,
+  "module_title": "Graphs",
+  "lesson_position": 1,
+  "title": "Plotting a graph",
+  "objective": "Plot a clear graph with good scales, points and a best-fit line.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Steps"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Give it a title, such as \"Graph of extension against load\". This means extension on the vertical axis and load on the horizontal axis.",
+     "Label each axis with quantity / unit.",
+     "Choose scales so that the points fill more than half of the paper in both directions. Let one large square stand for 1, 2, 5 or 10 times a power of ten. Avoid 3 and 7.",
+     "Plot each point with a small cross or a dot in a circle, using a sharp pencil.",
+     "Draw one thin best-fit line or smooth curve. Have about as many points above it as below it, all along the line."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Must the axes start from zero?"
+   },
+   {
+    "type": "paragraph",
+    "text": "No. If all values lie between 40 and 50, starting from zero wastes the paper. But if you need to read the intercept on the vertical axis directly, the horizontal axis must include zero."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Odd points"
+   },
+   {
+    "type": "paragraph",
+    "text": "A point far from the line may be a mistake. Check the plotting, then the calculation, then measure again. If it is still odd, mark it and leave it out of the line, and say so. Do not bend the line to reach it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Do not force it through the origin"
+   },
+   {
+    "type": "paragraph",
+    "text": "Theory may say that the line passes through (0, 0), but your data may not. If the line misses the origin clearly, this is useful, because it may show a systematic error."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Choosing a scale",
+    "text": "Loads run from 0 to 6.0 N, and the paper is 12 large squares wide. 6.0 ÷ 12 = 0.5 N for each large square. This is easy to read and uses the full width."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What does \"plot V against I\" mean?",
+    "options": [
+     "V on the vertical axis and I on the horizontal axis",
+     "I on the vertical axis and V on the horizontal axis",
+     "Multiply V by I",
+     "Plot both on the same axis"
+    ],
+    "correct_index": 0,
+    "explanation": "The first quantity named goes on the vertical axis.",
+    "option_explanations": {
+     "0": "The first quantity named goes on the vertical axis.",
+     "1": "This is I against V.",
+     "2": "This gives power, not a graph.",
+     "3": "Each has its own axis."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Title, labels with units, easy scales, small crosses, one thin line. Look into odd points and don't force the origin."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "\"y against x\": which goes on the vertical axis?",
+    "back": "y.",
+    "tag": "focus"
+   },
+   {
+    "front": "How much of the paper should the points fill?",
+    "back": "More than half in each direction.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do you do with an odd point?",
+    "back": "Check it, measure again, and leave it out only with a reason.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which scales are easy to read?",
+    "back": "1, 2, 5 or 10 times a power of ten for each large square.",
+    "tag": "focus"
+   },
+   {
+    "front": "What may a line that misses the origin show?",
+    "back": "A systematic error.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m3-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 3,
+  "module_title": "Graphs",
+  "lesson_position": 2,
+  "title": "Gradient, intercept and area",
+  "objective": "Find the gradient and intercept with units, and say what they mean.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gradient"
+   },
+   {
+    "type": "equation",
+    "expression": "m=\\frac{y_2-y_1}{x_2-x_1}",
+    "reading": "Take two points far apart on the line, not from your data table."
+   },
+   {
+    "type": "paragraph",
+    "text": "Draw a large triangle, using at least half of the line. A large triangle makes reading errors small. The unit of the gradient is the unit of y divided by the unit of x."
+   },
+   {
+    "type": "worked_example",
+    "title": "Gradient of a load and extension graph",
+    "problem": "A line of load F (N) against extension e (m) passes through (0.010, 0.50) and (0.090, 4.50). Find the gradient.",
+    "steps": [
+     {
+      "calculation": "4.50-0.50=4.00",
+      "explanation": "Change in load, in N."
+     },
+     {
+      "calculation": "0.090-0.010=0.080",
+      "explanation": "Change in extension, in m."
+     },
+     {
+      "calculation": "\\frac{4.00}{0.080}=50",
+      "explanation": "Gradient, in N/m. This is the spring constant."
+     }
+    ],
+    "answer": "50\\ \\mathrm{N\\ m^{-1}}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Intercept"
+   },
+   {
+    "type": "paragraph",
+    "text": "The intercept on the vertical axis is the value of y when x = 0. If the horizontal axis does not start at zero, do not read it from the edge of the graph. Calculate it: c = y − mx, with a point on the line."
+   },
+   {
+    "type": "worked_example",
+    "title": "Calculating an intercept",
+    "problem": "A line has gradient 2.0 and passes through (5.0, 13.0). Find c.",
+    "steps": [
+     {
+      "calculation": "13.0-2.0\\times 5.0=3.0",
+      "explanation": "Use c = y − mx."
+     }
+    ],
+    "answer": "c=3.0"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Curves and areas"
+   },
+   {
+    "type": "paragraph",
+    "text": "The gradient of a curve at one point is the gradient of its tangent there. The area under a graph can have a meaning too. Under a velocity and time graph, it is the displacement. Under a force and extension graph, it is the work done."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Uncertainty from a graph"
+   },
+   {
+    "type": "paragraph",
+    "text": "Draw the best line, and then the steepest or the least steep line that still fits the points reasonably. The difference between its gradient and the best one is a simple estimate of the uncertainty."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A meaning for each part",
+    "text": "For v = u + at, a graph of v against t has gradient a (acceleration) and intercept u (starting velocity)."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A graph of distance (m) against time (s) is a straight line. What is the unit of its gradient?",
+    "options": [
+     "m s",
+     "m s⁻¹",
+     "s m⁻¹",
+     "No unit"
+    ],
+    "correct_index": 1,
+    "explanation": "Unit of y divided by unit of x.",
+    "option_explanations": {
+     "0": "This multiplies the units.",
+     "1": "Unit of y divided by unit of x.",
+     "2": "This is upside down.",
+     "3": "Only a ratio of equal units has none."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Large triangle, points on the line, unit of y over unit of x. Calculate c if the axis does not start at zero."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula for the gradient?",
+    "back": "Change in y ÷ change in x.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use a large triangle?",
+    "back": "Reading errors matter less.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you calculate the intercept?",
+    "back": "c = y − mx, with a point on the line.",
+    "tag": "focus"
+   },
+   {
+    "front": "Area under a velocity and time graph?",
+    "back": "Displacement.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find the gradient of a curve at a point?",
+    "back": "Draw the tangent there and find its gradient.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m3-l3-20261228",
+  "course_code": "PHY 108",
+  "module_position": 3,
+  "module_title": "Graphs",
+  "lesson_position": 3,
+  "title": "Turning curves into straight lines",
+  "objective": "Choose what to plot so that a formula becomes y = mx + c.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why straight lines?"
+   },
+   {
+    "type": "paragraph",
+    "text": "It is hard to say by eye which formula a curve follows. A straight line is easy to recognise, and its gradient and intercept give physical quantities. So rearrange the formula into y = mx + c. Then plot the parts that change as y and x."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Common cases"
+   },
+   {
+    "type": "list",
+    "items": [
+     "T = 2π√(l/g): square it. T² = (4π²/g) l. Plot T² against l. Gradient = 4π²/g.",
+     "s = ½gt² from rest: plot s against t². Gradient = g/2.",
+     "R = ρl/A: plot R against l. Gradient = ρ/A.",
+     "V = E − Ir: plot V against I. Gradient = −r and intercept = E.",
+     "1/v + 1/u = 1/f: plot 1/v against 1/u. Each intercept = 1/f."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Using logarithms"
+   },
+   {
+    "type": "paragraph",
+    "text": "If y = kxⁿ, then log y = n log x + log k. Plot log y against log x. The gradient is n and the intercept is log k. If y = y₀e^(−λt), then ln y = −λt + ln y₀. Plot ln y against t. The gradient is −λ."
+   },
+   {
+    "type": "worked_example",
+    "title": "Finding an unknown power",
+    "problem": "A graph of log y against log x passes through (0.20, 0.70) and (0.80, 1.90). Find n.",
+    "steps": [
+     {
+      "calculation": "\\frac{1.90-0.70}{0.80-0.20}=2.0",
+      "explanation": "Gradient of the log graph."
+     }
+    ],
+    "answer": "n=2.0,\\ \\text{so}\\ y\\ \\text{is proportional to}\\ x^{2}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Log values have no unit",
+    "text": "Write the heading as log (l / cm), because you take the logarithm of a number and not of a length."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which graph is best?",
+    "text": "You drop a ball from rest and time the fall from several heights. A graph of s against t is a curve. A graph of s against t² is a straight line through the origin, and g is twice its gradient."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For V = E − Ir, V is plotted against I. What is the intercept on the V axis?",
+    "options": [
+     "r",
+     "E",
+     "−r",
+     "E/r"
+    ],
+    "correct_index": 1,
+    "explanation": "When I = 0, V = E.",
+    "option_explanations": {
+     "0": "The gradient is −r.",
+     "1": "When I = 0, V = E.",
+     "2": "This is the gradient.",
+     "3": "This is the intercept on the I axis."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rearrange to y = mx + c, choose axes, and read the meaning of m and c. Use logs for powers and exponentials."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What do you plot for a pendulum?",
+    "back": "T² against l.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the gradient of log y against log x for y = kxⁿ?",
+    "back": "n.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do you plot for exponential decay?",
+    "back": "ln y against t.",
+    "tag": "focus"
+   },
+   {
+    "front": "Gradient of V against I for a cell?",
+    "back": "−r, the negative of the internal resistance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Gradient of s against t² for free fall from rest?",
+    "back": "g/2.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m4-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 4,
+  "module_title": "Mechanics experiments",
+  "lesson_position": 1,
+  "title": "The simple pendulum: finding g",
+  "objective": "Measure g with a pendulum, a graph and a check of errors.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Hang a small, heavy bob on a light thread from a firm clamp.",
+     "Measure the length l from the point of support to the centre of the bob.",
+     "Pull it aside by a small angle, less than about 10°, and let go without pushing.",
+     "Place a mark behind the lowest point. Start counting as the bob passes it: zero, one, two and so on.",
+     "Time 20 full swings. Repeat, take the mean, and divide by 20 to get T.",
+     "Repeat for at least six lengths, for example 40 to 100 cm."
+    ]
+   },
+   {
+    "type": "equation",
+    "expression": "T^{2}=\\frac{4\\pi^{2}}{g}\\,l",
+    "reading": "The graph of T² against l is a straight line."
+   },
+   {
+    "type": "worked_example",
+    "title": "From gradient to g",
+    "problem": "The gradient of T² against l is 4.05 s² m⁻¹. Find g. (π² = 9.87)",
+    "steps": [
+     {
+      "calculation": "g=\\frac{4\\pi^{2}}{4.05}",
+      "explanation": "Rearrange gradient = 4π²/g."
+     },
+     {
+      "calculation": "\\frac{4\\times 9.87}{4.05}\\approx 9.75",
+      "explanation": "Calculate, in m s⁻²."
+     }
+    ],
+    "answer": "9.75\\ \\mathrm{m\\ s^{-2}}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Errors and precautions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Counting \"one\" at the start gives 19 swings and not 20. T is then too small and g too large.",
+     "A large angle makes T slightly longer than the formula says.",
+     "The bob must swing in one plane and not in a circle.",
+     "The lowest point is best for timing, because the bob is fastest there and passes the mark in the shortest time."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "What if the length is wrong by a fixed amount?",
+    "text": "If you measure only the thread and forget the radius of the bob, every length is too short by the same amount. The line then misses the origin, but its gradient, and so g, is not changed. This is a strong reason to use a graph."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Does the mass matter?",
+    "text": "Change the bob but keep the length to the centre the same. The period does not change, because the mass is not in the formula."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is the bob timed as it passes the lowest point?",
+    "options": [
+     "It is slowest there",
+     "It is fastest there, so the moment of passing is clearer",
+     "The thread is longest there",
+     "The angle is largest there"
+    ],
+    "correct_index": 1,
+    "explanation": "The error in timing is smaller.",
+    "option_explanations": {
+     "0": "It is fastest there.",
+     "1": "The error in timing is smaller.",
+     "2": "The length stays the same.",
+     "3": "The angle is zero there."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Small angle, 20 swings, length to the centre of the bob, T² against l, and g = 4π² ÷ gradient."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Length of a pendulum is measured to where?",
+    "back": "The centre of the bob.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find g from the graph?",
+    "back": "g = 4π² ÷ gradient of T² against l.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens if you count \"one\" at the start?",
+    "back": "You time one swing too few, and T is too small.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does the period depend on the mass of the bob?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use a small angle?",
+    "back": "The formula is only true for small angles.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m4-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 4,
+  "module_title": "Mechanics experiments",
+  "lesson_position": 2,
+  "title": "Springs and Hooke's law",
+  "objective": "Find a spring constant from extension and from oscillation.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By stretching"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hooke's law: up to a limit, the extension of a spring is proportional to the load, F = ke. Here k is the spring constant in N/m."
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Hang the spring beside a vertical rule. Fix a pointer to the lower end and read its position.",
+     "Add equal masses one at a time. Wait until the spring is still, and read the pointer at eye level.",
+     "Take the masses off one at a time and read again. If the two sets agree, the spring was not stretched too far.",
+     "Plot load against extension. The gradient is k."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "One reading",
+    "problem": "A load of 300 g stretches a spring by 6.0 cm. Find k. (g = 9.8 m s⁻²)",
+    "steps": [
+     {
+      "calculation": "0.300\\times 9.8=2.94",
+      "explanation": "Load, in newtons."
+     },
+     {
+      "calculation": "\\frac{2.94}{0.060}=49",
+      "explanation": "Load over extension in metres."
+     }
+    ],
+    "answer": "49\\ \\mathrm{N\\ m^{-1}}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By oscillation"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pull the mass down a little and let go. It moves up and down with period T = 2π√(m/k), if the mass of the spring is small enough to leave out. Square it: T² = (4π²/k) m. A graph of T² against m has gradient 4π²/k."
+   },
+   {
+    "type": "paragraph",
+    "text": "In practice the line often misses the origin. The spring itself moves too, and about one third of its mass acts as an extra load. The gradient is not changed."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Comparing two methods",
+    "text": "Stretching gives k = 49 N/m, and oscillation gives 47 N/m. The difference is 2 in 49, or about 4%. If each result has an uncertainty of 3%, the two agree."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A graph of load against extension is straight at first and then curves. What does the start of the curve show?",
+    "options": [
+     "The spring has become stronger",
+     "The spring no longer obeys Hooke's law",
+     "The rule is broken",
+     "The value of g has changed"
+    ],
+    "correct_index": 1,
+    "explanation": "Load and extension are no longer proportional.",
+    "option_explanations": {
+     "0": "The extension grows faster than the load, so it is easier to stretch.",
+     "1": "Load and extension are no longer proportional.",
+     "2": "The curve is a property of the spring.",
+     "3": "g stays the same."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "k is the gradient of load against extension, or 4π² ÷ gradient of T² against m. Check with readings as you take the load off."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "State Hooke's law.",
+    "back": "Extension is proportional to load, up to a limit.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of the spring constant?",
+    "back": "N/m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Period of a mass on a spring?",
+    "back": "T = 2π√(m/k).",
+    "tag": "focus"
+   },
+   {
+    "front": "Why take readings while removing the masses?",
+    "back": "To check that the spring was not stretched too far.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why may T² against m miss the origin?",
+    "back": "The mass of the spring adds to the load.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m4-l3-20261228",
+  "course_code": "PHY 108",
+  "module_position": 4,
+  "module_title": "Mechanics experiments",
+  "lesson_position": 3,
+  "title": "Density, moments and viscosity",
+  "objective": "Measure density, use the principle of moments, and find viscosity with a falling ball.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Density of an irregular solid"
+   },
+   {
+    "type": "paragraph",
+    "text": "Weigh the solid. Then lower it on a thread into a measuring cylinder of water, and find the rise in volume. Shake off air bubbles, and read the bottom of the curved surface at eye level. Density = mass ÷ volume."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Principle of moments"
+   },
+   {
+    "type": "paragraph",
+    "text": "A body is balanced when the sum of clockwise moments about any point equals the sum of anticlockwise moments. Use this to find an unknown mass with only a metre rule and one known mass."
+   },
+   {
+    "type": "worked_example",
+    "title": "Mass of a rule",
+    "problem": "A uniform metre rule is balanced on a knife edge at the 30.0 cm mark, with a 100 g mass at the 10.0 cm mark. Find the mass of the rule.",
+    "steps": [
+     {
+      "calculation": "30.0-10.0=20.0",
+      "explanation": "Distance of the 100 g mass from the pivot, in cm."
+     },
+     {
+      "calculation": "50.0-30.0=20.0",
+      "explanation": "The weight of the rule acts at the 50.0 cm mark. Its distance from the pivot, in cm."
+     },
+     {
+      "calculation": "\\frac{100\\times 20.0}{20.0}=100",
+      "explanation": "Set the moments equal. g cancels."
+     }
+    ],
+    "answer": "100\\ \\mathrm{g}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Viscosity: a falling ball"
+   },
+   {
+    "type": "paragraph",
+    "text": "Drop a small steel ball into a tall jar of glycerol or engine oil. It soon reaches a steady speed, the terminal velocity v. Mark two lines well below the surface and time the ball between them. For a small ball that falls slowly in a wide jar, Stokes' law gives:"
+   },
+   {
+    "type": "equation",
+    "expression": "\\eta=\\frac{2r^{2}g(\\rho-\\sigma)}{9v}",
+    "reading": "r is the radius of the ball, ρ its density, and σ the density of the liquid."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Start timing only after the speed has become steady. Check this with a third line: equal distances should take equal times.",
+     "Record the temperature. Viscosity of a liquid falls quickly as it gets warmer.",
+     "Drop the ball along the middle of the jar, because the wall slows it."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which measurement matters most?",
+    "text": "The radius is squared, so an uncertainty of 2% in r gives 4% in the viscosity. Measure the ball with a micrometer in several directions."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why are the timing marks placed well below the surface of the liquid?",
+    "options": [
+     "So that the ball has reached its terminal velocity",
+     "So that the ball can speed up more",
+     "So that the liquid stays cool",
+     "So that the ball is easier to drop"
+    ],
+    "correct_index": 0,
+    "explanation": "The formula is true only for steady speed.",
+    "option_explanations": {
+     "0": "The formula is true only for steady speed.",
+     "1": "Steady speed is needed.",
+     "2": "Depth does not control the temperature.",
+     "3": "This has nothing to do with the marks."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Density by displacement, unknown masses by moments, and viscosity from the terminal velocity."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "State the principle of moments.",
+    "back": "In balance, clockwise and anticlockwise moments about any point are equal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where does the weight of a uniform metre rule act?",
+    "back": "At the 50 cm mark.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is terminal velocity?",
+    "back": "The steady speed of a body falling through a fluid.",
+    "tag": "focus"
+   },
+   {
+    "front": "How does the viscosity of a liquid change as it warms?",
+    "back": "It falls.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which part of the water surface do you read?",
+    "back": "The bottom of the curve, at eye level.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m5-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 5,
+  "module_title": "Electricity and modern physics experiments",
+  "lesson_position": 1,
+  "title": "Ohm's law and resistivity",
+  "objective": "Measure the resistivity of a wire with a voltmeter, an ammeter and a graph.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The circuit"
+   },
+   {
+    "type": "paragraph",
+    "text": "Connect the cell, switch, variable resistor, ammeter and test wire in series. Connect the voltmeter in parallel across the test wire. An ammeter has very low resistance, and a voltmeter very high resistance, so that they change the circuit as little as possible."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Resistance against length"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Tape about 1 m of thin constantan or nichrome wire along a metre rule.",
+     "Measure its diameter with a micrometer at several places, in two directions at right angles. Take the mean.",
+     "Move a clip to give lengths from 20.0 to 100.0 cm. For each, read V and I quickly, then open the switch.",
+     "Calculate R = V/I, and plot R against l."
+    ]
+   },
+   {
+    "type": "equation",
+    "expression": "R=\\frac{\\rho l}{A},\\qquad A=\\frac{\\pi d^{2}}{4}",
+    "reading": "The gradient of R against l is ρ/A, so ρ = gradient × A."
+   },
+   {
+    "type": "worked_example",
+    "title": "Resistivity",
+    "problem": "The gradient is 7.0 Ω m⁻¹ and the cross-section is 7.0 × 10⁻⁸ m². Find ρ.",
+    "steps": [
+     {
+      "calculation": "7.0\\times 7.0\\times 10^{-8}=4.9\\times 10^{-7}",
+      "explanation": "Gradient times area."
+     }
+    ],
+    "answer": "4.9\\times 10^{-7}\\ \\Omega\\,\\mathrm{m}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Errors"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Heating raises the resistance of most metals. Use a small current. Constantan changes very little, so it is a good choice.",
+     "Resistance at the clip adds a fixed amount to every R. The line misses the origin, but the gradient is right.",
+     "The diameter is squared, so it needs the most care.",
+     "Connect the positive side of each meter towards the positive side of the cell."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Is it ohmic?",
+    "text": "For one fixed length, change the current and plot V against I. A wire at constant temperature gives a straight line through the origin, so it obeys Ohm's law. A filament lamp gives a curve, because its filament gets very hot."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How is a voltmeter connected to measure the voltage across a wire?",
+    "options": [
+     "In series with the wire",
+     "In parallel with the wire",
+     "In place of the cell",
+     "Between the cell and the switch"
+    ],
+    "correct_index": 1,
+    "explanation": "It compares the two ends.",
+    "option_explanations": {
+     "0": "This is right for an ammeter.",
+     "1": "It compares the two ends.",
+     "2": "The cell is needed to drive the current.",
+     "3": "This would be in series."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "R = V/I, and R against l gives ρ/A. Small current, quick readings, and great care with the diameter."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula for resistance in terms of resistivity?",
+    "back": "R = ρl/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of resistivity?",
+    "back": "Ω m.",
+    "tag": "focus"
+   },
+   {
+    "front": "How is an ammeter connected?",
+    "back": "In series.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is constantan a good test wire?",
+    "back": "Its resistance hardly changes with temperature.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does contact resistance do to the graph of R against l?",
+    "back": "It shifts the line, but does not change the gradient.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m5-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 5,
+  "module_title": "Electricity and modern physics experiments",
+  "lesson_position": 2,
+  "title": "Cells, metre bridge and potentiometer",
+  "objective": "Find internal resistance, compare resistances and compare e.m.f.s.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Internal resistance of a cell"
+   },
+   {
+    "type": "paragraph",
+    "text": "A cell has some resistance r inside. When a current flows, part of its e.m.f. is lost: V = E − Ir. Change the current with a variable resistor, read V across the cell and I, and plot V against I. The intercept is E and the gradient is −r."
+   },
+   {
+    "type": "worked_example",
+    "title": "E and r from a graph",
+    "problem": "A line of V against I passes through (0.20 A, 1.40 V) and (0.80 A, 1.10 V). Find r and E.",
+    "steps": [
+     {
+      "calculation": "\\frac{1.40-1.10}{0.80-0.20}=0.50",
+      "explanation": "Size of the gradient, so r = 0.50 Ω."
+     },
+     {
+      "calculation": "1.40+0.20\\times 0.50=1.50",
+      "explanation": "E = V + Ir."
+     }
+    ],
+    "answer": "r=0.50\\ \\Omega,\\ E=1.50\\ \\mathrm{V}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Metre bridge"
+   },
+   {
+    "type": "paragraph",
+    "text": "A metre bridge compares an unknown resistance X with a known one R. Slide the jockey along a uniform wire 100 cm long until the galvanometer shows zero. At balance, with X in the left gap and the balance length l measured from the left end:"
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{X}{R}=\\frac{l}{100-l}",
+    "reading": "l is in centimetres."
+   },
+   {
+    "type": "worked_example",
+    "title": "Metre bridge",
+    "problem": "R = 6.0 Ω and l = 40.0 cm. Find X.",
+    "steps": [
+     {
+      "calculation": "\\frac{40.0}{100-40.0}=0.6667",
+      "explanation": "Ratio of the two lengths (more exactly 2/3)."
+     },
+     {
+      "calculation": "6.0\\times\\frac{40.0}{60.0}=4.0",
+      "explanation": "X in ohms."
+     }
+    ],
+    "answer": "4.0\\ \\Omega"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Choose R so that the balance point is near the middle, where the percentage uncertainty is smallest.",
+     "Exchange X and R and repeat. The mean reduces the effect of the resistance at the ends.",
+     "Tap the jockey. Do not drag it, because this wears the wire."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Potentiometer"
+   },
+   {
+    "type": "paragraph",
+    "text": "The voltage along a uniform wire with a steady current is proportional to the length. Find the balance length for each of two cells. Then E₁/E₂ = l₁/l₂. At balance no current flows through the cell, so its internal resistance has no effect. This is its advantage over an ordinary voltmeter."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Comparing two cells",
+    "text": "The balance lengths are 75.0 cm for a cell of 1.50 V and 60.0 cm for an unknown cell. So E = 1.50 × 60.0 ÷ 75.0 = 1.20 V."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the main advantage of a potentiometer over a voltmeter for measuring e.m.f.?",
+    "options": [
+     "It is smaller",
+     "It draws no current from the cell at balance",
+     "It needs no wire",
+     "It works without any other cell"
+    ],
+    "correct_index": 1,
+    "explanation": "So there is no lost voltage inside the cell.",
+    "option_explanations": {
+     "0": "It is larger.",
+     "1": "So there is no lost voltage inside the cell.",
+     "2": "It uses a long wire.",
+     "3": "It needs a driver cell."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "V against I gives E and r. The metre bridge gives X from a ratio of lengths. The potentiometer compares e.m.f.s without drawing current."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Equation for a cell that delivers a current?",
+    "back": "V = E − Ir.",
+    "tag": "focus"
+   },
+   {
+    "front": "What shows balance on a metre bridge?",
+    "back": "The galvanometer reads zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where should the balance point be on a metre bridge?",
+    "back": "Near the middle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Potentiometer formula for two cells?",
+    "back": "E₁/E₂ = l₁/l₂.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why not drag the jockey?",
+    "back": "It wears the wire, which is then no longer uniform.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m5-l3-20261228",
+  "course_code": "PHY 108",
+  "module_position": 5,
+  "module_title": "Electricity and modern physics experiments",
+  "lesson_position": 3,
+  "title": "Capacitor discharge",
+  "objective": "Measure the time constant of a capacitor and resistor.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What happens"
+   },
+   {
+    "type": "paragraph",
+    "text": "When a charged capacitor is connected to a resistor, its voltage falls quickly at first, then more and more slowly. In equal times it falls by the same fraction. This is exponential decay."
+   },
+   {
+    "type": "equation",
+    "expression": "V=V_{0}e^{-t/RC}",
+    "reading": "RC is the time constant, in seconds if R is in ohms and C in farads."
+   },
+   {
+    "type": "paragraph",
+    "text": "After one time constant, V has fallen to about 37% of its starting value. The time to fall to one half is 0.693 RC."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Check the polarity. An electrolytic capacitor must be connected the right way round, or it may burst. Do not go above its marked voltage.",
+     "Charge the capacitor from a battery.",
+     "Disconnect the battery, connect the resistor, and start the clock.",
+     "Read the voltage every 10 s until it is small.",
+     "Plot ln V against t. The gradient is −1/RC."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Time constant",
+    "problem": "A capacitor of 1000 µF discharges through 47 kΩ. Find the time constant.",
+    "steps": [
+     {
+      "calculation": "1000\\ \\mathrm{\\mu F}=1.0\\times 10^{-3}\\ \\mathrm{F}",
+      "explanation": "Change to farads."
+     },
+     {
+      "calculation": "4.7\\times 10^{4}\\times 1.0\\times 10^{-3}=47",
+      "explanation": "R times C, in seconds."
+     }
+    ],
+    "answer": "47\\ \\mathrm{s}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose R and C so that RC is about 30 s or more. Then there is enough time to read the meter. Use a voltmeter with a very high resistance, because its own resistance also lets charge flow."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Why does the result differ from the label?",
+    "text": "A measured RC of 54 s and a calculated one of 47 s differ by about 15%. Many electrolytic capacitors have a tolerance of ±20%, so the label is not exact, and the result is reasonable."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A capacitor falls from 8.0 V to 4.0 V in 20 s. What is its voltage after another 20 s?",
+    "options": [
+     "0 V",
+     "2.0 V",
+     "4.0 V",
+     "1.0 V"
+    ],
+    "correct_index": 1,
+    "explanation": "It halves again in the same time.",
+    "option_explanations": {
+     "0": "It does not fall by the same amount each time.",
+     "1": "It halves again in the same time.",
+     "2": "It keeps falling.",
+     "3": "This takes 60 s in all."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The voltage falls by the same fraction in equal times. ln V against t is a straight line with gradient −1/RC."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the time constant?",
+    "back": "RC.",
+    "tag": "focus"
+   },
+   {
+    "front": "What part of V₀ is left after one time constant?",
+    "back": "About 37%.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do you plot to get a straight line?",
+    "back": "ln V against t.",
+    "tag": "focus"
+   },
+   {
+    "front": "Time to fall to one half?",
+    "back": "0.693 RC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why check the polarity of an electrolytic capacitor?",
+    "back": "It may burst if connected the wrong way round.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m5-l4-20261228",
+  "course_code": "PHY 108",
+  "module_position": 5,
+  "module_title": "Electricity and modern physics experiments",
+  "lesson_position": 4,
+  "title": "Modelling radioactive decay",
+  "objective": "Use dice to model decay and find a half-life from a graph.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Decay by chance"
+   },
+   {
+    "type": "paragraph",
+    "text": "Radioactive nuclei decay at random. Nobody can say when one nucleus will decay, but in a large sample a steady fraction decays in each second. The half-life is the time for half of the undecayed nuclei to decay. It does not depend on how many there are at the start."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The dice model"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Take 100 or more dice. Each stands for a nucleus.",
+     "Throw them all. Remove every die that shows a six: it has \"decayed\".",
+     "Count the dice that are left, and throw them again.",
+     "Go on for about 12 throws. Plot the number left against the number of throws.",
+     "Read the half-life from the smooth curve: the number of throws after which half are left. Do this from several starting points, and take the mean."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Expected number left",
+    "problem": "How many of 120 dice are expected to be left after 2 throws?",
+    "steps": [
+     {
+      "calculation": "120\\times\\frac{5}{6}=100",
+      "explanation": "On average five sixths stay after one throw."
+     },
+     {
+      "calculation": "100\\times\\frac{5}{6}\\approx 83.3",
+      "explanation": "And five sixths of those after the second."
+     }
+    ],
+    "answer": "\\text{about}\\ 83"
+   },
+   {
+    "type": "paragraph",
+    "text": "The expected half-life is about 3.8 throws, because (5/6)^3.8 is about 0.5. Your own result will differ a little, because the process is random. More dice give a smoother curve."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "With a real source"
+   },
+   {
+    "type": "paragraph",
+    "text": "Only trained staff handle real sources. A counter also counts background radiation from rocks, the air and space. Measure the background first without the source, and subtract it from every reading."
+   },
+   {
+    "type": "worked_example",
+    "title": "Correcting for background",
+    "problem": "A counter shows 420 counts per minute with a source and 20 without it. After 6 hours it shows 120. Find the half-life.",
+    "steps": [
+     {
+      "calculation": "420-20=400",
+      "explanation": "Corrected count rate at the start."
+     },
+     {
+      "calculation": "120-20=100",
+      "explanation": "Corrected count rate after 6 hours."
+     },
+     {
+      "calculation": "400\\rightarrow 200\\rightarrow 100",
+      "explanation": "Two half-lives."
+     },
+     {
+      "calculation": "\\frac{6}{2}=3",
+      "explanation": "Hours for each half-life."
+     }
+    ],
+    "answer": "3\\ \\text{hours}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Forgetting the background",
+    "text": "Without the correction, 420 to 120 is less than two halvings. The half-life would come out too long."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A source has a half-life of 5 minutes. What fraction is left after 15 minutes?",
+    "options": [
+     "One half",
+     "One third",
+     "One eighth",
+     "None"
+    ],
+    "correct_index": 2,
+    "explanation": "Three half-lives: ½ × ½ × ½.",
+    "option_explanations": {
+     "0": "This is after 5 minutes.",
+     "1": "Halving three times does not give one third.",
+     "2": "Three half-lives: ½ × ½ × ½.",
+     "3": "The number never falls exactly by equal steps to zero."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Decay is random but regular for large numbers. The half-life stays constant. Subtract the background first."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is half-life?",
+    "back": "The time for half of the undecayed nuclei to decay.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a six stand for in the dice model?",
+    "back": "A nucleus that has decayed.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fraction left after 3 half-lives?",
+    "back": "1/8.",
+    "tag": "focus"
+   },
+   {
+    "front": "What must be subtracted from a count rate?",
+    "back": "The background.",
+    "tag": "focus"
+   },
+   {
+    "front": "How can the dice curve be made smoother?",
+    "back": "Use more dice.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m6-l1-20261228",
+  "course_code": "PHY 108",
+  "module_position": 6,
+  "module_title": "Conclusions and reports",
+  "lesson_position": 1,
+  "title": "Drawing a conclusion",
+  "objective": "Write a conclusion that the numbers and the graph support.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What a conclusion must do"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Answer the aim of the experiment.",
+     "State the result with its uncertainty and unit.",
+     "Say what the graph shows: a straight line, through the origin or not, or a curve.",
+     "Compare with an accepted value or a theory, and say whether they agree within the uncertainty.",
+     "Name the main source of error, and a real way to reduce it."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Do they agree?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Do not only say that the result is \"close\". Check whether the accepted value lies within your uncertainty."
+   },
+   {
+    "type": "worked_example",
+    "title": "Checking agreement",
+    "problem": "A student finds g = (9.6 ± 0.3) m s⁻². Does this agree with 9.8 m s⁻²?",
+    "steps": [
+     {
+      "calculation": "9.6-0.3=9.3",
+      "explanation": "Lowest value."
+     },
+     {
+      "calculation": "9.6+0.3=9.9",
+      "explanation": "Highest value. 9.8 lies between them."
+     }
+    ],
+    "answer": "\\text{Yes, it agrees within the uncertainty.}"
+   },
+   {
+    "type": "paragraph",
+    "text": "If the accepted value lies clearly outside, there may be a systematic error, or the uncertainty may have been judged too small. Say so honestly. Never change readings to fit."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Proportional or only linear?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A straight line through the origin shows that y is proportional to x: if x doubles, y doubles. A straight line that misses the origin shows a linear relation, but not proportion."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How far can you go?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A conclusion holds for the range that you tested. If you loaded a spring up to 5 N, you cannot be sure what happens at 50 N. Extending a line beyond the data is called extrapolation, and it carries a risk. Reading between the points is interpolation, and it is safer."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "From weak to strong",
+    "text": "Weak: \"The experiment was successful and Ohm's law was proved.\" Strong: \"V against I was a straight line through the origin for currents from 0.1 to 0.6 A, so the wire obeyed Ohm's law in this range. Its resistance was (4.9 ± 0.1) Ω. The largest uncertainty came from the ammeter, which could be read only to 0.01 A.\""
+   },
+   {
+    "type": "checkpoint",
+    "question": "A result is (2.5 ± 0.1) and the accepted value is 2.9. What is the best conclusion?",
+    "options": [
+     "They agree",
+     "They do not agree within the uncertainty, so a systematic error is possible",
+     "The accepted value is wrong",
+     "Change the readings until they agree"
+    ],
+    "correct_index": 1,
+    "explanation": "The difference of 0.4 is four times the uncertainty.",
+    "option_explanations": {
+     "0": "2.9 is outside 2.4 to 2.6.",
+     "1": "The difference of 0.4 is four times the uncertainty.",
+     "2": "This is not likely, and one experiment does not show it.",
+     "3": "This is dishonest."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Answer the aim, give the result with its uncertainty, compare, name the main error, and stay within your data."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "When does a result agree with an accepted value?",
+    "back": "When the accepted value lies within the uncertainty.",
+    "tag": "focus"
+   },
+   {
+    "front": "What shows direct proportion on a graph?",
+    "back": "A straight line through the origin.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is extrapolation?",
+    "back": "Extending a line beyond the data.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is interpolation?",
+    "back": "Reading between the data points.",
+    "tag": "focus"
+   },
+   {
+    "front": "What should you do if the result does not agree?",
+    "back": "Say so, and look for a systematic error.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ },
+ {
+  "logical_key": "phy108-m6-l2-20261228",
+  "course_code": "PHY 108",
+  "module_position": 6,
+  "module_title": "Conclusions and reports",
+  "lesson_position": 2,
+  "title": "Writing the practical report",
+  "objective": "Write a complete physics practical report in the right order.",
+  "estimated_minutes": 6,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The parts"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Title, date and names of partners.",
+     "Aim: one sentence.",
+     "Apparatus and a labelled diagram. Draw circuits with standard symbols.",
+     "Theory: the formula, and what will be plotted.",
+     "Procedure: what you did, in the past tense.",
+     "Results: tables with units.",
+     "Graph and calculations: show one full calculation.",
+     "Errors and precautions.",
+     "Conclusion."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Precautions that earn marks"
+   },
+   {
+    "type": "paragraph",
+    "text": "Write what you did and why, for the experiment itself. \"I avoided parallax by reading the scale at eye level\" is good. \"I was careful\" earns nothing."
+   },
+   {
+    "type": "list",
+    "items": [
+     "\"The switch was open between readings, so that the wire did not heat up.\"",
+     "\"I measured the diameter in two directions at right angles, because the wire may not be perfectly round.\"",
+     "\"I waited until the masses were still before I read the pointer.\""
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Honest data"
+   },
+   {
+    "type": "paragraph",
+    "text": "Write readings straight into your notebook, not on loose paper. Report all of them. Do not copy from a friend or work back from the expected answer. Lecturers can recognise data that fit too well."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A clear theory part",
+    "text": "\"T² = (4π²/g) l. A graph of T² against l should be a straight line through the origin with gradient 4π²/g. Then g = 4π² ÷ gradient.\" In three sentences the reader knows what will be plotted and why."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which precaution is written best for a pendulum experiment?",
+    "options": [
+     "I was very careful",
+     "I kept the angle small, because the formula holds only for small angles",
+     "I used good apparatus",
+     "I followed the instructions"
+    ],
+    "correct_index": 1,
+    "explanation": "It gives an action and a reason.",
+    "option_explanations": {
+     "0": "This does not say what was done.",
+     "1": "It gives an action and a reason.",
+     "2": "This does not say what was done.",
+     "3": "This does not say what was done."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aim, apparatus, theory, procedure, results, graph, calculations, errors, conclusion. Give an action and a reason for each precaution."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which tense is used for the procedure?",
+    "back": "The past tense.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes a precaution worth marks?",
+    "back": "An action and a reason.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where should raw readings be written?",
+    "back": "Straight into the notebook.",
+    "tag": "focus"
+   },
+   {
+    "front": "What belongs in the theory part?",
+    "back": "The formula and what will be plotted.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many full calculations must be shown?",
+    "back": "At least one of each kind.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 108"
+ }
+]

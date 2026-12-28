@@ -1,0 +1,1424 @@
+{
+ "id": "chm-102-exam-questions",
+ "courseCode": "CHM 102",
+ "courseLabel": "General Chemistry II",
+ "kind": "practice",
+ "title": "CHM 102 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for CHM 102",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "chm-102-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which property of carbon is the main reason for the very large number of organic compounds?",
+   "options": [
+    "It is the lightest element",
+    "Its atoms join to one another in long chains and rings",
+    "It forms only ionic bonds",
+    "It is a metal"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Hydrogen is the lightest.",
+    "1": "This is catenation, and carbon also forms multiple bonds.",
+    "2": "It forms mainly covalent bonds.",
+    "3": "Carbon is a non-metal."
+   },
+   "solution": {
+    "text": "This is catenation, and carbon also forms multiple bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Which chemist prepared urea from ammonium cyanate in 1828?",
+   "options": [
+    "Friedrich Wöhler",
+    "Harold Kroto",
+    "Victor Grignard",
+    "Fritz Haber"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "His work helped to weaken the vital force idea.",
+    "1": "He shared in the discovery of fullerenes in 1985.",
+    "2": "He is linked with organomagnesium compounds.",
+    "3": "He is linked with the manufacture of ammonia."
+   },
+   "solution": {
+    "text": "His work helped to weaken the vital force idea.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "How many hexagons are there in one molecule of C₆₀?",
+   "options": [
+    "32",
+    "60",
+    "12",
+    "20"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the total number of faces.",
+    "1": "This is the number of carbon atoms.",
+    "2": "This is the number of pentagons.",
+    "3": "It has 20 hexagons and 12 pentagons."
+   },
+   "solution": {
+    "text": "It has 20 hexagons and 12 pentagons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Why does graphite conduct electricity when diamond does not?",
+   "options": [
+    "Diamond contains no carbon",
+    "Each carbon in graphite has one electron that is free to move",
+    "Graphite is a liquid",
+    "Graphite contains metal ions"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Diamond is pure carbon.",
+    "1": "Only three of its four outer electrons are used in sigma bonds.",
+    "2": "Graphite is a solid at room temperature.",
+    "3": "It contains only carbon."
+   },
+   "solution": {
+    "text": "Only three of its four outer electrons are used in sigma bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "What is a carbon nanotube?",
+   "options": [
+    "A tube made of diamond",
+    "A layer of graphite rolled into a tube",
+    "A long alkane molecule",
+    "A glass tube that holds carbon"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Its carbon atoms are joined to three others, not four.",
+    "1": "It is about a nanometre or more across and can be very long.",
+    "2": "An alkane also contains hydrogen.",
+    "3": "It is itself made of carbon."
+   },
+   "solution": {
+    "text": "It is about a nanometre or more across and can be very long.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "What is the hybridisation of the carbon atoms in ethene?",
+   "options": [
+    "sp²",
+    "sp",
+    "sp³",
+    "sp³d"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each carbon is joined to three atoms in a flat arrangement.",
+    "1": "This is found in ethyne.",
+    "2": "This is found in alkanes.",
+    "3": "Carbon has no d orbitals available for this."
+   },
+   "solution": {
+    "text": "Each carbon is joined to three atoms in a flat arrangement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "What is the bond angle in methane?",
+   "options": [
+    "120°",
+    "90°",
+    "180°",
+    "109.5°"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is found around sp² carbon.",
+    "1": "This is found in octahedral or square shapes.",
+    "2": "This is found around sp carbon.",
+    "3": "Four bonding pairs point to the corners of a tetrahedron."
+   },
+   "solution": {
+    "text": "Four bonding pairs point to the corners of a tetrahedron.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "How many sigma bonds are there in one molecule of propene, CH₃CH=CH₂?",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "7"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Six C–H bonds and two carbon–carbon sigma bonds.",
+    "1": "This counts only the C–H bonds.",
+    "2": "This counts the pi bond as well.",
+    "3": "This leaves out one of the carbon–carbon sigma bonds."
+   },
+   "solution": {
+    "text": "Six C–H bonds and two carbon–carbon sigma bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which of these is an electrophile?",
+   "options": [
+    "NH₃",
+    "NO₂⁺",
+    "CN⁻",
+    "OH⁻"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It donates its lone pair, so it is a nucleophile.",
+    "1": "It is positive and accepts an electron pair.",
+    "2": "It donates an electron pair, so it is a nucleophile.",
+    "3": "It donates an electron pair, so it is a nucleophile."
+   },
+   "solution": {
+    "text": "It is positive and accepts an electron pair.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Which is the strongest acid?",
+   "options": [
+    "CH₂ClCOOH",
+    "CH₃COOH",
+    "CHCl₂COOH",
+    "CCl₃COOH"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "One chlorine has less effect than three.",
+    "1": "It has no electron-pulling group, and the methyl group pushes electrons.",
+    "2": "Two chlorines have less effect than three.",
+    "3": "Three chlorine atoms pull electrons and spread the charge of the ion."
+   },
+   "solution": {
+    "text": "Three chlorine atoms pull electrons and spread the charge of the ion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which method is best for purifying a solid that contains small amounts of soluble impurities?",
+   "options": [
+    "Use of a separating funnel",
+    "Simple distillation",
+    "Decantation",
+    "Recrystallisation"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This separates two liquids that do not mix.",
+    "1": "This is mainly for liquids.",
+    "2": "This only pours a liquid off a solid.",
+    "3": "The pure solid forms crystals on cooling, and the impurities stay dissolved."
+   },
+   "solution": {
+    "text": "The pure solid forms crystals on cooling, and the impurities stay dissolved.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "In paper chromatography, a spot moves 3.6 cm while the solvent moves 8.0 cm. What is the Rf value?",
+   "options": [
+    "2.2",
+    "0.36",
+    "0.45",
+    "4.4"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This divides the solvent distance by the spot distance.",
+    "1": "This would need a solvent distance of 10 cm.",
+    "2": "3.6 ÷ 8.0 = 0.45.",
+    "3": "This subtracts the two distances."
+   },
+   "solution": {
+    "text": "3.6 ÷ 8.0 = 0.45.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A solid melts between 112 °C and 121 °C. The pure compound melts at 122 °C. What does this show?",
+   "options": [
+    "The solid is a mixture of isotopes only",
+    "The solid is impure",
+    "The solid is pure",
+    "The solid has turned to gas"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Isotopes do not cause such a wide range.",
+    "1": "Impurities lower the melting point and widen the range.",
+    "2": "A pure solid melts sharply at the known temperature.",
+    "3": "It melted, so it became a liquid."
+   },
+   "solution": {
+    "text": "Impurities lower the melting point and widen the range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "In Lassaigne's test, what does a deep blue colour show?",
+   "options": [
+    "Nitrogen",
+    "Chlorine",
+    "Hydrogen",
+    "Sulphur"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Cyanide ions form Prussian blue with iron ions.",
+    "1": "It gives a white precipitate with silver ions.",
+    "2": "It is found with copper(II) oxide.",
+    "3": "It gives a black precipitate with lead(II) ions."
+   },
+   "solution": {
+    "text": "Cyanide ions form Prussian blue with iron ions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Which observation shows bromide ions after sodium fusion and acidification?",
+   "options": [
+    "Yellow precipitate with silver trioxonitrate(V)",
+    "White precipitate with silver trioxonitrate(V)",
+    "Black precipitate with lead(II) ethanoate",
+    "Cream precipitate with silver trioxonitrate(V)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This shows iodide.",
+    "1": "This shows chloride.",
+    "2": "This shows sulphide.",
+    "3": "Silver bromide is cream."
+   },
+   "solution": {
+    "text": "Silver bromide is cream.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "A hydrocarbon contains 80% carbon and 20% hydrogen by mass. What is its empirical formula? (C = 12, H = 1)",
+   "options": [
+    "CH₄",
+    "CH₂",
+    "CH₃",
+    "C₄H"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This contains 75% carbon.",
+    "1": "This contains about 85.7% carbon.",
+    "2": "80 ÷ 12 = 6.67 and 20 ÷ 1 = 20, which is a ratio of 1 : 3.",
+    "3": "This uses the percentages without changing them to moles."
+   },
+   "solution": {
+    "text": "80 ÷ 12 = 6.67 and 20 ÷ 1 = 20, which is a ratio of 1 : 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "A compound has the empirical formula CH₂O and a molar mass of 180 g/mol. What is its molecular formula? (C = 12, H = 1, O = 16)",
+   "options": [
+    "C₃H₆O₃",
+    "C₆H₁₂O₆",
+    "CH₂O",
+    "C₁₂H₂₂O₁₁"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Its molar mass is 90.",
+    "1": "CH₂O has a mass of 30, and 180 ÷ 30 = 6.",
+    "2": "Its molar mass is 30.",
+    "3": "Its ratio is not 1 : 2 : 1, and its molar mass is 342."
+   },
+   "solution": {
+    "text": "CH₂O has a mass of 30, and 180 ÷ 30 = 6.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Complete combustion of an organic compound gives 4.4 g of CO₂. What mass of carbon was in the compound? (C = 12, O = 16)",
+   "options": [
+    "0.1 g",
+    "3.2 g",
+    "1.2 g",
+    "4.4 g"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the number of moles, not the mass.",
+    "1": "This is the mass of oxygen in the carbon dioxide.",
+    "2": "12 ÷ 44 × 4.4 = 1.2.",
+    "3": "This is the mass of carbon dioxide."
+   },
+   "solution": {
+    "text": "12 ÷ 44 × 4.4 = 1.2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Which general formula represents the alkynes?",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₊₁OH"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is for alkanes.",
+    "1": "A triple bond takes the place of four hydrogens of the alkane.",
+    "2": "This is for alkenes.",
+    "3": "This is for alcohols."
+   },
+   "solution": {
+    "text": "A triple bond takes the place of four hydrogens of the alkane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Which functional group is present in CH₃CH₂CHO?",
+   "options": [
+    "Ketone",
+    "Alcohol",
+    "Aldehyde",
+    "Carboxylic acid"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "In a ketone, C=O lies between two carbons.",
+    "1": "An alcohol has –OH joined to a carbon that has no C=O.",
+    "2": "The –CHO group is at the end of the chain.",
+    "3": "An acid ends in –COOH."
+   },
+   "solution": {
+    "text": "The –CHO group is at the end of the chain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₂CH₃?",
+   "options": [
+    "2-methylbutane",
+    "2-methylpentane",
+    "Hexane",
+    "4-methylpentane"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The longest chain has five carbons, not four.",
+    "1": "The longest chain has five carbons, with a methyl on carbon 2.",
+    "2": "The six carbons are not in one straight chain.",
+    "3": "The numbering must start at the end nearer to the branch."
+   },
+   "solution": {
+    "text": "The longest chain has five carbons, with a methyl on carbon 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "What is the structure of propan-2-ol?",
+   "options": [
+    "CH₃COCH₃",
+    "CH₃OCH₂CH₃",
+    "CH₃CH₂CH₂OH",
+    "CH₃CH(OH)CH₃"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is propanone.",
+    "1": "This is methoxyethane, an ether.",
+    "2": "This is propan-1-ol.",
+    "3": "The –OH is on the middle carbon of three."
+   },
+   "solution": {
+    "text": "The –OH is on the middle carbon of three.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃COCH₂CH₃?",
+   "options": [
+    "Butanone",
+    "Butanal",
+    "Propanone",
+    "Butan-2-ol"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Four carbons with a ketone group on carbon 2.",
+    "1": "This has –CHO at the end.",
+    "2": "This has only three carbons.",
+    "3": "This has –OH, not C=O."
+   },
+   "solution": {
+    "text": "Four carbons with a ketone group on carbon 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the formula C₅H₁₂?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "There are only three ways to join the carbons.",
+    "1": "This is the number for C₆H₁₄.",
+    "2": "They are pentane, 2-methylbutane and 2,2-dimethylpropane.",
+    "3": "This is the number for C₄H₁₀."
+   },
+   "solution": {
+    "text": "They are pentane, 2-methylbutane and 2,2-dimethylpropane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Which compound has a chiral carbon?",
+   "options": [
+    "Ethanol",
+    "Propan-2-ol",
+    "Butan-1-ol",
+    "Butan-2-ol"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Neither carbon has four different groups.",
+    "1": "Carbon 2 is joined to two CH₃ groups.",
+    "2": "No carbon has four different groups.",
+    "3": "Carbon 2 is joined to H, OH, CH₃ and C₂H₅."
+   },
+   "solution": {
+    "text": "Carbon 2 is joined to H, OH, CH₃ and C₂H₅.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "How do two enantiomers differ in the laboratory?",
+   "options": [
+    "They have different boiling points",
+    "They have different molecular formulae",
+    "They rotate plane-polarised light in opposite directions",
+    "Only one of them contains carbon"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Their boiling points are the same.",
+    "1": "Isomers have the same molecular formula.",
+    "2": "The amounts are equal and the directions opposite.",
+    "3": "Both have the same atoms."
+   },
+   "solution": {
+    "text": "The amounts are equal and the directions opposite.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "What forms when a bond breaks by homolytic fission?",
+   "options": [
+    "A cation and an anion",
+    "Two free radicals",
+    "Two carbocations",
+    "A lone pair only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These form by heterolytic fission.",
+    "1": "Each atom keeps one electron of the bond.",
+    "2": "A carbocation has lost an electron pair.",
+    "3": "The electrons are shared equally between the two parts."
+   },
+   "solution": {
+    "text": "Each atom keeps one electron of the bond.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "What type of reaction is C₂H₄ + HBr → C₂H₅Br?",
+   "options": [
+    "Condensation",
+    "Elimination",
+    "Addition",
+    "Substitution"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No small molecule, such as water, is given off.",
+    "1": "No small molecule is removed.",
+    "2": "Two molecules join to form one, and the double bond is lost.",
+    "3": "Nothing is replaced."
+   },
+   "solution": {
+    "text": "Two molecules join to form one, and the double bond is lost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Which carbocation is the least stable?",
+   "options": [
+    "Secondary",
+    "Tertiary",
+    "All are equally stable",
+    "Primary"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is between primary and tertiary.",
+    "1": "It is the most stable of the three simple kinds.",
+    "2": "Alkyl groups make a clear difference.",
+    "3": "It has the fewest alkyl groups to spread the charge."
+   },
+   "solution": {
+    "text": "It has the fewest alkyl groups to spread the charge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "What is the rate equation for an SN2 reaction of RX with OH⁻?",
+   "options": [
+    "Rate = k",
+    "Rate = k[RX][OH⁻]",
+    "Rate = k[RX]",
+    "Rate = k[OH⁻]"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The rate does depend on concentration.",
+    "1": "Both take part in the single, slow step.",
+    "2": "This is for SN1.",
+    "3": "The alkyl halide must take part."
+   },
+   "solution": {
+    "text": "Both take part in the single, slow step.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Which alkyl halide is most likely to react by SN1?",
+   "options": [
+    "Bromoethane",
+    "1-bromobutane",
+    "Bromomethane",
+    "2-bromo-2-methylpropane"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is primary and favours SN2.",
+    "1": "It is primary and favours SN2.",
+    "2": "It would form a very unstable carbocation.",
+    "3": "It is tertiary, so a fairly stable carbocation can form."
+   },
+   "solution": {
+    "text": "It is tertiary, so a fairly stable carbocation can form.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The rate of a reaction is 0.006 mol dm⁻³ s⁻¹ when [A] = 0.20 mol dm⁻³ and [B] = 0.10 mol dm⁻³. The rate equation is rate = k[A][B]. What is k?",
+   "options": [
+    "0.00012 dm³ mol⁻¹ s⁻¹",
+    "0.3 dm³ mol⁻¹ s⁻¹",
+    "0.06 dm³ mol⁻¹ s⁻¹",
+    "0.03 dm³ mol⁻¹ s⁻¹"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This multiplies when it should divide.",
+    "1": "0.006 ÷ (0.20 × 0.10) = 0.3.",
+    "2": "This divides by 0.10 only.",
+    "3": "This divides by 0.20 only."
+   },
+   "solution": {
+    "text": "0.006 ÷ (0.20 × 0.10) = 0.3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Which step belongs to propagation in the chlorination of methane?",
+   "options": [
+    "Cl₂ → 2Cl•",
+    "CH₃• + Cl• → CH₃Cl",
+    "CH₃• + CH₃• → C₂H₆",
+    "Cl• + CH₄ → HCl + CH₃•"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is initiation.",
+    "1": "This is termination, because two radicals join.",
+    "2": "This is termination.",
+    "3": "One radical is used and another is formed, so the chain goes on."
+   },
+   "solution": {
+    "text": "One radical is used and another is formed, so the chain goes on.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "How many moles of oxygen are needed to burn one mole of butane, C₄H₁₀, completely?",
+   "options": [
+    "6.5",
+    "5",
+    "13",
+    "4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "4 CO₂ and 5 H₂O need 13 oxygen atoms, which is 6.5 O₂.",
+    "1": "This is for propane.",
+    "2": "This is the number of oxygen atoms, not molecules.",
+    "3": "This is the number of moles of CO₂ formed."
+   },
+   "solution": {
+    "text": "4 CO₂ and 5 H₂O need 13 oxygen atoms, which is 6.5 O₂.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Which is the main product when HCl adds to propene?",
+   "options": [
+    "1,2-dichloropropane",
+    "1-chloropropane",
+    "2-chloropropane",
+    "Propane"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forms with Cl₂.",
+    "1": "This goes through a less stable carbocation, so little forms.",
+    "2": "H joins the end carbon, and Cl the middle carbon.",
+    "3": "This forms with H₂."
+   },
+   "solution": {
+    "text": "H joins the end carbon, and Cl the middle carbon.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "What is seen when ethene is bubbled through bromine water?",
+   "options": [
+    "The brown colour disappears",
+    "Carbon dioxide bubbles off",
+    "A silver mirror forms",
+    "A brick-red precipitate forms"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Bromine adds to the double bond.",
+    "1": "This is seen with an acid and a carbonate.",
+    "2": "This is seen with an aldehyde and Tollens' reagent.",
+    "3": "This is seen with an aldehyde and Fehling's solution."
+   },
+   "solution": {
+    "text": "Bromine adds to the double bond.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "What are the products of the reaction between calcium carbide and water?",
+   "options": [
+    "Methane and calcium hydroxide",
+    "Ethyne and calcium hydroxide",
+    "Ethene and calcium oxide",
+    "Carbon dioxide and calcium"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Methane forms from aluminium carbide, not calcium carbide.",
+    "1": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.",
+    "2": "The gas formed has a triple bond.",
+    "3": "Carbon dioxide does not form here."
+   },
+   "solution": {
+    "text": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Which hydrocarbon gives a white precipitate with ammoniacal silver trioxonitrate(V)?",
+   "options": [
+    "Propene",
+    "But-2-yne",
+    "Propyne",
+    "Propane"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Alkenes do not give this reaction.",
+    "1": "It has no hydrogen on the triple bond.",
+    "2": "It has a hydrogen on the triple bond.",
+    "3": "Alkanes do not give this reaction."
+   },
+   "solution": {
+    "text": "It has a hydrogen on the triple bond.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "What is the main organic product when 1-bromopropane reacts with warm aqueous NaOH?",
+   "options": [
+    "Propan-1-ol",
+    "Propanoic acid",
+    "Propene",
+    "Propanenitrile"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "OH⁻ replaces Br⁻.",
+    "1": "This needs oxidation of the alcohol.",
+    "2": "This forms with hot KOH in ethanol.",
+    "3": "CN⁻ replacing a halogen gives a nitrile, and it would also add a carbon."
+   },
+   "solution": {
+    "text": "OH⁻ replaces Br⁻.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "Which alkyl halide reacts fastest with aqueous alkali by the same mechanism?",
+   "options": [
+    "1-fluorobutane",
+    "1-iodobutane",
+    "1-bromobutane",
+    "1-chlorobutane"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The C–F bond is very strong.",
+    "1": "The C–I bond is the weakest.",
+    "2": "The C–Br bond is stronger than C–I.",
+    "3": "The C–Cl bond is stronger than C–Br and C–I."
+   },
+   "solution": {
+    "text": "The C–I bond is the weakest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "What is formed when a secondary alcohol is oxidised with acidified potassium heptaoxodichromate(VI)?",
+   "options": [
+    "An aldehyde",
+    "An alkene",
+    "A ketone",
+    "An ester"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forms from a primary alcohol.",
+    "1": "This forms by dehydration.",
+    "2": "The C–OH carbon becomes C=O, joined to two carbons.",
+    "3": "This forms from an acid and an alcohol."
+   },
+   "solution": {
+    "text": "The C–OH carbon becomes C=O, joined to two carbons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Why does ethanol boil at a much higher temperature than methoxymethane, which has the same formula?",
+   "options": [
+    "Methoxymethane contains no oxygen",
+    "Ethanol molecules form hydrogen bonds with one another",
+    "Ethanol has a larger molar mass",
+    "Ethanol is ionic"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Both contain one oxygen atom.",
+    "1": "The O–H group makes this possible. The ether has none.",
+    "2": "Both have the same molar mass.",
+    "3": "Ethanol is covalent."
+   },
+   "solution": {
+    "text": "The O–H group makes this possible. The ether has none.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "An alcohol turns cloudy at once with the Lucas reagent at room temperature. Which alcohol could it be?",
+   "options": [
+    "Butan-2-ol",
+    "2-methylpropan-2-ol",
+    "Ethanol",
+    "Butan-1-ol"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is secondary, and takes some minutes.",
+    "1": "It is tertiary, and tertiary alcohols react at once.",
+    "2": "It is primary, and no clear change is seen at room temperature.",
+    "3": "It is primary, and no clear change is seen at room temperature."
+   },
+   "solution": {
+    "text": "It is tertiary, and tertiary alcohols react at once.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Which reagent gives an orange or yellow precipitate with both propanal and propanone?",
+   "options": [
+    "Fehling's solution",
+    "Sodium hydrogentrioxocarbonate(IV)",
+    "Tollens' reagent",
+    "2,4-dinitrophenylhydrazine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It gives a red precipitate with propanal only.",
+    "1": "It reacts with acids.",
+    "2": "It gives a silver mirror with propanal only.",
+    "3": "It reacts with the C=O group of aldehydes and ketones."
+   },
+   "solution": {
+    "text": "It reacts with the C=O group of aldehydes and ketones.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Which compound gives a positive iodoform test?",
+   "options": [
+    "Propanone",
+    "Methanol",
+    "Methanal",
+    "Propan-1-ol"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It contains the CH₃CO– group.",
+    "1": "It has no CH₃CH(OH)– or CH₃CO– group.",
+    "2": "It has no CH₃ group.",
+    "3": "It has no CH₃CH(OH)– group."
+   },
+   "solution": {
+    "text": "It contains the CH₃CO– group.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "What is formed when a ketone is reduced with NaBH₄?",
+   "options": [
+    "A carboxylic acid",
+    "A primary alcohol",
+    "An alkane",
+    "A secondary alcohol"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This would be oxidation.",
+    "1": "This forms from an aldehyde.",
+    "2": "NaBH₄ does not remove the oxygen.",
+    "3": "Hydrogen is added to C=O, and two carbons stay on that carbon."
+   },
+   "solution": {
+    "text": "Hydrogen is added to C=O, and two carbons stay on that carbon.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "What gas is given off when ethanoic acid reacts with sodium hydrogentrioxocarbonate(IV)?",
+   "options": [
+    "Hydrogen",
+    "Carbon dioxide",
+    "Ammonia",
+    "Oxygen"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This forms with a reactive metal, such as sodium.",
+    "1": "It turns limewater milky.",
+    "2": "There is no nitrogen in the reactants.",
+    "3": "Oxygen is not formed."
+   },
+   "solution": {
+    "text": "It turns limewater milky.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "What is the name of the ester formed from methanol and ethanoic acid?",
+   "options": [
+    "Methyl methanoate",
+    "Ethyl ethanoate",
+    "Methyl ethanoate",
+    "Ethyl methanoate"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is formed from methanol and methanoic acid.",
+    "1": "This is formed from ethanol and ethanoic acid.",
+    "2": "The alcohol part comes first, then the acid part.",
+    "3": "This is formed from ethanol and methanoic acid."
+   },
+   "solution": {
+    "text": "The alcohol part comes first, then the acid part.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Which acid derivative reacts fastest with water?",
+   "options": [
+    "Ethyl ethanoate",
+    "Ethanamide",
+    "Ethanoic anhydride",
+    "Ethanoyl chloride"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Esters react slowly and need acid or alkali.",
+    "1": "Amides are the slowest of these.",
+    "2": "It reacts readily, but more slowly than the acyl chloride.",
+    "3": "Chloride leaves easily, and the C=O carbon is strongly positive."
+   },
+   "solution": {
+    "text": "Chloride leaves easily, and the C=O carbon is strongly positive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Which of these is a secondary amine?",
+   "options": [
+    "CH₃NH₂",
+    "(CH₃)₂CHNH₂",
+    "(CH₃)₂NH",
+    "(CH₃)₃N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is primary.",
+    "1": "Only one carbon group is on the nitrogen, so it is primary.",
+    "2": "Two carbon groups are joined to the nitrogen.",
+    "3": "It is tertiary."
+   },
+   "solution": {
+    "text": "Two carbon groups are joined to the nitrogen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "What is formed when ethanenitrile, CH₃CN, is boiled with dilute acid?",
+   "options": [
+    "Propanoic acid",
+    "Ethanoic acid",
+    "Ethanol",
+    "Ethylamine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The number of carbons does not change.",
+    "1": "The –CN group becomes –COOH.",
+    "2": "This is not formed by hydrolysis of a nitrile.",
+    "3": "This forms by reduction."
+   },
+   "solution": {
+    "text": "The –CN group becomes –COOH.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Which happens to the first ionisation energy going down Group 1?",
+   "options": [
+    "It increases",
+    "It increases and then becomes zero",
+    "It stays the same",
+    "It decreases"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The opposite happens.",
+    "1": "It is never zero.",
+    "2": "Atomic size changes, so it changes too.",
+    "3": "The outer electron is further from the nucleus and more shielded."
+   },
+   "solution": {
+    "text": "The outer electron is further from the nucleus and more shielded.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "What is the main product when potassium burns in plenty of oxygen?",
+   "options": [
+    "KO₂",
+    "K₂CO₃",
+    "KOH",
+    "K₂O"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Potassium forms mainly the superoxide.",
+    "1": "This needs carbon dioxide.",
+    "2": "This needs water.",
+    "3": "This is the simple oxide, which is not the main product."
+   },
+   "solution": {
+    "text": "Potassium forms mainly the superoxide.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Which trend is correct going down Group 2?",
+   "options": [
+    "The tetraoxosulphate(VI) salts become more soluble",
+    "The carbonates break down more easily on heating",
+    "The hydroxides become more soluble",
+    "The metals become less reactive with water"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "They become less soluble.",
+    "1": "They become harder to break down.",
+    "2": "Mg(OH)₂ is almost insoluble, and Ba(OH)₂ is fairly soluble.",
+    "3": "They become more reactive."
+   },
+   "solution": {
+    "text": "Mg(OH)₂ is almost insoluble, and Ba(OH)₂ is fairly soluble.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Which substance has a giant covalent structure?",
+   "options": [
+    "CO₂",
+    "SiO₂",
+    "SnCl₄",
+    "CCl₄"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is made of small molecules.",
+    "1": "Every silicon is linked to four oxygens in a network.",
+    "2": "It is made of small molecules.",
+    "3": "It is made of small molecules."
+   },
+   "solution": {
+    "text": "Every silicon is linked to four oxygens in a network.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which oxidation number becomes more stable going down Group IVA?",
+   "options": [
+    "−4",
+    "+4",
+    "+6",
+    "+2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not favoured by the heavy metals.",
+    "1": "It becomes less stable compared with +2.",
+    "2": "The group has only four outer electrons.",
+    "3": "This is the inert pair effect."
+   },
+   "solution": {
+    "text": "This is the inert pair effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which catalyst is used in the Contact process?",
+   "options": [
+    "Iron",
+    "Platinum with rhodium",
+    "Vanadium(V) oxide",
+    "Manganese(IV) oxide"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is used in the Haber process.",
+    "1": "This is used in the Ostwald process.",
+    "2": "It speeds up the change of SO₂ to SO₃.",
+    "3": "This is used to speed up the breakdown of hydrogen peroxide."
+   },
+   "solution": {
+    "text": "It speeds up the change of SO₂ to SO₃.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Why is cryolite used in the extraction of aluminium?",
+   "options": [
+    "It dissolves aluminium oxide and lets electrolysis run at a lower temperature",
+    "It stops the metal from rusting",
+    "It is the main ore",
+    "It reduces the oxide directly"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pure aluminium oxide melts at over 2,000 °C.",
+    "1": "Aluminium is protected by its own oxide layer.",
+    "2": "The main ore is bauxite.",
+    "3": "The oxide is reduced by electrolysis."
+   },
+   "solution": {
+    "text": "Pure aluminium oxide melts at over 2,000 °C.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "What is the electron arrangement of Cu²⁺? (Cu has atomic number 29)",
+   "options": [
+    "[Ar] 3d¹⁰",
+    "[Ar] 3d⁷ 4s²",
+    "[Ar] 3d⁹",
+    "[Ar] 3d⁸ 4s¹"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is Cu⁺.",
+    "1": "The 4s electrons are lost first.",
+    "2": "Copper is [Ar] 3d¹⁰ 4s¹. The 4s electron is lost first, then one 3d electron.",
+    "3": "The 4s electron is lost first."
+   },
+   "solution": {
+    "text": "Copper is [Ar] 3d¹⁰ 4s¹. The 4s electron is lost first, then one 3d electron.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "What is the coordination number of the metal in [Fe(CN)₆]⁴⁻?",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "10"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the size of the charge.",
+    "1": "Six cyanide ligands each give one lone pair.",
+    "2": "This is the oxidation number of iron here.",
+    "3": "This adds the charge to the number of ligands."
+   },
+   "solution": {
+    "text": "Six cyanide ligands each give one lone pair.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "What is the oxidation number of manganese in MnO₄⁻?",
+   "options": [
+    "+2",
+    "+7",
+    "+8",
+    "+4"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is found in Mn²⁺.",
+    "1": "x + 4(−2) = −1, so x = +7.",
+    "2": "This leaves out the charge on the ion.",
+    "3": "This is found in MnO₂."
+   },
+   "solution": {
+    "text": "x + 4(−2) = −1, so x = +7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q62",
+   "type": "written",
+   "prompt": "A compound of carbon, hydrogen and oxygen has a mass of 0.30 g. On complete combustion it gives 0.44 g of CO₂ and 0.18 g of H₂O. Its molar mass is 60 g/mol. Find its empirical and molecular formulae. (C = 12, H = 1, O = 16)",
+   "marks": 10,
+   "rubric": "Carbon: 12/44 × 0.44 = 0.12 g. Hydrogen: 2/18 × 0.18 = 0.02 g. Oxygen: 0.30 − 0.12 − 0.02 = 0.16 g. Moles: C 0.12/12 = 0.01, H 0.02/1 = 0.02, O 0.16/16 = 0.01. Ratio 1 : 2 : 1, so the empirical formula is CH₂O, with a mass of 30. 60 ÷ 30 = 2, so the molecular formula is C₂H₄O₂.",
+   "solution": {
+    "text": "Carbon: 12/44 × 0.44 = 0.12 g. Hydrogen: 2/18 × 0.18 = 0.02 g. Oxygen: 0.30 − 0.12 − 0.02 = 0.16 g. Moles: C 0.12/12 = 0.01, H 0.02/1 = 0.02, O 0.16/16 = 0.01. Ratio 1 : 2 : 1, so the empirical formula is CH₂O, with a mass of 30. 60 ÷ 30 = 2, so the molecular formula is C₂H₄O₂.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q63",
+   "type": "written",
+   "prompt": "Explain, with equations, the free radical mechanism for the reaction of methane with chlorine. Why is a mixture of products obtained?",
+   "marks": 12,
+   "rubric": "Ultraviolet light is needed. Initiation: Cl₂ → 2Cl•, by homolytic fission. Propagation: Cl• + CH₄ → HCl + CH₃•, then CH₃• + Cl₂ → CH₃Cl + Cl•. The chlorine radical is formed again, so the chain continues. Termination: any two radicals join, such as Cl• + Cl• → Cl₂, CH₃• + Cl• → CH₃Cl, or CH₃• + CH₃• → C₂H₆. A mixture forms because chlorine radicals can also attack CH₃Cl, giving CH₂Cl₂, then CHCl₃ and CCl₄. A little ethane also forms in termination. Excess methane favours CH₃Cl.",
+   "solution": {
+    "text": "Ultraviolet light is needed. Initiation: Cl₂ → 2Cl•, by homolytic fission. Propagation: Cl• + CH₄ → HCl + CH₃•, then CH₃• + Cl₂ → CH₃Cl + Cl•. The chlorine radical is formed again, so the chain continues. Termination: any two radicals join, such as Cl• + Cl• → Cl₂, CH₃• + Cl• → CH₃Cl, or CH₃• + CH₃• → C₂H₆. A mixture forms because chlorine radicals can also attack CH₃Cl, giving CH₂Cl₂, then CHCl₃ and CCl₄. A little ethane also forms in termination. Excess methane favours CH₃Cl.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q64",
+   "type": "written",
+   "prompt": "Compare the SN1 and SN2 mechanisms under these headings: number of steps, rate equation, type of alkyl halide favoured, and effect on the shape around a chiral carbon.",
+   "marks": 12,
+   "rubric": "SN1: two steps. The halide leaves slowly to form a carbocation, and the nucleophile then adds quickly. Rate = k[RX], first order. Favoured by tertiary halides, because their carbocations are more stable. A chiral starting material gives mostly a racemic mixture, since the flat carbocation can be attacked from either side. SN2: one step, with attack from the side opposite the halogen as it leaves. Rate = k[RX][Nu⁻], second order. Favoured by primary halides, because there is little crowding. The shape is inverted.",
+   "solution": {
+    "text": "SN1: two steps. The halide leaves slowly to form a carbocation, and the nucleophile then adds quickly. Rate = k[RX], first order. Favoured by tertiary halides, because their carbocations are more stable. A chiral starting material gives mostly a racemic mixture, since the flat carbocation can be attacked from either side. SN2: one step, with attack from the side opposite the halogen as it leaves. Rate = k[RX][Nu⁻], second order. Favoured by primary halides, because there is little crowding. The shape is inverted.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q65",
+   "type": "written",
+   "prompt": "Four unlabelled bottles contain ethanol, ethanal, ethanoic acid and hexane. Describe chemical tests that would identify all four, and give the observations.",
+   "marks": 12,
+   "rubric": "Add sodium hydrogentrioxocarbonate(IV) to a sample of each: only ethanoic acid fizzes and gives CO₂, which turns limewater milky. Warm the other three with Tollens' reagent: only ethanal gives a silver mirror (or use Fehling's solution, which gives a brick-red precipitate). Warm the last two with acidified potassium heptaoxodichromate(VI): ethanol turns it from orange to green, and hexane gives no change. Hexane also does not mix with water, but ethanol does. Keep all of them away from flames, because they catch fire easily.",
+   "solution": {
+    "text": "Add sodium hydrogentrioxocarbonate(IV) to a sample of each: only ethanoic acid fizzes and gives CO₂, which turns limewater milky. Warm the other three with Tollens' reagent: only ethanal gives a silver mirror (or use Fehling's solution, which gives a brick-red precipitate). Warm the last two with acidified potassium heptaoxodichromate(VI): ethanol turns it from orange to green, and hexane gives no change. Hexane also does not mix with water, but ethanol does. Keep all of them away from flames, because they catch fire easily.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q66",
+   "type": "written",
+   "prompt": "Compare Group 1 and Group 2 elements under: outer electrons, ions formed, atomic size in the same period, reaction with water, and action of heat on their carbonates.",
+   "marks": 12,
+   "rubric": "Outer electrons: ns¹ against ns². Ions: M⁺ against M²⁺. Size: the Group 1 atom is larger than the Group 2 atom in the same period, because Group 2 has a greater nuclear charge. Water: Group 1 metals all react with cold water, more strongly down the group, and give strong soluble alkalis. In Group 2, beryllium does not react, magnesium reacts very slowly with cold water but quickly with steam, and calcium to barium react with cold water. Carbonates: Group 1 carbonates, apart from lithium carbonate, do not break down at Bunsen burner temperatures. Group 2 carbonates break down to the oxide and carbon dioxide, and become more stable to heat down the group.",
+   "solution": {
+    "text": "Outer electrons: ns¹ against ns². Ions: M⁺ against M²⁺. Size: the Group 1 atom is larger than the Group 2 atom in the same period, because Group 2 has a greater nuclear charge. Water: Group 1 metals all react with cold water, more strongly down the group, and give strong soluble alkalis. In Group 2, beryllium does not react, magnesium reacts very slowly with cold water but quickly with steam, and calcium to barium react with cold water. Carbonates: Group 1 carbonates, apart from lithium carbonate, do not break down at Bunsen burner temperatures. Group 2 carbonates break down to the oxide and carbon dioxide, and become more stable to heat down the group.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-102-exam-questions-q67",
+   "type": "written",
+   "prompt": "State five typical properties of transition metals, with an example of each, and explain why scandium and zinc are usually left out.",
+   "marks": 10,
+   "rubric": "Any five with examples: variable oxidation numbers (Fe +2 and +3); coloured ions (Cu²⁺ is blue in water); catalysis (iron in the Haber process); complex ions ([Cu(NH₃)₄(H₂O)₂]²⁺); magnetic behaviour from unpaired electrons (iron); high melting points and densities (tungsten or iron). A transition metal forms at least one ion with a partly filled d subshell. Sc³⁺ has no d electrons, and Zn²⁺ has a full d¹⁰ subshell, so they do not meet the definition.",
+   "solution": {
+    "text": "Any five with examples: variable oxidation numbers (Fe +2 and +3); coloured ions (Cu²⁺ is blue in water); catalysis (iron in the Haber process); complex ions ([Cu(NH₃)₄(H₂O)₂]²⁺); magnetic behaviour from unpaired electrons (iron); high melting points and densities (tungsten or iron). A transition metal forms at least one ion with a partly filled d subshell. Sc³⁺ has no d electrons, and Zn²⁺ has a full d¹⁰ subshell, so they do not meet the definition.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

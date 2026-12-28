@@ -1,0 +1,1424 @@
+{
+ "id": "bio-102-exam-questions",
+ "courseCode": "BIO 102",
+ "courseLabel": "General Biology II",
+ "kind": "practice",
+ "title": "BIO 102 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for BIO 102",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "bio-102-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which of these is found in every virus?",
+   "options": [
+    "Genetic material inside a protein coat",
+    "A cell wall",
+    "An envelope of fat",
+    "Ribosomes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The genes may be DNA or RNA, and the coat is called a capsid.",
+    "1": "Viruses are not cells.",
+    "2": "Only some viruses have one.",
+    "3": "Viruses use the ribosomes of the host cell."
+   },
+   "solution": {
+    "text": "The genes may be DNA or RNA, and the coat is called a capsid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "What is a bacteriophage?",
+   "options": [
+    "A fungus that lives in bacteria",
+    "A white blood cell",
+    "A bacterium that eats viruses",
+    "A virus that infects bacteria"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not a fungus.",
+    "1": "A white blood cell that engulfs microbes is a phagocyte.",
+    "2": "It is the virus that attacks.",
+    "3": "The name means bacteria eater."
+   },
+   "solution": {
+    "text": "The name means bacteria eater.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which disease is caused by a virus?",
+   "options": [
+    "Ringworm",
+    "Cholera",
+    "Measles",
+    "Typhoid"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is caused by fungi.",
+    "1": "It is caused by the bacterium Vibrio cholerae.",
+    "2": "It can be prevented by a vaccine.",
+    "3": "It is caused by a bacterium, Salmonella."
+   },
+   "solution": {
+    "text": "It can be prevented by a vaccine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which structure is absent from a bacterial cell?",
+   "options": [
+    "A cell membrane",
+    "DNA",
+    "Ribosomes",
+    "A nucleus with a membrane"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It lies under the cell wall.",
+    "1": "It is present as a circular molecule.",
+    "2": "Bacteria have 70S ribosomes.",
+    "3": "Its DNA lies free in the cytoplasm."
+   },
+   "solution": {
+    "text": "Its DNA lies free in the cytoplasm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "What shape is a bacillus?",
+   "options": [
+    "Rod-shaped",
+    "Round",
+    "Spiral",
+    "Comma-shaped"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Escherichia coli is an example of a rod.",
+    "1": "This is a coccus.",
+    "2": "This is a spirillum or spirochaete.",
+    "3": "This is a vibrio."
+   },
+   "solution": {
+    "text": "Escherichia coli is an example of a rod.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "One bacterium divides every 30 minutes. How many cells will there be after 3 hours if all survive?",
+   "options": [
+    "6",
+    "32",
+    "64",
+    "12"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the number of generations.",
+    "1": "This is the number after five generations.",
+    "2": "Six generations: 2 multiplied by itself six times is 64.",
+    "3": "This multiplies 6 by 2."
+   },
+   "solution": {
+    "text": "Six generations: 2 multiplied by itself six times is 64.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "What colour are Gram-negative bacteria at the end of a Gram stain?",
+   "options": [
+    "Pink or red",
+    "Purple",
+    "Green",
+    "Blue-black"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They lose the crystal violet and take up the counterstain.",
+    "1": "This is the colour of Gram-positive bacteria.",
+    "2": "No green dye is used.",
+    "3": "This is the colour that starch gives with iodine."
+   },
+   "solution": {
+    "text": "They lose the crystal violet and take up the counterstain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which organism fixes nitrogen in the root nodules of beans?",
+   "options": [
+    "Vibrio cholerae",
+    "Rhizopus",
+    "Penicillium",
+    "Rhizobium"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It causes cholera.",
+    "1": "It is a bread mould.",
+    "2": "It is a fungus known for an antibiotic.",
+    "3": "It turns nitrogen from the air into a form that plants can use."
+   },
+   "solution": {
+    "text": "It turns nitrogen from the air into a form that plants can use.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "What do we call the thread-like structures that make up most fungi?",
+   "options": [
+    "Villi",
+    "Hyphae",
+    "Rhizoids",
+    "Flagella"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These are found in the small intestine.",
+    "1": "A mass of them is a mycelium.",
+    "2": "These anchor mosses.",
+    "3": "These are used for swimming."
+   },
+   "solution": {
+    "text": "A mass of them is a mycelium.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "How do fungi obtain food?",
+   "options": [
+    "They release enzymes, digest food outside the body, and absorb the products",
+    "They swallow solid food",
+    "They carry out photosynthesis",
+    "They make food from sunlight and minerals only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This is true of saprophytic and parasitic fungi.",
+    "1": "They have no mouth or gut.",
+    "2": "They have no chlorophyll.",
+    "3": "They cannot use light energy to make food."
+   },
+   "solution": {
+    "text": "This is true of saprophytic and parasitic fungi.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which group of fungi includes mushrooms?",
+   "options": [
+    "Zygomycetes",
+    "Basidiomycetes",
+    "Ascomycetes",
+    "Cyanobacteria"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Rhizopus belongs here.",
+    "1": "Their sexual spores form on club-shaped basidia.",
+    "2": "Yeast belongs here.",
+    "3": "These are bacteria, not fungi."
+   },
+   "solution": {
+    "text": "Their sexual spores form on club-shaped basidia.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "What is a lichen?",
+   "options": [
+    "A small moss",
+    "A disease of fish",
+    "A parasitic flowering plant",
+    "A partnership between a fungus and an alga or cyanobacterium"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A moss is a plant.",
+    "1": "It is a living partnership.",
+    "2": "It is not a flowering plant.",
+    "3": "The partner carries out photosynthesis, and the fungus gives shelter."
+   },
+   "solution": {
+    "text": "The partner carries out photosynthesis, and the fungus gives shelter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Which stage is the main green plant in a moss?",
+   "options": [
+    "The spore",
+    "The gametophyte",
+    "The zygote",
+    "The sporophyte"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a small cell that grows into the gametophyte.",
+    "1": "It is haploid and makes the gametes.",
+    "2": "It is a single cell.",
+    "3": "It grows on the gametophyte and depends on it."
+   },
+   "solution": {
+    "text": "It is haploid and makes the gametes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Which feature do ferns have that mosses do not?",
+   "options": [
+    "Spores",
+    "Xylem and phloem",
+    "Cells with walls",
+    "Chlorophyll"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Both produce them.",
+    "1": "This lets ferns grow taller.",
+    "2": "Both have them.",
+    "3": "Both have it."
+   },
+   "solution": {
+    "text": "This lets ferns grow taller.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Where are the spores of a fern usually produced?",
+   "options": [
+    "In sporangia on the lower side of the leaves",
+    "In flowers",
+    "Inside a fruit",
+    "In cones on the roots"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The clusters are called sori.",
+    "1": "Ferns have no flowers.",
+    "2": "Ferns have no fruits.",
+    "3": "Ferns do not bear cones on roots."
+   },
+   "solution": {
+    "text": "The clusters are called sori.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Which of these plants is a gymnosperm?",
+   "options": [
+    "Pine",
+    "Fern",
+    "Maize",
+    "Mango"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Its seeds lie on the scales of cones.",
+    "1": "It has no seeds.",
+    "2": "It is a flowering plant and a monocot.",
+    "3": "It is a flowering plant and a dicot."
+   },
+   "solution": {
+    "text": "Its seeds lie on the scales of cones.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Which set of features belongs to a monocot?",
+   "options": [
+    "Network veins, fibrous roots and flower parts in fours",
+    "Parallel veins, fibrous roots and flower parts in threes",
+    "Needle leaves and cones",
+    "Network veins, tap root and flower parts in fives"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Network veins and parts in fours point to a dicot.",
+    "1": "Maize and other grasses fit this pattern.",
+    "2": "This describes a gymnosperm.",
+    "3": "This describes a dicot."
+   },
+   "solution": {
+    "text": "Maize and other grasses fit this pattern.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Which phylum do sponges belong to?",
+   "options": [
+    "Annelida",
+    "Mollusca",
+    "Cnidaria",
+    "Porifera"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This includes earthworms.",
+    "1": "This includes snails.",
+    "2": "This includes Hydra and jellyfish.",
+    "3": "The name means pore-bearing."
+   },
+   "solution": {
+    "text": "The name means pore-bearing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Which of these is true of flatworms?",
+   "options": [
+    "They have stinging cells",
+    "They have no anus",
+    "They have a shell",
+    "They have jointed legs"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is true of cnidarians.",
+    "1": "Those that have a gut use one opening for food and waste.",
+    "2": "This is true of many molluscs.",
+    "3": "This is true of arthropods."
+   },
+   "solution": {
+    "text": "Those that have a gut use one opening for food and waste.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Why does a tapeworm not need a gut?",
+   "options": [
+    "It lives for only a few minutes",
+    "It makes its own food",
+    "It feeds on blood with its teeth",
+    "It absorbs food already digested by its host"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It can live for years.",
+    "1": "It has no chlorophyll.",
+    "2": "It has hooks and suckers, but does not feed in this way.",
+    "3": "It lives in the intestine and takes food in through its body surface."
+   },
+   "solution": {
+    "text": "It lives in the intestine and takes food in through its body surface.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Ascaris belongs to which phylum?",
+   "options": [
+    "Echinodermata",
+    "Nematoda",
+    "Annelida",
+    "Platyhelminthes"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These are sea animals, such as starfish.",
+    "1": "It is a roundworm with an unsegmented body.",
+    "2": "These worms are segmented.",
+    "3": "These worms are flat."
+   },
+   "solution": {
+    "text": "It is a roundworm with an unsegmented body.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which feature is shared by all arthropods?",
+   "options": [
+    "Two pairs of antennae",
+    "Wings",
+    "Three pairs of legs",
+    "Jointed legs and an exoskeleton"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is true of crustaceans.",
+    "1": "Many arthropods have none.",
+    "2": "This is true of insects.",
+    "3": "The exoskeleton contains chitin."
+   },
+   "solution": {
+    "text": "The exoskeleton contains chitin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "An animal has two main body parts, four pairs of legs and no antennae. Which class does it belong to?",
+   "options": [
+    "Crustacea",
+    "Arachnida",
+    "Diplopoda",
+    "Insecta"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Crustaceans have two pairs of antennae.",
+    "1": "Spiders, scorpions and ticks belong here.",
+    "2": "Millipedes have many pairs of legs.",
+    "3": "Insects have three pairs of legs and one pair of antennae."
+   },
+   "solution": {
+    "text": "Spiders, scorpions and ticks belong here.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Which phylum has tube feet and lives only in the sea?",
+   "options": [
+    "Echinodermata",
+    "Annelida",
+    "Arthropoda",
+    "Mollusca"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Starfish and sea urchins are examples.",
+    "1": "Many live in soil and fresh water.",
+    "2": "Many live on land.",
+    "3": "Many molluscs live on land or in fresh water."
+   },
+   "solution": {
+    "text": "Starfish and sea urchins are examples.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "How many chambers does the heart of a typical fish have?",
+   "options": [
+    "One",
+    "Two",
+    "Four",
+    "Three"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The heart has two main chambers.",
+    "1": "One atrium and one ventricle.",
+    "2": "Birds and mammals have four.",
+    "3": "Frogs have three."
+   },
+   "solution": {
+    "text": "One atrium and one ventricle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Which feature shows that a whale is a mammal and not a fish?",
+   "options": [
+    "It has a backbone",
+    "It feeds its young on milk",
+    "It lives in water",
+    "It has a streamlined body"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Fish have one too.",
+    "1": "Only mammals have mammary glands.",
+    "2": "Fish do too.",
+    "3": "Fish have this too."
+   },
+   "solution": {
+    "text": "Only mammals have mammary glands.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which group contains only endotherms?",
+   "options": [
+    "Reptiles and birds",
+    "Birds and mammals",
+    "Amphibians and reptiles",
+    "Fish and amphibians"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Living reptiles such as lizards are ectotherms.",
+    "1": "They make heat in the body and keep a steady temperature.",
+    "2": "Both are ectotherms.",
+    "3": "Nearly all are ectotherms."
+   },
+   "solution": {
+    "text": "They make heat in the body and keep a steady temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Which feature helps a water lily leaf to float?",
+   "options": [
+    "Large air spaces in its tissues",
+    "Leaves reduced to spines",
+    "A thick layer of lignin",
+    "Sunken stomata"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This tissue is called aerenchyma.",
+    "1": "This is found in many cacti.",
+    "2": "This would make it heavier. Water plants have little.",
+    "3": "This is found in many dry-land plants."
+   },
+   "solution": {
+    "text": "This tissue is called aerenchyma.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Why do floating leaves have stomata on the upper side?",
+   "options": [
+    "To store food",
+    "The lower side is too dark for them",
+    "To absorb rain water",
+    "The upper side is in contact with air"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not their work.",
+    "1": "Light is not the main reason.",
+    "2": "Stomata exchange gases.",
+    "3": "Gases can move in and out only where the leaf meets the air."
+   },
+   "solution": {
+    "text": "Gases can move in and out only where the leaf meets the air.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "What are the pneumatophores of a mangrove for?",
+   "options": [
+    "Catching insects",
+    "Making flowers",
+    "Holding seeds",
+    "Taking in air for roots in mud that has little oxygen"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mangroves do not feed on insects.",
+    "1": "They are roots.",
+    "2": "The seeds hang from the branches.",
+    "3": "They grow up out of the mud."
+   },
+   "solution": {
+    "text": "They grow up out of the mud.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Which is a physiological adaptation?",
+   "options": [
+    "The long neck of a giraffe",
+    "Birds flying to another region for a season",
+    "Production of very concentrated urine by a desert rodent",
+    "The hooked beak of a hawk"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is a structure.",
+    "1": "This is behaviour.",
+    "2": "This is a process inside the body that saves water.",
+    "3": "This is a structure."
+   },
+   "solution": {
+    "text": "This is a process inside the body that saves water.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A harmless fly has yellow and black stripes like a wasp. What is this called?",
+   "options": [
+    "Hibernation",
+    "Mimicry",
+    "Parasitism",
+    "Camouflage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is a long winter sleep.",
+    "1": "Predators avoid it because it looks like an insect that stings.",
+    "2": "This is feeding on a living host.",
+    "3": "Camouflage hides an animal against its background."
+   },
+   "solution": {
+    "text": "Predators avoid it because it looks like an insect that stings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Which products of the light-dependent stage are used in the Calvin cycle?",
+   "options": [
+    "Starch and oxygen",
+    "Oxygen and glucose",
+    "ATP and reduced NADP",
+    "Carbon dioxide and water"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Starch is made from sugar later on.",
+    "1": "Oxygen is given off, and glucose is made later.",
+    "2": "They give the energy and hydrogen needed to make sugar.",
+    "3": "These are raw materials."
+   },
+   "solution": {
+    "text": "They give the energy and hydrogen needed to make sugar.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Which mineral does a plant need to make chlorophyll because it forms part of the molecule?",
+   "options": [
+    "Calcium",
+    "Sodium",
+    "Potassium",
+    "Magnesium"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is needed for cell walls.",
+    "1": "Most plants need little or none.",
+    "2": "It is needed for enzymes and stomata.",
+    "3": "One magnesium atom sits at the centre of each chlorophyll molecule."
+   },
+   "solution": {
+    "text": "One magnesium atom sits at the centre of each chlorophyll molecule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A plant is in dim light with plenty of carbon dioxide at 25 °C. Which factor most likely limits photosynthesis?",
+   "options": [
+    "Carbon dioxide",
+    "Light",
+    "Oxygen",
+    "Temperature"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "There is plenty of it.",
+    "1": "It is in the shortest supply here.",
+    "2": "It is a product, not a raw material.",
+    "3": "25 °C suits most plants."
+   },
+   "solution": {
+    "text": "It is in the shortest supply here.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Which enzyme begins the digestion of starch in the mouth?",
+   "options": [
+    "Trypsin",
+    "Lipase",
+    "Salivary amylase",
+    "Pepsin"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It acts on protein in the small intestine.",
+    "1": "It acts on fat.",
+    "2": "It turns starch into maltose.",
+    "3": "It acts on protein in the stomach."
+   },
+   "solution": {
+    "text": "It turns starch into maltose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which feature of villi does NOT help absorption?",
+   "options": [
+    "A lacteal in each villus",
+    "A thick wall of many layers",
+    "A rich supply of blood capillaries",
+    "Many microvilli"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It takes in the products of fat.",
+    "1": "The wall is one cell thick. A thick wall would slow absorption.",
+    "2": "It carries food away quickly.",
+    "3": "They make the surface larger."
+   },
+   "solution": {
+    "text": "The wall is one cell thick. A thick wall would slow absorption.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "How do cattle digest cellulose?",
+   "options": [
+    "They make cellulase in their saliva",
+    "Bile digests it",
+    "Stomach acid dissolves it",
+    "Microbes in the rumen do it for them"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mammals do not make cellulase.",
+    "1": "Bile acts on fat.",
+    "2": "The acid does not digest cellulose.",
+    "3": "The microbes make the enzyme cellulase."
+   },
+   "solution": {
+    "text": "The microbes make the enzyme cellulase.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Where does glycolysis take place?",
+   "options": [
+    "On the cristae",
+    "In the nucleus",
+    "In the cytoplasm",
+    "In the matrix of the mitochondria"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The electron transport chain is there.",
+    "1": "No stage of respiration takes place there.",
+    "2": "It does not need oxygen or mitochondria.",
+    "3": "The Krebs cycle takes place there."
+   },
+   "solution": {
+    "text": "It does not need oxygen or mitochondria.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "What are the products of anaerobic respiration in human muscle?",
+   "options": [
+    "Glucose and oxygen",
+    "Carbon dioxide and water",
+    "Ethanol and carbon dioxide",
+    "Lactic acid and a little energy"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These are used up in aerobic respiration.",
+    "1": "These are formed in aerobic respiration.",
+    "2": "These are formed by yeast.",
+    "3": "No carbon dioxide is formed in this process."
+   },
+   "solution": {
+    "text": "No carbon dioxide is formed in this process.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "What is the role of oxygen in aerobic respiration?",
+   "options": [
+    "It is turned into glucose",
+    "It accepts electrons and hydrogen at the end of the transport chain, forming water",
+    "It combines with carbon to give the carbon dioxide of the Krebs cycle",
+    "It splits glucose in glycolysis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Glucose is the fuel, not a product.",
+    "1": "Without it the chain stops.",
+    "2": "The oxygen gas we breathe in ends up in water.",
+    "3": "Glycolysis does not use oxygen."
+   },
+   "solution": {
+    "text": "Without it the chain stops.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Which of these do insects use for gas exchange?",
+   "options": [
+    "Moist skin",
+    "Gills",
+    "Alveoli",
+    "Tracheae"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Earthworms and frogs use this.",
+    "1": "Fish use these.",
+    "2": "Mammals have these in their lungs.",
+    "3": "Air enters through spiracles and passes along fine tubes to the cells."
+   },
+   "solution": {
+    "text": "Air enters through spiracles and passes along fine tubes to the cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Which force does the most to raise water to the top of a tall tree?",
+   "options": [
+    "Gravity",
+    "Root pressure",
+    "The pull caused by transpiration",
+    "Pumping by the phloem"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It pulls water down.",
+    "1": "It helps, but it is too weak for tall trees.",
+    "2": "Water columns hold together by cohesion as water leaves the leaves.",
+    "3": "Phloem carries sugar."
+   },
+   "solution": {
+    "text": "Water columns hold together by cohesion as water leaves the leaves.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "What happens just above a ring where the bark and phloem of a stem have been removed?",
+   "options": [
+    "New roots stop all water loss",
+    "The leaves wilt at once",
+    "The stem swells because sugar collects there",
+    "The stem becomes thinner because water stops"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is not what happens.",
+    "1": "The xylem is still in place and carries water.",
+    "2": "Sugar moving down cannot pass the ring.",
+    "3": "Water still moves in the xylem."
+   },
+   "solution": {
+    "text": "Sugar moving down cannot pass the ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Which conditions give the fastest transpiration?",
+   "options": [
+    "Cool and still",
+    "Cool, humid and still",
+    "Dark and humid",
+    "Hot, dry and windy"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These slow it down.",
+    "1": "These slow it down.",
+    "2": "Stomata are mostly closed, and the air is moist.",
+    "3": "Water evaporates quickly and is carried away."
+   },
+   "solution": {
+    "text": "Water evaporates quickly and is carried away.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Which blood vessel carries oxygen-poor blood away from the heart?",
+   "options": [
+    "Vena cava",
+    "Pulmonary artery",
+    "Pulmonary vein",
+    "Aorta"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It brings oxygen-poor blood to the heart, not away from it.",
+    "1": "It takes blood from the right ventricle to the lungs.",
+    "2": "It brings oxygen-rich blood to the heart.",
+    "3": "It carries oxygen-rich blood to the body."
+   },
+   "solution": {
+    "text": "It takes blood from the right ventricle to the lungs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A heart beats 80 times a minute and pumps 65 cm³ with each beat. What is the cardiac output?",
+   "options": [
+    "5.2 litres per minute",
+    "52 litres per minute",
+    "1.23 litres per minute",
+    "145 cm³ per minute"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "80 × 65 = 5,200 cm³, which is 5.2 litres.",
+    "1": "This is ten times too large.",
+    "2": "This divides 80 by 65.",
+    "3": "This adds the two numbers."
+   },
+   "solution": {
+    "text": "80 × 65 = 5,200 cm³, which is 5.2 litres.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Which animals have an open circulatory system?",
+   "options": [
+    "Earthworms",
+    "Insects",
+    "Fish",
+    "Mammals"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "They have a closed system.",
+    "1": "Their blood leaves the vessels and bathes the organs.",
+    "2": "They have a closed, single circulation.",
+    "3": "They have a closed, double circulation."
+   },
+   "solution": {
+    "text": "Their blood leaves the vessels and bathes the organs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Which nitrogen waste needs the least water to remove?",
+   "options": [
+    "Uric acid",
+    "Ammonia",
+    "Nitrogen gas",
+    "Urea"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It leaves as a paste, as in birds and insects.",
+    "1": "It is very poisonous and needs much water.",
+    "2": "Animals do not remove nitrogen waste in this form.",
+    "3": "It is dissolved in urine and needs a moderate amount."
+   },
+   "solution": {
+    "text": "It leaves as a paste, as in birds and insects.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Which substance is normally present in the blood entering the kidney but absent from the fluid in Bowman's capsule?",
+   "options": [
+    "Urea",
+    "Water",
+    "Large blood proteins",
+    "Glucose"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is filtered into the capsule.",
+    "1": "It is filtered into the capsule.",
+    "2": "They are too big to pass through the filter.",
+    "3": "It is filtered into the capsule."
+   },
+   "solution": {
+    "text": "They are too big to pass through the filter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "What happens when a person drinks far more water than needed?",
+   "options": [
+    "Glucose appears in the urine",
+    "Less ADH is released, and more dilute urine is made",
+    "More ADH is released, and less urine is made",
+    "The kidneys stop filtering"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Drinking water does not cause this.",
+    "1": "The collecting ducts take back less water.",
+    "2": "This happens when the body is short of water.",
+    "3": "Filtration continues."
+   },
+   "solution": {
+    "text": "The collecting ducts take back less water.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Which organ is used for excretion by an earthworm?",
+   "options": [
+    "Nephridia",
+    "Green glands",
+    "Malpighian tubules",
+    "Flame cells"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Most segments have a pair.",
+    "1": "These are found in crustaceans.",
+    "2": "These are found in insects.",
+    "3": "These are found in flatworms."
+   },
+   "solution": {
+    "text": "Most segments have a pair.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which method is used to grow new plantains?",
+   "options": [
+    "Seeds",
+    "Bulbs",
+    "Runners",
+    "Suckers"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Edible plantains have no useful seeds.",
+    "1": "Onions grow from bulbs.",
+    "2": "Strawberry plants spread in this way.",
+    "3": "These shoots grow from the base of the parent plant."
+   },
+   "solution": {
+    "text": "These shoots grow from the base of the parent plant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Which feature is typical of a wind-pollinated flower?",
+   "options": [
+    "Plenty of nectar",
+    "Sticky, heavy pollen",
+    "Feathery stigma",
+    "Bright petals"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This rewards insects and birds.",
+    "1": "This clings to insects.",
+    "2": "It has a large surface to catch pollen from the air.",
+    "3": "These attract insects."
+   },
+   "solution": {
+    "text": "It has a large surface to catch pollen from the air.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "What forms when a male nucleus joins the two polar nuclei in a flowering plant?",
+   "options": [
+    "Endosperm",
+    "Fruit wall",
+    "Zygote",
+    "Pollen grain"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a food store, usually with three sets of chromosomes.",
+    "1": "It forms from the ovary wall.",
+    "2": "It forms when a male nucleus joins the egg.",
+    "3": "It forms in the anther."
+   },
+   "solution": {
+    "text": "It is a food store, usually with three sets of chromosomes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "In a human, where does fertilisation usually take place?",
+   "options": [
+    "In the uterus",
+    "In the fallopian tube",
+    "In the vagina",
+    "In the ovary"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Implantation takes place there.",
+    "1": "The zygote then moves to the uterus.",
+    "2": "Sperm are deposited there.",
+    "3": "The egg is made and released there."
+   },
+   "solution": {
+    "text": "The zygote then moves to the uterus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "What happens if pregnancy does not occur in a menstrual cycle?",
+   "options": [
+    "Progesterone falls, and the lining of the uterus is shed",
+    "Progesterone rises sharply",
+    "LH stays high until the next cycle",
+    "The placenta forms"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The corpus luteum breaks down.",
+    "1": "It rises after ovulation and then falls.",
+    "2": "It rises for only a short time before ovulation.",
+    "3": "It forms only in pregnancy."
+   },
+   "solution": {
+    "text": "The corpus luteum breaks down.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Which is the most reliable measure of the growth of a plant?",
+   "options": [
+    "Colour of the leaves",
+    "Increase in fresh mass",
+    "Number of insects on it",
+    "Increase in dry mass"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This does not measure growth.",
+    "1": "It changes with the water in the plant.",
+    "2": "This does not measure growth.",
+    "3": "It is not affected by changes in water content."
+   },
+   "solution": {
+    "text": "It is not affected by changes in water content.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Which plant hormone speeds up the ripening of fruit?",
+   "options": [
+    "Ethene",
+    "Abscisic acid",
+    "Auxin",
+    "Cytokinin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Ripe fruit gives it off, so one ripe banana can ripen others.",
+    "1": "It is linked with dormancy and closing of stomata.",
+    "2": "It mainly makes shoot cells lengthen.",
+    "3": "It is linked with cell division."
+   },
+   "solution": {
+    "text": "Ripe fruit gives it off, so one ripe banana can ripen others.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Why does a shoot bend towards light?",
+   "options": [
+    "Cells on the lit side divide faster",
+    "Water collects on the lit side",
+    "Auxin collects on the shaded side, and the cells there lengthen more",
+    "The leaves pull the stem"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The shaded side grows more.",
+    "1": "The cause is auxin, not water.",
+    "2": "The shaded side grows faster than the lit side.",
+    "3": "The bending comes from uneven growth."
+   },
+   "solution": {
+    "text": "The shaded side grows faster than the lit side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "What is the correct order of stages in the life of a housefly?",
+   "options": [
+    "Larva, egg, adult, pupa",
+    "Egg, nymph, adult",
+    "Egg, pupa, larva, adult",
+    "Egg, larva, pupa, adult"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The cycle does not run in this order.",
+    "1": "This is the order in a cockroach.",
+    "2": "The larva comes before the pupa.",
+    "3": "This is complete metamorphosis."
+   },
+   "solution": {
+    "text": "This is complete metamorphosis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q62",
+   "type": "written",
+   "prompt": "Compare viruses, bacteria and fungi under these headings: cell structure, genetic material, outer covering, reproduction, and one disease caused by each.",
+   "marks": 15,
+   "rubric": "Viruses: not cells. DNA or RNA inside a protein coat, sometimes with an envelope. They multiply only inside living cells. Example: measles. Bacteria: single prokaryotic cells with no true nucleus and 70S ribosomes. A circular DNA molecule, often with plasmids. Wall of peptidoglycan. Binary fission. Example: tuberculosis. Fungi: eukaryotic cells, single as in yeast or in hyphae. DNA in nuclei. Wall of chitin. They reproduce by spores, sexual or asexual, and yeast by budding. Example: ringworm.",
+   "solution": {
+    "text": "Viruses: not cells. DNA or RNA inside a protein coat, sometimes with an envelope. They multiply only inside living cells. Example: measles. Bacteria: single prokaryotic cells with no true nucleus and 70S ribosomes. A circular DNA molecule, often with plasmids. Wall of peptidoglycan. Binary fission. Example: tuberculosis. Fungi: eukaryotic cells, single as in yeast or in hyphae. DNA in nuclei. Wall of chitin. They reproduce by spores, sexual or asexual, and yeast by budding. Example: ringworm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q63",
+   "type": "written",
+   "prompt": "State four differences between monocotyledons and dicotyledons, with an example of each group, and explain why seeds helped plants to spread on dry land.",
+   "marks": 12,
+   "rubric": "Any four: one seed leaf against two; parallel veins against a network; flower parts in threes against fours or fives; fibrous roots against a tap root; scattered vascular bundles in the stem against a ring; no secondary thickening in most against thickening in many. Examples: maize and cowpea. Seeds: pollen carries the male gamete, so no film of water is needed for fertilisation. The seed coat protects the embryo from drying, the stored food feeds the seedling, dormancy allows waiting for good conditions, and seeds can be carried far.",
+   "solution": {
+    "text": "Any four: one seed leaf against two; parallel veins against a network; flower parts in threes against fours or fives; fibrous roots against a tap root; scattered vascular bundles in the stem against a ring; no secondary thickening in most against thickening in many. Examples: maize and cowpea. Seeds: pollen carries the male gamete, so no film of water is needed for fertilisation. The seed coat protects the embryo from drying, the stored food feeds the seedling, dormancy allows waiting for good conditions, and seeds can be carried far.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q64",
+   "type": "written",
+   "prompt": "Describe five ways in which plants of dry places reduce water loss or store water. For each, explain how it helps.",
+   "marks": 10,
+   "rubric": "Any five, each with an explanation: a thick waxy cuticle cuts evaporation from the surface. Sunken stomata and hairs hold moist air, so less water diffuses out. Rolled leaves enclose moist air. Leaves reduced to spines have a small surface. Swollen stems or leaves store water. Opening stomata at night (CAM) loses less water, because the air is cooler. Deep roots reach water, and wide shallow roots catch light rain.",
+   "solution": {
+    "text": "Any five, each with an explanation: a thick waxy cuticle cuts evaporation from the surface. Sunken stomata and hairs hold moist air, so less water diffuses out. Rolled leaves enclose moist air. Leaves reduced to spines have a small surface. Swollen stems or leaves store water. Opening stomata at night (CAM) loses less water, because the air is cooler. Deep roots reach water, and wide shallow roots catch light rain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe the path of blood through the human heart and lungs, and explain two advantages of double circulation.",
+   "marks": 12,
+   "rubric": "Oxygen-poor blood from the body enters the right atrium through the venae cavae, passes to the right ventricle, and is pumped along the pulmonary artery to the lungs. There it gains oxygen and loses carbon dioxide. It returns in the pulmonary veins to the left atrium, passes to the left ventricle, and is pumped into the aorta. Valves between the chambers and at the exits stop backflow. Advantages: oxygen-rich and oxygen-poor blood are kept apart, and blood is pumped again after the lungs, so it reaches the body at high pressure and delivers oxygen quickly. This suits active, warm-blooded animals.",
+   "solution": {
+    "text": "Oxygen-poor blood from the body enters the right atrium through the venae cavae, passes to the right ventricle, and is pumped along the pulmonary artery to the lungs. There it gains oxygen and loses carbon dioxide. It returns in the pulmonary veins to the left atrium, passes to the left ventricle, and is pumped into the aorta. Valves between the chambers and at the exits stop backflow. Advantages: oxygen-rich and oxygen-poor blood are kept apart, and blood is pumped again after the lungs, so it reaches the body at high pressure and delivers oxygen quickly. This suits active, warm-blooded animals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain how urine is formed in the nephron, and how ADH controls the amount of water lost.",
+   "marks": 15,
+   "rubric": "Ultrafiltration: the vessel entering the glomerulus is wider than the one leaving, so pressure is high. Water, glucose, amino acids, salts and urea pass into Bowman's capsule. Blood cells and large proteins stay in the blood. Reabsorption: in the first coiled tubule all the glucose and amino acids, and most of the water and salts, return to the blood by active transport, diffusion and osmosis. The loop of Henle builds up a high salt concentration in the medulla. In the second coiled tubule, salts and pH are adjusted. In the collecting duct water leaves by osmosis. When the blood is too concentrated, the pituitary gland releases more ADH, the ducts let more water through, and little concentrated urine is made. When there is plenty of water, less ADH is released and much dilute urine is made.",
+   "solution": {
+    "text": "Ultrafiltration: the vessel entering the glomerulus is wider than the one leaving, so pressure is high. Water, glucose, amino acids, salts and urea pass into Bowman's capsule. Blood cells and large proteins stay in the blood. Reabsorption: in the first coiled tubule all the glucose and amino acids, and most of the water and salts, return to the blood by active transport, diffusion and osmosis. The loop of Henle builds up a high salt concentration in the medulla. In the second coiled tubule, salts and pH are adjusted. In the collecting duct water leaves by osmosis. When the blood is too concentrated, the pituitary gland releases more ADH, the ducts let more water through, and little concentrated urine is made. When there is plenty of water, less ADH is released and much dilute urine is made.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-102-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe what happens from the landing of a pollen grain on a stigma to the formation of a seed and a fruit.",
+   "marks": 12,
+   "rubric": "The pollen grain takes up water and sugar from the stigma and grows a tube down the style. The tube carries two male nuclei and enters the ovule, usually through the micropyle. One male nucleus joins the egg to form a diploid zygote. The other joins two polar nuclei to form the triploid endosperm. This is double fertilisation. The zygote divides to form the embryo, with a young root, a young shoot and one or two cotyledons. The endosperm feeds the embryo. The coats of the ovule become the seed coat, so the ovule becomes the seed. The ovary becomes the fruit. Petals and stamens usually fall off.",
+   "solution": {
+    "text": "The pollen grain takes up water and sugar from the stigma and grows a tube down the style. The tube carries two male nuclei and enters the ovule, usually through the micropyle. One male nucleus joins the egg to form a diploid zygote. The other joins two polar nuclei to form the triploid endosperm. This is double fertilisation. The zygote divides to form the embryo, with a young root, a young shoot and one or two cotyledons. The endosperm feeds the embryo. The coats of the ovule become the seed coat, so the ovule becomes the seed. The ovary becomes the fruit. Petals and stamens usually fall off.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

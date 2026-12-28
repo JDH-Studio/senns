@@ -1,0 +1,2072 @@
+[
+ {
+  "logical_key": "chm108-m1-l1-20261228",
+  "course_code": "CHM 108",
+  "module_position": 1,
+  "module_title": "Working safely with organic compounds",
+  "lesson_position": 1,
+  "title": "Safety with organic chemicals",
+  "objective": "Name the special hazards of organic practicals and work safely with them.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is new in CHM 108"
+   },
+   {
+    "type": "paragraph",
+    "text": "In CHM 107 most solutions were made with water. In CHM 108 you handle organic liquids and solids. Many catch fire easily, many have harmful vapours, and some pass through the skin. The general rules still hold: coat, safety glasses, covered shoes, no food, labels on everything, and every accident reported."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fire"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Keep ethoxyethane (ether), ethanol, propanone and hexane away from every flame. Ether vapour is heavier than air. It can creep along the bench to a flame some distance away.",
+     "Heat flammable liquids in a water bath or on an electric heating mantle, never over an open flame.",
+     "Put out a small fire in a beaker by covering it. Do not throw water on a burning organic liquid. It may float on the water and spread."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Vapours, skin and eyes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Work in the fume cupboard with bromine, concentrated acids, amines and chlorinated solvents.",
+     "Phenol causes painful burns and is absorbed through the skin. Wear gloves.",
+     "Bromine burns skin badly. Only dilute solutions are given to students.",
+     "2,4-dinitrophenylhydrazine can explode when it is dry. It is kept damp by the technologist."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Waste"
+   },
+   {
+    "type": "paragraph",
+    "text": "Do not pour organic liquids down the sink. Pour them into the labelled waste bottle. Chlorinated liquids, such as dichloromethane, have a bottle of their own, because they are treated separately. Never mix wastes unless you are told to."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A safe way to warm ethanol",
+    "text": "You must warm 5 cm³ of ethanol with acid. Heat a beaker of water first. Then put out the burner, and stand the test tube in the hot water. The ethanol is warmed, and no flame is near its vapour."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the safest way to heat a tube of propanone?",
+    "options": [
+     "Over a Bunsen flame, while shaking",
+     "In a warm water bath with all flames out",
+     "In a sealed bottle over a flame",
+     "In direct sunlight on a tripod with a lit burner below"
+    ],
+    "correct_index": 1,
+    "explanation": "It is warmed gently, and nothing can light the vapour.",
+    "option_explanations": {
+     "0": "Its vapour can catch fire.",
+     "1": "It is warmed gently, and nothing can light the vapour.",
+     "2": "Pressure can burst the bottle.",
+     "3": "The lit burner is the danger."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "No flames near organic liquids, fume cupboard for vapours, gloves for phenol and bromine, and labelled bottles for waste."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Why is ether vapour so dangerous?",
+    "back": "It is flammable and heavier than air, so it can travel to a distant flame.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you heat a flammable liquid?",
+    "back": "In a water bath or on an electric heating mantle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where do organic wastes go?",
+    "back": "In the labelled waste bottle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why are gloves worn with phenol?",
+    "back": "It burns and is absorbed through the skin.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you put out a small fire in a beaker?",
+    "back": "Cover it to cut off the air.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m1-l2-20261228",
+  "course_code": "CHM 108",
+  "module_position": 1,
+  "module_title": "Working safely with organic compounds",
+  "lesson_position": 2,
+  "title": "Apparatus and techniques for organic work",
+  "objective": "Recognise the main organic apparatus and describe reflux, extraction and vacuum filtration.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Apparatus"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Round-bottomed flask: for boiling mixtures. Its shape spreads heat and stress.",
+     "Liebig condenser: cools vapour back to liquid with running water.",
+     "Separating funnel: separates two liquids that do not mix.",
+     "Büchner funnel and flask: fast filtration with suction.",
+     "Boiling tube and test tube: small-scale tests.",
+     "Capillary tube: holds a tiny sample for a melting point."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reflux"
+   },
+   {
+    "type": "paragraph",
+    "text": "Many organic reactions are slow and need heating for a long time. In reflux, the condenser stands upright on the flask. Vapour rises, condenses and drips back, so nothing is lost. The top stays open. A closed apparatus could burst. A few anti-bumping granules make the liquid boil smoothly. Add them before heating, never to a hot liquid."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Water in, water out"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cooling water enters a condenser at the lower end and leaves at the upper end. In this way the jacket stays full, and the coldest water meets the vapour that is nearly cooled."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Extraction and drying"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Pour the water layer and the organic solvent into the separating funnel.",
+     "Stopper it, turn it over, and open the tap to let out pressure. Repeat while shaking gently.",
+     "Let the layers separate. The denser liquid is at the bottom.",
+     "Run off the lower layer. Pour the upper one out through the top.",
+     "Dry the organic layer with an anhydrous salt, such as sodium or magnesium tetraoxosulphate(VI), and filter."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which layer is which?",
+    "text": "Ether has a density of about 0.71 g/cm³ and water 1.00 g/cm³, so ether floats. Dichloromethane has a density of about 1.33 g/cm³, so it sinks. If you are not sure, add a drop of water and watch which layer it joins."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is the top of a reflux condenser left open?",
+    "options": [
+     "To let the product escape",
+     "To stop pressure from building up",
+     "To add water to the mixture",
+     "To cool the flask"
+    ],
+    "correct_index": 1,
+    "explanation": "A closed, heated apparatus could burst.",
+    "option_explanations": {
+     "0": "The aim of reflux is to keep everything in.",
+     "1": "A closed, heated apparatus could burst.",
+     "2": "The cooling water stays in the jacket.",
+     "3": "The flask is being heated on purpose."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reflux heats without loss, with an open top and granules. Water enters a condenser at the bottom. The denser layer lies at the bottom of a separating funnel."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is reflux?",
+    "back": "Boiling with an upright condenser, so that vapour returns to the flask.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where does water enter a condenser?",
+    "back": "At the lower end.",
+    "tag": "focus"
+   },
+   {
+    "front": "What are anti-bumping granules for?",
+    "back": "Smooth boiling.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which layer do you run off first from a separating funnel?",
+    "back": "The lower, denser layer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name a drying agent for an organic liquid.",
+    "back": "Anhydrous sodium (or magnesium) tetraoxosulphate(VI).",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m1-l3-20261228",
+  "course_code": "CHM 108",
+  "module_position": 1,
+  "module_title": "Working safely with organic compounds",
+  "lesson_position": 3,
+  "title": "Recording data and writing up unknowns",
+  "objective": "Record tests as observation and inference, and report results honestly.",
+  "estimated_minutes": 6,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Test, observation, inference"
+   },
+   {
+    "type": "paragraph",
+    "text": "Results of qualitative analysis go into a table with three columns. The test says exactly what you did. The observation says what you saw, heard or smelled. The inference says what it means. Marks are often lost because an inference is written in the observation column."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Observation: \"Brisk effervescence. The gas turned limewater milky.\"",
+     "Inference: \"CO₂ given off, so –COOH may be present.\""
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Good observations"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Give colours before and after: \"orange solution turned green\".",
+     "Say \"colourless\" for no colour. \"Clear\" means see-through, and a coloured solution can also be clear.",
+     "Name the state: precipitate, gas, oily layer, crystals.",
+     "Write \"no visible change\" when nothing happens. A negative result is a result."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How sure can you be?"
+   },
+   {
+    "type": "paragraph",
+    "text": "One positive test seldom proves a structure. Use words that match the evidence: \"suggests\" after a first test, and \"confirms\" after a second, different test. Do a blank with no unknown, and a control with a known compound, beside the unknown. If the blank also changes colour, the reagent is at fault."
+   },
+   {
+    "type": "worked_example",
+    "title": "Percentage yield",
+    "problem": "A student expects 4.0 g of an ester and obtains 2.6 g. Find the percentage yield.",
+    "steps": [
+     {
+      "calculation": "\\frac{2.6}{4.0}\\times 100=65",
+      "explanation": "Actual mass over expected mass, times 100."
+     }
+    ],
+    "answer": "65\\%"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Improving an entry",
+    "text": "Weak: \"Added Tollens. It is an aldehyde.\" Better: test, \"1 cm³ of Tollens' reagent added to 5 drops of X and warmed at 60 °C for 5 minutes\"; observation, \"silver mirror on the glass\"; inference, \"reducing agent present, probably an aldehyde\"."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which statement is an observation and not an inference?",
+    "options": [
+     "The compound is unsaturated",
+     "The brown colour of bromine disappeared at once",
+     "An alcohol is present",
+     "The solution is acidic"
+    ],
+    "correct_index": 1,
+    "explanation": "This is what was seen.",
+    "option_explanations": {
+     "0": "This is a conclusion.",
+     "1": "This is what was seen.",
+     "2": "This is a conclusion.",
+     "3": "This is a conclusion, drawn for example from litmus paper."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Write what you did, what you saw and what it means, in that order and apart. Use a blank and a control, and report negative results."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three columns of a qualitative analysis table?",
+    "back": "Test, observation, inference.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a blank?",
+    "back": "The same test done without the unknown.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does \"clear\" mean \"colourless\"?",
+    "back": "No. A coloured solution can be clear.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you report no reaction?",
+    "back": "\"No visible change.\"",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula for percentage yield?",
+    "back": "Actual yield ÷ expected yield × 100.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m2-l1-20261228",
+  "course_code": "CHM 108",
+  "module_position": 2,
+  "module_title": "Preliminary tests",
+  "lesson_position": 1,
+  "title": "First look and the ignition test",
+  "objective": "Use appearance, smell and burning to learn about an unknown compound.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Look first"
+   },
+   {
+    "type": "paragraph",
+    "text": "Before you add any reagent, write down the state, colour and crystal form of the unknown. Most simple organic compounds are colourless or white. A strong colour may come from a nitro or azo group, from a long run of alternate double bonds, or from an impurity. Amines and phenols often turn brown when they react slowly with air."
+   },
+   {
+    "type": "paragraph",
+    "text": "Smell only when you are told to, by wafting. Esters are fruity, amines are fishy, and carboxylic acids are sharp or rancid. Never taste an unknown."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ignition test"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Put a small amount (about 0.1 g, or two drops) on a clean crucible lid or spatula, in a fume cupboard.",
+     "Heat gently at the edge of the flame, then strongly.",
+     "Note whether it melts, chars or burns, and the kind of flame.",
+     "Look at what is left after strong heating."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the flame suggests"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Clean blue flame with little soot: a small compound that contains oxygen, such as ethanol, or a small alkane.",
+     "Yellow flame with much black smoke: a high proportion of carbon, as in aromatic compounds.",
+     "Hard to burn: may contain much halogen.",
+     "Chars and smells of burnt sugar: may be a carbohydrate.",
+     "White ash that remains and turns damp red litmus blue: a metal salt of an organic acid, such as sodium benzoate."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Why aromatic compounds make soot",
+    "text": "Benzene is C₆H₆, with one hydrogen for each carbon. Hexane is C₆H₁₄. With so little hydrogen, and so much oxygen needed, much of the carbon in benzene does not burn fully and leaves as soot."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two white solids",
+    "text": "Solid A burns with a very smoky flame and leaves nothing. Solid B chars and leaves a white ash that turns damp red litmus blue. A is probably aromatic, with no metal. B probably contains a metal, so it may be a salt."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An unknown liquid burns with a very smoky, yellow flame. What does this suggest?",
+    "options": [
+     "It has a high ratio of carbon to hydrogen",
+     "It is water",
+     "It is a small alcohol such as methanol",
+     "It is a metal salt only"
+    ],
+    "correct_index": 0,
+    "explanation": "Much of the carbon does not burn fully, as in aromatic compounds.",
+    "option_explanations": {
+     "0": "Much of the carbon does not burn fully, as in aromatic compounds.",
+     "1": "Water does not burn.",
+     "2": "Methanol burns with a clean, almost invisible blue flame.",
+     "3": "The flame shows little about metals here. The ash would show that."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Look, waft, then burn a little. Soot suggests an aromatic compound, and a basic ash suggests a metal salt."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does a sooty flame suggest?",
+    "back": "A high proportion of carbon, as in aromatic compounds.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a white, alkaline ash suggest?",
+    "back": "A metal salt of an organic acid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Typical smell of esters?",
+    "back": "Fruity.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you smell a chemical safely?",
+    "back": "Waft a little towards your nose, when told to.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why do amines and phenols often turn brown?",
+    "back": "They react slowly with air.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m2-l2-20261228",
+  "course_code": "CHM 108",
+  "module_position": 2,
+  "module_title": "Preliminary tests",
+  "lesson_position": 2,
+  "title": "Melting point",
+  "objective": "Measure a melting point and use it to judge purity and identity.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What it tells you"
+   },
+   {
+    "type": "paragraph",
+    "text": "The melting point of a pure solid is sharp, usually within 1 or 2 °C, and is a fixed property. So it is used for two things: to judge purity, and to help to identify a compound by comparison with tables."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Dry the sample and crush it to a fine powder.",
+     "Seal one end of a capillary tube, and pack in 2 to 3 mm of powder by tapping.",
+     "Attach it to the thermometer, level with the bulb, in an oil bath or a melting point apparatus.",
+     "Heat quickly to about 15 to 20 °C below the expected value, then slowly, at 1 to 2 °C a minute.",
+     "Record two temperatures: when the first liquid appears, and when the last solid melts. This is the melting range."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Common errors"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Heating too fast: the thermometer lags behind, and the reading is wrong.",
+     "Wet sample: the solvent acts as an impurity and lowers the melting point.",
+     "Too much powder: heat takes time to reach the middle, and the range looks wide."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mixed melting point"
+   },
+   {
+    "type": "paragraph",
+    "text": "Different compounds may melt at the same temperature. Mix the unknown with a pure sample of the compound you suspect. If they are the same, the melting point does not change. If they are different, each acts as an impurity for the other, so the mixture melts lower and over a wider range."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Urea or cinnamic acid?",
+    "text": "An unknown melts at 133 °C. Pure urea and trans-cinnamic acid both melt at about 133 °C. A mixture of the unknown with urea melts from 105 to 120 °C. A mixture with cinnamic acid melts at 133 °C. The unknown is cinnamic acid."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A sample melts between 108 °C and 116 °C. The pure compound melts at 122 °C. What should you do next?",
+    "options": [
+     "Report that it is pure",
+     "Recrystallise it, dry it and measure again",
+     "Heat it faster",
+     "Add water to it"
+    ],
+    "correct_index": 1,
+    "explanation": "Purifying should raise and sharpen the melting point.",
+    "option_explanations": {
+     "0": "A low, wide range shows an impure sample.",
+     "1": "Purifying should raise and sharpen the melting point.",
+     "2": "This gives a less accurate reading.",
+     "3": "This adds an impurity."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dry, crushed, slow heating near the end, and a range recorded. Impurities lower and widen it. A mixed melting point checks identity."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How does an impurity affect the melting point?",
+    "back": "It lowers it and widens the range.",
+    "tag": "focus"
+   },
+   {
+    "front": "How fast should you heat near the melting point?",
+    "back": "About 1 to 2 °C a minute.",
+    "tag": "focus"
+   },
+   {
+    "front": "What two readings make the melting range?",
+    "back": "First liquid and last solid.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a mixed melting point for?",
+    "back": "To check whether two samples are the same compound.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why must the sample be dry?",
+    "back": "Solvent acts as an impurity.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m2-l3-20261228",
+  "course_code": "CHM 108",
+  "module_position": 2,
+  "module_title": "Preliminary tests",
+  "lesson_position": 3,
+  "title": "Boiling point",
+  "objective": "Measure the boiling point of a small amount of liquid, and explain what affects it.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What boiling point means"
+   },
+   {
+    "type": "paragraph",
+    "text": "A liquid boils when its vapour pressure equals the pressure around it. At high places the air pressure is lower, so liquids boil at a lower temperature. Always record the air pressure, or at least say where the measurement was made. Tables usually give values at 760 mmHg (101.3 kPa)."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Small-scale method (Siwoloboff)"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Put a few drops of the liquid in a small tube.",
+     "Stand a capillary tube in it, closed at the top end and open at the bottom.",
+     "Attach the tube to a thermometer and heat it slowly in an oil bath.",
+     "Bubbles come slowly from the capillary, then in a rapid, steady stream.",
+     "Stop heating. Read the temperature at the moment when the bubbles stop and liquid just enters the capillary. This is the boiling point."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "The reason is simple. When the liquid enters, the vapour pressure inside the capillary has just become equal to the pressure outside."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the value suggests"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Within a family, a longer chain gives a higher boiling point.",
+     "Hydrogen bonds raise it: ethanol boils at 78 °C, and propane, with a similar mass, at −42 °C.",
+     "Branching lowers it."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Impurities",
+    "text": "A dissolved solid raises the boiling point. A mixture of two liquids usually boils over a range. A few mixtures boil at a fixed temperature, so a fixed boiling point is not by itself proof of purity."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Using a range",
+    "text": "A liquid that should be pure propanone (56 °C) starts to boil at 56 °C but climbs to 70 °C. Something less volatile is mixed with it. Distil it, and collect only what comes over near 56 °C."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In the small-scale method, when is the boiling point read?",
+    "options": [
+     "When the first bubble appears",
+     "When the bubbles stop and liquid just enters the capillary",
+     "When all the liquid is gone",
+     "When the oil bath boils"
+    ],
+    "correct_index": 1,
+    "explanation": "The vapour pressure then equals the outside pressure.",
+    "option_explanations": {
+     "0": "The first bubbles are mostly air that expands.",
+     "1": "The vapour pressure then equals the outside pressure.",
+     "2": "It is too late by then.",
+     "3": "The bath must not boil."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Boiling point depends on air pressure, chain length, hydrogen bonds and branching. Read it as the bubbles stop."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "When does a liquid boil?",
+    "back": "When its vapour pressure equals the pressure around it.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens to boiling point at high places?",
+    "back": "It falls.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does branching raise or lower boiling point?",
+    "back": "It lowers it.",
+    "tag": "focus"
+   },
+   {
+    "front": "Effect of a dissolved solid on boiling point?",
+    "back": "It raises it.",
+    "tag": "focus"
+   },
+   {
+    "front": "Standard pressure for boiling points in tables?",
+    "back": "760 mmHg (101.3 kPa).",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m3-l1-20261228",
+  "course_code": "CHM 108",
+  "module_position": 3,
+  "module_title": "Solubility and elemental tests",
+  "lesson_position": 1,
+  "title": "Solubility tests",
+  "objective": "Use water, alkali and acid to place an unknown in the right class.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why solubility is so useful"
+   },
+   {
+    "type": "paragraph",
+    "text": "Solubility tests need no special equipment and quickly show whether an unknown is acidic, basic or neutral. Use about 0.1 g of solid or 3 drops of liquid with 3 cm³ of solvent. Add the solvent in small amounts, and shake each time."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The order of tests"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Water. Small molecules that form hydrogen bonds dissolve, roughly up to four or five carbons. If the unknown dissolves, test the solution with litmus.",
+     "If it does not dissolve in water, try 5% sodium hydroxide. Acids dissolve because they form salts.",
+     "If it dissolves in NaOH, try 5% sodium hydrogentrioxocarbonate(IV). Carboxylic acids dissolve with fizzing. Most phenols do not, because they are weaker acids.",
+     "If it does not dissolve in NaOH, try 5% hydrochloric acid. Amines dissolve because they form salts.",
+     "If it dissolves in none of these, it is neutral. Try cold concentrated H₂SO₄. Alkenes and most neutral compounds that contain oxygen dissolve or react. Alkanes and alkyl halides do not."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why it works"
+   },
+   {
+    "type": "paragraph",
+    "text": "Benzoic acid hardly dissolves in cold water. With NaOH it becomes sodium benzoate, which is ionic and dissolves easily. Add hydrochloric acid, and white benzoic acid comes back. This return is a good check that a real reaction with alkali took place."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Separating a mixture",
+    "text": "A mixture of benzoic acid and naphthalene is dissolved in ether and shaken with NaOH solution. The acid moves to the water layer as its salt, and naphthalene stays in the ether. Separate the layers. Add HCl to the water layer, and benzoic acid forms as crystals. Evaporate the ether to get naphthalene."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An unknown does not dissolve in water. It dissolves in 5% NaOH, but not in 5% NaHCO₃. What is it most likely to be?",
+    "options": [
+     "A carboxylic acid",
+     "A phenol",
+     "An amine",
+     "An alkane"
+    ],
+    "correct_index": 1,
+    "explanation": "It is acidic enough for NaOH, but usually not for NaHCO₃.",
+    "option_explanations": {
+     "0": "It would also dissolve in NaHCO₃, with fizzing.",
+     "1": "It is acidic enough for NaOH, but usually not for NaHCO₃.",
+     "2": "It would dissolve in dilute HCl, not in NaOH.",
+     "3": "It would dissolve in neither."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "NaOH and NaHCO₃: carboxylic acid. NaOH only: phenol. HCl: amine. None of them: neutral."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Class of a compound soluble in 5% HCl but not in water?",
+    "back": "A base, usually an amine.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you tell a carboxylic acid from most phenols?",
+    "back": "Only the acid fizzes with NaHCO₃.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why does benzoic acid dissolve in NaOH?",
+    "back": "It forms an ionic salt.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you get benzoic acid back from its salt?",
+    "back": "Add hydrochloric acid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which compounds do not dissolve even in cold concentrated H₂SO₄?",
+    "back": "Alkanes and alkyl halides.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m3-l2-20261228",
+  "course_code": "CHM 108",
+  "module_position": 3,
+  "module_title": "Solubility and elemental tests",
+  "lesson_position": 2,
+  "title": "Testing for nitrogen, sulphur and halogens",
+  "objective": "Carry out and interpret the sodium fusion and Beilstein tests.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making the fusion solution"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "The demonstrator puts a small, dry piece of sodium in an ignition tube and warms it until it melts.",
+     "A little of the compound is added, and the tube is heated to red heat.",
+     "The hot tube is plunged into distilled water in a mortar, behind a safety screen. It breaks.",
+     "The mixture is ground, boiled and filtered. The clear, colourless filtrate is used for the tests."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "A yellow or brown filtrate shows that the fusion was not complete. Do it again."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tests on the filtrate"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nitrogen: add fresh iron(II) tetraoxosulphate(VI), boil and cool, then add dilute H₂SO₄. A deep blue colour or precipitate is positive.",
+     "Sulphur: add sodium nitroprusside. A violet colour is positive. Or acidify with ethanoic acid and add lead(II) ethanoate. A black precipitate is positive.",
+     "Halogen: acidify with dilute HNO₃, boil to remove HCN and H₂S, then add AgNO₃. Look at the colour, and add ammonia solution."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Telling the halides apart"
+   },
+   {
+    "type": "list",
+    "items": [
+     "AgCl: white, and dissolves in dilute ammonia.",
+     "AgBr: cream, and dissolves only in concentrated ammonia.",
+     "AgI: yellow, and does not dissolve in ammonia."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Beilstein's test"
+   },
+   {
+    "type": "paragraph",
+    "text": "Heat a copper wire until the flame shows no colour. Touch it to the compound and heat again. A green or blue-green flame suggests chlorine, bromine or iodine, because copper halides are volatile. It is quick but not certain, since some compounds without halogen also give green. It does not detect fluorine."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Interpreting a set of results",
+    "text": "The filtrate gives a blue colour with iron(II), no violet with nitroprusside, and a white precipitate with silver ions that dissolves in dilute ammonia. So nitrogen and chlorine are present, and sulphur is absent."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is the filtrate boiled with dilute HNO₃ before AgNO₃ is added?",
+    "options": [
+     "To remove cyanide and sulphide ions",
+     "To make the solution alkaline",
+     "To dissolve silver chloride",
+     "To form more halide ions"
+    ],
+    "correct_index": 0,
+    "explanation": "They would also give precipitates with silver ions.",
+    "option_explanations": {
+     "0": "They would also give precipitates with silver ions.",
+     "1": "The acid makes it acidic.",
+     "2": "Silver chloride does not dissolve in dilute HNO₃.",
+     "3": "The halide is already in solution."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fusion makes ions. Blue shows N, violet or black shows S, and silver halides show Cl, Br or I. Ammonia separates the three."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Colour of nitroprusside with sulphide?",
+    "back": "Violet.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which silver halide dissolves in dilute ammonia?",
+    "back": "Silver chloride.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which silver halide does not dissolve in concentrated ammonia?",
+    "back": "Silver iodide.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a green flame in Beilstein's test suggest?",
+    "back": "Chlorine, bromine or iodine.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a brown fusion filtrate show?",
+    "back": "The fusion was not complete.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l1-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 1,
+  "title": "Testing for unsaturation",
+  "objective": "Use bromine and cold potassium tetraoxomanganate(VII) to detect C=C and C≡C.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two tests"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Bromine test: dissolve 2 drops of the unknown in 1 cm³ of a suitable solvent. Add dilute bromine solution drop by drop and shake. The red-brown colour disappears quickly if C=C or C≡C is present, and no HBr fumes are seen.",
+     "Baeyer's test: add cold, dilute potassium tetraoxomanganate(VII) drop by drop. The purple colour disappears and a brown precipitate of MnO₂ forms."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why two?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each test has false positives. Phenols and phenylamine also remove the colour of bromine, usually with a white precipitate and HBr. Aldehydes and some alcohols can remove the colour of tetraoxomanganate(VII). If both tests are positive, and the solubility tests show a neutral compound without oxygen, an alkene or alkyne is likely."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Benzene behaves differently"
+   },
+   {
+    "type": "paragraph",
+    "text": "Benzene does not remove the colour of bromine under these conditions, although its formula suggests double bonds. Its six pi electrons are spread round the ring, which makes it unusually stable. It needs a catalyst, such as iron(III) bromide, and it reacts by substitution."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Terminal alkynes"
+   },
+   {
+    "type": "paragraph",
+    "text": "An alkyne with a hydrogen on the triple bond gives a white precipitate with ammoniacal silver trioxonitrate(V). Destroy the precipitate with dilute acid while it is still wet, because it can explode when dry."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Cyclohexane, cyclohexene or benzene?",
+    "text": "All three are colourless liquids. Cyclohexene removes the colour of bromine at once. The other two do not. Burn a drop of each of those: benzene gives far more soot than cyclohexane. (Benzene causes cancer, so in a teaching laboratory methylbenzene is used in its place.)"
+   },
+   {
+    "type": "checkpoint",
+    "question": "An unknown removes the colour of bromine and gives a white precipitate at the same time. What is it most likely to be?",
+    "options": [
+     "An alkane",
+     "An alkene",
+     "A phenol",
+     "An ether"
+    ],
+    "correct_index": 2,
+    "explanation": "It forms white 2,4,6-tribromophenol.",
+    "option_explanations": {
+     "0": "It does not react quickly with bromine.",
+     "1": "It removes the colour without a white precipitate.",
+     "2": "It forms white 2,4,6-tribromophenol.",
+     "3": "Simple ethers do not react quickly with bromine."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fast loss of bromine colour and a brown precipitate in Baeyer's test point to C=C or C≡C. Watch for phenols, amines and aldehydes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is seen in a positive Baeyer's test?",
+    "back": "The purple colour goes and a brown precipitate forms.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does benzene remove the colour of bromine without a catalyst?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "White precipitate with bromine water suggests?",
+    "back": "A phenol or an aromatic amine.",
+    "tag": "focus"
+   },
+   {
+    "front": "Test for a terminal alkyne?",
+    "back": "White precipitate with ammoniacal silver trioxonitrate(V).",
+    "tag": "focus"
+   },
+   {
+    "front": "Why do both unsaturation tests?",
+    "back": "Each one has false positives.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l2-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 2,
+  "title": "Testing for alcohols and phenols",
+  "objective": "Detect the –OH group, and tell primary, secondary and tertiary alcohols and phenols apart.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Finding an alcohol"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Sodium: a small piece added to the dry liquid gives bubbles of hydrogen. Water and acids do this too, so the sample must be dry and neutral.",
+     "Ester test: warm with ethanoic acid and a drop of concentrated H₂SO₄, then pour into sodium carbonate solution. A sweet, fruity smell suggests an alcohol.",
+     "Acidified potassium heptaoxodichromate(VI): primary and secondary alcohols turn it from orange to green when warmed. Tertiary alcohols do not."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Which class? The Lucas test"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lucas reagent is anhydrous zinc chloride in concentrated hydrochloric acid. The alcohol becomes an alkyl chloride, which does not dissolve, so the mixture goes cloudy."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Tertiary: cloudy at once.",
+     "Secondary: cloudy in about 5 minutes.",
+     "Primary: no cloudiness at room temperature."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "The test works only for alcohols that dissolve in the reagent, roughly up to six carbons."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The iodoform test"
+   },
+   {
+    "type": "paragraph",
+    "text": "Warm the unknown with iodine and sodium hydroxide. Pale yellow crystals with an antiseptic smell show CH₃CH(OH)– or CH₃CO– joined to hydrogen or carbon. Ethanol is the only primary alcohol that gives it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Phenols"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Neutral iron(III) chloride: a violet, blue or green colour. Ordinary alcohols do not give it.",
+     "Bromine water: the colour goes, and a white precipitate forms.",
+     "NaOH: dissolves. NaHCO₃: usually no fizzing."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three alcohols, C₄H₁₀O",
+    "text": "P goes cloudy at once with Lucas reagent. Q takes five minutes. R stays clear. P is tertiary, 2-methylpropan-2-ol. Q is secondary, butan-2-ol. R is primary. Check: only P fails to turn acidified heptaoxodichromate(VI) green, and only Q gives iodoform."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which reagent gives a violet colour with phenol but not with ethanol?",
+    "options": [
+     "Neutral iron(III) chloride",
+     "Lucas reagent",
+     "Sodium hydrogentrioxocarbonate(IV)",
+     "Tollens' reagent"
+    ],
+    "correct_index": 0,
+    "explanation": "It forms a coloured complex with phenols.",
+    "option_explanations": {
+     "0": "It forms a coloured complex with phenols.",
+     "1": "It is used to compare alcohols.",
+     "2": "Neither gives a clear reaction.",
+     "3": "It is a test for aldehydes."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lucas: tertiary at once, secondary in minutes, primary not. Dichromate: primary and secondary go green. Iron(III) chloride colours phenols."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is in Lucas reagent?",
+    "back": "Anhydrous zinc chloride in concentrated HCl.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which alcohols turn acidified dichromate green?",
+    "back": "Primary and secondary.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does iodoform look like?",
+    "back": "Pale yellow crystals.",
+    "tag": "focus"
+   },
+   {
+    "front": "Test for a phenol?",
+    "back": "Violet, blue or green colour with neutral iron(III) chloride.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which primary alcohol gives the iodoform test?",
+    "back": "Ethanol.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l3-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 3,
+  "title": "Testing for aldehydes and ketones",
+  "objective": "Detect a carbonyl group and decide whether the compound is an aldehyde or a ketone.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Is there a carbonyl group?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Add a few drops of the unknown to 2,4-dinitrophenylhydrazine solution (Brady's reagent). A yellow, orange or red precipitate shows an aldehyde or ketone. Acids, esters and amides also contain C=O, but do not give this precipitate. The precipitate can be recrystallised, and its melting point can be compared with tables to name the compound."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Aldehyde or ketone?"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Tollens' reagent: must be freshly made, in a very clean tube. Add ammonia solution to silver trioxonitrate(V) until the brown precipitate just dissolves. Add the unknown and warm in a water bath. A silver mirror shows an aldehyde.",
+     "Fehling's solution: mix equal volumes of A and B, add the unknown, and heat in boiling water. Blue changes to a brick-red precipitate of Cu₂O with aliphatic aldehydes. Aromatic aldehydes do not react.",
+     "Schiff's reagent: a magenta colour forms quickly in the cold with an aldehyde."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "In each case the aldehyde is easily oxidised to an acid and the reagent is reduced. Ketones are not oxidised under these mild conditions."
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Do not keep Tollens' reagent",
+    "text": "On standing it can form an explosive solid. Make it just before use. After the test, add dilute acid and wash it away as you are told."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Methyl ketones"
+   },
+   {
+    "type": "paragraph",
+    "text": "Propanone and other ketones with CH₃CO– give yellow crystals in the iodoform test. Pentan-3-one does not. Among aldehydes, only ethanal gives it."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Naming three liquids",
+    "text": "X, Y and Z all give an orange precipitate with Brady's reagent. Only X gives a silver mirror. Y gives iodoform and Z does not. X is an aldehyde, Y is a methyl ketone, and Z is a ketone without CH₃CO–."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A compound gives an orange precipitate with Brady's reagent and a silver mirror with Tollens', but no change with Fehling's. What could it be?",
+    "options": [
+     "Ethanal",
+     "Benzaldehyde",
+     "Propanone",
+     "Ethanoic acid"
+    ],
+    "correct_index": 1,
+    "explanation": "Aromatic aldehydes reduce Tollens' reagent but not Fehling's solution.",
+    "option_explanations": {
+     "0": "It gives a red precipitate with Fehling's solution.",
+     "1": "Aromatic aldehydes reduce Tollens' reagent but not Fehling's solution.",
+     "2": "It gives no silver mirror.",
+     "3": "It gives no precipitate with Brady's reagent."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Brady's reagent finds C=O in aldehydes and ketones. Tollens', Fehling's and Schiff's pick out aldehydes. Iodoform picks out CH₃CO–."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does Brady's reagent detect?",
+    "back": "Aldehydes and ketones.",
+    "tag": "focus"
+   },
+   {
+    "front": "Positive result with Tollens' reagent?",
+    "back": "A silver mirror.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which aldehydes do not reduce Fehling's solution?",
+    "back": "Aromatic aldehydes, such as benzaldehyde.",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour with Schiff's reagent and an aldehyde?",
+    "back": "Magenta.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which aldehyde gives iodoform?",
+    "back": "Ethanal.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l4-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 4,
+  "title": "Testing for carboxylic acids and esters",
+  "objective": "Confirm a carboxylic acid, and detect and hydrolyse an ester.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Carboxylic acids"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Damp blue litmus turns red.",
+     "Sodium hydrogentrioxocarbonate(IV): brisk fizzing. The gas turns limewater milky. This is the key test.",
+     "Warm with ethanol and a little concentrated H₂SO₄: the fruity smell of an ester.",
+     "Neutral iron(III) chloride: ethanoates and methanoates give a deep red colour, and benzoates give a buff precipitate."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Methanoic acid is special. It contains –CHO as part of its structure, so it also reduces Tollens' reagent. Other simple carboxylic acids do not."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Esters"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Smell: sweet or fruity.",
+     "Hydroxamic acid test: warm with hydroxylamine hydrochloride and alkali, cool, acidify and add iron(III) chloride. A deep red or purple colour is positive.",
+     "Hydrolysis: heat under reflux with NaOH solution. The oily layer and the smell go."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Hydrolysis gives the salt of the acid and an alcohol. Distil off the alcohol and test it. Then add HCl to what remains, to set the acid free, and identify each part. An ester is best named from its two parts."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Working out an ester",
+    "text": "An ester is boiled with NaOH. The distillate turns acidified dichromate green and gives iodoform. It is ethanol. When HCl is added to the remaining solution, white crystals form that melt at 122 °C. They are benzoic acid. The ester is ethyl benzoate."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which simple carboxylic acid also gives a silver mirror with Tollens' reagent?",
+    "options": [
+     "Ethanoic acid",
+     "Methanoic acid",
+     "Propanoic acid",
+     "Benzoic acid"
+    ],
+    "correct_index": 1,
+    "explanation": "Its structure, HCOOH, includes –CHO, so it can be oxidised.",
+    "option_explanations": {
+     "0": "It has no –CHO part.",
+     "1": "Its structure, HCOOH, includes –CHO, so it can be oxidised.",
+     "2": "It has no –CHO part.",
+     "3": "It has no –CHO part."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fizzing with NaHCO₃ marks an acid. A fruity smell and hydrolysis to an acid and an alcohol mark an ester."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Key test for a carboxylic acid?",
+    "back": "CO₂ with sodium hydrogentrioxocarbonate(IV).",
+    "tag": "focus"
+   },
+   {
+    "front": "Which acid reduces Tollens' reagent?",
+    "back": "Methanoic acid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Products when an ester is boiled with NaOH?",
+    "back": "The sodium salt of the acid, and an alcohol.",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour of the hydroxamic acid test for esters?",
+    "back": "Deep red or purple.",
+    "tag": "focus"
+   },
+   {
+    "front": "Melting point of benzoic acid?",
+    "back": "About 122 °C.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l5-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 5,
+  "title": "Testing for amines and amides",
+  "objective": "Detect amines, tell their classes apart, and recognise amides.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "First clues"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nitrogen in the fusion test, a fishy or ammonia-like smell, and solubility in dilute HCl all point to an amine. Amines that dissolve in water turn red litmus blue. Phenylamine is too weak a base to do so clearly, but it still dissolves in dilute HCl."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nitrous acid test"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dissolve the amine in dilute HCl and cool it in ice to 0 to 5 °C. Add cold sodium dioxonitrate(III) (sodium nitrite) solution."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Primary aliphatic: bubbles of nitrogen at once.",
+     "Primary aromatic: a clear solution of a diazonium salt in the cold. Added to alkaline 2-naphthol, it gives an orange or red azo dye.",
+     "Secondary: a yellow oil."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "The yellow oils are dangerous",
+    "text": "They are nitrosamines, and many cause cancer. Your lecturer may show this result or only describe it. Do not try it with secondary amines on your own."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hinsberg's test"
+   },
+   {
+    "type": "paragraph",
+    "text": "Shake the amine with benzenesulphonyl chloride and NaOH solution. A primary amine gives a product that dissolves in the alkali and comes out when acid is added. A secondary amine gives a solid that does not dissolve in alkali. A tertiary amine gives no such product, and can be dissolved in acid afterwards."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Amides"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simple amides are neutral and do not dissolve in dilute HCl as amines do. Boil an amide with NaOH: ammonia is given off, which turns damp red litmus blue. An ammonium salt gives ammonia even in the cold with NaOH, so test in the cold first."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Solid with nitrogen, but which kind?",
+    "text": "A white solid contains nitrogen. It is neutral and gives no ammonia with cold NaOH, but gives ammonia on boiling. It is not an ammonium salt and not a simple amine. It is probably an amide, such as ethanamide or benzamide."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which compound gives an orange-red dye when treated with cold nitrous acid and then alkaline 2-naphthol?",
+    "options": [
+     "Ethylamine",
+     "Phenylamine",
+     "Diethylamine",
+     "Ethanamide"
+    ],
+    "correct_index": 1,
+    "explanation": "Primary aromatic amines give stable diazonium salts in the cold, and these form azo dyes.",
+    "option_explanations": {
+     "0": "Its diazonium salt breaks down at once to nitrogen.",
+     "1": "Primary aromatic amines give stable diazonium salts in the cold, and these form azo dyes.",
+     "2": "It is secondary and gives a yellow oil.",
+     "3": "It is an amide and does not form an azo dye."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amines dissolve in HCl. Nitrous acid gives nitrogen, a dye or a yellow oil. Amides give ammonia only on boiling with NaOH."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which solvent shows that an unknown is an amine?",
+    "back": "Dilute HCl.",
+    "tag": "focus"
+   },
+   {
+    "front": "Test for a primary aromatic amine?",
+    "back": "Cold nitrous acid, then alkaline 2-naphthol: orange-red dye.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does an amide give with boiling NaOH?",
+    "back": "Ammonia.",
+    "tag": "focus"
+   },
+   {
+    "front": "How does an ammonium salt differ from an amide with NaOH?",
+    "back": "It gives ammonia in the cold.",
+    "tag": "focus"
+   },
+   {
+    "front": "Temperature for making diazonium salts?",
+    "back": "0 to 5 °C.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m4-l6-20261228",
+  "course_code": "CHM 108",
+  "module_position": 4,
+  "module_title": "Tests for functional groups",
+  "lesson_position": 6,
+  "title": "Identifying an unknown step by step",
+  "objective": "Plan and carry out a full identification of an unknown organic compound.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A plan that saves time"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Describe it: state, colour, smell. Purify it if it looks mixed.",
+     "Ignition test: soot, ash or charring.",
+     "Melting or boiling point.",
+     "Solubility tests: acid, phenol, base or neutral.",
+     "Elements: N, S, halogens.",
+     "Functional group tests, chosen from what you already know.",
+     "A confirming test, or a derivative with a known melting point."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Do not run every test on every unknown. Each result should cut down the choices. An unknown that contains no nitrogen cannot be an amine or an amide, so leave out those tests."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From clue to test"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Dissolves in NaHCO₃: go to the tests for carboxylic acids.",
+     "Dissolves in NaOH only: go to iron(III) chloride and bromine water.",
+     "Dissolves in HCl: go to nitrous acid.",
+     "Neutral and soluble in concentrated H₂SO₄: try Brady's reagent first, then alcohol, ester and unsaturation tests.",
+     "Not soluble in concentrated H₂SO₄: alkane or alkyl halide. Use the halogen result."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Derivatives"
+   },
+   {
+    "type": "paragraph",
+    "text": "A derivative is a solid made from the unknown, with a sharp melting point listed in tables. Aldehydes and ketones give 2,4-dinitrophenylhydrazones, and acids give amides. If the melting points of the unknown and of its derivative both match, the identification is strong."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A full case",
+    "text": "A colourless liquid boils at 56 °C and burns with little soot. It mixes with water, and the solution is neutral. There is no N, S or halogen. Brady's reagent gives a yellow-orange precipitate, so C=O is present. Tollens' gives no mirror, so it is a ketone. Iodoform is positive, so CH₃CO– is present. It is propanone. Five pieces of evidence agree."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An unknown is neutral, contains no nitrogen, sulphur or halogen, and gives no precipitate with Brady's reagent. It turns acidified heptaoxodichromate(VI) green. Which class fits best?",
+    "options": [
+     "Ketone",
+     "Primary or secondary alcohol",
+     "Tertiary alcohol",
+     "Alkane"
+    ],
+    "correct_index": 1,
+    "explanation": "These are oxidised, and do not react with Brady's reagent.",
+    "option_explanations": {
+     "0": "It would give a precipitate with Brady's reagent.",
+     "1": "These are oxidised, and do not react with Brady's reagent.",
+     "2": "It is not oxidised under these conditions.",
+     "3": "It is not oxidised by this reagent."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "General to particular: look, burn, melt or boil, dissolve, find elements, test groups, confirm. Let each result choose the next test."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First chemical step in sorting an unknown?",
+    "back": "Solubility tests in water, NaOH, NaHCO₃ and HCl.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a derivative?",
+    "back": "A solid made from the unknown, with a sharp melting point listed in tables.",
+    "tag": "focus"
+   },
+   {
+    "front": "Solid derivative of a ketone?",
+    "back": "A 2,4-dinitrophenylhydrazone.",
+    "tag": "focus"
+   },
+   {
+    "front": "Next step if an unknown dissolves in NaHCO₃?",
+    "back": "Tests for carboxylic acids.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why not run every test?",
+    "back": "Each result should narrow the choices, which saves time and sample.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m5-l1-20261228",
+  "course_code": "CHM 108",
+  "module_position": 5,
+  "module_title": "Volumetric analysis",
+  "lesson_position": 1,
+  "title": "Molar mass of an organic acid by titration",
+  "objective": "Use a titration to find the molar mass and basicity of an organic acid.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From a solid to a number"
+   },
+   {
+    "type": "paragraph",
+    "text": "An unknown organic acid is weighed, dissolved in water and titrated with sodium hydroxide of known concentration. Phenolphthalein is used, because the salt of a weak acid and a strong base is slightly alkaline at the end point. The colour changes from colourless to a pale pink that lasts about 30 seconds."
+   },
+   {
+    "type": "paragraph",
+    "text": "Basicity is the number of hydrogens in one molecule that react with alkali. Ethanoic acid has a basicity of 1 and ethanedioic (oxalic) acid of 2."
+   },
+   {
+    "type": "equation",
+    "expression": "M=\\frac{m}{n}",
+    "reading": "Molar mass equals mass over amount in moles."
+   },
+   {
+    "type": "worked_example",
+    "title": "A monobasic acid",
+    "problem": "1.22 g of a monobasic acid HA is dissolved in ethanol and water. It needs 25.0 cm³ of 0.400 mol dm⁻³ NaOH. Find its molar mass.",
+    "steps": [
+     {
+      "calculation": "\\frac{25.0}{1000}\\times 0.400=0.0100",
+      "explanation": "Moles of NaOH. HA and NaOH react 1 : 1, so this is also the moles of acid."
+     },
+     {
+      "calculation": "\\frac{1.22}{0.0100}=122",
+      "explanation": "Mass divided by moles, in g/mol."
+     }
+    ],
+    "answer": "122\\ \\mathrm{g\\ mol^{-1}}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Benzoic acid, C₆H₅COOH, has a molar mass of 122 g/mol. With a melting point of 122 °C as well, the identification is strong."
+   },
+   {
+    "type": "worked_example",
+    "title": "A dibasic acid",
+    "problem": "A solution contains 6.30 g dm⁻³ of a hydrated acid H₂A·xH₂O. 25.0 cm³ needs 25.0 cm³ of 0.100 mol dm⁻³ NaOH. The mass of H₂A is 90 g/mol. Find x. (H₂O = 18)",
+    "steps": [
+     {
+      "calculation": "\\frac{25.0}{1000}\\times 0.100=0.00250",
+      "explanation": "Moles of NaOH."
+     },
+     {
+      "calculation": "0.00250\\div 2=0.00125",
+      "explanation": "The equation is H₂A + 2NaOH, so the moles of acid are half."
+     },
+     {
+      "calculation": "0.00125\\times\\frac{1000}{25.0}=0.0500",
+      "explanation": "Concentration of the acid, in mol dm⁻³."
+     },
+     {
+      "calculation": "\\frac{6.30}{0.0500}=126",
+      "explanation": "Molar mass of the hydrated acid."
+     },
+     {
+      "calculation": "\\frac{126-90}{18}=2",
+      "explanation": "The extra mass is water."
+     }
+    ],
+    "answer": "x=2"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "A common slip",
+    "text": "For a dibasic acid, divide the moles of NaOH by 2. If your molar mass comes out at half of what you expect, this is probably why."
+   },
+   {
+    "type": "checkpoint",
+    "question": "0.60 g of a monobasic acid needs 20.0 cm³ of 0.50 mol dm⁻³ NaOH. What is its molar mass?",
+    "options": [
+     "60 g/mol",
+     "120 g/mol",
+     "30 g/mol",
+     "6.0 g/mol"
+    ],
+    "correct_index": 0,
+    "explanation": "0.0200 × 0.50 = 0.010 mol, and 0.60 ÷ 0.010 = 60.",
+    "option_explanations": {
+     "0": "0.0200 × 0.50 = 0.010 mol, and 0.60 ÷ 0.010 = 60.",
+     "1": "This would be right for a dibasic acid.",
+     "2": "This doubles the moles of acid.",
+     "3": "This has the decimal point in the wrong place."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Find moles of NaOH, divide by the basicity, and divide the mass by the moles of acid."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Indicator for a weak acid with NaOH?",
+    "back": "Phenolphthalein.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is basicity?",
+    "back": "The number of hydrogens in one acid molecule that react with alkali.",
+    "tag": "focus"
+   },
+   {
+    "front": "Moles of H₂A that react with 0.02 mol NaOH?",
+    "back": "0.01 mol.",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula for molar mass?",
+    "back": "Mass ÷ moles.",
+    "tag": "focus"
+   },
+   {
+    "front": "Basicity of ethanedioic acid?",
+    "back": "2.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m5-l2-20261228",
+  "course_code": "CHM 108",
+  "module_position": 5,
+  "module_title": "Volumetric analysis",
+  "lesson_position": 2,
+  "title": "Back titration: aspirin and esters",
+  "objective": "Explain when a back titration is used, and calculate purity from one.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why go backwards?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Some substances react slowly, or do not dissolve in water, so a direct titration is not possible. In a back titration you add a known excess of a reagent, let the reaction finish, and titrate what is left. The amount used up is the amount added minus the amount left."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Aspirin"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aspirin (2-ethanoyloxybenzoic acid) has an acid group and an ester group. When it is heated with excess NaOH, both react, so one mole of aspirin uses two moles of NaOH. The excess NaOH is titrated with standard acid, with phenol red or phenolphthalein as the indicator."
+   },
+   {
+    "type": "worked_example",
+    "title": "Purity of a tablet",
+    "problem": "A tablet is heated with 50.0 cm³ of 0.100 mol dm⁻³ NaOH. The excess needs 18.0 cm³ of 0.100 mol dm⁻³ HCl. Find the mass of aspirin. (Molar mass 180 g/mol)",
+    "steps": [
+     {
+      "calculation": "\\frac{50.0}{1000}\\times 0.100=0.00500",
+      "explanation": "Moles of NaOH added."
+     },
+     {
+      "calculation": "\\frac{18.0}{1000}\\times 0.100=0.00180",
+      "explanation": "Moles of NaOH left, because HCl and NaOH react 1 : 1."
+     },
+     {
+      "calculation": "0.00500-0.00180=0.00320",
+      "explanation": "Moles of NaOH that reacted with aspirin."
+     },
+     {
+      "calculation": "0.00320\\div 2=0.00160",
+      "explanation": "Two moles of NaOH for each mole of aspirin."
+     },
+     {
+      "calculation": "0.00160\\times 180=0.288",
+      "explanation": "Mass of aspirin, in grams."
+     }
+    ],
+    "answer": "0.288\\ \\mathrm{g}\\ \\text{or}\\ 288\\ \\mathrm{mg}"
+   },
+   {
+    "type": "paragraph",
+    "text": "If the label says 300 mg, the tablet contains 288 ÷ 300 × 100 = 96% of the stated amount."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Good practice"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Run a blank: heat the same volume of NaOH with no tablet and titrate it. This corrects for NaOH lost to carbon dioxide in the air.",
+     "Do not boil hard, since liquid may splash out.",
+     "Cool before titrating.",
+     "Tablets contain a binder that may not dissolve. It does not matter if it does not react."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Esters: saponification",
+    "text": "The same method finds how much ester is in an oil. The oil is heated with excess KOH in ethanol, and the rest of the KOH is titrated with acid. The saponification value is the number of milligrams of KOH needed for one gram of oil or fat. Fats with shorter chains have higher values."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a back titration, 0.010 mol of NaOH is added, and 0.004 mol is left. The substance reacts with NaOH in a 1 : 2 ratio. How many moles of the substance were present?",
+    "options": [
+     "0.003 mol",
+     "0.006 mol",
+     "0.012 mol",
+     "0.002 mol"
+    ],
+    "correct_index": 0,
+    "explanation": "0.010 − 0.004 = 0.006, and 0.006 ÷ 2 = 0.003.",
+    "option_explanations": {
+     "0": "0.010 − 0.004 = 0.006, and 0.006 ÷ 2 = 0.003.",
+     "1": "This is the NaOH used, not yet divided by 2.",
+     "2": "This multiplies by 2 when it should divide.",
+     "3": "This uses the NaOH that was left."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Added minus left equals used. Then use the mole ratio, then the molar mass. A blank corrects for losses."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "When is a back titration used?",
+    "back": "When a substance reacts slowly or does not dissolve in water.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find the amount of reagent used up?",
+    "back": "Amount added minus amount left.",
+    "tag": "focus"
+   },
+   {
+    "front": "Moles of NaOH per mole of aspirin when heated?",
+    "back": "2.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a blank for?",
+    "back": "It corrects for losses and impurities in the reagents.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the saponification value?",
+    "back": "Milligrams of KOH needed for one gram of fat or oil.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ },
+ {
+  "logical_key": "chm108-m5-l3-20261228",
+  "course_code": "CHM 108",
+  "module_position": 5,
+  "module_title": "Volumetric analysis",
+  "lesson_position": 3,
+  "title": "Vitamin C by iodine titration",
+  "objective": "Use iodine to find the amount of vitamin C in a tablet or juice.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The reaction"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vitamin C (ascorbic acid, C₆H₈O₆) is a reducing agent. Iodine oxidises it, and one mole of vitamin C reacts with one mole of iodine: C₆H₈O₆ + I₂ → C₆H₆O₆ + 2HI. Starch is the indicator. As long as vitamin C remains, the iodine is used up at once. The first extra drop of iodine turns starch blue-black, and this is the end point."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Dissolve the tablet in freshly boiled and cooled distilled water, and make it up to 250 cm³ in a volumetric flask.",
+     "Pipette 25.0 cm³ into a conical flask. Add a little dilute acid and starch solution.",
+     "Titrate with standard iodine until a blue-black colour just stays.",
+     "Repeat until two results agree within 0.10 cm³."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Work quickly. Oxygen in the air also oxidises vitamin C, and heat and traces of copper speed this up. Boiled water contains less dissolved oxygen."
+   },
+   {
+    "type": "worked_example",
+    "title": "Vitamin C in a tablet",
+    "problem": "25.0 cm³ of the 250 cm³ solution needs 14.2 cm³ of 0.0200 mol dm⁻³ iodine. Find the mass in the tablet. (Molar mass 176 g/mol)",
+    "steps": [
+     {
+      "calculation": "\\frac{14.2}{1000}\\times 0.0200=0.000284",
+      "explanation": "Moles of iodine, which equals the moles of vitamin C in 25.0 cm³."
+     },
+     {
+      "calculation": "0.000284\\times 10=0.00284",
+      "explanation": "The flask holds ten times as much."
+     },
+     {
+      "calculation": "0.00284\\times 176=0.49984",
+      "explanation": "Mass in grams."
+     }
+    ],
+    "answer": "\\text{about}\\ 0.500\\ \\mathrm{g}\\ (500\\ \\mathrm{mg})"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Coloured juices",
+    "text": "The end point is hard to see in dark juice. Dilute the juice, or use a pale one, and compare with an untitrated sample beside it."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Does boiling destroy vitamin C?",
+    "text": "Take two equal portions of one orange's juice. Boil one for ten minutes, cool it, and make up the volume again with water. If the fresh juice needs 12.0 cm³ of iodine and the boiled juice 9.0 cm³, then a quarter of the vitamin C has been lost."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the end point when vitamin C is titrated with iodine and starch?",
+    "options": [
+     "Pink to colourless",
+     "Colourless to a lasting blue-black",
+     "Blue-black to colourless",
+     "Yellow to red"
+    ],
+    "correct_index": 1,
+    "explanation": "The first excess of iodine colours the starch.",
+    "option_explanations": {
+     "0": "This belongs to phenolphthalein in alkali titrated with acid.",
+     "1": "The first excess of iodine colours the starch.",
+     "2": "This is seen when iodine is titrated with thiosulphate.",
+     "3": "This belongs to methyl orange in acid."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vitamin C and iodine react 1 : 1. Starch turns blue-black at the first extra drop. Work fast, to avoid loss to the air."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Mole ratio of vitamin C to iodine?",
+    "back": "1 : 1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Indicator?",
+    "back": "Starch.",
+    "tag": "focus"
+   },
+   {
+    "front": "End point?",
+    "back": "Colourless to a lasting blue-black.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use boiled and cooled water?",
+    "back": "It contains less dissolved oxygen, which would oxidise vitamin C.",
+    "tag": "focus"
+   },
+   {
+    "front": "What kind of reagent is vitamin C?",
+    "back": "A reducing agent.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 108"
+ }
+]

@@ -1,0 +1,2960 @@
+[
+ {
+  "logical_key": "chm102-m1-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 1,
+  "module_title": "Carbon and its bonds",
+  "lesson_position": 1,
+  "title": "What organic chemistry is and why it matters",
+  "objective": "Explain how organic chemistry developed and why carbon forms so many compounds.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From living things to the laboratory"
+   },
+   {
+    "type": "paragraph",
+    "text": "Organic chemistry is the study of carbon compounds. Early chemists believed that substances from plants and animals could be made only with a \"vital force\" found in living things. In 1828 Friedrich Wöhler heated ammonium cyanate, a salt that was not thought of as organic, and obtained urea, a substance found in urine. This helped to weaken the vital force idea. Hermann Kolbe made ethanoic acid from its elements in the 1840s, which weakened it further."
+   },
+   {
+    "type": "paragraph",
+    "text": "A few carbon compounds are still studied with inorganic chemistry. They include carbon monoxide, carbon dioxide, trioxocarbonate(IV) salts (carbonates) and cyanides."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why carbon is special"
+   },
+   {
+    "type": "list",
+    "items": [
+     "It has four outer electrons, so it forms four covalent bonds.",
+     "It joins to itself in long chains, branches and rings. This is called catenation.",
+     "It forms single, double and triple bonds.",
+     "It bonds strongly to hydrogen, oxygen, nitrogen, sulphur and the halogens."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Where you meet it"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Fuels: petrol, kerosene and cooking gas.",
+     "Materials: plastics, nylon, rubber and paint.",
+     "Medicines: paracetamol, aspirin and many antimalarials.",
+     "Food and life: sugars, fats, proteins and DNA."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Counting carbon's bonds",
+    "text": "In methane, CH₄, carbon has four single bonds. In ethene, C₂H₄, each carbon has one double bond and two single bonds. In ethyne, C₂H₂, each has one triple bond and one single bond. The total is four every time. If a structure you draw gives carbon three or five bonds, check it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What did Wöhler's work of 1828 show?",
+    "options": [
+     "That all carbon compounds come from oil",
+     "That a substance made by living things could be prepared in a laboratory",
+     "That carbon forms four bonds",
+     "That diamond is made of carbon"
+    ],
+    "correct_index": 1,
+    "explanation": "He obtained urea from ammonium cyanate.",
+    "option_explanations": {
+     "0": "Oil had nothing to do with it.",
+     "1": "He obtained urea from ammonium cyanate.",
+     "2": "This idea came later, in the 1850s.",
+     "3": "This had been shown earlier by burning diamond."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Organic chemistry is the chemistry of carbon. Four bonds, catenation and multiple bonds give millions of compounds."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is catenation?",
+    "back": "The joining of atoms of the same element in chains or rings.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did Wöhler make in 1828?",
+    "back": "Urea, from ammonium cyanate.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many covalent bonds does carbon normally form?",
+    "back": "Four.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name two carbon compounds treated as inorganic.",
+    "back": "Any two: carbon monoxide, carbon dioxide, carbonates, cyanides.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was the vital force idea?",
+    "back": "That organic substances could be made only by living things.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m1-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 1,
+  "module_title": "Carbon and its bonds",
+  "lesson_position": 2,
+  "title": "Allotropes of carbon and fullerenes",
+  "objective": "Compare the allotropes of carbon, and describe fullerenes and their uses.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Same element, different structures"
+   },
+   {
+    "type": "paragraph",
+    "text": "Allotropes are different forms of the same element in the same physical state. Diamond, graphite and amorphous carbon have long been listed as forms of carbon. Fullerenes were discovered in 1985 by Harold Kroto, Robert Curl and Richard Smalley, who received the Nobel Prize in Chemistry in 1996. Many courses call fullerenes the fourth allotrope."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Diamond: each carbon is joined to four others in a giant three-dimensional network. It is very hard and does not conduct electricity.",
+     "Graphite: each carbon is joined to three others in flat layers. The fourth electron is free to move, so graphite conducts. The layers slide, so it is soft and slippery.",
+     "Fullerenes: closed cages of carbon atoms. Each carbon is joined to three others."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Buckminsterfullerene, C₆₀"
+   },
+   {
+    "type": "paragraph",
+    "text": "The best-known fullerene has 60 carbon atoms, arranged in 12 pentagons and 20 hexagons like the panels of a football. Unlike diamond and graphite, it is made of separate molecules, so it dissolves in some organic solvents, such as methylbenzene, and turns to vapour at a much lower temperature."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nanotubes and nanochemistry"
+   },
+   {
+    "type": "paragraph",
+    "text": "A nanotube is like a sheet of graphite one atom thick, rolled into a tube. Tubes can be thousands of times longer than they are wide. Nanochemistry deals with structures of about 1 to 100 nanometres. One nanometre is a millionth of a millimetre."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nanotubes make light, strong materials, for example in sports equipment.",
+     "They conduct electricity well, so they are studied for batteries and electronics.",
+     "Fullerenes are studied for carrying medicines and for solar cells.",
+     "Their very large surface area helps when they support catalysts."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Linking structure to use",
+    "text": "Why does a pencil write? Graphite's layers are held together by weak forces, so they slide off onto paper. Diamond has strong bonds in every direction, so it cuts glass instead. The atoms are the same. Only the arrangement differs."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which statement about C₆₀ is correct?",
+    "options": [
+     "It is a giant structure like diamond",
+     "It is a closed cage of 12 pentagons and 20 hexagons",
+     "It contains 60 different elements",
+     "Each carbon is joined to four others"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the football-like shape of buckminsterfullerene.",
+    "option_explanations": {
+     "0": "It is made of separate molecules.",
+     "1": "This is the football-like shape of buckminsterfullerene.",
+     "2": "It contains only carbon.",
+     "3": "In C₆₀ each carbon is joined to three others."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diamond is a hard network, graphite is made of sliding layers that conduct, and fullerenes are molecular cages. Nanotubes are strong, light and conducting."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What are allotropes?",
+    "back": "Different forms of the same element in the same physical state.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who discovered fullerenes?",
+    "back": "Kroto, Curl and Smalley, in 1985.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shapes in C₆₀?",
+    "back": "12 pentagons and 20 hexagons.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why does graphite conduct electricity?",
+    "back": "One electron from each carbon is free to move.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the size range in nanochemistry?",
+    "back": "About 1 to 100 nanometres.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m1-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 1,
+  "module_title": "Carbon and its bonds",
+  "lesson_position": 3,
+  "title": "Hybridisation and the shapes of molecules",
+  "objective": "Use hybridisation to explain the shape and bonds around a carbon atom.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mixing orbitals"
+   },
+   {
+    "type": "paragraph",
+    "text": "A carbon atom has the outer arrangement 2s² 2p². To explain its four bonds, we picture one 2s electron moving to the empty 2p orbital. The orbitals then mix to give new ones of equal energy. This mixing is called hybridisation."
+   },
+   {
+    "type": "list",
+    "items": [
+     "sp³: one s and three p orbitals mix. Four single bonds, tetrahedral, about 109.5°. Example: methane.",
+     "sp²: one s and two p orbitals mix. Three directions in a flat triangle, about 120°. Example: ethene.",
+     "sp: one s and one p orbital mix. Two directions in a straight line, 180°. Example: ethyne."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sigma and pi bonds"
+   },
+   {
+    "type": "paragraph",
+    "text": "A sigma (σ) bond forms when orbitals overlap end to end, along the line between the atoms. A pi (π) bond forms when p orbitals that were not mixed overlap side by side, above and below that line. A pi bond is weaker than a sigma bond, because side overlap is poorer. That is why alkenes react so easily."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Single bond: one σ.",
+     "Double bond: one σ and one π.",
+     "Triple bond: one σ and two π."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Counting bonds in propene",
+    "text": "Propene is CH₃–CH=CH₂. It has six C–H bonds, one C–C single bond and one C=C bond. Sigma bonds: 6 + 1 + 1 = 8. Pi bonds: 1. The CH₃ carbon is sp³, and the two carbons of the double bond are sp²."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "A quick way to find the hybridisation of carbon",
+    "text": "Count the atoms joined to it. Four atoms: sp³. Three atoms: sp². Two atoms: sp."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How many sigma and pi bonds are there in ethyne, HC≡CH?",
+    "options": [
+     "3 sigma and 2 pi",
+     "2 sigma and 3 pi",
+     "5 sigma and 0 pi",
+     "4 sigma and 1 pi"
+    ],
+    "correct_index": 0,
+    "explanation": "Two C–H bonds and one part of the triple bond are sigma. The other two parts are pi.",
+    "option_explanations": {
+     "0": "Two C–H bonds and one part of the triple bond are sigma. The other two parts are pi.",
+     "1": "A triple bond has only two pi bonds.",
+     "2": "Only one of the three carbon–carbon bonds is sigma.",
+     "3": "This would need a double bond, not a triple one."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "sp³ is tetrahedral, sp² is flat and sp is straight. Each multiple bond has one sigma bond, and the rest are pi."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Shape and angle of sp³ carbon?",
+    "back": "Tetrahedral, about 109.5°.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shape and angle of sp² carbon?",
+    "back": "Trigonal planar, about 120°.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shape and angle of sp carbon?",
+    "back": "Linear, 180°.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is in a double bond?",
+    "back": "One sigma and one pi bond.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is a pi bond weaker than a sigma bond?",
+    "back": "Side-by-side overlap is poorer than end-to-end overlap.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m1-l4-20261228",
+  "course_code": "CHM 102",
+  "module_position": 1,
+  "module_title": "Carbon and its bonds",
+  "lesson_position": 4,
+  "title": "Electronic effects: why some places react",
+  "objective": "Describe the inductive and resonance effects, and recognise electrophiles and nucleophiles.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Uneven sharing"
+   },
+   {
+    "type": "paragraph",
+    "text": "Atoms differ in how strongly they pull shared electrons. This pull is called electronegativity. Chlorine, oxygen and nitrogen pull more strongly than carbon. In a C–Cl bond the chlorine becomes slightly negative (δ−) and the carbon slightly positive (δ+). Most organic reactions begin at places like this."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Inductive effect"
+   },
+   {
+    "type": "paragraph",
+    "text": "The inductive effect is the shift of electrons along sigma bonds. Halogens pull electrons away, which is written −I. Alkyl groups, such as CH₃, push electrons slightly towards their neighbour, which is written +I. The effect fades quickly along a chain."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Resonance (mesomeric) effect"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sometimes one structure cannot describe a molecule. In the ethanoate ion, CH₃COO⁻, the negative charge is shared equally by both oxygen atoms, and both C–O bonds have the same length. The real structure is a blend of the two drawings, called a resonance hybrid. Spreading out charge or pi electrons makes a particle more stable. Benzene is another example."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two kinds of attacking particle"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Electrophile: accepts an electron pair. It is attracted to places rich in electrons. Examples: H⁺, Br⁺, NO₂⁺, BF₃.",
+     "Nucleophile: donates an electron pair. It is attracted to places poor in electrons. Examples: OH⁻, CN⁻, NH₃, H₂O."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Explaining acid strength",
+    "text": "Chloroethanoic acid is stronger than ethanoic acid. The chlorine pulls electrons (−I), which spreads the negative charge of the ion formed when H⁺ leaves. A more stable ion forms more easily, so the acid is stronger."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which of these is a nucleophile?",
+    "options": [
+     "H⁺",
+     "NH₃",
+     "BF₃",
+     "NO₂⁺"
+    ],
+    "correct_index": 1,
+    "explanation": "Nitrogen has a lone pair that it can donate.",
+    "option_explanations": {
+     "0": "It has no electrons to give, so it is an electrophile.",
+     "1": "Nitrogen has a lone pair that it can donate.",
+     "2": "Boron is short of electrons, so BF₃ accepts a pair.",
+     "3": "It is positive and accepts electrons."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Inductive effects work through sigma bonds, and resonance through pi electrons and lone pairs. Nucleophiles give a pair, and electrophiles accept one."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the inductive effect?",
+    "back": "The shift of electrons along sigma bonds.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do alkyl groups push or pull electrons?",
+    "back": "They push slightly (+I).",
+    "tag": "focus"
+   },
+   {
+    "front": "What is an electrophile?",
+    "back": "A particle that accepts an electron pair.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a nucleophile?",
+    "back": "A particle that donates an electron pair.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is the ethanoate ion stable?",
+    "back": "Its charge is shared by two oxygen atoms through resonance.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m2-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 2,
+  "module_title": "Purity and structure",
+  "lesson_position": 1,
+  "title": "Separating and purifying organic compounds",
+  "objective": "Choose a method of purification and test whether a substance is pure.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why purify?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A compound taken from a plant or made in a reaction is almost always mixed with others. You cannot find its formula or structure until it is pure. The right method depends on how the substances differ: in boiling point, solubility, or how strongly they stick to a surface."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main methods"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Simple distillation: separates a liquid from dissolved solids, or from a liquid with a very different boiling point.",
+     "Fractional distillation: separates liquids with closer boiling points, such as ethanol and water or the parts of crude oil. A fractionating column is used.",
+     "Steam distillation: for substances that do not mix with water and would break down near their own boiling points, such as plant oils.",
+     "Recrystallisation: purifies a solid. Dissolve it in the smallest amount of hot solvent, filter while hot, cool to form crystals, filter and dry.",
+     "Solvent extraction: moves a substance from one liquid to another that does not mix with it, in a separating funnel.",
+     "Chromatography: separates small amounts by how fast each substance is carried along by a moving solvent.",
+     "Sublimation: for a solid that turns directly into vapour, such as iodine or naphthalene."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Is it pure?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A pure solid melts sharply, over about 1 or 2 °C. Impurities lower the melting point and spread it over a wider range. A pure liquid boils at a fixed temperature at a given pressure. On a chromatogram, a pure substance gives one spot."
+   },
+   {
+    "type": "equation",
+    "expression": "R_f=\\frac{\\text{distance moved by the substance}}{\\text{distance moved by the solvent}}",
+    "reading": "The R f value equals the distance moved by the substance over the distance moved by the solvent."
+   },
+   {
+    "type": "worked_example",
+    "title": "An Rf value",
+    "problem": "A spot moves 4.5 cm while the solvent moves 9.0 cm. Find the Rf value.",
+    "steps": [
+     {
+      "calculation": "\\frac{4.5}{9.0}=0.50",
+      "explanation": "Both distances are measured from the starting line."
+     }
+    ],
+    "answer": "0.50"
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which method is best for getting ethanol from a mixture with water?",
+    "options": [
+     "Filtration",
+     "Fractional distillation",
+     "Recrystallisation",
+     "A separating funnel"
+    ],
+    "correct_index": 1,
+    "explanation": "They boil at about 78 °C and 100 °C, so a column can separate most of the ethanol.",
+    "option_explanations": {
+     "0": "Both are liquids that mix completely, so nothing stays on the filter paper.",
+     "1": "They boil at about 78 °C and 100 °C, so a column can separate most of the ethanol.",
+     "2": "This is for solids.",
+     "3": "It works only for liquids that do not mix."
+    }
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "A limit to distillation",
+    "text": "Ordinary fractional distillation cannot give ethanol stronger than about 95 to 96%, because at that point the mixture boils without changing its composition."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use differences in boiling point, solubility or movement. Check purity by a sharp melting point, a fixed boiling point or a single spot."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Best way to purify an impure solid?",
+    "back": "Recrystallisation.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do impurities do to a melting point?",
+    "back": "They lower it and widen the range.",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula for Rf?",
+    "back": "Distance moved by the substance ÷ distance moved by the solvent.",
+    "tag": "focus"
+   },
+   {
+    "front": "When is steam distillation used?",
+    "back": "For substances that do not mix with water and break down near their boiling points.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a separating funnel separate?",
+    "back": "Two liquids that do not mix.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m2-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 2,
+  "module_title": "Purity and structure",
+  "lesson_position": 2,
+  "title": "Finding which elements are present",
+  "objective": "Describe tests for carbon, hydrogen, nitrogen, sulphur and halogens in an organic compound.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Carbon and hydrogen"
+   },
+   {
+    "type": "paragraph",
+    "text": "Heat the dry compound with dry copper(II) oxide. Carbon is oxidised to carbon dioxide, which turns limewater milky. Hydrogen is oxidised to water, which turns white anhydrous copper(II) tetraoxosulphate(VI) blue."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nitrogen, sulphur and halogens: the sodium fusion test"
+   },
+   {
+    "type": "paragraph",
+    "text": "These elements are held by covalent bonds, so ordinary ionic tests do not find them. In Lassaigne's test, the compound is heated strongly with sodium. The elements become ions: nitrogen gives cyanide (CN⁻), sulphur gives sulphide (S²⁻), and halogens give halide ions (X⁻). The hot tube is broken in distilled water, and the mixture is filtered."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nitrogen: add iron(II) tetraoxosulphate(VI) solution, warm, then acidify. A deep blue colour (Prussian blue) shows nitrogen.",
+     "Sulphur: add lead(II) ethanoate solution acidified with ethanoic acid. A black precipitate of lead(II) sulphide shows sulphur.",
+     "Halogens: acidify with dilute trioxonitrate(V) acid, boil if nitrogen or sulphur is present, and add silver trioxonitrate(V). White is chloride, cream is bromide, and yellow is iodide."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Sodium is dangerous",
+    "text": "Sodium burns the skin and reacts violently with water. This test is done with a very small piece, safety glasses and a fume cupboard, under supervision."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Why boil with acid before the halogen test?",
+    "text": "Cyanide and sulphide ions also give precipitates with silver ions, which would confuse the result. Boiling with dilute trioxonitrate(V) acid drives them off as gases, HCN and H₂S. Both gases are poisonous, so this is done in a fume cupboard."
+   },
+   {
+    "type": "checkpoint",
+    "question": "After sodium fusion, a solution gives a black precipitate with lead(II) ethanoate. Which element is present?",
+    "options": [
+     "Nitrogen",
+     "Chlorine",
+     "Sulphur",
+     "Oxygen"
+    ],
+    "correct_index": 2,
+    "explanation": "The black solid is lead(II) sulphide.",
+    "option_explanations": {
+     "0": "It gives Prussian blue in a different test.",
+     "1": "It gives a white precipitate with silver ions.",
+     "2": "The black solid is lead(II) sulphide.",
+     "3": "The sodium fusion test does not detect oxygen."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Copper(II) oxide shows C and H. Sodium fusion turns N, S and halogens into ions: Prussian blue, black lead sulphide, and silver halides."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Test for carbon?",
+    "back": "Heat with copper(II) oxide. The gas turns limewater milky.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does sodium fusion do?",
+    "back": "It changes N, S and halogens into ions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour that shows nitrogen in Lassaigne's test?",
+    "back": "Deep blue (Prussian blue).",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour of silver bromide?",
+    "back": "Cream.",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour of lead(II) sulphide?",
+    "back": "Black.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m2-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 2,
+  "module_title": "Purity and structure",
+  "lesson_position": 3,
+  "title": "Empirical and molecular formulae",
+  "objective": "Calculate the empirical and molecular formula of a compound from analysis data.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two formulae"
+   },
+   {
+    "type": "paragraph",
+    "text": "The empirical formula shows the simplest whole-number ratio of atoms. The molecular formula shows the actual number of atoms in one molecule. For ethanoic acid, the molecular formula is C₂H₄O₂ and the empirical formula is CH₂O."
+   },
+   {
+    "type": "equation",
+    "expression": "n=\\frac{\\text{molar mass}}{\\text{mass of the empirical formula}}",
+    "reading": "The multiplier n equals the molar mass divided by the mass of the empirical formula."
+   },
+   {
+    "type": "worked_example",
+    "title": "From percentages to formula",
+    "problem": "A compound contains 40.0% C, 6.7% H and 53.3% O, and has a molar mass of 60 g/mol. Find its molecular formula. (C = 12, H = 1, O = 16)",
+    "steps": [
+     {
+      "calculation": "\\frac{40.0}{12}=3.33",
+      "explanation": "Moles of carbon in 100 g."
+     },
+     {
+      "calculation": "\\frac{6.7}{1}=6.7",
+      "explanation": "Moles of hydrogen."
+     },
+     {
+      "calculation": "\\frac{53.3}{16}=3.33",
+      "explanation": "Moles of oxygen. Dividing all three by 3.33 gives 1 : 2 : 1, so the empirical formula is CH₂O."
+     },
+     {
+      "calculation": "\\frac{60}{12+2+16}=2",
+      "explanation": "The multiplier n. Double each number in CH₂O."
+     }
+    ],
+    "answer": "\\mathrm{C_2H_4O_2}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From combustion"
+   },
+   {
+    "type": "paragraph",
+    "text": "When a compound burns completely, all its carbon goes into carbon dioxide and all its hydrogen into water. One mole of CO₂ (44 g) holds 12 g of carbon. One mole of H₂O (18 g) holds 2 g of hydrogen. Any mass left over is usually oxygen."
+   },
+   {
+    "type": "worked_example",
+    "title": "Using combustion results",
+    "problem": "0.46 g of a compound of C, H and O gives 0.88 g of CO₂ and 0.54 g of H₂O. Find the empirical formula.",
+    "steps": [
+     {
+      "calculation": "\\frac{12}{44}\\times 0.88=0.24",
+      "explanation": "Mass of carbon, in grams."
+     },
+     {
+      "calculation": "\\frac{2}{18}\\times 0.54=0.06",
+      "explanation": "Mass of hydrogen."
+     },
+     {
+      "calculation": "0.46-0.24-0.06=0.16",
+      "explanation": "The rest is oxygen."
+     },
+     {
+      "calculation": "\\frac{0.24}{12}=0.02\\qquad \\frac{0.06}{1}=0.06\\qquad \\frac{0.16}{16}=0.01",
+      "explanation": "Moles of C, H and O, in the ratio 2 : 6 : 1."
+     }
+    ],
+    "answer": "\\mathrm{C_2H_6O}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Finding the structure"
+   },
+   {
+    "type": "paragraph",
+    "text": "A formula is not a structure. C₂H₆O could be ethanol or methoxymethane. Chemical tests and instruments settle the matter. Infrared spectra show which bonds are present. Mass spectra give the molar mass. NMR shows how the hydrogen and carbon atoms are arranged."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A compound has the empirical formula CH₂ and a molar mass of 56 g/mol. What is its molecular formula?",
+    "options": [
+     "C₂H₄",
+     "C₃H₆",
+     "C₄H₈",
+     "C₄H₁₀"
+    ],
+    "correct_index": 2,
+    "explanation": "CH₂ has a mass of 14, and 56 ÷ 14 = 4.",
+    "option_explanations": {
+     "0": "Its molar mass is 28.",
+     "1": "Its molar mass is 42.",
+     "2": "CH₂ has a mass of 14, and 56 ÷ 14 = 4.",
+     "3": "Its ratio is not 1 : 2, and its molar mass is 58."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Percent or mass, then moles, then divide by the smallest, then multiply to reach the molar mass."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is an empirical formula?",
+    "back": "The simplest whole-number ratio of atoms in a compound.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a molecular formula?",
+    "back": "The actual number of each atom in one molecule.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mass of carbon in 44 g of CO₂?",
+    "back": "12 g.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does infrared spectroscopy show?",
+    "back": "Which bonds or functional groups are present.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does mass spectrometry give?",
+    "back": "The molar mass.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m3-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 3,
+  "module_title": "Names and shapes",
+  "lesson_position": 1,
+  "title": "Functional groups and homologous series",
+  "objective": "Recognise the main functional groups and describe a homologous series.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The reactive part"
+   },
+   {
+    "type": "paragraph",
+    "text": "A functional group is the atom or group of atoms that gives a compound its typical reactions. The rest of the molecule, usually written R, is often a chain of carbon and hydrogen that changes little. Learn the groups first, and the reactions become much easier to remember."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Alkene: C=C. Alkyne: C≡C.",
+     "Alkyl halide: R–X, where X is F, Cl, Br or I.",
+     "Alcohol: R–OH. Ether: R–O–R′.",
+     "Aldehyde: R–CHO. Ketone: R–CO–R′.",
+     "Carboxylic acid: R–COOH.",
+     "Ester: R–COO–R′. Amide: R–CONH₂. Acyl chloride: R–COCl. Acid anhydride: (RCO)₂O.",
+     "Amine: R–NH₂. Nitrile: R–C≡N."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Homologous series"
+   },
+   {
+    "type": "paragraph",
+    "text": "A homologous series is a family of compounds with the same functional group and general formula. Each member differs from the next by CH₂. Their chemical properties are similar, and their physical properties, such as boiling point, change gradually."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Alkanes: CₙH₂ₙ₊₂.",
+     "Alkenes: CₙH₂ₙ.",
+     "Alkynes: CₙH₂ₙ₋₂.",
+     "Alcohols: CₙH₂ₙ₊₁OH."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Reading a structure",
+    "text": "CH₃–CO–CH₂–OH has two functional groups. The –CO– between two carbons is a ketone, and the –OH is an alcohol. Expect the reactions of both."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Aldehyde or ketone?",
+    "text": "In an aldehyde, the C=O carbon carries at least one hydrogen, so the group is at the end of a chain. In a ketone it is joined to two carbons, so it lies inside the chain."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which functional group is present in CH₃COOCH₂CH₃?",
+    "options": [
+     "Carboxylic acid",
+     "Ester",
+     "Ether",
+     "Ketone"
+    ],
+    "correct_index": 1,
+    "explanation": "The group –COO– lies between two carbon chains.",
+    "option_explanations": {
+     "0": "The acid would end in –COOH.",
+     "1": "The group –COO– lies between two carbon chains.",
+     "2": "An ether has –O– without a C=O beside it.",
+     "3": "A ketone has C=O between two carbons, with no oxygen joined on."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Functional groups decide the reactions. Members of a homologous series share a general formula and differ by CH₂."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a functional group?",
+    "back": "The atom or group that gives a compound its typical reactions.",
+    "tag": "focus"
+   },
+   {
+    "front": "By what do neighbours in a homologous series differ?",
+    "back": "CH₂.",
+    "tag": "focus"
+   },
+   {
+    "front": "General formula of alkenes?",
+    "back": "CₙH₂ₙ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Group in R–CHO?",
+    "back": "Aldehyde.",
+    "tag": "focus"
+   },
+   {
+    "front": "Group in R–C≡N?",
+    "back": "Nitrile.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m3-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 3,
+  "module_title": "Names and shapes",
+  "lesson_position": 2,
+  "title": "Naming organic compounds",
+  "objective": "Name simple organic compounds by the IUPAC rules, and draw a structure from a name.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The parts of a name"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Root: the number of carbons in the main chain. Meth 1, eth 2, prop 3, but 4, pent 5, hex 6, hept 7, oct 8, non 9, dec 10.",
+     "Ending: the main functional group. -ane, -ene, -yne, -ol, -al, -one, -oic acid, -amine, -nitrile.",
+     "Prefix: branches and halogens, such as methyl, ethyl, chloro and bromo.",
+     "Numbers: show where each group is."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Steps"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Find the longest chain that contains the main functional group.",
+     "Number it from the end that gives the main group the lowest number. If there is no such group, give the branches the lowest numbers.",
+     "Name the branches, with a number for each. Use di, tri and tetra for repeats.",
+     "Put the branches in alphabetical order. Ignore di and tri when you do this.",
+     "Put commas between numbers, and hyphens between numbers and letters."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three names worked out",
+    "text": "CH₃CH(CH₃)CH₂CH₃ has four carbons in its longest chain and a methyl on carbon 2: 2-methylbutane. CH₃CH(OH)CH₃ has the OH on carbon 2 of three: propan-2-ol. CH₂=CHCH₂CH₃ has a double bond that starts at carbon 1: but-1-ene."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "From name to structure",
+    "text": "For 3-methylpentan-2-one, draw five carbons. Put =O on carbon 2 and CH₃ on carbon 3. Fill in hydrogens until each carbon has four bonds: CH₃–CO–CH(CH₃)–CH₂–CH₃."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Points that catch people"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The longest chain may bend on the page. Trace every path.",
+     "The carbon of –COOH, –CHO and –CN is part of the chain, and it is carbon 1.",
+     "Common names are still used: acetic acid (ethanoic acid), acetone (propanone) and formaldehyde (methanal)."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the name of CH₃CH₂CH(CH₃)CH₂OH?",
+    "options": [
+     "2-methylbutan-1-ol",
+     "3-methylbutan-4-ol",
+     "2-ethylpropan-1-ol",
+     "Pentan-1-ol"
+    ],
+    "correct_index": 0,
+    "explanation": "The chain has four carbons counted from the OH end, with a methyl on carbon 2.",
+    "option_explanations": {
+     "0": "The chain has four carbons counted from the OH end, with a methyl on carbon 2.",
+     "1": "The chain must be numbered so that OH has the lower number.",
+     "2": "The longest chain with OH has four carbons, not three.",
+     "3": "The five carbons are not in one straight chain."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Longest chain with the main group, lowest number for that group, then branches in alphabetical order."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Root for five carbons?",
+    "back": "Pent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ending for an aldehyde?",
+    "back": "-al.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ending for a ketone?",
+    "back": "-one.",
+    "tag": "focus"
+   },
+   {
+    "front": "IUPAC name of acetone?",
+    "back": "Propanone.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which carbon is number 1 in a carboxylic acid?",
+    "back": "The carbon of the –COOH group.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m3-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 3,
+  "module_title": "Names and shapes",
+  "lesson_position": 3,
+  "title": "Isomers and stereochemistry",
+  "objective": "Tell apart structural, geometric and optical isomers.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Structural isomers"
+   },
+   {
+    "type": "paragraph",
+    "text": "Isomers are different compounds with the same molecular formula. Structural isomers have their atoms joined in a different order. Butane and 2-methylpropane are both C₄H₁₀, and differ in the chain. Propan-1-ol and propan-2-ol differ in the position of the OH. Ethanol and methoxymethane are both C₂H₆O, and differ in the functional group."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stereoisomers"
+   },
+   {
+    "type": "paragraph",
+    "text": "Stereoisomers have their atoms joined in the same order, but arranged differently in space."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Geometric (cis–trans) isomers: a double bond cannot rotate freely, so groups are fixed on the same side (cis) or on opposite sides (trans). Each carbon of the double bond must carry two different groups.",
+     "Optical isomers: the molecule and its mirror image cannot be placed exactly on top of each other, like your left and right hands. The usual cause is a chiral carbon, which is joined to four different groups."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Optical isomers in more detail"
+   },
+   {
+    "type": "paragraph",
+    "text": "The two mirror-image forms are called enantiomers. They have the same melting point and boiling point, but they rotate plane-polarised light by equal amounts in opposite directions. An equal mixture is called a racemic mixture, and it does not rotate the light. In the body the two forms can act very differently, which matters greatly in medicine."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Finding a chiral carbon",
+    "text": "In 2-hydroxypropanoic acid (lactic acid), CH₃–CH(OH)–COOH, look at the middle carbon. It is joined to CH₃, H, OH and COOH. All four are different, so it is chiral. In propan-2-ol the middle carbon has two CH₃ groups, so it is not."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which compound can show cis–trans isomerism?",
+    "options": [
+     "Propene",
+     "But-1-ene",
+     "But-2-ene",
+     "Butane"
+    ],
+    "correct_index": 2,
+    "explanation": "Each carbon of the double bond carries H and CH₃.",
+    "option_explanations": {
+     "0": "One carbon of the double bond carries two hydrogens.",
+     "1": "Carbon 1 carries two hydrogens.",
+     "2": "Each carbon of the double bond carries H and CH₃.",
+     "3": "It has no double bond, and its single bonds rotate freely."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Structural isomers differ in how atoms are joined. Stereoisomers differ in space: cis–trans at a double bond, or mirror images around a chiral carbon."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What are isomers?",
+    "back": "Different compounds with the same molecular formula.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a chiral carbon?",
+    "back": "A carbon joined to four different groups.",
+    "tag": "focus"
+   },
+   {
+    "front": "What are enantiomers?",
+    "back": "Mirror-image molecules that cannot be placed exactly on top of each other.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a racemic mixture?",
+    "back": "An equal mixture of two enantiomers.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is needed for cis–trans isomers?",
+    "back": "A double bond with two different groups on each carbon.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m4-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 4,
+  "module_title": "How reactions happen",
+  "lesson_position": 1,
+  "title": "Breaking bonds: radicals, carbocations and reaction types",
+  "objective": "Describe how bonds break, and classify the main organic reactions.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two ways to break a bond"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Homolytic fission: each atom keeps one electron. Two free radicals form. Light or heat often causes it. Example: Cl₂ → 2Cl•.",
+     "Heterolytic fission: one atom keeps both electrons. Ions form. Example: (CH₃)₃C–Br → (CH₃)₃C⁺ + Br⁻."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Short-lived particles"
+   },
+   {
+    "type": "paragraph",
+    "text": "A free radical has an unpaired electron. A carbocation has a positive charge on carbon, and a carbanion has a negative charge on carbon. All are very reactive and exist for a short time."
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkyl groups push electrons towards the positive carbon and help to spread the charge. So a tertiary carbocation, with three alkyl groups on the positive carbon, is more stable than a secondary one, which is more stable than a primary one."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four types of reaction"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Substitution: one atom or group takes the place of another. CH₄ + Cl₂ → CH₃Cl + HCl.",
+     "Addition: two molecules join to make one. C₂H₄ + Br₂ → C₂H₄Br₂.",
+     "Elimination: a small molecule is removed, and a multiple bond forms. C₂H₅OH → C₂H₄ + H₂O.",
+     "Rearrangement: the atoms in a molecule change places. Ammonium cyanate → urea is one example."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Naming the type",
+    "text": "When but-2-ene reacts with hydrogen to give butane, two reactants become one product and the double bond disappears. This is addition. Because hydrogen is added, it is also a reduction."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Curly arrows",
+    "text": "In a mechanism, a curly arrow shows an electron pair moving. It starts at the electrons, from a lone pair or a bond, and points to where they go. It never starts at a positive charge."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which carbocation is the most stable?",
+    "options": [
+     "CH₃⁺",
+     "CH₃CH₂⁺",
+     "(CH₃)₂CH⁺",
+     "(CH₃)₃C⁺"
+    ],
+    "correct_index": 3,
+    "explanation": "It is tertiary. Three alkyl groups help to spread the charge.",
+    "option_explanations": {
+     "0": "It has no alkyl groups to push electrons.",
+     "1": "It is primary, with one alkyl group.",
+     "2": "It is secondary, with two alkyl groups.",
+     "3": "It is tertiary. Three alkyl groups help to spread the charge."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Equal splitting gives radicals, and unequal splitting gives ions. Reactions are substitutions, additions, eliminations or rearrangements."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does homolytic fission give?",
+    "back": "Two free radicals.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does heterolytic fission give?",
+    "back": "Ions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Order of carbocation stability?",
+    "back": "Tertiary, then secondary, then primary.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens in elimination?",
+    "back": "A small molecule is removed and a multiple bond forms.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a curly arrow show?",
+    "back": "The movement of an electron pair.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m4-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 4,
+  "module_title": "How reactions happen",
+  "lesson_position": 2,
+  "title": "Rates and mechanisms: SN1 and SN2",
+  "objective": "Use rate data to decide between the SN1 and SN2 mechanisms.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the rate tells you"
+   },
+   {
+    "type": "paragraph",
+    "text": "A mechanism is the series of steps by which a reaction happens. We cannot watch the steps directly, but the rate gives a clue. The slowest step controls the overall rate, and is called the rate-determining step. A substance that takes part in or before this step appears in the rate equation."
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{rate}=k[\\mathrm{A}]^m[\\mathrm{B}]^n",
+    "reading": "Rate equals the rate constant times the concentration of A to the power m, times the concentration of B to the power n."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two ways to replace a halogen"
+   },
+   {
+    "type": "list",
+    "items": [
+     "SN2: the nucleophile attacks from the side opposite the halogen, and the halogen leaves at the same moment. There is one step. Rate = k[RX][Nu⁻]. It is usual for primary alkyl halides, because there is room to attack.",
+     "SN1: the halogen leaves first and a carbocation forms. This is slow. The nucleophile then adds quickly. Rate = k[RX]. It is usual for tertiary alkyl halides, because their carbocations are more stable."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Reading the orders",
+    "problem": "For RBr + OH⁻, doubling [RBr] doubles the rate. Doubling [OH⁻] has no effect. If the rate is 0.004 mol dm⁻³ s⁻¹ when [RBr] = 0.10 mol dm⁻³, find k.",
+    "steps": [
+     {
+      "calculation": "\\text{rate}=k[\\mathrm{RBr}]",
+      "explanation": "First order in RBr and zero order in hydroxide, so only RBr is in the slow step. This is SN1."
+     },
+     {
+      "calculation": "\\frac{0.004}{0.10}=0.04",
+      "explanation": "Divide the rate by the concentration of RBr to find k."
+     }
+    ],
+    "answer": "k=0.04\\ \\mathrm{s^{-1}}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Shape after the reaction"
+   },
+   {
+    "type": "paragraph",
+    "text": "In SN2 the attack from behind turns the molecule inside out, like an umbrella in the wind. This is called inversion. In SN1 the flat carbocation can be attacked from either side, so a chiral starting material gives mostly a racemic mixture."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which path?",
+    "text": "Bromoethane is primary: SN2 with hydroxide ions. 2-bromo-2-methylpropane is tertiary: SN1. For secondary halides, either path is possible, depending on the solvent and the nucleophile."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The rate of a substitution doubles when [RX] doubles, and also doubles when [OH⁻] doubles. Which mechanism fits?",
+    "options": [
+     "SN1",
+     "SN2",
+     "Free radical substitution",
+     "Addition"
+    ],
+    "correct_index": 1,
+    "explanation": "Both particles are in the single step, so both affect the rate.",
+    "option_explanations": {
+     "0": "Its rate would not depend on hydroxide.",
+     "1": "Both particles are in the single step, so both affect the rate.",
+     "2": "This needs radicals, usually formed by light, not hydroxide ions.",
+     "3": "A halogen is being replaced, and nothing is added across a double bond."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The slow step sets the rate. SN2 is one step and second order. SN1 goes through a carbocation and is first order."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the rate-determining step?",
+    "back": "The slowest step of a reaction.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rate equation for SN2?",
+    "back": "Rate = k[RX][Nu⁻].",
+    "tag": "focus"
+   },
+   {
+    "front": "Rate equation for SN1?",
+    "back": "Rate = k[RX].",
+    "tag": "focus"
+   },
+   {
+    "front": "Which alkyl halides favour SN1?",
+    "back": "Tertiary.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens to the shape in SN2?",
+    "back": "It is inverted.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m5-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 5,
+  "module_title": "Hydrocarbons",
+  "lesson_position": 1,
+  "title": "Alkanes",
+  "objective": "Describe the physical properties and reactions of alkanes.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Structure and properties"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkanes are saturated hydrocarbons. They contain only single bonds and have the general formula CₙH₂ₙ₊₂. They come mainly from crude oil and natural gas. They do not dissolve in water, and their boiling points rise as the chain grows, because larger molecules attract one another more strongly. Branched alkanes boil lower than straight ones with the same formula, because they pack less closely."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "paragraph",
+    "text": "C–C and C–H bonds are strong and hardly polar, so alkanes do not react with most acids, alkalis or oxidising agents at room temperature. They have a few important reactions."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Combustion: complete burning gives carbon dioxide and water. With too little air, poisonous carbon monoxide or soot forms.",
+     "Halogenation: with chlorine or bromine in ultraviolet light, hydrogen atoms are replaced one after another.",
+     "Cracking: heat, with or without a catalyst, breaks long chains into shorter alkanes and alkenes."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How chlorine reacts with methane"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Initiation: light splits chlorine. Cl₂ → 2Cl•",
+     "Propagation: Cl• + CH₄ → HCl + CH₃•, then CH₃• + Cl₂ → CH₃Cl + Cl•. The chlorine radical comes back, so the chain goes on.",
+     "Termination: two radicals meet and join, for example CH₃• + CH₃• → C₂H₆."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Balancing a combustion",
+    "text": "For propane, C₃H₈: three carbons give 3CO₂, and eight hydrogens give 4H₂O. The right side has 6 + 4 = 10 oxygen atoms, so 5O₂ is needed. C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Burning in a closed room",
+    "text": "A generator or charcoal stove in a closed room can fill it with carbon monoxide. The gas has no smell and can kill. Always run them outside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What condition starts the reaction of methane with chlorine at room temperature?",
+    "options": [
+     "Darkness",
+     "Ultraviolet light",
+     "Water",
+     "Dilute acid"
+    ],
+    "correct_index": 1,
+    "explanation": "It splits chlorine molecules into radicals.",
+    "option_explanations": {
+     "0": "Hardly any reaction takes place in the dark.",
+     "1": "It splits chlorine molecules into radicals.",
+     "2": "It does not split chlorine into radicals.",
+     "3": "Alkanes and chlorine do not need acid."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkanes are saturated and quite unreactive. They burn, are halogenated by a radical chain in light, and can be cracked."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "General formula of alkanes?",
+    "back": "CₙH₂ₙ₊₂.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does saturated mean?",
+    "back": "Only single bonds between carbons.",
+    "tag": "focus"
+   },
+   {
+    "front": "Three stages of a radical chain?",
+    "back": "Initiation, propagation and termination.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is cracking?",
+    "back": "Breaking long-chain alkanes into smaller molecules.",
+    "tag": "focus"
+   },
+   {
+    "front": "Danger of incomplete combustion?",
+    "back": "Carbon monoxide, which is poisonous.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m5-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 5,
+  "module_title": "Hydrocarbons",
+  "lesson_position": 2,
+  "title": "Alkenes",
+  "objective": "Explain the addition reactions of alkenes and use Markovnikov's rule.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A reactive double bond"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkenes have a C=C double bond and the general formula CₙH₂ₙ. The pi electrons are exposed above and below the molecule, so electrophiles attack them. The usual reaction is electrophilic addition: the pi bond breaks, and an atom or group joins to each carbon."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making alkenes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Dehydration of an alcohol with hot concentrated tetraoxosulphate(VI) acid, at about 170 °C for ethanol.",
+     "Heating an alkyl halide with potassium hydroxide dissolved in ethanol, which removes HX.",
+     "Cracking of long alkanes in industry."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Addition reactions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Hydrogen, with a nickel catalyst and heat: gives an alkane. This is used to harden vegetable oil into margarine.",
+     "Bromine: gives a dibromo compound. The brown colour disappears quickly, so this is a test for C=C.",
+     "Hydrogen halides: give alkyl halides.",
+     "Steam, with an acid catalyst: gives an alcohol.",
+     "Cold dilute potassium tetraoxomanganate(VII): the purple colour goes, and a diol forms (Baeyer's test).",
+     "Themselves: many ethene molecules join to make poly(ethene)."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Markovnikov's rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "When HX adds to an alkene that is not symmetrical, the hydrogen goes to the carbon of the double bond that already has more hydrogens. The reason is that this path goes through the more stable carbocation."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Propene and hydrogen bromide",
+    "text": "In CH₃–CH=CH₂, the end carbon has two hydrogens and the middle carbon has one. H goes to the end carbon. This leaves a secondary carbocation, and Br⁻ joins the middle carbon. The main product is 2-bromopropane, CH₃–CHBr–CH₃."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A liquid quickly removes the brown colour of bromine in the dark. What does this suggest?",
+    "options": [
+     "It is an alkane",
+     "It contains a carbon–carbon multiple bond",
+     "It is water",
+     "It is a salt"
+    ],
+    "correct_index": 1,
+    "explanation": "Bromine adds across the bond, so its colour goes.",
+    "option_explanations": {
+     "0": "Alkanes react with bromine only slowly, and need light.",
+     "1": "Bromine adds across the bond, so its colour goes.",
+     "2": "Pure water does not remove the colour quickly.",
+     "3": "Bromine does not test for salts in general."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkenes add H₂, Br₂, HX and H₂O. HX follows Markovnikov's rule, because the more stable carbocation forms."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Typical reaction of alkenes?",
+    "back": "Electrophilic addition.",
+    "tag": "focus"
+   },
+   {
+    "front": "Test for C=C?",
+    "back": "Bromine loses its brown colour quickly.",
+    "tag": "focus"
+   },
+   {
+    "front": "State Markovnikov's rule.",
+    "back": "In adding HX, the H goes to the C=C carbon that already has more hydrogens.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main product of propene and HBr?",
+    "back": "2-bromopropane.",
+    "tag": "focus"
+   },
+   {
+    "front": "Catalyst for adding hydrogen?",
+    "back": "Nickel, with heat.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m5-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 5,
+  "module_title": "Hydrocarbons",
+  "lesson_position": 3,
+  "title": "Alkynes",
+  "objective": "Describe how alkynes are made and how they react, and tell them apart from alkenes.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A triple bond"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkynes have a C≡C triple bond and the general formula CₙH₂ₙ₋₂. The first member is ethyne, C₂H₂, also called acetylene. The two carbons are sp hybridised, so the molecule is straight."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making ethyne"
+   },
+   {
+    "type": "paragraph",
+    "text": "Water is dropped onto calcium carbide: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. Ethyne mixed with oxygen burns with a flame hot enough to weld steel, at more than 3,000 °C. The gas can explode when compressed, so it is stored dissolved in propanone."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Addition happens in two stages, because there are two pi bonds. With hydrogen: ethyne → ethene → ethane.",
+     "Bromine loses its brown colour, as with alkenes. Up to two Br₂ molecules can add.",
+     "Water adds in the presence of dilute H₂SO₄ and HgSO₄. Ethyne gives ethanal.",
+     "Alkynes with a hydrogen on the triple bond are very weakly acidic. They react with ammoniacal silver trioxonitrate(V) to give a white precipitate, and with ammoniacal copper(I) chloride to give a red-brown one."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Metal compounds of ethyne",
+    "text": "Dry silver and copper(I) compounds of ethyne can explode. They are kept wet and destroyed with dilute acid straight after the test."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three gas jars",
+    "text": "Jars hold ethane, ethene and ethyne. Shake each with bromine water: ethane does not remove the colour. Test the other two with ammoniacal silver trioxonitrate(V): only ethyne gives a white precipitate. Two tests name all three."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which reagent tells ethyne apart from ethene?",
+    "options": [
+     "Bromine water",
+     "Acidified potassium tetraoxomanganate(VII)",
+     "Ammoniacal silver trioxonitrate(V)",
+     "Limewater"
+    ],
+    "correct_index": 2,
+    "explanation": "Only ethyne, with its weakly acidic hydrogen, gives a precipitate.",
+    "option_explanations": {
+     "0": "Both remove its colour.",
+     "1": "Both remove its colour.",
+     "2": "Only ethyne, with its weakly acidic hydrogen, gives a precipitate.",
+     "3": "It is a test for carbon dioxide."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkynes add twice. A hydrogen on the triple bond is weakly acidic, and silver or copper(I) ions show it."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "General formula of alkynes?",
+    "back": "CₙH₂ₙ₋₂.",
+    "tag": "focus"
+   },
+   {
+    "front": "How is ethyne made in the laboratory?",
+    "back": "Water is dropped onto calcium carbide.",
+    "tag": "focus"
+   },
+   {
+    "front": "Product of ethyne and water with acid and mercury(II) ions?",
+    "back": "Ethanal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Test that shows ethyne but not ethene?",
+    "back": "White precipitate with ammoniacal silver trioxonitrate(V).",
+    "tag": "focus"
+   },
+   {
+    "front": "Shape of ethyne?",
+    "back": "Linear.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m6-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 6,
+  "module_title": "Functional groups",
+  "lesson_position": 1,
+  "title": "Alkyl halides",
+  "objective": "Describe the preparation and reactions of alkyl halides.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Structure"
+   },
+   {
+    "type": "paragraph",
+    "text": "In an alkyl halide (haloalkane), a halogen replaces a hydrogen of an alkane. It is primary, secondary or tertiary according to whether the carbon that holds the halogen is joined to one, two or three other carbons. The C–X bond is polar, so the carbon is slightly positive and nucleophiles attack it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making them"
+   },
+   {
+    "type": "list",
+    "items": [
+     "From an alcohol: with HX, with PCl₅, or with SOCl₂.",
+     "From an alkene: add HX.",
+     "From an alkane: halogen and ultraviolet light. This gives a mixture, so it is less useful."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Warm aqueous NaOH: substitution, giving an alcohol.",
+     "KCN in ethanol: substitution, giving a nitrile. The chain gains one carbon.",
+     "Excess ammonia in ethanol: substitution, giving an amine.",
+     "Hot KOH in ethanol: elimination, giving an alkene.",
+     "Magnesium in dry ether: gives a Grignard reagent, RMgX, which is used to build larger molecules."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "The solvent decides",
+    "text": "Hydroxide in water favours substitution, and hydroxide in hot ethanol favours elimination. A question that says \"alcoholic KOH\" is asking for an alkene."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How fast?"
+   },
+   {
+    "type": "paragraph",
+    "text": "With the same carbon chain, iodides react fastest, then bromides, then chlorides. Fluorides hardly react. The C–I bond is the weakest, and bond strength matters more here than how polar the bond is."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Lengthening a chain",
+    "text": "To go from bromoethane to propanoic acid, first add KCN to make propanenitrile, CH₃CH₂CN. Then boil it with dilute acid to turn –CN into –COOH. Two carbons have become three."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the main organic product when bromoethane is heated with KOH in ethanol?",
+    "options": [
+     "Ethanol",
+     "Ethene",
+     "Ethane",
+     "Ethanoic acid"
+    ],
+    "correct_index": 1,
+    "explanation": "Hot alcoholic KOH removes HBr.",
+    "option_explanations": {
+     "0": "This forms with aqueous alkali.",
+     "1": "Hot alcoholic KOH removes HBr.",
+     "2": "This would need reduction.",
+     "3": "This would need oxidation of ethanol."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nucleophiles replace the halogen: OH⁻ gives alcohols, CN⁻ nitriles, NH₃ amines. Alcoholic KOH gives alkenes. Reactivity: RI, RBr, RCl, RF."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Product of RX with aqueous NaOH?",
+    "back": "An alcohol.",
+    "tag": "focus"
+   },
+   {
+    "front": "Product of RX with alcoholic KOH?",
+    "back": "An alkene.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is KCN useful?",
+    "back": "It lengthens the chain by one carbon.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a Grignard reagent?",
+    "back": "RMgX, made from RX and magnesium in dry ether.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which alkyl halide reacts fastest?",
+    "back": "The iodide.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m6-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 6,
+  "module_title": "Functional groups",
+  "lesson_position": 2,
+  "title": "Alcohols and ethers",
+  "objective": "Classify alcohols, describe their reactions, and compare them with ethers.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Classes of alcohol"
+   },
+   {
+    "type": "paragraph",
+    "text": "An alcohol is primary, secondary or tertiary according to the number of carbons joined to the carbon that carries –OH: one, two or three. Ethanol is primary, propan-2-ol is secondary, and 2-methylpropan-2-ol is tertiary."
+   },
+   {
+    "type": "paragraph",
+    "text": "Alcohol molecules form hydrogen bonds with one another. They therefore boil much higher than alkanes of similar mass, and small alcohols mix completely with water."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making ethanol"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Fermentation: yeast turns glucose into ethanol and carbon dioxide at about 30 °C without air. C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+     "Hydration: steam adds to ethene with a phosphoric acid catalyst."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Sodium: gives hydrogen and a sodium alkoxide, more gently than sodium with water.",
+     "Oxidation with acidified potassium heptaoxodichromate(VI), orange to green: primary alcohols give aldehydes and then carboxylic acids. Secondary alcohols give ketones. Tertiary alcohols do not react easily.",
+     "Dehydration with hot concentrated H₂SO₄: gives an alkene.",
+     "Carboxylic acid with a little concentrated H₂SO₄: gives a sweet-smelling ester."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "The Lucas test",
+    "text": "A mixture of concentrated HCl and zinc chloride turns cloudy as an alkyl chloride forms. Tertiary alcohols do this at once, secondary in about five minutes, and primary not noticeably at room temperature."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ethers"
+   },
+   {
+    "type": "paragraph",
+    "text": "An ether has –O– between two carbon groups. Ethoxyethane is the common example. Its molecules cannot form hydrogen bonds with one another, so it boils at only about 35 °C, although it has the same formula as butanol. Ethers are quite unreactive and make good solvents. Their vapour catches fire very easily, and they can form explosive peroxides when stored for long in air."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which alcohol is it?",
+    "text": "An alcohol C₃H₈O is oxidised to a ketone. Only a secondary alcohol gives a ketone, so it is propan-2-ol. Propan-1-ol would give propanal and then propanoic acid."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which alcohol is NOT easily oxidised by acidified potassium heptaoxodichromate(VI)?",
+    "options": [
+     "Ethanol",
+     "Propan-2-ol",
+     "2-methylpropan-2-ol",
+     "Butan-1-ol"
+    ],
+    "correct_index": 2,
+    "explanation": "It is tertiary. The carbon with OH has no hydrogen to lose.",
+    "option_explanations": {
+     "0": "It is primary, and gives ethanal and then ethanoic acid.",
+     "1": "It is secondary, and gives propanone.",
+     "2": "It is tertiary. The carbon with OH has no hydrogen to lose.",
+     "3": "It is primary, and gives butanal and then butanoic acid."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Primary to aldehyde to acid, secondary to ketone, tertiary no easy change. Hydrogen bonds raise the boiling points of alcohols above those of ethers."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Oxidation product of a secondary alcohol?",
+    "back": "A ketone.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does the Lucas test compare?",
+    "back": "Primary, secondary and tertiary alcohols.",
+    "tag": "focus"
+   },
+   {
+    "front": "Colour change of acidified dichromate when it oxidises an alcohol?",
+    "back": "Orange to green.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why do ethers boil lower than alcohols?",
+    "back": "Their molecules do not form hydrogen bonds with one another.",
+    "tag": "focus"
+   },
+   {
+    "front": "Products of fermentation of glucose?",
+    "back": "Ethanol and carbon dioxide.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m6-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 6,
+  "module_title": "Functional groups",
+  "lesson_position": 3,
+  "title": "Aldehydes and ketones",
+  "objective": "Describe the reactions of the carbonyl group, and tell aldehydes from ketones.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The carbonyl group"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aldehydes and ketones both contain C=O. Oxygen pulls the electrons, so the carbon is slightly positive. Nucleophiles attack this carbon, and the usual reaction is nucleophilic addition. Ketones usually react more slowly than aldehydes, because two carbon groups crowd the carbonyl carbon and push electrons towards it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making them"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Aldehyde: oxidise a primary alcohol and distil the aldehyde off as it forms, before it can become an acid.",
+     "Ketone: oxidise a secondary alcohol."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions of both"
+   },
+   {
+    "type": "list",
+    "items": [
+     "HCN adds to give a hydroxynitrile.",
+     "Reduction with NaBH₄ or LiAlH₄: aldehydes give primary alcohols, and ketones give secondary alcohols.",
+     "2,4-dinitrophenylhydrazine (Brady's reagent): gives a yellow, orange or red precipitate. This is the test for C=O in an aldehyde or ketone."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tests that only aldehydes pass"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Tollens' reagent (ammoniacal silver trioxonitrate(V)): warm gently, and a silver mirror forms.",
+     "Fehling's solution: heat, and the blue solution gives a brick-red precipitate of copper(I) oxide. Aromatic aldehydes, such as benzaldehyde, do not give this."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "The iodoform test",
+    "text": "Iodine with sodium hydroxide gives pale yellow crystals of CHI₃ with compounds that contain CH₃CO–, joined to H or carbon, or CH₃CH(OH)–. Ethanal, propanone, ethanol and propan-2-ol all pass."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two bottles without labels",
+    "text": "One holds propanal and the other propanone. Both give an orange precipitate with Brady's reagent, so that test does not help. Warm each with Tollens' reagent. The one that gives a silver mirror is propanal."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which reagent distinguishes propanal from propanone?",
+    "options": [
+     "Brady's reagent",
+     "Tollens' reagent",
+     "Water",
+     "Limewater"
+    ],
+    "correct_index": 1,
+    "explanation": "Only the aldehyde reduces silver ions to a mirror.",
+    "option_explanations": {
+     "0": "Both give a precipitate.",
+     "1": "Only the aldehyde reduces silver ions to a mirror.",
+     "2": "Both mix with water.",
+     "3": "It does not react with either."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Both add nucleophiles and give a precipitate with Brady's reagent. Only aldehydes are easily oxidised, so only they pass Tollens' test."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Test for any aldehyde or ketone?",
+    "back": "Orange or yellow precipitate with 2,4-dinitrophenylhydrazine.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does Tollens' reagent give with an aldehyde?",
+    "back": "A silver mirror.",
+    "tag": "focus"
+   },
+   {
+    "front": "Precipitate in Fehling's test?",
+    "back": "Brick-red copper(I) oxide.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reduction product of a ketone?",
+    "back": "A secondary alcohol.",
+    "tag": "focus"
+   },
+   {
+    "front": "Typical reaction of C=O?",
+    "back": "Nucleophilic addition.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m6-l4-20261228",
+  "course_code": "CHM 102",
+  "module_position": 6,
+  "module_title": "Functional groups",
+  "lesson_position": 4,
+  "title": "Carboxylic acids and their derivatives",
+  "objective": "Describe the acidity of carboxylic acids and the reactions that connect them with esters, amides and other derivatives.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Weak acids"
+   },
+   {
+    "type": "paragraph",
+    "text": "Carboxylic acids contain –COOH. In water only a few molecules lose H⁺, so they are weak acids. They are still much stronger than alcohols, because the ion that forms shares its negative charge between two oxygen atoms. They form hydrogen bonds, often in pairs, so their boiling points are high."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions of the acids"
+   },
+   {
+    "type": "list",
+    "items": [
+     "With sodium hydrogentrioxocarbonate(IV) (NaHCO₃): carbon dioxide fizzes off. This is the usual test, and alcohols do not give it.",
+     "With alkalis: a salt and water.",
+     "With an alcohol and a little concentrated H₂SO₄: an ester and water. The reaction is reversible.",
+     "With SOCl₂ or PCl₅: an acyl chloride.",
+     "With LiAlH₄: a primary alcohol."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The derivatives"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a derivative, the –OH of the acid has been replaced: by –Cl in an acyl chloride, –OCOR in an anhydride, –OR′ in an ester and –NH₂ in an amide. All of them can be turned back into the acid by water, which is called hydrolysis. Acyl chlorides react fastest, then anhydrides, then esters, and amides are slowest."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Esters give the smell of many fruits, and are used as solvents and flavours.",
+     "Fats and oils are esters of glycerol. Boiling them with NaOH gives soap and glycerol. This is saponification.",
+     "Proteins are held together by amide links, also called peptide bonds."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Naming an ester",
+    "text": "Ethanol and ethanoic acid give CH₃COOCH₂CH₃. The part from the alcohol comes first and the part from the acid second: ethyl ethanoate."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which test shows that a liquid is a carboxylic acid and not an alcohol?",
+    "options": [
+     "It mixes with water",
+     "It reacts with sodium to give hydrogen",
+     "It gives carbon dioxide with NaHCO₃",
+     "It burns"
+    ],
+    "correct_index": 2,
+    "explanation": "Alcohols are too weakly acidic to do this.",
+    "option_explanations": {
+     "0": "Small alcohols do this too.",
+     "1": "Both give hydrogen with sodium.",
+     "2": "Alcohols are too weakly acidic to do this.",
+     "3": "Both burn."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Acids fizz with NaHCO₃ and form esters with alcohols. Derivatives go back to the acid with water: acyl chloride fastest, amide slowest."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Test for –COOH?",
+    "back": "Carbon dioxide with sodium hydrogentrioxocarbonate(IV).",
+    "tag": "focus"
+   },
+   {
+    "front": "Products of an acid and an alcohol?",
+    "back": "An ester and water.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is saponification?",
+    "back": "Hydrolysis of a fat or oil with alkali to give soap and glycerol.",
+    "tag": "focus"
+   },
+   {
+    "front": "Most reactive acid derivative?",
+    "back": "The acyl chloride.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name of CH₃COOCH₂CH₃?",
+    "back": "Ethyl ethanoate.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m6-l5-20261228",
+  "course_code": "CHM 102",
+  "module_position": 6,
+  "module_title": "Functional groups",
+  "lesson_position": 5,
+  "title": "Amines and nitriles",
+  "objective": "Classify amines, explain why they are bases, and describe the uses of nitriles.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Amines"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amines are ammonia with one or more hydrogens replaced by carbon groups. The class depends on how many carbon groups are on the nitrogen, not on the carbon beside it: RNH₂ is primary, R₂NH is secondary and R₃N is tertiary. Small amines smell like fish or ammonia."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Amines as bases"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nitrogen has a lone pair that can take up H⁺, so amines are weak bases. They turn damp red litmus blue and form salts with acids: CH₃NH₂ + HCl → CH₃NH₃⁺Cl⁻. Alkyl groups push electrons to the nitrogen, so methylamine is a stronger base than ammonia. In phenylamine the lone pair is partly drawn into the ring, so it is a weaker base than ammonia."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making amines"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Alkyl halide with excess ammonia.",
+     "Reduction of a nitrile, for example with LiAlH₄ or with hydrogen and nickel.",
+     "Reduction of nitrobenzene with tin and concentrated HCl, then alkali, gives phenylamine."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nitriles"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nitriles contain –C≡N. They are made from alkyl halides and KCN, or by removing water from amides. They are useful because the chain has gained a carbon and the group can be changed. Hydrolysis with hot dilute acid gives a carboxylic acid, and reduction gives a primary amine."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two products from one nitrile",
+    "text": "Propanenitrile, CH₃CH₂CN, boiled with dilute acid gives propanoic acid, CH₃CH₂COOH. Reduced, it gives propan-1-amine, CH₃CH₂CH₂NH₂. Both keep all three carbons, including the one from the –CN group."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is the strongest base?",
+    "options": [
+     "Phenylamine",
+     "Ammonia",
+     "Methylamine",
+     "Ethanamide"
+    ],
+    "correct_index": 2,
+    "explanation": "The methyl group pushes electrons to nitrogen and makes the lone pair more available.",
+    "option_explanations": {
+     "0": "The ring draws in the lone pair, so it is weaker than ammonia.",
+     "1": "It has no alkyl group to push electrons to the nitrogen.",
+     "2": "The methyl group pushes electrons to nitrogen and makes the lone pair more available.",
+     "3": "The C=O group draws the lone pair away strongly, so it is hardly basic."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amines are weak bases because of the lone pair on nitrogen. Nitriles give acids with water and amines on reduction."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Class of (CH₃)₂NH?",
+    "back": "Secondary amine.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why are amines basic?",
+    "back": "Nitrogen has a lone pair that accepts H⁺.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is phenylamine stronger or weaker as a base than ammonia?",
+    "back": "Weaker.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hydrolysis product of a nitrile?",
+    "back": "A carboxylic acid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reduction product of a nitrile?",
+    "back": "A primary amine.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m7-l1-20261228",
+  "course_code": "CHM 102",
+  "module_position": 7,
+  "module_title": "Metals and non-metals",
+  "lesson_position": 1,
+  "title": "Group 1: the alkali metals",
+  "objective": "Describe the trends and typical reactions of Group 1, and explain why lithium is unusual.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "One outer electron"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lithium, sodium, potassium, rubidium, caesium and francium each have one outer electron (ns¹). They lose it easily to form M⁺ ions, so their oxidation number in compounds is +1. They are soft, have low density and low melting points, and are kept under oil because they react with air and water."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Going down the group"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Atoms and ions become larger.",
+     "First ionisation energy falls, because the outer electron is further away and better shielded.",
+     "Melting point falls, because the metallic bond becomes weaker.",
+     "Reactivity with water rises: lithium fizzes steadily, sodium melts and rushes about, and potassium catches fire with a lilac flame."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Water: 2Na + 2H₂O → 2NaOH + H₂. The hydroxides are strong, soluble alkalis.",
+     "Oxygen: lithium gives mainly the oxide Li₂O, sodium mainly the peroxide Na₂O₂, and potassium mainly the superoxide KO₂.",
+     "Halogens: ionic halides, such as NaCl."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Flame colours help to identify the ions: lithium is crimson red, sodium is golden yellow, and potassium is lilac."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Lithium is different"
+   },
+   {
+    "type": "paragraph",
+    "text": "The lithium ion is very small, so it pulls strongly on nearby electrons. In several ways lithium is like magnesium, which lies diagonally below it. This is called a diagonal relationship. Both form a nitride directly with nitrogen, and their carbonates break down when heated, while sodium carbonate does not at Bunsen burner temperatures."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Predicting from a trend",
+    "text": "Rubidium is below potassium. Its outer electron is further from the nucleus and easier to lose. So we expect a lower ionisation energy than potassium, and a more violent reaction with water. Both are true."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why does reactivity increase down Group 1?",
+    "options": [
+     "The atoms become smaller",
+     "The outer electron is lost more easily",
+     "The number of outer electrons increases",
+     "The metals become harder"
+    ],
+    "correct_index": 1,
+    "explanation": "It is further from the nucleus and more shielded.",
+    "option_explanations": {
+     "0": "They become larger.",
+     "1": "It is further from the nucleus and more shielded.",
+     "2": "Every member has one outer electron.",
+     "3": "They become softer."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Group 1 metals form M⁺ ions, become more reactive down the group, and make strong alkalis. Lithium resembles magnesium."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Outer electron arrangement of Group 1?",
+    "back": "ns¹.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens to first ionisation energy down the group?",
+    "back": "It falls.",
+    "tag": "focus"
+   },
+   {
+    "front": "Flame colour of potassium?",
+    "back": "Lilac.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main product when sodium burns in oxygen?",
+    "back": "Sodium peroxide, Na₂O₂.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which element does lithium resemble?",
+    "back": "Magnesium (diagonal relationship).",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m7-l2-20261228",
+  "course_code": "CHM 102",
+  "module_position": 7,
+  "module_title": "Metals and non-metals",
+  "lesson_position": 2,
+  "title": "Group 2: the alkaline earth metals",
+  "objective": "Describe the trends in Group 2 and compare it with Group 1.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two outer electrons"
+   },
+   {
+    "type": "paragraph",
+    "text": "Beryllium, magnesium, calcium, strontium, barium and radium have two outer electrons (ns²) and form M²⁺ ions. Compared with the Group 1 metal in the same period, a Group 2 metal has a smaller atom, a greater nuclear charge and two electrons in the metallic bond. It is therefore harder, denser and higher melting, and less reactive."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions and trends"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Water: beryllium does not react. Magnesium reacts very slowly with cold water but burns in steam to give MgO. Calcium, strontium and barium react with cold water faster and faster.",
+     "Oxygen: they burn to give oxides, such as MgO, with a bright white light for magnesium.",
+     "The oxides and hydroxides become more strongly basic down the group. Beryllium oxide is amphoteric."
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     "Solubility of the hydroxides rises down the group.",
+     "Solubility of the tetraoxosulphate(VI) salts falls down the group. BaSO₄ is almost insoluble.",
+     "The carbonates become harder to break down by heat, going down the group."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Why BaSO₄ can be swallowed",
+    "text": "Barium ions are poisonous. Barium tetraoxosulphate(VI) is so insoluble that it passes through the body unchanged, so doctors use it to show the gut on an X-ray."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Everyday chemistry"
+   },
+   {
+    "type": "paragraph",
+    "text": "Limestone, CaCO₃, is heated to give quicklime, CaO. Quicklime and water give slaked lime, Ca(OH)₂. A clear solution of slaked lime is limewater. Cement is made by heating limestone with clay. Dissolved calcium and magnesium ions make water hard."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Heating limestone",
+    "text": "CaCO₃ → CaO + CO₂. The molar mass of CaCO₃ is 100 g and that of CaO is 56 g. So 100 tonnes of pure limestone give 56 tonnes of quicklime at most. The other 44 tonnes leave as carbon dioxide."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which tetraoxosulphate(VI) salt is the least soluble in water?",
+    "options": [
+     "Magnesium",
+     "Calcium",
+     "Strontium",
+     "Barium"
+    ],
+    "correct_index": 3,
+    "explanation": "Solubility falls down the group, and this one is almost insoluble.",
+    "option_explanations": {
+     "0": "It is very soluble.",
+     "1": "It is slightly soluble.",
+     "2": "It is only slightly soluble, but more so than the barium salt.",
+     "3": "Solubility falls down the group, and this one is almost insoluble."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "M²⁺ ions, reactivity rises down the group, hydroxides become more soluble, and tetraoxosulphate(VI) salts become less soluble."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Charge on Group 2 ions?",
+    "back": "2+.",
+    "tag": "focus"
+   },
+   {
+    "front": "Trend in solubility of Group 2 hydroxides?",
+    "back": "It increases down the group.",
+    "tag": "focus"
+   },
+   {
+    "front": "Trend in solubility of Group 2 sulphates?",
+    "back": "It decreases down the group.",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula of quicklime?",
+    "back": "CaO.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes water hard?",
+    "back": "Dissolved calcium and magnesium ions.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m7-l3-20261228",
+  "course_code": "CHM 102",
+  "module_position": 7,
+  "module_title": "Metals and non-metals",
+  "lesson_position": 3,
+  "title": "Group IVA: carbon to lead",
+  "objective": "Describe how the elements change from non-metal to metal down Group IVA.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A group that changes character"
+   },
+   {
+    "type": "paragraph",
+    "text": "Group IVA (now Group 14) contains carbon, silicon, germanium, tin and lead. Each has four outer electrons (ns² np²). Metallic character increases down the group: carbon is a non-metal, silicon and germanium are metalloids, and tin and lead are metals."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Oxidation numbers"
+   },
+   {
+    "type": "paragraph",
+    "text": "The elements form compounds with oxidation numbers +4 and +2. Going down the group, +2 becomes more stable compared with +4. This is because the outer s² electrons take less part in bonding in the heavier atoms, which is called the inert pair effect. So PbO₂ is a strong oxidising agent, since lead prefers +2. Tin(II) is a reducing agent, since tin prefers +4."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Comparing compounds"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Oxides: CO₂ is a gas made of small molecules, with C=O double bonds. SiO₂ is a giant network with a very high melting point.",
+     "CO₂ and SiO₂ are acidic. The oxides of tin and lead are amphoteric.",
+     "Chlorides: all the tetrachlorides are covalent and tetrahedral. CCl₄ does not react with water, but SiCl₄ reacts quickly and gives HCl fumes, because silicon can take in electron pairs from water.",
+     "Catenation: strongest in carbon, and much weaker further down, because the bonds between atoms become weaker."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Uses"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Silicon: computer chips, solar cells and, as SiO₂, glass.",
+     "Tin: coating steel cans, and in solder and bronze.",
+     "Lead: car batteries and shielding from X-rays. Lead is poisonous, so it is no longer used in petrol for road vehicles or in most paints."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Why is CO₂ a gas and SiO₂ a solid?",
+    "text": "Carbon is small, so its p orbitals overlap well with those of oxygen and it forms strong double bonds. Separate CO₂ molecules result, held together by weak forces. Silicon is larger and forms four single bonds to oxygen instead. Each oxygen links two silicon atoms, so the whole solid is one network."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is lead(IV) oxide a strong oxidising agent?",
+    "options": [
+     "Lead is a non-metal",
+     "Lead is more stable with oxidation number +2",
+     "It contains a peroxide ion",
+     "It is a gas"
+    ],
+    "correct_index": 1,
+    "explanation": "PbO₂ takes electrons easily to become a lead(II) compound.",
+    "option_explanations": {
+     "0": "Lead is a metal.",
+     "1": "PbO₂ takes electrons easily to become a lead(II) compound.",
+     "2": "It contains Pb⁴⁺ and oxide, not peroxide.",
+     "3": "It is a dark brown solid, and its state is not the reason."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Non-metal to metal down the group, +2 more stable at the bottom, and carbon alone in its small size, double bonds and strong catenation."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which members of Group IVA are metalloids?",
+    "back": "Silicon and germanium.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the inert pair effect?",
+    "back": "The outer s² electrons of heavy atoms take less part in bonding, so the lower oxidation number becomes more stable.",
+    "tag": "focus"
+   },
+   {
+    "front": "Structure of SiO₂?",
+    "back": "A giant covalent network.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which reacts with water, CCl₄ or SiCl₄?",
+    "back": "SiCl₄.",
+    "tag": "focus"
+   },
+   {
+    "front": "More stable oxidation number of lead?",
+    "back": "+2.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m7-l4-20261228",
+  "course_code": "CHM 102",
+  "module_position": 7,
+  "module_title": "Metals and non-metals",
+  "lesson_position": 4,
+  "title": "Selected metals and non-metals",
+  "objective": "Describe the chemistry of aluminium, nitrogen, sulphur and chlorine.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Aluminium"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aluminium is extracted from bauxite. The ore is purified to Al₂O₃, dissolved in molten cryolite to lower the working temperature, and electrolysed. A thin layer of oxide protects the metal from corrosion. Its oxide and hydroxide are amphoteric: they react with both acids and strong alkalis. It is used in aircraft, power cables, pots and cans."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nitrogen"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nitrogen gas is unreactive because of its strong N≡N triple bond. In the Haber process it combines with hydrogen over an iron catalyst at about 450 °C and 200 atmospheres: N₂ + 3H₂ ⇌ 2NH₃. Ammonia is a weak base. In the Ostwald process it is oxidised over platinum and turned into trioxonitrate(V) acid (nitric acid). Most ammonia goes into fertiliser."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sulphur"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sulphur has the allotropes rhombic and monoclinic. It burns with a blue flame to give SO₂, a choking acidic gas that helps to cause acid rain. In the Contact process, 2SO₂ + O₂ ⇌ 2SO₃ over a vanadium(V) oxide catalyst. The SO₃ is absorbed in concentrated H₂SO₄ and then diluted to give more acid. Concentrated H₂SO₄ is also a strong dehydrating agent."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Chlorine"
+   },
+   {
+    "type": "paragraph",
+    "text": "Chlorine is a yellow-green, poisonous gas and a strong oxidising agent. It bleaches damp litmus paper. It displaces bromine and iodine from their salts, because oxidising power falls down Group 17. It is used to kill germs in water and to make PVC and bleach."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Displacement",
+    "text": "Bubble chlorine through potassium bromide solution. The colourless solution turns orange-brown: Cl₂ + 2KBr → 2KCl + Br₂. Bromine cannot do the reverse to potassium chloride, because chlorine is the stronger oxidising agent."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which oxide reacts with both hydrochloric acid and sodium hydroxide?",
+    "options": [
+     "MgO",
+     "Al₂O₃",
+     "SO₂",
+     "CO₂"
+    ],
+    "correct_index": 1,
+    "explanation": "It is amphoteric.",
+    "option_explanations": {
+     "0": "It is basic and reacts only with acids.",
+     "1": "It is amphoteric.",
+     "2": "It is acidic and reacts with alkalis.",
+     "3": "It is acidic and reacts with alkalis."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aluminium: electrolysis, amphoteric oxide. Nitrogen: Haber and Ostwald. Sulphur: Contact process. Chlorine: oxidising agent and bleach."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Main ore of aluminium?",
+    "back": "Bauxite.",
+    "tag": "focus"
+   },
+   {
+    "front": "Catalyst in the Haber process?",
+    "back": "Iron.",
+    "tag": "focus"
+   },
+   {
+    "front": "Catalyst in the Contact process?",
+    "back": "Vanadium(V) oxide.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does amphoteric mean?",
+    "back": "Reacts with both acids and bases.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is N₂ unreactive?",
+    "back": "It has a strong triple bond.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ },
+ {
+  "logical_key": "chm102-m7-l5-20261228",
+  "course_code": "CHM 102",
+  "module_position": 7,
+  "module_title": "Metals and non-metals",
+  "lesson_position": 5,
+  "title": "Introduction to transition metals",
+  "objective": "Describe the typical properties of transition metals and link them to d electrons.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What they are"
+   },
+   {
+    "type": "paragraph",
+    "text": "A transition metal forms at least one ion with a partly filled d subshell. In the first row, titanium to copper fit this. Scandium (Sc³⁺, no d electrons) and zinc (Zn²⁺, full d¹⁰) are d-block elements, but by this definition they are not transition metals."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Electron arrangements"
+   },
+   {
+    "type": "paragraph",
+    "text": "The 4s orbital fills before 3d, but the 4s electrons are lost first when ions form. Iron is [Ar] 3d⁶ 4s², Fe²⁺ is [Ar] 3d⁶ and Fe³⁺ is [Ar] 3d⁵. Two elements are unusual: chromium is [Ar] 3d⁵ 4s¹, and copper is [Ar] 3d¹⁰ 4s¹."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Typical properties"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Hard, dense metals with high melting points, because d electrons also take part in metallic bonding.",
+     "Several oxidation numbers, such as Fe +2 and +3, and Mn +2 to +7.",
+     "Coloured ions. Cu²⁺ in water is blue, Fe²⁺ pale green, Fe³⁺ yellow-brown in most solutions, and MnO₄⁻ purple.",
+     "Catalysts, both as metals and as compounds: iron in the Haber process, V₂O₅ in the Contact process, and nickel for adding hydrogen.",
+     "Magnetism, from unpaired electrons.",
+     "Complex ions."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Complex ions"
+   },
+   {
+    "type": "paragraph",
+    "text": "A complex ion has a central metal ion joined to molecules or ions called ligands. Each ligand gives a lone pair to the metal. The coordination number is the number of these bonds. [Cu(NH₃)₄(H₂O)₂]²⁺ is deep blue. Haemoglobin, which carries oxygen in blood, holds iron(II) in a complex."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Counting electrons in an ion",
+    "text": "For Fe³⁺: start with [Ar] 3d⁶ 4s². Take away the two 4s electrons first, then one 3d electron. This leaves [Ar] 3d⁵, with five unpaired electrons in the free ion. A half-filled d subshell is one reason why Fe²⁺ is easily oxidised to Fe³⁺."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is zinc not usually classed as a transition metal?",
+    "options": [
+     "It is not in the d-block",
+     "Its ion, Zn²⁺, has a full d subshell",
+     "It is a non-metal",
+     "It forms no compounds"
+    ],
+    "correct_index": 1,
+    "explanation": "A transition metal ion must have a partly filled d subshell.",
+    "option_explanations": {
+     "0": "It is in the d-block.",
+     "1": "A transition metal ion must have a partly filled d subshell.",
+     "2": "Zinc is a metal.",
+     "3": "It forms many, such as ZnO."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Partly filled d subshells give variable oxidation numbers, colour, catalysis, magnetism and complexes. 4s electrons leave first."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Definition of a transition metal?",
+    "back": "A metal that forms at least one ion with a partly filled d subshell.",
+    "tag": "focus"
+   },
+   {
+    "front": "Arrangement of Fe²⁺?",
+    "back": "[Ar] 3d⁶.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which electrons are lost first, 4s or 3d?",
+    "back": "4s.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a ligand?",
+    "back": "A molecule or ion that gives a lone pair to a metal ion.",
+    "tag": "focus"
+   },
+   {
+    "front": "Arrangement of chromium?",
+    "back": "[Ar] 3d⁵ 4s¹.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CHM 102"
+ }
+]

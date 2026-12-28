@@ -1,0 +1,1424 @@
+{
+ "id": "bio-108-exam-questions",
+ "courseCode": "BIO 108",
+ "courseLabel": "General Biology Practical II",
+ "kind": "practice",
+ "title": "BIO 108 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for BIO 108",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "bio-108-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which dissecting tool has a blunt, bent tip for lifting nerves and blood vessels?",
+   "options": [
+    "Strong scissors",
+    "Seeker",
+    "Pin",
+    "Scalpel"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "They cut skin and cartilage.",
+    "1": "It lifts without cutting.",
+    "2": "It holds the specimen open.",
+    "3": "It has a sharp blade."
+   },
+   "solution": {
+    "text": "It lifts without cutting.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Why should steel dissecting tools be dried before storage?",
+   "options": [
+    "To stop them from rusting",
+    "To kill all bacteria",
+    "To make them sharper",
+    "To cool them"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Water and oxygen cause steel to rust.",
+    "1": "Drying alone does not do this.",
+    "2": "Drying does not sharpen a blade.",
+    "3": "They are not hot after washing."
+   },
+   "solution": {
+    "text": "Water and oxygen cause steel to rust.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which stain, used with concentrated hydrochloric acid, turns lignin red?",
+   "options": [
+    "Biuret reagent",
+    "Iodine solution",
+    "Benedict's solution",
+    "Phloroglucinol"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a test for protein.",
+    "1": "It turns starch blue-black.",
+    "2": "It is a test for reducing sugars.",
+    "3": "It is a common test for lignin."
+   },
+   "solution": {
+    "text": "It is a common test for lignin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which kind of section best shows the spiral thickening on xylem vessels?",
+   "options": [
+    "A squash of the root tip",
+    "A peel of the epidermis",
+    "Longitudinal section",
+    "Transverse section"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It shows dividing cells.",
+    "1": "It contains no xylem.",
+    "2": "It is cut along the length of the vessels.",
+    "3": "It shows vessels as circles."
+   },
+   "solution": {
+    "text": "It is cut along the length of the vessels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Why must a section for the compound microscope be thin?",
+   "options": [
+    "So that it weighs less",
+    "So that light can pass through it",
+    "So that it does not need a slide",
+    "So that the cells stay alive"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Weight does not matter here.",
+    "1": "Thick sections look dark and the cells overlap.",
+    "2": "A slide is always needed.",
+    "3": "Thinness does not keep cells alive."
+   },
+   "solution": {
+    "text": "Thick sections look dark and the cells overlap.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Which plant tissue has living cells with walls thickened mainly at the corners?",
+   "options": [
+    "Collenchyma",
+    "Sclerenchyma",
+    "Parenchyma",
+    "Xylem vessel"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The extra material is cellulose and pectin.",
+    "1": "Its cells are dead and lignified.",
+    "2": "Its walls are thin all round.",
+    "3": "It is dead and hollow."
+   },
+   "solution": {
+    "text": "The extra material is cellulose and pectin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "What causes the gritty feel of a pear?",
+   "options": [
+    "Starch grains",
+    "Companion cells",
+    "Guard cells",
+    "Stone cells (sclereids)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They do not feel like grit in a ripe pear.",
+    "1": "These are soft cells in the phloem.",
+    "2": "These lie in the epidermis.",
+    "3": "These are short sclerenchyma cells with thick lignified walls."
+   },
+   "solution": {
+    "text": "These are short sclerenchyma cells with thick lignified walls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which tissue supports a young stem while it is still growing longer?",
+   "options": [
+    "Collenchyma",
+    "Epidermal hairs",
+    "Sclerenchyma",
+    "Phloem sieve tubes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Its walls can stretch because they have no lignin.",
+    "1": "They do not hold up the stem.",
+    "2": "It supports parts that have stopped growing.",
+    "3": "They carry sugars."
+   },
+   "solution": {
+    "text": "Its walls can stretch because they have no lignin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which statement about mature xylem vessels is correct?",
+   "options": [
+    "They are living and full of cytoplasm",
+    "They have sieve plates",
+    "They are dead and hollow",
+    "They carry sugars"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The contents die and disappear.",
+    "1": "These are found in the phloem.",
+    "2": "Water moves through them freely.",
+    "3": "Phloem carries sugars."
+   },
+   "solution": {
+    "text": "Water moves through them freely.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Which cells of the phloem have no nucleus when mature?",
+   "options": [
+    "Companion cells",
+    "Sieve tube elements",
+    "Guard cells",
+    "Phloem parenchyma cells"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "They have a nucleus and many mitochondria.",
+    "1": "Their work is controlled by companion cells.",
+    "2": "They have nuclei and are not in the phloem.",
+    "3": "They keep their nuclei."
+   },
+   "solution": {
+    "text": "Their work is controlled by companion cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "In a section treated with phloroglucinol and acid, which cells do NOT turn red?",
+   "options": [
+    "Sclerenchyma fibres",
+    "Sieve tubes",
+    "Tracheids",
+    "Xylem vessels"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Their walls contain lignin.",
+    "1": "Their walls contain no lignin.",
+    "2": "Their walls contain lignin.",
+    "3": "Their walls contain lignin."
+   },
+   "solution": {
+    "text": "Their walls contain no lignin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "How are vascular bundles arranged in a young dicot stem?",
+   "options": [
+    "In one ring",
+    "As a star in the centre",
+    "In a single line across the stem",
+    "Scattered"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each bundle has phloem outside and xylem inside.",
+    "1": "This describes the xylem of a dicot root.",
+    "2": "This is not found in stems.",
+    "3": "This is typical of monocots."
+   },
+   "solution": {
+    "text": "Each bundle has phloem outside and xylem inside.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "What does the cambium of a dicot stem do?",
+   "options": [
+    "It divides to form new xylem and phloem",
+    "It stores starch only",
+    "It makes the cuticle",
+    "It carries water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This makes the stem thicker.",
+    "1": "Parenchyma stores food.",
+    "2": "The epidermis does this.",
+    "3": "Xylem does this."
+   },
+   "solution": {
+    "text": "This makes the stem thicker.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Which feature shows that a transverse section is from a monocot stem?",
+   "options": [
+    "A ring of bundles with cambium",
+    "A star of xylem in the centre",
+    "Scattered vascular bundles without cambium",
+    "Root hairs"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is typical of a dicot stem.",
+    "1": "This is found in a dicot root.",
+    "2": "They are called closed bundles.",
+    "3": "These are found on roots."
+   },
+   "solution": {
+    "text": "They are called closed bundles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "From which layer do side roots grow?",
+   "options": [
+    "Root cap",
+    "Cortex",
+    "Epidermis",
+    "Pericycle"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It protects the tip.",
+    "1": "It mainly stores food.",
+    "2": "It forms root hairs.",
+    "3": "It lies just inside the endodermis."
+   },
+   "solution": {
+    "text": "It lies just inside the endodermis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Where is the Casparian strip found?",
+   "options": [
+    "In the root hairs",
+    "In the xylem vessels",
+    "In the palisade cells",
+    "In the walls of the endodermis"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They must let water in.",
+    "1": "They have lignin.",
+    "2": "These are in the leaf.",
+    "3": "It blocks the flow of water through the walls."
+   },
+   "solution": {
+    "text": "It blocks the flow of water through the walls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "A root section shows many groups of xylem in a ring round a large pith. What is it?",
+   "options": [
+    "A monocot root",
+    "A dicot stem",
+    "A dicot root",
+    "A monocot leaf"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A large pith is typical.",
+    "1": "It has bundles with xylem and phloem on the same line.",
+    "2": "It has a star of xylem and little or no pith.",
+    "3": "It has mesophyll between two epidermal layers."
+   },
+   "solution": {
+    "text": "A large pith is typical.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Which leaf tissue has rounded cells with large air spaces?",
+   "options": [
+    "Xylem",
+    "Palisade mesophyll",
+    "Spongy mesophyll",
+    "Upper epidermis"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It carries water.",
+    "1": "Its tall cells are packed closely.",
+    "2": "The spaces let gases move freely.",
+    "3": "Its cells fit together without gaps."
+   },
+   "solution": {
+    "text": "The spaces let gases move freely.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "In a leaf vein, where does the phloem usually lie?",
+   "options": [
+    "Towards the lower side",
+    "Towards the upper side",
+    "Outside the lower epidermis",
+    "In the palisade layer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Xylem lies towards the upper side.",
+    "1": "This is where xylem lies.",
+    "2": "No tissue of the vein lies there.",
+    "3": "This layer lies above the vein."
+   },
+   "solution": {
+    "text": "Xylem lies towards the upper side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A field of view has an area of 0.25 mm² and shows 20 stomata. What is the stomatal density?",
+   "options": [
+    "45 per mm²",
+    "5 per mm²",
+    "80 per mm²",
+    "20 per mm²"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is not 20 ÷ 0.25.",
+    "1": "This multiplies when it should divide.",
+    "2": "20 ÷ 0.25 = 80.",
+    "3": "This is the number in the field, not in 1 mm²."
+   },
+   "solution": {
+    "text": "20 ÷ 0.25 = 80.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "What type of fruit is an orange?",
+   "options": [
+    "Hesperidium",
+    "Drupe",
+    "Capsule",
+    "Legume"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a berry with a leathery rind.",
+    "1": "A drupe has a stony endocarp.",
+    "2": "A capsule is dry and opens.",
+    "3": "A legume is a pod from one carpel."
+   },
+   "solution": {
+    "text": "It is a berry with a leathery rind.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which fruit has a wall that is joined to the seed coat?",
+   "options": [
+    "Tomato",
+    "Cowpea pod",
+    "Maize grain",
+    "Mango"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The seeds lie free in the soft tissue.",
+    "1": "The pod opens and frees the seeds.",
+    "2": "It is a caryopsis.",
+    "3": "The stone lies between the flesh and the seed."
+   },
+   "solution": {
+    "text": "It is a caryopsis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "A dry fruit forms from one carpel and splits along two sides. What is it?",
+   "options": [
+    "Capsule",
+    "Legume",
+    "Follicle",
+    "Caryopsis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It forms from two or more joined carpels.",
+    "1": "Cowpea is an example.",
+    "2": "It splits along one side.",
+    "3": "It does not split."
+   },
+   "solution": {
+    "text": "Cowpea is an example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Which fruit forms from many flowers close together?",
+   "options": [
+    "Pineapple",
+    "Soursop",
+    "Mango",
+    "Tomato"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a multiple fruit.",
+    "1": "It forms from many carpels of one flower.",
+    "2": "It forms from one ovary.",
+    "3": "It forms from one ovary."
+   },
+   "solution": {
+    "text": "It is a multiple fruit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Why is a coconut called a drupe?",
+   "options": [
+    "It is sweet and soft all through",
+    "It has a hard endocarp round the seed",
+    "It splits open when dry",
+    "It forms from many flowers"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This describes a berry.",
+    "1": "The mesocarp is fibrous, but the stone is present.",
+    "2": "This is true of legumes and capsules.",
+    "3": "This describes a multiple fruit."
+   },
+   "solution": {
+    "text": "The mesocarp is fibrous, but the stone is present.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Which part of a bean seed becomes the root?",
+   "options": [
+    "Hilum",
+    "Plumule",
+    "Testa",
+    "Radicle"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a scar on the seed coat.",
+    "1": "It becomes the shoot.",
+    "2": "It is the seed coat.",
+    "3": "It usually comes out first when the seed germinates."
+   },
+   "solution": {
+    "text": "It usually comes out first when the seed germinates.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "In a mature bean seed, where is most of the food stored?",
+   "options": [
+    "In the plumule",
+    "In the two cotyledons",
+    "In the micropyle",
+    "In the endosperm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the young shoot.",
+    "1": "The endosperm was used up while the seed was forming.",
+    "2": "This is a small hole.",
+    "3": "This is the case in maize."
+   },
+   "solution": {
+    "text": "The endosperm was used up while the seed was forming.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "What is the scutellum of a maize grain?",
+   "options": [
+    "The sheath of the radicle",
+    "The fruit wall",
+    "The sheath of the plumule",
+    "The single cotyledon"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the coleorhiza.",
+    "1": "This is joined to the seed coat.",
+    "2": "This is the coleoptile.",
+    "3": "It takes up food from the endosperm."
+   },
+   "solution": {
+    "text": "It takes up food from the endosperm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Seeds are kept warm in boiled, cooled water under a layer of oil, and do not germinate. Which condition is missing?",
+   "options": [
+    "Warmth",
+    "Water",
+    "Soil",
+    "Oxygen"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They are kept warm.",
+    "1": "The seeds are in water.",
+    "2": "Seeds can germinate without soil.",
+    "3": "Boiling drives out dissolved oxygen, and the oil keeps out air."
+   },
+   "solution": {
+    "text": "Boiling drives out dissolved oxygen, and the oil keeps out air.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A fruit has a tuft of fine hairs like a parachute. How is it most likely dispersed?",
+   "options": [
+    "By wind",
+    "By explosion",
+    "By birds that eat it",
+    "By water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The hairs slow its fall, so it is carried further.",
+    "1": "This needs a pod that splits suddenly.",
+    "2": "This needs a juicy, attractive fruit.",
+    "3": "This needs a structure that floats."
+   },
+   "solution": {
+    "text": "The hairs slow its fall, so it is carried further.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Which structure helps a coconut to be dispersed by water?",
+   "options": [
+    "Its bright, juicy skin",
+    "Its wings",
+    "Its hooks",
+    "Its fibrous husk that holds air"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The ripe husk is dry and brown.",
+    "1": "A coconut has none.",
+    "2": "A coconut has none.",
+    "3": "The husk lets the fruit float."
+   },
+   "solution": {
+    "text": "The husk lets the fruit float.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "When the muscle wall of a rat is cut, how should the scissors be held?",
+   "options": [
+    "With the sharp blade inside the body",
+    "With the blunt blade inside the body",
+    "Pointing straight down",
+    "With both blades outside the body"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It could pierce the organs.",
+    "1": "The organs are then less likely to be pierced.",
+    "2": "This would push into the organs.",
+    "3": "The wall could not then be cut."
+   },
+   "solution": {
+    "text": "The organs are then less likely to be pierced.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Which organ divides the chest from the belly in a rat?",
+   "options": [
+    "Liver",
+    "Trachea",
+    "Diaphragm",
+    "Spleen"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It lies just below this sheet.",
+    "1": "It is the windpipe.",
+    "2": "It is a sheet of muscle used in breathing.",
+    "3": "It lies beside the stomach."
+   },
+   "solution": {
+    "text": "It is a sheet of muscle used in breathing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Which organ is absent in a rat but present in humans?",
+   "options": [
+    "Pancreas",
+    "Spleen",
+    "Caecum",
+    "Gall bladder"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Both have one.",
+    "1": "Both have one.",
+    "2": "Both have one, and it is large in a rat.",
+    "3": "In a rat, bile flows straight to the intestine."
+   },
+   "solution": {
+    "text": "In a rat, bile flows straight to the intestine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "What is the correct order of steps for a permanent slide?",
+   "options": [
+    "Dehydrating, sectioning, fixing, clearing, staining, embedding",
+    "Embedding, fixing, dehydrating, staining, clearing, sectioning",
+    "Fixing, dehydrating, clearing, embedding, sectioning, staining",
+    "Staining, fixing, sectioning, embedding, clearing, dehydrating"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Fixing must come before dehydrating.",
+    "1": "Embedding in wax comes after clearing.",
+    "2": "Each step prepares the tissue for the next.",
+    "3": "The tissue must be fixed first."
+   },
+   "solution": {
+    "text": "Each step prepares the tissue for the next.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "In a section stained with haematoxylin and eosin, what colour are the nuclei?",
+   "options": [
+    "Blue to purple",
+    "Colourless",
+    "Green",
+    "Pink"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Haematoxylin colours them.",
+    "1": "Nuclei take up haematoxylin strongly.",
+    "2": "Neither stain is green.",
+    "3": "Eosin colours cytoplasm pink."
+   },
+   "solution": {
+    "text": "Haematoxylin colours them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which tissue covers surfaces and lies on a basement membrane?",
+   "options": [
+    "Nervous tissue",
+    "Epithelium",
+    "Smooth muscle",
+    "Cartilage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It carries signals.",
+    "1": "Its cells fit closely together.",
+    "2": "It contracts.",
+    "3": "It is a connective tissue."
+   },
+   "solution": {
+    "text": "Its cells fit closely together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Which epithelium has many layers and resists rubbing?",
+   "options": [
+    "Simple cuboidal",
+    "Simple columnar",
+    "Stratified squamous",
+    "Simple squamous"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is one layer, found in kidney tubules.",
+    "1": "It is one layer, found in the intestine.",
+    "2": "It is found in the skin and mouth.",
+    "3": "It is one thin layer."
+   },
+   "solution": {
+    "text": "It is found in the skin and mouth.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "What do goblet cells in the intestine produce?",
+   "options": [
+    "Mucus",
+    "Haemoglobin",
+    "Collagen",
+    "Bile"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It protects and moistens the lining.",
+    "1": "It is made in developing red blood cells.",
+    "2": "It is made by cells of connective tissue.",
+    "3": "The liver makes bile."
+   },
+   "solution": {
+    "text": "It protects and moistens the lining.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A tissue has cells in small spaces in a smooth, firm matrix, without canals or blood vessels. What is it?",
+   "options": [
+    "Adipose tissue",
+    "Blood",
+    "Compact bone",
+    "Cartilage"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Its cells hold large fat drops.",
+    "1": "Its matrix is liquid.",
+    "2": "It has rings round canals with blood vessels.",
+    "3": "The spaces are called lacunae."
+   },
+   "solution": {
+    "text": "The spaces are called lacunae.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Which connective tissue joins muscle to bone?",
+   "options": [
+    "Ligament",
+    "Adipose tissue",
+    "Areolar tissue",
+    "Tendon"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It joins bone to bone.",
+    "1": "It stores fat.",
+    "2": "It lies loosely under the skin.",
+    "3": "It is made of parallel collagen fibres."
+   },
+   "solution": {
+    "text": "It is made of parallel collagen fibres.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "A muscle has striped, branched fibres joined by intercalated discs. Where does it come from?",
+   "options": [
+    "The wall of the intestine",
+    "The arm",
+    "The heart",
+    "The bladder"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Smooth muscle has no stripes.",
+    "1": "Skeletal muscle is not branched like this.",
+    "2": "These are the features of cardiac muscle.",
+    "3": "Smooth muscle has no stripes."
+   },
+   "solution": {
+    "text": "These are the features of cardiac muscle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Which muscle has spindle-shaped cells without stripes?",
+   "options": [
+    "Cardiac muscle",
+    "Smooth muscle",
+    "Skeletal muscle",
+    "The muscle of the tongue"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It has stripes.",
+    "1": "It is found in the gut and blood vessels.",
+    "2": "It has stripes.",
+    "3": "It is skeletal muscle and has stripes."
+   },
+   "solution": {
+    "text": "It is found in the gut and blood vessels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Which part of a neurone carries signals away from the cell body?",
+   "options": [
+    "Dendrite",
+    "Nucleus",
+    "Myelin sheath",
+    "Axon"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It brings signals in.",
+    "1": "It controls the cell.",
+    "2": "It covers the axon and makes signals faster.",
+    "3": "It may be very long."
+   },
+   "solution": {
+    "text": "It may be very long.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "What are the gaps in the myelin sheath called?",
+   "options": [
+    "Lacunae",
+    "Nodes of Ranvier",
+    "Synapses",
+    "Sieve plates"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These are spaces in cartilage and bone.",
+    "1": "Signals jump from one to the next.",
+    "2": "These are junctions between neurones.",
+    "3": "These are found in the phloem."
+   },
+   "solution": {
+    "text": "Signals jump from one to the next.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "How does Paramecium move?",
+   "options": [
+    "With jointed legs",
+    "With one long flagellum",
+    "With pseudopodia",
+    "With cilia"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These are found in arthropods.",
+    "1": "Euglena moves in this way.",
+    "2": "Amoeba moves in this way.",
+    "3": "They cover its surface and beat together."
+   },
+   "solution": {
+    "text": "They cover its surface and beat together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Which organism has tentacles round its mouth and buds on its side?",
+   "options": [
+    "Planaria",
+    "Hydra",
+    "Ascaris",
+    "Euglena"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a flatworm without tentacles round its mouth.",
+    "1": "It is a cnidarian.",
+    "2": "It is a smooth roundworm.",
+    "3": "It is a single cell."
+   },
+   "solution": {
+    "text": "It is a cnidarian.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A worm is thin and round, and has no segments. Which phylum does it belong to?",
+   "options": [
+    "Mollusca",
+    "Nematoda",
+    "Annelida",
+    "Platyhelminthes"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Its members have a muscular foot.",
+    "1": "Ascaris is an example.",
+    "2": "Its members have segments.",
+    "3": "Its members are flat."
+   },
+   "solution": {
+    "text": "Ascaris is an example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "An arthropod has 8 legs and no antennae. Which group is it in?",
+   "options": [
+    "Arachnids",
+    "Crustaceans",
+    "Insects",
+    "Millipedes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Spiders and scorpions are examples.",
+    "1": "They have 2 pairs of antennae.",
+    "2": "They have 6 legs.",
+    "3": "They have many legs and 1 pair of antennae."
+   },
+   "solution": {
+    "text": "Spiders and scorpions are examples.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "How can a millipede be told from a centipede?",
+   "options": [
+    "It has eight legs",
+    "It has no legs",
+    "It has two pairs of legs on most segments",
+    "It has wings"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is true of arachnids.",
+    "1": "Both have many legs.",
+    "2": "A centipede has one pair on each.",
+    "3": "Neither has wings."
+   },
+   "solution": {
+    "text": "A centipede has one pair on each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Which phylum has a spiny skin and tube feet?",
+   "options": [
+    "Cnidaria",
+    "Annelida",
+    "Porifera",
+    "Echinodermata"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Its members have stinging cells.",
+    "1": "Its members have rings along the body.",
+    "2": "Its members have pores.",
+    "3": "Starfish are an example."
+   },
+   "solution": {
+    "text": "Starfish are an example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Which feature is found in all mammals but in no other living vertebrates?",
+   "options": [
+    "Mothers feed their young with milk",
+    "Warm blood",
+    "A backbone",
+    "Lungs"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Milk comes from mammary glands.",
+    "1": "Birds are warm-blooded too.",
+    "2": "All vertebrates have one.",
+    "3": "Birds and reptiles have them too."
+   },
+   "solution": {
+    "text": "Milk comes from mammary glands.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "What is seen when protein is tested with Biuret reagent?",
+   "options": [
+    "Brown changes to blue-black",
+    "Blue changes to purple",
+    "Blue changes to brick red",
+    "A milky emulsion forms"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the iodine test for starch.",
+    "1": "Copper ions form a coloured complex with the peptide links.",
+    "2": "This is Benedict's test.",
+    "3": "This is the test for fat."
+   },
+   "solution": {
+    "text": "Copper ions form a coloured complex with the peptide links.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Why must a sample boiled with dilute acid be neutralised before Benedict's test?",
+   "options": [
+    "Benedict's solution needs alkaline conditions",
+    "To remove starch",
+    "Sugar is destroyed by neutralising",
+    "The acid would colour the sample red"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Acid would stop the test from working.",
+    "1": "Neutralising does not remove starch.",
+    "2": "The sugar remains.",
+    "3": "Dilute HCl is colourless."
+   },
+   "solution": {
+    "text": "Acid would stop the test from working.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Amylase takes 200 s to break down starch at 20 °C and 100 s at 30 °C. How do the rates compare?",
+   "options": [
+    "The rates are equal",
+    "The rate at 30 °C is twice as high",
+    "The rate at 30 °C is 100 times as high",
+    "The rate at 30 °C is half as high"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The times are different.",
+    "1": "The same change takes half the time.",
+    "2": "The times differ by a factor of 2, not 100.",
+    "3": "A shorter time means a faster rate."
+   },
+   "solution": {
+    "text": "The same change takes half the time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "What is the purpose of boiled amylase in the starch experiment?",
+   "options": [
+    "It colours the starch",
+    "It makes the reaction faster",
+    "It keeps the temperature constant",
+    "It is a control that shows the active enzyme is needed"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Iodine does this.",
+    "1": "Boiled enzyme does not work.",
+    "2": "A water bath does this.",
+    "3": "Boiling denatures the enzyme."
+   },
+   "solution": {
+    "text": "Boiling denatures the enzyme.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Why is ethanol heated in a water bath and not over a flame in the leaf test?",
+   "options": [
+    "The leaf needs more water",
+    "Ethanol vapour catches fire easily",
+    "A flame would make more starch",
+    "Ethanol boils only in water"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not the reason.",
+    "1": "The flame is put out before the ethanol is used.",
+    "2": "Heating does not make starch in a dead leaf.",
+    "3": "Ethanol boils at about 78 °C in any tube."
+   },
+   "solution": {
+    "text": "The flame is put out before the ethanol is used.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "In a leaf that was partly covered with foil in the light, which part turns blue-black with iodine?",
+   "options": [
+    "The part that was not covered",
+    "Neither part",
+    "Both parts equally",
+    "The covered part"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Starch is made only where light reached the leaf.",
+    "1": "The uncovered part made starch.",
+    "2": "Only one part had light.",
+    "3": "No starch was made there."
+   },
+   "solution": {
+    "text": "Starch is made only where light reached the leaf.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A bubble in a potometer moves 50 mm in 4.0 minutes. The tube has a cross-section of 1.0 mm². What is the rate of water uptake?",
+   "options": [
+    "50 mm³ per minute",
+    "200 mm³ per minute",
+    "12.5 mm³ per minute",
+    "0.08 mm³ per minute"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the volume in 4 minutes.",
+    "1": "This multiplies by the time.",
+    "2": "50 × 1.0 = 50 mm³, and 50 ÷ 4.0 = 12.5.",
+    "3": "This divides the time by the volume."
+   },
+   "solution": {
+    "text": "50 × 1.0 = 50 mm³, and 50 ÷ 4.0 = 12.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Why is a leafy shoot cut under water before it is put in a potometer?",
+   "options": [
+    "To stop photosynthesis",
+    "To make the stomata larger",
+    "To wash off the cuticle",
+    "To keep air out of the xylem"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Cutting under water does not do this.",
+    "1": "Cutting does not change their size in this way.",
+    "2": "Water does not remove the cuticle.",
+    "3": "Air bubbles would break the column of water."
+   },
+   "solution": {
+    "text": "Air bubbles would break the column of water.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Germinating seeds in a vacuum flask become warmer than boiled seeds. What does this show?",
+   "options": [
+    "Boiled seeds make food",
+    "Living seeds take in heat from the flask",
+    "Living seeds give out heat in respiration",
+    "Germination needs light"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "They are dead.",
+    "1": "The flask starts at the same temperature as the control.",
+    "2": "The boiled seeds are dead and act as a control.",
+    "3": "The experiment does not test light."
+   },
+   "solution": {
+    "text": "The boiled seeds are dead and act as a control.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q62",
+   "type": "written",
+   "prompt": "Draw up a table to compare the internal structure of a dicot stem and a dicot root in transverse section. Give six differences.",
+   "marks": 12,
+   "rubric": "1. Epidermis: the stem has a cuticle and no root hairs. The young root has root hairs and little or no cuticle. 2. Cortex: narrow in the stem, often with collenchyma. Wide in the root, mainly parenchyma. 3. Endodermis: not easy to see in most stems. Clear in the root, with a Casparian strip. 4. Vascular tissue: a ring of bundles in the stem. A central core in the root. 5. Xylem and phloem: on the same line from the centre in the stem. On separate lines, with phloem between the arms of the xylem star, in the root. 6. Pith: large in the stem, small or absent in the root. Two marks for each clear pair.",
+   "solution": {
+    "text": "1. Epidermis: the stem has a cuticle and no root hairs. The young root has root hairs and little or no cuticle. 2. Cortex: narrow in the stem, often with collenchyma. Wide in the root, mainly parenchyma. 3. Endodermis: not easy to see in most stems. Clear in the root, with a Casparian strip. 4. Vascular tissue: a ring of bundles in the stem. A central core in the root. 5. Xylem and phloem: on the same line from the centre in the stem. On separate lines, with phloem between the arms of the xylem star, in the root. 6. Pith: large in the stem, small or absent in the root. Two marks for each clear pair.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q63",
+   "type": "written",
+   "prompt": "You are given a tomato, a mango, a cowpea pod, a maize grain and a pineapple. Classify each fruit and give reasons.",
+   "marks": 15,
+   "rubric": "Tomato: a berry, a simple fleshy fruit with a soft wall all through and many seeds. Mango: a drupe, fleshy, with a stony endocarp round one seed. Cowpea pod: a legume, dry, formed from one carpel, and splits along two sides. Maize grain: a caryopsis, dry, does not open, has one seed, and the fruit wall is joined to the seed coat. Pineapple: a multiple fruit, formed from many flowers close together. One mark for each name and two for each set of reasons.",
+   "solution": {
+    "text": "Tomato: a berry, a simple fleshy fruit with a soft wall all through and many seeds. Mango: a drupe, fleshy, with a stony endocarp round one seed. Cowpea pod: a legume, dry, formed from one carpel, and splits along two sides. Maize grain: a caryopsis, dry, does not open, has one seed, and the fruit wall is joined to the seed coat. Pineapple: a multiple fruit, formed from many flowers close together. One mark for each name and two for each set of reasons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q64",
+   "type": "written",
+   "prompt": "Describe how you would tell skeletal, cardiac and smooth muscle apart under the microscope. Say where each is found and how it is controlled.",
+   "marks": 12,
+   "rubric": "Skeletal: long, unbranched fibres with stripes and many nuclei at the edge. It is attached to bones and is under our control. Cardiac: short, branched fibres with stripes, one or two central nuclei and intercalated discs. It is found only in the heart and is not under our control. Smooth: spindle-shaped cells with no stripes and one central nucleus. It is found in the walls of the gut, blood vessels and bladder, and is not under our control. Look for stripes first, and then for branches and discs.",
+   "solution": {
+    "text": "Skeletal: long, unbranched fibres with stripes and many nuclei at the edge. It is attached to bones and is under our control. Cardiac: short, branched fibres with stripes, one or two central nuclei and intercalated discs. It is found only in the heart and is not under our control. Smooth: spindle-shaped cells with no stripes and one central nucleus. It is found in the walls of the gut, blood vessels and bladder, and is not under our control. Look for stripes first, and then for branches and discs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe an experiment to show that light is needed for photosynthesis. Include the control and the safety steps.",
+   "marks": 12,
+   "rubric": "Keep a potted plant in the dark for about 48 hours to remove starch from its leaves. Test one leaf to check. Cover part of another leaf with foil on both sides, and leave the plant in bright light for some hours. Pick the leaf and remove the foil. Dip the leaf in boiling water, and then put out the flame. Warm the leaf in ethanol in the hot water bath until it is pale, and rinse it in water. Add iodine solution. The uncovered part turns blue-black, and the covered part stays yellow-brown, so starch was made only where there was light. The uncovered part of the same leaf is the control. Ethanol catches fire easily, so no flame may be near it. Wear eye protection.",
+   "solution": {
+    "text": "Keep a potted plant in the dark for about 48 hours to remove starch from its leaves. Test one leaf to check. Cover part of another leaf with foil on both sides, and leave the plant in bright light for some hours. Pick the leaf and remove the foil. Dip the leaf in boiling water, and then put out the flame. Warm the leaf in ethanol in the hot water bath until it is pale, and rinse it in water. Add iodine solution. The uncovered part turns blue-black, and the covered part stays yellow-brown, so starch was made only where there was light. The uncovered part of the same leaf is the control. Ethanol catches fire easily, so no flame may be near it. Wear eye protection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain how you would use visible features to place these animals in their groups: earthworm, snail, spider, cockroach and toad.",
+   "marks": 10,
+   "rubric": "Earthworm: soft body with rings, no legs and no shell, so Annelida. Snail: soft body with a muscular foot and a coiled shell, so Mollusca. Spider: jointed legs and an outer skeleton, so Arthropoda. It has 8 legs, two body parts and no antennae, so it is an arachnid. Cockroach: Arthropoda, with 6 legs, three body parts, one pair of antennae and wings, so it is an insect. Toad: a backbone, moist skin without scales, and four limbs, so it is an amphibian.",
+   "solution": {
+    "text": "Earthworm: soft body with rings, no legs and no shell, so Annelida. Snail: soft body with a muscular foot and a coiled shell, so Mollusca. Spider: jointed legs and an outer skeleton, so Arthropoda. It has 8 legs, two body parts and no antennae, so it is an arachnid. Cockroach: Arthropoda, with 6 legs, three body parts, one pair of antennae and wings, so it is an insect. Toad: a backbone, moist skin without scales, and four limbs, so it is an amphibian.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-108-exam-questions-q67",
+   "type": "written",
+   "prompt": "Outline the steps for making a permanent stained slide of an animal tissue, and give the reason for each step.",
+   "marks": 12,
+   "rubric": "Fixation in a liquid such as methanal solution stops decay and keeps the structure. Dehydration in ethanol of rising strength removes water without sudden shrinking. Clearing in xylene replaces ethanol with a liquid that mixes with wax. Embedding in paraffin wax makes the tissue firm. Sectioning with a microtome gives slices about 5 to 10 µm thick, so that light can pass. The wax is removed and water is added back, so that the stains can enter. Staining with haematoxylin and eosin colours nuclei blue-purple and cytoplasm pink. Mounting in a clear resin under a cover slip protects the section.",
+   "solution": {
+    "text": "Fixation in a liquid such as methanal solution stops decay and keeps the structure. Dehydration in ethanol of rising strength removes water without sudden shrinking. Clearing in xylene replaces ethanol with a liquid that mixes with wax. Embedding in paraffin wax makes the tissue firm. Sectioning with a microtome gives slices about 5 to 10 µm thick, so that light can pass. The wax is removed and water is added back, so that the stains can enter. Staining with haematoxylin and eosin colours nuclei blue-purple and cytoplasm pink. Mounting in a clear resin under a cover slip protects the section.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
