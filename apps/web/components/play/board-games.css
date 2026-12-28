@@ -88,6 +88,9 @@
 .target-steps strong { color: var(--color-ink); }
 
 /* Word hunt */
+.hunt-bar { display: flex; gap: 0.5rem; padding: 0.75rem var(--edge); }
+.hunt-bar select { flex: none; width: auto; text-overflow: ellipsis; }
+.hunt-bar select:first-child { flex: 1; min-width: 0; }
 .words-game { display: grid; width: 100%; max-width: 26.25rem; gap: 1.25rem; margin: auto; }
 .words-main { display: grid; gap: 0.75rem; }
 .words-grid { container-type: inline-size; position: relative; display: grid; isolation: isolate; user-select: none; -webkit-user-select: none; }

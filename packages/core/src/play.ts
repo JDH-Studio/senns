@@ -4,6 +4,8 @@ export type PuzzleGame = "arrows" | "pairs" | BoardGame;
 /** Word hunt: title and clues. Target: the number to make. Ayo: the computer player. */
 export interface PuzzleExtra { title?: string; clues?: string[]; target?: number; depth?: number; slip?: number }
 export interface PuzzleLevel { id: string; game: PuzzleGame; ordinal: number; version: number; width: number; cells: number[]; height?: number; paths?: number[][]; extra?: PuzzleExtra | null }
+/** Starts the id of a Word hunt made from a course, which is not one of the stored levels. */
+export const COURSE_HUNT = "course:";
 export interface PuzzleRun { id: string; level_id: string; moves: number[]; completed: boolean; updated_at?: string }
 export interface PuzzleLibrary { levels: PuzzleLevel[]; runs: PuzzleRun[]; progress: { level_id: string; best_moves: number }[] }
 export interface PuzzleState { removed: number[]; matched: number[]; open: number | null; complete: boolean }
@@ -74,6 +76,7 @@ export function replayPuzzle(level: PuzzleLevel, moves: number[]): PuzzleState {
 
 /** Matches the server award; paid once per game and level ordinal. */
 export function puzzleReward(level: PuzzleLevel): number {
+  if (level.id.startsWith(COURSE_HUNT)) return 10;
   if (isBoardGame(level.game)) return 5 + 5 * Math.min(3, Math.ceil(level.ordinal / 4));
   const units = level.game === "pairs" ? level.cells.length / 2 : level.cells.length;
   return 5 + Math.floor(units / 10) * 5;

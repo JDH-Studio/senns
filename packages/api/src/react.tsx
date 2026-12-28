@@ -42,6 +42,11 @@ export function usePastPaper(offeringId: string, paperId: string) {
   return useQuery({ queryKey: ["past-paper", offeringId, paperId], queryFn: () => api.openPastPaper(offeringId, paperId), enabled: !!offeringId && !!paperId, staleTime: Infinity, gcTime: 0, refetchOnWindowFocus: false, refetchOnReconnect: false });
 }
 
+export function useWordHuntCourses(userId: string) {
+  const api = useSemmsApi();
+  return useQuery({ queryKey: qk.wordHunts(userId), queryFn: api.getWordHuntCourses, enabled: !!userId, staleTime: 60_000, retry: shouldRetry });
+}
+
 export function usePuzzleLibrary(userId: string) {
   const api = useSemmsApi();
   return useQuery({ queryKey: qk.puzzles(userId), queryFn: api.getPuzzleLibrary, enabled: !!userId, staleTime: 60_000, retry: shouldRetry });

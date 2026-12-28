@@ -19,6 +19,7 @@ import { ArrowGameChrome, useArrowSound } from "./arrow-game-chrome";
 import { BoardGamePlay, boardGameInfo } from "./board-games";
 import { loadGameSounds, playGameSound } from "./game-sound";
 import { CardFace, cardName } from "./card-face";
+import { CourseWordHunt } from "./course-word-hunt";
 
 const directions = ["↑", "→", "↓", "←"];
 const names = ["up", "right", "down", "left"];
@@ -88,7 +89,11 @@ function createArrowMaze(level: PuzzleLevel) {
   return { columns, rows, routes, walls: wallSegments.join(" "), pathData };
 }
 
-export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame; userId: string; initialLevel?: string }) {
+export function PuzzlePlayer(props: { game: PuzzleGame; userId: string; initialLevel?: string }) {
+  return props.game === "words" ? <CourseWordHunt userId={props.userId} /> : <LibraryPlayer {...props} />;
+}
+
+function LibraryPlayer({ game, userId, initialLevel }: { game: PuzzleGame; userId: string; initialLevel?: string }) {
   const library = usePuzzleLibrary(userId);
   if (library.isPending) return <LoadingState label="Loading puzzles…" />;
   if (library.isError) return <ErrorState error={library.error} title="Games are unavailable right now" onRetry={() => void library.refetch()} />;
@@ -157,7 +162,7 @@ function ArrowMazeBoard({ level, state, move }: { level: PuzzleLevel; state: Ret
   </div>;
 }
 
-function Game({ level, userId, cloud, hasNext, next, best }: { level: PuzzleLevel; userId: string; cloud?: PuzzleRun; hasNext: boolean; next: () => void; best?: number }) {
+export function Game({ level, userId, cloud, hasNext, next, best, save }: { level: PuzzleLevel; save?: (run: PuzzleRun) => Promise<PuzzleRun>; userId: string; cloud?: PuzzleRun; hasNext: boolean; next: () => void; best?: number }) {
   const api = useSemmsApi();
   const qc = useQueryClient();
   const [run, setRun] = useState<LocalRun | null>(null);
@@ -183,10 +188,10 @@ function Game({ level, userId, cloud, hasNext, next, best }: { level: PuzzleLeve
       const signature = `${current.id}:${JSON.stringify(current.moves)}`;
       if (signature === acknowledged.current) return;
       try {
-        const saved = await api.savePuzzleRun({ id: current.id, levelId: level.id, moves: current.moves });
+        const saved = await (save ? save(current) : api.savePuzzleRun({ id: current.id, levelId: level.id, moves: current.moves }));
         acknowledged.current = signature;
         if (alive.current && latest.current?.id === saved.id && latest.current.moves.length === saved.moves.length) setStatus(saved.completed ? "Result verified and saved" : "Saved");
-        void qc.invalidateQueries({ queryKey: qk.puzzles(userId) });
+        if (!save) void qc.invalidateQueries({ queryKey: qk.puzzles(userId) });
         if (saved.completed) {
           void qc.invalidateQueries({ queryKey: ["semms"] });
           // Let the last move finish and the result appear before anything opens over it.
@@ -201,7 +206,7 @@ function Game({ level, userId, cloud, hasNext, next, best }: { level: PuzzleLeve
       }
     });
     return queue.current;
-  }, [api, level.game, level.id, qc, resultShown, userId]);
+  }, [api, level.game, level.id, qc, resultShown, save, userId]);
 
   useEffect(() => {
     alive.current = true;

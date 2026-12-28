@@ -28,7 +28,8 @@ export const boardGameInfo: Record<BoardGame, { name: string; how: string[] }> =
     "Get every window lit.",
   ] },
   words: { name: "Word hunt", how: [
-    "Each clue is the meaning of one hidden word.",
+    "Pick a course for clues from its lessons, or General to play without one.",
+    "Work out the missing word, then find it in the letters.",
     "Drag across the word, or tap its first and last letters.",
     "Words can go across, down and, in later levels, diagonally or backwards.",
   ] },

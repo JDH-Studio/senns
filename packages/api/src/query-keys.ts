@@ -1,6 +1,7 @@
 
 export const qk = {
   all: ["semms"] as const,
+  wordHunts: (userId: string) => ["semms", "word-hunts", userId] as const,
   puzzles: (userId: string) => ["semms", "puzzles", userId] as const,
   profile: () => ["semms", "profile"] as const,
   mistakes: () => ["semms", "mistakes"] as const,

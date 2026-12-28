@@ -1,0 +1,102 @@
+"use client";
+
+import { useCallback, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { qk } from "@semms/api";
+import { usePuzzleLibrary, useSemmsApi, useWordHuntCourses } from "@semms/api/react";
+import type { HuntCourse, PuzzleLevel, PuzzleRun } from "@semms/core";
+import { ScreenBar } from "@/components/shell/screen-bar";
+import { Button } from "@/components/ui/button";
+import { NativeSelect } from "@/components/ui/input";
+import { EmptyState, ErrorState, LoadingState } from "@/components/ui/states";
+import { Game } from "./puzzle-player";
+
+const GENERAL = "general";
+const courseKey = (user: string) => `scholau:words:course:${user}`;
+
+/** Word hunt for one course at a time, made from that course's own lessons, or the general puzzles anyone can play. */
+export function CourseWordHunt({ userId }: { userId: string }) {
+  const courses = useWordHuntCourses(userId);
+  const [picked, setPicked] = useState<string | null>(() => {
+    try { return typeof window === "undefined" ? null : localStorage.getItem(courseKey(userId)); } catch { return null; }
+  });
+  function pick(id: string) {
+    setPicked(id);
+    try { localStorage.setItem(courseKey(userId), id); } catch { /* The choice lasts until the page closes. */ }
+  }
+  if (courses.isPending) return <><ScreenBar title="Word hunt" back="/battles" /><LoadingState label="Loading your courses…" /></>;
+  if (courses.isError) return <><ScreenBar title="Word hunt" back="/battles" /><ErrorState error={courses.error} title="Word hunt is unavailable right now" onRetry={() => void courses.refetch()} /></>;
+  const course = picked === GENERAL ? undefined : courses.data.find(item => item.id === picked) ?? courses.data.find(item => item.lessons > 0);
+  return <div className="screen pairs-screen">
+    <ScreenBar title="Word hunt" back="/battles" />
+    {course
+      ? <CourseRounds key={course.id} course={course} courses={courses.data} userId={userId} pick={pick} />
+      : <GeneralRounds courses={courses.data} userId={userId} pick={pick} />}
+  </div>;
+}
+
+function PickerBar({ value, courses, pick, levels, ordinal, cleared, setLevel }: { value: string; courses: HuntCourse[]; pick: (id: string) => void; levels: PuzzleLevel[]; ordinal?: number; cleared: (level: PuzzleLevel) => boolean; setLevel: (ordinal: number) => void }) {
+  return <div className="hunt-bar">
+    <NativeSelect aria-label="Course" value={value} onChange={event => pick(event.target.value)}>
+      <option value={GENERAL}>General</option>
+      {courses.map(item => <option key={item.id} value={item.id} disabled={!item.lessons}>{item.code} {item.title}{item.lessons ? "" : " (no lessons yet)"}</option>)}
+    </NativeSelect>
+    {ordinal ? <NativeSelect aria-label="Level" value={ordinal} onChange={event => setLevel(Number(event.target.value))}>
+      {levels.map(item => <option key={item.id} value={item.ordinal}>Level {item.ordinal}{cleared(item) ? " ✓" : ""}</option>)}
+    </NativeSelect> : null}
+  </div>;
+}
+
+/** The mixed puzzles that need no course. */
+function GeneralRounds({ courses, userId, pick }: { courses: HuntCourse[]; userId: string; pick: (id: string) => void }) {
+  const library = usePuzzleLibrary(userId);
+  const levels = library.data?.levels.filter(item => item.game === "words") ?? [];
+  const cleared = (item: PuzzleLevel) => Boolean(library.data?.progress.some(done => done.level_id === item.id));
+  const [picked, setPicked] = useState<number | null>(null);
+  const level = levels.find(item => item.ordinal === picked) ?? levels.find(item => !cleared(item)) ?? levels[0];
+  // Stay on the level being played after it counts as finished.
+  if (level && picked === null) setPicked(level.ordinal);
+  return <>
+    <PickerBar value={GENERAL} courses={courses} pick={pick} levels={levels} ordinal={level?.ordinal} cleared={cleared} setLevel={setPicked} />
+    {level
+      ? <Game key={level.id} level={level} userId={userId} cloud={library.data?.runs.find(run => run.level_id === level.id)} hasNext={levels.some(item => item.ordinal === level.ordinal + 1)} next={() => setPicked(level.ordinal + 1)} />
+      : library.isPending ? <LoadingState label="Loading puzzles…" />
+        : <ErrorState error={library.error} title="These puzzles did not load" onRetry={() => void library.refetch()} />}
+  </>;
+}
+
+function CourseRounds({ course, courses, userId, pick }: { course: HuntCourse; courses: HuntCourse[]; userId: string; pick: (id: string) => void }) {
+  const api = useSemmsApi();
+  const qc = useQueryClient();
+  const hunts = useQuery({
+    queryKey: ["word-hunt", userId, course.id], staleTime: 300_000, enabled: course.lessons > 0,
+    queryFn: async () => {
+      const response = await fetch(`/api/word-hunt?course=${course.id}`);
+      if (!response.ok) throw new Error("The puzzles did not load.");
+      return (await response.json() as { levels: PuzzleLevel[] }).levels;
+    },
+  });
+  const levels = hunts.data ?? [];
+  // The round stays put while it is played, even after it counts as finished.
+  const [round, setRound] = useState<number | null>(null);
+  const [first] = useState(() => course.cleared);
+  const level = levels.find(item => item.ordinal === round) ?? levels.find(item => !first.includes(item.ordinal)) ?? levels[0];
+  const ordinal = level?.ordinal ?? 0;
+  const save = useCallback(async (run: PuzzleRun) => {
+    if (!run.completed) return run;
+    const { cleared } = await api.finishWordHunt({ id: run.id, courseId: course.id, round: ordinal });
+    qc.setQueryData<HuntCourse[]>(qk.wordHunts(userId), list => list?.map(item => item.id === course.id ? { ...item, cleared } : item));
+    return run;
+  }, [api, course.id, ordinal, qc, userId]);
+  const others = courses.filter(item => item.id !== course.id && item.lessons > 0);
+
+  return <>
+    <PickerBar value={course.id} courses={courses} pick={pick} levels={levels} ordinal={level?.ordinal} cleared={item => course.cleared.includes(item.ordinal)} setLevel={setRound} />
+    {level
+      ? <Game key={level.id} level={level} userId={userId} save={save} hasNext={levels.some(item => item.ordinal === ordinal + 1)} next={() => setRound(ordinal + 1)} />
+      : hunts.isLoading ? <LoadingState label="Making your puzzle…" />
+        : hunts.isError ? <ErrorState error={hunts.error} title="This puzzle did not load" onRetry={() => void hunts.refetch()} />
+          : <EmptyState title={`${course.code} needs more lessons`} description="There are not enough words in its lessons for a puzzle yet. It opens by itself when more lessons are added. Until then, play one of these."
+            action={[{ id: GENERAL, code: "General" }, ...others.slice(0, 3)].map(item => <Button key={item.id} variant="outline" onClick={() => pick(item.id)}>{item.code}</Button>)} />}
+  </>;
+}
