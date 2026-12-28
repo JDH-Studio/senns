@@ -1,21 +1,21 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { qk } from "@semms/api";
 import { usePuzzleLibrary, useSemmsApi, useWordHuntCourses } from "@semms/api/react";
 import type { HuntCourse, PuzzleLevel, PuzzleRun } from "@semms/core";
 import { ScreenBar } from "@/components/shell/screen-bar";
-import { Button } from "@/components/ui/button";
 import { NativeSelect } from "@/components/ui/input";
-import { EmptyState, ErrorState, LoadingState } from "@/components/ui/states";
+import { ErrorState, LoadingState } from "@/components/ui/states";
 import { courseKey, GENERAL } from "./course-choice";
 import { useCoursePlay } from "./course-question";
 import { Game } from "./puzzle-player";
 
 type CourseGame = "words" | "pairs";
 const TITLE: Record<CourseGame, string> = { words: "Word hunt", pairs: "Pairs" };
-const NEEDS: Record<CourseGame, string> = { words: "There are not enough words in its lessons for a puzzle yet.", pairs: "There are not enough terms in its lessons to match yet." };
+/** Courses that made no puzzle, with the lessons they had then. They are left out of the menu until that number changes. */
+const skipKey = (game: CourseGame, user: string) => `scholau:${game}:skip:${user}`;
 const clearedIn = (game: CourseGame, course: HuntCourse) => (game === "pairs" ? course.pairs_cleared : course.cleared) ?? [];
 
 /** Word hunt or Pairs for one course at a time, made from that course's own lessons, or the general puzzles anyone can play. */
@@ -25,19 +25,33 @@ export function CourseGames({ game, userId, initialLevel }: { game: CourseGame; 
     if (initialLevel) return GENERAL;
     try { return typeof window === "undefined" ? null : localStorage.getItem(courseKey(userId)); } catch { return null; }
   });
+  const [skipped, setSkipped] = useState<Record<string, number>>(() => {
+    try { return JSON.parse(localStorage.getItem(skipKey(game, userId)) ?? "{}") as Record<string, number>; } catch { return {}; }
+  });
+  // A course chosen from the menu just now gives way to General. A remembered one gives way to the student's next course.
+  const [tapped, setTapped] = useState("");
   function pick(id: string) {
     setPicked(id);
+    setTapped(id);
     try { localStorage.setItem(courseKey(userId), id); } catch { /* The choice lasts until the page closes. */ }
   }
+  const skip = useCallback((item: HuntCourse) => {
+    setSkipped(now => {
+      const list = { ...now, [item.id]: item.lessons };
+      try { localStorage.setItem(skipKey(game, userId), JSON.stringify(list)); } catch { /* It is found again next time. */ }
+      return list;
+    });
+  }, [game, userId]);
   const title = TITLE[game];
   if (courses.isPending) return <><ScreenBar title={title} back="/battles" /><LoadingState label="Loading your courses…" /></>;
   if (courses.isError) return <><ScreenBar title={title} back="/battles" /><ErrorState error={courses.error} title={`${title} is unavailable right now`} onRetry={() => void courses.refetch()} /></>;
-  const course = picked === GENERAL ? undefined : courses.data.find(item => item.id === picked) ?? courses.data.find(item => item.lessons > 0);
+  const ready = courses.data.filter(item => item.lessons > 0 && skipped[item.id] !== item.lessons);
+  const course = picked === GENERAL ? undefined : ready.find(item => item.id === picked) ?? (tapped && tapped === picked ? undefined : ready[0]);
   return <div className="screen pairs-screen">
     <ScreenBar title={title} back="/battles" />
     {course
-      ? <CourseRounds key={course.id} game={game} course={course} courses={courses.data} userId={userId} pick={pick} />
-      : <GeneralRounds game={game} initialLevel={initialLevel} courses={courses.data} userId={userId} pick={pick} />}
+      ? <CourseRounds key={course.id} game={game} course={course} courses={ready} userId={userId} pick={pick} skip={skip} />
+      : <GeneralRounds game={game} initialLevel={initialLevel} courses={ready} userId={userId} pick={pick} />}
   </div>;
 }
 
@@ -45,7 +59,7 @@ function PickerBar({ value, courses, pick, levels, ordinal, cleared, setLevel }:
   return <div className="hunt-bar">
     <NativeSelect aria-label="Course" value={value} onChange={event => pick(event.target.value)}>
       <option value={GENERAL}>General</option>
-      {courses.map(item => <option key={item.id} value={item.id} disabled={!item.lessons}>{item.code} {item.title}{item.lessons ? "" : " (no lessons yet)"}</option>)}
+      {courses.map(item => <option key={item.id} value={item.id}>{item.code} {item.title}</option>)}
     </NativeSelect>
     {ordinal ? <NativeSelect aria-label="Level" value={ordinal} onChange={event => setLevel(Number(event.target.value))}>
       {levels.map(item => <option key={item.id} value={item.ordinal}>Level {item.ordinal}{cleared(item) ? " ✓" : ""}</option>)}
@@ -71,7 +85,7 @@ function GeneralRounds({ game, initialLevel, courses, userId, pick }: { game: Co
   </>;
 }
 
-function CourseRounds({ game, course, courses, userId, pick }: { game: CourseGame; course: HuntCourse; courses: HuntCourse[]; userId: string; pick: (id: string) => void }) {
+function CourseRounds({ game, course, courses, userId, pick, skip }: { game: CourseGame; course: HuntCourse; courses: HuntCourse[]; userId: string; pick: (id: string) => void; skip: (course: HuntCourse) => void }) {
   const api = useSemmsApi();
   const qc = useQueryClient();
   const hunts = useQuery({
@@ -96,15 +110,14 @@ function CourseRounds({ game, course, courses, userId, pick }: { game: CourseGam
     qc.setQueryData<HuntCourse[]>(qk.wordHunts(userId), list => list?.map(item => item.id === course.id ? { ...item, [game === "pairs" ? "pairs_cleared" : "cleared"]: cleared } : item));
     return run;
   }, [api, course.id, game, ordinal, qc, userId]);
-  const others = courses.filter(item => item.id !== course.id && item.lessons > 0);
+  const empty = source.isSuccess && !levels.length;
+  useEffect(() => { if (empty) skip(course); }, [course, empty, skip]);
 
   return <>
     <PickerBar value={course.id} courses={courses} pick={pick} levels={levels} ordinal={level?.ordinal} cleared={item => clearedIn(game, course).includes(item.ordinal)} setLevel={setRound} />
     {level
       ? <Game key={level.id} level={level} userId={userId} save={save} hasNext={levels.some(item => item.ordinal === ordinal + 1)} next={() => setRound(ordinal + 1)} />
-      : source.isLoading ? <LoadingState label="Making your puzzle…" />
-        : source.isError ? <ErrorState error={source.error} title="This puzzle did not load" onRetry={() => void source.refetch()} />
-          : <EmptyState title={`${course.code} needs more lessons`} description={`${NEEDS[game]} It opens by itself when more lessons are added. Until then, play one of these.`}
-            action={[{ id: GENERAL, code: "General" }, ...others.slice(0, 3)].map(item => <Button key={item.id} variant="outline" onClick={() => pick(item.id)}>{item.code}</Button>)} />}
+      : source.isError ? <ErrorState error={source.error} title="This puzzle did not load" onRetry={() => void source.refetch()} />
+        : <LoadingState label="Making your puzzle…" />}
   </>;
 }
