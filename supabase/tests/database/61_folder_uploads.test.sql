@@ -77,5 +77,11 @@ select is((select uploaded_by::text from private.folder_uploads where sha256=rep
 select is_empty($$select * from before_lessons except select id,status,title,version from public.lesson_versions$$,'no existing lesson changed');
 select is_empty($$select * from before_modules except select id,title,position from public.modules$$,'no existing topic changed');
 select is((select count(*) from public.notifications),(select n from before_notes),'nobody is notified');
+create temp table before_queue as select count(*) n from private.notification_recipients;
+set local role authenticated;
+select public.admin_publish_v1('lesson_version',v.id,gen_random_uuid()) from public.lesson_versions v where v.title='Three' and v.status='draft';
+reset role;
+select is((select status::text from public.lesson_versions where title='Three'),'published','an uploaded lesson can be approved');
+select is((select count(*) from private.notification_recipients),(select n from before_queue),'and approving it queues no notification for later');
 select * from finish();
 rollback;
