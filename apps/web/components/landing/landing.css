@@ -1,0 +1,99 @@
+/*
+ * The page people see before they sign in. Everything is sized from the screen height (--h), so it fits one screen.
+ * The cards sit on a full circle whose top shows above the words.
+ */
+.landing {
+  --h: clamp(540px, 100svh, 920px);
+  --card: calc(var(--h) * .182);
+  --radius: calc(var(--h) * .84);
+  --top: calc(60px + var(--h) * .145);
+  --card-green: #cfe8d9;
+  --card-teal: #c9e6e4;
+  --card-amber: #f8e3bd;
+  --card-bar: #ffffff80;
+  --card-shadow: #1d53a721;
+  position: relative; display: flex; min-height: max(540px, 100svh); flex-direction: column; overflow: clip; background: var(--color-surface-tint);
+}
+@media screen {
+  [data-theme="dark"] .landing {
+    --card-green: var(--color-tone-green);
+    --card-teal: var(--color-tone-teal);
+    --card-amber: var(--color-tone-amber);
+    --card-bar: #ffffff1f;
+    --card-shadow: #00000066;
+    background: var(--color-surface-page);
+  }
+}
+.landing > header { position: relative; z-index: 2; display: flex; width: 100%; max-width: 1160px; align-items: center; justify-content: space-between; margin: 0 auto; padding: calc(18px + env(safe-area-inset-top)) 24px 18px; }
+.landing > header .ui-button { border-color: transparent; font-size: 16px; }
+.landing > main { position: relative; z-index: 1; margin-top: auto; padding: 0 24px calc(var(--h) * .055); outline: none; text-align: center; }
+.landing h1 { font-size: calc(var(--h) * .107); font-weight: 680; letter-spacing: -.035em; line-height: 1.02; }
+.landing > main p { max-width: 33em; margin: calc(var(--h) * .03) auto calc(var(--h) * .038); color: var(--color-ink-muted); font-size: clamp(16px, calc(var(--h) * .026), 20px); line-height: 1.5; text-wrap: balance; }
+.landing > main .ui-button { min-height: 54px; padding: 0 34px; font-size: 17px; }
+.landing > footer { position: relative; z-index: 1; display: flex; justify-content: center; gap: 28px; padding: 0 24px calc(8px + env(safe-area-inset-bottom)); color: var(--color-ink-muted); font-size: 14px; white-space: nowrap; }
+.landing > footer :is(a, button) { display: inline-flex; min-height: 44px; align-items: center; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.landing > footer :is(a, button):hover { color: var(--color-ink); }
+
+.landing-wheel { position: absolute; top: calc(var(--top) + var(--radius)); left: 50%; width: 0; height: 0; pointer-events: none; user-select: none; }
+.landing-spin { animation: landing-turn 100s linear infinite; }
+.landing-slot { position: absolute; transform: translateY(calc(var(--radius) * -1)); transform-origin: 0 0; }
+@keyframes landing-turn { to { transform: rotate(360deg); } }
+@keyframes landing-deal { from { opacity: 0; transform: translateY(60%) scale(.8); } }
+
+.landing-card { position: absolute; top: calc(var(--card) * -.725); left: calc(var(--card) * -.5); display: flex; width: var(--card); height: calc(var(--card) * 1.45); flex-direction: column; overflow: hidden; padding: 1em; border-radius: 1.3em; box-shadow: 0 1em 2.6em var(--card-shadow); font-size: calc(var(--card) * .1); line-height: 1.2; animation: landing-deal .9s cubic-bezier(.2, .8, .2, 1) backwards; }
+/* The cards arrive after the opening logo has finished, not behind it. */
+[data-semms-launch="cold"] .landing-card { animation-play-state: paused; }
+.landing-card > b { font-size: .92em; font-weight: 600; opacity: .8; }
+.landing-card > strong { font-size: 1.15em; font-weight: 650; letter-spacing: -.01em; }
+.landing-card[data-look="paper"] { background: var(--color-surface-card); }
+.landing-card[data-look="paper"] > strong { margin-top: .35em; }
+.landing-card[data-look="green"] { background: var(--card-green); color: var(--color-tone-green-ink); }
+.landing-card[data-look="teal"] { background: var(--card-teal); color: var(--color-tone-teal-ink); }
+.landing-card[data-look="amber"] { background: var(--card-amber); color: var(--color-tone-amber-ink); }
+.landing-card:is([data-look="blue"], [data-look="leaf"], [data-look="sea"], [data-look="battle"]) { color: #fff; }
+.landing-card[data-look="blue"] { background: var(--color-brand-fill); }
+.landing-card[data-look="leaf"] { background: var(--game-green); }
+.landing-card[data-look="sea"] { background: var(--game-teal); }
+
+.landing-art { width: 100%; margin: auto 0; }
+.landing-board { position: absolute; inset: 0; width: 100%; height: 100%; }
+.landing-card > .landing-sum { font-size: 2.3em; font-weight: 700; }
+.landing-options { display: grid; gap: .5em; margin-top: auto; }
+.landing-options li { display: flex; align-items: center; justify-content: space-between; padding: .42em .75em; border: 1px solid var(--color-line); border-radius: .6em; font-weight: 550; }
+.landing-options svg { width: 1.2em; height: 1.2em; }
+.landing-options [data-state="right"] { border-color: var(--color-line-green); background: var(--color-success-bg); color: var(--color-success); }
+.landing-options [data-state="wrong"] { border-color: var(--color-line-red); background: var(--color-danger-bg); color: var(--color-danger); }
+.landing-figure { display: flex; flex-direction: column; align-items: center; margin: auto 0; text-align: center; }
+.landing-figure strong { font-size: 3.3em; font-weight: 700; letter-spacing: -.03em; line-height: 1; }
+.landing-figure span { margin-top: .3em; font-size: 1.05em; font-weight: 550; }
+.landing-figure svg { width: 4.6em; height: 4.6em; }
+.landing-bar { display: block; height: .6em; overflow: hidden; border-radius: 1em; background: var(--card-bar); }
+.landing-bar i { display: block; width: 90%; height: 100%; border-radius: 1em; background: var(--game-green); }
+.landing-card[data-look="battle"] > div { position: absolute; top: 1em; left: 1.1em; }
+.landing-card[data-look="battle"] > div:last-child { inset: auto 1.1em 1em auto; text-align: right; }
+.landing-card[data-look="battle"] strong { display: block; font-size: 4em; font-weight: 750; line-height: 1; }
+.landing-card[data-look="battle"] span { font-size: 1.1em; font-weight: 650; }
+.landing-sheet { display: grid; flex: 1; gap: .4em; margin-top: .8em; }
+.landing-sheet p { display: grid; align-content: center; grid-template-columns: 1.8em 1fr; gap: .45em 0; }
+.landing-sheet b { grid-row: span 2; color: var(--color-brand-primary); font-weight: 700; }
+.landing-sheet i { height: .55em; border-radius: 1em; background: var(--color-track); }
+.landing-sheet i:last-child { width: 62%; }
+.landing-day { display: grid; gap: .55em; margin: auto 0; }
+.landing-day li { padding: .5em .75em; border-radius: .6em; background: var(--color-surface-card); font-weight: 650; }
+.landing-day span { display: block; font-size: .85em; font-weight: 500; opacity: .8; }
+
+@media (max-width: 640px) {
+  .landing { --card: clamp(96px, calc(var(--h) * .2 - 8px), 164px); --radius: calc(var(--h) * .52); --top: calc(66px + var(--h) * .17); }
+  .landing > header { padding: calc(14px + env(safe-area-inset-top)) 20px 14px; }
+  .landing > main { padding: 0 20px 26px; }
+  .landing h1 { font-size: clamp(38px, 12.3vw, 54px); }
+  .landing > main p { margin: 16px auto 24px; font-size: 16.5px; }
+  .landing > main .ui-button { width: 100%; }
+  .landing > footer { gap: 22px; }
+}
+@media (max-width: 640px) and (max-height: 660px) {
+  .landing { --card: 104px; --top: 142px; }
+  .landing h1 { font-size: min(11.2vw, 40px); }
+  .landing > main { padding-bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .landing-spin, .landing-card { animation: none; } }

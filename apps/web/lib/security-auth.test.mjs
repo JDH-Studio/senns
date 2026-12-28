@@ -144,16 +144,16 @@ test("returning users refresh on public pages, including chunked session cookies
     "@/lib/site-move": siteMove,
     "@/lib/supabase/proxy": { updateSession: async () => { calls++; return NextResponse.next(); } },
   });
-  for (const path of ["/home", "/sign-in", "/courses/example", "/q/example"]) {
+  for (const path of ["/home", "/sign-in", "/q/example"]) {
     await proxy(new NextRequest(`https://scholau.com${path}`));
     assert.equal(calls, 0);
   }
   for (const cookie of ["sb-project-auth-token=value", "sb-project-auth-token.0=chunk; sb-project-auth-token.1=chunk"]) {
-    for (const path of ["/home", "/sign-in", "/courses/example", "/q/example"]) {
+    for (const path of ["/home", "/sign-in", "/q/example"]) {
       await proxy(new NextRequest(`https://scholau.com${path}`, { headers: { cookie } }));
     }
   }
-  assert.equal(calls, 8);
+  assert.equal(calls, 6);
 });
 
 test("slow refresh finishes and persists rotated cookies before navigation", async () => {

@@ -56,6 +56,9 @@ const nextConfig: NextConfig = {
       { source: "/admin/materials", destination: "/admin/import", permanent: false },
       { source: "/admin/content-sync", destination: "/admin/import?method=bundle", permanent: false },
       { source: "/admin/reteach", destination: "/admin/import?method=again", permanent: false },
+      // The open sample courses closed when guest mode was removed. Signed-in students go on from sign-up to their own home.
+      { source: "/courses", destination: "/sign-up", permanent: true },
+      { source: "/courses/:course(sta-111|sta-112|sta-121|bio-101)/:rest*", destination: "/sign-up", permanent: true },
       { source: "/:path*", has: [{ type: "host", value: "scholau.vercel.app" }], destination: "https://senns.app/:path*", permanent: true },
     ];
   },

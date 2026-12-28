@@ -19,13 +19,12 @@ for (const topic of course.topics) {
     question: { topic: topic.title, prompt: question.prompt, options: question.options.map(o => ({ id: o.label, body: o.body })), report: { targetType: "technical", reference: `${course.code} / ${topic.slug} / ${question.logical_question_key}` } },
     correctId: question.correct_option, gapAnswers: question.gaps?.[0]?.accepted_answers, explanation: question.explanation,
   };
-  sample = { token: `c-${createHash("sha256").update(JSON.stringify([key, entry])).digest("hex")}`, topic };
+  sample = { token: `c-${createHash("sha256").update(JSON.stringify([key, entry])).digest("hex")}` };
   break;
 }
 assert.ok(sample, "Need a public shareable sample question");
 const headers = { "User-Agent": "facebookexternalhit/1.1" };
-for (const url of ["/", "/home", `/courses/${course.slug}`, `/courses/${course.slug}/${sample.topic.slug}`,
-  `/courses/${course.slug}/${sample.topic.slug}/${sample.topic.lessons[0].slug}`, `/q/${sample.token}`, "/q/invalid"]) {
+for (const url of ["/", "/home", `/q/${sample.token}`, "/q/invalid"]) {
   const response = await fetch(`${base}${url}`, { headers });
   // Next.js can return 200 when notFound() occurs after streaming starts.
   if (url === "/q/invalid") assert.ok([200, 404].includes(response.status), url);

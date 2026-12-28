@@ -1,6 +1,6 @@
 export const SITE_URL = "https://senns.app";
-export const SITE_DESCRIPTION = "Explore free Adeleke university study notes and past questions, alongside other learning tools";
+export const SITE_DESCRIPTION = "Lessons, past questions, quizzes and study tools for your university courses, starting with Adeleke University";
 
 export const publicPages = [
-  { path: "/home", view: "home", title: "Senns", description: SITE_DESCRIPTION },
+  { path: "/home", title: "Senns", description: SITE_DESCRIPTION },
 ] as const;

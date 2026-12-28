@@ -5,33 +5,17 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import type { HomeSummary } from "@semms/api";
 import { useMyAnnouncements } from "@semms/api/react";
-import sampleCourses from "@/components/guest/featured-links.json";
 import { FeedPage } from "@/components/feed/feed-page";
 import { SennsMotion } from "@/components/senns-motion";
 import { Button } from "@/components/ui/button";
-import { Group, Row, Screen } from "@/components/ui/list";
+import { Screen } from "@/components/ui/list";
 import { Progress } from "@/components/ui/misc";
 import { useMyFeed } from "@/lib/feed";
 import { AnnouncementsFeed } from "./announcements-feed";
 import { TodayPanel } from "./today-panel";
 
 /** Home answers two questions: what do I study next, and what is on today. Everything else lives on Study, Play or Profile. */
-export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?: string }) {
-  if (!summary) return <Screen narrow className="home-screen">
-    <section className="welcome-hero">
-      <SennsMotion name="look" className="size-28" />
-      <h1>Lessons, past questions and quizzes for your courses</h1>
-      <Button asChild block><Link href="/sign-up">Create account</Link></Button>
-    </section>
-    <Group title="Try a course first" action={<Link href="/courses">See all</Link>}>
-      {sampleCourses.map((sample) => <Row key={sample.href} href={sample.href} title={sample.title} sub={sample.code} />)}
-    </Group>
-  </Screen>;
-
-  return <SignedInHome summary={summary} owner={owner} />;
-}
-
-function SignedInHome({ summary, owner }: { summary: HomeSummary; owner?: string }) {
+export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: string }) {
   const tab = useSearchParams().get("tab");
   // Closed, or not released yet: no tab.
   const feedOpen = useMyFeed().data?.open === true;

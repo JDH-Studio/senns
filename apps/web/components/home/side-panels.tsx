@@ -1,8 +1,6 @@
-import Link from "next/link";
 import { StreakFlame } from "@/components/icons/streak-flame";
 import type { HomeSummary } from "@semms/api";
 import { COPY, formatStreak, formatXp } from "@semms/core";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/misc";
 export function StatsPanel({ summary }: { summary: Pick<HomeSummary, "streak" | "xp_total"> }) {
@@ -25,21 +23,5 @@ export function LearningXpCard({ today, cap }: { today: number; cap: number | nu
         <p className="text-sm text-ink-muted">{reached ? `${COPY.learning.capReached} ${COPY.learning.capReset}` : "XP earned from knowledge checks and assessments."}</p>
       </CardContent>
     </Card>
-  );
-}
-
-export function BattleCard({ live, guest = false }: { live: HomeSummary["live_battle"]; guest?: boolean }) {
-  const resumeHref = live?.battle_id ? `/battles/${live.battle_id}` : live?.queue_id ? "/battles/queue" : null;
-  return (
-    <section className="battle-spotlight" aria-label="Quiz battles">
-      <div className="battle-content">
-        <h2>{resumeHref ? "Battle in progress" : "Quiz battles"}</h2>
-        <p className="battle-benefit">Unlimited battles</p>
-        <p className="battle-benefit">XP for accuracy and results</p>
-        <Button asChild size="sm" className="mt-3 self-start">
-          <Link href={guest ? "/home?view=battles" : resumeHref ?? "/battles"}>{resumeHref ? "Resume battle" : "Find opponent"}</Link>
-        </Button>
-      </div>
-    </section>
   );
 }

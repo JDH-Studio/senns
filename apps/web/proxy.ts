@@ -18,8 +18,8 @@ export async function proxy(request: NextRequest) {
   // Anonymous public visits can skip auth. Returning users must refresh here,
   // before Server Components read cookies that they cannot persist themselves.
   const hasSessionCookie = request.cookies.getAll().some(({ name }) => /^sb-.+-auth-token(?:\.\d+)?$/.test(name));
-  if (!hasSessionCookie && (["/", "/home", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/offline", "/courses", "/q"].includes(request.nextUrl.pathname)
-    || request.nextUrl.pathname.startsWith("/courses/")
+  if (!hasSessionCookie && pathname === "/home") return NextResponse.rewrite(new URL("/welcome", request.url));
+  if (!hasSessionCookie && (["/", "/welcome", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/offline", "/q"].includes(request.nextUrl.pathname)
     || request.nextUrl.pathname.startsWith("/q/"))) return NextResponse.next();
   return updateSession(request);
 }

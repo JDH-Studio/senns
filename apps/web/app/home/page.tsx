@@ -1,38 +1,15 @@
-import type { Metadata } from "next";
-import { redirect } from "next/navigation";
-import { Suspense } from "react";
-import { GuestExperience } from "@/components/guest/guest-experience";
 import { HomeView } from "@/components/home/home-view";
+import { LandingPage } from "@/components/landing/landing-page";
 import { ServiceUnavailable } from "@/components/service-unavailable";
 import { AppShell } from "@/components/shell/app-shell";
-import { LoadingState } from "@/components/ui/states";
 import { getSessionApi, getSessionClaims, requireOnboardedSession } from "@/lib/session";
-import { socialMetadata } from "@/lib/social-preview";
-import { publicPages, SITE_URL } from "@/lib/seo";
+import { homeMetadata } from "@/lib/home-metadata";
 
-export async function generateMetadata({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }): Promise<Metadata> {
-  const params = await searchParams;
-  const view = typeof params.view === "string" ? params.view : "home";
-  const page = publicPages.find((entry) => entry.view === view) ?? publicPages[0];
-  return {
-    title: view === "home" ? { absolute: page.title } : page.title,
-    description: page.description,
-    alternates: { canonical: `${SITE_URL}${page.path}` },
-    robots: { index: publicPages.some((entry) => entry.view === view), follow: true },
-    ...socialMetadata(page.title, page.description, page.path),
-  };
-}
+export const metadata = homeMetadata;
 
-/** Public app entry. Guests do not call account RPCs or subscribe to user signals. */
-export default async function HomePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  if (!(await getSessionClaims())?.sub) {
-    const { view } = await searchParams;
-    if ((Array.isArray(view) ? view[0] : view) === "practice") redirect("/home");
-    return <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Senns", url: `${SITE_URL}/` }).replace(/</g, "\\u003c") }} />
-      <Suspense fallback={<LoadingState variant="home" label="Opening Senns…" />}><GuestExperience /></Suspense>
-    </>;
-  }
+/** Home for students, and the public front page for everyone who is signed out. */
+export default async function HomePage() {
+  if (!(await getSessionClaims())?.sub) return <LandingPage />;
   const summaryRequest = getSessionApi().then(api => api.getHomeSummary()).catch(() => undefined);
   const session = await requireOnboardedSession("/home");
   if (session.kind === "unavailable") return <ServiceUnavailable reference={session.reference} message={session.message} />;

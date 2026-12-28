@@ -8,7 +8,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
     <div className="auth-layout">
       <Link href="/home" aria-label="Senns home" className="auth-logo"><Logo /></Link>
       <main id="main" tabIndex={-1} className="auth-card">{children}</main>
-      <footer><LegalLinks /><Link href="/home">Continue as guest</Link></footer>
+      <footer><LegalLinks /></footer>
     </div>
   );
 }
