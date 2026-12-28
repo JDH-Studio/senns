@@ -1,0 +1,1424 @@
+{
+ "id": "phy-107-exam-questions",
+ "courseCode": "PHY 107",
+ "courseLabel": "General Practical Physics I",
+ "kind": "practice",
+ "title": "PHY 107 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PHY 107",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "phy-107-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Why should rough points be plotted while the apparatus is still set up?",
+   "options": [
+    "It makes the apparatus more accurate",
+    "The readings no longer need units",
+    "The graph then needs no axes",
+    "An odd reading can be repeated at once"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Plotting does not change the apparatus.",
+    "1": "Units are always needed.",
+    "2": "Every graph needs axes.",
+    "3": "The apparatus is still there to check it."
+   },
+   "solution": {
+    "text": "The apparatus is still there to check it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "A thermometer with mercury breaks in the laboratory. What should you do?",
+   "options": [
+    "Pick up the mercury with your fingers",
+    "Wash it down the sink",
+    "Tell the staff and do not touch the mercury",
+    "Leave it and say nothing"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is poisonous.",
+    "1": "It would poison the water.",
+    "2": "Mercury and its vapour are poisonous.",
+    "3": "Others could be harmed."
+   },
+   "solution": {
+    "text": "Mercury and its vapour are poisonous.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which of these is an SI base unit?",
+   "options": [
+    "Newton",
+    "Volt",
+    "Kelvin",
+    "Joule"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is built from kg, m and s.",
+    "1": "It is built from other units.",
+    "2": "It is the base unit of temperature.",
+    "3": "It is built from kg, m and s."
+   },
+   "solution": {
+    "text": "It is the base unit of temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "How many cubic metres is 250 cm³?",
+   "options": [
+    "2.5 m³",
+    "2.5 × 10⁻⁴ m³",
+    "2.5 × 10⁸ m³",
+    "2.5 × 10⁻² m³"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides by 100 only once.",
+    "1": "1 cm³ = 10⁻⁶ m³, and 250 × 10⁻⁶ = 2.5 × 10⁻⁴.",
+    "2": "This multiplies when it should divide.",
+    "3": "This divides by 10⁴, which is right for areas."
+   },
+   "solution": {
+    "text": "1 cm³ = 10⁻⁶ m³, and 250 × 10⁻⁶ = 2.5 × 10⁻⁴.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The density of a liquid is 0.80 g/cm³. What is this in kg/m³?",
+   "options": [
+    "8000",
+    "0.80",
+    "800",
+    "80"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This multiplies by 10 000 and not by 1000.",
+    "1": "The units are different, so the number changes.",
+    "2": "1 g/cm³ = 1000 kg/m³.",
+    "3": "This multiplies by 100 and not by 1000."
+   },
+   "solution": {
+    "text": "1 g/cm³ = 1000 kg/m³.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Which formula for the speed v of a body that falls from rest through a height h has the right units?",
+   "options": [
+    "v = 2gh",
+    "v = √(h/g)",
+    "v = √(2gh)",
+    "v = g/h"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Its unit is m² s⁻².",
+    "1": "Its unit is s.",
+    "2": "√(m s⁻² × m) = m s⁻¹.",
+    "3": "Its unit is s⁻²."
+   },
+   "solution": {
+    "text": "√(m s⁻² × m) = m s⁻¹.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Which instrument is best for the thickness of a coin?",
+   "options": [
+    "Micrometer",
+    "Measuring tape",
+    "Metre rule",
+    "Protractor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It reads to 0.01 mm, and the coin is only about 2 mm thick.",
+    "1": "It is too coarse.",
+    "2": "It reads only to 1 mm.",
+    "3": "It measures angles."
+   },
+   "solution": {
+    "text": "It reads to 0.01 mm, and the coin is only about 2 mm thick.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "A pile of 50 equal cards is 1.5 cm thick. How thick is one card?",
+   "options": [
+    "0.75 mm",
+    "3.0 mm",
+    "0.030 mm",
+    "0.30 mm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not 15 ÷ 50.",
+    "1": "This has the decimal point in the wrong place.",
+    "2": "This has the decimal point in the wrong place.",
+    "3": "15 mm ÷ 50 = 0.30 mm."
+   },
+   "solution": {
+    "text": "15 mm ÷ 50 = 0.30 mm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Why does a student place an object at the 10.0 cm mark of a rule and not at the end?",
+   "options": [
+    "It makes the object longer",
+    "The marks are wider at 10 cm",
+    "The end of the rule may be worn",
+    "The rule is more bent at the end"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The object does not change.",
+    "1": "They are the same.",
+    "2": "A worn end gives a zero error.",
+    "3": "This is not the usual reason."
+   },
+   "solution": {
+    "text": "A worn end gives a zero error.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Which instrument measures weight directly?",
+   "options": [
+    "Vernier caliper",
+    "Beam balance",
+    "Measuring cylinder",
+    "Spring balance"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It measures length.",
+    "1": "It compares masses.",
+    "2": "It measures volume.",
+    "3": "Its spring is stretched by a force, read in newtons."
+   },
+   "solution": {
+    "text": "Its spring is stretched by a force, read in newtons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Hand timing has an error of about 0.2 s. For which time is this about 1%?",
+   "options": [
+    "200 s",
+    "0.2 s",
+    "20 s",
+    "2 s"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This gives 0.1%.",
+    "1": "This gives 100%.",
+    "2": "0.2 ÷ 20 × 100 = 1.",
+    "3": "This gives 10%."
+   },
+   "solution": {
+    "text": "0.2 ÷ 20 × 100 = 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Why should a thermometer be read while its bulb is still in the liquid?",
+   "options": [
+    "The glass would break in air",
+    "The scale can only be seen in water",
+    "The liquid would stop being hot",
+    "Its reading changes as soon as it is taken out"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It would not normally break.",
+    "1": "It can be seen in air.",
+    "2": "Taking it out does not do this.",
+    "3": "The bulb starts to cool or warm in the air."
+   },
+   "solution": {
+    "text": "The bulb starts to cool or warm in the air.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A length is read once on a scale with 1 mm divisions. What is a simple estimate of the uncertainty of the reading?",
+   "options": [
+    "0.01 mm",
+    "10 mm",
+    "0.5 mm",
+    "5 mm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The scale cannot be read so finely.",
+    "1": "This is much larger than one division.",
+    "2": "It is half of the smallest division.",
+    "3": "This is much larger than one division."
+   },
+   "solution": {
+    "text": "It is half of the smallest division.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Readings of a diameter are 2.31, 2.35, 2.33 and 2.33 mm. What is the best result?",
+   "options": [
+    "(2.35 ± 0.02) mm",
+    "(2.33 ± 0.02) mm",
+    "(2.31 ± 0.04) mm",
+    "(2.33 ± 0.2) mm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This uses the largest reading and not the mean.",
+    "1": "The mean is 2.33, and half of the range is 0.02.",
+    "2": "This uses the smallest reading and the full range.",
+    "3": "The uncertainty has the decimal point in the wrong place."
+   },
+   "solution": {
+    "text": "The mean is 2.33, and half of the range is 0.02.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Which pair of results agrees within the uncertainties?",
+   "options": [
+    "(8.0 ± 0.3) and (9.0 ± 0.3)",
+    "(5.0 ± 0.1) and (5.5 ± 0.1)",
+    "(3.0 ± 0.1) and (3.4 ± 0.2)",
+    "(5.0 ± 0.2) and (5.3 ± 0.2)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The ranges 7.7 to 8.3 and 8.7 to 9.3 do not overlap.",
+    "1": "The ranges 4.9 to 5.1 and 5.4 to 5.6 do not overlap.",
+    "2": "The ranges 2.9 to 3.1 and 3.2 to 3.6 do not overlap.",
+    "3": "The ranges 4.8 to 5.2 and 5.1 to 5.5 overlap."
+   },
+   "solution": {
+    "text": "The ranges 4.8 to 5.2 and 5.1 to 5.5 overlap.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "What is wrong with the result (12.3456 ± 0.1) cm?",
+   "options": [
+    "Nothing is wrong",
+    "The value has more decimal places than the uncertainty allows",
+    "The unit is missing",
+    "The uncertainty is negative"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The last three digits have no meaning.",
+    "1": "It should be written as (12.3 ± 0.1) cm.",
+    "2": "The unit is cm.",
+    "3": "It is written with ±, which is right."
+   },
+   "solution": {
+    "text": "It should be written as (12.3 ± 0.1) cm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "What does the gradient of a graph of distance against time give?",
+   "options": [
+    "Speed",
+    "Acceleration",
+    "Total distance",
+    "Force"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Distance divided by time is speed.",
+    "1": "This is the gradient of speed against time.",
+    "2": "This is read from the vertical axis.",
+    "3": "The graph does not give this."
+   },
+   "solution": {
+    "text": "Distance divided by time is speed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Why should the points of an experimental graph not be joined from cross to cross?",
+   "options": [
+    "Only curves may be drawn",
+    "Crosses must never touch a line",
+    "It uses too much ink",
+    "The scatter comes from errors, and one fair line represents all the points"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A straight line is often right.",
+    "1": "The line may pass through them.",
+    "2": "This is not the reason.",
+    "3": "A zigzag line suggests changes that are not real."
+   },
+   "solution": {
+    "text": "A zigzag line suggests changes that are not real.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The horizontal axis must show times from 0 to 48 s on 10 large squares. Which scale is best?",
+   "options": [
+    "2 s for each large square",
+    "20 s for each large square",
+    "5 s for each large square",
+    "4.8 s for each large square"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It covers only 20 s.",
+    "1": "The graph would use less than three squares.",
+    "2": "It covers 50 s and is easy to read.",
+    "3": "It fits exactly but is hard to read."
+   },
+   "solution": {
+    "text": "It covers 50 s and is easy to read.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A block that weighs 20 N needs a level pull of 7.0 N to move at steady speed. What is the coefficient of kinetic friction?",
+   "options": [
+    "0.35",
+    "2.9",
+    "13",
+    "140"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "7.0 ÷ 20 = 0.35.",
+    "1": "This is upside down.",
+    "2": "This subtracts the forces.",
+    "3": "This multiplies the forces."
+   },
+   "solution": {
+    "text": "7.0 ÷ 20 = 0.35.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "A block just begins to slide when a board is tilted to 30°. What is the coefficient of static friction? (tan 30° = 0.577, sin 30° = 0.500, cos 30° = 0.866)",
+   "options": [
+    "30",
+    "0.866",
+    "0.500",
+    "0.577"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The coefficient is not the angle.",
+    "1": "This is cos 30°.",
+    "2": "This is sin 30°.",
+    "3": "µₛ = tan θ."
+   },
+   "solution": {
+    "text": "µₛ = tan θ.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "In a friction experiment, masses are placed on top of the block. Why?",
+   "options": [
+    "To change the normal force",
+    "To make the surfaces smoother",
+    "To reduce the weight of the block",
+    "To change the coefficient of friction"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Friction is then found for different values of N.",
+    "1": "Masses do not do this.",
+    "2": "They add weight.",
+    "3": "It hardly depends on the load."
+   },
+   "solution": {
+    "text": "Friction is then found for different values of N.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "What is the time for five spaces on a ticker tape made with a 50 Hz supply?",
+   "options": [
+    "0.25 s",
+    "0.10 s",
+    "5 s",
+    "0.02 s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not 5 × 0.02.",
+    "1": "5 × 0.02 = 0.10.",
+    "2": "Each space takes 0.02 s, not 1 s.",
+    "3": "This is the time for one space."
+   },
+   "solution": {
+    "text": "5 × 0.02 = 0.10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The dots on a ticker tape are evenly spaced. What does this show?",
+   "options": [
+    "Steady speed",
+    "Decreasing speed",
+    "Increasing speed",
+    "No movement"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The tape moved the same distance in each interval.",
+    "1": "The spaces would shrink.",
+    "2": "The spaces would grow.",
+    "3": "All the dots would be in one place."
+   },
+   "solution": {
+    "text": "The tape moved the same distance in each interval.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "A graph of h against t² for a falling ball has a gradient of 4.9 m s⁻². What is g?",
+   "options": [
+    "4.9 m s⁻²",
+    "2.45 m s⁻²",
+    "24 m s⁻²",
+    "9.8 m s⁻²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the gradient, which is g/2.",
+    "1": "The gradient must be doubled, not halved.",
+    "2": "The gradient is doubled, not squared.",
+    "3": "The gradient is g/2."
+   },
+   "solution": {
+    "text": "The gradient is g/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "In a free-fall experiment with an electromagnet, what is the effect if the magnet holds the ball for a moment after it is switched off?",
+   "options": [
+    "The height becomes larger",
+    "The measured time is too short",
+    "The measured time is too long",
+    "There is no effect"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The height does not change.",
+    "1": "The timer starts too early, so the time is longer.",
+    "2": "The timer starts before the ball does.",
+    "3": "A fixed extra time is added."
+   },
+   "solution": {
+    "text": "The timer starts before the ball does.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A card is hung from three holes in turn, and a plumb line is drawn each time. What is the point where the lines cross?",
+   "options": [
+    "The heaviest corner",
+    "The centre of gravity",
+    "The largest hole",
+    "The pivot"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not what the lines show.",
+    "1": "It hangs right below each support.",
+    "2": "The size of the holes has no effect.",
+    "3": "The pivot was at each hole."
+   },
+   "solution": {
+    "text": "It hangs right below each support.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "A rule balances at its centre. A 40 g mass hangs 30 cm to the left. Where must a 60 g mass hang to keep the balance?",
+   "options": [
+    "45 cm to the right",
+    "30 cm to the right",
+    "20 cm to the right",
+    "20 cm to the left"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This turns the ratio upside down.",
+    "1": "The masses are different, so the distances differ too.",
+    "2": "40 × 30 = 1200, and 1200 ÷ 60 = 20.",
+    "3": "Both masses would then turn the rule the same way."
+   },
+   "solution": {
+    "text": "40 × 30 = 1200, and 1200 ÷ 60 = 20.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A wire 2.0 m long stretches by 1.0 mm. What is the strain?",
+   "options": [
+    "0.50",
+    "2000",
+    "2.0 × 10⁻³",
+    "5.0 × 10⁻⁴"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This does not change mm to m.",
+    "1": "This is upside down.",
+    "2": "This multiplies when it should divide.",
+    "3": "1.0 × 10⁻³ ÷ 2.0 = 5.0 × 10⁻⁴."
+   },
+   "solution": {
+    "text": "1.0 × 10⁻³ ÷ 2.0 = 5.0 × 10⁻⁴.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A load of 50 N hangs on a wire with a cross-section of 1.0 × 10⁻⁶ m². What is the stress?",
+   "options": [
+    "2.0 × 10⁻⁸ Pa",
+    "50 Pa",
+    "5.0 × 10⁷ Pa",
+    "5.0 × 10⁻⁵ Pa"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is upside down.",
+    "1": "The area was not used.",
+    "2": "50 ÷ (1.0 × 10⁻⁶) = 5.0 × 10⁷.",
+    "3": "This multiplies when it should divide."
+   },
+   "solution": {
+    "text": "50 ÷ (1.0 × 10⁻⁶) = 5.0 × 10⁷.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Why is a second, similar wire hung beside the test wire in Young's experiment?",
+   "options": [
+    "To cancel sagging of the support and changes of temperature",
+    "To double the extension",
+    "To hold the micrometer",
+    "To share the load"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Both affect the two wires equally.",
+    "1": "It does not change the extension of the test wire.",
+    "2": "The micrometer is held by hand.",
+    "3": "The second wire carries its own fixed load."
+   },
+   "solution": {
+    "text": "Both affect the two wires equally.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Why is a long, thin wire chosen to find Young's modulus?",
+   "options": [
+    "It is stronger than a thick one",
+    "Its Young's modulus is larger",
+    "It needs no support",
+    "It stretches more, so the extension is measured more exactly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A thick wire carries more.",
+    "1": "The modulus depends on the material only.",
+    "2": "It hangs from a strong support.",
+    "3": "The percentage uncertainty is then smaller."
+   },
+   "solution": {
+    "text": "The percentage uncertainty is then smaller.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A cantilever bends by 1.2 cm with a load of 100 g. How far does it bend with 300 g, if the bending is small?",
+   "options": [
+    "3.6 cm",
+    "1.2 cm",
+    "0.4 cm",
+    "10.8 cm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The depression is proportional to the load.",
+    "1": "The load has changed.",
+    "2": "A larger load bends it more.",
+    "3": "The depression does not grow with the square of the load."
+   },
+   "solution": {
+    "text": "The depression is proportional to the load.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The depression of a cantilever is proportional to L³. What happens to it when L is doubled with the same load?",
+   "options": [
+    "It becomes 8 times as large",
+    "It becomes 4 times as large",
+    "It doubles",
+    "It becomes 6 times as large"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2³ = 8.",
+    "1": "This would need a proportion to L².",
+    "2": "This would need a proportion to L.",
+    "3": "The number is cubed, not multiplied by 3."
+   },
+   "solution": {
+    "text": "2³ = 8.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "How much heat is needed to warm 0.50 kg of water by 10 K? (c = 4200 J kg⁻¹ K⁻¹)",
+   "options": [
+    "840 J",
+    "42 000 J",
+    "2100 J",
+    "21 000 J"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not m × c × ∆θ.",
+    "1": "The mass was left out.",
+    "2": "The temperature change was left out.",
+    "3": "0.50 × 4200 × 10 = 21 000."
+   },
+   "solution": {
+    "text": "0.50 × 4200 × 10 = 21 000.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "In the method of mixtures, some heat escapes to the air. What is the effect on the final temperature?",
+   "options": [
+    "It is lower than it should be",
+    "It is higher than it should be",
+    "It is not affected",
+    "It becomes equal to 100 °C"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Less heat stays in the mixture.",
+    "1": "Heat has been lost, not gained.",
+    "2": "Loss of heat lowers it.",
+    "3": "The mixture is far below this."
+   },
+   "solution": {
+    "text": "Less heat stays in the mixture.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Why is the hot metal shaken before it is moved to the calorimeter?",
+   "options": [
+    "To cool it to room temperature",
+    "To remove drops of hot water",
+    "To make it lighter",
+    "To mix the metal"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It must stay hot.",
+    "1": "They would bring extra heat and extra mass.",
+    "2": "Its own mass does not change.",
+    "3": "It is solid."
+   },
+   "solution": {
+    "text": "They would bring extra heat and extra mass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "When does a cup of hot tea cool fastest?",
+   "options": [
+    "Only when it reaches room temperature",
+    "At the same rate all the time",
+    "At the end, when it is nearly at room temperature",
+    "At the start, when it is hottest"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It then stops cooling.",
+    "1": "The rate falls as the difference falls.",
+    "2": "The difference is then small.",
+    "3": "The temperature difference with the room is largest."
+   },
+   "solution": {
+    "text": "The temperature difference with the room is largest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "How is the rate of cooling at one moment found from a graph of temperature against time?",
+   "options": [
+    "From the gradient of the tangent at that point",
+    "From the highest temperature",
+    "From the area under the curve",
+    "From the length of the curve"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A curve has a different gradient at each point.",
+    "1": "This is only the starting value.",
+    "2": "This does not give a rate.",
+    "3": "This has no physical meaning."
+   },
+   "solution": {
+    "text": "A curve has a different gradient at each point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A pure liquid cools, and its temperature stays at 69 °C for several minutes before it falls again. What is 69 °C?",
+   "options": [
+    "A fault of the thermometer",
+    "The temperature of the room",
+    "The boiling point of the substance",
+    "The melting point of the substance"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A flat part is expected when a pure liquid freezes.",
+    "1": "It would not fall further then.",
+    "2": "It was cooling and turning to solid.",
+    "3": "The liquid freezes at this temperature."
+   },
+   "solution": {
+    "text": "The liquid freezes at this temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Water rises 4.0 cm in a capillary tube. How high does it rise in a clean tube with twice the radius?",
+   "options": [
+    "8.0 cm",
+    "1.0 cm",
+    "2.0 cm",
+    "4.0 cm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It rises less in a wider tube.",
+    "1": "This would need four times the radius.",
+    "2": "The rise is inversely proportional to the radius.",
+    "3": "The rise depends on the radius."
+   },
+   "solution": {
+    "text": "The rise is inversely proportional to the radius.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Why must a capillary tube be free of grease?",
+   "options": [
+    "Grease makes the tube longer",
+    "Grease raises the density of water",
+    "Grease makes the tube wider",
+    "Grease changes the way water meets the glass, so the rise is wrong"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It does not.",
+    "1": "It hardly mixes with water.",
+    "2": "Its effect is on the contact with the water.",
+    "3": "The angle of contact is then no longer near zero."
+   },
+   "solution": {
+    "text": "The angle of contact is then no longer near zero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "From which line are the angles of incidence and refraction measured?",
+   "options": [
+    "The ray that comes out",
+    "The normal",
+    "The edge of the paper",
+    "The surface"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is not used for these angles.",
+    "1": "It is at right angles to the surface.",
+    "2": "It has no special direction.",
+    "3": "This gives 90° minus the right value."
+   },
+   "solution": {
+    "text": "It is at right angles to the surface.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A glass block is 7.5 cm thick. A mark under it seems to be 5.0 cm below the top. What is the refractive index?",
+   "options": [
+    "0.67",
+    "37.5",
+    "1.5",
+    "2.5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is upside down.",
+    "1": "This multiplies the depths.",
+    "2": "7.5 ÷ 5.0 = 1.5.",
+    "3": "This subtracts the depths."
+   },
+   "solution": {
+    "text": "7.5 ÷ 5.0 = 1.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A ray passes through a glass block with parallel sides. How does the ray that comes out compare with the ray that goes in?",
+   "options": [
+    "It is at right angles to it",
+    "It is parallel to it, but shifted sideways",
+    "It goes back the same way",
+    "It lies on exactly the same line"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The two bends cancel in direction.",
+    "1": "The two bends are equal and opposite.",
+    "2": "This needs a mirror.",
+    "3": "This is so only when the ray enters along the normal."
+   },
+   "solution": {
+    "text": "The two bends are equal and opposite.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "An object is 40 cm from a converging lens, and a sharp image forms on a screen 40 cm from the lens. What is the focal length?",
+   "options": [
+    "20 cm",
+    "80 cm",
+    "10 cm",
+    "40 cm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "1/40 + 1/40 = 1/20.",
+    "1": "This adds the distances.",
+    "2": "This is half of the right value.",
+    "3": "The object would then give no image on a screen."
+   },
+   "solution": {
+    "text": "1/40 + 1/40 = 1/20.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "An object is placed 25 cm from a lens with a focal length of 10 cm. How far from the lens is the image?",
+   "options": [
+    "35 cm",
+    "15 cm",
+    "7.1 cm",
+    "16.7 cm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This adds the distances.",
+    "1": "This subtracts the distances.",
+    "2": "This adds 1/10 and 1/25 when it should subtract.",
+    "3": "1/10 − 1/25 = 3/50, so v = 16.7."
+   },
+   "solution": {
+    "text": "1/10 − 1/25 = 3/50, so v = 16.7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Why does focusing a distant tree on a screen give the focal length quickly?",
+   "options": [
+    "The image is as large as the tree",
+    "Rays from a distant object are almost parallel",
+    "The screen is white",
+    "The tree is very large"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is much smaller.",
+    "1": "They meet at about one focal length from the lens.",
+    "2": "This only helps you to see the image.",
+    "3": "The size does not matter."
+   },
+   "solution": {
+    "text": "They meet at about one focal length from the lens.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The first two resonance lengths for a 400 Hz fork are 20.0 cm and 63.0 cm. What is the speed of sound?",
+   "options": [
+    "504 m/s",
+    "172 m/s",
+    "344 m/s",
+    "320 m/s"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This uses 2 × 400 × 0.630.",
+    "1": "The factor 2 was left out.",
+    "2": "2 × 400 × 0.430 = 344.",
+    "3": "This uses only the first length: 4 × 400 × 0.200."
+   },
+   "solution": {
+    "text": "2 × 400 × 0.430 = 344.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Which quantity should be recorded because it changes the speed of sound in air?",
+   "options": [
+    "Mass of the fork",
+    "Temperature",
+    "Colour of the tube",
+    "Length of the bench"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This does not change the speed of sound in air.",
+    "1": "The speed rises by about 0.6 m/s for each °C.",
+    "2": "This has no effect.",
+    "3": "This has no effect."
+   },
+   "solution": {
+    "text": "The speed rises by about 0.6 m/s for each °C.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "How should a tuning fork be made to vibrate?",
+   "options": [
+    "By striking it on a rubber pad",
+    "By heating it",
+    "By striking it on the glass tube",
+    "By dropping it in water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A hard blow on the bench can damage it.",
+    "1": "This does not make it sound.",
+    "2": "This could break the tube.",
+    "3": "This stops the vibration."
+   },
+   "solution": {
+    "text": "A hard blow on the bench can damage it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "A voltmeter with a range of 0 to 10 V has 50 divisions. The needle stands at 32 divisions. What is the reading?",
+   "options": [
+    "3.2 V",
+    "32 V",
+    "16 V",
+    "6.4 V"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This takes 0.1 V for each division.",
+    "1": "This is the number of divisions.",
+    "2": "This is more than the range allows.",
+    "3": "Each division is 0.2 V, and 32 × 0.2 = 6.4."
+   },
+   "solution": {
+    "text": "Each division is 0.2 V, and 32 × 0.2 = 6.4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "What happens if an ammeter is connected straight across a cell?",
+   "options": [
+    "It shows the e.m.f. exactly",
+    "The cell is charged",
+    "A very large current flows and may damage the meter",
+    "Nothing flows"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A voltmeter is needed for this.",
+    "1": "The cell runs down quickly.",
+    "2": "Its resistance is very low.",
+    "3": "Its low resistance lets current flow easily."
+   },
+   "solution": {
+    "text": "Its resistance is very low.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "What is the total resistance of 4.0 Ω and 12 Ω in parallel?",
+   "options": [
+    "0.33 Ω",
+    "8.0 Ω",
+    "16 Ω",
+    "3.0 Ω"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is 1/R and must be turned upside down.",
+    "1": "This is the mean.",
+    "2": "This is the total in series.",
+    "3": "(4.0 × 12) ÷ (4.0 + 12) = 48 ÷ 16 = 3.0."
+   },
+   "solution": {
+    "text": "(4.0 × 12) ÷ (4.0 + 12) = 48 ÷ 16 = 3.0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Why should the needle of a meter stand in the upper part of the scale?",
+   "options": [
+    "The needle cannot move back",
+    "The meter uses no current there",
+    "The scale has more colours there",
+    "The percentage error is then smaller"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It moves freely.",
+    "1": "It still uses some.",
+    "2": "This does not matter.",
+    "3": "The same reading error is compared with a larger value."
+   },
+   "solution": {
+    "text": "The same reading error is compared with a larger value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "On an oscilloscope, a battery moves the flat line up by 3.0 squares at 0.50 V per division. What is its voltage?",
+   "options": [
+    "0.17 V",
+    "3.5 V",
+    "1.5 V",
+    "6.0 V"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This divides the wrong way round.",
+    "1": "This adds the numbers.",
+    "2": "3.0 × 0.50 = 1.5.",
+    "3": "This divides when it should multiply."
+   },
+   "solution": {
+    "text": "3.0 × 0.50 = 1.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "One full wave covers 8.0 squares at 0.50 ms per division. What is its frequency?",
+   "options": [
+    "250 Hz",
+    "4.0 Hz",
+    "2000 Hz",
+    "0.25 Hz"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "T = 4.0 ms = 0.0040 s, and 1 ÷ 0.0040 = 250.",
+    "1": "This is the period in ms.",
+    "2": "This uses the time of one square only.",
+    "3": "ms was not changed to s."
+   },
+   "solution": {
+    "text": "T = 4.0 ms = 0.0040 s, and 1 ÷ 0.0040 = 250.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A sine wave is 5.0 squares high from top to bottom at 4.0 V per division. What is its peak voltage?",
+   "options": [
+    "14 V",
+    "10 V",
+    "20 V",
+    "5.0 V"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides 20 V by √2, but the peak is half of 20 V.",
+    "1": "The full height is 20 V, and half of this is the peak.",
+    "2": "This is the peak-to-peak voltage.",
+    "3": "This is not half of 5.0 × 4.0."
+   },
+   "solution": {
+    "text": "The full height is 20 V, and half of this is the peak.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Which control of an oscilloscope makes a repeating wave stand still on the screen?",
+   "options": [
+    "Volts per division",
+    "Brightness",
+    "Trigger",
+    "Vertical position"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It changes the height.",
+    "1": "It changes how bright the trace is.",
+    "2": "It starts each sweep at the same point of the wave.",
+    "3": "It moves the trace up or down."
+   },
+   "solution": {
+    "text": "It starts each sweep at the same point of the wave.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which quantity does an AC voltmeter normally show for a sine wave?",
+   "options": [
+    "The frequency",
+    "The period",
+    "The r.m.s. value",
+    "The peak-to-peak value"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This needs a frequency meter or an oscilloscope.",
+    "1": "This is a time and not a voltage.",
+    "2": "It is the peak value divided by √2.",
+    "3": "This is read from an oscilloscope."
+   },
+   "solution": {
+    "text": "It is the peak value divided by √2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "A sheet of results shows \"l = 12.4\". What is missing?",
+   "options": [
+    "A second decimal point",
+    "The unit",
+    "The colour of the object",
+    "The name of the rule's maker"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A number has only one.",
+    "1": "A number without a unit has no clear meaning.",
+    "2": "This is not needed.",
+    "3": "This is not needed."
+   },
+   "solution": {
+    "text": "A number without a unit has no clear meaning.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q62",
+   "type": "written",
+   "prompt": "Describe an experiment to find the coefficient of static friction between a wooden block and a board, using a graph. Give two precautions.",
+   "marks": 12,
+   "rubric": "Weigh the block. Place it on a level, clean board. Join it by a level string over a smooth pulley to a scale pan. Add small masses to the pan until the block just starts to slide. The weight of pan and masses is the largest static friction F. Repeat and take the mean. Put masses on the block to change the normal force N, which equals the weight of block and masses. Do this for at least six values. Plot F against N. The line should be straight, and its gradient is the coefficient of static friction, which has no unit. Precautions: keep the surfaces clean and dry, because dirt changes friction. Keep the string level, so that it does not lift or press the block. Add masses gently, so that the block is not jerked.",
+   "solution": {
+    "text": "Weigh the block. Place it on a level, clean board. Join it by a level string over a smooth pulley to a scale pan. Add small masses to the pan until the block just starts to slide. The weight of pan and masses is the largest static friction F. Repeat and take the mean. Put masses on the block to change the normal force N, which equals the weight of block and masses. Do this for at least six values. Plot F against N. The line should be straight, and its gradient is the coefficient of static friction, which has no unit. Precautions: keep the surfaces clean and dry, because dirt changes friction. Keep the string level, so that it does not lift or press the block. Add masses gently, so that the block is not jerked.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q63",
+   "type": "written",
+   "prompt": "In a free-fall experiment these values were found: h = 0.40, 0.60, 0.80, 1.00, 1.20 m and t² = 0.082, 0.122, 0.163, 0.204, 0.245 s². (a) Which graph gives a straight line? (b) Use the first and last pairs to estimate the gradient. (c) Calculate g. (d) Give one source of error.",
+   "marks": 10,
+   "rubric": "(a) h against t², because h = ½gt². (b) Gradient = (1.20 − 0.40) ÷ (0.245 − 0.082) = 0.80 ÷ 0.163 = 4.91 m s⁻². On paper, two points far apart on the best-fit line should be used. (c) g = 2 × 4.91 = 9.8 m s⁻². (d) The magnet may hold the ball for a short time after it is switched off, or air resistance may slow the ball, or the height may be measured from the wrong part of the ball.",
+   "solution": {
+    "text": "(a) h against t², because h = ½gt². (b) Gradient = (1.20 − 0.40) ÷ (0.245 − 0.082) = 0.80 ÷ 0.163 = 4.91 m s⁻². On paper, two points far apart on the best-fit line should be used. (c) g = 2 × 4.91 = 9.8 m s⁻². (d) The magnet may hold the ball for a short time after it is switched off, or air resistance may slow the ball, or the height may be measured from the wrong part of the ball.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q64",
+   "type": "written",
+   "prompt": "0.100 kg of a metal at 100 °C is dropped into 0.200 kg of water at 24.0 °C in a copper calorimeter of mass 0.050 kg. The final temperature is 28.0 °C. Find the specific heat capacity of the metal. (Water 4200, copper 390 J kg⁻¹ K⁻¹)",
+   "marks": 10,
+   "rubric": "Heat gained by the water: 0.200 × 4200 × 4.0 = 3360 J. Heat gained by the calorimeter: 0.050 × 390 × 4.0 = 78 J. Total: 3438 J. Heat lost by the metal: 0.100 × c × (100 − 28.0) = 7.2c. So c = 3438 ÷ 7.2 = 477.5, about 480 J kg⁻¹ K⁻¹. Heat lost to the air was left out, so the true value is probably a little higher.",
+   "solution": {
+    "text": "Heat gained by the water: 0.200 × 4200 × 4.0 = 3360 J. Heat gained by the calorimeter: 0.050 × 390 × 4.0 = 78 J. Total: 3438 J. Heat lost by the metal: 0.100 × c × (100 − 28.0) = 7.2c. So c = 3438 ÷ 7.2 = 477.5, about 480 J kg⁻¹ K⁻¹. Heat lost to the air was left out, so the true value is probably a little higher.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe how to find the focal length of a converging lens from a graph. Include the measurements, the graph and two precautions.",
+   "marks": 12,
+   "rubric": "Set up a lit cross wire, the lens and a white screen in line and at the same height. Choose an object distance u larger than f. Move the screen until the image is sharp, and measure the image distance v. Approach the sharpest point from both sides and take the mean. Repeat for at least six values of u. Calculate 1/u and 1/v. Plot 1/v against 1/u. The line is straight with gradient −1, and each intercept is 1/f. Take the mean of the two intercepts, and f is 1 divided by it. Precautions: measure from the centre of the lens, avoid parallax on the scale, darken the room, and keep the parts in line.",
+   "solution": {
+    "text": "Set up a lit cross wire, the lens and a white screen in line and at the same height. Choose an object distance u larger than f. Move the screen until the image is sharp, and measure the image distance v. Approach the sharpest point from both sides and take the mean. Repeat for at least six values of u. Calculate 1/u and 1/v. Plot 1/v against 1/u. The line is straight with gradient −1, and each intercept is 1/f. Take the mean of the two intercepts, and f is 1 divided by it. Precautions: measure from the centre of the lens, avoid parallax on the scale, darken the room, and keep the parts in line.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain how to use an oscilloscope to measure the peak voltage and the frequency of a low-voltage alternating supply. Use an example with numbers of your own.",
+   "marks": 10,
+   "rubric": "Connect the supply to the input. Set the gain so that the wave fills most of the screen height, and the time base so that a few full waves are seen. Adjust the trigger until the picture stands still. Count the squares from the top to the bottom of the wave, multiply by the volts per division, and divide by 2 to get the peak voltage. Count the squares for one full wave (or several, and divide), and multiply by the time per division to get the period T. The frequency is 1/T. Example: 4.0 squares high at 5.0 V per division is 20 V, so the peak is 10 V. One wave of 4.0 squares at 5.0 ms per division gives T = 20 ms, so f = 50 Hz.",
+   "solution": {
+    "text": "Connect the supply to the input. Set the gain so that the wave fills most of the screen height, and the time base so that a few full waves are seen. Adjust the trigger until the picture stands still. Count the squares from the top to the bottom of the wave, multiply by the volts per division, and divide by 2 to get the peak voltage. Count the squares for one full wave (or several, and divide), and multiply by the time per division to get the period T. The frequency is 1/T. Example: 4.0 squares high at 5.0 V per division is 20 V, so the peak is 10 V. One wave of 4.0 squares at 5.0 ms per division gives T = 20 ms, so f = 50 Hz.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-107-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain how a resonance tube is used to find the speed of sound in air, and why two resonance lengths are better than one.",
+   "marks": 10,
+   "rubric": "Hold a vibrating fork of known frequency f over a tube that stands in water. Raise the tube until the first loud note is heard, and measure the length l₁ of the air column. Raise it further to the second loud note, and measure l₂. The first length plus the end correction e is a quarter of a wavelength, and the second plus e is three quarters. Subtract: l₂ − l₁ is half a wavelength. So v = 2f(l₂ − l₁). The end correction is the same in both and cancels, so its value need not be known. With one length alone the speed comes out too small. Record the temperature, because the speed of sound depends on it.",
+   "solution": {
+    "text": "Hold a vibrating fork of known frequency f over a tube that stands in water. Raise the tube until the first loud note is heard, and measure the length l₁ of the air column. Raise it further to the second loud note, and measure l₂. The first length plus the end correction e is a quarter of a wavelength, and the second plus e is three quarters. Subtract: l₂ − l₁ is half a wavelength. So v = 2f(l₂ − l₁). The end correction is the same in both and cancels, so its value need not be known. With one length alone the speed comes out too small. Record the temperature, because the speed of sound depends on it.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
