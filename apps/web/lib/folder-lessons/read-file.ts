@@ -129,7 +129,7 @@ export function joinLines(items: readonly TextPiece[], pageHeight: number, bold:
   };
 }
 
-async function readPdf(file: File, signal: AbortSignal, onPage: (done: number, total: number) => void): Promise<ReadFile> {
+async function readPdf(file: File, signal: AbortSignal, onPage: (done: number, total: number) => void, recognise: boolean): Promise<ReadFile> {
   const pdfjs = await import("pdfjs-dist");
   const base = `${window.location.origin}/reader`;
   pdfjs.GlobalWorkerOptions.workerSrc = `${base}/pdf.worker.min.mjs`;
@@ -209,7 +209,8 @@ async function readPdf(file: File, signal: AbortSignal, onPage: (done: number, t
       const picture = !blank && (scanned || formula > letters * 0.02 || odd > letters * 0.01 || table || stacked || shapes > 60 || figures.length > 6);
       if (!blank) {
         let found = lines;
-        if (scanned) {
+        if (scanned && !recognise) found = [];
+        else if (scanned) {
           const canvas = await draw(number);
           found = await (await getRecogniser())(canvas);
           canvas.width = 0;
@@ -285,7 +286,7 @@ async function readWord(file: File): Promise<ReadFile> {
   };
 }
 
-async function readImage(file: File): Promise<ReadFile> {
+async function readImage(file: File, recognise: boolean): Promise<ReadFile> {
   const bitmap = await createImageBitmap(file).catch(() => { throw new UnreadableFile("This picture could not be opened."); });
   const paint = () => {
     const scale = Math.min(1, PICTURE_WIDTH / bitmap.width);
@@ -293,13 +294,14 @@ async function readImage(file: File): Promise<ReadFile> {
     canvas.getContext("2d")!.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
     return canvas;
   };
-  const lines = await (await getRecogniser())(paint());
+  const lines = recognise ? await (await getRecogniser())(paint()) : [];
   return { pages: [{ number: 1, lines, picture: true, figures: [] }], picture: () => toPicture(paint()), close: async () => bitmap.close() };
 }
 
-export async function readFile(file: File, signal: AbortSignal, onPage: (done: number, total: number) => void): Promise<ReadFile> {
+/** With `recognise` off, pages without typed text come back as pictures only and no text recognition is loaded. */
+export async function readFile(file: File, signal: AbortSignal, onPage: (done: number, total: number) => void, recognise = true): Promise<ReadFile> {
   const kind = file.name.split(".").pop()!.toLowerCase();
-  if (kind === "pdf") return readPdf(file, signal, onPage);
+  if (kind === "pdf") return readPdf(file, signal, onPage, recognise);
   if (kind === "docx") return readWord(file).catch((error) => { throw error instanceof UnreadableFile ? error : new UnreadableFile("This Word file could not be opened."); });
   if (kind === "txt") {
     const text = (await file.text()).replace(/\r\n?/g, "\n");
@@ -312,5 +314,5 @@ export async function readFile(file: File, signal: AbortSignal, onPage: (done: n
     });
     return { pages: textPages(lines), picture: () => Promise.reject(new UnreadableFile("No pictures.")), close: async () => undefined };
   }
-  return readImage(file);
+  return readImage(file, recognise);
 }

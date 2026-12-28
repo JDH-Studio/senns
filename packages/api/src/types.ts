@@ -1703,7 +1703,7 @@ export type MistakeQuestion = {
   answer_format: "standard" | "worked_solution" | "fill_in_gap";
   missed_at: string;
   /** Where the question was missed. Bank questions cover quizzes, mocks, battles and shared quizzes. */
-  source?: "bank" | "class_quiz" | "past_paper";
+  source?: "bank" | "class_quiz" | "past_paper" | "my_material";
   options: { id: Uuid; body: string }[];
 };
 /** Questions only. Answers arrive one at a time from checkMyMistake. */

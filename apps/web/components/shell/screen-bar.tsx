@@ -15,6 +15,9 @@ const actions = createSlot();
 const routes: [RegExp, string, ((path: string) => string) | null][] = [
   [/^\/study$/, "Study", null],
   [/^\/study\/mistakes/, "My mistakes", () => "/study"],
+  [/^\/study\/materials\/add/, "Add notes", () => "/study/materials"],
+  [/^\/study\/materials\/[^/]+/, "My materials", () => "/study/materials"],
+  [/^\/study\/materials/, "My materials", () => "/study"],
   [/^\/study\/assignments\/[^/]+/, "Assignment", () => "/study/assignments"],
   [/^\/study\/assignments/, "Assignments", () => "/study"],
   [/^\/study\/tests/, "Tests and quizzes", () => "/study"],

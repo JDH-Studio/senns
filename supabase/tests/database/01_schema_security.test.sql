@@ -17,7 +17,7 @@ select is(
 select is(
   (select count(*)::integer from pg_class c join pg_namespace n on n.oid = c.relnamespace
    where c.relkind in ('r', 'p') and n.nspname = 'private'),
-  98, 'private schema includes course word hunts, folder uploads, past papers, saved items, shared quizzes, mistakes, written work, usage counts, course challenges and attempts, confidential reviews, managed accounts, photos, push delivery, materials, material uploaders and registration records');
+  101, 'private schema includes students'' own notes, course word hunts, folder uploads, past papers, saved items, shared quizzes, mistakes, written work, usage counts, course challenges and attempts, confidential reviews, managed accounts, photos, push delivery, materials, material uploaders and registration records');
 
 select ok(not has_schema_privilege('anon', 'private', 'usage'), 'anon has no usage on private');
 select ok(not has_schema_privilege('authenticated', 'private', 'usage'), 'authenticated has no usage on private');
