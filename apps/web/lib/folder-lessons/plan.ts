@@ -1,4 +1,5 @@
 import type { LessonBlock } from "@semms/core";
+import { calmCapitals, soundsLikeTitle } from "./titles.ts";
 
 /**
  * Splits a study file into lessons with plain rules. No AI and no guessing: every word shown is the file's own,
@@ -145,8 +146,7 @@ function cutLong(title: string, parts: Part[]): { title: string; parts: Part[] }
 export function tidyTitle(text: string): string {
   const cleaned = text.replace(/^(?:chapter|unit|module|lecture|week|topic|section)?\s*\d+(?:\.\d+)*\s*[.:)–-]?\s+(?=\p{L})/iu, "").replace(/\s+/g, " ").trim();
   const title = cleaned.length >= 3 ? cleaned : text.trim();
-  const shouting = title.length > 6 && title === title.toUpperCase();
-  return (shouting ? title.charAt(0) + title.slice(1).toLowerCase() : title).slice(0, 200);
+  return calmCapitals(title).slice(0, 200);
 }
 
 function splitParagraph(text: string): string[] {
@@ -194,6 +194,16 @@ function buildBlocks(title: string, parts: readonly Part[], topic: string): Plan
   endParagraph(); endList();
   // A heading with nothing under it says nothing.
   return blocks.filter((block, n) => block.type !== "heading" || (blocks[n + 1] && blocks[n + 1]!.type !== "heading"));
+}
+
+/** The document's own title: the largest heading on its first pages. Null when there is none worth showing. */
+export function documentTitle(source: readonly SourcePage[]): string | null {
+  const first = source.slice(0, 3);
+  const body = bodySize(source);
+  const headings = first.flatMap((page) => page.lines.filter((line) => isHeading(line, page.picture ? bodySize([page]) : body, page.picture)))
+    .map((line) => ({ size: line.size, title: tidyTitle(line.text) }))
+    .filter(({ title }) => soundsLikeTitle(title) && !/\b(?:university|faculty|department|college|school) of\b|^(?:table of )?contents$|^(?:preface|introduction|abstract|objectives?|references)$/i.test(title));
+  return headings.sort((a, b) => b.size - a.size)[0]?.title ?? null;
 }
 
 export function planLessons(source: readonly SourcePage[], topic: string): PlannedLesson[] {

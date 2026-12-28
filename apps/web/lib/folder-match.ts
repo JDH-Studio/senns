@@ -2,6 +2,8 @@
  * Decides which course a picked file belongs to, from its folder and file names.
  * Folders are named like "CHM 101 General Chemistry I", with files like "03 Atomic structure.pdf" inside.
  */
+import { titleFromFileName } from "./folder-lessons/titles.ts";
+
 export type MatchCourse = { id: string; code: string; title: string };
 export type FolderMatch = {
   /** sure: code and title agree. check: a person must confirm it. none: no course was found. */
@@ -54,11 +56,10 @@ export function matchCourse(folderName: string, courses: readonly MatchCourse[])
   };
 }
 
-/** "03 Atomic_structure.pdf" becomes topic "Atomic structure" in place 3. */
+/** "03 Atomic_structure.pdf" becomes topic "Atomic structure" in place 3. The topic is empty when the name says nothing. */
 export function readFileName(name: string): { topic: string; order: number } {
-  const base = name.replace(/\.[^.]+$/, "").replace(/_+/g, " ").replace(/\s+/g, " ").trim();
-  const numbered = /^(\d{1,3})(?:[\s.)-]+)(?=\D)(.+)$/.exec(base);
-  return { topic: ((numbered ? numbered[2]! : base).trim() || "Untitled").slice(0, 200), order: numbered ? Number(numbered[1]) : 999 };
+  const place = /^(?:[A-Za-z]{2,4}[\s_-]*\d{3,4}[\s_-]+)?(\d{1,3})(?:[\s_.)-]+)(?=[^\d\s_.)-])/.exec(name);
+  return { topic: titleFromFileName(name), order: place ? Number(place[1]) : 999 };
 }
 
 /** Puts files together by the closest folder that names a course. A loose file is judged by its own name. */
@@ -70,7 +71,7 @@ export function groupByCourse<F>(files: readonly PickedFile<F>[], courses: reado
     while (depth > 0 && !courseKey(folders[depth - 1]!)) depth -= 1;
     const loose = depth === 0 && courseKey(picked.name);
     const key = depth > 0 ? folders.slice(0, depth).join("/") : loose ? `file:${loose}` : folders.join("/") || "Files";
-    const label = depth > 0 ? folders[depth - 1]! : loose ? readFileName(picked.name).topic : folders.at(-1) ?? "Files";
+    const label = depth > 0 ? folders[depth - 1]! : loose ? picked.name.replace(/\.[^.]+$/, "").replace(/_+/g, " ") : folders.at(-1) ?? "Files";
     let group = groups.get(key);
     if (!group) {
       // A file name holds a topic, not the course title, so a match on it alone is always checked by a person.

@@ -6,12 +6,14 @@ import Link from "next/link";
 import { type ChangeEvent, useEffect, useMemo, useRef, useState } from "react";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Badge, Progress } from "@/components/ui/misc";
 import { SearchSelect } from "@/components/ui/search-select";
 import { InlineError, LoadingState } from "@/components/ui/states";
 import { groupByCourse, looksCaptured, type CourseGroup } from "@/lib/folder-match";
+import { titleFromFileName } from "@/lib/folder-lessons/titles";
 import { closeRecogniser } from "@/lib/folder-lessons/read-file";
-import { addFolderFile, fileSha256, folderUploadsApi, UploadError, type FileStep } from "@/lib/folder-uploads";
+import { addFolderFile, fileSha256, folderUploadsApi, NameNeeded, UploadError, type FileStep } from "@/lib/folder-uploads";
 
 const ACCEPTED = /\.(pdf|docx|txt|jpe?g|png|webp)$/i;
 /** The file stays on this computer, so only its memory sets the limit. */
@@ -22,7 +24,7 @@ const LIST_KEY = ["semms", "admin", "folder-uploads"] as const;
 
 type Choice = { offeringId: string; confirmed: boolean; changing: boolean };
 type Skipped = { name: string; reason: string };
-type Run = { phase: "checking" | "working" | "finished" | "stopped"; done: number; total: number; lessons: number; already: number; now: (FileStep & { name: string }) | null; failed: Skipped[] };
+type Run = { phase: "checking" | "working" | "finished" | "stopped"; done: number; total: number; lessons: number; already: number; now: (FileStep & { name: string }) | null; failed: Skipped[]; unnamed: number };
 
 const size = (bytes: number) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(bytes < 10 * 1024 * 1024 ? 1 : 0)} MB`);
 const count = (n: number, word: string) => `${n.toLocaleString()} ${word}${n === 1 ? "" : "s"}`;
@@ -38,6 +40,9 @@ export function FolderUpload() {
   const picker = useRef<HTMLInputElement>(null);
   const [groups, setGroups] = useState<CourseGroup<File>[]>([]);
   const [choices, setChoices] = useState<Record<string, Choice>>({});
+  /** Topic names by file path. Empty means the file's own title is tried first. */
+  const [names, setNames] = useState<Record<string, string>>({});
+  const [unnamed, setUnnamed] = useState<ReadonlySet<string>>(new Set());
   const [ignored, setIgnored] = useState<Skipped[]>([]);
   const [captured, setCaptured] = useState(false);
   const [rights, setRights] = useState(false);
@@ -60,7 +65,7 @@ export function FolderUpload() {
   const options = useMemo(() => (courses.data?.items ?? []).map((course) => ({ value: course.id, label: `${course.code}: ${course.title}` })), [courses.data]);
   const ready = groups.filter((group) => choices[group.key]?.offeringId && choices[group.key]?.confirmed);
   const toCheck = groups.filter((group) => choices[group.key]?.offeringId && !choices[group.key]?.confirmed).length;
-  const readyFiles = ready.flatMap((group) => group.files.map((file) => ({ ...file, offeringId: choices[group.key]!.offeringId })));
+  const readyFiles = ready.flatMap((group) => group.files.map((file) => ({ ...file, topic: (names[file.path] ?? "").trim(), offeringId: choices[group.key]!.offeringId })));
 
   function choose(event: ChangeEvent<HTMLInputElement>) {
     const picked = [...(event.target.files ?? [])];
@@ -70,12 +75,14 @@ export function FolderUpload() {
     const usable = picked.filter((file) => {
       if (file.name.startsWith(".") || file.name.startsWith("~$") || /^(thumbs\.db|desktop\.ini)$/i.test(file.name)) return false;
       const reason = /\.(pptx?|doc)$/i.test(file.name) ? "Save it as a PDF first, then use the PDF." : !ACCEPTED.test(file.name) ? "This type of file can't be used." : file.size > MAX_BYTES ? "Larger than 300 MB. Split it into smaller files." : file.size === 0 ? "The file is empty." : file.name.length > 240 ? "The file name is too long." : null;
-      if (reason) left.push({ name: file.webkitRelativePath || file.name, reason });
+      if (reason) left.push({ name: titleFromFileName(file.name) || file.name, reason });
       return !reason;
     });
     const found = groupByCourse(usable.map((file) => ({ file, name: file.name, path: file.webkitRelativePath || file.name, bytes: file.size })), courses.data?.items ?? []);
     setGroups(found);
     setChoices(Object.fromEntries(found.map((group) => [group.key, { offeringId: group.match.course?.id ?? "", confirmed: group.match.confidence === "sure", changing: false }])));
+    setNames(Object.fromEntries(found.flatMap((group) => group.files.map((file) => [file.path, file.topic]))));
+    setUnnamed(new Set());
     setIgnored(left);
     setCaptured(looksCaptured(picked.map((file) => file.webkitRelativePath)));
     setRights(false);
@@ -88,7 +95,7 @@ export function FolderUpload() {
     const { signal } = control;
     stopper.current = control;
     const statement = captured ? `${RIGHTS} ${CAPTURE_RIGHTS}` : RIGHTS;
-    const state: Run = { phase: "checking", done: 0, total: readyFiles.length, lessons: 0, already: 0, now: null, failed: [] };
+    const state: Run = { phase: "checking", done: 0, total: readyFiles.length, lessons: 0, already: 0, now: null, failed: [], unnamed: 0 };
     const show = () => setRun({ ...state, failed: [...state.failed] });
     show();
     try {
@@ -99,7 +106,7 @@ export function FolderUpload() {
       for (const item of readyFiles) {
         signal.throwIfAborted();
         const sha256 = await fileSha256(item.file).catch(() => null);
-        if (!sha256) state.failed.push({ name: item.path, reason: "This file could not be opened." });
+        if (!sha256) state.failed.push({ name: item.topic || item.name, reason: "This file could not be opened." });
         else if (seen.has(item.offeringId + sha256)) state.already += 1;
         else { seen.add(item.offeringId + sha256); hashed.push({ item, sha256 }); }
         state.done += 1;
@@ -129,13 +136,14 @@ export function FolderUpload() {
         signal.throwIfAborted();
         try {
           const result = await addFolderFile({ offeringId: item.offeringId, file: item.file, sha256, topic: item.topic, rights: statement },
-            (step) => { state.now = { ...step, name: item.name }; show(); }, retry, signal);
+            (step) => { state.now = { ...step, name: item.topic || "Unnamed file" }; show(); }, retry, signal);
           if (result.duplicate) state.already += 1;
           state.lessons += result.lessons;
         } catch (error) {
           signal.throwIfAborted();
           if (error instanceof UploadError && error.signedOut) throw error;
-          state.failed.push({ name: item.path, reason: error instanceof UploadError ? error.message : "The connection dropped." });
+          if (error instanceof NameNeeded) { state.unnamed += 1; setUnnamed((all) => new Set(all).add(item.path)); }
+          else state.failed.push({ name: item.topic || item.name, reason: error instanceof UploadError ? error.message : "The connection dropped." });
         }
         state.done += 1;
         state.now = null;
@@ -174,7 +182,7 @@ export function FolderUpload() {
         <section className="flex flex-col gap-4" aria-labelledby="folder-check">
           <div>
             <h2 id="folder-check" className="text-lg font-bold">2. Check the courses</h2>
-            <p className="mt-1 text-sm text-ink-muted">Each file becomes a new topic of draft lessons in its course. Folders without a course are not uploaded.</p>
+            <p className="mt-1 text-sm text-ink-muted">Each file becomes a new topic of draft lessons in its course. Students see the topic names, so check them here. Folders without a course are not uploaded.</p>
           </div>
           <ul className="divide-y divide-line rounded-control border border-line bg-surface-card">
             {groups.map((group, n) => {
@@ -204,6 +212,10 @@ export function FolderUpload() {
                         onChange={(value) => { if (value) change(group.key, { offeringId: value, confirmed: true, changing: false }); }} />
                     </div>
                   )}
+                  {choice.offeringId ? (
+                    <TopicNames id={`folder-names-${n}`} files={group.files} names={names} unnamed={unnamed} disabled={busy}
+                      onChange={(path, name) => setNames((all) => ({ ...all, [path]: name }))} />
+                  ) : null}
                 </li>
               );
             })}
@@ -233,6 +245,32 @@ export function FolderUpload() {
   );
 }
 
+/** Students see these names, so the uploader can correct them before anything is made. */
+function TopicNames({ id, files, names, unnamed, disabled, onChange }: {
+  id: string; files: CourseGroup<File>["files"]; names: Record<string, string>; unnamed: ReadonlySet<string>; disabled: boolean; onChange: (path: string, name: string) => void;
+}) {
+  const waiting = files.filter((file) => unnamed.has(file.path) && !names[file.path]?.trim()).length;
+  return (
+    <details className="text-sm" open={waiting > 0 || undefined}>
+      <summary className="min-h-11 cursor-pointer py-2.5 font-semibold">{waiting ? `${count(waiting, "topic")} still need${waiting === 1 ? "s" : ""} a name` : `Check ${count(files.length, "topic name")}`}</summary>
+      <ol className="flex flex-col gap-3">
+        {files.map((file, n) => {
+          const name = names[file.path] ?? "";
+          const missing = unnamed.has(file.path) && !name.trim();
+          return (
+            <li key={file.path} className="flex flex-col gap-1">
+              <Input id={`${id}-${n}`} aria-label={`Name of topic ${n + 1}`} value={name} maxLength={200} disabled={disabled} aria-invalid={missing || undefined}
+                placeholder={missing ? "Type a name for this topic" : "The title inside the file will be used"} onChange={(event) => onChange(file.path, event.target.value)} />
+              {/* Only a file without a name of its own is shown by its file name, so the person knows which one it is. */}
+              {file.topic ? null : <p className={missing ? "break-words text-danger" : "break-words text-ink-muted"}>{missing ? "No title was found in this file" : "This file has no clear name"}: {file.name}</p>}
+            </li>
+          );
+        })}
+      </ol>
+    </details>
+  );
+}
+
 function FileProblems({ title, items }: { title: string; items: Skipped[] }) {
   return (
     <details className="text-sm">
@@ -245,7 +283,7 @@ function FileProblems({ title, items }: { title: string; items: Skipped[] }) {
 const STEP = { reading: "Reading page", sending: "Sending picture", saving: "Saving the lessons" } as const;
 
 function RunStatus({ run }: { run: Run }) {
-  const added = Math.max(0, run.done - run.failed.filter((item) => item.name !== "Upload stopped").length);
+  const added = Math.max(0, run.done - run.unnamed - run.failed.filter((item) => item.name !== "Upload stopped").length);
   const already = run.already ? ` ${count(run.already, "file")} already in Senns, so not added again.` : "";
   const part = run.now ? (run.now.step === "reading" ? 0.7 * (run.now.done / run.now.total) : run.now.step === "sending" ? 0.7 + 0.25 * (run.now.done / Math.max(1, run.now.total)) : 0.95) : 0;
   return (
@@ -258,7 +296,7 @@ function RunStatus({ run }: { run: Run }) {
           <p className="text-sm">{run.done} of {count(run.total, "file")} finished, {count(run.lessons, "lesson")} made.{already} Keep this page open.</p>
           {run.now ? <p className="text-sm break-words text-ink-muted">{run.now.name}: {STEP[run.now.step]}{run.now.step === "saving" ? "" : ` ${Math.min(run.now.done + 1, run.now.total)} of ${run.now.total}`}</p> : null}</>
       ) : run.phase === "finished" ? (
-        <Alert tone={run.failed.length ? "warning" : "success"} title={run.failed.length ? "Finished, with some files left" : "All files are in Senns"} role="status">{run.total ? `${count(added, "file")} added as ${count(run.lessons, "draft lesson")}.` : ""}{already} Students see nothing until the drafts are approved.</Alert>
+        <Alert tone={run.failed.length || run.unnamed ? "warning" : "success"} title={run.failed.length || run.unnamed ? "Finished, with some files left" : "All files are in Senns"} role="status">{run.total ? `${count(added, "file")} added as ${count(run.lessons, "draft lesson")}.` : ""}{already}{run.unnamed ? ` ${count(run.unnamed, "file")} still need${run.unnamed === 1 ? "s" : ""} a name above. Type it, then upload again.` : ""} Students see nothing until the drafts are approved.</Alert>
       ) : (
         <Alert tone="info" title="Upload stopped" role="status">Finished files are kept. Press Carry on, or come back later and choose the same folder again. Only the missing files are added.</Alert>
       )}

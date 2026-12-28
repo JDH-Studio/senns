@@ -35,7 +35,7 @@ test("titles", () => {
 test("file names give the topic and its place", () => {
   assert.deepEqual(readFileName("03 Atomic_structure.pdf"), { topic: "Atomic structure", order: 3 });
   assert.deepEqual(readFileName("Bonding.pdf"), { topic: "Bonding", order: 999 });
-  assert.deepEqual(readFileName("2026.pdf"), { topic: "2026", order: 999 });
+  assert.deepEqual(readFileName("2026.pdf"), { topic: "", order: 999 });
 });
 test("files group under the nearest course folder, in order", () => {
   const groups = groupByCourse(["All/John/CHM 101 General Chemistry I/02 Bonds.pdf", "All/John/CHM 101 General Chemistry I/01 Atoms.pdf",

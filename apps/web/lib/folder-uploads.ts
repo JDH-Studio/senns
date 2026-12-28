@@ -1,5 +1,5 @@
 import { parseRpcError } from "@semms/api";
-import { planLessons, type PlannedLesson } from "@/lib/folder-lessons/plan";
+import { documentTitle, planLessons, type PlannedLesson } from "@/lib/folder-lessons/plan";
 import { readFile, UnreadableFile } from "@/lib/folder-lessons/read-file";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 
@@ -19,6 +19,9 @@ export const folderUploadsApi = {
   known: (sha256s: string[]) => rpc<{ items: { sha256: string; course_code: string }[] }>("admin_known_folder_files_v1", { p_sha256s: sha256s }),
   list: () => rpc<FolderList>("admin_list_folder_uploads_v1"),
 };
+
+/** The file's name says nothing and it has no title of its own, so a person has to name it. */
+export class NameNeeded extends Error {}
 
 export class UploadError extends Error {
   constructor(message: string, readonly fixed: boolean, readonly signedOut = false) { super(message); }
@@ -45,13 +48,13 @@ async function inParallel<T>(items: readonly T[], work: (item: T) => Promise<voi
 /** The database refuses text that looks like a web page's code, and cannot hold control characters. */
 const safe = (text: string) => text.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").replace(/<(?=\s*(?:script|iframe|object|embed|style))/gi, "‹");
 
-function toLesson(plan: PlannedLesson, paths: Map<string, string>, filename: string, topic: string) {
+function toLesson(plan: PlannedLesson, paths: Map<string, string>, topic: string) {
   const words = plan.blocks.reduce((sum, block) => sum + (block.type === "paragraph" ? block.text : block.type === "list" ? block.items.join(" ") : "").split(/\s+/).length, 0);
   const pictures = plan.blocks.filter((block) => block.type === "image").length;
   const pages = plan.from === plan.to ? `page ${plan.from}` : `pages ${plan.from} to ${plan.to}`;
   return {
     title: safe(plan.title), objective: safe(`From “${topic}”, ${pages}.`), estimated_minutes: Math.max(1, Math.round(words / 180 + pictures * 1.5)),
-    source_reference: `${filename}, ${pages}`,
+    source_reference: `${safe(topic)}, ${pages}`,
     blocks: plan.blocks.map((block) => {
       if (block.type === "image" && "source" in block) { const { source, ...rest } = block; return { ...rest, alt: safe(rest.alt), path: paths.get(source)! }; }
       if (block.type === "list") return { ...block, items: block.items.map(safe) };
@@ -70,7 +73,7 @@ export async function addFolderFile(
   input: { offeringId: string; file: File; sha256: string; topic: string; rights: string },
   onStep: (step: FileStep) => void, retry: <T>(work: () => Promise<T>) => Promise<T>, signal: AbortSignal,
 ): Promise<{ duplicate: boolean; lessons: number }> {
-  const { offeringId, file, sha256, topic, rights } = input;
+  const { offeringId, file, sha256, rights } = input;
   onStep({ step: "reading", done: 0, total: 1 });
   let source;
   try { source = await readFile(file, signal, (done, total) => onStep({ step: "reading", done, total })); } catch (error) {
@@ -78,6 +81,8 @@ export async function addFolderFile(
     throw new UploadError(error instanceof UnreadableFile ? error.message : "This file could not be read.", true);
   }
   try {
+    const topic = input.topic.trim() || documentTitle(source.pages);
+    if (!topic) throw new NameNeeded();
     const plans = planLessons(source.pages, topic);
     if (!plans.length) throw new UploadError("No text or pictures were found in this file.", true);
     const names = plans.map((plan) => [...new Set(plan.blocks.flatMap((block) => (block.type === "image" && "source" in block ? [block.source] : [])))]);
@@ -107,7 +112,7 @@ export async function addFolderFile(
 
     onStep({ step: "saving", done: 0, total: 1 });
     let place = 0;
-    const lessons = plans.map((plan, n) => toLesson(plan, new Map(names[n]!.map((name) => [name, begun.uploads![place++]!.path])), file.name, topic));
+    const lessons = plans.map((plan, n) => toLesson(plan, new Map(names[n]!.map((name) => [name, begun.uploads![place++]!.path])), topic));
     const saved = await retry(() => post({ action: "finish", id: begun.id, lessons }, signal));
     return { duplicate: saved.duplicate === true, lessons: saved.lessons ?? 0 };
   } finally { await source.close(); }
