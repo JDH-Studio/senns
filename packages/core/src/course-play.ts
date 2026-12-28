@@ -53,8 +53,8 @@ export function pairTerms(lessons: HuntLesson[]): PairTerm[] {
     const meaning = question ? rawMeaning.trim() : tidy(rawMeaning.split(/;|:|, (?:and|not|but|so|which|while) | and (?:may|can|is|are) |\. /)[0]!);
     const words = term.split(" ");
     const parts = (term.match(/[A-Za-z]{3,}/g) ?? []).map(stem);
-    if (term.length < 3 || term.length > 20 || words.length > 2 || !/^[A-Za-z][A-Za-z -]+$/.test(term) || NOT_A_TERM.test(term) || / (?:for|of|in|to|by|with|it|them)$/.test(term) || words.some(word => VAGUE.has(word.toLowerCase()))) return;
-    if (meaning.length < 10 || meaning.length > 66 || meaning.split(" ").length < 3 || MATHS.test(meaning) || /\b(?:above|below|this|these|those|same|here|following|statement|correct|true|false|it|they|them|not)\b/i.test(meaning) || /\?./.test(meaning) || /^that |, (?:an? )?\w+ (?:is|are) | and [A-Z]\w+ the /.test(meaning) || (words.length === 1 && /^The \w+ \w+$/.test(meaning) && /full|small|large|main|next|first|last/.test(meaning))) return;
+    if (term.length < 3 || term.length > 20 || words.length > 2 || words.at(-1)!.length < 2 || !/^[A-Za-z][A-Za-z -]+$/.test(term) || NOT_A_TERM.test(term) || / (?:for|of|in|to|by|with|it|them)$/.test(term) || words.some(word => VAGUE.has(word.toLowerCase()))) return;
+    if (meaning.length < 10 || meaning.length > 66 || meaning.split(" ").length < (question ? 3 : 4) || MATHS.test(meaning) || /\b(?:above|below|this|these|those|same|here|following|statement|correct|true|false|it|they|them|not)\b/i.test(meaning) || /\?./.test(meaning) || /^that |, (?:an? )?\w+ (?:is|are) | and [A-Z]\w+ the /.test(meaning) || (words.length === 1 && /^The \w+ \w+$/.test(meaning) && /full|small|large|main|next|first|last/.test(meaning))) return;
     if ((meaning.match(/[A-Za-z]{3,}/g) ?? []).some(word => parts.includes(stem(word)))) return;
     const key = parts.join(" ");
     // Two terms that share a word, such as "random error" and "random", could fit the same meaning.
