@@ -1,0 +1,2751 @@
+[
+ {
+  "logical_key": "gst112-m3-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 3,
+  "module_title": "Peoples and cultures before 1800",
+  "lesson_position": 1,
+  "title": "The Yoruba before 1800",
+  "objective": "Describe where the Yoruba came from in tradition, how the Oyo Empire was governed, and what held Yoruba society together.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ile-Ife and Oduduwa"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yoruba tradition looks to Ile-Ife as the home of the people, and to Oduduwa as the father of their kings. One group of stories says that Oduduwa came down from heaven to create the land. Another says that he came from the east. Historians treat both as tradition. What archaeology shows is that Ife was already a great city by about the 1100s, with skilled makers of glass beads and of metal and terracotta heads."
+   },
+   {
+    "type": "paragraph",
+    "text": "The Yoruba were one people in language and custom, but not one state. They lived in many kingdoms, among them Oyo, Ife, Ijebu, Ekiti and Ijesa. Each had its own oba (king)."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How Oyo was governed"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oyo became the largest Yoruba empire, helped by cavalry and by trade between the savanna and the coast. Its government is well known because power was shared."
+   },
+   {
+    "type": "list",
+    "items": [
+     "The Alaafin was the king. He was treated as sacred, but he could not rule just as he pleased.",
+     "The Oyo Mesi were seven leading chiefs, headed by the Bashorun. They chose the Alaafin and could reject him.",
+     "The Ogboni was a council of elders linked with the earth. It checked the Oyo Mesi.",
+     "The Are Ona Kakanfo commanded the army."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A calabash as a check on power",
+    "text": "If an Alaafin became a tyrant, the Bashorun could send him an empty calabash or parrot's eggs. The message was that the people had rejected him, and custom expected him to take his own life. This is why textbooks describe Oyo as having checks and balances."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Religion and daily life"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Yoruba believed in Olodumare, the Supreme Being, and in many orisa, such as Sango (thunder) and Ogun (iron). Ifa divination was used for guidance. Families lived in large compounds and traced descent mainly through the father. Many were farmers, but town life, weaving, dyeing and long-distance trade were also strong."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which body chose the Alaafin of Oyo and could reject him?",
+    "options": [
+     "The Ogboni",
+     "The Oyo Mesi",
+     "The Are Ona Kakanfo",
+     "The orisa"
+    ],
+    "correct_index": 1,
+    "explanation": "These seven chiefs, led by the Bashorun, were the kingmakers.",
+    "option_explanations": {
+     "0": "The Ogboni was a council of elders that checked the Oyo Mesi.",
+     "1": "These seven chiefs, led by the Bashorun, were the kingmakers.",
+     "2": "This was the title of the army commander.",
+     "3": "These are deities, not a council."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ife is the home in tradition and Oduduwa the ancestor of kings. In Oyo, the Alaafin, Oyo Mesi and Ogboni kept one another in check."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Who is the ancestor of Yoruba kings in tradition?",
+    "back": "Oduduwa.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who led the Oyo Mesi?",
+    "back": "The Bashorun.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many chiefs were in the Oyo Mesi?",
+    "back": "Seven.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was the Are Ona Kakanfo?",
+    "back": "The commander of the Oyo army.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did an empty calabash mean to an Alaafin?",
+    "back": "That he had been rejected and was expected to take his own life.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m3-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 3,
+  "module_title": "Peoples and cultures before 1800",
+  "lesson_position": 2,
+  "title": "The Hausa states before 1800",
+  "objective": "Explain the Bayajidda story, name the seven Hausa states, and describe how they were ruled.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The story of Bayajidda"
+   },
+   {
+    "type": "paragraph",
+    "text": "A well-known legend says that a prince called Bayajidda came from the east and reached Daura. He killed a snake that stopped the people from drawing water from their well, and he married the queen. Their descendants are said to have founded the seven true Hausa states, the Hausa Bakwai."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Biram",
+     "Daura",
+     "Gobir",
+     "Kano",
+     "Katsina",
+     "Rano",
+     "Zazzau (Zaria)"
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "The legend also speaks of the Banza Bakwai, the seven \"false\" or outside states, which had Hausa influence but were not counted as true Hausa. Lists of these differ. The story is a legend, but it shows that the Hausa states saw themselves as related."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Separate states, not one empire"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each state grew around a walled city and had its own ruler, the sarki. They traded with one another and also fought. Kano and Katsina were great centres of trade across the Sahara. Gobir guarded the northern edge."
+   },
+   {
+    "type": "paragraph",
+    "text": "The sarki ruled through titled officials, such as the galadima and the madaki. Taxes on farms, cattle, crafts and markets paid for the government. The ruler's court became the highest court."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Islam"
+   },
+   {
+    "type": "paragraph",
+    "text": "Islam came to Hausaland mainly through traders and scholars from the west and from Borno. It was established among the rulers of Kano by the 1300s. It brought Arabic writing, Islamic law and links with a wider world. Many people in the countryside kept older beliefs for a long time."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Queen Amina",
+    "text": "Amina of Zazzau is remembered as a warrior in the 1500s who extended Zazzau's power. Many old city walls in the region are called \"Amina's walls\". Historians still discuss her exact dates."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "What came next",
+    "text": "In 1804 Usman dan Fodio began the jihad that brought the Hausa states under the Sokoto Caliphate. This is after 1800, so it closes the period of the independent Hausa states."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which of these is one of the seven Hausa Bakwai?",
+    "options": [
+     "Bida",
+     "Idah",
+     "Katsina",
+     "Ngazargamu"
+    ],
+    "correct_index": 2,
+    "explanation": "Katsina is one of the seven true Hausa states.",
+    "option_explanations": {
+     "0": "Bida is a Nupe city.",
+     "1": "Idah is the Igala capital.",
+     "2": "Katsina is one of the seven true Hausa states.",
+     "3": "This was the capital of Borno."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Seven related but separate states, each under a sarki, grew rich on trade and took in Islam over several centuries."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Name the Hausa Bakwai.",
+    "back": "Biram, Daura, Gobir, Kano, Katsina, Rano and Zazzau.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a sarki?",
+    "back": "The ruler of a Hausa state.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which town is linked with the Bayajidda story?",
+    "back": "Daura.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which two cities were great trans-Saharan trade centres?",
+    "back": "Kano and Katsina.",
+    "tag": "focus"
+   },
+   {
+    "front": "Were the Hausa states one empire before 1804?",
+    "back": "No. They were separate states.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m3-l3-20261228",
+  "course_code": "GST 112",
+  "module_position": 3,
+  "module_title": "Peoples and cultures before 1800",
+  "lesson_position": 3,
+  "title": "The Igbo before 1800",
+  "objective": "Explain how most Igbo communities governed themselves without kings.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Government without a king"
+   },
+   {
+    "type": "paragraph",
+    "text": "Most Igbo communities had no king ruling over many towns. Authority was spread across families, age groups, titled men and the village assembly. Writers call this a decentralised, segmentary or \"stateless\" society. It does not mean there was no government. It means that no single person held all the power."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Who took part"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Umunna: the family group that traces descent from one male ancestor.",
+     "Village assembly: adult men met to discuss and agree on important matters. Decisions were reached by talking until most people agreed.",
+     "Council of elders: heads of families, who settled disputes. The ofo, a staff, was a sign of truth and authority.",
+     "Age grades: people born around the same time worked together on roads, markets and defence.",
+     "Titled men: a person could earn a title, such as ozo, through achievement and wealth, and gain respect.",
+     "Women's associations: they ran many market matters and could punish offenders."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Settling a boundary quarrel",
+    "text": "Two families claim the same farmland. The elders hear both sides and may ask for an oath on the ofo. If they cannot settle it, the matter goes to the village assembly. An oracle might be consulted in a very hard case. No king is needed at any stage."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "There were exceptions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nri was an old centre whose priest-king, the Eze Nri, had wide religious influence. He sent men to cleanse the land from abominations, not armies to conquer it. Onitsha, on the Niger, also had a king, the Obi."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Religion and work"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Igbo believed in Chukwu, the Supreme Being, in Ala, the earth, who guarded morality, and in a personal chi. Farming, above all of yam, was central, and the New Yam festival celebrated the harvest. Smiths from Awka were known over a wide area, and Aro traders ran a long-distance network."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What does it mean to call most pre-colonial Igbo communities decentralised?",
+    "options": [
+     "They had no laws at all",
+     "Power was shared among families, elders, age grades and assemblies",
+     "They were ruled from Ile-Ife",
+     "They were ruled by one emir"
+    ],
+    "correct_index": 1,
+    "explanation": "No single ruler held all the authority.",
+    "option_explanations": {
+     "0": "They had strong customs, courts of elders and sanctions.",
+     "1": "No single ruler held all the authority.",
+     "2": "Ife is a Yoruba centre.",
+     "3": "Emirs ruled Islamic states in the north."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The umunna, elders, age grades, titled men and assembly shared power. Nri and Onitsha are the usual exceptions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the umunna?",
+    "back": "A family group descended from one male ancestor.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did age grades do?",
+    "back": "Community work, such as roads, markets and defence.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did the ofo stand for?",
+    "back": "Truth and authority.",
+    "tag": "focus"
+   },
+   {
+    "front": "What kind of influence did the Eze Nri have?",
+    "back": "Mainly religious.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who is Ala in Igbo belief?",
+    "back": "The earth deity who guards morality.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m3-l4-20261228",
+  "course_code": "GST 112",
+  "module_position": 3,
+  "module_title": "Peoples and cultures before 1800",
+  "lesson_position": 4,
+  "title": "Other peoples of Nigeria before 1800",
+  "objective": "Describe the main features of Benin, Kanem-Bornu, Nupe, Igala, Jukun, Tiv and the Niger Delta states.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why \"minority\" does not mean small in history"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nigeria has more than 250 ethnic groups. Those outside the three largest are often called ethnic minorities, but several of them built states as powerful as any other."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Large kingdoms"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Benin (Edo): ruled by an oba. Oba Ewuare in the 1400s expanded the kingdom and rebuilt the city. It is famous for brass plaques and ivory, and traded with the Portuguese from the late 1400s.",
+     "Kanem-Bornu (Kanuri): an old empire around Lake Chad, ruled by a mai of the Sayfawa family. Its rulers accepted Islam in the 1000s. Mai Idris Alooma ruled at its height in the late 1500s, from the capital Ngazargamu.",
+     "Nupe: on the middle Niger, with a king called the Etsu. Tradition names Tsoede as founder. It is known for brass and glass work.",
+     "Igala: ruled by the Attah from Idah, close to where the Niger and Benue meet.",
+     "Jukun: linked with Kwararafa, a power that raided Hausaland in the 1500s and 1600s. The Aku Uka of Wukari is their leading king."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Peoples without one central king"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Tiv of the Benue valley organised themselves by descent. Every person belonged to a chain of family groups that could join together against outsiders. The first Tor Tiv was installed only in the 1940s, under British rule. The Ibibio also relied on lineages and societies such as Ekpo."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The Niger Delta"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Ijaw towns of Bonny, Kalabari and others grew from fishing and salt-making into trading states. Their basic unit was the canoe house: a trading and fighting group under a head, able to man a war canoe. In Old Calabar, the Efik used the Ekpe society to make and enforce rules. Its members used signs called nsibidi."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "The canoe house",
+    "text": "A clever trader who had been bought as a slave could rise to lead a canoe house. Jaja of Opobo did so in the 1800s. Ability in trade counted for more than birth."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which people used the canoe house as a basic unit of trade and defence?",
+    "options": [
+     "The Tiv",
+     "The Kanuri",
+     "The Ijaw",
+     "The Nupe"
+    ],
+    "correct_index": 2,
+    "explanation": "Their delta towns lived from water-borne trade.",
+    "option_explanations": {
+     "0": "The Tiv organised by descent groups and farmed in the Benue valley.",
+     "1": "They built the empire of Kanem-Bornu in the north-east.",
+     "2": "Their delta towns lived from water-borne trade.",
+     "3": "They had a kingdom on the middle Niger under the Etsu."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oba of Benin, mai of Bornu, Etsu of Nupe, Attah of Igala and Aku Uka of the Jukun. The Tiv organised by descent, and the Ijaw by canoe house."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Title of the ruler of Kanem-Bornu?",
+    "back": "Mai.",
+    "tag": "focus"
+   },
+   {
+    "front": "Title of the ruler of the Igala?",
+    "back": "Attah.",
+    "tag": "focus"
+   },
+   {
+    "front": "Title of the ruler of the Nupe?",
+    "back": "Etsu.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was a canoe house?",
+    "back": "A trading and fighting unit in the Niger Delta.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which society made and enforced rules among the Efik?",
+    "back": "Ekpe.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m3-l5-20261228",
+  "course_code": "GST 112",
+  "module_position": 3,
+  "module_title": "Peoples and cultures before 1800",
+  "lesson_position": 5,
+  "title": "Art and culture before 1800",
+  "objective": "Identify the main art traditions of early Nigeria and explain what art was used for.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four traditions to know"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nok: terracotta (baked clay) heads and figures from what is now central Nigeria, made in the first thousand years BC and some earlier. They are among the oldest known sculptures in West Africa. Nok people also smelted iron.",
+     "Igbo-Ukwu: finely made bronze vessels and ornaments found in Anambra State. Isaiah Anozie came on the first of them in 1938 while digging. Thurstan Shaw excavated the site from 1959. They are usually dated to the 800s or 900s, though newer tests suggest somewhat later dates.",
+     "Ife: natural-looking human heads in copper alloy and terracotta, made from about the 1100s to the 1400s.",
+     "Benin: brass plaques, heads and ivory carvings made for the oba's court, especially from the 1400s onwards."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How metal was cast"
+   },
+   {
+    "type": "paragraph",
+    "text": "Many of these works used the lost-wax method. The artist makes a model in wax and covers it with clay. When it is heated, the wax melts and runs out. Molten metal is poured into the space. The clay is then broken, so each piece is unique."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What art was for"
+   },
+   {
+    "type": "paragraph",
+    "text": "Art was not only decoration. It recorded history, honoured ancestors and kings, served in worship, and showed rank. Benin plaques, for example, show court ceremonies, warriors and Portuguese visitors, so they are also a source for historians."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "More than objects",
+    "text": "Culture before 1800 was also performed. Masquerades such as egungun among the Yoruba brought the ancestors into the community. Praise singers, folktales, proverbs and festivals taught children what was right, long before there were classrooms."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Where are they now?",
+    "text": "In 1897 a British force captured Benin City and took thousands of works. Many went to museums abroad. Some have been returned to Nigeria in recent years, and talks about others continue."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which tradition is known for terracotta figures and is the oldest of the four?",
+    "options": [
+     "Benin",
+     "Nok",
+     "Ife",
+     "Igbo-Ukwu"
+    ],
+    "correct_index": 1,
+    "explanation": "Its terracottas go back to the first thousand years BC and earlier.",
+    "option_explanations": {
+     "0": "Benin is best known for brass and ivory of the 1400s onwards.",
+     "1": "Its terracottas go back to the first thousand years BC and earlier.",
+     "2": "Ife heads date from about the 1100s to the 1400s.",
+     "3": "It is known for bronzes, dated well after Nok."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nok terracotta, Igbo-Ukwu bronzes, Ife heads and Benin plaques. Art served religion, power, memory and teaching."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What material is Nok art known for?",
+    "back": "Terracotta, or baked clay.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who excavated Igbo-Ukwu from 1959?",
+    "back": "Thurstan Shaw.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the lost-wax method?",
+    "back": "Metal is poured into a clay mould from which a wax model has been melted out.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do Benin plaques show?",
+    "back": "Court life, warriors and visitors such as the Portuguese.",
+    "tag": "focus"
+   },
+   {
+    "front": "When was Benin City captured by the British?",
+    "back": "1897.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m4-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 4,
+  "module_title": "Colonial rule and the making of Nigeria",
+  "lesson_position": 1,
+  "title": "How British rule began",
+  "objective": "Trace the steps by which Britain took control of the area that became Nigeria.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From trade to control"
+   },
+   {
+    "type": "paragraph",
+    "text": "Europeans first came to the coast to trade. For about three centuries the main trade was in enslaved people. Britain banned its slave trade in 1807. After that, palm oil and other goods became more important, and British traders wanted safe markets, low prices and no middlemen. Missionaries and explorers also opened the way."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The main steps"
+   },
+   {
+    "type": "list",
+    "items": [
+     "1851: British warships bombarded Lagos and removed Oba Kosoko.",
+     "1861: Lagos was annexed as a British colony under a treaty of cession.",
+     "1884 to 1885: at the Berlin Conference, European powers agreed on rules for claiming land in Africa. No African ruler was invited.",
+     "1886: the Royal Niger Company, led by George Goldie, received a royal charter to govern and trade along the Niger.",
+     "1897: a British force captured Benin City, and Oba Ovonramwen was sent into exile.",
+     "1900: the company's charter ended. The British government set up the protectorates of Northern and Southern Nigeria.",
+     "1903: British forces took Kano and Sokoto.",
+     "1906: the Colony of Lagos was joined to Southern Nigeria."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How it was done"
+   },
+   {
+    "type": "paragraph",
+    "text": "Control came in several ways: treaties that African rulers often did not fully understand, use of force, removal of rulers who resisted, such as Jaja of Opobo and Nana Olomu, and trade monopoly by the company."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A treaty with two meanings",
+    "text": "A ruler signs a paper that he thinks is about friendship and trade. The English text says that he has handed over his land and power. When he later taxes British traders, he is told that he has broken the treaty. Jaja of Opobo was removed in 1887 after a dispute over trade of this kind."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In what year was Lagos annexed as a British colony?",
+    "options": [
+     "1851",
+     "1861",
+     "1900",
+     "1914"
+    ],
+    "correct_index": 1,
+    "explanation": "The treaty of cession made it a British colony.",
+    "option_explanations": {
+     "0": "This is the year Lagos was bombarded.",
+     "1": "The treaty of cession made it a British colony.",
+     "2": "This is when the two protectorates were set up.",
+     "3": "This is the year of amalgamation."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bombardment 1851, colony 1861, company charter 1886, protectorates 1900, Kano and Sokoto 1903, Lagos joined to the South 1906."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "When was Lagos annexed?",
+    "back": "1861.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which company governed along the Niger under a charter?",
+    "back": "The Royal Niger Company, from 1886 to 1900.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who led the Royal Niger Company?",
+    "back": "George Goldie.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which conference set European rules for claiming Africa?",
+    "back": "The Berlin Conference, 1884 to 1885.",
+    "tag": "focus"
+   },
+   {
+    "front": "When were Kano and Sokoto taken?",
+    "back": "1903.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m4-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 4,
+  "module_title": "Colonial rule and the making of Nigeria",
+  "lesson_position": 2,
+  "title": "Colonial administration and indirect rule",
+  "objective": "Explain indirect rule and why it worked differently in the North, West and East.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What indirect rule was"
+   },
+   {
+    "type": "paragraph",
+    "text": "Indirect rule meant governing through local rulers. British officers gave orders and advice, while emirs, obas and chiefs carried them out. Frederick Lugard developed it in Northern Nigeria and later extended it. It needed few British staff and little money, and it seemed to respect custom."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three regions, three results"
+   },
+   {
+    "type": "list",
+    "items": [
+     "North: it worked most smoothly. The emirates already had strong rulers, courts and taxes.",
+     "West: it worked partly. Obas had never ruled alone, so giving them more power upset the old balance with their chiefs.",
+     "East: it largely failed. Many communities had no kings, so the British appointed warrant chiefs. People saw them as strangers with a piece of paper, and many abused their power."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "The Women's War of 1929",
+    "text": "In south-eastern Nigeria, women feared that they would be taxed as men already were. Beginning at Oloko in November 1929, thousands protested against warrant chiefs and native courts. Colonial forces fired on them and more than 50 women were killed. The British later changed the system of warrant chiefs. It is often called the Aba Women's Riot, but many writers prefer Women's War."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Effects of colonial rule"
+   },
+   {
+    "type": "list",
+    "items": [
+     "New roads, railways, ports, schools and hospitals, built mostly to serve trade and administration.",
+     "Farming turned towards export crops: groundnuts in the North, cocoa in the West, palm produce in the East.",
+     "English became the language of government.",
+     "Traditional rulers answered to British officers more than to their people.",
+     "The regions were governed differently, which made unity harder later.",
+     "Local industries suffered from imported goods."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why did indirect rule largely fail in the East?",
+    "options": [
+     "The people had never paid any respect to elders",
+     "Many communities had no single ruler, so chiefs were invented",
+     "There were no British officers there",
+     "The emirs refused to help"
+    ],
+    "correct_index": 1,
+    "explanation": "Warrant chiefs had no roots in custom and were resented.",
+    "option_explanations": {
+     "0": "Elders were respected. The problem was a new kind of chief.",
+     "1": "Warrant chiefs had no roots in custom and were resented.",
+     "2": "British officers did work in the East.",
+     "3": "Emirs were in the North."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Indirect rule used local rulers. It fitted the emirates, only partly fitted the obas, and failed where warrant chiefs were invented."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is indirect rule?",
+    "back": "Governing through local rulers under British supervision.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who is most linked with indirect rule in Nigeria?",
+    "back": "Frederick Lugard.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was a warrant chief?",
+    "back": "A chief appointed by the British by a written warrant.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did women protest against in 1929?",
+    "back": "Feared taxation, and the abuses of warrant chiefs and native courts.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which export crop is linked with the colonial West?",
+    "back": "Cocoa.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m4-l3-20261228",
+  "course_code": "GST 112",
+  "module_position": 4,
+  "module_title": "Colonial rule and the making of Nigeria",
+  "lesson_position": 3,
+  "title": "The amalgamation of 1914",
+  "objective": "State what was joined in 1914, why, and what the results were.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What happened"
+   },
+   {
+    "type": "paragraph",
+    "text": "On 1 January 1914 the Protectorate of Northern Nigeria was joined with the Colony and Protectorate of Southern Nigeria. Frederick Lugard became Governor-General of the united territory. The name Nigeria was already in use: the journalist Flora Shaw, who later married Lugard, had suggested it in 1897."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why the British did it"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Money: the North ran at a loss, while the South had a surplus from customs duties. One treasury would save British funds.",
+     "Transport: the two railways could be planned as one system.",
+     "Administration: one set of senior officials would be cheaper and simpler."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "The people of the two areas were not asked. That is why some later leaders called Nigeria a creation of the British and not of its own peoples."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "One country, two systems"
+   },
+   {
+    "type": "paragraph",
+    "text": "In practice, the union was incomplete. The North and South kept separate lieutenant-governors, and different policies on land, courts and education. In 1939 the South was split into Western and Eastern Provinces, which later became regions."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two ways to judge it",
+    "text": "A critic says: \"It forced together peoples with little in common, for British profit.\" A supporter says: \"It created a large market and a country with weight in Africa.\" A good exam answer gives both sides, with facts, and then a judgement."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What was the main financial reason for the 1914 amalgamation?",
+    "options": [
+     "The South needed money from the North",
+     "The surplus of the South could cover the deficit of the North",
+     "Oil had been found in the Niger Delta",
+     "Britain wanted to leave Nigeria"
+    ],
+    "correct_index": 1,
+    "explanation": "This reduced what Britain had to pay.",
+    "option_explanations": {
+     "0": "It was the other way round.",
+     "1": "This reduced what Britain had to pay.",
+     "2": "Oil in commercial quantity was found in 1956.",
+     "3": "Independence came in 1960."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "On 1 January 1914 the North and the South were joined under Lugard, mainly to save money and simplify rule. The union stayed loose."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Date of the amalgamation?",
+    "back": "1 January 1914.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who was the first Governor-General?",
+    "back": "Frederick Lugard.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who suggested the name Nigeria?",
+    "back": "Flora Shaw, in 1897.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which part ran at a loss before 1914?",
+    "back": "The North.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happened to the South in 1939?",
+    "back": "It was split into Western and Eastern Provinces.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m4-l4-20261228",
+  "course_code": "GST 112",
+  "module_position": 4,
+  "module_title": "Colonial rule and the making of Nigeria",
+  "lesson_position": 4,
+  "title": "Nationalism, parties and independence",
+  "objective": "Follow the growth of nationalism, the first parties, and the constitutions that led to independence.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What fed nationalism"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Resentment of racial discrimination and of having no real say in government.",
+     "Educated Nigerians and a lively press, such as Azikiwe's West African Pilot.",
+     "The Second World War. Nigerian soldiers fought for freedom abroad and expected it at home.",
+     "Trade unions, including the general strike of 1945.",
+     "Students abroad, for example in the West African Students' Union."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The parties"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nigerian National Democratic Party (NNDP): led by Herbert Macaulay in the 1920s. It was Nigeria's first political party and was strongest in Lagos.",
+     "Nigerian Youth Movement (NYM): began as the Lagos Youth Movement in 1934 and aimed to speak for the whole country.",
+     "National Council of Nigeria and the Cameroons (NCNC): 1944, with Macaulay as president and Nnamdi Azikiwe as general secretary.",
+     "Action Group (AG): 1951, led by Obafemi Awolowo, strongest in the West.",
+     "Northern People's Congress (NPC): became a party in 1951, led by Ahmadu Bello, strongest in the North."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The constitutions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Clifford, 1922: the first elected members, four in all, three for Lagos and one for Calabar.",
+     "Richards, 1946: one legislative council for the whole country, and three regional councils.",
+     "Macpherson, 1951: made after wide consultation. It gave the regions more power.",
+     "Lyttelton, 1954: a true federation, with powers shared between the centre and the regions."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The last steps"
+   },
+   {
+    "type": "paragraph",
+    "text": "In 1953 Anthony Enahoro of the AG asked for self-government in 1956. Northern leaders wanted \"as soon as practicable\", because they feared domination by the South. The quarrel was followed by riots in Kano. The East and West became self-governing in 1957, and the North in 1959. Nigeria became independent on 1 October 1960, with Abubakar Tafawa Balewa as Prime Minister. It became a republic on 1 October 1963, with Azikiwe as President."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Regional parties, national problem",
+    "text": "By 1959 each big party had its base in one region. That helped them win votes at home, but it made national politics look like a contest between ethnic groups. Keep this in mind for the next topic."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which constitution made Nigeria a true federation?",
+    "options": [
+     "Clifford, 1922",
+     "Richards, 1946",
+     "Lyttelton, 1954",
+     "Macpherson, 1951"
+    ],
+    "correct_index": 2,
+    "explanation": "It divided powers between a federal centre and the regions.",
+    "option_explanations": {
+     "0": "It introduced elected members.",
+     "1": "It brought in regional councils, but the centre stayed in charge.",
+     "2": "It divided powers between a federal centre and the regions.",
+     "3": "It gave the regions more power, but did not create a full federation."
+    }
+   },
+   {
+    "type": "checkpoint",
+    "question": "Who was the first general secretary of the NCNC?",
+    "options": [
+     "Obafemi Awolowo",
+     "Nnamdi Azikiwe",
+     "Ahmadu Bello",
+     "Anthony Enahoro"
+    ],
+    "correct_index": 1,
+    "explanation": "He served under Herbert Macaulay as president.",
+    "option_explanations": {
+     "0": "He led the Action Group.",
+     "1": "He served under Herbert Macaulay as president.",
+     "2": "He led the NPC.",
+     "3": "He was an Action Group politician."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Clifford 1922, Richards 1946, Macpherson 1951, Lyttelton 1954, independence 1960, republic 1963."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What did the Clifford Constitution introduce?",
+    "back": "The first elected members, four in all.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who led the NPC?",
+    "back": "Ahmadu Bello.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who moved the 1953 motion for self-government?",
+    "back": "Anthony Enahoro.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who was Prime Minister at independence?",
+    "back": "Abubakar Tafawa Balewa.",
+    "tag": "focus"
+   },
+   {
+    "front": "When did Nigeria become a republic?",
+    "back": "1 October 1963.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m5-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 5,
+  "module_title": "The challenge of nation-building",
+  "lesson_position": 1,
+  "title": "Military rule in Nigeria",
+  "objective": "List the main changes of government from 1966 to 1999, and explain the causes and effects of military rule.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why the soldiers came in"
+   },
+   {
+    "type": "paragraph",
+    "text": "The First Republic (1963 to 1966) was troubled by disputes over the census, a badly run federal election in 1964, violence after the 1965 Western Region election, corruption, and rivalry between regions. Some army officers used these as reasons to take power."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Timeline"
+   },
+   {
+    "type": "list",
+    "items": [
+     "15 January 1966: first coup, led by young majors including Nzeogwu. Balewa and other leaders were killed. General Aguiyi-Ironsi took over.",
+     "29 July 1966: counter-coup. Ironsi was killed and Yakubu Gowon became head of state.",
+     "29 July 1975: Gowon was removed. Murtala Mohammed took over.",
+     "13 February 1976: Murtala was killed in a failed coup. Olusegun Obasanjo followed him.",
+     "1 October 1979: return to civilian rule under Shehu Shagari, the Second Republic.",
+     "31 December 1983: coup. Muhammadu Buhari became head of state.",
+     "27 August 1985: Ibrahim Babangida took over.",
+     "12 June 1993: presidential election, widely believed to have been won by M. K. O. Abiola. It was annulled.",
+     "26 August 1993: an interim government under Ernest Shonekan.",
+     "17 November 1993: Sani Abacha took over. He died on 8 June 1998.",
+     "29 May 1999: Abdulsalami Abubakar handed over to Olusegun Obasanjo, now elected as a civilian. The Fourth Republic began."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Effects"
+   },
+   {
+    "type": "list",
+    "items": [
+     "New states: 12 in 1967, 19 in 1976, 21 in 1987, 30 in 1991 and 36 in 1996.",
+     "More power at the centre and less for the states.",
+     "Rule by decree, with weaker courts and press.",
+     "Some lasting projects and institutions, such as the National Youth Service Corps in 1973 and the move of the capital to Abuja.",
+     "Corruption was not ended, though this was often the reason given for a coup."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Democracy Day",
+    "text": "Democracy Day was first kept on 29 May, the date of the 1999 handover. It was moved to 12 June, starting in 2019, to honour the 1993 election."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Who became head of state after the counter-coup of July 1966?",
+    "options": [
+     "Aguiyi-Ironsi",
+     "Yakubu Gowon",
+     "Murtala Mohammed",
+     "Muhammadu Buhari"
+    ],
+    "correct_index": 1,
+    "explanation": "He led the country until July 1975.",
+    "option_explanations": {
+     "0": "He was killed in the counter-coup.",
+     "1": "He led the country until July 1975.",
+     "2": "He took over in 1975.",
+     "3": "He took over at the end of 1983."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Coups came in 1966 (twice), 1975, 1983, 1985 and 1993. Civilian rule was restored in 1979 and again in 1999."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Date of the first military coup?",
+    "back": "15 January 1966.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who handed over to civilians in 1979?",
+    "back": "Olusegun Obasanjo.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who is widely believed to have won the 12 June 1993 election?",
+    "back": "M. K. O. Abiola.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many states have existed since 1996?",
+    "back": "36.",
+    "tag": "focus"
+   },
+   {
+    "front": "When did the Fourth Republic begin?",
+    "back": "29 May 1999.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m5-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 5,
+  "module_title": "The challenge of nation-building",
+  "lesson_position": 2,
+  "title": "The Nigerian Civil War",
+  "objective": "Explain the causes, course and results of the war of 1967 to 1970.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Causes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Regional and ethnic rivalry in politics since the 1950s.",
+     "The two coups of 1966, which each side saw as aimed at its own people.",
+     "The killing of thousands of Igbo and other easterners in the North in 1966, and the flight of many survivors to the East.",
+     "Failure to agree on how the country should be governed. Leaders met at Aburi in Ghana in January 1967, but understood the agreement differently.",
+     "Control of oil in the East."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Course of the war"
+   },
+   {
+    "type": "list",
+    "items": [
+     "27 May 1967: Gowon divided the four regions into 12 states. The Eastern Region became three.",
+     "30 May 1967: the military governor of the East, Chukwuemeka Odumegwu Ojukwu, declared the Republic of Biafra.",
+     "6 July 1967: fighting began.",
+     "August 1967: Biafran troops entered the Mid-West but were pushed back.",
+     "The federal side blockaded Biafra. Hunger, above all among children, killed far more people than the fighting did.",
+     "January 1970: Ojukwu left the country. Philip Effiong announced the surrender, and the war ended on 15 January 1970."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Nobody knows how many died. Estimates usually run from about one million to three million, most of them civilians."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "After the war"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gowon declared that there was \"no victor, no vanquished\", and announced the 3Rs: Reconstruction, Rehabilitation and Reconciliation. There were no mass trials. Still, there was real hardship. Many easterners who had held money in banks received only 20 pounds each, and some lost property in other parts of the country."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "What the war teaches",
+    "text": "Compare 1966 with a quarrel in a large family. Injuries were not looked into, trust broke down, and each side prepared for the worst. Dialogue came late, and both sides read the agreement differently. This is why courses on nation-building stress justice, dialogue and fair sharing."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Handle this topic with care",
+    "text": "Families of your classmates may have lost people. Use facts and neutral words, and present more than one side."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which event came first?",
+    "options": [
+     "Declaration of the Republic of Biafra",
+     "Creation of 12 states",
+     "The start of fighting",
+     "The surrender announced by Effiong"
+    ],
+    "correct_index": 1,
+    "explanation": "Gowon announced it on 27 May 1967, three days before Biafra was declared.",
+    "option_explanations": {
+     "0": "This was on 30 May 1967.",
+     "1": "Gowon announced it on 27 May 1967, three days before Biafra was declared.",
+     "2": "This was on 6 July 1967.",
+     "3": "This was in January 1970."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Coups, killings and a failed agreement led to secession on 30 May 1967. War lasted from 6 July 1967 to 15 January 1970, and the 3Rs followed."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Who declared the Republic of Biafra?",
+    "back": "Chukwuemeka Odumegwu Ojukwu, on 30 May 1967.",
+    "tag": "focus"
+   },
+   {
+    "front": "When did fighting start?",
+    "back": "6 July 1967.",
+    "tag": "focus"
+   },
+   {
+    "front": "When did the war end?",
+    "back": "15 January 1970.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where did leaders meet in January 1967?",
+    "back": "Aburi, Ghana.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was Gowon's slogan after the war?",
+    "back": "No victor, no vanquished.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m6-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 6,
+  "module_title": "Trade and self-reliance",
+  "lesson_position": 1,
+  "title": "Indigenous trade and markets",
+  "objective": "Describe how local, regional and long-distance trade worked before modern banking.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kinds of trade"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Local trade: food and crafts sold in village markets, often on a fixed cycle. Igbo markets follow a four-day week: Eke, Orie, Afo and Nkwo.",
+     "Regional trade: goods from one zone exchanged for those of another, such as salt and fish from the coast for yam and cattle from inland.",
+     "Long-distance trade: caravans linked Kano, Katsina and Bornu with North Africa across the Sahara. Coastal towns later traded with Europeans."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How people paid"
+   },
+   {
+    "type": "paragraph",
+    "text": "The earliest exchange was barter, goods for goods. Barter needs each person to want what the other has. This problem is called the double coincidence of wants. Many forms of money were therefore used: cowrie shells, manillas (horseshoe-shaped metal), iron or copper rods, salt and strips of cloth. British coins and notes slowly replaced them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Credit and saving without banks"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a contribution scheme, called esusu or ajo among the Yoruba, isusu among the Igbo and adashi among the Hausa, each member pays in a fixed amount at regular times. Members take turns to collect the whole sum. It works on trust, and it still does today."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A simple contribution group",
+    "text": "Ten traders pay ₦5,000 each week. Each week one member collects ₦50,000. After ten weeks, every member has paid ₦50,000 and received ₦50,000. Nobody earns interest, but each gets a large sum at one time to buy stock."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why markets mattered beyond money"
+   },
+   {
+    "type": "paragraph",
+    "text": "Markets were also places for news, for finding a husband or wife, for settling disputes and for festivals. Women controlled much of the trade in many areas. Leaders such as the iyaloja (mother of the market) kept order and spoke for traders."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the main weakness of barter?",
+    "options": [
+     "It needs too many banks",
+     "Each side must want what the other is offering",
+     "It can be used only for salt",
+     "It was brought by the British"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the double coincidence of wants.",
+    "option_explanations": {
+     "0": "Barter needs no bank.",
+     "1": "This is the double coincidence of wants.",
+     "2": "Any goods can be bartered.",
+     "3": "Barter is far older than colonial rule."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Markets worked on cycles, used many kinds of money, and ran on trust through contribution schemes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Name the four Igbo market days.",
+    "back": "Eke, Orie, Afo and Nkwo.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the double coincidence of wants?",
+    "back": "Each person must want what the other has.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name three early forms of money.",
+    "back": "Any three: cowries, manillas, metal rods, salt, cloth.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is esusu?",
+    "back": "A contribution scheme in which members take turns to collect the whole sum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who is the iyaloja?",
+    "back": "The leader, or mother, of the market.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m6-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 6,
+  "module_title": "Trade and self-reliance",
+  "lesson_position": 2,
+  "title": "Apprenticeship, skills and self-reliance",
+  "objective": "Explain the indigenous apprenticeship system and link skills with self-reliance and development.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Learning by working"
+   },
+   {
+    "type": "paragraph",
+    "text": "Long before trade schools, young people learned a craft by living and working with a master. Blacksmithing, weaving, carving, dyeing, healing and trading were passed on in this way, often inside families or guilds."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The Igbo apprenticeship system"
+   },
+   {
+    "type": "paragraph",
+    "text": "The best-known example today is Igba Boi (also Imu Ahia, learning to trade). It usually has three stages."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Agreement: the family of a young person and an established trader, the oga, agree on the length of service, often about five to seven years.",
+     "Service: the apprentice lives with the oga, helps in the home and shop, and learns buying, selling, book-keeping and how to treat customers.",
+     "Settlement: if the service was faithful, the oga gives capital, goods or a shop to start a new business."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Settled apprentices take in others, so the system spreads capital and skill without banks. It is widely credited with helping many Igbo families recover after the civil war."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "From apprentice to trainer",
+    "text": "Chidi serves for six years in a spare-parts shop. At settlement he receives goods and his first rent. Four years later he has two apprentices of his own. One trader's success has now created three businesses."
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Its weaknesses",
+    "text": "Agreements are often not written down. Some masters refuse to settle an apprentice, some apprentices are badly treated, and some miss school. Written contracts and part-time schooling would help."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Self-reliance"
+   },
+   {
+    "type": "paragraph",
+    "text": "Self-reliance means meeting needs mainly through one's own effort and resources. For a person, it means a skill that can earn a living. For a country, it means producing more of what it uses. It does not mean refusing all trade. Skills reduce unemployment, create jobs, keep money in the country and reduce crime."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is meant by \"settlement\" in the Igbo apprenticeship system?",
+    "options": [
+     "Paying school fees for the oga's children",
+     "Moving to a new village",
+     "Giving the apprentice capital or goods to start a business",
+     "Ending a court case"
+    ],
+    "correct_index": 2,
+    "explanation": "It is the reward at the end of faithful service.",
+    "option_explanations": {
+     "0": "This is not part of the agreement.",
+     "1": "The word has a business meaning here.",
+     "2": "It is the reward at the end of faithful service.",
+     "3": "It is not a legal settlement here."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Agreement, service and settlement pass on skill and capital. Skills make people and countries more self-reliant."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three stages of Igba Boi?",
+    "back": "Agreement, service and settlement.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is an oga in this system?",
+    "back": "The established trader who trains the apprentice.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does settlement give the apprentice?",
+    "back": "Capital, goods or a shop to start a business.",
+    "tag": "focus"
+   },
+   {
+    "front": "One weakness of the system?",
+    "back": "Agreements are often unwritten, so some apprentices are not settled.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is self-reliance?",
+    "back": "Meeting needs mainly through one's own effort and resources.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m7-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 7,
+  "module_title": "Law, courts and rights",
+  "lesson_position": 1,
+  "title": "What law is and how it is classified",
+  "objective": "Define law and distinguish the main classes of law.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What law is"
+   },
+   {
+    "type": "paragraph",
+    "text": "Law is a body of rules, made or recognised by the state, that people must obey, and that the courts can enforce. This last part separates law from other rules. If you break a custom of politeness, people may frown. If you break a law, the state can act."
+   },
+   {
+    "type": "paragraph",
+    "text": "Social justice means that benefits, burdens and opportunities are shared fairly in society. Law helps national development when it protects the weak, settles disputes peacefully and applies to everybody. The idea that nobody is above the law is called the rule of law."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main classifications"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Public law and private law: public law concerns the state and its dealings with people, such as constitutional and criminal law. Private law concerns dealings between persons, such as contract and family law.",
+     "Criminal law and civil law: a crime is an offence against the state, and the aim is to punish. A civil case is between parties, and the aim is usually to compensate or to order something.",
+     "Substantive law and procedural law: substantive law states rights and duties. Procedural law states how cases are run.",
+     "Written law and unwritten law: written law includes the Constitution and Acts. Unwritten law includes much customary law."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Where Nigerian law comes from"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The Constitution, which is supreme. Any other law that conflicts with it is void to the extent of the conflict.",
+     "Laws made by the National Assembly (Acts) and State Houses of Assembly (Laws).",
+     "Received English law: common law, equity and some old statutes.",
+     "Customary law, and Islamic law.",
+     "Judicial precedent: decisions of higher courts, which lower courts follow."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "One event, two cases",
+    "text": "A reckless driver injures a trader. The state can charge the driver with an offence, and the court can fine or jail the driver. That is criminal law. The trader can also sue for medical bills and lost income. That is civil law. The standard differs too: guilt must be proved beyond reasonable doubt, while a civil claim is decided on the balance of probabilities."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A tenant sues a landlord for breaking an agreement. What kind of case is this?",
+    "options": [
+     "A criminal case",
+     "A civil case",
+     "A constitutional amendment",
+     "A military trial"
+    ],
+    "correct_index": 1,
+    "explanation": "It is a dispute between two parties about an agreement.",
+    "option_explanations": {
+     "0": "No offence against the state is charged.",
+     "1": "It is a dispute between two parties about an agreement.",
+     "2": "That is a change to the Constitution.",
+     "3": "That applies to members of the armed forces."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Law is enforceable by the state. Classes come in pairs: public and private, criminal and civil, substantive and procedural, written and unwritten."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What makes a rule a law?",
+    "back": "It is made or recognised by the state and enforced by the courts.",
+    "tag": "focus"
+   },
+   {
+    "front": "Difference between criminal and civil law?",
+    "back": "Criminal law punishes offences against the state. Civil law settles disputes between parties.",
+    "tag": "focus"
+   },
+   {
+    "front": "Standard of proof in a criminal case?",
+    "back": "Beyond reasonable doubt.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is judicial precedent?",
+    "back": "Decisions of higher courts that lower courts follow.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the supreme law of Nigeria?",
+    "back": "The Constitution.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m7-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 7,
+  "module_title": "Law, courts and rights",
+  "lesson_position": 2,
+  "title": "The judiciary",
+  "objective": "Describe the work of the judiciary, the order of the main courts, and what protects its independence.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The third arm"
+   },
+   {
+    "type": "paragraph",
+    "text": "Government has three arms. The legislature makes laws, the executive carries them out, and the judiciary interprets them and settles disputes. Section 6 of the 1999 Constitution gives judicial power to the courts."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The main courts"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Supreme Court: the final court of appeal, headed by the Chief Justice of Nigeria.",
+     "Court of Appeal: hears appeals from the courts below it. It is headed by a President.",
+     "Federal High Court, State High Courts, High Court of the FCT and National Industrial Court. The last deals with labour matters.",
+     "Sharia Courts of Appeal and Customary Courts of Appeal, where they exist, for appeals in Islamic personal law and customary law.",
+     "Lower courts: Magistrate, District, Area and Customary Courts, set up by state law."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the judiciary does"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Interprets the Constitution and other laws.",
+     "Settles disputes between persons, and between governments.",
+     "Protects fundamental rights.",
+     "Checks the other arms: a court can declare an act or law unconstitutional. This is called judicial review."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Keeping judges independent"
+   },
+   {
+    "type": "paragraph",
+    "text": "Judges must be able to decide against the powerful. The Constitution protects them through the National Judicial Council, which recommends appointments and discipline, through security of tenure until a fixed retirement age, and by charging the salaries of superior court judges to a protected fund. In practice, delay, low funding, corruption and disobedience of court orders still weaken the courts."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A case climbs the ladder",
+    "text": "A worker loses a land case in a State High Court. The worker can appeal to the Court of Appeal, and after that to the Supreme Court. When the Supreme Court has decided, there is no higher court in Nigeria to go to."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which court is the final court of appeal in Nigeria?",
+    "options": [
+     "Court of Appeal",
+     "Federal High Court",
+     "Supreme Court",
+     "National Industrial Court"
+    ],
+    "correct_index": 2,
+    "explanation": "No appeal lies beyond it.",
+    "option_explanations": {
+     "0": "Its decisions can go to the Supreme Court in many cases.",
+     "1": "It is a trial court for certain federal matters.",
+     "2": "No appeal lies beyond it.",
+     "3": "It handles labour disputes."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Courts interpret law, settle disputes, protect rights and check government. The Supreme Court is at the top."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which arm of government interprets the law?",
+    "back": "The judiciary.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who heads the Supreme Court?",
+    "back": "The Chief Justice of Nigeria.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is judicial review?",
+    "back": "The power of a court to declare an act or law unconstitutional.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which court handles labour matters?",
+    "back": "The National Industrial Court.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which body recommends judges for appointment and discipline?",
+    "back": "The National Judicial Council.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m7-l3-20261228",
+  "course_code": "GST 112",
+  "module_position": 7,
+  "module_title": "Law, courts and rights",
+  "lesson_position": 3,
+  "title": "Your fundamental rights",
+  "objective": "List the fundamental rights in the 1999 Constitution, explain their limits, and say how they are enforced.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The list"
+   },
+   {
+    "type": "paragraph",
+    "text": "Chapter IV of the 1999 Constitution, sections 33 to 44, sets out the fundamental rights."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Section 33: life.",
+     "Section 34: dignity of the human person, so no torture, slavery or forced labour.",
+     "Section 35: personal liberty.",
+     "Section 36: fair hearing.",
+     "Section 37: private and family life.",
+     "Section 38: freedom of thought, conscience and religion.",
+     "Section 39: freedom of expression and the press.",
+     "Section 40: peaceful assembly and association.",
+     "Section 41: freedom of movement.",
+     "Section 42: freedom from discrimination.",
+     "Section 43: right to acquire and own immovable property, such as land or a house.",
+     "Section 44: no compulsory taking of property without the law being followed and prompt compensation."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rights have limits"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 45 allows some rights to be limited by a law that is reasonably justifiable in a democratic society, for example in the interest of defence, public safety, public order, public health, or the rights of other people. Other limits are in the sections themselves. For example, section 33 allows for a death sentence passed by a court."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "If you are arrested"
+   },
+   {
+    "type": "list",
+    "items": [
+     "You may remain silent until you have spoken with a lawyer or another person of your choice.",
+     "You must be told in writing within 24 hours, in a language you understand, of the facts and reasons for your arrest.",
+     "You must be taken to court within a reasonable time: normally one day if a court is within 40 kilometres, otherwise two days or a longer time that the court considers reasonable.",
+     "You are presumed innocent until proved guilty."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Enforcing a right"
+   },
+   {
+    "type": "paragraph",
+    "text": "Under section 46, a person whose right has been, is being or is likely to be broken may apply to a High Court in that state. A useful comparison is Chapter II of the Constitution. It sets out goals such as education and health care, but in general courts cannot enforce them directly."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A right and its limit",
+    "text": "Students have the right to meet peacefully under section 40. They do not have the right to block a hospital gate or damage property while doing so, because that breaks the rights of others."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which section of the 1999 Constitution protects the right to fair hearing?",
+    "options": [
+     "Section 33",
+     "Section 36",
+     "Section 41",
+     "Section 46"
+    ],
+    "correct_index": 1,
+    "explanation": "It covers fair hearing, including the presumption of innocence.",
+    "option_explanations": {
+     "0": "This protects the right to life.",
+     "1": "It covers fair hearing, including the presumption of innocence.",
+     "2": "This protects freedom of movement.",
+     "3": "This tells you how to enforce a right."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sections 33 to 44 list the rights, section 45 limits some of them, and section 46 lets you go to the High Court."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which chapter of the 1999 Constitution has the fundamental rights?",
+    "back": "Chapter IV.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which section protects the right to life?",
+    "back": "Section 33.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which section deals with limits on rights?",
+    "back": "Section 45.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which court do you apply to when a right is broken?",
+    "back": "A High Court in that state.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can courts generally enforce Chapter II goals directly?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m8-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 8,
+  "module_title": "Citizenship, language and conduct",
+  "lesson_position": 1,
+  "title": "How citizenship is acquired",
+  "objective": "Explain the three ways to become a Nigerian citizen, and how citizenship can be lost.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What citizenship is"
+   },
+   {
+    "type": "paragraph",
+    "text": "Citizenship is the legal bond between a person and a state. It gives rights, such as voting, and duties, such as paying tax. Chapter III of the 1999 Constitution, sections 25 to 32, covers it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By birth (section 25)"
+   },
+   {
+    "type": "list",
+    "items": [
+     "A person born in Nigeria before independence, if a parent or grandparent belonged to a community indigenous to Nigeria.",
+     "A person born in Nigeria after independence, if a parent or grandparent is a citizen of Nigeria.",
+     "A person born outside Nigeria, if either parent is a citizen of Nigeria."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Being born in Nigeria is therefore not enough by itself. Descent is what counts."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By registration (section 26)"
+   },
+   {
+    "type": "paragraph",
+    "text": "This is open to a woman who is or has been married to a Nigerian citizen, and to an adult born outside Nigeria who has a Nigerian grandparent. The person must be of good character, show a clear intention to live in Nigeria, and take the oath of allegiance."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By naturalisation (section 27)"
+   },
+   {
+    "type": "paragraph",
+    "text": "Any other foreigner may apply to the President. Among other things, the person must be an adult of good character, plan to live in Nigeria, be accepted by the local community, and be able to make a useful contribution. The person must also have lived in Nigeria for 15 continuous years, or for the last 12 months without a break and for a total of at least 15 of the 20 years before that."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two citizenships, and losing one"
+   },
+   {
+    "type": "list",
+    "items": [
+     "A citizen by birth may hold another citizenship as well. In general, a person who became a citizen by registration or naturalisation may keep another citizenship only if it was gained by birth (section 28).",
+     "An adult can give up citizenship by a declaration. This is renunciation (section 29).",
+     "The President can take citizenship away from some people who are not citizens by birth, for example for disloyalty. This is deprivation (section 30). A citizen by birth cannot be deprived in this way."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three people",
+    "text": "Ngozi was born in London to a Nigerian father: citizen by birth. Maria, from Brazil, marries a Nigerian man: she may apply for registration. Kwame, from Ghana, has lived in Kano for 16 years and has no Nigerian relatives: he may apply for naturalisation."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A child is born in Ghana. The mother is a Nigerian citizen and the father is Ghanaian. How does the child get Nigerian citizenship?",
+    "options": [
+     "By naturalisation",
+     "By birth",
+     "The child cannot be a Nigerian",
+     "Only by registration through marriage"
+    ],
+    "correct_index": 1,
+    "explanation": "A person born abroad is a citizen by birth if either parent is a citizen.",
+    "option_explanations": {
+     "0": "This is for foreigners who have lived in Nigeria for many years.",
+     "1": "A person born abroad is a citizen by birth if either parent is a citizen.",
+     "2": "One Nigerian parent is enough.",
+     "3": "The child's claim comes from the mother."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Birth goes by descent, registration covers foreign wives of citizens and grandchildren of citizens, and naturalisation needs long residence."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three ways to acquire Nigerian citizenship?",
+    "back": "Birth, registration and naturalisation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is being born in Nigeria enough for citizenship by birth?",
+    "back": "No. A parent or grandparent must qualify.",
+    "tag": "focus"
+   },
+   {
+    "front": "Continuous residence usually needed for naturalisation?",
+    "back": "15 years.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is renunciation?",
+    "back": "Giving up citizenship by a declaration.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can a citizen by birth be deprived of citizenship under section 30?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m8-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 8,
+  "module_title": "Citizenship, language and conduct",
+  "lesson_position": 2,
+  "title": "Civic duties and responsibilities",
+  "objective": "State the duties of a citizen in section 24, and give practical examples.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rights and duties go together"
+   },
+   {
+    "type": "paragraph",
+    "text": "Your right to safety depends on others obeying the law. Their safety depends on you. Section 24 of the 1999 Constitution lists the duties of every citizen."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Obey the Constitution, and respect its ideals and institutions, the National Flag, the National Anthem, the National Pledge and lawful authorities.",
+     "Help to raise the power, prestige and good name of Nigeria, defend the country, and give national service when required.",
+     "Respect the dignity of other citizens and their rights, and live in unity and harmony.",
+     "Make a useful contribution to the progress and well-being of the community where you live.",
+     "Help lawful agencies to keep law and order.",
+     "Declare your income honestly to the proper agencies, and pay your tax promptly."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Beyond the list"
+   },
+   {
+    "type": "paragraph",
+    "text": "Good citizens also vote wisely and refuse to sell their votes, look after public property, keep the environment clean, and speak up about wrongdoing. Voting is a right, and most people also see it as a civic responsibility. It is not compulsory in Nigeria. The voting age is 18."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three small choices",
+    "text": "Tobi reports a leaking public pipe, refuses money for a vote, and joins the clean-up of the hostel drains. None of this makes the news. Together, choices of this kind decide whether a community works."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why citizens do not always do their part"
+   },
+   {
+    "type": "paragraph",
+    "text": "People may see leaders breaking the rules, may not see what their taxes pay for, or may care more for their ethnic group than for the country. Honest leadership, civic education and equal treatment make it easier to do one's duty."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which of these is a duty of every citizen under section 24 of the Constitution?",
+    "options": [
+     "To belong to a political party",
+     "To declare income honestly and pay tax promptly",
+     "To speak three Nigerian languages",
+     "To work for the government"
+    ],
+    "correct_index": 1,
+    "explanation": "Section 24 lists this directly.",
+    "option_explanations": {
+     "0": "Joining a party is a choice.",
+     "1": "Section 24 lists this directly.",
+     "2": "No such duty exists.",
+     "3": "A citizen can choose other lawful work."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 24 asks for loyalty, respect for others, community service, help with law and order, and honest payment of tax."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which section of the 1999 Constitution lists the duties of citizens?",
+    "back": "Section 24.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is voting compulsory in Nigeria?",
+    "back": "No, but it is widely seen as a civic responsibility.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the voting age?",
+    "back": "18.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does section 24 say about tax?",
+    "back": "Declare income honestly and pay promptly.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name three national symbols a citizen should respect.",
+    "back": "The flag, the anthem and the pledge.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m8-l3-20261228",
+  "course_code": "GST 112",
+  "module_position": 8,
+  "module_title": "Citizenship, language and conduct",
+  "lesson_position": 3,
+  "title": "Indigenous languages",
+  "objective": "Describe the main language families of Nigeria, and explain why languages die and how they can be kept alive.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How many languages?"
+   },
+   {
+    "type": "paragraph",
+    "text": "More than 500 languages are spoken in Nigeria. This is more than in almost any other country. They belong mainly to three large families."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Niger-Congo: by far the largest group, including Yoruba, Igbo, Edo, Tiv, Efik, Ibibio, Nupe and Fulfulde.",
+     "Afro-Asiatic: including Hausa and other Chadic languages, such as Angas (Ngas).",
+     "Nilo-Saharan: including Kanuri."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Hausa, Igbo and Yoruba have the most speakers, and are often called the major languages. English is the official language. Nigerian Pidgin links people across many groups."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What languages do"
+   },
+   {
+    "type": "paragraph",
+    "text": "A language carries names, proverbs, songs, medical knowledge and ways of showing respect. When one dies, much of this goes with it. Languages also connect people: Hausa is used for trade by many who are not Hausa."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The law and policy"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 55 of the Constitution says that the National Assembly works in English, and in Hausa, Igbo and Yoruba when adequate arrangements have been made. Policy on teaching has changed. In 2022 the government approved the use of the mother tongue in the first years of primary school. In November 2025 it cancelled this and returned to English as the language of teaching."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three generations",
+    "text": "A grandmother speaks fluent Urhobo. Her son understands it but answers in English. His daughter knows only greetings. Nothing was banned, yet the language is almost lost in this family within 60 years."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Keeping them alive"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Speak them to children at home. This matters most.",
+     "Write dictionaries, story books and school books.",
+     "Use them on radio, in films, in music and on phones.",
+     "Record old speakers before their knowledge is lost."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "To which language family does Hausa belong?",
+    "options": [
+     "Niger-Congo",
+     "Nilo-Saharan",
+     "Afro-Asiatic",
+     "Indo-European"
+    ],
+    "correct_index": 2,
+    "explanation": "Hausa is a Chadic language, and Chadic is a branch of this family.",
+    "option_explanations": {
+     "0": "This includes Yoruba, Igbo and Tiv.",
+     "1": "This includes Kanuri.",
+     "2": "Hausa is a Chadic language, and Chadic is a branch of this family.",
+     "3": "This includes English."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Over 500 languages in three main families. A language lives when children learn it at home."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Family of Yoruba and Igbo?",
+    "back": "Niger-Congo.",
+    "tag": "focus"
+   },
+   {
+    "front": "Family of Hausa?",
+    "back": "Afro-Asiatic.",
+    "tag": "focus"
+   },
+   {
+    "front": "Family of Kanuri?",
+    "back": "Nilo-Saharan.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which languages does section 55 name for the National Assembly?",
+    "back": "English, Hausa, Igbo and Yoruba.",
+    "tag": "focus"
+   },
+   {
+    "front": "Most important way to keep a language alive?",
+    "back": "Parents speak it to their children at home.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m8-l4-20261228",
+  "course_code": "GST 112",
+  "module_position": 8,
+  "module_title": "Citizenship, language and conduct",
+  "lesson_position": 4,
+  "title": "Cultism, kidnapping and other social vices",
+  "objective": "Explain causes and effects of social vices, and state what students and society can do about them.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What a social vice is"
+   },
+   {
+    "type": "paragraph",
+    "text": "A social vice is conduct that harms people and goes against the values of society. Examples are cultism, kidnapping, examination malpractice, drug abuse, internet fraud, bribery and thuggery. Most are also crimes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cultism on campus"
+   },
+   {
+    "type": "paragraph",
+    "text": "In 1952 a group of students at University College, Ibadan, founded the Pyrates Confraternity, saying that they were against colonial attitudes and elitism on campus. Later groups broke away and formed rivals. Over the years many became secret, violent gangs. Members are often bound by oaths, and find it dangerous to leave. Section 38 of the Constitution says that freedom of religion does not give anybody the right to belong to a secret society."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kidnapping"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kidnapping is taking or holding a person by force or trickery. It has been used for ransom, for political demands and by armed groups. The abduction of more than 270 schoolgirls from Chibok in April 2014 drew attention across the world."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Causes and effects"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Causes: unemployment and poverty, love of quick money, peer pressure, broken homes, weak policing, slow courts and bad examples from leaders. A cause explains an act. It does not excuse it.",
+     "Effects: death and injury, fear, closed schools, lost investment, ruined careers, and a bad name for the country."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What can be done"
+   },
+   {
+    "type": "list",
+    "items": [
+     "For students: choose friends with care, be wary of invitations to unknown night meetings, and report threats to the school's security office or a trusted adult.",
+     "For families: talk often, and notice sudden money or secrecy.",
+     "For schools: give counselling, support clubs and sport, and apply rules fairly.",
+     "For government: create jobs, improve policing, and make sure cases reach a verdict."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Saying no early",
+    "text": "A 100 level student is offered \"protection\" and free drinks by seniors who will not say what their group is called. She refuses, tells her hall warden, and moves about with friends for some weeks. The easiest time to leave such a group is before joining."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "If you are under pressure now",
+    "text": "You do not have to deal with it alone. Speak to the Dean of Students, the counselling unit, the chaplain or your parents. In an emergency in Nigeria, dial 112."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which statement about causes of social vices is correct?",
+    "options": [
+     "Poverty excuses kidnapping",
+     "Only poor people commit them",
+     "Several causes often work together, such as peer pressure and weak law enforcement",
+     "They have no effect on the economy"
+    ],
+    "correct_index": 2,
+    "explanation": "Most cases have more than one cause.",
+    "option_explanations": {
+     "0": "A cause can explain an act, but it does not excuse it.",
+     "1": "People from rich homes also join cults or commit fraud.",
+     "2": "Most cases have more than one cause.",
+     "3": "Fear drives away investors and closes businesses."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Social vices have many causes and heavy costs. Refuse early, report safely, and support fair rules and real opportunities."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a social vice?",
+    "back": "Conduct that harms people and goes against society's values.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which confraternity was founded at Ibadan in 1952?",
+    "back": "The Pyrates Confraternity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name three causes of social vices.",
+    "back": "Any three: unemployment, peer pressure, greed, weak policing, broken homes, bad leadership.",
+    "tag": "focus"
+   },
+   {
+    "front": "Best time to leave a cult?",
+    "back": "Before joining: refuse early and report.",
+    "tag": "focus"
+   },
+   {
+    "front": "Emergency number in Nigeria?",
+    "back": "112.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m9-l1-20261228",
+  "course_code": "GST 112",
+  "module_position": 9,
+  "module_title": "Re-orientation and Nigeria today",
+  "lesson_position": 1,
+  "title": "The 3Rs after the civil war",
+  "objective": "Explain Reconstruction, Rehabilitation and Reconciliation, and judge how far they succeeded.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three words"
+   },
+   {
+    "type": "paragraph",
+    "text": "In January 1970 Gowon's government announced a programme to heal the country. It is usually called the 3Rs."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Reconstruction: rebuilding what the war destroyed, such as roads, bridges, schools and hospitals.",
+     "Rehabilitation: helping people return to normal life, for example displaced people, former fighters and those who had lost their jobs.",
+     "Reconciliation: rebuilding trust, so that former enemies could live as one people."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Check the third R in your outline",
+    "text": "The national curriculum prints the third R as Re-orientation. The post-war programme itself is remembered as Reconstruction, Rehabilitation and Reconciliation. Know both, and use the wording your lecturer gives."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What supported it"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The slogan \"no victor, no vanquished\", and an amnesty in place of mass trials.",
+     "The Second National Development Plan, 1970 to 1974, helped by rising oil income.",
+     "The National Youth Service Corps (NYSC), set up in 1973, which sends graduates to serve in states other than their own.",
+     "Unity schools, which admit children from all parts of the country."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How well did it work?"
+   },
+   {
+    "type": "paragraph",
+    "text": "The country stayed together, and people were able to return and trade across it again. That was a real success. But many in the East felt that promises were not kept. Bank customers received a flat 20 pounds whatever they had saved, some houses in Port Harcourt were treated as \"abandoned property\" and not returned, and rebuilding was slow in places."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "NYSC as reconciliation",
+    "text": "A graduate from Enugu is posted to Sokoto and teaches there for a year. She learns some Hausa and makes friends. The idea behind the scheme is that people who have lived together find it harder to hate each other."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which scheme, set up in 1973, sends graduates to serve outside their home states?",
+    "options": [
+     "MAMSER",
+     "NYSC",
+     "OFN",
+     "WAI"
+    ],
+    "correct_index": 1,
+    "explanation": "The National Youth Service Corps was created to promote unity after the war.",
+    "option_explanations": {
+     "0": "This was a mass mobilisation programme of 1987.",
+     "1": "The National Youth Service Corps was created to promote unity after the war.",
+     "2": "This was a food programme of 1976.",
+     "3": "This was a discipline campaign of 1984."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rebuild things, restore lives and repair trust. Unity was kept, but complaints of unfair treatment remained."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Who introduced the 3Rs?",
+    "back": "The government of Yakubu Gowon, in 1970.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does reconstruction mean here?",
+    "back": "Rebuilding roads, schools and other things the war destroyed.",
+    "tag": "focus"
+   },
+   {
+    "front": "When was the NYSC set up?",
+    "back": "1973.",
+    "tag": "focus"
+   },
+   {
+    "front": "What was the flat payment to bank customers from the East?",
+    "back": "20 pounds.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does reconciliation mean?",
+    "back": "Rebuilding trust between former enemies.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m9-l2-20261228",
+  "course_code": "GST 112",
+  "module_position": 9,
+  "module_title": "Re-orientation and Nigeria today",
+  "lesson_position": 2,
+  "title": "From Operation Feed the Nation to the NOA",
+  "objective": "Match each national re-orientation programme with its leader, date and aim.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why such programmes?"
+   },
+   {
+    "type": "paragraph",
+    "text": "During the oil boom of the 1970s, farming declined, imports rose, and many people felt that discipline and honesty had weakened. Governments launched campaigns to change habits and boost production."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The programmes in order"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Operation Feed the Nation (OFN), 1976, Obasanjo: everybody was urged to grow food, even in backyards and on campuses, to cut food imports.",
+     "Green Revolution, 1980, Shagari: aimed at more food through improved seeds, fertiliser, irrigation and support for farmers.",
+     "Austerity measures, from 1982, Shagari: cuts in imports and government spending when oil income fell.",
+     "War Against Indiscipline (WAI), March 1984, Buhari and Idiagbon: queuing, punctuality, good work habits, patriotism and clean surroundings.",
+     "Mass Mobilisation for Self-Reliance, Social Justice and Economic Recovery (MAMSER), July 1987, Babangida: political education, taking part in public life and buying Nigerian goods. Jerry Gana chaired it.",
+     "National Orientation Agency (NOA), 1993: a permanent body that explains government policy to the people, takes their views back, and promotes values and unity.",
+     "War Against Indiscipline and Corruption (WAIC), 1990s, Abacha: a return to the WAI idea, with corruption added."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Did they work?"
+   },
+   {
+    "type": "paragraph",
+    "text": "They raised awareness, and some habits, such as the monthly clean-up in some states, lasted for years. But most faded when the government changed. Common reasons were poor planning, too little money reaching farmers, use of force in place of persuasion, corruption, and leaders who did not follow their own rules."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "WAI at the bus stop",
+    "text": "Under WAI, people had to queue for buses, and soldiers sometimes punished those who did not. Queues formed quickly. When the soldiers left, many disappeared. Fear can change behaviour for a time, while a value has to be accepted to last."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "A memory line",
+    "text": "Food, farms, cuts, queues, mobilise, agency: OFN, Green Revolution, austerity, WAI, MAMSER, NOA."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which programme was launched in 1987 for political education and self-reliance?",
+    "options": [
+     "OFN",
+     "WAI",
+     "MAMSER",
+     "Green Revolution"
+    ],
+    "correct_index": 2,
+    "explanation": "Babangida launched it in July 1987.",
+    "option_explanations": {
+     "0": "This was launched in 1976 to raise food production.",
+     "1": "This was launched in 1984 to improve discipline.",
+     "2": "Babangida launched it in July 1987.",
+     "3": "This was launched in 1980 for farming."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "OFN 1976, Green Revolution 1980, austerity 1982, WAI 1984, MAMSER 1987, NOA 1993. Programmes last when people accept them and leaders keep to them."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "OFN: year and leader?",
+    "back": "1976, Olusegun Obasanjo.",
+    "tag": "focus"
+   },
+   {
+    "front": "Green Revolution: year and leader?",
+    "back": "1980, Shehu Shagari.",
+    "tag": "focus"
+   },
+   {
+    "front": "WAI: year and leaders?",
+    "back": "1984, Buhari and Idiagbon.",
+    "tag": "focus"
+   },
+   {
+    "front": "Full meaning of MAMSER?",
+    "back": "Mass Mobilisation for Self-Reliance, Social Justice and Economic Recovery.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does the NOA do?",
+    "back": "Explains government policy, gathers public views, and promotes values and unity.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ },
+ {
+  "logical_key": "gst112-m9-l3-20261228",
+  "course_code": "GST 112",
+  "module_position": 9,
+  "module_title": "Re-orientation and Nigeria today",
+  "lesson_position": 3,
+  "title": "Nigeria today: society, politics and culture",
+  "objective": "Describe recent social, political and cultural developments, and weigh what they mean for national unity.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Check the date on this lesson"
+   },
+   {
+    "type": "paragraph",
+    "text": "Current affairs change. This lesson was written in December 2026. Before an examination, check the news for anything newer."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Politics and law"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Nigeria has had unbroken civilian rule since 29 May 1999. In 2015 a sitting president, Goodluck Jonathan, lost an election and handed over peacefully for the first time.",
+     "The \"Not Too Young To Run\" law of 2018 lowered the age for some offices, such as 35 for President.",
+     "In 2020 the #EndSARS protests, led by young people, called for an end to police brutality.",
+     "In May 2024 the old anthem, \"Nigeria, We Hail Thee\", replaced \"Arise, O Compatriots\".",
+     "In July 2024 the Supreme Court ruled that money due to local governments should be paid directly to them.",
+     "New tax laws took effect on 1 January 2026.",
+     "In December 2026 the Constitution was amended so that states can set up their own police. Until a state does so in the way the law requires, the federal police remain in charge there."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Society"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The population is over 200 million, and most people are young.",
+     "Insecurity remains a major problem: insurgency in the North-East, banditry and kidnapping, and clashes between farmers and herders.",
+     "High living costs, and the wish of many graduates and professionals to move abroad, known as japa."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Culture"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Afrobeats is heard around the world. Burna Boy won a Grammy Award in 2021, and Tems won in 2023 and 2025.",
+     "Nollywood is among the largest film industries in the world by number of films.",
+     "Two Nigerian places are on the UNESCO World Heritage List: Sukur (1999) and the Osun-Osogbo Sacred Grove (2005).",
+     "Several museums abroad have returned Benin works."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Weighing a development",
+    "text": "Take social media. For: it helped young people to organise, and it sells Nigerian music and goods. Against: it spreads false news and ethnic insults quickly. A strong answer names the development, gives both sides with examples, and then says what would tip the balance."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which anthem did Nigeria return to in May 2024?",
+    "options": [
+     "Arise, O Compatriots",
+     "Nigeria, We Hail Thee",
+     "God Save the King",
+     "The National Pledge"
+    ],
+    "correct_index": 1,
+    "explanation": "It was the first anthem, used from 1960 to 1978, and it was restored in 2024.",
+    "option_explanations": {
+     "0": "This was the anthem from 1978 until 2024.",
+     "1": "It was the first anthem, used from 1960 to 1978, and it was restored in 2024.",
+     "2": "This is the British anthem.",
+     "3": "The pledge is a promise that is recited, not an anthem."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Democracy has lasted, culture is a strength, and insecurity and the economy are the big tests. Always give both sides."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Since when has Nigeria had unbroken civilian rule?",
+    "back": "29 May 1999.",
+    "tag": "focus"
+   },
+   {
+    "front": "What did the 2018 Not Too Young To Run law do?",
+    "back": "It lowered the age for some elective offices.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which anthem was restored in 2024?",
+    "back": "Nigeria, We Hail Thee.",
+    "tag": "focus"
+   },
+   {
+    "front": "Nigeria's two World Heritage Sites?",
+    "back": "Sukur and the Osun-Osogbo Sacred Grove.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does japa mean?",
+    "back": "Leaving Nigeria to live abroad.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 112"
+ }
+]

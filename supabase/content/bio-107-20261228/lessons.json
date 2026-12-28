@@ -1,0 +1,2488 @@
+[
+ {
+  "logical_key": "bio107-m1-l1-20261228",
+  "course_code": "BIO 107",
+  "module_position": 1,
+  "module_title": "Safety, measurement and apparatus",
+  "lesson_position": 1,
+  "title": "Laboratory hazards and how to prevent them",
+  "objective": "Name the common hazards in a biology laboratory and say how each one is prevented.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hazard and risk"
+   },
+   {
+    "type": "paragraph",
+    "text": "A hazard is anything that can cause harm. Risk is how likely the harm is, and how bad it would be. A bottle of acid is always a hazard. The risk is low when it is closed and labelled, and high when it stands open at the edge of a bench. Good laboratory practice lowers the risk."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four kinds of hazard"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Biological: bacteria, fungi, blood, saliva, soil samples and dead animals can carry disease.",
+     "Chemical: stains, acids, alkalis and preservatives such as formalin can burn, poison or irritate.",
+     "Physical: flames, hot water, broken glass, scalpels, wet floors and faulty electrical cables.",
+     "Fire: ethanol and some other liquids catch fire easily."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How to prevent accidents"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Wear a laboratory coat and covered shoes, and gloves or safety glasses when the work needs them.",
+     "Do not eat, drink, or put pens or fingers in your mouth.",
+     "Cover any cut on your skin before you start.",
+     "Label every container. Do not use anything that has no label.",
+     "Keep flammable liquids away from flames.",
+     "Cut away from your fingers, on a firm surface.",
+     "Put broken glass and used blades in the sharps container, never in the ordinary bin.",
+     "Wipe the bench with disinfectant and wash your hands with soap before you leave."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Do not open culture plates",
+    "text": "A sealed plate with growing bacteria or fungi stays sealed. Opening it can release millions of cells or spores into the air. After the class, cultures are killed by heat in an autoclave before they are thrown away."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Seeing the hazard before it hurts",
+    "text": "A student is warming a leaf in ethanol to remove its green colour. Ethanol vapour catches fire easily, so the tube is placed in a beaker of hot water and the burner is put out first. The hazard is still there, but the risk is now much lower."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Where should a used scalpel blade go?",
+    "options": [
+     "In the ordinary waste bin",
+     "In the sharps container",
+     "In the sink",
+     "Back in the packet with the new blades"
+    ],
+    "correct_index": 1,
+    "explanation": "A hard, marked container protects everyone who handles the waste.",
+    "option_explanations": {
+     "0": "A cleaner could be cut by it.",
+     "1": "A hard, marked container protects everyone who handles the waste.",
+     "2": "The next person to use the sink could be cut.",
+     "3": "A used blade can carry infection and would be mixed up with clean ones."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Biological, chemical, physical and fire hazards are always present. Protection, labels, tidy benches and clean hands keep the risk low."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a hazard?",
+    "back": "Anything that can cause harm.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is risk?",
+    "back": "How likely the harm is, and how bad it would be.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where do used blades go?",
+    "back": "In the sharps container.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why are culture plates kept sealed?",
+    "back": "Opening them can release bacteria or spores.",
+    "tag": "focus"
+   },
+   {
+    "front": "How are cultures made safe for disposal?",
+    "back": "They are killed by heat in an autoclave.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m1-l2-20261228",
+  "course_code": "BIO 107",
+  "module_position": 1,
+  "module_title": "Safety, measurement and apparatus",
+  "lesson_position": 2,
+  "title": "First aid in the laboratory",
+  "objective": "Say what to do first for cuts, burns, splashes, fainting and fire.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The first minute"
+   },
+   {
+    "type": "paragraph",
+    "text": "First aid is the help given straight away, before trained medical help arrives. Its aims are to keep the person alive, to stop the injury from getting worse, and to help recovery. First make sure that the place is safe for you too. Then call the technologist or lecturer. Report every accident, even a small one."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What to do"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Small cut: wash it with clean water, press with a clean pad to stop the bleeding, and cover it.",
+     "Deep cut: press firmly, raise the part if you can, and get medical help. If glass is stuck in the wound, do not pull it out. Press around it.",
+     "Burn or scald: cool it under cool running water for about 20 minutes. Do not use ice, oil, butter or toothpaste. Do not burst blisters.",
+     "Chemical on skin: rinse with plenty of running water and take off soaked clothing.",
+     "Chemical in the eye: rinse gently with clean water for at least 15 minutes, with the eyelids held open, and get medical help.",
+     "Chemical swallowed: do not make the person vomit. Get medical help at once and take the label with you.",
+     "Fainting: lay the person flat, raise the legs, loosen tight clothing and let in fresh air."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fire and electricity"
+   },
+   {
+    "type": "paragraph",
+    "text": "If clothing catches fire, the person should stop, drop and roll, or be wrapped in a fire blanket. Do not throw water on an electrical fire or on burning liquid. For an electric shock, switch off the power before you touch the person."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A hot water scald",
+    "text": "Musa spills hot water on his hand. A friend offers toothpaste. Musa says no, because it traps heat and dirt. He holds the hand under a running tap for 20 minutes, takes off his ring before the finger swells, and reports to the technologist."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A student touches a faulty hot plate and gets an electric shock. The student is still in contact with it. What do you do first?",
+    "options": [
+     "Pull the student away with your bare hands",
+     "Pour water on the hot plate",
+     "Switch off the power at the socket or mains",
+     "Go and write the report"
+    ],
+    "correct_index": 2,
+    "explanation": "This removes the danger, and only then is it safe to touch the student.",
+    "option_explanations": {
+     "0": "The current could pass through you as well.",
+     "1": "Water with impurities conducts electricity and makes the danger worse.",
+     "2": "This removes the danger, and only then is it safe to touch the student.",
+     "3": "The report matters, but it comes after the emergency."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Make the place safe, call for help, then act: press on bleeding, cool burns with running water, rinse chemicals away, and switch off power before touching."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First aid for a burn?",
+    "back": "Cool running water for about 20 minutes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Glass stuck in a wound: what do you do?",
+    "back": "Leave it in, press around it, and get medical help.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chemical in the eye?",
+    "back": "Rinse with clean water for at least 15 minutes and get medical help.",
+    "tag": "focus"
+   },
+   {
+    "front": "First step for an electric shock?",
+    "back": "Switch off the power.",
+    "tag": "focus"
+   },
+   {
+    "front": "Swallowed chemical: make the person vomit?",
+    "back": "No. Get medical help and take the label.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m1-l3-20261228",
+  "course_code": "BIO 107",
+  "module_position": 1,
+  "module_title": "Safety, measurement and apparatus",
+  "lesson_position": 3,
+  "title": "Measuring in biology",
+  "objective": "Choose the right instrument and unit, convert between units, and record a measurement properly.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Units you will use"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Length: metre (m), centimetre (cm), millimetre (mm), micrometre (µm) and nanometre (nm).",
+     "Mass: gram (g) and milligram (mg).",
+     "Volume: cubic centimetre (cm³), which is the same as a millilitre (ml), and litre or dm³.",
+     "Temperature: degree Celsius (°C).",
+     "Time: second (s)."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Cells are too small for millimetres, so biologists use micrometres. One millimetre is 1,000 micrometres, and one micrometre is 1,000 nanometres. A typical plant cell is roughly 10 to 100 µm long, and many bacteria are only 1 to 5 µm long."
+   },
+   {
+    "type": "equation",
+    "expression": "1\\ \\mathrm{mm}=1000\\ \\mathrm{\\mu m}",
+    "reading": "One millimetre equals one thousand micrometres."
+   },
+   {
+    "type": "worked_example",
+    "title": "Changing units",
+    "problem": "A cell is 0.08 mm long. Give its length in micrometres.",
+    "steps": [
+     {
+      "calculation": "0.08\\times 1000=80",
+      "explanation": "There are 1,000 micrometres in each millimetre, so multiply."
+     }
+    ],
+    "answer": "80\\ \\mathrm{\\mu m}",
+    "check": {
+     "calculation": "80\\div 1000=0.08",
+     "explanation": "Dividing by 1,000 brings back the length in millimetres."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Which instrument?"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Ruler: leaf length, to the nearest millimetre.",
+     "Vernier calipers: the width of a seed, usually to 0.1 mm or better.",
+     "Balance: mass. Set it to zero with the empty container on it first.",
+     "Measuring cylinder: volume of a liquid. Read the bottom of the curve (meniscus) at eye level.",
+     "Thermometer: keep the bulb in the liquid while you read it."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why repeat a measurement?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Living things vary, and people make small errors. Measure several specimens, and find the mean. The mean is the total divided by the number of readings. A reading that is very different from the others should be checked, not quietly removed."
+   },
+   {
+    "type": "worked_example",
+    "title": "A mean leaf length",
+    "problem": "Five leaves measure 6.2, 5.8, 6.0, 6.4 and 5.6 cm. Find the mean length.",
+    "steps": [
+     {
+      "calculation": "6.2+5.8+6.0+6.4+5.6=30.0",
+      "explanation": "Add the five lengths."
+     },
+     {
+      "calculation": "30.0\\div 5=6.0",
+      "explanation": "Divide by the number of leaves."
+     }
+    ],
+    "answer": "6.0\\ \\mathrm{cm}"
+   },
+   {
+    "type": "checkpoint",
+    "question": "A pollen grain is 25 µm wide. What is this in millimetres?",
+    "options": [
+     "0.025 mm",
+     "0.25 mm",
+     "2.5 mm",
+     "25,000 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "25 ÷ 1,000 = 0.025.",
+    "option_explanations": {
+     "0": "25 ÷ 1,000 = 0.025.",
+     "1": "This divides by 100. There are 1,000 micrometres in a millimetre.",
+     "2": "This would be visible as a large grain. It divides by only 10.",
+     "3": "This multiplies by 1,000 when it should divide."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use µm for cells, read scales at eye level, zero the balance, repeat readings, and always write the unit."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How many µm are in 1 mm?",
+    "back": "1,000.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many nm are in 1 µm?",
+    "back": "1,000.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where do you read a water meniscus?",
+    "back": "At the bottom of the curve, at eye level.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find a mean?",
+    "back": "Add the readings and divide by how many there are.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why measure several specimens?",
+    "back": "Living things vary, and readings have small errors.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m1-l4-20261228",
+  "course_code": "BIO 107",
+  "module_position": 1,
+  "module_title": "Safety, measurement and apparatus",
+  "lesson_position": 4,
+  "title": "Common apparatus and what it is for",
+  "objective": "Recognise common biology apparatus and pick the right piece for a task.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Glass and containers"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Test tube: holding or heating small amounts.",
+     "Beaker: holding, mixing and warming liquids. Its marks are only a rough guide to volume.",
+     "Measuring cylinder: measuring volume.",
+     "Petri dish: growing microbes or germinating seeds.",
+     "Slide and cover slip: holding a thin specimen for the microscope.",
+     "Watch glass: holding small specimens or stains.",
+     "Dropper or pipette: adding small amounts of liquid."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tools for specimens"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Scalpel or razor blade: cutting thin sections.",
+     "Forceps: holding small parts.",
+     "Mounted needle: spreading tissue and lowering a cover slip.",
+     "Scissors, pins and dissecting board or dish: opening and displaying a specimen.",
+     "Hand lens: a quick closer look, usually about 10 times."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tools for the field"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Quadrat: a frame that marks out an area for counting organisms.",
+     "Sweep net: catching insects from grass.",
+     "Pitfall trap: a container sunk in the soil to catch animals that walk on the ground.",
+     "Pooter: sucking small insects into a jar without swallowing them."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Equipment that controls conditions"
+   },
+   {
+    "type": "paragraph",
+    "text": "A Bunsen burner or water bath gives heat. A water bath is safer for liquids that burn easily, and it keeps a steady temperature. An incubator keeps cultures warm. An autoclave uses steam under pressure to kill microbes on tools and in used cultures."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Choosing apparatus for one task",
+    "text": "The task is to see the cells of an onion. You need a scalpel to cut the onion, forceps to peel off the thin skin, a slide and a dropper for water or iodine, a mounted needle to lower the cover slip, and a compound microscope. A beaker is not needed at all."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which piece of apparatus should you use to measure 25 cm³ of water?",
+    "options": [
+     "A beaker",
+     "A test tube",
+     "A measuring cylinder",
+     "A Petri dish"
+    ],
+    "correct_index": 2,
+    "explanation": "It is made and marked for measuring volume.",
+    "option_explanations": {
+     "0": "Its marks are only approximate.",
+     "1": "An ordinary test tube has no volume scale.",
+     "2": "It is made and marked for measuring volume.",
+     "3": "It is a shallow dish for cultures and seeds."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Match the tool to the job: cylinders measure, beakers hold, forceps grip, quadrats mark an area, and autoclaves sterilise."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Tool for lowering a cover slip?",
+    "back": "A mounted needle.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does an autoclave do?",
+    "back": "It kills microbes with steam under pressure.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a quadrat for?",
+    "back": "Marking out an area to count organisms.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a Petri dish for?",
+    "back": "Growing microbes or germinating seeds.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use a water bath for ethanol?",
+    "back": "Ethanol burns easily, so it must not be heated with a flame.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m2-l1-20261228",
+  "course_code": "BIO 107",
+  "module_position": 2,
+  "module_title": "The microscope",
+  "lesson_position": 1,
+  "title": "Parts of the compound microscope",
+  "objective": "Name the parts of a compound microscope and give the job of each part.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why \"compound\"?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A compound microscope uses two sets of lenses. The objective lens, near the specimen, makes the first enlarged image. The eyepiece lens, near your eye, enlarges that image again. Light passes through the specimen, so the specimen must be thin."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parts that make the image"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Eyepiece (ocular): the lens that you look through, usually ×10.",
+     "Objective lenses: usually ×4, ×10 and ×40. Some microscopes also have a ×100 lens, used with oil.",
+     "Revolving nosepiece: holds the objectives and turns to change them.",
+     "Body tube: holds the eyepiece and the objectives the right distance apart."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parts that control the light"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Mirror or lamp: sends light up through the specimen.",
+     "Condenser: focuses the light onto the specimen.",
+     "Iris diaphragm: a hole that can be made larger or smaller to change the amount of light and the contrast."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parts that hold and move"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Stage: the platform for the slide, with a hole for light.",
+     "Clips or mechanical stage: hold or move the slide.",
+     "Coarse adjustment knob: moves the stage or tube quickly, for the first focus on low power.",
+     "Fine adjustment knob: moves it very slightly, for a sharp image.",
+     "Arm and base: support the microscope. Hold these two when you carry it."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Finding the fault from the part",
+    "text": "Bola sees a clear cell, but the view is too bright and pale. Nothing is wrong with the focus, so the knobs will not help. She closes the iris diaphragm a little, and the cell outlines stand out."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which part is used to make the image sharp under the high-power objective?",
+    "options": [
+     "Coarse adjustment knob",
+     "Fine adjustment knob",
+     "Iris diaphragm",
+     "Revolving nosepiece"
+    ],
+    "correct_index": 1,
+    "explanation": "It makes very small movements, which high power needs.",
+    "option_explanations": {
+     "0": "It moves too far, and the lens can hit the glass.",
+     "1": "It makes very small movements, which high power needs.",
+     "2": "It controls light, not focus.",
+     "3": "It changes the objective lens."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Objective and eyepiece enlarge, the condenser and diaphragm manage light, and the coarse and fine knobs focus."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which lens is nearest the specimen?",
+    "back": "The objective lens.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does the condenser do?",
+    "back": "It focuses light onto the specimen.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does the iris diaphragm control?",
+    "back": "The amount of light and the contrast.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which knob is used on high power?",
+    "back": "Only the fine adjustment.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where do you hold a microscope to carry it?",
+    "back": "By the arm, with the other hand under the base.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m2-l2-20261228",
+  "course_code": "BIO 107",
+  "module_position": 2,
+  "module_title": "The microscope",
+  "lesson_position": 2,
+  "title": "Magnification and resolution",
+  "objective": "Calculate total magnification, and explain why resolution matters as well.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Total magnification"
+   },
+   {
+    "type": "paragraph",
+    "text": "Magnification is how many times larger the image is than the real object. In a compound microscope, multiply the power of the eyepiece by the power of the objective that is in use. Magnification has no unit. It is written with a × sign."
+   },
+   {
+    "type": "equation",
+    "expression": "M_{\\text{total}}=M_{\\text{eyepiece}}\\times M_{\\text{objective}}",
+    "reading": "Total magnification equals eyepiece magnification times objective magnification."
+   },
+   {
+    "type": "worked_example",
+    "title": "Low and high power",
+    "problem": "The eyepiece is ×10. Find the total magnification with the ×4 and the ×40 objectives.",
+    "steps": [
+     {
+      "calculation": "10\\times 4=40",
+      "explanation": "This is the view with the ×4 objective."
+     },
+     {
+      "calculation": "10\\times 40=400",
+      "explanation": "This is the view with the ×40 objective."
+     }
+    ],
+    "answer": "\\times 40\\ \\text{and}\\ \\times 400"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Resolution"
+   },
+   {
+    "type": "paragraph",
+    "text": "Resolution, or resolving power, is the smallest distance between two points that can still be seen as two. A light microscope can separate points about 0.2 µm apart at best. Points closer than this look like one, however much you enlarge the picture. An electron microscope resolves far smaller distances, which is why it shows ribosomes and membranes in detail."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Enlarging a blurred photo",
+    "text": "Zoom in on a poor photograph on your phone. It becomes larger but not clearer. This is magnification without resolution."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What changes when you go to high power?"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The cells look larger.",
+     "The area that you can see, called the field of view, becomes smaller.",
+     "The view becomes darker, so more light is needed.",
+     "The lens is closer to the slide.",
+     "Less of the thickness of the specimen is in focus at one time."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "A microscope has a ×15 eyepiece and a ×40 objective in place. What is the total magnification?",
+    "options": [
+     "×55",
+     "×600",
+     "×400",
+     "×2.7"
+    ],
+    "correct_index": 1,
+    "explanation": "15 × 40 = 600.",
+    "option_explanations": {
+     "0": "This adds the two powers. They must be multiplied.",
+     "1": "15 × 40 = 600.",
+     "2": "This would be right for a ×10 eyepiece.",
+     "3": "This divides 40 by 15."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Multiply eyepiece by objective for magnification. Resolution is about detail, and a light microscope cannot go much below 0.2 µm."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula for total magnification?",
+    "back": "Eyepiece × objective.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is resolution?",
+    "back": "The smallest distance at which two points are still seen as two.",
+    "tag": "focus"
+   },
+   {
+    "front": "Best resolution of a light microscope?",
+    "back": "About 0.2 µm.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens to the field of view at high power?",
+    "back": "It becomes smaller.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens to the brightness at high power?",
+    "back": "The view becomes darker.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m2-l3-20261228",
+  "course_code": "BIO 107",
+  "module_position": 2,
+  "module_title": "The microscope",
+  "lesson_position": 3,
+  "title": "Using the microscope step by step",
+  "objective": "Focus a slide from low power to high power without damaging the slide or lens.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Before you look"
+   },
+   {
+    "type": "paragraph",
+    "text": "Carry the microscope with one hand on the arm and the other under the base. Put it on a flat bench away from the edge. Clean the lenses with lens tissue only, since cloth or ordinary paper can scratch them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Focusing"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Turn the lowest-power objective into place until it clicks.",
+     "Switch on the lamp or set the mirror, and open the diaphragm. Never point a mirror at the sun.",
+     "Put the slide on the stage, cover slip upwards, with the specimen over the hole.",
+     "Look from the side, and use the coarse knob to bring the lens close to the slide.",
+     "Look through the eyepiece, and use the coarse knob to move the lens and slide apart until the image appears.",
+     "Sharpen the image with the fine knob, and adjust the light.",
+     "Move the part you want to the centre of the view.",
+     "Turn to the next objective while looking from the side. Use only the fine knob now."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why the image moves the wrong way"
+   },
+   {
+    "type": "paragraph",
+    "text": "The image in most compound microscopes is upside down and reversed left to right. If you push the slide to the right, the image moves to the left. A letter \"p\" on the slide looks like \"d\"."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Losing the specimen at high power",
+    "text": "Kemi sees a cell near the edge of the view at low power. She changes to ×40 and it vanishes. High power shows only the centre of the low-power view. She goes back to low power, moves the cell to the centre, and changes again. Now she finds it."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "If you can see nothing",
+    "text": "Check the simple things in order: is the light on, has the objective clicked into place, is the specimen over the hole, and are you on low power?"
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why do you start with the low-power objective?",
+    "options": [
+     "It gives the greatest detail",
+     "It shows a wider area and leaves more space under the lens",
+     "It does not need light",
+     "It turns the image the right way up"
+    ],
+    "correct_index": 1,
+    "explanation": "This makes the specimen easier to find, and the lens is less likely to hit the glass.",
+    "option_explanations": {
+     "0": "High power shows more detail.",
+     "1": "This makes the specimen easier to find, and the lens is less likely to hit the glass.",
+     "2": "Every objective needs light.",
+     "3": "The image is reversed at every power."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Start low, focus by moving the lens away from the slide, centre the specimen, then go higher with the fine knob only."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which objective do you start with?",
+    "back": "The lowest power.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you clean a lens?",
+    "back": "With lens tissue only.",
+    "tag": "focus"
+   },
+   {
+    "front": "You push the slide right. Which way does the image move?",
+    "back": "Left.",
+    "tag": "focus"
+   },
+   {
+    "front": "What must you do before changing to high power?",
+    "back": "Move the specimen to the centre of the view.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why look from the side when lowering the lens?",
+    "back": "To stop the lens from hitting the slide.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m2-l4-20261228",
+  "course_code": "BIO 107",
+  "module_position": 2,
+  "module_title": "The microscope",
+  "lesson_position": 4,
+  "title": "The dissecting microscope and microscope care",
+  "objective": "Say when to use a dissecting microscope, and how to look after both kinds.",
+  "estimated_minutes": 6,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A microscope for whole objects"
+   },
+   {
+    "type": "paragraph",
+    "text": "The dissecting microscope is also called a stereomicroscope. It has two eyepieces, and each eye sees the object from a slightly different angle, so you see depth. It is used for whole or thick objects such as insects, flowers and seeds, and while you cut or separate parts."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How the two differ"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Magnification: a dissecting microscope usually gives about ×10 to ×40. A compound microscope usually gives about ×40 to ×400, or ×1000 with oil.",
+     "Specimen: whole and solid for the dissecting microscope. Thin and see-through for the compound microscope.",
+     "Light: usually shone from above for the dissecting microscope, and from below for the compound microscope.",
+     "Image: upright and three-dimensional in the dissecting microscope. Flat and reversed in the compound microscope.",
+     "Working space: large under the dissecting microscope, so your hands fit. Very small under the compound microscope."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which one for this job?",
+    "text": "To count the legs of an ant and see where they join the body, use the dissecting microscope. To see the cells in the skin of an onion, use the compound microscope."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Looking after a microscope"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Carry it upright with two hands.",
+     "Keep the stage dry, and wipe off spilled stain at once.",
+     "Do not touch the lenses with your fingers.",
+     "Wipe immersion oil off the ×100 lens with lens tissue after use.",
+     "When you finish, turn to the lowest power, take off the slide and switch off the lamp.",
+     "Cover the microscope and keep it in a dry place. In damp weather, fungus can grow on lenses.",
+     "Do not take it apart. Report any fault."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which specimen is best studied with a dissecting microscope?",
+    "options": [
+     "A whole flower",
+     "Bacteria",
+     "A thin section of a stem",
+     "A drop of blood spread on a slide"
+    ],
+    "correct_index": 0,
+    "explanation": "It is thick, and you need depth and space to work.",
+    "option_explanations": {
+     "0": "It is thick, and you need depth and space to work.",
+     "1": "They need high magnification under a compound microscope.",
+     "2": "Light can pass through it, so a compound microscope is better.",
+     "3": "Blood cells are too small for the dissecting microscope."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dissecting microscope: low power, whole objects, depth, hands free. Compound microscope: high power, thin objects. Keep both clean, dry and covered."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Another name for the dissecting microscope?",
+    "back": "Stereomicroscope.",
+    "tag": "focus"
+   },
+   {
+    "front": "Usual magnification of a dissecting microscope?",
+    "back": "About ×10 to ×40.",
+    "tag": "focus"
+   },
+   {
+    "front": "What kind of image does it give?",
+    "back": "Upright and three-dimensional.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which objective is left in place after use?",
+    "back": "The lowest power.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why keep lenses dry?",
+    "back": "Fungus can grow on damp lenses.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m2-l5-20261228",
+  "course_code": "BIO 107",
+  "module_position": 2,
+  "module_title": "The microscope",
+  "lesson_position": 5,
+  "title": "Measuring cells with a microscope",
+  "objective": "Estimate cell size from the field of view and from an eyepiece scale.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method 1: the field of view"
+   },
+   {
+    "type": "paragraph",
+    "text": "The field of view is the circle you see. On low power, place a clear ruler on the stage and read the width of the circle. On high power the circle is too small to measure in this way, but you can calculate it. When the magnification becomes 10 times greater, the width of the field becomes 10 times smaller."
+   },
+   {
+    "type": "equation",
+    "expression": "d_{\\text{high}}=d_{\\text{low}}\\times\\frac{M_{\\text{low}}}{M_{\\text{high}}}",
+    "reading": "Field width at high power equals field width at low power times low magnification over high magnification."
+   },
+   {
+    "type": "worked_example",
+    "title": "Size of a cell from the field",
+    "problem": "At ×40 the field is 4.5 mm wide. At ×400, 5 cells in a row just cross the field. Find the length of one cell in micrometres.",
+    "steps": [
+     {
+      "calculation": "4.5\\times\\frac{40}{400}=0.45",
+      "explanation": "This is the width of the field at ×400, in millimetres."
+     },
+     {
+      "calculation": "0.45\\times 1000=450",
+      "explanation": "Change millimetres to micrometres."
+     },
+     {
+      "calculation": "450\\div 5=90",
+      "explanation": "Share the width among the 5 cells."
+     }
+    ],
+    "answer": "90\\ \\mathrm{\\mu m}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method 2: an eyepiece scale"
+   },
+   {
+    "type": "paragraph",
+    "text": "An eyepiece graticule is a small scale inside the eyepiece. Its divisions have no fixed size, because they look the same at every power while the specimen changes. You must therefore calibrate it: compare it with a stage micrometer, which is a slide with a scale of known length. On many stage micrometers, each small division is 0.01 mm, or 10 µm."
+   },
+   {
+    "type": "worked_example",
+    "title": "Calibrating the scale",
+    "problem": "At ×400, 40 eyepiece divisions match 10 stage divisions of 10 µm each. A cell is 24 eyepiece divisions long. Find its length.",
+    "steps": [
+     {
+      "calculation": "10\\times 10=100",
+      "explanation": "Length covered on the stage scale, in micrometres."
+     },
+     {
+      "calculation": "100\\div 40=2.5",
+      "explanation": "Length of one eyepiece division, in micrometres."
+     },
+     {
+      "calculation": "24\\times 2.5=60",
+      "explanation": "Length of the cell."
+     }
+    ],
+    "answer": "60\\ \\mathrm{\\mu m}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Calibrate again for each objective",
+    "text": "The value of 2.5 µm holds only for that objective on that microscope. If you change the objective, one eyepiece division stands for a different length."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The field is 4 mm wide at ×50. How wide is it at ×200?",
+    "options": [
+     "16 mm",
+     "1 mm",
+     "4 mm",
+     "0.4 mm"
+    ],
+    "correct_index": 1,
+    "explanation": "4 × 50 ÷ 200 = 1.",
+    "option_explanations": {
+     "0": "The field becomes smaller at higher power, not larger.",
+     "1": "4 × 50 ÷ 200 = 1.",
+     "2": "The width changes when the power changes.",
+     "3": "This would be right for ×500, not ×200."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Field width falls as magnification rises. An eyepiece scale must be calibrated with a stage micrometer for each objective."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What happens to field width when magnification doubles?",
+    "back": "It halves.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is an eyepiece graticule?",
+    "back": "A small scale inside the eyepiece, with no fixed size.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a stage micrometer?",
+    "back": "A slide with a scale of known length.",
+    "tag": "focus"
+   },
+   {
+    "front": "When must you calibrate again?",
+    "back": "Whenever you change the objective.",
+    "tag": "focus"
+   },
+   {
+    "front": "Common value of one small stage division?",
+    "back": "0.01 mm, or 10 µm.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m3-l1-20261228",
+  "course_code": "BIO 107",
+  "module_position": 3,
+  "module_title": "Biological drawing",
+  "lesson_position": 1,
+  "title": "How to make a biological drawing",
+  "objective": "Draw a specimen clearly, with correct proportions, labels and title.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the drawing is for"
+   },
+   {
+    "type": "paragraph",
+    "text": "A biological drawing is a record of what you saw, not a work of art and not a copy from a textbook. Another person should be able to look at it and recognise the specimen. Look at the specimen for a while before you begin, and look again often."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rules for the lines"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Use a sharp HB pencil on plain paper.",
+     "Make the drawing large, at least half of the space, and leave room for labels.",
+     "Use single, clear, unbroken lines. Do not sketch with many light strokes.",
+     "Do not shade or colour. Use a few neat dots if you must show a darker area.",
+     "Draw only what you see."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rules for labels and title"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Draw label lines with a ruler. Each line touches the part it names.",
+     "Label lines do not cross and have no arrowheads.",
+     "Write labels level, in pencil, at the side and not on the drawing.",
+     "Give a title that names the specimen and the view, for example \"Transverse section of a maize root\".",
+     "Write the magnification or scale beside the title."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Accuracy and proportion"
+   },
+   {
+    "type": "paragraph",
+    "text": "Accuracy means that the shapes and numbers of parts are right. Proportion means that the sizes of the parts are right compared with one another. If a petal is twice as long as a sepal in the flower, it must be twice as long in the drawing. Measure a few parts first and mark the outline lightly."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Low-power plan and high-power detail",
+    "text": "A low-power plan shows where the tissues lie, with no separate cells. A high-power drawing shows a few cells in detail, with their walls drawn as double lines where you can see the thickness."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Marking a poor drawing",
+    "text": "A student hands in a small shaded onion cell with arrows and the title \"Cell\". Four things to fix: make it larger, remove the shading, use plain ruled label lines, and write a full title with the magnification."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which of these is correct in a biological drawing?",
+    "options": [
+     "Label lines with arrowheads",
+     "Shading to show depth",
+     "Ruled label lines that touch the part",
+     "Parts added from memory"
+    ],
+    "correct_index": 2,
+    "explanation": "This shows exactly which part is meant.",
+    "option_explanations": {
+     "0": "Plain lines are used, without arrowheads.",
+     "1": "Shading hides detail and is not used.",
+     "2": "This shows exactly which part is meant.",
+     "3": "Draw only what you can see."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sharp pencil, large size, clean single lines, no shading, ruled labels, full title, and the magnification."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which pencil is used?",
+    "back": "A sharp HB pencil.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is shading allowed?",
+    "back": "No. Use a few neat dots if needed.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is proportion?",
+    "back": "Sizes of the parts are right compared with one another.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a low-power plan leave out?",
+    "back": "Separate cells.",
+    "tag": "focus"
+   },
+   {
+    "front": "What goes beside the title?",
+    "back": "The magnification or scale.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m3-l2-20261228",
+  "course_code": "BIO 107",
+  "module_position": 3,
+  "module_title": "Biological drawing",
+  "lesson_position": 2,
+  "title": "Scale and the magnification of a drawing",
+  "objective": "Calculate the magnification of a drawing, and find real size from it.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Magnification of a drawing"
+   },
+   {
+    "type": "paragraph",
+    "text": "The magnification of a drawing tells the reader how many times larger or smaller it is than the real thing. It is not the same as the power of the microscope. Two students can use ×400 and make drawings of different sizes, so their drawings have different magnifications."
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{magnification}=\\frac{\\text{size of drawing}}{\\text{actual size}}",
+    "reading": "Magnification equals the size of the drawing divided by the actual size."
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Same units first",
+    "text": "Change both lengths to the same unit before you divide. This is where most marks are lost."
+   },
+   {
+    "type": "worked_example",
+    "title": "A leaf",
+    "problem": "A leaf is 5 cm long. The drawing is 12.5 cm long. Find the magnification.",
+    "steps": [
+     {
+      "calculation": "12.5\\div 5=2.5",
+      "explanation": "Both are in centimetres, so divide."
+     }
+    ],
+    "answer": "\\times 2.5"
+   },
+   {
+    "type": "worked_example",
+    "title": "A cell",
+    "problem": "A cell is 60 µm long. Its drawing is 9 cm long. Find the magnification.",
+    "steps": [
+     {
+      "calculation": "9\\times 10=90",
+      "explanation": "Change centimetres to millimetres."
+     },
+     {
+      "calculation": "90\\times 1000=90000",
+      "explanation": "Change millimetres to micrometres."
+     },
+     {
+      "calculation": "90000\\div 60=1500",
+      "explanation": "Divide the drawing by the actual size."
+     }
+    ],
+    "answer": "\\times 1500",
+    "check": {
+     "calculation": "60\\times 1500=90000",
+     "explanation": "The actual size times the magnification gives back the drawing."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Finding the real size"
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{actual size}=\\frac{\\text{size of drawing}}{\\text{magnification}}",
+    "reading": "Actual size equals the size of the drawing divided by the magnification."
+   },
+   {
+    "type": "worked_example",
+    "title": "Working backwards",
+    "problem": "A drawing of an insect is 84 mm long and is marked ×6. How long is the insect?",
+    "steps": [
+     {
+      "calculation": "84\\div 6=14",
+      "explanation": "Divide the drawing by the magnification."
+     }
+    ],
+    "answer": "14\\ \\mathrm{mm}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Scale bars"
+   },
+   {
+    "type": "paragraph",
+    "text": "A scale bar is a line drawn beside the picture and marked with the real length that it stands for, such as 10 µm. If the picture is made larger or smaller, the bar changes with it and stays correct. A written magnification does not."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A seed is 8 mm long, and its drawing is 6 cm long. What is the magnification?",
+    "options": [
+     "×0.75",
+     "×7.5",
+     "×48",
+     "×75"
+    ],
+    "correct_index": 1,
+    "explanation": "6 cm is 60 mm, and 60 ÷ 8 = 7.5.",
+    "option_explanations": {
+     "0": "This divides 6 by 8 without changing to the same unit.",
+     "1": "6 cm is 60 mm, and 60 ÷ 8 = 7.5.",
+     "2": "This multiplies the two numbers.",
+     "3": "This uses 600 mm in place of 60 mm."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Drawing over actual, in the same units. A magnification below 1 means that the drawing is smaller than the object."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula for the magnification of a drawing?",
+    "back": "Size of drawing ÷ actual size.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you find actual size?",
+    "back": "Size of drawing ÷ magnification.",
+    "tag": "focus"
+   },
+   {
+    "front": "What must you do before dividing?",
+    "back": "Change both lengths to the same unit.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does ×0.5 mean?",
+    "back": "The drawing is half the size of the object.",
+    "tag": "focus"
+   },
+   {
+    "front": "Advantage of a scale bar?",
+    "back": "It stays correct when the picture is enlarged or reduced.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m4-l1-20261228",
+  "course_code": "BIO 107",
+  "module_position": 4,
+  "module_title": "Cells under the microscope",
+  "lesson_position": 1,
+  "title": "Preparing a temporary slide: onion cells",
+  "objective": "Make a wet mount of onion skin, stain it, and identify the parts of a plant cell.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why onion?"
+   },
+   {
+    "type": "paragraph",
+    "text": "The thin skin (epidermis) on the inside of an onion scale is one cell thick, so light passes through it easily. It is the usual first slide in biology. Most onion cells look clear, so a stain is added to make some parts easier to see."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Put a drop of water in the middle of a clean slide.",
+     "Cut a small square of onion scale, and peel the thin skin from its inner side with forceps.",
+     "Lay the skin flat in the water. Spread it with a needle so that it does not fold.",
+     "Add a drop of dilute iodine solution.",
+     "Touch one edge of the cover slip to the liquid, and lower it slowly with a needle.",
+     "Blot extra liquid from the edge with filter paper.",
+     "Look on low power first, then on high power."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What you should see"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Cell wall: a clear boundary around each cell. The cells are like bricks.",
+     "Nucleus: a rounded body, often pushed to one side, stained yellow-brown by iodine.",
+     "Cytoplasm: a thin, grainy layer near the wall.",
+     "Vacuole: the large clear space in the middle."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "No green colour",
+    "text": "Onion skin cells have no chloroplasts, because the bulb grows underground and does not carry out photosynthesis. To see chloroplasts, use a leaf of a water plant or a moss."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Rings that are not cells",
+    "text": "Sade reports round cells with thick black edges. They are air bubbles, trapped because the cover slip was dropped flat. She lifts it, adds water, and lowers it again from one edge. The bubbles are gone."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is the cover slip lowered slowly from one edge?",
+    "options": [
+     "To stain the nucleus",
+     "To push air out and avoid bubbles",
+     "To kill the cells",
+     "To increase the magnification"
+    ],
+    "correct_index": 1,
+    "explanation": "The liquid spreads ahead of the glass and drives out the air.",
+    "option_explanations": {
+     "0": "The stain does this, not the cover slip.",
+     "1": "The liquid spreads ahead of the glass and drives out the air.",
+     "2": "This is not its purpose.",
+     "3": "The lenses decide the magnification."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Thin specimen, drop of liquid, stain, and a cover slip lowered at an angle. Expect walls, nuclei, cytoplasm and a large vacuole, but no chloroplasts."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Colour of an onion nucleus in iodine?",
+    "back": "Yellow-brown.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use the inner onion skin?",
+    "back": "It is one cell thick, so light passes through.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why are there no chloroplasts?",
+    "back": "The bulb is underground and does not photosynthesise.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do round shapes with thick black edges usually mean?",
+    "back": "Air bubbles.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you remove extra liquid?",
+    "back": "Blot the edge with filter paper.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m4-l2-20261228",
+  "course_code": "BIO 107",
+  "module_position": 4,
+  "module_title": "Cells under the microscope",
+  "lesson_position": 2,
+  "title": "Comparing plant and animal cells",
+  "objective": "Compare onion cells with human cheek cells, and link what you see to cell structure.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Looking at an animal cell"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cells from the inside of the cheek are flat and easy to collect. Many laboratories use prepared slides instead, because saliva can carry disease. Follow the rule in your own laboratory. If you do collect cells, use a new clean cotton bud on your own cheek only, and put it in disinfectant straight afterwards."
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Rub the inside of your cheek gently with the cotton bud.",
+     "Smear it on a clean slide and let the smear dry in the air.",
+     "Add a drop of methylene blue, which stains the nucleus dark blue.",
+     "Lower a cover slip, blot, and look on low power and then high power."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is the same, and what is different"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Both have a nucleus, cytoplasm and a cell membrane. The membrane is too thin to see clearly with a light microscope.",
+     "Only the plant cell has a cell wall, so it has a fixed, box-like shape. Cheek cells are flat with an irregular outline.",
+     "The plant cell has one large vacuole. An animal cell has only small ones, if any.",
+     "Green plant cells also have chloroplasts. Animal cells never have them."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What the light microscope cannot show well"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ribosomes, endoplasmic reticulum and the inside of a mitochondrion are too small for an ordinary light microscope. The drawings of these in textbooks come from electron microscopes. Do not add them to your own drawing of a cheek cell, because you did not see them."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Naming an unknown slide",
+    "text": "A slide shows cells with straight edges, a clear boundary and green bodies near the edge. Straight edges and a wall point to a plant. The green bodies are chloroplasts, so the cells come from a green part, such as a leaf."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which feature would show that a cell under the light microscope is a plant cell and not an animal cell?",
+    "options": [
+     "A nucleus",
+     "Cytoplasm",
+     "A cell wall",
+     "A cell membrane"
+    ],
+    "correct_index": 2,
+    "explanation": "Plant cells have a wall, and animal cells do not.",
+    "option_explanations": {
+     "0": "Both kinds have one.",
+     "1": "Both kinds have it.",
+     "2": "Plant cells have a wall, and animal cells do not.",
+     "3": "Both kinds have one, and it is hard to see."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Iodine for onion cells, methylene blue for cheek cells. Wall, large vacuole and chloroplasts are signs of a plant cell."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Stain for cheek cells?",
+    "back": "Methylene blue.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name three things found in plant cells and not in animal cells.",
+    "back": "Cell wall, large central vacuole and chloroplasts.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why do many laboratories use prepared cheek slides?",
+    "back": "Saliva can carry disease.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can you see ribosomes with a light microscope?",
+    "back": "Not clearly. They need an electron microscope.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shape of a cheek cell?",
+    "back": "Flat, with an irregular outline.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m4-l3-20261228",
+  "course_code": "BIO 107",
+  "module_position": 4,
+  "module_title": "Cells under the microscope",
+  "lesson_position": 3,
+  "title": "Osmosis in living cells",
+  "objective": "Set up an osmosis experiment with yam or potato, and explain the results.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What osmosis is"
+   },
+   {
+    "type": "paragraph",
+    "text": "Osmosis is the movement of water through a partially permeable membrane, from a more dilute solution to a more concentrated one. The cell membrane lets water through easily but holds back most dissolved substances, such as sugar."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Experiment"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Cut several cylinders of yam or potato to the same size, without skin.",
+     "Dry each with paper, and find its mass.",
+     "Put them in sugar solutions of different strengths, and one in distilled water.",
+     "After about an hour, take them out, dry them in the same way, and find the mass again.",
+     "Calculate the percentage change in mass."
+    ]
+   },
+   {
+    "type": "equation",
+    "expression": "\\%\\ \\text{change}=\\frac{\\text{final mass}-\\text{initial mass}}{\\text{initial mass}}\\times 100",
+    "reading": "Percentage change equals final mass minus initial mass, over initial mass, times one hundred."
+   },
+   {
+    "type": "worked_example",
+    "title": "Percentage change",
+    "problem": "A cylinder has a mass of 2.50 g before and 2.20 g after soaking in strong sugar solution. Find the percentage change.",
+    "steps": [
+     {
+      "calculation": "2.20-2.50=-0.30",
+      "explanation": "The change in mass, in grams. The minus sign shows a loss."
+     },
+     {
+      "calculation": "\\frac{-0.30}{2.50}\\times 100=-12",
+      "explanation": "Compare the change with the starting mass."
+     }
+    ],
+    "answer": "-12\\%"
+   },
+   {
+    "type": "paragraph",
+    "text": "Percentages are used because the cylinders do not all start with exactly the same mass. A loss of 0.3 g matters more in a small piece than in a large one."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Explaining the results"
+   },
+   {
+    "type": "list",
+    "items": [
+     "In distilled water, water enters the cells. The cylinder gains mass and becomes firm. The cells are turgid. The cell wall stops them from bursting.",
+     "In strong sugar solution, water leaves the cells. The cylinder loses mass and becomes soft. The membrane pulls away from the wall, which is called plasmolysis.",
+     "At one strength there is no change in mass. The solution then has the same water potential as the cells."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Animal cells are different",
+    "text": "A red blood cell has no wall. In distilled water it takes in water, swells and bursts. In strong salt solution it shrinks."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Seeing it on a slide",
+    "text": "Put a strip of red onion skin in strong salt solution under the microscope. The coloured contents shrink away from the walls. Replace the salt solution with water, and they slowly fill the cells again."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A potato cylinder becomes heavier in solution X. What does this show?",
+    "options": [
+     "Solution X is more concentrated than the cell sap",
+     "Water has moved into the cells by osmosis",
+     "Sugar has been made by photosynthesis",
+     "The cells have divided"
+    ],
+    "correct_index": 1,
+    "explanation": "The solution is more dilute than the cell sap, so water goes in.",
+    "option_explanations": {
+     "0": "The cylinder would then lose water and mass.",
+     "1": "The solution is more dilute than the cell sap, so water goes in.",
+     "2": "A potato cylinder in a dish does not photosynthesise.",
+     "3": "The change is far too quick, and comes from water."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Water moves towards the more concentrated solution. Compare cylinders by percentage change in mass. Turgid is full and firm, and plasmolysed is shrunken from the wall."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is osmosis?",
+    "back": "Movement of water through a partially permeable membrane, from a dilute to a more concentrated solution.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is plasmolysis?",
+    "back": "The cell membrane pulls away from the wall as water leaves.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use percentage change?",
+    "back": "The pieces do not start with exactly the same mass.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a turgid cell?",
+    "back": "A cell that is full of water and firm.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why does a plant cell not burst in water?",
+    "back": "Its cell wall holds it.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m4-l4-20261228",
+  "course_code": "BIO 107",
+  "module_position": 4,
+  "module_title": "Cells under the microscope",
+  "lesson_position": 4,
+  "title": "Mitosis in an onion root tip",
+  "objective": "Prepare a root tip squash, recognise the stages of mitosis, and work out how common each stage is.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why a root tip?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Roots grow at the tip. The region just behind the root cap, called the meristem, is full of dividing cells. Older parts of the root contain few dividing cells, so cut only the last few millimetres."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Method in outline"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Cut the last 2 to 3 mm of a young onion root.",
+     "Warm it in dilute hydrochloric acid for a few minutes. This softens the material that holds cells together.",
+     "Rinse, and stain with acetic orcein or another stain that colours chromosomes.",
+     "Break up the tip with a needle, and lower a cover slip.",
+     "Cover with filter paper and press straight down to spread the cells into one layer. Do not twist."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Care with the acid and stain",
+    "text": "Both can harm the skin and eyes. Wear gloves and safety glasses, and work in a place with good air flow."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recognising the stages"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Interphase: the nucleus is whole, and no separate chromosomes can be seen. This is not a stage of mitosis, but most cells are in it.",
+     "Prophase: chromosomes become visible as threads, and the nuclear membrane breaks down.",
+     "Metaphase: chromosomes line up across the middle of the cell.",
+     "Anaphase: the two chromatids of each chromosome separate and move to opposite ends.",
+     "Telophase: two new nuclei form. A cell plate then divides the plant cell into two."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "The two new cells have the same number of chromosomes as the first cell. An onion body cell has 16 chromosomes, so each new cell also has 16."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mitotic index"
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{mitotic index}=\\frac{\\text{cells in mitosis}}{\\text{all cells counted}}\\times 100",
+    "reading": "Mitotic index equals the number of cells in mitosis over all cells counted, times one hundred."
+   },
+   {
+    "type": "worked_example",
+    "title": "Counting cells",
+    "problem": "In one view there are 200 cells: 176 in interphase, 14 in prophase, 4 in metaphase, 2 in anaphase and 4 in telophase. Find the mitotic index.",
+    "steps": [
+     {
+      "calculation": "14+4+2+4=24",
+      "explanation": "Add the cells in the four stages of mitosis."
+     },
+     {
+      "calculation": "\\frac{24}{200}\\times 100=12",
+      "explanation": "Compare with all the cells counted."
+     }
+    ],
+    "answer": "12\\%",
+    "check": {
+     "calculation": "200-176=24",
+     "explanation": "All the cells that are not in interphase are in mitosis."
+    }
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "What the numbers tell you",
+    "text": "A stage that takes longer is seen in more cells. Many cells in prophase and few in anaphase suggest that prophase is slow and anaphase is quick."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A cell shows its chromosomes lined up across the middle. Which stage is it in?",
+    "options": [
+     "Prophase",
+     "Metaphase",
+     "Anaphase",
+     "Telophase"
+    ],
+    "correct_index": 1,
+    "explanation": "The chromosomes are at the middle of the cell.",
+    "option_explanations": {
+     "0": "Chromosomes are becoming visible but are not yet lined up.",
+     "1": "The chromosomes are at the middle of the cell.",
+     "2": "Chromatids are moving apart to opposite ends.",
+     "3": "Two new nuclei are forming."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tip, acid, stain, squash. Prophase, metaphase, anaphase, telophase. Most cells are in interphase."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Where are dividing cells found in a root?",
+    "back": "In the meristem, just behind the root cap.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why is the root warmed in dilute acid?",
+    "back": "To soften it so that the cells separate.",
+    "tag": "focus"
+   },
+   {
+    "front": "Order of the stages of mitosis?",
+    "back": "Prophase, metaphase, anaphase, telophase.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which phase are most cells in?",
+    "back": "Interphase.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chromosome number of an onion body cell?",
+    "back": "16.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m5-l1-20261228",
+  "course_code": "BIO 107",
+  "module_position": 5,
+  "module_title": "Heredity, classification and ecology",
+  "lesson_position": 1,
+  "title": "Modelling Mendel's laws",
+  "objective": "Use beads to model a cross, and compare the results with the expected ratio.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Words you need"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Gene: a length of DNA that affects a character.",
+     "Allele: one form of a gene, such as tall (T) or short (t).",
+     "Genotype: the alleles present, such as Tt.",
+     "Phenotype: what you observe, such as tall.",
+     "Homozygous: two of the same allele (TT or tt). Heterozygous: two different alleles (Tt)."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The cross"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mendel's first law says that the two alleles of a gene separate when gametes are formed, so each gamete carries only one. When two heterozygous tall plants (Tt × Tt) are crossed, the possible offspring are TT, Tt, Tt and tt. Tall is dominant, so the expected phenotype ratio is 3 tall to 1 short."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The bead model"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Put 50 red beads (T) and 50 white beads (t) in each of two bags. Each bag stands for the gametes of one Tt parent.",
+     "Without looking, take one bead from each bag. The pair is one offspring.",
+     "Record the pair, and put each bead back in its own bag. This keeps the chances equal.",
+     "Repeat at least 100 times."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Expected numbers",
+    "problem": "In 120 draws, how many of each phenotype are expected from Tt × Tt?",
+    "steps": [
+     {
+      "calculation": "\\frac{3}{4}\\times 120=90",
+      "explanation": "Three quarters should be tall."
+     },
+     {
+      "calculation": "\\frac{1}{4}\\times 120=30",
+      "explanation": "One quarter should be short."
+     }
+    ],
+    "answer": "90\\ \\text{tall and}\\ 30\\ \\text{short}",
+    "check": {
+     "calculation": "90+30=120",
+     "explanation": "The two groups add up to all the draws."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Observed and expected"
+   },
+   {
+    "type": "paragraph",
+    "text": "Your result will rarely be exactly 3 to 1. If you get 86 tall and 34 short, the ratio is about 2.5 to 1. The difference comes from chance. With more draws, results usually come closer to the expected ratio. A chi-squared test can show whether a difference is too large to be blamed on chance."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A test cross",
+    "text": "A tall plant could be TT or Tt. Cross it with a short plant (tt). If any offspring are short, the tall parent must be Tt, because the short offspring received one t from each parent."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In the bead model, why is each bead put back after a draw?",
+    "options": [
+     "To save beads",
+     "To keep the chance of each allele the same for every draw",
+     "To make the result exactly 3 to 1",
+     "To mix the two parents"
+    ],
+    "correct_index": 1,
+    "explanation": "If beads were kept out, the proportions in the bag would change.",
+    "option_explanations": {
+     "0": "Saving beads is not the reason.",
+     "1": "If beads were kept out, the proportions in the bag would change.",
+     "2": "Chance still causes differences.",
+     "3": "Each bead goes back to its own bag, so the parents stay separate."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alleles separate into gametes. Tt × Tt gives an expected 3 to 1. Observed numbers vary by chance, and larger samples come closer."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is an allele?",
+    "back": "One form of a gene.",
+    "tag": "focus"
+   },
+   {
+    "front": "Genotype or phenotype: Tt?",
+    "back": "Genotype.",
+    "tag": "focus"
+   },
+   {
+    "front": "Expected phenotype ratio from Tt × Tt with full dominance?",
+    "back": "3 to 1.",
+    "tag": "focus"
+   },
+   {
+    "front": "State Mendel's first law.",
+    "back": "The two alleles of a gene separate when gametes form.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a test cross?",
+    "back": "A cross with a homozygous recessive parent to find an unknown genotype.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m5-l2-20261228",
+  "course_code": "BIO 107",
+  "module_position": 5,
+  "module_title": "Heredity, classification and ecology",
+  "lesson_position": 2,
+  "title": "Using a key to identify organisms",
+  "objective": "Use and write a simple dichotomous key.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What a key does"
+   },
+   {
+    "type": "paragraph",
+    "text": "A dichotomous key is a list of paired statements about features. At each step you choose the statement that fits your specimen, and it sends you to the next step or gives you a name. \"Dichotomous\" means divided into two."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A key to five common animals"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Has jointed legs: go to 2. Has no jointed legs: go to 4.",
+     "Has three pairs of legs: insect (for example, a cockroach). Has more than three pairs: go to 3.",
+     "Has four pairs of legs: spider. Has many more pairs, one or two on most body segments: centipede or millipede.",
+     "Has a shell and a soft body: snail. Has no shell: go to 5.",
+     "Body divided into many rings: earthworm. Body not divided into rings: this key cannot name it."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Following the key",
+    "text": "The specimen has jointed legs, so go to 2. It has four pairs, which is more than three, so go to 3. Four pairs of legs: it is a spider. Notice that you never needed to know its name at the start."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Writing a good key"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Use features that anyone can see, such as the number of legs or the shape of a leaf edge.",
+     "Avoid size words such as \"large\", because they mean different things to different people.",
+     "Avoid features that change with age, season or health, such as colour in many animals.",
+     "Make each pair of statements true opposites.",
+     "Test the key on a friend who does not know the answer."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From key to classification"
+   },
+   {
+    "type": "paragraph",
+    "text": "Keys are for naming. Classification is for grouping by relationship. The main ranks are kingdom, phylum (called division for plants), class, order, family, genus and species. A scientific name has two parts, the genus and the species. The genus begins with a capital letter, and both parts are in italics, or underlined when written by hand. The name for people is Homo sapiens."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which pair of statements is best for a key?",
+    "options": [
+     "Is large / is small",
+     "Is pretty / is not pretty",
+     "Has wings / has no wings",
+     "Has wings / has six legs"
+    ],
+    "correct_index": 2,
+    "explanation": "It is easy to see, and the two are true opposites.",
+    "option_explanations": {
+     "0": "Size words are not exact.",
+     "1": "This is an opinion.",
+     "2": "It is easy to see, and the two are true opposites.",
+     "3": "An insect can have both, so the two are not opposites."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose between two clear statements at each step. Good keys use visible, steady features. Scientific names give the genus, then the species."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does dichotomous mean?",
+    "back": "Divided into two.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main ranks, largest to smallest?",
+    "back": "Kingdom, phylum, class, order, family, genus, species.",
+    "tag": "focus"
+   },
+   {
+    "front": "Two parts of a scientific name?",
+    "back": "Genus and species.",
+    "tag": "focus"
+   },
+   {
+    "front": "How do you write a scientific name by hand?",
+    "back": "Underline it, with a capital letter for the genus only.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why avoid the word \"large\" in a key?",
+    "back": "It means different things to different people.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m5-l3-20261228",
+  "course_code": "BIO 107",
+  "module_position": 5,
+  "module_title": "Heredity, classification and ecology",
+  "lesson_position": 3,
+  "title": "Sampling a habitat",
+  "objective": "Estimate the number of plants and animals in an area, and avoid biased sampling.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why sample?"
+   },
+   {
+    "type": "paragraph",
+    "text": "You cannot usually count every plant in a field. You count some small areas, called samples, and use them to estimate the whole. The estimate is fair only if the samples are taken without choosing the places that you like."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Quadrats for plants"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Mark out the area and lay two tapes along its edges, like the axes of a graph.",
+     "Use random numbers to pick the points where each quadrat goes.",
+     "Count the plants of your species in each quadrat. Use one rule for plants on the edge, for example, count those on two sides only.",
+     "Repeat at least 10 times, and more if you can."
+    ]
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{density}=\\frac{\\text{total number counted}}{\\text{number of quadrats}\\times\\text{area of one quadrat}}",
+    "reading": "Density equals the total number counted, divided by the number of quadrats times the area of one quadrat."
+   },
+   {
+    "type": "worked_example",
+    "title": "Estimating a population of plants",
+    "problem": "In 10 quadrats of 0.25 m² each, 45 plants were counted. The field is 200 m². Estimate the density and the total.",
+    "steps": [
+     {
+      "calculation": "10\\times 0.25=2.5",
+      "explanation": "Total area sampled, in square metres."
+     },
+     {
+      "calculation": "45\\div 2.5=18",
+      "explanation": "Plants per square metre."
+     },
+     {
+      "calculation": "18\\times 200=3600",
+      "explanation": "Multiply by the area of the field."
+     }
+    ],
+    "answer": "\\text{about}\\ 3600\\ \\text{plants}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Frequency is different. It is the percentage of quadrats in which the species appears. If it appears in 7 of 10 quadrats, its frequency is 70%, however many plants there are in each."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Capture and recapture for animals"
+   },
+   {
+    "type": "paragraph",
+    "text": "Animals move, so catch some, mark them harmlessly, and let them go. Later, catch a second sample and see how many carry the mark."
+   },
+   {
+    "type": "equation",
+    "expression": "N=\\frac{M\\times C}{R}",
+    "reading": "N is the estimated population, M the number marked first, C the total in the second catch, and R the number of marked ones in it."
+   },
+   {
+    "type": "worked_example",
+    "title": "Grasshoppers in a field",
+    "problem": "40 grasshoppers are marked. In a second catch of 50, there are 8 with marks. Estimate the population.",
+    "steps": [
+     {
+      "calculation": "\\frac{40\\times 50}{8}=250",
+      "explanation": "Put the numbers into the formula."
+     }
+    ],
+    "answer": "\\text{about}\\ 250"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The method assumes that marked animals mix freely with the others.",
+     "It assumes that few animals enter, leave, are born or die between the catches.",
+     "It assumes that marks stay on and do not make an animal easier to catch or kill."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A biased sample",
+    "text": "Ife places every quadrat where the grass is thick, because it looks interesting. Her estimate for the whole field is far too high. With random points, some quadrats would have fallen on bare ground, as they should."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A plant is found in 6 of 20 quadrats. What is its frequency?",
+    "options": [
+     "6%",
+     "30%",
+     "120%",
+     "70%"
+    ],
+    "correct_index": 1,
+    "explanation": "6 ÷ 20 × 100 = 30.",
+    "option_explanations": {
+     "0": "6 is the number of quadrats, not a percentage.",
+     "1": "6 ÷ 20 × 100 = 30.",
+     "2": "A frequency cannot be more than 100%.",
+     "3": "This is the percentage of quadrats without the plant."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Place quadrats at random, find density from the total area sampled, and use capture and recapture for animals that move."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is density?",
+    "back": "Number of organisms per unit area.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is frequency?",
+    "back": "The percentage of quadrats in which a species appears.",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula for capture and recapture?",
+    "back": "N = M × C ÷ R.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use random points?",
+    "back": "To avoid bias.",
+    "tag": "focus"
+   },
+   {
+    "front": "One thing that capture and recapture assumes?",
+    "back": "Marked animals mix freely with the rest.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ },
+ {
+  "logical_key": "bio107-m5-l4-20261228",
+  "course_code": "BIO 107",
+  "module_position": 5,
+  "module_title": "Heredity, classification and ecology",
+  "lesson_position": 4,
+  "title": "Testing one factor: a fair experiment and its report",
+  "objective": "Plan a fair biology experiment, and write it up clearly.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Variables"
+   },
+   {
+    "type": "paragraph",
+    "text": "An experiment tests whether one thing affects another. The factor that you change is the independent variable. What you measure is the dependent variable. Everything else that could affect the result is kept the same, and these are the controlled variables."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Does light affect germination?",
+    "text": "Put 20 bean seeds in each of two dishes, on wet cotton wool. Keep one in the light and one in a dark cupboard at the same temperature. Independent variable: light. Dependent variable: number of seeds that germinate. Controlled: kind of seed, number, water, temperature and time."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The control"
+   },
+   {
+    "type": "paragraph",
+    "text": "A control is the set-up used for comparison. To show that seeds need water, you grow one set with water and one set without. If you had only the dry set, you could not tell whether the seeds failed because of dryness or because they were already dead."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Results"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Put results in a table before you draw a graph. Write units in the headings, not beside every number.",
+     "Put the independent variable on the horizontal axis and the dependent variable on the vertical axis.",
+     "Use a line graph for numbers that change smoothly, such as temperature. Use a bar chart for separate groups, such as types of soil."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Percentage germination",
+    "problem": "In the light, 17 of 20 seeds germinated. Find the percentage.",
+    "steps": [
+     {
+      "calculation": "\\frac{17}{20}\\times 100=85",
+      "explanation": "Divide the number that germinated by the number planted, and multiply by 100."
+     }
+    ],
+    "answer": "85\\%"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The report"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Title, with the date.",
+     "Aim: what you wanted to find out.",
+     "Materials and method: written in the past tense, so that another person could repeat it.",
+     "Results: tables, drawings and graphs, with no opinion.",
+     "Discussion: what the results mean, and what may have gone wrong.",
+     "Conclusion: a short answer to the aim."
+    ]
+   },
+   {
+    "type": "checkpoint",
+    "question": "You test how temperature affects the rate at which yeast makes gas. What is the dependent variable?",
+    "options": [
+     "Temperature",
+     "The amount of yeast",
+     "The amount of sugar",
+     "The volume of gas made in a set time"
+    ],
+    "correct_index": 3,
+    "explanation": "This is what you measure.",
+    "option_explanations": {
+     "0": "You change this, so it is the independent variable.",
+     "1": "This is kept the same.",
+     "2": "This is kept the same.",
+     "3": "This is what you measure."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Change one thing, measure one thing, keep the rest the same, and include a control. Report what you found, not what you hoped for."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the independent variable?",
+    "back": "The factor that you change.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the dependent variable?",
+    "back": "What you measure.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a control for?",
+    "back": "Comparison, to show that the factor caused the result.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which variable goes on the horizontal axis?",
+    "back": "The independent variable.",
+    "tag": "focus"
+   },
+   {
+    "front": "When do you use a bar chart?",
+    "back": "For separate groups, such as soil types.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for BIO 107"
+ }
+]

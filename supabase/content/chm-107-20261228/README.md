@@ -1,5 +1,2 @@
-# CHM 107 lessons and exam questions
-
-Written by Senns from the NUC CCMAS outline for CHM 107. These are not past papers.
-
-`release.sql` adds everything in one transaction with `supabase db query --linked -f release.sql`. It is run directly, not as a migration. It stops if the course already has lessons, and it marks the lessons as announced so that no notification is queued.
+chm-107: lessons and exam questions written by Senns from the NUC CCMAS outline.
+Run release.sql once with `supabase db query --linked -f release.sql`. It stops if the content is already there, records the owner's written approval in the review queue, queues no notification, and undoes everything if anything fails.
