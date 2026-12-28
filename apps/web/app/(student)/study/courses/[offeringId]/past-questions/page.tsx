@@ -41,13 +41,13 @@ export default function PastQuestionsPage() {
 
   return <Screen narrow>
     {overview.data ? <div className="course-head"><header className="course-band"><h2>{overview.data.course.title}</h2><p>{overview.data.course.code}{pending || failed ? "" : `, ${total} ${total === 1 ? "paper" : "papers"}`}</p></header></div> : null}
-    {pending ? <Group padded><p className="text-ink-muted" role="status">Loading past questions…</p></Group> : null}
-    {failed ? <Group padded><p role="status">Past questions could not be loaded.</p><Button variant="outline" onClick={() => { void overview.refetch(); void library.refetch(); }}>Try again</Button></Group> : null}
+    {pending ? <Group padded><p className="text-ink-muted" role="status">Loading exam questions…</p></Group> : null}
+    {failed ? <Group padded><p role="status">Exam questions could not be loaded.</p><Button variant="outline" onClick={() => { void overview.refetch(); void library.refetch(); }}>Try again</Button></Group> : null}
     {!pending && !failed ? <>
       {yearGroups.map((group) => <PaperGroup key={group.year} title={group.year} rows={group.rows} />)}
-      {undatedPast.length ? <PaperGroup title="Past questions" rows={undatedPast} /> : null}
-      {practiceSets.length ? <PaperGroup title="Practice" rows={practiceSets.map((paper) => ({ key: paper.id, title: paper.title, href: `/study/courses/${offeringId}/past-questions/${paper.id}`, count: paper.questionCount }))} /> : null}
-      {hasContent ? null : <EmptyState title="No past questions published yet" description="Question sets will appear here when they are available for this course." />}
+      {undatedPast.length ? <PaperGroup title="Year not known" rows={undatedPast} /> : null}
+      {practiceSets.length ? <PaperGroup title="Exam questions" rows={practiceSets.map((paper) => ({ key: paper.id, title: paper.title, href: `/study/courses/${offeringId}/past-questions/${paper.id}`, count: paper.questionCount }))} /> : null}
+      {hasContent ? null : <EmptyState title="No exam questions published yet" description="Question sets will appear here when they are available for this course." />}
     </> : null}
   </Screen>;
 }

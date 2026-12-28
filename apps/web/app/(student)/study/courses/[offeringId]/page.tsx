@@ -131,7 +131,7 @@ function Learn({ data, base }: { data: CourseOverview; base: string }) {
         <ModuleLessons module={current} continueLessonId={continueLessonId} />
       </Group>
     ) : (
-      <Group title="Lessons"><div className="group-body"><p className="text-ink-muted">Lessons for this course are on the way. You can use the course material and past questions for now.</p></div></Group>
+      <Group title="Lessons"><div className="group-body"><p className="text-ink-muted">Lessons for this course are on the way. You can use the course material and exam questions for now.</p></div></Group>
     )}
     <Group>
       <Row href={`${base}/materials`} lead={<IconLead icon={BookOpen} tone="blue" />} title="Course material" sub="Read lessons as documents" />
@@ -151,11 +151,11 @@ function Practise({ data, base }: { data: CourseOverview; base: string }) {
       <Row href={`${base}/flashcards`} lead={<IconLead icon={Layers} tone="blue" />} title="Flashcards" sub={lessons ? `From ${lessons} ${lessons === 1 ? "lesson" : "lessons"}` : "Quick recall"} />
       <Row href={`${base}/assessments?tab=challenges`} lead={<IconLead icon={Trophy} tone="pink" />} title="Challenges" sub="Compete with your class" />
     </Group>
-    <Group title="Past questions" action={papers.data?.length ? <Link href={`${base}/past-questions`}>See all</Link> : undefined}>
+    <Group title="Exam questions" action={papers.data?.length ? <Link href={`${base}/past-questions`}>See all</Link> : undefined}>
       {papers.data?.slice(0, 4).map((paper) => <Row key={paper.id} href={`${base}/past-questions/${paper.id}`} lead={<IconLead icon={FileText} tone="blue" />} title={paper.title} sub={`${paper.questionCount} ${paper.questionCount === 1 ? "question" : "questions"}`} trail={<RowValue strong>Start</RowValue>} />)}
-      {papers.isPending ? <div className="group-body"><p className="text-ink-muted" role="status">Loading past questions…</p></div> : null}
+      {papers.isPending ? <div className="group-body"><p className="text-ink-muted" role="status">Loading exam questions…</p></div> : null}
       {papers.isError ? <div className="group-body"><InlineError error={papers.error} /></div> : null}
-      {papers.data && !papers.data.length ? <div className="group-body"><p className="text-ink-muted">No past questions for this course yet.</p></div> : null}
+      {papers.data && !papers.data.length ? <div className="group-body"><p className="text-ink-muted">No exam questions for this course yet.</p></div> : null}
     </Group>
   </>;
 }

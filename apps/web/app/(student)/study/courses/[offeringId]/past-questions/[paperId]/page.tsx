@@ -34,7 +34,7 @@ export default function PastPaperExamPage() {
   const paper = loaded.data as Paper | undefined;
   const matchesCourse = paper && pastPaperCourseKey(overview.data?.course.code ?? "") === pastPaperCourseKey(paper.courseCode);
   return <div className={styles.page}>
-    <ScreenBar title={matchesCourse ? paper.title : "Past paper"} />
+    <ScreenBar title={matchesCourse ? paper.title : "Exam questions"} />
     {loaded.isPending && !overview.isError ? <div className={styles.state}>Loading paper…</div> : loaded.isError ? <div className={styles.state}>This paper could not be opened. <button onClick={() => void loaded.refetch()}>Try again</button></div> : !paper || (overview.data && !matchesCourse) ? <div className={styles.state}>This past paper is unavailable for this course.</div>
       : overview.isError ? <div className={styles.state}>Your course could not be verified. Return to Study and open this paper from the course page.</div>
         : !overview.data ? <div className={styles.state}>Loading paper…</div>

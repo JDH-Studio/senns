@@ -10,7 +10,7 @@ import { ErrorState, LoadingState } from "@/components/ui/states";
 
 const tools = [
   { href: "/study/tests", label: "Tests", icon: ClipboardList, tone: "blue" },
-  { href: "/study/past-questions", label: "Past questions", icon: FileText, tone: "green" },
+  { href: "/study/past-questions", label: "Exam questions", icon: FileText, tone: "green" },
   { href: "/study/mistakes", label: "My mistakes", icon: RotateCcw, tone: "pink" },
   { href: "/study/shared-quizzes", label: "Shared quizzes", icon: UsersRound, tone: "teal" },
   { href: "/study/panic", label: "Panic mode", icon: AlarmClock, tone: "amber" },
