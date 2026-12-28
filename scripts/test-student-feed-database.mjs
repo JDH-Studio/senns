@@ -34,6 +34,10 @@ try {
   const ada=await student('Ada Obi'),bayo=await student('Bayo Ojo'),chi=await student('Chi Eze'),dayo=await student('Dayo Ade',{level:levels[1].id}),efe=await student('Efe Ovie');
   const lecturer=await student('Dr Lecturer',{role:'lecturer'});
 
+  // Supabase refuses an update or delete without a where clause through the API. This test database does not, so look for one.
+  for(const {name,body} of (await db.query("select proname name,prosrc body from pg_proc where pronamespace in ('public'::regnamespace,'private'::regnamespace) and proname like '%feed%'")).rows)
+    for(const statement of body.replace(/--.*$/gm,'').split(';')) if(/\b(update\s+[\w.]+(\s+\w+)?\s+set|delete\s+from)\b/i.test(statement)) ok(/\bwhere\b/i.test(statement),`${name} changes a whole table: ${statement.trim()}`);
+
   // The feed starts closed, and an administrator opens it.
   same((await mine(ada)).open,false);await no(as(ada,'list_feed_v1'),'FORBIDDEN');await no(post(ada,'Hello'),'FORBIDDEN');
   const start=await as(admin,'admin_get_feed_settings_v1');same(start.is_open,false);
