@@ -1645,6 +1645,1796 @@ const SOURCES: Record<string, { youtube_id: string; title: string; start_seconds
     { youtube_id: "_8aNZZaaoSQ", title: "Types of Software Maintenance (Corrective, Adaptive, Perfective, and Preventive) | Our Kaleidoscope Journey" },
     { youtube_id: "hQrrKITDjQM", title: "Understanding Software Maintenance and Evolution in ISO 12207 | TNV Akademi" },
   ],
+  // Added 29 December 2026: title, channel, description and permission to embed checked on each video's own page.
+  "Anatomical position, planes and terms": [
+    { youtube_id: "t6-ueqFK1IE", title: "Anatomical Position and Directional Terms [Anatomy MADE EASY] | Simplico" },
+    { youtube_id: "0EjklfLrEW8", title: "Body Planes and Sections: Frontal, Sagittal, Oblique, Transverse | Anatomy and Physiology | RegisteredNurseRN" },
+  ],
+  "Bones, joints and muscles": [
+    { youtube_id: "1J3wtOP3WpI", title: "A&P1 Lecture 8 - Joints (Articulations) | Fibrous, Cartilaginous, & Synovial (With Bones!) | Organized Biology" },
+    { youtube_id: "lxCoCAcPmZM", title: "Skeletal muscle anatomy introduction | Sam Webster" },
+  ],
+  "Pectoral region and axilla": [
+    { youtube_id: "MorKbtoXGmk", title: "Anatomy of the axilla | Osmosis from Elsevier" },
+    { youtube_id: "XAJloclkR2c", title: "Anatomy of Thorax - Anatomy of Pectoral Region - Anatomy of Upper Limbs - Brachial Plexus | Medicosis Perfectionalis" },
+  ],
+  "The brachial plexus": [
+    { youtube_id: "UlDFSlRBeCE", title: "Neurology | Brachial Plexus | Ninja Nerd" },
+  ],
+  "Shoulder joint, rotator cuff and arm": [
+    { youtube_id: "YKXpZhabuck", title: "Anatomy of the Shoulder Joint | Bones, Ligaments, and Muscles | Siebert Science" },
+    { youtube_id: "0WqmMvXWtdc", title: "Shoulder & Arm Muscles - NEVER FORGET Origins & Insertions Again! | Siebert Science" },
+  ],
+  "Cubital fossa, veins and lymph of the upper limb": [
+    { youtube_id: "mdnTFA2588Q", title: "Cubital Fossa | 3D Anatomy Tutorial | AnatomyZone" },
+    { youtube_id: "0bBHUcGK7P0", title: "Upper Limb Veins - 3D Anatomy Tutorial | AnatomyZone" },
+  ],
+  "Forearm compartments": [
+    { youtube_id: "PngJNAwM1Cs", title: "Muscles of the Forearm | Anatomy Hero" },
+  ],
+  "The hand: carpus, muscles and nerves": [
+    { youtube_id: "PVXEamQJ7KI", title: "Hand & wrist bones & muscles of the hand | Sam Webster" },
+  ],
+  "Hip bone, femoral triangle and adductor canal": [
+    { youtube_id: "87lVKkoY6WQ", title: "Topography of the Thigh and Leg (Femoral Triangle, Adductor Canal, Popliteal Fossa) | Taim Talks Med" },
+    { youtube_id: "8yZBBpOx-mU", title: "Boundaries of the adductor canal - Quick Anatomy | Kenhub | Kenhub - Learn Human Anatomy" },
+  ],
+  "Gluteal region, posterior thigh and popliteal fossa": [
+    { youtube_id: "AONCbD55Ml0", title: "Popliteal fossa Anatomy Animation : Boundaries, Contents and Relations / USMLE Step 1 | Dr.G Bhanu Prakash Animated Medical Videos" },
+  ],
+  "Compartments of the leg": [
+    { youtube_id: "Y1-aRhno1is", title: "Compartments of the Lower Leg | Anatomy Plus" },
+    { youtube_id: "oA59-qoI5xg", title: "Muscles of the anterior compartment of the leg - Quick Anatomy | Kenhub | Kenhub - Learn Human Anatomy" },
+  ],
+  "The foot and its arches": [
+    { youtube_id: "BQtEWJuch3I", title: "Arches of the foot | Sam Webster" },
+  ],
+  "Vessels, veins and walking": [
+    { youtube_id: "1u6d1CX7o9c", title: "Gait Cycle & Gait Analysis | Physiotutors" },
+  ],
+  "Gametogenesis": [
+    { youtube_id: "6WOrF6gXEzo", title: "Oogenesis, Folliculogenesis, and Spermatogenesis | Dr Matt & Dr Mike" },
+  ],
+  "Ovarian and uterine cycles": [
+    { youtube_id: "IHPkc7h8ALQ", title: "Ovarian and Uterine Cycle (Menstrual Cycle) | Anatomy Hero" },
+  ],
+  "Fertilisation": [
+    { youtube_id: "H5hqwZRnBBw", title: "Reproductive System | Fertilization | Ninja Nerd" },
+  ],
+  "Cleavage and implantation": [
+    { youtube_id: "g7FExgKr-x4", title: "Embryology: from Fertilization to Gastrulation, Animation | Alila Medical Media" },
+  ],
+  "Assisted reproduction": [
+    { youtube_id: "4gFs1hLHzwo", title: "Assisted Reproductive Technologies | Mount Sinai Fertility Toronto" },
+  ],
+  "Bilaminar disc and gastrulation": [
+    { youtube_id: "7SK-WPnF1Dc", title: "Embryology | Gastrulation | Ninja Nerd" },
+  ],
+  "Neurulation and neural crest": [
+    { youtube_id: "F_ayXLtcK4k", title: "Embryology of Nervous System - Neurulation - Neural Tube & Neural Crest - Embryonic Disc Folding | Medicosis Perfectionalis" },
+  ],
+  "Folding of the embryo": [
+    { youtube_id: "4bVigQvmUdg", title: "Folding of embryo | General embryology | DR SUMIT GUPTA" },
+  ],
+  "Fetal membranes and placenta": [
+    { youtube_id: "R81ahD_lbtI", title: "Embryology | Development of the Placenta | Ninja Nerd" },
+    { youtube_id: "czjfWCaa4Fw", title: "Extraembryonic Membranes | Andrey K" },
+  ],
+  "Limb development": [
+    { youtube_id: "eCY-KE3xxHA", title: "Limb Development and Muscle Migration – Embryology | Lecturio | Lecturio Medical" },
+  ],
+  "Teratology and congenital malformations": [
+    { youtube_id: "WIftp9HEme8", title: "Teratology | Causes of Malformations | Mode of actions of Teratogens #Anatomy #mbbs #education | Human Anatomy Lessons" },
+  ],
+  "Fetal growth and prenatal diagnosis": [
+    { youtube_id: "2LmB9tleVfY", title: "Birth Defects and Prenatal Diagnosis | Birth Defects | Embryology Anatomy Student Lecture | sqadia.com" },
+  ],
+  "Heart and blood vessels": [
+    { youtube_id: "a4erhGAqTU4", title: "Development of the Heart | The Heart Tube | Part 1/3 | Cardiac Looping | Cardiovascular Embryology | Byte Size Med" },
+  ],
+  "Respiratory and digestive systems": [
+    { youtube_id: "_nvdIKdPB3o", title: "Development of the Respiratory System | Stages of Lung Development | Embryology | Byte Size Med" },
+    { youtube_id: "4it-uI9e_I8", title: "Gastrointestinal | Development & Embryology of the GI Tract: Part 1 | Ninja Nerd" },
+  ],
+  "Urinary and genital systems": [
+    { youtube_id: "wiRes2-in0E", title: "Embryology | Development of the Urinary System | Ninja Nerd" },
+    { youtube_id: "eKuO_526YCc", title: "Embryology | Development of Reproductive System | Ninja Nerd" },
+  ],
+  "Skin, glands and lymphoid organs": [
+    { youtube_id: "Quo_AntXdw8", title: "Development of the skin | William Stewart" },
+  ],
+  "Structure of amino acids": [
+    { youtube_id: "KbJAqwypP7c", title: "Amino Acids - What is their structure? - Biochemistry Series | Medicosis Perfectionalis" },
+  ],
+  "Classifying amino acids by side chain": [
+    { youtube_id: "9I-lvdQGLA4", title: "Amino Acids (Part 2) | Classification | Biochemistry MCAT | Medicosis Perfectionalis" },
+  ],
+  "Essential amino acids, ionisation and isoelectric point": [
+    { youtube_id: "42llTiRn-b8", title: "Isoelectric point and zwitterions | Chemical processes | MCAT | Khan Academy | khanacademymedicine" },
+  ],
+  "Peptide bonds and primary structure": [
+    { youtube_id: "KW8Uo8jsiGY", title: "Primary Structure of Proteins | Andrey K" },
+  ],
+  "Secondary, tertiary and quaternary structure": [
+    { youtube_id: "Bsk9hvXDJp8", title: "Protein Structure - Primary, Secondary, Tertiary, & Quarternary - Biology | The Organic Chemistry Tutor" },
+  ],
+  "Functions of proteins": [
+    { youtube_id: "V_E7mq8bv4g", title: "Functions Of Protein In The Body - How The Body Uses Proteins | MooMooMath and Science" },
+  ],
+  "Testing for amino acids and proteins": [
+    { youtube_id: "wmhmAESv72E", title: "Qualitative Analysis of Amino Acids - Amrita University | Amrita Vlab" },
+  ],
+  "Isolating and purifying proteins": [
+    { youtube_id: "lDWL_EEhReo", title: "Protein Isolation (Electrophoresis, Isoelectric Focusing, Chromatography) & Protein Analysis 🧐 🧪 | Medicosis Perfectionalis" },
+  ],
+  "Measuring and identifying proteins": [
+    { youtube_id: "lDWL_EEhReo", title: "Protein Isolation (Electrophoresis, Isoelectric Focusing, Chromatography) & Protein Analysis 🧐 🧪 | Medicosis Perfectionalis" },
+  ],
+  "Carbohydrates": [
+    { youtube_id: "AC5yGU7EfBI", title: "Carbohydrates | Biochemistry | Dr Matt & Dr Mike" },
+  ],
+  "Lipids": [
+    { youtube_id: "7dmoH5dAvpY", title: "Lipids - Fatty Acids, Triglycerides, Phospholipids, Terpenes, Waxes, Eicosanoids | The Organic Chemistry Tutor" },
+  ],
+  "Nucleosides, nucleotides and nucleic acids": [
+    { youtube_id: "gJiDeKS_T7A", title: "Introduction to Nucleic Acids, Nucleosides and Nucleotides | Biochemistry Basics | PC Biochemistry" },
+  ],
+  "Effects of acid and alkali on nucleic acids": [
+    { youtube_id: "XtXfHclIrxg", title: "Denaturation and Renaturation of DNA | Frank Lectures" },
+  ],
+  "Viruses": [
+    { youtube_id: "8FqlTslU22s", title: "Viruses (Updated) | Amoeba Sisters" },
+  ],
+  "Bacteria": [
+    { youtube_id: "ORB866QSGv8", title: "Bacteria (Updated) | Amoeba Sisters" },
+  ],
+  "Identifying and classifying bacteria": [
+    { youtube_id: "8IJRzcPC9wg", title: "Taxonomy of Bacteria: Identification and Classification | Professor Dave Explains" },
+  ],
+  "Fungi": [
+    { youtube_id: "m4DUZhnNo4s", title: "Fungi: Death Becomes Them - CrashCourse Biology #39 | CrashCourse" },
+  ],
+  "Plants: common features and simple land plants": [
+    { youtube_id: "A_DF246uVlU", title: "Plants: Diversity, Structure, & Adaptations | Amoeba Sisters" },
+  ],
+  "Seed plants: gymnosperms and angiosperms": [
+    { youtube_id: "tnIi9fzXPXk", title: "Why Do Flowers Exist? (Gymnosperms & Angiosperms): Crash Course Botany #9 | CrashCourse" },
+  ],
+  "Simple invertebrates": [
+    { youtube_id: "Fz_x4rPROaM", title: "Invertebrate Characteristics and Phyla | Southwest Science" },
+  ],
+  "Annelids, molluscs, arthropods and echinoderms": [
+    { youtube_id: "Fz_x4rPROaM", title: "Invertebrate Characteristics and Phyla | Southwest Science" },
+    { youtube_id: "pYgN-YwZC50", title: "Phylum Annelida Part 1: General Characteristics | Professor Dave Explains" },
+  ],
+  "Vertebrates": [
+    { youtube_id: "kgZRZmEc9j4", title: "Chordates - CrashCourse Biology #24 | CrashCourse" },
+  ],
+  "How plants are adapted to where they live": [
+    { youtube_id: "8ewLNzC0NVA", title: "Study of Adaptation of Xerophytes and Hydrophytes | amritacreate" },
+  ],
+  "How animals are adapted to where they live": [
+    { youtube_id: "dcr6HKLvRiM", title: "B4.1 Adaptations to the Environment [IB Biology SL/HL] | Sirius Revision" },
+  ],
+  "Nutrition in plants": [
+    { youtube_id: "w_x-WDdQdxI", title: "Plant Nutrition | Plants | Biology | FuseSchool | FuseSchool - Global Education" },
+  ],
+  "Nutrition in animals": [
+    { youtube_id: "waamP1uq1Ck", title: "ANIMAL NUTRITION Made EASY 💥 | Complete JAMB & WAEC 2026 Biology Lesson (With Past Questions) | EXCELLENT SIMPLIFIED ACADEMY" },
+  ],
+  "Respiration": [
+    { youtube_id: "eJ9Zjc-jdys", title: "Cellular Respiration (UPDATED) | Amoeba Sisters" },
+    { youtube_id: "ZB7uA5o0mS4", title: "The Respiratory System | Professor Dave Explains" },
+  ],
+  "Transport in plants": [
+    { youtube_id: "DhyYtT1K844", title: "Xylem and Phloem - Transport in Plants | Biology | FreeAnimatedEducation | Free Animated Education" },
+  ],
+  "Circulation in animals": [
+    { youtube_id: "0yiokickRgY", title: "Animal Circulatory Systems — Open vs. Closed Circulatory | LearnStalk" },
+    { youtube_id: "_vZ0lefPg_0", title: "Circulatory System and Pathway of Blood Through the Heart | Amoeba Sisters" },
+  ],
+  "Excretion": [
+    { youtube_id: "q5qaGHfdmYM", title: "Excretory System and the Nephron | Amoeba Sisters" },
+  ],
+  "Reproduction in plants": [
+    { youtube_id: "g2Y_IlEWXyE", title: "GCSE & KS3 Biology - Plant Reproduction | Anatomy & Pollination | Cognito" },
+  ],
+  "Reproduction in animals": [
+    { youtube_id: "nEp-g9TlZ4g", title: "The Circle of Life: How Living Things Reproduce | Next Generation Science" },
+    { youtube_id: "N-FJTL0okjI", title: "REPRODUCTION IN ANIMALS-Reproduction in human beings | MANIFESTED PUBLISHERS" },
+  ],
+  "Growth and development": [
+    { youtube_id: "dVWOObr7Jc8", title: "Lesson 1 Introduction to Growth and Development | JUMA NYAMAWI" },
+  ],
+  "Laboratory hazards and how to prevent them": [
+    { youtube_id: "B6Y2-Nsuk-c", title: "Biology Form 4 - Topic 1.2 Safety and Rules in a Biology Laboratory | FOR Women" },
+    { youtube_id: "8queMM7VVfw", title: "Chemical Hazards / Lab Safety Video Part 4 | BioNetwork" },
+  ],
+  "First aid in the laboratory": [
+    { youtube_id: "Qz1AyzCuyws", title: "First Aid in Laboratory | Insight Tutorials" },
+  ],
+  "Measuring in biology": [
+    { youtube_id: "itQOnTgZyqc", title: "Measurements in Biology (Biology) | Binogi International" },
+  ],
+  "Common apparatus and what it is for": [
+    { youtube_id: "chODOKSPJS4", title: "Lab Tools and Equipment - Know your glassware and become an expert Chemist! | Chemistry | Free Animated Education" },
+  ],
+  "Parts of the compound microscope": [
+    { youtube_id: "N4D0BKrXVbk", title: "Parts of the Compound Microscope | Biology Labs" },
+  ],
+  "Magnification and resolution": [
+    { youtube_id: "BIlFl79uEsw", title: "MICROSCOPES 1: Light vs Electron | Magnification vs Resolution | A-Level Biology (AQA, OCR, Edexcel) | STEMrevise" },
+  ],
+  "Using the microscope step by step": [
+    { youtube_id: "ghdWc94ZIYU", title: "How do you use a Light Microscope? A step-by-step guide! | YouTooBio" },
+  ],
+  "The dissecting microscope and microscope care": [
+    { youtube_id: "D_KNey_rMkg", title: "Microscope cleaning and maintenance | Initiative for Medical Equipment Sustainability" },
+  ],
+  "Measuring cells with a microscope": [
+    { youtube_id: "dwiIzcLv5JQ", title: "Basic Microscopy – Ocular Micrometer Calibration | Centers for Disease Control and Prevention (CDC)" },
+    { youtube_id: "E_NiyAt7pRM", title: "Calculating cell size when looking through a microscope | Peter Stanley" },
+  ],
+  "How to make a biological drawing": [
+    { youtube_id: "VW8lPFOnFv8", title: "Biological drawings tutorial | Caroline Flynn" },
+  ],
+  "Scale and the magnification of a drawing": [
+    { youtube_id: "0ootY7X9eGw", title: "Biological Drawing - Scale Bar and Magnification (Science 10 AB) | Science with Sheehan" },
+  ],
+  "Preparing a temporary slide: onion cells": [
+    { youtube_id: "6gIneqf6pYU", title: "Onion Peel Under the Microscope | How to Prepare Stained Temporary Mount of Onion Peel | Manocha Academy" },
+  ],
+  "Comparing plant and animal cells": [
+    { youtube_id: "F-aP2KKP3bM", title: "Comparing Plant and Animal Cells | pascoscientific" },
+  ],
+  "Osmosis in living cells": [
+    { youtube_id: "jTDATlaBV-o", title: "Osmosis in Potato Strips - Bio Lab | Science Sauce" },
+  ],
+  "Mitosis in an onion root tip": [
+    { youtube_id: "h8j_yJ0ph2A", title: "Mitosis Experiment Onion Root Tip Procedure | Manocha Academy" },
+  ],
+  "Modelling Mendel's laws": [
+    { youtube_id: "dzS59W0eemk", title: "Demonstration of Mendel's Monohybrid Cross - Dr.A.Anita Margret ,Dept of Biotech,BHC,SHINDHANA S | Anita Margret" },
+  ],
+  "Using a key to identify organisms": [
+    { youtube_id: "wpKulkADzBk", title: "Dichotomous Keys: Identification Achievement Unlocked | Amoeba Sisters" },
+  ],
+  "Sampling a habitat": [
+    { youtube_id: "RhMOCxXcDrQ", title: "Sampling with Quadrats - GCSE Biology Required Practical | Malmesbury Education" },
+    { youtube_id: "1IKd4ws5lmE", title: "Sampling: Quadrats & Transects | Launchpad Learning" },
+  ],
+  "Testing one factor: a fair experiment and its report": [
+    { youtube_id: "Xl092pysbX8", title: "AP Biology - Controlled Experiment Variables Review 2023 | Mr. Chipman - Biology" },
+  ],
+  "The dissecting kit and biological wares": [
+    { youtube_id: "uYjC9Kol5fM", title: "Dissection Tools: Names and Uses | Lasseter’s Lab" },
+  ],
+  "Cutting and staining plant sections": [
+    { youtube_id: "S2aVNqnnPts", title: "Freehand Sectioning and Staining | Ethel Ruth" },
+  ],
+  "Simple plant tissues": [
+    { youtube_id: "M-qDzKG3RB0", title: "Types of Plant Tissues | Professor Dave Explains" },
+  ],
+  "Xylem and phloem": [
+    { youtube_id: "jp9BBvYIrG0", title: "A-Level Biology - Xylem & Phloem - Structure | Function | Distribution (2027/28 exams) | Cognito" },
+  ],
+  "Inside the stem": [
+    { youtube_id: "k8zRlOn3adA", title: "Anatomy of Stem | Anatomy of Flowering Plants | Biology | Khan Academy | Khan Academy India - English" },
+  ],
+  "Inside the root": [
+    { youtube_id: "JB77lRQd89g", title: "Anatomy of the Root | Chapter 6 | Biology | Khan Academy | Khan Academy India - English" },
+  ],
+  "Inside the leaf": [
+    { youtube_id: "_y-HCi7mJjM", title: "Leaf Structure and Function | BOGObiology" },
+  ],
+  "Types of fruits": [
+    { youtube_id: "UdsaMnXQL4g", title: "Dr.D's Botany: Types of Fruits | Geeky_Gardener" },
+  ],
+  "Seeds: bean and maize": [
+    { youtube_id: "fXavzmrtY4Y", title: "Inside a bean seed and a maize grain | Biology 05.11 | NEET | EddyLearn" },
+    { youtube_id: "taaiH3XdSxw", title: "Seeds and Germination Explained | Science Sauce" },
+  ],
+  "How fruits and seeds are spread": [
+    { youtube_id: "06sbmWAzoys", title: "Seed Dispersal | Reproduction in Plants | Don't Memorise | Sri Chaitanya Academy NEET" },
+  ],
+  "Dissecting a small mammal": [
+    { youtube_id: "Lh_O5SA-zpM", title: "Dissection of a rat by Dr. Bbosa Science | DigitalteachersUganda" },
+  ],
+  "From tissue to slide: histology": [
+    { youtube_id: "jYhJIVy13gk", title: "How Scientists Turn Tissue Into Microscope Slides 🧬 (Virtual Lab) | yourgenome" },
+    { youtube_id: "0U5J_unEM-Q", title: "Histology Fundamentals: The Complete Overview | The Noted Anatomist" },
+  ],
+  "Epithelial and connective tissues": [
+    { youtube_id: "oe-Z9t0KBfU", title: "Types of Tissue Part 1: Epithelial Tissue | Professor Dave Explains" },
+    { youtube_id: "0z9rF2kJaXs", title: "Connective Tissue | Everything you need to know! | Dr Matt & Dr Mike" },
+  ],
+  "Muscular and nervous tissues": [
+    { youtube_id: "loUGxUVMQYM", title: "Excitable Tissues | Nervous, Muscle, and Endocrine | Dr Matt & Dr Mike" },
+  ],
+  "Small organisms under the microscope": [
+    { youtube_id: "iHPDW12kG8k", title: "Top 13 Water Microorganisms Under the Microscope: A Beginner's Guide | Microbehunter" },
+  ],
+  "Sorting animals into groups": [
+    { youtube_id: "3y1dTsyfNQ4", title: "Animals: Tour of 9 Phyla | Amoeba Sisters" },
+  ],
+  "Testing foods and enzyme action": [
+    { youtube_id: "5BkPVT1-nwc", title: "A-level BIOCHEMICAL TESTS- test for starch, reducing sugars, non-reducing sugars, proteins, lipids | Miss Estruch Biology" },
+  ],
+  "Photosynthesis, transpiration and respiration": [
+    { youtube_id: "id0aO_OdFwA", title: "Rates Of Photosynthesis - GCSE Science Required Practical | Malmesbury Education" },
+    { youtube_id: "_vzOM6AwzVc", title: "Science Experiment #7: Plant Respiration | MFC Online" },
+  ],
+  "Elements, compounds, mixtures and reaction types": [
+    { youtube_id: "TR2iR3CZLcw", title: "Types of Matter - Elements, Compounds, Mixtures, and Pure Substances | The Organic Chemistry Tutor" },
+  ],
+  "The mole and molar mass": [
+    { youtube_id: "74-X94OP2XI", title: "Avogadro's Number, The Mole, Grams, Atoms, Molar Mass Calculations - Introduction | The Organic Chemistry Tutor" },
+  ],
+  "Balancing equations and stoichiometry": [
+    { youtube_id: "e_C-V5vJv80", title: "Introduction to Balancing Chemical Equations | The Organic Chemistry Tutor" },
+  ],
+  "Limiting reactant, yield and solution concentration": [
+    { youtube_id: "CK2yK_JTUH4", title: "Stoichiometry - Limiting & Excess Reactant, Theoretical & Percent Yield - Chemistry | The Organic Chemistry Tutor" },
+  ],
+  "Trends in the periodic table": [
+    { youtube_id: "hePb00CqvP0", title: "The Periodic Table: Atomic Radius, Ionization Energy, and Electronegativity | Professor Dave Explains" },
+  ],
+  "Hybridisation and shapes of molecules": [
+    { youtube_id: "Q9-JjyAEqnU", title: "VSEPR Theory and Molecular Geometry | Professor Dave Explains" },
+    { youtube_id: "pdJeQUd2g_4", title: "Hybridization of Atomic Orbitals - Sigma & Pi Bonds - Sp Sp2 Sp3 | The Organic Chemistry Tutor" },
+  ],
+  "Polarity and intermolecular forces": [
+    { youtube_id: "wYZg1j7o2x4", title: "Polarity and Intermolecular Forces Made Easy | Mr. Causey" },
+  ],
+  "Kinetic theory and states of matter": [
+    { youtube_id: "robEY-idcLU", title: "Kinetic Molecular Theory and the Ideal Gas Laws | Professor Dave Explains" },
+  ],
+  "Hess's law and bond energies": [
+    { youtube_id: "2ixEf2zpR8E", title: "Hess's Law Problems & Enthalpy Change - Chemistry | The Organic Chemistry Tutor" },
+    { youtube_id: "0Tm6JMeYX5g", title: "Bond Energy Calculations & Enthalpy Change Problems, Basic Introduction, Chemistry | The Organic Chemistry Tutor" },
+  ],
+  "Rates of reaction": [
+    { youtube_id: "JpoOfrPKgmM", title: "Factors Affecting the Rate of the Reaction - Chemical Kinetics | The Organic Chemistry Tutor" },
+  ],
+  "Le Chatelier's principle": [
+    { youtube_id: "bNcTt3l3Q8k", title: "Le Chatelier's Principle | The Organic Chemistry Tutor" },
+  ],
+  "Salts and titration": [
+    { youtube_id: "jfydLhsYPPw", title: "Titration - Preparing a Soluble Salt | Dr Lawrenson" },
+    { youtube_id: "1U3CamQOfWo", title: "Acid-Base Titrations - Method and Calculation | GCSE Chemistry | Science Workshop" },
+  ],
+  "Types of radiation and nuclear equations": [
+    { youtube_id: "cPRFF-eCGT8", title: "Alpha Particles, Beta Particles, Gamma Rays, Positrons, Electrons, Protons, and Neutrons | The Organic Chemistry Tutor" },
+  ],
+  "Half-life and uses of radioactivity": [
+    { youtube_id: "IDkNlU7zKYU", title: "Half life | Radioactivity | Physics | FuseSchool | FuseSchool - Global Education" },
+    { youtube_id: "GxHnl801uhU", title: "Half Life Chemistry Problems - Nuclear Radioactive Decay Calculations Practice Examples | Nurse Bright" },
+  ],
+  "What organic chemistry is and why it matters": [
+    { youtube_id: "PmvLB5dIEp8", title: "What Is Organic Chemistry?: Crash Course Organic Chemistry #1 | CrashCourse" },
+  ],
+  "Allotropes of carbon and fullerenes": [
+    { youtube_id: "BNAZO1FplaQ", title: "Allotropes of Carbon - Graphite, Diamond, Graphene, & Fullerenes | The Organic Chemistry Tutor" },
+  ],
+  "Hybridisation and the shapes of molecules": [
+    { youtube_id: "pdJeQUd2g_4", title: "Hybridization of Atomic Orbitals - Sigma & Pi Bonds - Sp Sp2 Sp3 | The Organic Chemistry Tutor" },
+  ],
+  "Electronic effects: why some places react": [
+    { youtube_id: "5BSQG2sbrQw", title: "Carbocation Stability - Hyperconjugation, Inductive Effect & Resonance Structures | The Organic Chemistry Tutor" },
+    { youtube_id: "-JrFIB3DYzk", title: "Inductive Effect | Organic Chemistry | Najam Academy" },
+  ],
+  "Separating and purifying organic compounds": [
+    { youtube_id: "LBkjZ5Czigk", title: "Separation and Purification of Organic Compounds | John Michael Ruiz" },
+  ],
+  "Finding which elements are present": [
+    { youtube_id: "FUo428guKt0", title: "Detection of Elements: Lassaigne’s Test - MeitY OLabs | amritacreate" },
+  ],
+  "Empirical and molecular formulae": [
+    { youtube_id: "JeSSucG-CVw", title: "Empirical Formula & Molecular Formula Determination From Percent Composition | The Organic Chemistry Tutor" },
+  ],
+  "Functional groups and homologous series": [
+    { youtube_id: "yc92VqjapAw", title: "Homologous series, Functional group and Introduction to naming of organic compounds part 1 | Science Access" },
+  ],
+  "Naming organic compounds": [
+    { youtube_id: "mlZHT4DI3Zo", title: "IUPAC Nomenclature Made Easy | Organic Chemistry Naming. | Nurse Bright" },
+  ],
+  "Isomers and stereochemistry": [
+    { youtube_id: "q3_UBRKzkHQ", title: "Isomers: Structural Isomers vs Stereoisomers | 5.1 Organic Chemistry | Chad's Prep" },
+  ],
+  "Breaking bonds: radicals, carbocations and reaction types": [
+    { youtube_id: "2X6R-5RQlCU", title: "Homolytic and Heterolytic Bond Cleavages | The Organic Chemistry Tutor" },
+    { youtube_id: "Efh5GkVbhEc", title: "Organic Chemistry - Reaction Mechanisms - Addition, Elimination, Substitution, & Rearrangement | The Organic Chemistry Tutor" },
+  ],
+  "Rates and mechanisms: SN1 and SN2": [
+    { youtube_id: "yrvV85H737o", title: "Nucleophilic Substitution Reactions - SN1 and SN2 Mechanism, Organic Chemistry | The Organic Chemistry Tutor" },
+  ],
+  "Alkanes": [
+    { youtube_id: "ryHnC0wqTTo", title: "Alkanes: Crash Course Organic Chemistry #6 | CrashCourse" },
+  ],
+  "Alkenes": [
+    { youtube_id: "83Is-rouV-U", title: "GCSE Chemistry - Addition Reactions of Alkenes | Cognito" },
+  ],
+  "Alkynes": [
+    { youtube_id: "kz6TorL9aho", title: "Alkynes - Organic Chemistry | Definition, Nomenclature and Reactions of Alkynes Organic Chemsitry | Excellence Academy" },
+  ],
+  "Alkyl halides": [
+    { youtube_id: "4Qxbpo8eVOM", title: "Alkyl Halides | Andrey K" },
+  ],
+  "Alcohols and ethers": [
+    { youtube_id: "j04zMFwDeDU", title: "Alcohols, Ethers, and Epoxides: Crash Course Organic Chemistry #24 | CrashCourse" },
+  ],
+  "Aldehydes and ketones": [
+    { youtube_id: "-fBPX-4kFlw", title: "An Overview of Aldehydes and Ketones: Crash Course Organic Chemistry #27 | CrashCourse" },
+  ],
+  "Carboxylic acids and their derivatives": [
+    { youtube_id: "iU0yt2XkUCU", title: "Carboxylic Acids and Their Derivatives | Professor Dave Explains" },
+  ],
+  "Amines and nitriles": [
+    { youtube_id: "vjefcCctL6Q", title: "Amines | A level Chemistry Ultimate Guide | The Chemistry Tutor" },
+  ],
+  "Group 1: the alkali metals": [
+    { youtube_id: "TGZs93DzMDY", title: "GCSE Chemistry - Group 1 Elements - Alkali Metals | Properties | Reactivity (2027/28 exams) | Cognito" },
+  ],
+  "Group 2: the alkaline earth metals": [
+    { youtube_id: "NVuQ1jSf-5Y", title: "Alkaline Earth Metals | Chemistry | The Organic Chemistry Tutor" },
+  ],
+  "Group IVA: carbon to lead": [
+    { youtube_id: "63pSwsTJCbs", title: "Periodic Table Part 5: Carbon Group (C, Si, Ge, Sn, Pb, Fl) | Professor Dave Explains" },
+  ],
+  "Selected metals and non-metals": [
+    { youtube_id: "GCknNqHHSK8", title: "kcse 2026 revision. whole summary of sulphur and it's compounds in one page | James Mariita ( The ocean of chemistry)" },
+    { youtube_id: "yH54DlsMTPE", title: "MSCE FORM 3 CHEMISTRY NITROGEN AND ITS COMPOUNDS LESSON 1 | BLACKSLIDES ONLINE SECONDARY SCHOOL" },
+    { youtube_id: "XzObgWiZsog", title: "kcse 2023 one page whole topic summary of chlorine and it's compounds | James Mariita ( The ocean of chemistry)" },
+  ],
+  "Introduction to transition metals": [
+    { youtube_id: "m0Uj7mSC6HU", title: "Transition metals and their properties | Matter | Chemistry | FuseSchool | FuseSchool - Global Education" },
+    { youtube_id: "kCM2mSb4qIU", title: "Transition Metals | Periodic table | Chemistry | Khan Academy | Khan Academy Organic Chemistry" },
+  ],
+  "Laboratory rules and safety": [
+    { youtube_id: "_X6cCpONibE", title: "General Safety in Laboratory | Workplace Safety and Health Council" },
+  ],
+  "Laboratory glassware and equipment": [
+    { youtube_id: "RwBUgVDeRqw", title: "Common Scientific Glassware and the Undergraduate Chemistry Laboratory | Professor Dave Explains" },
+  ],
+  "Reading instruments and keeping a notebook": [
+    { youtube_id: "MMiIVfh7k_Q", title: "Chemistry Lab Skills: Maintaining a Lab Notebook | UTSC DPES" },
+  ],
+  "Primary and secondary standards": [
+    { youtube_id: "PcjQq3jelDQ", title: "Primary standard vs secondary standard | Definition, Properties and Uses | pharmachem insights" },
+  ],
+  "Preparing and diluting solutions": [
+    { youtube_id: "A2YyIo8vSCA", title: "Solution Preparation | Carolina Science" },
+    { youtube_id: "MG86IFZi_XM", title: "How to Dilute a Solution | Carolina Science" },
+  ],
+  "Carrying out a titration": [
+    { youtube_id: "WAXPw-7aTnw", title: "In The Lab: How to do a titration – properly. | AUT - Auckland University of Technology" },
+  ],
+  "Choosing an indicator": [
+    { youtube_id: "JsWyCNTqttg", title: "pH titration curves and choosing an indicator | Chemistry Hacks by Wendy Winnard" },
+  ],
+  "Calculating concentration from a titration": [
+    { youtube_id: "GsmnvLlSHNM", title: "2025 Titration Chemistry Practical Question: How to answer Chemistry Practical Titration Question. | Excellence Academy" },
+  ],
+  "Percentage purity and water of crystallisation": [
+    { youtube_id: "W-uylP0GDqk", title: "Water of crystallization calculations | Nurse Bright" },
+    { youtube_id: "lSkmD4D3M-M", title: "Percentage Purity - Chemistry | Miss Martins Maths and Science" },
+  ],
+  "Oxidation, reduction and half-equations": [
+    { youtube_id: "fdbrhQAM9Gw", title: "Half Reaction Method, Balancing Redox Reactions In Basic & Acidic Solution, Chemistry | The Organic Chemistry Tutor" },
+  ],
+  "Titrations with potassium tetraoxomanganate(VII)": [
+    { youtube_id: "ci4cHGLVZQY", title: "Redox Titration between MnO4- and Fe2+ | Rugby School Chemistry" },
+  ],
+  "Iodine and thiosulphate titrations": [
+    { youtube_id: "Ojxxzi9Zt1Q", title: "KAC31.4 - Titrations II (Redox): Iodine/Thiosulfate Titrations | KEGS Chemistry" },
+  ],
+  "First tests and identifying gases": [
+    { youtube_id: "QH-7X5STCO4", title: "GCSE Chemistry - Testing for Gases - Hydrogen/Chlorine/Oxygen/CO2 (2027/28 exams) | Cognito" },
+  ],
+  "Testing for cations": [
+    { youtube_id: "OeunwLOhlJQ", title: "Tests for cations for IGCSE and O Level Chemistry | The A Plus Squad" },
+  ],
+  "Testing for anions": [
+    { youtube_id: "q0sBJvy_Pow", title: "Tests for anions for IGCSE and O Level Chemistry | The A Plus Squad" },
+  ],
+  "Finding an amount by weighing a precipitate": [
+    { youtube_id: "vra0wtZVFkw", title: "How to do Gravimetric Analysis in Chemistry (with calculations and examples!) | The Bald Chemistry Teacher" },
+  ],
+  "Accuracy, precision and errors": [
+    { youtube_id: "G1CIDPi9gFo", title: "Lecture: Errors, Uncertainty, Accuracy, and Precision | Maxwell Ross" },
+  ],
+  "Tables, graphs and the laboratory report": [
+    { youtube_id: "wnGX1mYkH_M", title: "Interpreting Graphs in Chemistry | Melissa Maribel" },
+    { youtube_id: "ihq8auJ8O-A", title: "How to Write a Chemistry Lab Report | Old School Chemistry" },
+  ],
+  "Safety with organic chemicals": [
+    { youtube_id: "X9uvXbbm4Ug", title: "Organic lab safety video | Alex Bugarin" },
+  ],
+  "Apparatus and techniques for organic work": [
+    { youtube_id: "lNSeK0ZCwvY", title: "Reflux-Chemistry Laboratory Technique | Ladderane" },
+  ],
+  "Recording data and writing up unknowns": [
+    { youtube_id: "eWuRVq7HBHo", title: "How to Set Up a Lab Notebook in Organic Chemistry | OrgoChemist" },
+  ],
+  "First look and the ignition test": [
+    { youtube_id: "yS2TPusBD4Q", title: "Ignition Test - Organic Qualitative Analysis🕶DDD | Dr. DDD" },
+    { youtube_id: "jkTeWkmfNMs", title: "Identification Tests For Organic Compound |preliminary and Ignition Test| Organic Chemistry | Dr. Saima Lectures" },
+  ],
+  "Melting point": [
+    { youtube_id: "c-_N8grg-OY", title: "Melting Point Determination | Organic Chemistry Lab | Educator.com" },
+  ],
+  "Boiling point": [
+    { youtube_id: "74vCYTIHo5Q", title: "Boiling Point Using ThieleTube | Lisa Nichols" },
+  ],
+  "Solubility tests": [
+    { youtube_id: "DeRuI9ekYWE", title: "Solubility Tests for Organic Compounds | Tyler Johns" },
+  ],
+  "Testing for nitrogen, sulphur and halogens": [
+    { youtube_id: "FUo428guKt0", title: "Detection of Elements: Lassaigne’s Test - MeitY OLabs | amritacreate" },
+  ],
+  "Testing for unsaturation": [
+    { youtube_id: "mxvB1xLmPI4", title: "Test for unsaturation : Organic qualitative analysis | vibzz lab" },
+  ],
+  "Testing for alcohols and phenols": [
+    { youtube_id: "xotWCss9bVI", title: "Tests for Alcohols - MeitY OLabs | amritacreate" },
+    { youtube_id: "xz7ylf6uCiU", title: "ALCOHOLS AND PHENOLS | John Michael Ruiz" },
+  ],
+  "Testing for aldehydes and ketones": [
+    { youtube_id: "-QQ8P_CKoqc", title: "Organic Chemistry Lab: Fehling's test for aldehyde and ketone | Marecela Diloy" },
+    { youtube_id: "Cfv63qSKYU4", title: "Aldehyde vs Ketone 🔬 How to Identify Them? | Fehling’s + Tollens’ + Benedict’s Tests Explained | Proton Institute of Chemistry (PIC)" },
+  ],
+  "Testing for carboxylic acids and esters": [
+    { youtube_id: "s-O7UpF_Fe0", title: "Test for Carboxylic Acids | vibzz lab" },
+  ],
+  "Testing for amines and amides": [
+    { youtube_id: "j5jgMUWri8U", title: "Tests for Amines - MeitY OLabs | amritacreate" },
+    { youtube_id: "YXhyPNnDQSE", title: "Tests for Amides | Udayana Ranatunga" },
+  ],
+  "Identifying an unknown step by step": [
+    { youtube_id: "zMuPxeIiiNA", title: "Identifying unknown organic compounds: solubility, functional group and spectra tests. | Federation University - CAD" },
+    { youtube_id: "iv5CHEwR0e8", title: "Testing for Functional Groups (Alkane | Alkene | Carboxylic Acid | Alcohol) - Chemistry Experiment | Lab Adventures" },
+  ],
+  "Molar mass of an organic acid by titration": [
+    { youtube_id: "94Ma5W302jI", title: "Lab 6 Acid Base Titration, Determination of Molar Mass of an Acid | Divan Fard" },
+  ],
+  "Back titration: aspirin and esters": [
+    { youtube_id: "_u812cleGFU", title: "CHM256 || Back Titration: Determination of Acetyl Salicylic Acid in Aspirin Tablets | Betty's" },
+  ],
+  "Vitamin C by iodine titration": [
+    { youtube_id: "m-oVOTTmbdE", title: "Lab8 vitamin C and iodine titration | AUGCHEM" },
+  ],
+  "Commercial law and the sale of goods": [
+    { youtube_id: "pBZjFomE9cA", title: "Introduction to the Law of Sale of Goods | Dr. Esther Katende Magezi" },
+  ],
+  "Formation, capacity and form": [
+    { youtube_id: "rIAvpN0gDOQ", title: "The Contract of Sale of Goods | Law Minstrel" },
+  ],
+  "Kinds of goods": [
+    { youtube_id: "Zw8KqNL7mcg", title: "Sale of Goods: Introduction 2 | JCC Law Tutorials" },
+  ],
+  "Conditions, warranties and representations": [
+    { youtube_id: "gHaFtCq4Jpg", title: "Sale of Goods: Terms of Contract- Condition and Warranty | Law Minstrel" },
+  ],
+  "Implied terms as to title": [
+    { youtube_id: "FfwzUYlBYm0", title: "Sale of goods. Implied term as to title. | LAW SCHOOL MADE EASY" },
+  ],
+  "Sale by description and by sample": [
+    { youtube_id: "FzzxG-ZOXRE", title: "Sale of goods. Sale by description. | LAW SCHOOL MADE EASY" },
+    { youtube_id: "gpZzLNxJwtg", title: "Sale of goods. Sale by sample. | LAW SCHOOL MADE EASY" },
+  ],
+  "Quality and fitness for purpose": [
+    { youtube_id: "I4umzqYmwO4", title: "SALE OF GOODS- IMPLIED CONDITIONS/TERMS AND IMPLIED WARRANTIES | Matalo Simon Peter" },
+  ],
+  "Exclusion clauses and consumer protection": [
+    { youtube_id: "2lXuEuuy5pg", title: "Contract law. Exemption/Exclusion clauses | LAW SCHOOL MADE EASY" },
+  ],
+  "Passing of property": [
+    { youtube_id: "QTq01N3yiF0", title: "PASSING OF PROPERTY | SALE OF GOODS | COMMERCIAL TRANSACTIONS | Qwuiga" },
+  ],
+  "Risk and frustration of the goods": [
+    { youtube_id: "CcwFiEnICrs", title: "SALE OF GOODS- PASSING OF PROPERTY/ RISK BETWEEN THE SELLER AND BUYER | Matalo Simon Peter" },
+  ],
+  "Transfer of title by a non-owner": [
+    { youtube_id: "PgF-2pjZOpU", title: "SALE OF GOODS- NEMO DAT QUOD NON HABET AND EXCEPTIONS | Matalo Simon Peter" },
+  ],
+  "Duties of seller and buyer": [
+    { youtube_id: "EYVqS596vnk", title: "DUTIES OF BUYER AND SELLER. (Law of Purchase and sale, Lesson 2) | Commercial law Tutorials" },
+  ],
+  "Remedies of the unpaid seller": [
+    { youtube_id: "Pgdk4L1SFiQ", title: "SALE OF GOODS- REMEDIES OF UNPAID SELLERS | Matalo Simon Peter" },
+  ],
+  "Remedies of the buyer": [
+    { youtube_id: "tFTwhCht_qc", title: "SALE OF GOODS- BUYER’S REMEDIES | Matalo Simon Peter" },
+  ],
+  "Cheques, cards and electronic payment": [
+    { youtube_id: "CU92Ng3GRDs", title: "LAW OF BANKING- CHEQUES AS NEGOTIABLE INSTRUMENTS | Matalo Simon Peter" },
+  ],
+  "Early calculating machines": [
+    { youtube_id: "MkiH1eX9W7U", title: "Evolution of Early Calculating Devices From Bones to Machine | MultiVerse Learning" },
+    { youtube_id: "CROrLQpN6dc", title: "Pascal's 1630 Machine: The First Calculator! Pascaline Review / HowTo | Chris Staecker" },
+  ],
+  "Generations of computers": [
+    { youtube_id: "MAmdbGkLVdQ", title: "What Are the Five Generations of Computers ? | 1st - 5th Generation Computers & Technology. | Vermaak" },
+  ],
+  "Kinds of computers": [
+    { youtube_id: "vvrdgwDnMQA", title: "TYPES OF COMPUTERS || MICROCOMPUTER || MINICOMPUTER || MAINFRAME COMPUTER || SUPERCOMPUTER | Make It Easy Education" },
+  ],
+  "Output devices": [
+    { youtube_id: "KV_L3a0Cl3U", title: "Output Devices of Computer| (Examples and purpose) | Virtual Reality | CSPictorial" },
+  ],
+  "Memory and storage": [
+    { youtube_id: "TQCr9RV7twk", title: "Memory & Storage: Crash Course Computer Science #19 | CrashCourse" },
+  ],
+  "Connecting devices: ports and peripherals": [
+    { youtube_id: "fkCDXw4NzX8", title: "Every Computer Port Explained in 9 Minutes | Byte Sized Explainer" },
+  ],
+  "Hardware, software and people": [
+    { youtube_id: "qfUZBKDh9BY", title: "Introduction To Computer System | Beginners Complete Introduction To Computer System | Learn Computer Science" },
+  ],
+  "Operating systems": [
+    { youtube_id: "vBURTt97EkA", title: "Introduction to Operating Systems | Neso Academy" },
+  ],
+  "Word processors, spreadsheets and presentations": [
+    { youtube_id: "XINTgUL7vTc", title: "Introduction Word Processing for Beginners | ICT RESOURCE CENTRE - CAMEROON" },
+  ],
+  "Networks and the Internet": [
+    { youtube_id: "cNwEVYkx2Kk", title: "Introduction to Networking | Network Fundamentals Part 1 | Network Direction" },
+  ],
+  "The web, browsers and search": [
+    { youtube_id: "BPugMsg7T40", title: "Web Browser Basics I Features/Parts Of The Web Browser | Banahene Tutorial Collections" },
+    { youtube_id: "BobhB2K2REw", title: "Internet & Web Browsers Explained 💻 | Complete Computer Basics Course | SSTech Academy | SSTech Academy" },
+  ],
+  "Email, cloud and online services": [
+    { youtube_id: "M988_fsOSWo", title: "Cloud Computing In 6 Minutes | What Is Cloud Computing? | Cloud Computing Explained | Simplilearn | Simplilearn" },
+  ],
+  "Information processing and society": [
+    { youtube_id: "HfL7WzKiXm4", title: "\"The Impact of Technology on Society\" in 2023 | BrainBoost" },
+  ],
+  "Computer security and safety": [
+    { youtube_id: "d30n-YxOHo4", title: "Computer Security | Types of Computer Security | Cybersecurity Course | Edureka | edureka!" },
+  ],
+  "Digital applications and ethics": [
+    { youtube_id: "P6q5FHHtZV4", title: "Digital Ethics | Navigating Data Privacy, AI, & Surveillance for Businesses | JFcommerce" },
+  ],
+  "Areas of computing": [
+    { youtube_id: "SzJ46YA_RaA", title: "Map of Computer Science | Domain of Science" },
+  ],
+  "Careers in computing": [
+    { youtube_id: "jvOIGU6pF2o", title: "The REAL Best IT Career Paths for 2026 — From a SysAdmin Who’s Lived It | Jake's Tech" },
+  ],
+  "The future of computing": [
+    { youtube_id: "sQSQBYHR0ms", title: "Quantum Computing and AI | Caleb Writes Code" },
+  ],
+  "A problem-solving method": [
+    { youtube_id: "9gzpx7wZ2bI", title: "Problem Solving Via Computational Thinking | DataSEARCH" },
+  ],
+  "Flowcharts": [
+    { youtube_id: "kUt0nS0yMtM", title: "Flowcharts | MrBrownCS" },
+  ],
+  "Pseudocode and tracing": [
+    { youtube_id: "Sdt3rFFsYbI", title: "Pseudocode and Trace tables - OCR J277 2.1.2 | Teaching Computer Science" },
+    { youtube_id: "qfckDdsEIq8", title: "What is Pseudocode Explained | How to Write Pseudocode Algorithm | Examples, Benefits & Steps | Learn with Whiteboard" },
+  ],
+  "Variables, data types and operators": [
+    { youtube_id: "ghCbURMWBD8", title: "Coding Basics: Variables | Programming for Beginners | | Transcode" },
+    { youtube_id: "LKFrQXaoSMQ", title: "Python variables for beginners ❎ | Bro Code" },
+  ],
+  "Selection: making decisions": [
+    { youtube_id: "cOYB2IVSxP4", title: "Making Decisions / Selection in Python | Computing in a Nutshell" },
+  ],
+  "Loops: repeating steps": [
+    { youtube_id: "iNO3g7S-rj4", title: "Loops - Four styles - While, For, Do While, Repeat Until | WeTeach_CS" },
+  ],
+  "Arrays and lists": [
+    { youtube_id: "gOMW_n2-2Mw", title: "Python lists, sets, and tuples explained 🍍 | Bro Code" },
+  ],
+  "Functions and procedures": [
+    { youtube_id: "89cGQjB5R4M", title: "Functions in Python are easy 📞 | Bro Code" },
+  ],
+  "Recursion": [
+    { youtube_id: "m1Fjdnj_Mds", title: "Recursion Simply Explained with Code Examples - Python for Beginners | Python Simplified" },
+  ],
+  "Linear and binary search": [
+    { youtube_id: "u46nNK4lmeE", title: "Linear and Binary Search Algorithms Explained in Python with FULL code | StudyStream+" },
+  ],
+  "Sorting: bubble, selection and insertion": [
+    { youtube_id: "gcRUIO-8r3U", title: "Sorting: Bubble, Insertion, Selection, Merge, Quick, Counting Sort - DSA Course in Python Lecture 10 | Greg Hogg" },
+  ],
+  "Greedy and divide-and-conquer strategies": [
+    { youtube_id: "ARvQcqJ_-NY", title: "3. Greedy Method - Introduction | Abdul Bari" },
+  ],
+  "Errors and testing": [
+    { youtube_id: "dPQaQWyqYoc", title: "Programming Errors | Neso Academy" },
+  ],
+  "Efficiency and good style": [
+    { youtube_id: "XMUe3zFhM5c", title: "Learn Big O notation in 6 minutes 📈 | Bro Code" },
+  ],
+  "Programs, languages and ethics": [
+    { youtube_id: "jfVH8TMsB2E", title: "Low level vs high level languages in programming | iAmDev" },
+  ],
+  "Science, engineering and technology": [
+    { youtube_id: "WST4aTLaPU8", title: "Science vs Technology vs Engineering: Clear Differences Explained with Examples(RiverDam & Aircraft) | Scientific Silos" },
+  ],
+  "A short history and philosophy of engineering": [
+    { youtube_id: "ibaqq-smj5g", title: "The History of Engineering (in exactly 20 minutes) | Zach Star" },
+  ],
+  "The engineering family: cadres and roles": [
+    { youtube_id: "WeHJIq2JaNg", title: "What is the difference between a Professional Engineer, Technologist and Technician? | Be Professional" },
+  ],
+  "Professional bodies and registration in Nigeria": [
+    { youtube_id: "SsNqRvjkBGM", title: "NSE or COREN First? The BEST Pathway to Becoming a Registered Engineer in Nigeria. Ep.1 | Shefden Academy" },
+  ],
+  "The engineer's code of conduct": [
+    { youtube_id: "5KZx81crb48", title: "Engineering Ethics: Crash Course Engineering #27 | CrashCourse" },
+  ],
+  "Ethical dilemmas and whistleblowing": [
+    { youtube_id: "qOo6eJ8N124", title: "Whistleblowing & Ethical Dilemmas: Responding to Unethical Practices | UPSC PYQ Case Study | Ethics 101 by KM Pathi" },
+  ],
+  "Sustainable development and the SDGs": [
+    { youtube_id: "xubK4T9Nc8A", title: "Sustainable Development Goals (SDGs) Explained in 10 minutes or less | Hippy In A Suit" },
+  ],
+  "Infrastructure, economics and nation-building": [
+    { youtube_id: "j9nsDCCgp00", title: "Infrastructure - the key to development. | Macro Mark." },
+  ],
+  "Safety in engineering practice": [
+    { youtube_id: "4f7S4voGzjk", title: "Safety Engineering Explained – A Beginner’s Guide | SafetyEngineered" },
+  ],
+  "Risk analysis": [
+    { youtube_id: "j0e06jyjQZI", title: "What is Risk Assessment? Hazard vs Risk, 5x5 Matrix & How to Fill an RA Form | HSE Compass" },
+  ],
+  "Engineering skills and literacy": [
+    { youtube_id: "YgaJ_T3vPRk", title: "The most important skills all engineers should learn | Brendan Hasty" },
+  ],
+  "Charge, current, voltage and resistance": [
+    { youtube_id: "r-SCyD7f_zI", title: "Electric Current & Circuits Explained, Ohm's Law, Charge, Power, Physics Problems, Basic Electricity | The Organic Chemistry Tutor" },
+  ],
+  "Electric fields and capacitance": [
+    { youtube_id: "gMR_P3Ysyhc", title: "Electric field, Electric Field Intensity and Electric potential | JAMB physics classes #jamb | Excellence Academy" },
+    { youtube_id: "uHAnwk3o04M", title: "Capacitor and Capacitance 1 | Capacitors in Series and in Parallel #capacitor #capacitance | Excellence Academy" },
+  ],
+  "Magnetic fields and B-H curves": [
+    { youtube_id: "8duzRUEc02w", title: "Magnetic Circuits - B-H Relationship (Magnetization Curve) | Energy Conversion Academy" },
+  ],
+  "Electromagnetic induction and inductance": [
+    { youtube_id: "LDOa7UdfcMQ", title: "Faraday's Law of Electromagnetic Induction, Magnetic Flux & Induced EMF - Physics & Electromagnetism | The Organic Chemistry Tutor" },
+  ],
+  "Kirchhoff's laws and resistor networks": [
+    { youtube_id: "6F_rmZ1nXFQ", title: "Kirchhoff's Voltage Law - KVL Circuits, Loop Rule & Ohm's Law - Series Circuits, Physics | The Organic Chemistry Tutor" },
+  ],
+  "The superposition theorem": [
+    { youtube_id: "hmRGxCfJwaw", title: "Superposition Theorem With Example | Instructor Alison Academy" },
+  ],
+  "Thevenin's and Norton's theorems": [
+    { youtube_id: "-kkvqr1wSwA", title: "Norton's Theorem and Thevenin's Theorem - Electrical Circuit Analysis | The Organic Chemistry Tutor" },
+    { youtube_id: "zTDgziJC-q8", title: "Thevenin's Theorem - Circuit Analysis | The Organic Chemistry Tutor" },
+  ],
+  "Reciprocity and maximum power transfer": [
+    { youtube_id: "X79SNOd1Izw", title: "Reciprocity Theorem | Neso Academy" },
+  ],
+  "RC circuits and time constant": [
+    { youtube_id: "PLQrPqYlPmI", title: "RC Circuits Physics Problems, Time Constant Explained, Capacitor Charging and Discharging | The Organic Chemistry Tutor" },
+  ],
+  "RL and RLC circuits": [
+    { youtube_id: "RR0sQeDAxgk", title: "RL Circuits - Inductors & Resistors | The Organic Chemistry Tutor" },
+    { youtube_id: "XRBYHBJ-Wn8", title: "Electrical Engineering: Ch 9: 2nd Order Circuits (21 of 76) Summarize Over, Under & Critical Damping | Michel van Biezen" },
+  ],
+  "Single-phase alternating quantities": [
+    { youtube_id: "8zMiIHVMfaw", title: "02 - Sinusoidal AC Voltage Sources in Circuits, Part 1 | Math and Science" },
+  ],
+  "Complex notation, impedance and admittance": [
+    { youtube_id: "xKNv2gXYzlk", title: "Explained! Impedance, Admittance, Reactance, Inductance, Capacitance, Conductance, and Susceptance | Electrical PE Review" },
+  ],
+  "AC power, power factor and resonance": [
+    { youtube_id: "Tv_7XWf96gg", title: "Power Factor Explained - The basics what is power factor pf | The Engineering Mindset" },
+  ],
+  "DC and AC bridges": [
+    { youtube_id: "jFvVtB10B1I", title: "How To Solve The Wheatstone Bridge Circuit | The Organic Chemistry Tutor" },
+    { youtube_id: "jgvSoUP6-nI", title: "Maxwell's bridge | Circuit | Electrical Instruments ( EIM ) | Lec - 47 | Education 4u" },
+  ],
+  "Transducers": [
+    { youtube_id: "ltpkxY7UmFk", title: "Sensors vs Transducers | Complete Explanation | Instrumentation Technician Guide | Instrumentation Technician" },
+  ],
+  "Design thinking": [
+    { youtube_id: "7Z2YffmNCeo", title: "How Design Thinking Works | DartmouthX - The Engineering of Structures Around Us" },
+    { youtube_id: "gHGN6hs2gZY", title: "What Is Design Thinking? An Overview | AJ&Smart" },
+  ],
+  "Drawing standards, lines, scales and dimensioning": [
+    { youtube_id: "ht9GwXQMgpo", title: "Understanding Engineering Drawings | The Efficient Engineer" },
+  ],
+  "Freehand and guided sketching": [
+    { youtube_id: "Ess0dmJB2lo", title: "7.1 - Ten Basic Steps to Free Hand Sketching for Engineering Drawing | 1st Year Engineering Drawing" },
+  ],
+  "Orthographic projection: first and third angle": [
+    { youtube_id: "heIobpUVZqc", title: "First angles vs Third angle method | Orthographic projections animation | ADTW Study" },
+    { youtube_id: "dKNnTxwSS-Q", title: "Orthographic Projection from isometric view in Engineering drawing | ADTW Study" },
+  ],
+  "Isometric projection": [
+    { youtube_id: "zKFAbmnUvGU", title: "Isometric View | How to Construct an Isometric View of an Object | ADTW Study" },
+  ],
+  "Sectional views": [
+    { youtube_id: "B5pOFJb5S4k", title: "Sectional Orthographic Projections in Engineering Drawing | Complete Guide | ADTW Study" },
+    { youtube_id: "6bCZtMPWLwk", title: "How to do Sectioning Drawing Easily. | Eng2000" },
+  ],
+  "Conic sections": [
+    { youtube_id: "1Br-e6UoNO8", title: "How to Draw Ellipse by four centre method in Engineering Drawing | ADTW Study" },
+    { youtube_id: "euut-1qqWX8", title: "Ellipse by Concentric Circle Method | Engineering Drawing | ADTW Study" },
+  ],
+  "Sketches and constraints in CAD": [
+    { youtube_id: "EnNPCfIxpX8", title: "Sketch Constraints Made Easy in Autodesk Fusion [UPDATED!] | Autodesk Fusion" },
+  ],
+  "Solid modelling features": [
+    { youtube_id: "cIKOwZhzh6Q", title: "Mastering SOLIDWORKS : Extrude, Revolve, Sweep, and Loft Features Explained | SOLID CAD Tutorials" },
+  ],
+  "Surface and sheet metal modelling": [
+    { youtube_id: "4rndxiRc0Xc", title: "Sheet Metal Beginner Tutorial (Angle Bracket) | Onshape" },
+  ],
+  "Material selection": [
+    { youtube_id: "w7DSXOmO6n4", title: "Mastering Material Selection: An Expert's Step-by-Step Guide for Design Engineers | An Engineer's Eye" },
+    { youtube_id: "jy7XrHhWJUk", title: "How Mechanical Engineers Select the Right Material | Engineering Gone Wild" },
+  ],
+  "Rendering": [
+    { youtube_id: "ewRzgxK0wLk", title: "Tutorial: Creating Realistic Renderings in Fusion 360 | Autodesk Fusion 360 | Autodesk Fusion" },
+  ],
+  "Simulation for design": [
+    { youtube_id: "boSLQYhDXoE", title: "What is Finite Element Analysis? FEA explained for beginners | Unpopular Mechanics" },
+    { youtube_id: "GHjopp47vvQ", title: "Understanding the Finite Element Method | The Efficient Engineer" },
+  ],
+  "What a fluid is and its density": [
+    { youtube_id: "Tu7j7pvAu9g", title: "Fluid Mechanics Introduction Part 1: Definition, Branches, Properties, Basic Formulas and Units. | Excellence Academy" },
+  ],
+  "Viscosity": [
+    { youtube_id: "VvDJyhYSJv8", title: "Understanding Viscosity | The Efficient Engineer" },
+  ],
+  "Surface tension, capillarity and vapour pressure": [
+    { youtube_id: "WBk7mGb7TKw", title: "Surface Tension of Water, Capillary Action, Cohesive and Adhesive Forces - Work & Potential Energy | The Organic Chemistry Tutor" },
+  ],
+  "Pressure and its variation with depth": [
+    { youtube_id: "rbz5Wid1VnA", title: "Fluids: Variation of Pressure with Depth | Jeffrey Wetter" },
+  ],
+  "Manometers and pressure measurement": [
+    { youtube_id: "YI4RRZ3ZM7g", title: "Measuring Pressure With Barometers and Manometers | Professor Dave Explains" },
+  ],
+  "Forces on submerged surfaces and buoyancy": [
+    { youtube_id: "ucsVXmAEZYk", title: "Fluid Statics ( Hydrostatic forces on submerged surfaces ) - Part 1 | Engineers house" },
+    { youtube_id: "16HDJNoXQII", title: "Fluids, Buoyancy, and Archimedes' Principle | Professor Dave Explains" },
+  ],
+  "Describing flow and the continuity equation": [
+    { youtube_id: "DxX6XLEdcAw", title: "Continuity Equation, Volume Flow Rate & Mass Flow Rate Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Bernoulli's equation": [
+    { youtube_id: "DW4rItB20h4", title: "Understanding Bernoulli's Equation | The Efficient Engineer" },
+  ],
+  "The momentum equation": [
+    { youtube_id: "_fCv98W0L90", title: "Fluid Mechanics: The Momentum Equation | Caspar Hewett" },
+  ],
+  "Laminar and turbulent flow in pipes": [
+    { youtube_id: "9A-uUG0WR0w", title: "Understanding Laminar and Turbulent Flow | The Efficient Engineer" },
+  ],
+  "Flow measurement in pipes": [
+    { youtube_id: "6afeTE_cZOY", title: "Flow Measurement-Venturi meter - Fundamentals of Engineering Exam Review | Do Van Minh" },
+    { youtube_id: "lyk_HloXz-E", title: "Venturi Meter Problems, Bernolli's Principle, Equation of Continuity - Fluid Dynamics | The Organic Chemistry Tutor" },
+  ],
+  "Dimensional analysis": [
+    { youtube_id: "pBkfjNMW26Y", title: "Fluid Mechanics: Dimensional Analysis: Buckingham Pi Theorem | Study from Home with Us" },
+  ],
+  "Similitude and model testing": [
+    { youtube_id: "IeosmNkmugs", title: "Similitude - Types of Similarity | TutorialsPoint" },
+    { youtube_id: "9YUzt53kBsE", title: "Model Studies and Similitude - 4 Example Problems using Reynolds Number | Brian Bernard" },
+  ],
+  "Two-dimensional flow: stream function and potential": [
+    { youtube_id: "kDO3EcXblwg", title: "Introductory Fluid Mechanics L13 p1 - Stream Function - 2D Incompressible Flow | Ron Hugo" },
+  ],
+  "Hydropower systems": [
+    { youtube_id: "7Z39Ut_nhZs", title: "Introduction of Hydraulic Power Plant - Hydraulic Turbines - Fluid Mechanics | Ekeeda" },
+  ],
+  "Forces as vectors": [
+    { youtube_id: "Gz09VNG5wJc", title: "Force Vectors and VECTOR COMPONENTS in 11 Minutes! - STATICS | Less Boring Lectures" },
+  ],
+  "Moments and couples": [
+    { youtube_id: "QNNnPZ68STI", title: "Moment of a Force | Mechanics Statics | (Learn to solve any question) | Question Solutions" },
+    { youtube_id: "uV4QDXd0ARM", title: "Couple Moments | Mechanics Statics | (Learn to solve any question) | Question Solutions" },
+  ],
+  "Equilibrium of rigid bodies": [
+    { youtube_id: "jQDEOwrR4UU", title: "Equilibrium of Rigid Bodies (2D - Coplanar Forces) | Mechanics Statics | (Solved examples) | Question Solutions" },
+  ],
+  "Simple structures and machine parts": [
+    { youtube_id: "_rK02neOF18", title: "Trusses Method of Joints | Mechanics Statics | Learn to Solve Questions | Question Solutions" },
+  ],
+  "Dry friction": [
+    { youtube_id: "QsWeEPaX4Vw", title: "FRICTION in 10 Minutes! (Statics/Physics) | Less Boring Lectures" },
+    { youtube_id: "4m9mGjifsOc", title: "How to Solve Dry Friction Problems | Mechanics Statics | (Solved Examples) | Daylen Explains" },
+  ],
+  "First moment of area and centroids": [
+    { youtube_id: "KPDTI-0iuhU", title: "Calculate The First Moment of Area and the position of the Centroid.(Part one). | StudyChemE" },
+  ],
+  "Second moment of area": [
+    { youtube_id: "Bls5KnQOWkY", title: "Understanding the Area Moment of Inertia | The Efficient Engineer" },
+  ],
+  "Kinematics of particles": [
+    { youtube_id: "7aMiZ3b0Ieg", title: "Dynamics - Lesson 1: Introduction and Constant Acceleration Equations | Jeff Hanson" },
+  ],
+  "Plane motion of rigid bodies": [
+    { youtube_id: "4LsLy9iJKFA", title: "Kinematics Of Rigid Bodies - General Plane Motion - Solved Problems | EzEd Channel" },
+    { youtube_id: "qInzrJ3-X-c", title: "Rigid Bodies Relative Motion Analysis: Velocity Dynamics (Learn to solve any question step by step) | Question Solutions" },
+  ],
+  "Newton's laws and dynamics": [
+    { youtube_id: "MeKprfzpwY4", title: "Newton’s Laws of Motion | JAMB and WAEC Physics tutorials #excellenceacademy #jonahemmanuel #physics | Excellence Academy" },
+  ],
+  "Work, energy and power": [
+    { youtube_id: "_1uip4wSwXA", title: "Introduction to Work, Energy, Power and Efficiency | Engineers Academy" },
+  ],
+  "Impulse and momentum": [
+    { youtube_id: "E13h1E_Pc00", title: "Impulse and Momentum | Professor Dave Explains" },
+  ],
+  "Limits": [
+    { youtube_id: "YNstP0ESndU", title: "Calculus 1 - Introduction to Limits | The Organic Chemistry Tutor" },
+  ],
+  "Continuity": [
+    { youtube_id: "joewRl1CTL8", title: "Continuity Basic Introduction, Point, Infinite, & Jump Discontinuity, Removable & Nonremovable | The Organic Chemistry Tutor" },
+  ],
+  "Differentiation rules": [
+    { youtube_id: "V0xlG8gq7uc", title: "Derivative Rules in Minutes! | Power Rule, Product Rule, Quotient Rule & Chain Rule | Math Unlocked With Katrina" },
+  ],
+  "Applications of derivatives": [
+    { youtube_id: "WiOdQQYLMU4", title: "Application of Derivatives - Formulas and Notes - Calculus Study Guide Review | The Organic Chemistry Tutor" },
+  ],
+  "First order differential equations": [
+    { youtube_id: "C7nuJcJriWM", title: "Separable First Order Differential Equations - Basic Introduction | The Organic Chemistry Tutor" },
+  ],
+  "Linear first order equations": [
+    { youtube_id: "gd1FYn86P0c", title: "First Order Linear Differential Equations | The Organic Chemistry Tutor" },
+  ],
+  "Partial derivatives": [
+    { youtube_id: "3el8XsxI6C8", title: "How to find Partial Derivative of a function | Tambuwal Maths Class" },
+    { youtube_id: "JAf_aSIJryg", title: "Partial Derivatives - Multivariable Calculus | The Organic Chemistry Tutor" },
+  ],
+  "Total derivatives and composite functions": [
+    { youtube_id: "uWZqqba8Awk", title: "Total Derivative | Total Differentiation best introduction and explanation #jonahemmanuel | Excellence Academy" },
+  ],
+  "Matrices": [
+    { youtube_id: "yRwQ7A6jVLk", title: "Intro to Matrices | The Organic Chemistry Tutor" },
+  ],
+  "Determinants and inverses": [
+    { youtube_id: "3ROzG6n4yMc", title: "Determinant of 3x3 Matrices, 2x2 Matrix, Precalculus Video Tutorial | The Organic Chemistry Tutor" },
+    { youtube_id: "bfCWeWCZfXY", title: "Inverse and Adjoint of a Matrix: Meaning, Representation and How to find the Inverse and Adjoint | Excellence Academy" },
+  ],
+  "Vector algebra": [
+    { youtube_id: "pWbOisq1MJU", title: "Cross Product of Two Vectors Explained! | The Organic Chemistry Tutor" },
+  ],
+  "Gradient, divergence and curl": [
+    { youtube_id: "m_Psx7CdvDk", title: "Best Explanation of Gradient, Divergence and Curl | Brain Station Advanced" },
+  ],
+  "Directional derivatives": [
+    { youtube_id: "GJODOGq7cAY", title: "Directional Derivatives | What's the slope in any direction? | Dr. Trefor Bazett" },
+  ],
+  "Computer organisation": [
+    { youtube_id: "jFDMZpkUWCw", title: "Fetch Decode Execute Cycle in more detail | Computer Science Lessons" },
+  ],
+  "Number systems and Boolean algebra": [
+    { youtube_id: "gI-qXk7XojA", title: "Boolean Logic & Logic Gates: Crash Course Computer Science #3 | CrashCourse" },
+    { youtube_id: "LpuPe81bc2w", title: "Binary Numbers and Base Systems as Fast as Possible | Techquickie" },
+  ],
+  "Data representation and floating point": [
+    { youtube_id: "PZRI1IfStY0", title: "Floating Point Numbers - Computerphile | Computerphile" },
+    { youtube_id: "bbkcEiUjehk", title: "How Floating-Point Numbers Are Represented | Spanning Tree" },
+  ],
+  "Algorithms: flowcharts and pseudocode": [
+    { youtube_id: "XDWw4Ltfy5w", title: "Algorithms in pseudocode and flow diagrams | Cambridge GCSE Computing Online" },
+    { youtube_id: "VCxKMtx1KtA", title: "GCSE Computer Science: Developing algorithms using flowcharts | Mr Goff" },
+  ],
+  "Data models and data structures": [
+    { youtube_id: "O9v10jQkm5c", title: "Data Structures Explained for Beginners - How I Wish I was Taught | Sajjaad Khader" },
+  ],
+  "Searching and sorting": [
+    { youtube_id: "NdN-JVubA_o", title: "Searching, Sorting and Insertion Algorithms A Level Computer Science OCR | LessonHacker" },
+  ],
+  "Programming paradigms": [
+    { youtube_id: "sqV3pL5x8PI", title: "Programming Paradigms - Computerphile | Computerphile" },
+  ],
+  "MATLAB basics": [
+    { youtube_id: "zr_aB7V79DE", title: "How to Write a MATLAB Program - MATLAB Tutorial | MATLAB" },
+  ],
+  "MATLAB scripts, functions and plots": [
+    { youtube_id: "025XHJHeJtA", title: "MATLAB Files -- Scripts and Functions | MATLAB Programming for Numerical Computation" },
+  ],
+  "ICT fundamentals and networks": [
+    { youtube_id: "3QhU9jd03a0", title: "Computer Networks: Crash Course Computer Science #28 | CrashCourse" },
+  ],
+  "The Internet of Things": [
+    { youtube_id: "mcLEWi6Oeog", title: "9.4. Internet of Things | IOT | Explained | Computer Science | CS101 | Beginner Course | The Tech Junction" },
+  ],
+  "Elements of software engineering": [
+    { youtube_id: "O753uuutqH8", title: "Software Engineering: Crash Course Computer Science #16 | CrashCourse" },
+  ],
+  "Vowels: pure vowels and diphthongs": [
+    { youtube_id: "HOWV7AxL4_c", title: "English Vowel Sounds: The 12 Pure Vowels - See words in which they can be found. | Daniel Narkotey Official" },
+    { youtube_id: "lI3xTvwYsa8", title: "MASTER English Pronunciation | The 8 Diphthong Vowel Sounds | Easy ENGLISH with James" },
+  ],
+  "Consonants and voicing": [
+    { youtube_id: "6994AVhlst8", title: "Improve Your English Pronunciation: Voiced & Voiceless Consonants | ENGLISH with James · engVid" },
+  ],
+  "Syllables, stress and intonation": [
+    { youtube_id: "Vu6UVwkUgzc", title: "Syllables and Word Stress - English Pronunciation Lesson | Oxford Online English" },
+    { youtube_id: "_P7_69FeqnU", title: "Sentence Stress and Intonation in English (The Complete Guide) | Pronunciation with Emma" },
+  ],
+  "Lexical words: nouns, verbs, adjectives, adverbs": [
+    { youtube_id: "CzHotHaXGk0", title: "Basic English Grammar - Noun, Verb, Adjective, Adverb | English with Ronnie · EnglishLessons4U with engVid" },
+  ],
+  "Grammatical words": [
+    { youtube_id: "_h2KgQejhO8", title: "Content Vs Function Words | Grammar | Professional English | RB English Academy" },
+    { youtube_id: "tZbcYTYkCNk", title: "Sentence Stress: Content and Function Words | Extra English Practice" },
+  ],
+  "How English words are formed": [
+    { youtube_id: "VV8okCDw3Lg", title: "Word Formation Processes: Clipping, Blending, Compounding, Acronym and Folk Etymology | Rubyrose Baldovino" },
+  ],
+  "Collocations and confused words": [
+    { youtube_id: "CqRloBkyqQs", title: "Collocations in English - Learn English Vocabulary | Oxford Online English" },
+  ],
+  "Types of sentences": [
+    { youtube_id: "urr55rAreWc", title: "The 4 English Sentence Types – simple, compound, complex, compound-complex | Adam’s English Lessons · engVid" },
+  ],
+  "Tense and aspect": [
+    { youtube_id: "GS1820QdeFE", title: "Tense And Aspect - All you need to know - English Grammar | Myschool" },
+  ],
+  "Mood and modality": [
+    { youtube_id: "ZAV0wknCbUI", title: "Verb Mood and Modality (Verbs 4.0): | English Grammar Made Simple | Love Linguage" },
+  ],
+  "Concord: making words agree": [
+    { youtube_id: "27OIlnVNZqI", title: "Concord - All you need to know | Myschool" },
+  ],
+  "Punctuation and capital letters": [
+    { youtube_id: "gfYq2ng9s4E", title: "English Punctuation Guide - English Writing Lesson | Oxford Online English" },
+  ],
+  "Arguments, deduction and syllogisms": [
+    { youtube_id: "0OQ8_d7kjnc", title: "LOGICAL & CRITICAL THINKING: Logic, Syllogism, Inductive & Deductive Reasoning Explained | Professor HuK (Collins Opara)" },
+  ],
+  "Induction, analogy, generalisation and explanation": [
+    { youtube_id: "nexTlimdDw4", title: "Inductive Reasoning Generalizations versus Analogical Arguments | Professor Rogacs PCC" },
+  ],
+  "Common fallacies": [
+    { youtube_id: "vA_lM-2fpW0", title: "Logical Fallacies Explained | Alexander Lyon Communication Coach" },
+  ],
+  "Reading strategies and SQ3R": [
+    { youtube_id: "Etv359djp-c", title: "What is SQ3R Method and How to Use It? | Productive Fish" },
+  ],
+  "Making notes and writing a summary": [
+    { youtube_id: "eGWO1ldEhtQ", title: "How to Write a Summary | Sprk: Free English Exercises" },
+    { youtube_id: "nX-xshA_0m8", title: "How to Use Cornell Notes | Learning Strategies Center Cornell" },
+  ],
+  "Public speaking": [
+    { youtube_id: "D43VhMVgX-k", title: "5 Public Speaking Tips for Beginners | How to Speak with Confidence In Any Situation#publicspeaking | Unforgettable Speakers | Palesa Dooms" },
+  ],
+  "The writing process": [
+    { youtube_id: "xM7sAD_oEDk", title: "5 Steps of the Academic Writing Process | Scribbr 🎓 | Scribbr" },
+  ],
+  "Paragraphs and essays": [
+    { youtube_id: "0IFDuhdB2Hk", title: "Writing Skills: The Paragraph | Adam’s English Lessons · engVid" },
+  ],
+  "Formal and informal letters": [
+    { youtube_id: "PgwmAUJx248", title: "Writing Letters: formal & informal English | English with Emma · engVid" },
+  ],
+  "CVs and reports": [
+    { youtube_id: "T3CZe5Rj_bI", title: "How to Write a Report: 7-Step Guide | Grammarly" },
+  ],
+  "Copyright and plagiarism": [
+    { youtube_id: "B_01ernnfQY", title: "Plagiarism, Copyright, and Fair Use | Young Literates" },
+  ],
+  "Technology for learning English": [
+    { youtube_id: "OcYi4VZmtpM", title: "Five Apps You Should Use to Improve your English | English with Lewis" },
+  ],
+  "The Yoruba before 1800": [
+    { youtube_id: "hNNTHtjIy0s", title: "Inside the Ancient Yoruba Kingdoms: Ife, Oyo & the Rise of a West African Civilization | Shine Africa History" },
+  ],
+  "The Hausa states before 1800": [
+    { youtube_id: "35QI3lRRlx8", title: "The Hausa States Before the 1804 Fulani Jihad | HistoryVille" },
+  ],
+  "The Igbo before 1800": [
+    { youtube_id: "uAdJdO-nfvU", title: "The IGBOs || Pre-colonial Administration | ANCIENT WEALTH & MYSTERIES" },
+    { youtube_id: "BcyCA9xupw0", title: "Origin of the Igbo People: History of Igboland #igbohistory #igbo | HistoryNG" },
+  ],
+  "Other peoples of Nigeria before 1800": [
+    { youtube_id: "nUsjmh0ktno", title: "Kingdom of Benin Full History | Ronu Spirit" },
+  ],
+  "Art and culture before 1800": [
+    { youtube_id: "BAClJtmjE90", title: "JSS 1 Fine Art - Nigerian Art: Ife and Benin Bronzes | Nigerian Curriculum | Lite Tech Solutions Limited" },
+  ],
+  "How British rule began": [
+    { youtube_id: "G9nLk5hOeFo", title: "What Britain Did to Nigeria! | HistoryVille" },
+  ],
+  "Colonial administration and indirect rule": [
+    { youtube_id: "PlRvXgwaNEI", title: "Lugard's Indirect Rule in Nigeria Explained | HistoryVille" },
+  ],
+  "The amalgamation of 1914": [
+    { youtube_id: "kzEOdatpL4U", title: "The 1914 Amalgamation of Nigeria by Lord Lugard | HistoryVille" },
+  ],
+  "Nationalism, parties and independence": [
+    { youtube_id: "G_zy5UFa5Lg", title: "Nigeria at 65: The Complete History of Its Independence | HistoryVille" },
+  ],
+  "Military rule in Nigeria": [
+    { youtube_id: "4Wh8EkE0vDg", title: "All Military Coups in Nigeria | Back in History" },
+  ],
+  "The Nigerian Civil War": [
+    { youtube_id: "7JCvIvb8PpY", title: "An Honest Explanation of the Nigerian Civil War | The Biafran Story | NewAfrica" },
+  ],
+  "Indigenous trade and markets": [
+    { youtube_id: "pbVMUiyinFo", title: "The Trans-Saharan Trade Routes: Gold, Salt, and Empire | Africa’s Forgotten Global Powerhouse | ECHOES OF AFRICAN HISTORY" },
+  ],
+  "Apprenticeship, skills and self-reliance": [
+    { youtube_id: "2fXwG53KWe0", title: "Igba-Boi: The Igbo Apprenticeship System | Tekedia" },
+    { youtube_id: "zwhRp8sIXYQ", title: "IGBA BOI | The Apprenticeship That Builds Men | Learn Igbo TV" },
+  ],
+  "What law is and how it is classified": [
+    { youtube_id: "dpfAcwrY6Dg", title: "Understanding the Classification of Law | Complete Guide for Year 1 Law Students | TheProfessorr" },
+  ],
+  "The judiciary": [
+    { youtube_id: "7Vx7aVK_Qi4", title: "Hierarchy of Courts in Nigeria Explained | Nigerian Court System | Legal method - system | KING'S ADVOCATE NETWORK" },
+  ],
+  "Your fundamental rights": [
+    { youtube_id: "852UlylLhqM", title: "Fundamental Human Rights in the Nigerian Constitution | You & The Law" },
+  ],
+  "How citizenship is acquired": [
+    { youtube_id: "-Vl4xKA_34Y", title: "Citizenship Explained: Birth, Registration & Naturalisation | SS1 Civic Education (WAEC) | SS Academy World" },
+  ],
+  "Civic duties and responsibilities": [
+    { youtube_id: "PUxdVlWY4y4", title: "Duties And Obligations Of A Citizen | Civic Education | SS 2 | Afrilearn Education" },
+  ],
+  "Indigenous languages": [
+    { youtube_id: "1C8yFAqK42o", title: "Every African Language Family Explained in 8 minutes | Truth2explain" },
+  ],
+  "Cultism, kidnapping and other social vices": [
+    { youtube_id: "etjePiMnFxw", title: "Cultism | Civic Education SS1| JLD i-Academy | JLD I-ACADEMY" },
+  ],
+  "The 3Rs after the civil war": [
+    { youtube_id: "iE3pPawvigA", title: "Nigeria's 3 Rs After Biafra | Reconciliation, Reconstruction & Rehabilitation #BiafraHistory #biafra | Rising History" },
+    { youtube_id: "LlzZvcwV1zM", title: "Nigeria After the Civil War: Did Gowon's Reconciliation Work? | Under Their Rule" },
+  ],
+  "From Operation Feed the Nation to the NOA": [
+    { youtube_id: "UnvFAj991Uw", title: "The ENTIRE War against Indiscipline explained in 5 minutes. | KNOW YOUR HISTORY" },
+  ],
+  "Nigeria today: society, politics and culture": [
+    { youtube_id: "JFMPovRfAFw", title: "SS 2 History - 1999 Constitution and Fourth Republic | Nigerian Curriculum | Lite Tech Solutions Limited" },
+    { youtube_id: "hBnpVelp-wk", title: "After Abacha’s Death: How Nigeria Returned to Democracy in 1999 | HistoryVille" },
+  ],
+  "History and scope of microbiology": [
+    { youtube_id: "T-K_pmEOZuQ", title: "History of Microbiology: Microbiology for Pre-Med / Nursing Students | @LevelUpRN | Level Up RN" },
+  ],
+  "Prokaryotes, eukaryotes and archaea": [
+    { youtube_id: "Pxujitlv8wc", title: "Prokaryotic vs. Eukaryotic Cells (Updated) | Amoeba Sisters" },
+    { youtube_id: "73c1RIqi0uw", title: "Difference between Bacteria and Archaea | MooMooMath and Science" },
+  ],
+  "Structure of the bacterial cell": [
+    { youtube_id: "b15Hy3jCPDs", title: "Bacterial Structure and Functions | Osmosis from Elsevier" },
+  ],
+  "Microscopes and staining": [
+    { youtube_id: "dSe_0JIX0MQ", title: "Microscope and Staining Techniques (Intro to Microbiology Series) | Dr. Vanessa" },
+    { youtube_id: "AZS2wb7pMo4", title: "Gram Staining Procedure Animation Microbiology - Principle, Procedure, Interpretation | USMLE Step 1 | Dr.G Bhanu Prakash Animated Medical Videos" },
+  ],
+  "Laboratory equipment and safety": [
+    { youtube_id: "55EBlnDMr4M", title: "Laboratory Safety & Standard Precautions Explained | Microbiology | ParamedIQ | ParamedIQ" },
+    { youtube_id: "X8dhl28JfkI", title: "Microbiology lab equipment | Part 1 of 3 | Basic lab equipment | Basic and general use | Microbiologist and Microbiology" },
+  ],
+  "Culture media, isolation and identification": [
+    { youtube_id: "9cy9VqVUODo", title: "Bacterial culture media |classification and types of bacterial media | enriched & differential media | Animated biology With arpan" },
+  ],
+  "Nutrition and growth of microorganisms": [
+    { youtube_id: "8qxDRbUV6uE", title: "Microbial Nutrition and Growth | Intro to Microbiology Series | Dr. Vanessa" },
+  ],
+  "Sterilisation and disinfection": [
+    { youtube_id: "w-k-HkJVha4", title: "Sterilization and Disinfection | Clinical Lab Science Videos" },
+  ],
+  "Antimicrobials and sensitivity testing": [
+    { youtube_id: "kqzwvh91U8g", title: "Antimicrobial Susceptibility Testing (AST) Microbiology, Kirby Bauer Disk Diffusion Method Explained | MedLive By Dr. Priyanka" },
+  ],
+  "Fungi: yeasts and moulds": [
+    { youtube_id: "0HK8y6k2j94", title: "Introduction to Fungi | ATP" },
+  ],
+  "Variation and heredity in microbes": [
+    { youtube_id: "Y1LKHx_GrsY", title: "Bacterial DNA & Genetics: Crash Course Biology #38 | CrashCourse" },
+  ],
+  "Antigens, antibodies and serology": [
+    { youtube_id: "GtezxqCqLt8", title: "Antigens vs Antibodies in under 2 mins! | Dr Matt & Dr Mike" },
+    { youtube_id: "nP-HQPZ8-0I", title: "Blood Types (ABO and Rh) - Antigens and Antibodies | Siebert Science" },
+  ],
+  "Microbiology of water, air and soil": [
+    { youtube_id: "cFaXu477fsU", title: "Microflora of Air, Soil & Water | Environmental Microbiology Explained | Mootechie | mootechie" },
+    { youtube_id: "FAAzbZFVxJc", title: "Serial Dilutions | Microbiology | Microbiology Mantra" },
+  ],
+  "Microbiology of food and milk": [
+    { youtube_id: "zatPn29fOgE", title: "Microbiology of Milk | Katherine Nellessen" },
+    { youtube_id: "3P50Ypr5YHY", title: "Food Microbiology 101 | Safe Food Alliance" },
+  ],
+  "Domain, range and composite functions": [
+    { youtube_id: "PNzHrPebKOw", title: "How To Find The Domain of a Composite Function | Precalculus | The Organic Chemistry Tutor" },
+    { youtube_id: "ZFPkQkURSxk", title: "Composite Functions | The Organic Chemistry Tutor" },
+  ],
+  "Limits and one-sided limits": [
+    { youtube_id: "ZPAHIQ3zmeE", title: "Calculus - One Sided Limits | Math Turtle" },
+  ],
+  "Differentiation from first principles": [
+    { youtube_id: "-aTLjoDT1GQ", title: "Definition of the Derivative | The Organic Chemistry Tutor" },
+  ],
+  "Product and quotient rules": [
+    { youtube_id: "V0xlG8gq7uc", title: "Derivative Rules in Minutes! | Power Rule, Product Rule, Quotient Rule & Chain Rule | Math Unlocked With Katrina" },
+  ],
+  "The chain rule": [
+    { youtube_id: "HaHsqDjWMLU", title: "Chain Rule For Finding Derivatives | The Organic Chemistry Tutor" },
+  ],
+  "Trigonometric, exponential and logarithmic derivatives": [
+    { youtube_id: "zmnh448y_ZU", title: "Derivatives of Exponential Functions & Logarithmic Differentiation Calculus lnx, e^2x, x^x, x^sinx | The Organic Chemistry Tutor" },
+    { youtube_id: "MTNNJGcLZxo", title: "Differentiation of Trigonometric functions 1 | Excellence Academy" },
+  ],
+  "Tangents, normals and rates of change": [
+    { youtube_id: "7EFYoQ6H7Tw", title: "Slope and Equation of Normal & Tangent Line of Curve at Given Point - Calculus Function & Graphs | The Organic Chemistry Tutor" },
+  ],
+  "Maxima, minima and curve sketching": [
+    { youtube_id: "UaDS1pMgiGU", title: "Minima, Maxima and Curve Sketching - Application of Differentiation #applicationofdifferentiation | Excellence Academy" },
+  ],
+  "The integral as anti-derivative": [
+    { youtube_id: "6WUjbJEeJwM", title: "Calculus 1 - Integration & Antiderivatives | The Organic Chemistry Tutor" },
+  ],
+  "Definite integrals": [
+    { youtube_id: "Gc3QvUB0PkI", title: "Definite Integral | The Organic Chemistry Tutor" },
+  ],
+  "Substitution and integration by parts": [
+    { youtube_id: "B0xdoXk5miA", title: "Integration by Substitution (Introduction) | Excellence Academy" },
+    { youtube_id: "ONb3do9jwhA", title: "Integration by Parts | Excellence Academy" },
+  ],
+  "Reduction formulae and partial fractions": [
+    { youtube_id: "LBZcfl97LwY", title: "Reduction Formulas For Integration | The Organic Chemistry Tutor" },
+  ],
+  "Areas between curves": [
+    { youtube_id: "xec6HTcn2M8", title: "Finding the Area Between Two Curves by Integration | Professor Dave Explains" },
+  ],
+  "Volumes of revolution": [
+    { youtube_id: "QLHJl2_aM5Q", title: "Calculating the Volume of a Solid of Revolution by Integration | Professor Dave Explains" },
+  ],
+  "Approximate integration: trapezium and Simpson's rules": [
+    { youtube_id: "aY6Y66cc4rE", title: "Numerical Integration - Trapezoidal Rule & Simpson's Rule | The Organic Chemistry Tutor" },
+  ],
+  "Vectors in three dimensions": [
+    { youtube_id: "LmC3AwbtJWU", title: "Vectors in Three Dimensions | Daniel Kopsas" },
+  ],
+  "Scalar product and angle between vectors": [
+    { youtube_id: "JVeOIolcUnI", title: "VECTOR DOT PRODUCT | ANGLE BETWEEN TWO VECTORS | ELITE MATHS" },
+  ],
+  "Vector product": [
+    { youtube_id: "pWbOisq1MJU", title: "Cross Product of Two Vectors Explained! | The Organic Chemistry Tutor" },
+  ],
+  "Distance, midpoint and gradient": [
+    { youtube_id: "hw5U3TJha4U", title: "Coordinate Geometry (Distance, Midpoint, Gradient) Part 1 | Mathletic by Sadia" },
+  ],
+  "Equations of a straight line": [
+    { youtube_id: "JaX_dIDUYBg", title: "How To Find The Equation of a Line From a Graph | Algebra | The Organic Chemistry Tutor" },
+  ],
+  "The equation of a circle": [
+    { youtube_id: "u_39J-syjB0", title: "Graphing Circles and Writing Equations of Circles In Standard Form - Conic Sections | The Organic Chemistry Tutor" },
+  ],
+  "Tangents and normals to a circle": [
+    { youtube_id: "zP_td3Fa5WM", title: "Equation of a Tangent and Normal to a Circle - Lesson 4 | SHS 1 ELECTIVE MATH | SkanCity Academy" },
+  ],
+  "The parabola": [
+    { youtube_id: "KYgmOTLbuqE", title: "Finding The Focus and Directrix of a Parabola - Conic Sections | The Organic Chemistry Tutor" },
+  ],
+  "The ellipse and hyperbola": [
+    { youtube_id: "OPSCKXXvWiM", title: "Writing Equations of Ellipses In Standard Form and Graphing Ellipses - Conic Sections | The Organic Chemistry Tutor" },
+    { youtube_id: "EzIYY-ML1BI", title: "Ellipses Vs. Hyperbolas Similarities and Differences | Mario's Math Tutoring" },
+  ],
+  "Kinematics and projectiles": [
+    { youtube_id: "aY8z2qO44WA", title: "Kinematics Part 3: Projectile Motion | Professor Dave Explains" },
+  ],
+  "Force, momentum and energy": [
+    { youtube_id: "NIVNfI0RN2k", title: "Introduction to Momentum, Force, Newton's Second Law, Conservation of Linear Momentum, Physics | The Organic Chemistry Tutor" },
+  ],
+  "What nursing is": [
+    { youtube_id: "d0K6EVB1KnU", title: "What do Nurses ACTUALLY do? Common Responsibilities | Lecturio Nursing School Tips | Lecturio Nursing" },
+  ],
+  "History of nursing and professional bodies": [
+    { youtube_id: "B94Zf4Vye3Y", title: "Florence Nightingale: Changing the Field of Nursing - Fast Facts | History | HISTORY" },
+    { youtube_id: "fa6x-7viOu0", title: "NURSING WAS NOT ALWAYS A RESPECTED PROFESSION! | A BRIEF HISTORY OF NURSING | NurseMasterCharlie RN" },
+  ],
+  "Health and illness": [
+    { youtube_id: "OkoZJ6NehIo", title: "Chapter 02 Concepts of Health, Illness, Stress, and Health Promotion | Donna Sadler" },
+  ],
+  "The health care delivery system": [
+    { youtube_id: "d3lem6X1p7A", title: "NUR100 Chapter 2 The Health Care Delivery System | LaReine Smith" },
+  ],
+  "The nursing process: assessment and diagnosis": [
+    { youtube_id: "bRp2L0N7ppI", title: "ADPIE Nursing Process Fundamentals | 5 Steps Made Simple | SimpleNursing" },
+    { youtube_id: "hcpug-GcikI", title: "Nursing Process - Problem Identification/Nursing Diagnosis | Nursing School Explained" },
+  ],
+  "Planning, implementation and evaluation": [
+    { youtube_id: "uWBUEJHA_b0", title: "The Nursing Process 2: Outcomes, Prioritizing, Planning, Implementation and Evaluation | Bright Beats Nursing" },
+  ],
+  "Nursing theories and models": [
+    { youtube_id: "Lr5LqzXpXnU", title: "Nursing Theories and Models | 𝒩𝓊𝓇𝓈𝒾𝓃𝑔 𝑀𝒶𝒹𝑒 𝐸𝒶𝓈𝓎 𝒷𝓎 𝒮𝓇𝑒𝑒" },
+  ],
+  "Values, ethics and the law": [
+    { youtube_id: "CGvjk7hgASQ", title: "Nursing Profession and Ethics - Fundamentals of Nursing | @LevelUpRN | Level Up RN" },
+  ],
+  "Safety, comfort and hygiene": [
+    { youtube_id: "CyczQoe3MiQ", title: "How to Give a Bed Bath (nursing patient care skills) (Nursing Skills) | NURSINGcom" },
+  ],
+  "Feeding and elimination": [
+    { youtube_id: "dd7uspDfsP4", title: "Nutrition, Hydration, & elimination - Fundamentals of Nursing course | Easy Nursing School & NCLEX | Bullet Point Nursing Inc." },
+  ],
+  "Vital signs": [
+    { youtube_id: "gUWJ-6nL5-8", title: "Vital Signs Nursing: Respiratory Rate, Pulse, Blood Pressure, Temperature, Pain, Oxygen | RegisteredNurseRN" },
+  ],
+  "What developmental psychology studies": [
+    { youtube_id: "JSTPYv2HKFc", title: "Developmental Psychology: Why Should I Care? | University of Michigan-Dearborn" },
+    { youtube_id: "eJTIo_MhG3M", title: "Introduction to Developmental Psychology: Piaget’s Stages | Professor Dave Explains" },
+  ],
+  "Principles of growth and development": [
+    { youtube_id: "G3Wes0C92lY", title: "Principles of Growth and Development | RR NURSING ZONE" },
+  ],
+  "Before birth and infancy": [
+    { youtube_id: "t_1RIj-UXMk", title: "Prenatal Development | 5-Minute Psych" },
+    { youtube_id: "jmQBIcOBsh4", title: "Prenatal Development (Intro Psych Tutorial #172) | PsychExamReview" },
+  ],
+  "Childhood": [
+    { youtube_id: "AMon8YicTFY", title: "Lifespan Development: Physical and Cognitive Development in Early Childhood | Understanding Psychology with Dr. Daniel Kaplin" },
+    { youtube_id: "iQj33CgVBQQ", title: "9.1 Physical & Cognitive Development in Middle Childhood | Professor Galvan" },
+  ],
+  "Adolescence": [
+    { youtube_id: "DWKWjpVsGng", title: "Physical development in adolescence | Behavior | MCAT | Khan Academy | khanacademymedicine" },
+    { youtube_id: "z3MnsnOx8NM", title: "Adolescence: Intro Psychology, Development #7 | Sea Lab Psychology" },
+  ],
+  "Adulthood and old age": [
+    { youtube_id: "zPpbzKoYZ4M", title: "Growth and Development of Adolescents, Young Adults, Middle Adults, and Mature Adults | Lecturio Nursing" },
+    { youtube_id: "C0yqD9pFQho", title: "Adulthood and Aging [AP Psychology Unit 6 Topic 5] (6.5) | Mr. Sinn" },
+  ],
+  "Erikson's psychosocial stages": [
+    { youtube_id: "aYCBdZLCDBQ", title: "Erikson’s 8 Stages of Psychosocial Development Explained | Sprouts" },
+  ],
+  "Cognitive and moral development": [
+    { youtube_id: "IhcgYgx7aAA", title: "Piaget's Theory of Cognitive Development | Sprouts" },
+    { youtube_id: "bounwXLkme4", title: "Kohlberg’s 6 Stages of Moral Development | Sprouts" },
+  ],
+  "Theories of learning": [
+    { youtube_id: "XHIhkM1cAv4", title: "Social Learning Theory: Bandura’s Bobo Beatdown Experiments | Sprouts" },
+  ],
+  "Intelligence and individual differences": [
+    { youtube_id: "IVEtnO8DpyY", title: "6 Major Theories of Intelligence Explained 🔥 | Spearman, Gardner, Sternberg, CHC & More | Psychology | THE ASCENT MIND" },
+  ],
+  "Environment, attitudes and health behaviour": [
+    { youtube_id: "x3HWdZ4w3sY", title: "Health Belief and Transtheoretical Models - Fundamentals of Nursing | @LevelUpRN | Level Up RN" },
+  ],
+  "Illness and coping across ages": [
+    { youtube_id: "1nhFacyNwLk", title: "The Hospitalized Child in Nursing | Nexus Nursing Institute" },
+  ],
+  "What health means": [
+    { youtube_id: "eBj4znrDTVE", title: "What is Health? WHO Definition & Dimensions Explained Simply - Concept of Health | AfroNurse Academy | AfroNurse Academy" },
+  ],
+  "Determinants of health": [
+    { youtube_id: "8PH4JYfF4Ns", title: "What Makes Us Healthy? Understanding the Social Determinants of Health | Let's Learn Public Health" },
+  ],
+  "The concept and core values of public health": [
+    { youtube_id: "Y6DPDC_Mf90", title: "What is Public Health? | Let's Learn Public Health" },
+  ],
+  "Levels of prevention": [
+    { youtube_id: "fk8cqO4meKo", title: "An overview of the levels of disease prevention. | Let's Learn Public Health" },
+  ],
+  "History of public health": [
+    { youtube_id: "Wddeu9unc3c", title: "Introduction and History of Public health | Bliss Moyo" },
+    { youtube_id: "EW78MCiqJ8g", title: "History of Public Health - JHSPH Online MPH & JHU History of Medicine Online Program | JHU Online Program in the History of Medicine" },
+  ],
+  "Branches of public health": [
+    { youtube_id: "e6gsk6zGwqk", title: "Public Health Characteristics, Disciplines, & Directions | Alexis Koskan" },
+    { youtube_id: "13g6FKSKIv0", title: "Disciplines of Public Health | Public Health Explained" },
+  ],
+  "Structure of the Nigerian health system": [
+    { youtube_id: "6yWTLs0bCDY", title: "Nigerian Health System Explained | Structure, Governance & Healthcare. PT2. | Dr. Henry Aisagbonhi" },
+  ],
+  "Health agencies and National Health Policy": [
+    { youtube_id: "6yWTLs0bCDY", title: "Nigerian Health System Explained | Structure, Governance & Healthcare. PT2. | Dr. Henry Aisagbonhi" },
+  ],
+  "Primary health care: origin and principles": [
+    { youtube_id: "WGrpCFizRzY", title: "Primary Health Care Explained: Alma-Ata 1978, Principles & Ward Health System | Health Explained" },
+  ],
+  "Components and services of primary health care": [
+    { youtube_id: "ffW-AhhXdyg", title: "PRIMARY HEALTH CARE – THE 8 ELEMENTS | Thomas Ng'ambwaRn" },
+  ],
+  "Community participation and the ward health system": [
+    { youtube_id: "MEq8OAJIXrs", title: "PHC Approach of the Nigerian Health System Explained | Bottom-Up Approach, Prevention...explained | VOICES FROM THE FIELD" },
+  ],
+  "Planning and managing PHC programmes": [
+    { youtube_id: "5YgdIRu1kvI", title: "HEALTHCARE PLANNING CYCLE| HEALTH SYSTEM MANAGEMENT| 7 KEY STEPS IN PLANNING | Ms Winnie Barawa" },
+  ],
+  "Financing, information, law and laboratories": [
+    { youtube_id: "9yw405jE02k", title: "Health systems financing | Bliss Moyo" },
+  ],
+  "Scalars, vectors and adding vectors": [
+    { youtube_id: "EwSHKuSxX_8", title: "Vectors - Basic Introduction - Physics | The Organic Chemistry Tutor" },
+  ],
+  "Components and unit vectors": [
+    { youtube_id: "mf7Cw3_eRw4", title: "3.4 Components of a Vector and Unit Vectors (Intro to Physics) | Real Physics" },
+  ],
+  "Scalar and vector products": [
+    { youtube_id: "0iNrGpwZwog", title: "The Vector Dot Product | Professor Dave Explains" },
+    { youtube_id: "gPnWm-IXoAY", title: "The Vector Cross Product | Professor Dave Explains" },
+  ],
+  "Newton's three laws": [
+    { youtube_id: "g550H4e5FCY", title: "Newton's Law of Motion - First, Second & Third - Physics | The Organic Chemistry Tutor" },
+  ],
+  "Drawing free-body diagrams and inclined planes": [
+    { youtube_id: "52R61aSWHg0", title: "Free Body Diagrams - Tension, Friction, Inclined Planes, & Net Force | The Organic Chemistry Tutor" },
+  ],
+  "Work and kinetic energy": [
+    { youtube_id: "MR8jQZLcHKM", title: "Work and Kinetic Energy - Physics | The Organic Chemistry Tutor" },
+  ],
+  "Potential energy, conservation and power": [
+    { youtube_id: "N7DAqKuSCsk", title: "Conservative & Nonconservative Forces, Kinetic & Potential Energy, Mechanical Energy Conservation | The Organic Chemistry Tutor" },
+    { youtube_id: "_DwG8fukuj4", title: "Conservation of Energy Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Impulse and the force of impacts": [
+    { youtube_id: "FYKoU0sb9ks", title: "Impulse and Momentum - Formulas and Equations - College Physics | The Organic Chemistry Tutor" },
+  ],
+  "Centre of mass": [
+    { youtube_id: "2uszSnvzBEU", title: "Center of Mass Physics Problems - Basic Introduction | The Organic Chemistry Tutor" },
+  ],
+  "Uniform circular motion": [
+    { youtube_id: "IawY86XveQE", title: "Uniform Circular Motion Formulas and Equations - College Physics | The Organic Chemistry Tutor" },
+  ],
+  "Torque and equilibrium": [
+    { youtube_id: "jg4e8W44_E4", title: "Torque, Basic Introduction, Lever Arm, Moment of Force, Simple Machines & Mechanical Advantage | The Organic Chemistry Tutor" },
+  ],
+  "Moment of inertia and angular momentum": [
+    { youtube_id: "WzjIMuf-yuo", title: "Angular Momentum - Basic Introduction, Torque, Inertia, Conservation of Angular Momentum | The Organic Chemistry Tutor" },
+    { youtube_id: "Ic_wFYu8xVs", title: "Inertia - Basic Introduction, Torque, Angular Acceleration, Newton's Second Law, Rotational Motion | The Organic Chemistry Tutor" },
+  ],
+  "Newton's law of gravitation": [
+    { youtube_id: "kxkFaBG6a-A", title: "Newton's Law of Universal Gravitation | Professor Dave Explains" },
+  ],
+  "Orbits, escape velocity and Kepler's laws": [
+    { youtube_id: "NoVCtNvRtRI", title: "Escape Velocity | The Organic Chemistry Tutor" },
+  ],
+  "Superposing Coulomb forces": [
+    { youtube_id: "kCp5yYjo9zE", title: "Coulomb's Law - Net Electric Force & Point Charges | The Organic Chemistry Tutor" },
+  ],
+  "Electric flux and Gauss's law": [
+    { youtube_id: "q1eor6oIuUo", title: "Electric Flux, Gauss's Law & Electric Fields, Through a Cube, Sphere, & Disk, Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Electric potential and potential energy": [
+    { youtube_id: "KoZ61FujkRk", title: "Electric Potential Energy | The Organic Chemistry Tutor" },
+    { youtube_id: "LzKMQByFSLc", title: "Electric Potential | The Organic Chemistry Tutor" },
+  ],
+  "Current, resistance and resistivity": [
+    { youtube_id: "PIJTu8z0-_U", title: "Resistivity and Resistance Formula, Conductivity, Temperature Coefficient, Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Resistors in series and parallel": [
+    { youtube_id: "dEuBykX5_B4", title: "Resistors In Series and Parallel Circuits - Keeping It Simple! | The Organic Chemistry Tutor" },
+  ],
+  "EMF, internal resistance and Kirchhoff's rules": [
+    { youtube_id: "R1QN_0fcZ_8", title: "Internal Resistance of a Battery, EMF, Cell Terminal Voltage, Physics Problems | The Organic Chemistry Tutor" },
+    { youtube_id: "6F_rmZ1nXFQ", title: "Kirchhoff's Voltage Law - KVL Circuits, Loop Rule & Ohm's Law - Series Circuits, Physics | The Organic Chemistry Tutor" },
+  ],
+  "Electrical energy and power": [
+    { youtube_id: "43HjpDquTlU", title: "Electrical Energy & Power! Formulas & Billing (JAMB PHYSICS) | MaxChem5" },
+  ],
+  "Magnetic fields and the force on moving charges": [
+    { youtube_id: "7MBawzone30", title: "Magnetic Force on a Moving Charge In a Magnetic Field | The Organic Chemistry Tutor" },
+  ],
+  "Force on conductors and the motor effect": [
+    { youtube_id: "XWL8963-AuQ", title: "GCSE Physics - Motor Effect - How to Find Force Direction & Strength (2027/28 exams) | Cognito" },
+  ],
+  "Fields made by currents": [
+    { youtube_id: "01bKoCktEPE", title: "Currents Produce Magnetic Fields | Physics with Professor Matt Anderson | M23-09 | Physics with Professor Matt Anderson" },
+  ],
+  "Faraday's and Lenz's laws": [
+    { youtube_id: "LDOa7UdfcMQ", title: "Faraday's Law of Electromagnetic Induction, Magnetic Flux & Induced EMF - Physics & Electromagnetism | The Organic Chemistry Tutor" },
+  ],
+  "Transformers and power transmission": [
+    { youtube_id: "GJm-FOMeG4E", title: "Transformers Physics Problems - Voltage, Current & Power Calculations - Electromagnetic Induction | The Organic Chemistry Tutor" },
+  ],
+  "Alternating current and reactance": [
+    { youtube_id: "ZOn0L42cyFE", title: "Capacitive Reactance, Impedance, Power Factor, AC Circuits, Physics | The Organic Chemistry Tutor" },
+    { youtube_id: "5uftqyvUKSc", title: "Inductive Reactance, Impedance, & Power Factor - AC Circuits - Physics | The Organic Chemistry Tutor" },
+  ],
+  "Capacitors in combination and stored energy": [
+    { youtube_id: "fe1n5Uk-pc8", title: "JAMB/WAEC Physics 2027 EP 9 - Capacitors; Series, Parallel, Energy Stored + Likely Exam Questions | O3SCHOOLS" },
+  ],
+  "Parallel plates and dielectrics": [
+    { youtube_id: "rkntp3_cZl4", title: "Dielectrics in capacitors | Circuits | Physics | Khan Academy | khanacademymedicine" },
+  ],
+  "Temperature and temperature scales": [
+    { youtube_id: "4cM0ollAhKM", title: "Converting Between Temperature Scales (Celsius, Fahrenheit, and Kelvin) | Professor Dave Explains" },
+    { youtube_id: "skDH-cj-QIs", title: "Temperature Conversion | How to convert Temperature Scales | JAMB Physics #jamb #physics #putme | Excellence Academy" },
+  ],
+  "Heat capacity, latent heat and expansion": [
+    { youtube_id: "dxtz2POUTJE", title: "Latent Heat of Fusion and Vaporization, Specific Heat Capacity & Calorimetry - Physics | The Organic Chemistry Tutor" },
+  ],
+  "Transfer of heat: conduction, convection and radiation": [
+    { youtube_id: "bRZwzy0xvhM", title: "Heat Transfer - Conduction, Convection, and Radiation | The Organic Chemistry Tutor" },
+  ],
+  "The first law of thermodynamics": [
+    { youtube_id: "7Siv2NNCFag", title: "First Law of Thermodynamics, Basic Introduction, Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Thermodynamic processes": [
+    { youtube_id: "3QMfZZs-Vm0", title: "Thermodynamic Processes (Animation) | KINETIC SCHOOL" },
+  ],
+  "Heat engines, the second law and entropy": [
+    { youtube_id: "X3cuxQEc2gs", title: "Heat Engines - 2nd Law of Thermodynamics | Thermodynamics | (Solved examples) | Question Solutions" },
+    { youtube_id: "DWiCaDPM7Hk", title: "Second Law of Thermodynamics - Heat Energy, Entropy & Spontaneous Processes | The Organic Chemistry Tutor" },
+  ],
+  "Kinetic theory and mean free path": [
+    { youtube_id: "eYmFB4S39Vc", title: "Mean free path | Kinetic theory | Grade 11 | Physics | Khan Academy | Khan Academy India - English" },
+  ],
+  "Elasticity: stress, strain and Young's modulus": [
+    { youtube_id: "HALbtyDUjp0", title: "Elasticity & Hooke's Law - Intro to Young's Modulus, Stress & Strain, Elastic & Proportional Limit | The Organic Chemistry Tutor" },
+  ],
+  "Pressure in fluids and Pascal's principle": [
+    { youtube_id: "MZ6GCH2nLy0", title: "Pascal's Principle, Hydraulic Lift System, Pascal's Law of Pressure, Fluid Mechanics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Archimedes' principle and flotation": [
+    { youtube_id: "_p-hwElkrlk", title: "Archimedes Principle | Manocha Academy" },
+  ],
+  "Continuity and Bernoulli's equation": [
+    { youtube_id: "DW4rItB20h4", title: "Understanding Bernoulli's Equation | The Efficient Engineer" },
+    { youtube_id: "DxX6XLEdcAw", title: "Continuity Equation, Volume Flow Rate & Mass Flow Rate Physics Problems | The Organic Chemistry Tutor" },
+  ],
+  "Surface tension and capillarity": [
+    { youtube_id: "WBk7mGb7TKw", title: "Surface Tension of Water, Capillary Action, Cohesive and Adhesive Forces - Work & Potential Energy | The Organic Chemistry Tutor" },
+  ],
+  "What happens in a practical class": [
+    { youtube_id: "WfgvCwuPPZE", title: "Practical 1 - Introduction to Laboratory Safety (Group 5) | Nurul Ain" },
+    { youtube_id: "XnLlGpWpDgw", title: "BASIC PHYSICS LABORATORY RULES | Shule Moja" },
+  ],
+  "Quantities, units and prefixes": [
+    { youtube_id: "9EHlO2-6ijY", title: "Prefixes and Scientific Notation | Physics - Basics | Physics Lab" },
+  ],
+  "Choosing an instrument for length": [
+    { youtube_id: "s3j66-YsH7M", title: "JAMB 2027 PHYSICS 🔥 MEASUREMENT OF LENGTH | METER RULE, VERNIER CALIPER & MICROMETER | D'H2O SPIRIT" },
+  ],
+  "Measuring mass, time and temperature": [
+    { youtube_id: "jVLaeiUKpk4", title: "Measurement Of Mass, Length And Time (SS 1, JAMB Tutorial, WAEC, NECO, Post-UTME, NABTEB) | Klacify Academy" },
+  ],
+  "How wrong can a reading be?": [
+    { youtube_id: "Chi-ju6ityc", title: "A Level Physics Revision: All of Uncertainties (in under 11 minutes!) | ZPhysics" },
+  ],
+  "Your first graph": [
+    { youtube_id: "K-Ix3gWBGsc", title: "Practical Physics (PHY 107): How to Plot a Graph Within 5 Minutes | GMAETS —41" },
+    { youtube_id: "6OyDBEpyGvE", title: "How to Plot a Physics Graph | Line of Best Fit, Slope & Graph Analysis | Alpha Beta Tutorials" },
+  ],
+  "Friction between two surfaces": [
+    { youtube_id: "qwKUb_fN-Go", title: "Class 11 Coefficient of friction using an inclined plane physics practical experiment | ALL ABOUT SCIENCE" },
+    { youtube_id: "gt8mr6pFSFE", title: "Measuring the Static Coefficient of Friction - Mini Lab Activity | JEMdevelopers" },
+  ],
+  "Acceleration and free fall": [
+    { youtube_id: "fcT_zUb3wis", title: "A-level Physics Core Practical: Finding a value for g using a free fall method | NUSTEM" },
+  ],
+  "Centre of gravity and balance": [
+    { youtube_id: "9AANAbENkYs", title: "Centre of Gravity of Irregular shaped Lamina | Circle Academy Lahore Iftikhar ul Hassan" },
+  ],
+  "Stretching a wire: Young's modulus": [
+    { youtube_id: "Eqjfw56tV1Q", title: "Young Modulus - Physics A-level Required Practical | Malmesbury Education" },
+  ],
+  "The loaded metre rule": [
+    { youtube_id: "DO0p8w8E9CA", title: "WASSCE 2022 PHYSICS PRACTICAL - CANTILEVER | Alpha Beta Tutorials" },
+    { youtube_id: "81jc7F2lSh4", title: "LOADED CANTILEVER//LIVE PRACTICAL DEMONSTRATION//EXPERIMENT M6 | GMAETS —41" },
+  ],
+  "Heat capacity by the method of mixtures": [
+    { youtube_id: "DPoJjXusPLE", title: "Experiment to Determine the Specific Heat Capacity of a Solid by the Method of Mixtures | Alpha Beta Tutorials" },
+  ],
+  "Cooling curves": [
+    { youtube_id: "IC3ep0UExNA", title: "Cooling Curve of a liquid experiment - F-J's Physics - Corona Busters | Anthony Francis-Jones" },
+  ],
+  "Surface tension by capillary rise": [
+    { youtube_id: "Cn9TK_ZtZeM", title: "Surface Tension - MeitY OLabs | amritacreate" },
+  ],
+  "Refraction through a glass block": [
+    { youtube_id: "GdndqRYk-Zs", title: "WASSCE 2024/2022 PHYSICS PRACTICAL - REFRACTION THROUGH GLASS PRISM | Alpha Beta Tutorials" },
+    { youtube_id: "NPuu1xleDQE", title: "PRACTICAL: Experiment on light refraction with a glass block and optical pins - Physics Rox | Physics Rox by Ms Hoo" },
+  ],
+  "Focal length of a converging lens": [
+    { youtube_id: "YAdahgJykCU", title: "EXPERIMENT TO DETERMINE THE FOCAL LENGTH OF A CONVERGING LENS - PHYSICS PRACTICAL | Alpha Beta Tutorials" },
+  ],
+  "Speed of sound with a resonance tube": [
+    { youtube_id: "faelk7eH02U", title: "Determination Of Velocity Of Sound In Air Using Resonance Tube | PHYSICS | EZEANYA Chetanna Emmanuel" },
+  ],
+  "Reading electrical meters": [
+    { youtube_id: "Ex5z-xVeF98", title: "How to find Ammeter and Voltmeter reading | How are ammeter and voltmeter connected-Kisembo Academy | Kisembo Physics And Math" },
+  ],
+  "The oscilloscope": [
+    { youtube_id: "lSHAE_Y6snc", title: "Oscilloscope Tutorial (Basics 101) | TheGeekPub" },
+    { youtube_id: "4RhxS1x18Ss", title: "Oscilloscope - PERIOD 👉 FREQUENCY - sinewave AC voltage Hertz - Electricity - PCCL | PCCL Physique Chimie Collège Lycée" },
+  ],
+  "Before you start: planning and safety": [
+    { youtube_id: "YpPaC7gWPyY", title: "How to plan an investigation IGCSE Physics paper 6 revision, tips and tricks | IGCSE Matrix" },
+  ],
+  "Vernier caliper and micrometer": [
+    { youtube_id: "PoOnQL52mvc", title: "How to read a micrometer screw gauge. | HighMark Mp tutor" },
+  ],
+  "Tables and significant figures": [
+    { youtube_id: "l2yuDvwYq5g", title: "Significant Figures - A Fast Review! | The Organic Chemistry Tutor" },
+  ],
+  "Random and systematic errors": [
+    { youtube_id: "huDRfgbc1HA", title: "Random and systematic error explained: from fizzics.org | Fizzics Organisation" },
+    { youtube_id: "DBDl6OOxyck", title: "GCSE Science Revision \"Systematic Errors\" | Freesciencelessons" },
+  ],
+  "Uncertainty and percentage error": [
+    { youtube_id: "b881nOem4vg", title: "Percent Uncertainty In Measurement | The Organic Chemistry Tutor" },
+  ],
+  "Combining uncertainties": [
+    { youtube_id: "boOBAMdwqQE", title: "Combining Uncertainties - WORKED EXAMPLE - A Level Physics | Physics Online" },
+  ],
+  "Plotting a graph": [
+    { youtube_id: "pauSIqduXzs", title: "HOW TO PLOT A GRAPH IN PHYSICS PRACTICAL | Alpha Beta Tutorials" },
+  ],
+  "Gradient, intercept and area": [
+    { youtube_id: "rsQJfOCWDTU", title: "University practical physics (determination of slope and intercept from equations) | Authority Educational Consult" },
+  ],
+  "Turning curves into straight lines": [
+    { youtube_id: "HdtZnthhc38", title: "Linearizing graphs to establish relationships between variables | PhysicsHigh" },
+  ],
+  "The simple pendulum: finding g": [
+    { youtube_id: "uS8bxBi4TSQ", title: "WASSCE PHYSICS PRACTICAL - SIMPLE PENDULUM | Alpha Beta Tutorials" },
+  ],
+  "Springs and Hooke's law": [
+    { youtube_id: "E3GIQkAYiKQ", title: "Hooke's Law: GCSE Practical Demonstration and Analysis | Science4Breakfast" },
+  ],
+  "Density, moments and viscosity": [
+    { youtube_id: "8YSHbxoCRPo", title: "Viscosity of a Liquid (Extension) - OCR PAG 1.2 PRACTICAL - A Level Physics | Physics Online" },
+    { youtube_id: "Uv8LzlaYCnc", title: "How a falling ball measures viscosity | A-level Physics | InkLearning" },
+  ],
+  "Ohm's law and resistivity": [
+    { youtube_id: "gtpPsyQ7dD4", title: "Measuring the Resistivity of a Wire - PRACTICAL - A Level Physics | Physics Online" },
+  ],
+  "Cells, metre bridge and potentiometer": [
+    { youtube_id: "gjoOBo7fhVU", title: "POTENTIOMETER, WHEATSTONE BRIDGE AND METER BRIDGE ( Explained)|Physics With Ben | Physics With Ben." },
+  ],
+  "Capacitor discharge": [
+    { youtube_id: "J4swp-cm9Qk", title: "A-level Physics Core Practical: Capacitor Discharge | NUSTEM" },
+    { youtube_id: "h1ibhVpPow4", title: "A Level Physics: Capacitor Discharge Experiment | ZPhysics" },
+  ],
+  "Modelling radioactive decay": [
+    { youtube_id: "SU_Us8-oHXg", title: "Simulating radioactive decay using a set of dice | Simon Lloyd" },
+  ],
+  "Drawing a conclusion": [
+    { youtube_id: "fT_Vt0w5Ic4", title: "Lab report conclusion sections | Swanson Does Science" },
+  ],
+  "Writing the practical report": [
+    { youtube_id: "CNlzC35l2KQ", title: "1.1 How to write a lab report | Physics In Five" },
+  ],
+  "What physiology studies and homeostasis": [
+    { youtube_id: "Iz0Q9nTZCw4", title: "Homeostasis and Negative/Positive Feedback | Amoeba Sisters" },
+    { youtube_id: "UHOBCXUir4k", title: "Physiology Chapter 1 | Introduction to Physiology & Homeostasis Explained | MedicoMedics" },
+  ],
+  "Body fluid compartments": [
+    { youtube_id: "v3BTWpNTyLU", title: "Body Fluid Compartments | ICF | ECF | General Physiology | Byte Size Med" },
+  ],
+  "The cell and its organelles": [
+    { youtube_id: "LiR0wNi1JHg", title: "Cell Organelles - Explained in a way that finally makes sense! | Siebert Science" },
+  ],
+  "Structure of the cell membrane": [
+    { youtube_id: "SsFqmYATM3k", title: "Cell Membrane Structure & Functions || Membrane Lipids, Membrane Proteins and Carbohydrates | Nonstop Neuron" },
+  ],
+  "Diffusion and osmosis": [
+    { youtube_id: "hsG2IzLGotY", title: "Cell Membrane Transport (Passive & Active) Diffusion, Osmosis, Hydrostatic Oncotic Pressure Colloid | RegisteredNurseRN" },
+    { youtube_id: "aubZU0iWtgI", title: "Diffusion and osmosis | Membranes and transport | Biology | Khan Academy | Khan Academy" },
+  ],
+  "Active transport and vesicular transport": [
+    { youtube_id: "EVJSZcRWEPI", title: "Sodium Potassium Pump - Active Transport | The Organic Chemistry Tutor" },
+  ],
+  "Composition and functions of blood": [
+    { youtube_id: "yj7bfZKlIp8", title: "The Composition and Function of Blood | Professor Dave Explains" },
+  ],
+  "Red blood cells and haemoglobin": [
+    { youtube_id: "MWv0vRewgoA", title: "Red Blood Cell Structure and Function | Anatomy and Physiology | Interactive Biology" },
+  ],
+  "Making and destroying red cells": [
+    { youtube_id: "cATQFej6oAc", title: "Haematology - Red Blood Cell Life Cycle | Armando Hasudungan" },
+  ],
+  "Anaemia": [
+    { youtube_id: "Vh1LZlLCfkU", title: "Anaemia (anemia) - classification (microcytic, normocytic and macrocytic) and pathophysiology | Armando Hasudungan" },
+  ],
+  "White blood cells": [
+    { youtube_id: "MHdVJZUfeR4", title: "White Blood Cells Introduction (aka Leukocytes) | How they Work | Interactive Biology" },
+  ],
+  "Platelets and haemostasis": [
+    { youtube_id: "ZcoEajlESiI", title: "Blood Clotting (Hemostasis) | Dr Matt & Dr Mike" },
+    { youtube_id: "8FTuOjO7j-s", title: "Hemostasis and the Clotting Cascade (Why Vitamin K & Calcium are important!) | Dr Matt & Dr Mike" },
+  ],
+  "Blood clotting and fibrinolysis": [
+    { youtube_id: "buqYpkR5hKc", title: "Coagulation Cascade and Fibrinolysis - clotting factors, regulation and control mechanism | Armando Hasudungan" },
+  ],
+  "ABO and Rhesus blood groups": [
+    { youtube_id: "nP-HQPZ8-0I", title: "Blood Types (ABO and Rh) - Antigens and Antibodies | Siebert Science" },
+  ],
+  "Introduction to immunity": [
+    { youtube_id: "gR84OJ_EGxk", title: "Introduction to the immune system | Osmosis from Elsevier" },
+  ],
+  "Meaning and history of tort": [
+    { youtube_id: "KolPwcHLBoY", title: "Law of tort 1. History of tort simplified. | Voices of the Bar" },
+  ],
+  "Aims and interests protected": [
+    { youtube_id: "RXMXRwciCkI", title: "015 What is the purpose of the Law of Torts, and what does it seek to protect | Tort Law | BA LLB | Kaizer Mehta" },
+  ],
+  "Elements of tortious liability": [
+    { youtube_id: "RfCO6JpNxuw", title: "Introduction to the Law of Tort | The Law Academy" },
+  ],
+  "Assault and battery": [
+    { youtube_id: "AkyZ5xx6k6k", title: "Intentional Torts: Assault and Battery | Publius No.86" },
+  ],
+  "False imprisonment": [
+    { youtube_id: "iQbf5M27aeM", title: "Law of Tort Episode 4: False Imprisonment | The Law GH" },
+  ],
+  "Intentional harm: Wilkinson v Downton": [
+    { youtube_id: "SECeMOsFLi8", title: "Law of Tort episode 6: Wilkinson V Downton | The Law GH" },
+  ],
+  "Trespass to land": [
+    { youtube_id: "Vo2rOuq_mPI", title: "Law of Tort Episode 7: Trespass to Land | The Law GH" },
+  ],
+  "Trespass to goods": [
+    { youtube_id: "fId_xxS_OJ0", title: "TRESPASS TO GOODS .TORT LAW 1. | THE LEGAL CHARITY" },
+  ],
+  "Conversion and detinue": [
+    { youtube_id: "3VFvA2ka3qA", title: "CONVERSION AND DETINUE DIFFERENTIATED. TRESSPASS TO GOODS .TORT LAW 1. | THE LEGAL CHARITY" },
+  ],
+  "Negligence and the duty of care": [
+    { youtube_id: "Kpmyupo4RD0", title: "Introduction to Negligence | Law of Tort | The Law Academy" },
+  ],
+  "Breach and the standard of care": [
+    { youtube_id: "rtXnhoG4ius", title: "The Standard of Care | The Law of Tort | The Law Academy" },
+  ],
+  "Proof of negligence and res ipsa loquitur": [
+    { youtube_id: "ZfI1l5e2ug8", title: "Negligence in Tort Law: Res Ipsa Loquitur and Negligence Per Se | LawShelf" },
+  ],
+  "Causation and remoteness of damage": [
+    { youtube_id: "0JOGfhBwjVg", title: "Law of torts 2. Causation and remoteness. | Voices of the Bar" },
+  ],
+  "Nervous shock, contributory negligence and damages": [
+    { youtube_id: "segdhHqKjgw", title: "Contributory negligence | The Law Teacher" },
+  ],
+  "Occupiers' liability": [
+    { youtube_id: "E2wddtRQsA0", title: "Occupiers' Liability | BAR TALK WITH OLA!" },
+  ],
+  "Purpose of criminal law and the idea of a crime": [
+    { youtube_id: "aWhYe5PHWZg", title: "Nature of Crime & Criminal Law Explained | Criminal Law Lecture for Law Students | KING'S ADVOCATE NETWORK" },
+    { youtube_id: "j6W0DxGQzeU", title: "The purpose of criminal law | Mutyaba Conrad" },
+  ],
+  "History and sources of Nigerian criminal law": [
+    { youtube_id: "rnLyEK1Ted0", title: "HISTORY OF THE NIGERIA CRIMINAL LAW | ABOLITION OF UNWRITTEN CUSTOMARY LAW | Japheth Okaka" },
+  ],
+  "Fundamental principles and constitutional safeguards": [
+    { youtube_id: "0hWf5txKneo", title: "The Burden of Proof | Criminal Law | The Law Academy" },
+    { youtube_id: "lLSxE3cfdW4", title: "The Principle of Legality: Nullum Crimen Sine Lege — Criminal Law I (UNAM LLB) | Unit 4 | Namibian Law Explained" },
+  ],
+  "Classification of offences": [
+    { youtube_id: "Ris_iEtnFjU", title: "CLASSIFICATION OF OFFENCES | Japheth Okaka" },
+  ],
+  "Actus reus: conduct, omissions and causation": [
+    { youtube_id: "6teiGAJSoL8", title: "Actus Reus Explained: Conduct, Omissions & Causation | SQE & PGDL Criminal Law | LexIntellect" },
+  ],
+  "Mens rea: intention, recklessness and negligence": [
+    { youtube_id: "eWs1Cm45buQ", title: "Mens Rea Explained | Intention, Recklessness & Negligence Simplified | CLPS Criminal Law Lecture | Centre For Legal & Professional Studies" },
+  ],
+  "Strict liability": [
+    { youtube_id: "3ZMH-_0OGCs", title: "Strict Liability | Criminal Law | The Law Academy" },
+  ],
+  "General principles of responsibility: accident and mistake": [
+    { youtube_id: "M-NnpoJo2WY", title: "SECTION 24 CRIMINAL CODE EXPLAINED | Involuntary Acts, Accident & Exceptions | KING'S ADVOCATE NETWORK" },
+  ],
+  "Infancy, insanity and intoxication": [
+    { youtube_id: "BlA0mQZI4c8", title: "M’Naghten’s Case Explained: The Insanity Defence | JurisPediaCases" },
+  ],
+  "Compulsion, self-defence and provocation": [
+    { youtube_id: "acYqNlQ2ht0", title: "Criminal Law - Self Defence | William Pattinson" },
+  ],
+  "Parties to an offence": [
+    { youtube_id: "vY4lUzJolf8", title: "PARTIES TO OFFENCES- CRIMINAL LAW IN NIGERIA | Ori David Consult" },
+  ],
+  "Corporate criminal liability": [
+    { youtube_id: "yyVm1Mqs2NM", title: "CORPORATE CRIMINAL LIABILITY (Criminal Law) | LSA Academy" },
+  ],
+  "Homicide: unlawful killing, murder and manslaughter": [
+    { youtube_id: "krclyli0vNk", title: "Murder and Manslaughter | Criminal Law Full Lecture | The Business Academy" },
+  ],
+  "Assault, wounding and grievous harm": [
+    { youtube_id: "OotrAy9TXAg", title: "Law - Section 20 wounding and grievous bodily harm | TimmyMac Law & Politics" },
+  ],
+  "Sexual and other serious offences against the person": [
+    { youtube_id: "IYWh6g2Xj8k", title: "\"Consent Can Be Withdrawn\": The Legal Truth About Rape in Nigeria | You & The Law | Ogtv Abeokuta" },
+  ],
 };
 export function curatedVideosForLesson(title: string): LessonVideo[] {
   return (SOURCES[title.trim()] ?? []).map((v) => ({
