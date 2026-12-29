@@ -612,7 +612,7 @@
    },
    {
     "type": "paragraph",
-    "text": "A practical check is that the centroid of a composite shape must lie within the limits of the parts, and closer to the larger part. If a calculated value falls outside the outline for a shape without holes, look for a sign error or a wrong reference distance."
+    "text": "A practical check is that the centroid of a composite shape must lie within the limits of the parts, and closer to the larger part. If a calculated value falls outside those limits, look for a sign error or a wrong reference distance. For an L or C shape the centroid can lie in the open space beside the material, and that is not a mistake."
    },
    {
     "type": "callout",
@@ -1201,7 +1201,7 @@
    },
    {
     "type": "checkpoint",
-    "question": "Kinetic energy of a body is doubled in speed. Its energy is",
+    "question": "The speed of a body is doubled. Its kinetic energy is",
     "options": [
      "doubled",
      "four times as large",

@@ -1058,7 +1058,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Current divided by voltage gives conductance instead.",
+    "0": "The real part of admittance is the conductance.",
     "1": "B in G + jB.",
     "2": "The real part of impedance is the resistance.",
     "3": "That is conductance of a pure resistor."

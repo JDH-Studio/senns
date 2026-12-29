@@ -354,7 +354,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This ignores a factor.",
+    "0": "This is the value of g, not a height.",
     "1": "p over rho g.",
     "2": "This inverts the relation.",
     "3": "This answer leaves out the value of g."
@@ -994,7 +994,7 @@
    "option_explanations": {
     "0": "This multiplies by the root instead.",
     "1": "Root of 1/16.",
-    "2": "Speeds scale with length.",
+    "2": "Speeds scale with the square root of the length ratio.",
     "3": "This uses the full length ratio."
    },
    "solution": {
@@ -1102,7 +1102,7 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "This omits g and density.",
+    "0": "This leaves out g.",
     "1": "This is ten times too small.",
     "2": "rho g Q H.",
     "3": "This doubles the flow."
