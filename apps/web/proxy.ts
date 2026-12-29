@@ -19,7 +19,7 @@ export async function proxy(request: NextRequest) {
   // before Server Components read cookies that they cannot persist themselves.
   const hasSessionCookie = request.cookies.getAll().some(({ name }) => /^sb-.+-auth-token(?:\.\d+)?$/.test(name));
   if (!hasSessionCookie && pathname === "/home") return NextResponse.rewrite(new URL("/welcome", request.url));
-  if (!hasSessionCookie && (["/", "/welcome", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/offline", "/q"].includes(request.nextUrl.pathname)
+  if (!hasSessionCookie && (["/", "/welcome", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/delete-account", "/offline", "/q"].includes(request.nextUrl.pathname)
     || request.nextUrl.pathname.startsWith("/q/") || request.nextUrl.pathname.startsWith("/i/"))) return NextResponse.next();
   return updateSession(request);
 }

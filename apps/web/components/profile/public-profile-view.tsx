@@ -10,6 +10,7 @@ import { Avatar } from "@/components/ui/avatar";
 import { OnlineAvatar } from "@/components/ui/online-avatar";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ReportPerson } from "@/components/profile/report-person";
 import { Group, IconLead, Row, RowValue, Screen } from "@/components/ui/list";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
 
@@ -37,10 +38,10 @@ export function PublicProfileView({ userId }: { userId: string }) {
   if (profile.isError) return isApiError(profile.error, "NOT_FOUND")
     ? <Screen narrow><EmptyState title="Profile unavailable" description="This profile is no longer available to view." /></Screen>
     : <ErrorState error={profile.error} onRetry={() => void profile.refetch()} />;
-  return <PublicProfileContent profile={profile.data} actions={<ProfileFriendAction userId={profile.data.id} />} />;
+  return <PublicProfileContent profile={profile.data} actions={<ProfileFriendAction userId={profile.data.id} name={profile.data.display_name} username={profile.data.username} />} />;
 }
 
-function ProfileFriendAction({ userId }: { userId: string }) {
+function ProfileFriendAction({ userId, name, username }: { userId: string; name: string; username: string | null }) {
   const viewer = useProfile();
   const friends = useFriends();
   const action = useFriendAction();
@@ -56,6 +57,8 @@ function ProfileFriendAction({ userId }: { userId: string }) {
           <Button variant="outline" loading={action.isPending} onClick={() => action.mutate({ userId, action: person.incoming ? "decline" : "cancel" })}>{person.incoming ? "Decline" : "Cancel request"}</Button>
         </> : <Button disabled={!ready} loading={action.isPending} onClick={() => action.mutate({ userId, action: "request" })}><UserPlus size={16} aria-hidden />Add friend</Button>}
     </div>
+    <ReportPerson person={{ id: userId, name, username }} blocking={action.isPending} blockError={action.error}
+      onBlock={ready && person?.state !== "blocked" ? () => action.mutate({ userId, action: "block" }) : undefined} />
     <InlineError error={action.error ?? viewer.error ?? friends.error} />
     {action.isSuccess ? <p role="status" className="text-xs text-ink-muted">{action.variables?.action === "request" ? "Friend request sent" : "Friendship updated"}</p> : null}
   </div>;

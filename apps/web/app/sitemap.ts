@@ -8,5 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/sign-up` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/privacy` },
+    { url: `${SITE_URL}/delete-account` },
   ];
 }
