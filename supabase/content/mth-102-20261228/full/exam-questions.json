@@ -1,0 +1,1424 @@
+{
+ "id": "mth-102-exam-questions",
+ "courseCode": "MTH 102",
+ "courseLabel": "Elementary Mathematics II",
+ "kind": "practice",
+ "title": "MTH 102 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for MTH 102",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "mth-102-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The domain of √(x + 2) is",
+   "options": [
+    "x ≥ −2",
+    "x ≥ 2",
+    "x > 0",
+    "all real x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The inside must be non-negative.",
+    "1": "This has the wrong sign on the boundary value of 2.",
+    "2": "Negative values down to −2 are allowed as well.",
+    "3": "The square root fails when x + 2 is negative."
+   },
+   "solution": {
+    "text": "The inside must be non-negative.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "If f(x) = x + 3 and g(x) = 2x, then f(g(2)) is",
+   "options": [
+    "5",
+    "7",
+    "12",
+    "10"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This adds 3 to 2 and ignores the doubling.",
+    "1": "g(2) = 4, f(4) = 7.",
+    "2": "This doubles after adding, which is g of f.",
+    "3": "This is just 2 times 5, the wrong order."
+   },
+   "solution": {
+    "text": "g(2) = 4, f(4) = 7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The range of f(x) = x² for real x is",
+   "options": [
+    "y > 0",
+    "y ≥ 0",
+    "all real y",
+    "y ≤ 0"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Zero is included, since f(0) equals zero.",
+    "1": "Squares are not negative.",
+    "2": "A square is never negative for real x.",
+    "3": "Squares are zero or positive, not negative."
+   },
+   "solution": {
+    "text": "Squares are not negative.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "The limit of (x² − 1)/(x − 1) as x → 1 is",
+   "options": [
+    "0",
+    "undefined",
+    "2",
+    "1"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Substituting gives zero over zero, so simplify first.",
+    "1": "The expression simplifies to x + 1, which has a limit.",
+    "2": "Simplify to x + 1.",
+    "3": "This forgets to add one after cancelling the factor."
+   },
+   "solution": {
+    "text": "Simplify to x + 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The limit of (2x + 5)/(x − 1) as x → ∞ is",
+   "options": [
+    "2",
+    "5",
+    "−5",
+    "∞"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Divide by x.",
+    "1": "This ignores the denominator's x term.",
+    "2": "That is at x = 0.",
+    "3": "The top and bottom grow at the same rate."
+   },
+   "solution": {
+    "text": "Divide by x.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The limit of sin x / x as x → 0 (radians) is",
+   "options": [
+    "1",
+    "π",
+    "∞",
+    "0"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Standard limit.",
+    "1": "π is where sin x is zero, not this limit.",
+    "2": "The ratio stays close to one, not huge.",
+    "3": "Although sin x tends to zero, so does x."
+   },
+   "solution": {
+    "text": "Standard limit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "f is continuous at a if",
+   "options": [
+    "f(a) is defined only",
+    "f is positive at a",
+    "the limit exists only",
+    "the limit at a equals f(a)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Being defined alone does not stop a jump.",
+    "1": "The sign of f(a) has nothing to do with it.",
+    "2": "The limit must also equal the value there.",
+    "3": "And both exist."
+   },
+   "solution": {
+    "text": "And both exist.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "f(x) = (x² − 16)/(x − 4) for x ≠ 4. Which value of f(4) makes f continuous at 4?",
+   "options": [
+    "8",
+    "16",
+    "0",
+    "4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Limit of x + 4.",
+    "1": "This is 4 squared, not the limit of the fraction.",
+    "2": "Zero is the numerator's value, not the limit.",
+    "3": "This forgets to add 4 after cancelling x − 4."
+   },
+   "solution": {
+    "text": "Limit of x + 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The function 1/(x − 2) is discontinuous at",
+   "options": [
+    "x = −2",
+    "nowhere",
+    "x = 0",
+    "x = 2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "At x = −2 the denominator is −4, so it is fine.",
+    "1": "The denominator becomes zero at one point.",
+    "2": "At zero the function equals −1/2 and is fine.",
+    "3": "The denominator is zero."
+   },
+   "solution": {
+    "text": "The denominator is zero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The derivative of x⁵ is",
+   "options": [
+    "x⁴",
+    "5x⁵",
+    "5x⁴",
+    "x⁶/6"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The power must be multiplied in front.",
+    "1": "The power should fall by one, not stay.",
+    "2": "Power rule.",
+    "3": "That is the integral, not the derivative."
+   },
+   "solution": {
+    "text": "Power rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The derivative of a constant is",
+   "options": [
+    "1",
+    "0",
+    "the constant",
+    "undefined"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A constant never changes, so the rate is zero.",
+    "1": "It does not change.",
+    "2": "The constant itself is not its rate of change.",
+    "3": "A constant function is smooth and has a derivative."
+   },
+   "solution": {
+    "text": "It does not change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "d/dx of (x + 1)(x − 1) is",
+   "options": [
+    "0",
+    "2x − 1",
+    "2x",
+    "x"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The product is x² − 1, which does change with x.",
+    "1": "The derivative of the constant −1 is zero.",
+    "2": "It equals x² − 1.",
+    "3": "The squared term differentiates to 2x, not x."
+   },
+   "solution": {
+    "text": "It equals x² − 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "d/dx of x sin x is",
+   "options": [
+    "sin x + x cos x",
+    "cos x",
+    "x cos x",
+    "sin x − x cos x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Product rule.",
+    "1": "This differentiates each factor and multiplies them.",
+    "2": "This misses the term from differentiating x.",
+    "3": "The product rule adds the two terms, not subtracts."
+   },
+   "solution": {
+    "text": "Product rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "d/dx of sin x / x is",
+   "options": [
+    "cos x / x²",
+    "(sin x − x cos x)/x²",
+    "cos x",
+    "(x cos x − sin x)/x²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This differentiates top and bottom separately.",
+    "1": "The numerator is in the wrong order, changing sign.",
+    "2": "This ignores the x in the denominator completely.",
+    "3": "Quotient rule."
+   },
+   "solution": {
+    "text": "Quotient rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "d/dx of (2x + 3)⁴ is",
+   "options": [
+    "8(2x + 3)⁴",
+    "2(2x + 3)³",
+    "4(2x + 3)³",
+    "8(2x + 3)³"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The power must fall to three after differentiating.",
+    "1": "The derivative of the inside is 2, times 4.",
+    "2": "This forgets the factor 2 from the inside.",
+    "3": "Chain rule."
+   },
+   "solution": {
+    "text": "Chain rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "d/dx of sin 3x is",
+   "options": [
+    "3 cos 3x",
+    "−3 cos 3x",
+    "cos 3x",
+    "3 sin 3x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Chain rule.",
+    "1": "The derivative of sine is positive cosine.",
+    "2": "The factor 3 from the inside is missing.",
+    "3": "The function must change from sine to cosine."
+   },
+   "solution": {
+    "text": "Chain rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "d/dx of ln(5x) for x > 0 is",
+   "options": [
+    "5 ln x",
+    "1/x",
+    "1/(5x)",
+    "5/x"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The 5 does not multiply the logarithm here.",
+    "1": "5 cancels.",
+    "2": "The chain rule adds a factor of 5 on top.",
+    "3": "The 5 cancels, leaving only one over x."
+   },
+   "solution": {
+    "text": "5 cancels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "d/dx of tan x is",
+   "options": [
+    "sec² x",
+    "−sec² x",
+    "cot x",
+    "sec x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Standard result.",
+    "1": "The sign is positive for tan x.",
+    "2": "Cot x is the reciprocal of tan, not its rate.",
+    "3": "The secant must be squared to be correct."
+   },
+   "solution": {
+    "text": "Standard result.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "For x² + y² = 4, dy/dx is",
+   "options": [
+    "x/y",
+    "2x + 2y",
+    "−x/y",
+    "−y/x"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The sign is wrong: y falls as x rises here.",
+    "1": "This is the derivative of the left side only.",
+    "2": "Implicit differentiation.",
+    "3": "The x and y are the wrong way round."
+   },
+   "solution": {
+    "text": "Implicit differentiation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "The derivative of position with respect to time is",
+   "options": [
+    "acceleration",
+    "distance",
+    "velocity",
+    "momentum"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Acceleration is the second derivative of position.",
+    "1": "Distance is not a rate of position change.",
+    "2": "Rate of change.",
+    "3": "Momentum needs mass multiplied by velocity."
+   },
+   "solution": {
+    "text": "Rate of change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The gradient of y = x² at x = 4 is",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "2"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2x.",
+    "1": "This is the value of y, not the gradient.",
+    "2": "This halves the gradient incorrectly.",
+    "3": "This is the x value times a half."
+   },
+   "solution": {
+    "text": "2x.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² at (1, 1) is",
+   "options": [
+    "y = −x/2 + 3/2",
+    "y = 2x − 1",
+    "y = 2x + 1",
+    "y = x"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the normal line at this point.",
+    "1": "Gradient 2 through (1,1).",
+    "2": "This line does not pass through (1, 1).",
+    "3": "The gradient must be 2 at x = 1."
+   },
+   "solution": {
+    "text": "Gradient 2 through (1,1).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "A stationary point occurs where",
+   "options": [
+    "f(x) = 0",
+    "x = 0",
+    "f'(x) = 0",
+    "f''(x) = 0"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That finds where the curve crosses the x-axis.",
+    "1": "That is just where the curve meets the y-axis.",
+    "2": "Zero gradient.",
+    "3": "That finds possible inflections, not stationary points."
+   },
+   "solution": {
+    "text": "Zero gradient.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "For y = x² − 6x, the minimum is at x =",
+   "options": [
+    "−3",
+    "0",
+    "3",
+    "6"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The derivative 2x − 6 is zero at positive 3.",
+    "1": "At zero the gradient is −6, not zero.",
+    "2": "y' = 2x − 6 = 0.",
+    "3": "Six is where the curve crosses the axis."
+   },
+   "solution": {
+    "text": "y' = 2x − 6 = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The maximum of y = 4x − x² is",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "16"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "At x = 2.",
+    "1": "This doubles the maximum value of 4.",
+    "2": "This is the x value where the maximum occurs.",
+    "3": "This doubles 8 and is far too large."
+   },
+   "solution": {
+    "text": "At x = 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "If f''(c) < 0 and f'(c) = 0, then c gives",
+   "options": [
+    "an inflection",
+    "a root",
+    "a maximum",
+    "a minimum"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An inflection needs the second derivative to vanish.",
+    "1": "A root is where f is zero, not this.",
+    "2": "The curve bends down.",
+    "3": "A minimum needs a positive second derivative."
+   },
+   "solution": {
+    "text": "The curve bends down.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A spherical balloon has V = 4πr³/3. If r = 3 cm and dr/dt = 1 cm/s, dV/dt is",
+   "options": [
+    "108π cm³/s",
+    "36π cm³/s",
+    "12π cm³/s",
+    "9π cm³/s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This multiplies by 3 once too many.",
+    "1": "4πr² × dr/dt.",
+    "2": "This divides 36π by three wrongly.",
+    "3": "This forgets the factor 4 in dV/dr."
+   },
+   "solution": {
+    "text": "4πr² × dr/dt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "∫3x² dx is",
+   "options": [
+    "x²/2 + C",
+    "6x + C",
+    "x³ + C",
+    "3x³ + C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The power rises to 3, then divide by 3.",
+    "1": "This differentiates instead of integrating.",
+    "2": "Reverse power rule.",
+    "3": "The coefficient 3 cancels with the new power."
+   },
+   "solution": {
+    "text": "Reverse power rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "∫(1/x) dx is",
+   "options": [
+    "1 + C",
+    "−1/x² + C",
+    "x⁰ + C",
+    "ln|x| + C"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is a constant, not the integral.",
+    "1": "This differentiates 1/x instead of integrating.",
+    "2": "The power rule fails for the power −1.",
+    "3": "Standard."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "∫sin x dx is",
+   "options": [
+    "tan x + C",
+    "−cos x + C",
+    "cos x + C",
+    "−sin x + C"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Tan x comes from integrating sec² x.",
+    "1": "Derivative check.",
+    "2": "The sign is wrong: differentiating cos gives −sin.",
+    "3": "Sine differentiates to cosine, not to this."
+   },
+   "solution": {
+    "text": "Derivative check.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "∫e^(2x) dx is",
+   "options": [
+    "e^(x²) + C",
+    "e^(2x)/2 + C",
+    "2e^(2x) + C",
+    "e^(2x) + C"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The power of e does not get integrated.",
+    "1": "Divide by 2.",
+    "2": "Integration divides by 2 rather than multiplying.",
+    "3": "The factor one half is missing."
+   },
+   "solution": {
+    "text": "Divide by 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "∫ from 0 to 1 of x² dx is",
+   "options": [
+    "1/2",
+    "1",
+    "1/3",
+    "3"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the integral of x, not x².",
+    "1": "This is just the value of x² at 1.",
+    "2": "x³/3.",
+    "3": "This forgets to divide by the new power."
+   },
+   "solution": {
+    "text": "x³/3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "∫ from 1 to 2 of 4x³ dx is",
+   "options": [
+    "16",
+    "7",
+    "15",
+    "12"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the upper value only, without subtracting.",
+    "1": "This is not the difference of x⁴ values.",
+    "2": "16 − 1.",
+    "3": "This does not match 2⁴ minus 1⁴."
+   },
+   "solution": {
+    "text": "16 − 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Swapping the limits of a definite integral",
+   "options": [
+    "changes its sign",
+    "doubles it",
+    "makes it zero",
+    "keeps it"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "By definition.",
+    "1": "Swapping limits changes only the sign, not size.",
+    "2": "It becomes zero only when limits are equal.",
+    "3": "The order of the limits does matter."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "∫ from 0 to π of sin x dx is",
+   "options": [
+    "1",
+    "−2",
+    "2",
+    "0"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The area of one arch is twice one.",
+    "1": "Sine is positive over this range.",
+    "2": "−cos x from 0 to π.",
+    "3": "It would be zero over a full period."
+   },
+   "solution": {
+    "text": "−cos x from 0 to π.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "∫2x(x² + 1)² dx is",
+   "options": [
+    "(x² + 1)² + C",
+    "(x² + 1)³/3 + C",
+    "2(x² + 1)³ + C",
+    "x²(x² + 1)³ + C"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The power must rise to 3, then divide.",
+    "1": "u = x² + 1.",
+    "2": "The division by 3 is missing and 2 wrong.",
+    "3": "No extra x² appears after substitution."
+   },
+   "solution": {
+    "text": "u = x² + 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "∫x eˣ dx is",
+   "options": [
+    "x eˣ + eˣ + C",
+    "x²eˣ/2 + C",
+    "x eˣ − eˣ + C",
+    "eˣ + C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The second term is subtracted, not added.",
+    "1": "Treating x as constant gives a wrong result.",
+    "2": "Parts.",
+    "3": "This drops the factor x from the first term."
+   },
+   "solution": {
+    "text": "Parts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The integration by parts formula is",
+   "options": [
+    "∫u dv = ∫u ∫v",
+    "∫u dv = uv + ∫v du",
+    "∫u dv = uv − ∫v du",
+    "∫u dv = u/v"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Integrals cannot be split into a product.",
+    "1": "The sign before the second integral is minus.",
+    "2": "From the product rule.",
+    "3": "Parts uses multiplication of u and v, not division."
+   },
+   "solution": {
+    "text": "From the product rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "∫cos 2x dx is",
+   "options": [
+    "sin 2x + C",
+    "2 sin 2x + C",
+    "(sin 2x)/2 + C",
+    "−(sin 2x)/2 + C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets to divide by the inner 2.",
+    "1": "Integration divides by 2 instead of multiplying.",
+    "2": "Divide by 2.",
+    "3": "Sine differentiates to cosine, so no minus."
+   },
+   "solution": {
+    "text": "Divide by 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The partial fractions of 1/(x(x + 1)) are",
+   "options": [
+    "1/x − 1/(x + 1)",
+    "1/x + 1/(x + 1)",
+    "1/(x + 1) − 1/x",
+    "x/(x + 1)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Check by combining.",
+    "1": "The second term must be subtracted.",
+    "2": "This gives the negative of the correct result.",
+    "3": "This is not equivalent to one over the product."
+   },
+   "solution": {
+    "text": "Check by combining.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "The area under y = x from 0 to 4 is",
+   "options": [
+    "2",
+    "8",
+    "16",
+    "4"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the average height, not the area.",
+    "1": "x²/2.",
+    "2": "This is the area of the whole square.",
+    "3": "This is the value at the end only."
+   },
+   "solution": {
+    "text": "x²/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "The area between y = x² and y = 1 for x from −1 to 1 is",
+   "options": [
+    "1",
+    "2/3",
+    "4/3",
+    "2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets part of the rectangle minus parabola area.",
+    "1": "This is the area under the parabola only.",
+    "2": "∫(1 − x²) = 2 − 2/3.",
+    "3": "This is the whole rectangle, not the region."
+   },
+   "solution": {
+    "text": "∫(1 − x²) = 2 − 2/3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The area between two curves is found by integrating",
+   "options": [
+    "their product",
+    "bottom minus top",
+    "top minus bottom",
+    "top plus bottom"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Multiplying the curves gives no area.",
+    "1": "This gives a negative area.",
+    "2": "Between meeting points.",
+    "3": "Adding does not measure the gap between curves."
+   },
+   "solution": {
+    "text": "Between meeting points.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The volume formed by rotating y = x from 0 to 1 about the x-axis is",
+   "options": [
+    "π/3",
+    "π/2",
+    "π",
+    "1/3"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "π∫x².",
+    "1": "This is not divided by three.",
+    "2": "The result needs π times one third.",
+    "3": "This leaves out π altogether."
+   },
+   "solution": {
+    "text": "π∫x².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Rotating y = 3 from 0 to 2 about the x-axis gives volume",
+   "options": [
+    "6π",
+    "12π",
+    "9π",
+    "18π"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This does not square the radius.",
+    "1": "This squares 3 but uses the wrong length.",
+    "2": "This does not multiply 9π by 2.",
+    "3": "π × 9 × 2."
+   },
+   "solution": {
+    "text": "π × 9 × 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The trapezium rule approximates the curve on each strip by",
+   "options": [
+    "a straight line",
+    "a constant",
+    "a circle",
+    "a parabola"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Joining the ends.",
+    "1": "A constant gives rectangles, not trapezia.",
+    "2": "The rule does not fit circles.",
+    "3": "Parabolas belong to Simpson's rule."
+   },
+   "solution": {
+    "text": "Joining the ends.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Simpson's rule approximates the curve by",
+   "options": [
+    "straight lines",
+    "steps",
+    "parabolas",
+    "cubes"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Straight lines describe the trapezium rule.",
+    "1": "Steps describe the rectangle method.",
+    "2": "Over pairs of strips.",
+    "3": "Cubics are exact but not what is fitted."
+   },
+   "solution": {
+    "text": "Over pairs of strips.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The strip width for ∫ from 1 to 3 with 4 strips is",
+   "options": [
+    "4",
+    "0.75",
+    "0.5",
+    "2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the number of strips.",
+    "1": "This divides 3 by 4 instead of 2.",
+    "2": "(3 − 1)/4.",
+    "3": "This gives only one strip of width 2."
+   },
+   "solution": {
+    "text": "(3 − 1)/4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "In Simpson's rule the coefficient of the middle value when n = 2 is",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Two is used for even interior ordinates in longer sums.",
+    "1": "Only the end values have coefficient 1.",
+    "2": "Three is the divisor in h/3.",
+    "3": "h/3 (y0 + 4y1 + y2)."
+   },
+   "solution": {
+    "text": "h/3 (y0 + 4y1 + y2).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "d²/dx² of x⁴ is",
+   "options": [
+    "12x²",
+    "4x³",
+    "12x",
+    "24x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Differentiate twice.",
+    "1": "That is the first derivative.",
+    "2": "Differentiating 4x³ gives 12x², not x.",
+    "3": "This is the third derivative."
+   },
+   "solution": {
+    "text": "Differentiate twice.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "d/dx of e^(x²) is",
+   "options": [
+    "e^(x²)",
+    "2e^x",
+    "2x e^(x²)",
+    "x² e^(x² − 1)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets the derivative of x².",
+    "1": "The chain rule keeps the base e.",
+    "2": "Chain rule.",
+    "3": "This wrongly uses the power rule on e."
+   },
+   "solution": {
+    "text": "Chain rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "d/dx of √x is",
+   "options": [
+    "1/(2√x)",
+    "1/√x",
+    "√x/2",
+    "2√x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "x^(1/2).",
+    "1": "This forgets the factor one half.",
+    "2": "This multiplies √x by a half wrongly.",
+    "3": "This is not the derivative of root x."
+   },
+   "solution": {
+    "text": "x^(1/2).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "d/dx of 1/x² is",
+   "options": [
+    "2/x³",
+    "−2/x",
+    "−1/x",
+    "−2/x³"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The sign must be negative.",
+    "1": "The power should fall to −3.",
+    "2": "The coefficient and power are both wrong.",
+    "3": "x⁻²."
+   },
+   "solution": {
+    "text": "x⁻².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "∫√x dx is",
+   "options": [
+    "(2/3)x^(3/2) + C",
+    "x^(1/2)/2 + C",
+    "2√x + C",
+    "(3/2)x^(3/2) + C"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Power rule.",
+    "1": "This differentiates instead of integrating.",
+    "2": "This is the integral of x^(−1/2).",
+    "3": "This uses the reciprocal factor wrongly."
+   },
+   "solution": {
+    "text": "Power rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "If F'(x) = f(x), then ∫ from a to b of f is",
+   "options": [
+    "F(a) − F(b)",
+    "F(b) + F(a)",
+    "f(b) − f(a)",
+    "F(b) − F(a)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This has the limits the wrong way round.",
+    "1": "The values are subtracted, not added.",
+    "2": "F, not f, should be evaluated.",
+    "3": "Fundamental theorem."
+   },
+   "solution": {
+    "text": "Fundamental theorem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which is not differentiable at x = 0?",
+   "options": [
+    "x²",
+    "sin x",
+    "|x|",
+    "eˣ"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is smooth and has derivative 2x.",
+    "1": "Sine is smooth and has derivative cos x.",
+    "2": "Sharp corner.",
+    "3": "The exponential is smooth everywhere."
+   },
+   "solution": {
+    "text": "Sharp corner.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "The derivative of f at a is defined as the limit of (f(a + h) − f(a))/h as h tends to",
+   "options": [
+    "∞",
+    "0",
+    "1",
+    "a"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "h shrinks towards zero, not grows.",
+    "1": "First principles.",
+    "2": "Letting h tend to 1 gives a chord.",
+    "3": "The point a stays fixed while h shrinks."
+   },
+   "solution": {
+    "text": "First principles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The normal to y = x² at (1, 1) has gradient",
+   "options": [
+    "2",
+    "−2",
+    "1/2",
+    "−1/2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the tangent's gradient.",
+    "1": "The sign must change as well.",
+    "2": "The reciprocal needs a negative sign.",
+    "3": "Negative reciprocal of 2."
+   },
+   "solution": {
+    "text": "Negative reciprocal of 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "For y = x³, at x = 0 the point is",
+   "options": [
+    "a point of inflection",
+    "a minimum",
+    "not stationary",
+    "a maximum"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "y'' changes sign.",
+    "1": "The second derivative is zero, with no minimum.",
+    "2": "The gradient is zero, so it is stationary.",
+    "3": "The gradient does not change from positive to negative."
+   },
+   "solution": {
+    "text": "y'' changes sign.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "∫ from 2 to 2 of any continuous f is",
+   "options": [
+    "0",
+    "f(2)",
+    "1",
+    "2"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No width.",
+    "1": "An integral over zero width is zero.",
+    "2": "The width, not the value, decides.",
+    "3": "This has nothing to do with the function."
+   },
+   "solution": {
+    "text": "No width.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The average rate of change of x² from 1 to 3 is",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "8"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "(9 − 1)/2.",
+    "1": "This is the value at 3 minus 3.",
+    "2": "This is the change, not the change per unit.",
+    "3": "This is the value of x² at 3 minus 1."
+   },
+   "solution": {
+    "text": "(9 − 1)/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q62",
+   "type": "written",
+   "prompt": "Differentiate from first principles f(x) = x² + 3x, and find the equation of the tangent at x = 1.",
+   "marks": 10,
+   "rubric": "(f(x+h) − f(x))/h = 2x + h + 3, which tends to 2x + 3. At x = 1, gradient 5 and f(1) = 4, so y − 4 = 5(x − 1), giving y = 5x − 1.",
+   "solution": {
+    "text": "(f(x+h) − f(x))/h = 2x + h + 3, which tends to 2x + 3. At x = 1, gradient 5 and f(1) = 4, so y − 4 = 5(x − 1), giving y = 5x − 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q63",
+   "type": "written",
+   "prompt": "Find the stationary points of y = 2x³ − 9x² + 12x and determine their nature.",
+   "marks": 12,
+   "rubric": "y' = 6x² − 18x + 12 = 6(x − 1)(x − 2), so x = 1 or 2. y'' = 12x − 18: at 1 it is negative, so maximum (1, 5); at 2 it is positive, so minimum (2, 4).",
+   "solution": {
+    "text": "y' = 6x² − 18x + 12 = 6(x − 1)(x − 2), so x = 1 or 2. y'' = 12x − 18: at 1 it is negative, so maximum (1, 5); at 2 it is positive, so minimum (2, 4).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q64",
+   "type": "written",
+   "prompt": "Evaluate ∫ x cos x dx and ∫ from 0 to 1 of 2x(x² + 1)³ dx.",
+   "marks": 12,
+   "rubric": "By parts: x sin x − ∫sin x dx = x sin x + cos x + C. For the second, u = x² + 1 runs from 1 to 2, so ∫u³ du = (16 − 1)/4 = 15/4.",
+   "solution": {
+    "text": "By parts: x sin x − ∫sin x dx = x sin x + cos x + C. For the second, u = x² + 1 runs from 1 to 2, so ∫u³ du = (16 − 1)/4 = 15/4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q65",
+   "type": "written",
+   "prompt": "Find the area enclosed by y = x² and y = 2x.",
+   "marks": 10,
+   "rubric": "They meet at x = 0 and 2. Area = ∫(2x − x²) from 0 to 2 = 4 − 8/3 = 4/3.",
+   "solution": {
+    "text": "They meet at x = 0 and 2. Area = ∫(2x − x²) from 0 to 2 = 4 − 8/3 = 4/3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q66",
+   "type": "written",
+   "prompt": "Find the volume formed when the area under y = x² from 0 to 1 is rotated about the x-axis.",
+   "marks": 8,
+   "rubric": "V = π∫x⁴ dx from 0 to 1 = π/5.",
+   "solution": {
+    "text": "V = π∫x⁴ dx from 0 to 1 = π/5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-102-exam-questions-q67",
+   "type": "written",
+   "prompt": "Estimate ∫ from 0 to 1 of 1/(1 + x) dx with four strips using the trapezium rule and Simpson's rule, and compare with ln 2.",
+   "marks": 14,
+   "rubric": "h = 0.25; values 1, 0.8, 0.6667, 0.5714, 0.5. Trapezium: 0.125 × (1.5 + 2 × 2.0381) = 0.6970. Simpson: (0.25/3) × (1.5 + 4 × 1.3714 + 2 × 0.6667) = 0.6933. ln 2 = 0.6931, so Simpson is closer.",
+   "solution": {
+    "text": "h = 0.25; values 1, 0.8, 0.6667, 0.5714, 0.5. Trapezium: 0.125 × (1.5 + 2 × 2.0381) = 0.6970. Simpson: (0.25/3) × (1.5 + 4 × 1.3714 + 2 × 0.6667) = 0.6933. ln 2 = 0.6931, so Simpson is closer.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
