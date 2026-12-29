@@ -1,0 +1,1424 @@
+{
+ "id": "phy-101-exam-questions",
+ "courseCode": "PHY 101",
+ "courseLabel": "General Physics I",
+ "kind": "practice",
+ "title": "PHY 101 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PHY 101",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "phy-101-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which quantity is a scalar?",
+   "options": [
+    "Force",
+    "Momentum",
+    "Energy",
+    "Velocity"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Force has direction, so it is a vector.",
+    "1": "Momentum has direction, so it is a vector.",
+    "2": "It has size only.",
+    "3": "Velocity has direction, so it is a vector."
+   },
+   "solution": {
+    "text": "It has size only.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Forces of 6 N and 8 N act at right angles. What is the resultant size?",
+   "options": [
+    "10 N",
+    "2 N",
+    "14 N",
+    "48 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "√(36 + 64) = 10.",
+    "1": "Subtracting suits forces in opposite directions.",
+    "2": "This adds them as if parallel.",
+    "3": "Multiplying the forces does not give a resultant."
+   },
+   "solution": {
+    "text": "√(36 + 64) = 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A walker goes 5 m north and then 5 m south. What is the displacement?",
+   "options": [
+    "5 m",
+    "0 m",
+    "10 m",
+    "25 m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is one leg.",
+    "1": "The walker ends where they began.",
+    "2": "This is the distance.",
+    "3": "Multiplying the two distances has no meaning here."
+   },
+   "solution": {
+    "text": "The walker ends where they began.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "What is the horizontal component of a 100 N force at 60° to the horizontal? (cos 60° = 0.5)",
+   "options": [
+    "87 N",
+    "60 N",
+    "100 N",
+    "50 N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the vertical part.",
+    "1": "The angle is not a force.",
+    "2": "This is the whole force.",
+    "3": "100 × 0.5."
+   },
+   "solution": {
+    "text": "100 × 0.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "If A = 3î + 4ĵ, what is the size of A?",
+   "options": [
+    "5",
+    "12",
+    "25",
+    "7"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "√(9 + 16) = 5.",
+    "1": "Multiplying the components does not give size.",
+    "2": "This is the square.",
+    "3": "This adds the parts."
+   },
+   "solution": {
+    "text": "√(9 + 16) = 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "If A = î + 2ĵ and B = 3î − ĵ, what is A · B?",
+   "options": [
+    "−1",
+    "3",
+    "1",
+    "5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The sign is wrong.",
+    "1": "This omits the second term.",
+    "2": "3 − 2 = 1.",
+    "3": "This adds 3 and 2."
+   },
+   "solution": {
+    "text": "3 − 2 = 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Two vectors are parallel. Their cross product is",
+   "options": [
+    "a vector of size AB",
+    "negative",
+    "AB",
+    "zero"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The sine is zero.",
+    "1": "It has no size.",
+    "2": "This is their dot product.",
+    "3": "sin 0° = 0."
+   },
+   "solution": {
+    "text": "sin 0° = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The work done by a force is the dot product of force with",
+   "options": [
+    "displacement",
+    "time",
+    "velocity",
+    "momentum"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "W = F · s.",
+    "1": "Force times time gives impulse, not work.",
+    "2": "Force dotted with velocity gives power.",
+    "3": "It is not used."
+   },
+   "solution": {
+    "text": "W = F · s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "A body moves at constant velocity. The resultant force on it is",
+   "options": [
+    "opposite to motion",
+    "zero",
+    "in the direction of motion",
+    "equal to its weight"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A force against motion would slow the body.",
+    "1": "Newton's first law.",
+    "2": "It would speed up.",
+    "3": "Then it would accelerate if unbalanced."
+   },
+   "solution": {
+    "text": "Newton's first law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A 5 kg body accelerates at 3 m/s². What is the resultant force?",
+   "options": [
+    "15 N",
+    "8 N",
+    "45 N",
+    "1.7 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "F = ma.",
+    "1": "This adds mass and acceleration instead of multiplying.",
+    "2": "This wrongly squares the acceleration.",
+    "3": "This divides mass by acceleration instead."
+   },
+   "solution": {
+    "text": "F = ma.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The two forces in Newton's third law",
+   "options": [
+    "are unequal",
+    "point the same way",
+    "act on the same body",
+    "act on different bodies"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The pair are always equal in size.",
+    "1": "The pair act in opposite directions.",
+    "2": "They act on different ones.",
+    "3": "So they do not cancel."
+   },
+   "solution": {
+    "text": "So they do not cancel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "A 70 kg person stands in a lift moving at constant speed (g = 10 m/s²). The floor pushes up with",
+   "options": [
+    "770 N",
+    "0 N",
+    "700 N",
+    "70 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "There is no acceleration.",
+    "1": "The floor supports the person.",
+    "2": "There is no acceleration, so N = mg.",
+    "3": "g was left out."
+   },
+   "solution": {
+    "text": "There is no acceleration, so N = mg.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A lift accelerates downward at 2 m/s². A 50 kg person (g = 10 m/s²) feels a normal force of",
+   "options": [
+    "600 N",
+    "500 N",
+    "100 N",
+    "400 N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is for upward acceleration.",
+    "1": "This ignores the acceleration.",
+    "2": "This is only ma.",
+    "3": "N = m(g − a) = 50 × 8."
+   },
+   "solution": {
+    "text": "N = m(g − a) = 50 × 8.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Down a smooth slope of 30° (g = 10 m/s²), a block accelerates at",
+   "options": [
+    "3 m/s²",
+    "8.7 m/s²",
+    "5 m/s²",
+    "10 m/s²"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No friction is present.",
+    "1": "This uses cos 30° where sin 30° is needed.",
+    "2": "g sin 30° = 5.",
+    "3": "This is free fall."
+   },
+   "solution": {
+    "text": "g sin 30° = 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The normal force on a block on a slope of angle θ is",
+   "options": [
+    "mg",
+    "mg sin θ",
+    "mg tan θ",
+    "mg cos θ"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Only on level ground.",
+    "1": "This is along the slope.",
+    "2": "This is not correct.",
+    "3": "It balances the part of weight into the slope."
+   },
+   "solution": {
+    "text": "It balances the part of weight into the slope.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Friction on a sliding body acts",
+   "options": [
+    "opposite to its motion relative to the surface",
+    "in the direction of motion",
+    "at right angles to the surface",
+    "vertically"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It resists sliding.",
+    "1": "It would speed it up here.",
+    "2": "That is the normal.",
+    "3": "It lies along the surface."
+   },
+   "solution": {
+    "text": "It resists sliding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "A force of 20 N moves a box 4 m in the direction of the force. The work done is",
+   "options": [
+    "0 J",
+    "5 J",
+    "24 J",
+    "80 J"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The force is along the motion.",
+    "1": "This divides force by distance instead of multiplying.",
+    "2": "This adds force and distance instead.",
+    "3": "20 × 4."
+   },
+   "solution": {
+    "text": "20 × 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The kinetic energy of a 4 kg body at 3 m/s is",
+   "options": [
+    "36 J",
+    "18 J",
+    "12 J",
+    "6 J"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The half was left out.",
+    "1": "½ × 4 × 9.",
+    "2": "This is mass times speed, which is momentum.",
+    "3": "Half of 4 times 3 squared is not 6."
+   },
+   "solution": {
+    "text": "½ × 4 × 9.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "If the speed of a body is tripled, its kinetic energy becomes",
+   "options": [
+    "nine times",
+    "unchanged",
+    "six times",
+    "three times"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It goes with v².",
+    "1": "It depends on speed.",
+    "2": "This is not correct.",
+    "3": "It goes with the square."
+   },
+   "solution": {
+    "text": "It goes with v².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A 3 kg object falls 10 m (g = 10 m/s²). The loss in potential energy is",
+   "options": [
+    "100 J",
+    "30 J",
+    "300 J",
+    "13 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Mass was left out.",
+    "1": "Height was left out.",
+    "2": "mgh = 3 × 10 × 10.",
+    "3": "This adds the mass and the height."
+   },
+   "solution": {
+    "text": "mgh = 3 × 10 × 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "A stone dropped from 20 m (g = 10 m/s²) hits the ground at",
+   "options": [
+    "200 m/s",
+    "20 m/s",
+    "40 m/s",
+    "10 m/s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The square root was left out.",
+    "1": "v² = 2 × 10 × 20 = 400.",
+    "2": "This is double the speed given by √(2gh).",
+    "3": "This uses 5 m."
+   },
+   "solution": {
+    "text": "v² = 2 × 10 × 20 = 400.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The unit of power is",
+   "options": [
+    "watt",
+    "joule",
+    "pascal",
+    "newton"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "1 W = 1 J/s.",
+    "1": "The joule is the unit of energy.",
+    "2": "The pascal is the unit of pressure.",
+    "3": "The newton is the unit of force."
+   },
+   "solution": {
+    "text": "1 W = 1 J/s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "A motor does 6000 J of work in 30 s. Its power is",
+   "options": [
+    "200 W",
+    "2000 W",
+    "20 W",
+    "180 000 W"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "6000 ÷ 30.",
+    "1": "The decimal is wrong.",
+    "2": "The decimal is wrong.",
+    "3": "Power is work divided by time, not multiplied."
+   },
+   "solution": {
+    "text": "6000 ÷ 30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The momentum of a 2 kg body moving at 7 m/s is",
+   "options": [
+    "49 kg m/s",
+    "9 kg m/s",
+    "14 kg m/s",
+    "3.5 kg m/s"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Momentum does not use the square of speed.",
+    "1": "This adds mass and speed.",
+    "2": "mv.",
+    "3": "This divides speed by mass."
+   },
+   "solution": {
+    "text": "mv.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Impulse is equal to",
+   "options": [
+    "mass times acceleration",
+    "the change in energy",
+    "the change in momentum",
+    "the force alone"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Mass times acceleration is force, not impulse.",
+    "1": "A change in energy relates to work done.",
+    "2": "FΔt = Δp.",
+    "3": "The time the force acts also matters."
+   },
+   "solution": {
+    "text": "FΔt = Δp.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A 1 kg ball at 4 m/s hits a still 3 kg ball and they stick. Their speed is",
+   "options": [
+    "4 m/s",
+    "0 m/s",
+    "2 m/s",
+    "1 m/s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The momentum is shared by the larger total mass.",
+    "1": "Momentum is not lost.",
+    "2": "This is not correct.",
+    "3": "4 ÷ 4 = 1."
+   },
+   "solution": {
+    "text": "4 ÷ 4 = 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "In an elastic collision",
+   "options": [
+    "only momentum is conserved",
+    "both momentum and kinetic energy are conserved",
+    "the bodies stick",
+    "momentum is lost"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Then it is inelastic.",
+    "1": "That defines it.",
+    "2": "That is perfectly inelastic.",
+    "3": "Momentum is conserved when no outside force acts."
+   },
+   "solution": {
+    "text": "That defines it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Why does a cricketer move the hands back when catching a ball?",
+   "options": [
+    "To increase the momentum",
+    "To make the ball lighter",
+    "To increase the stopping time and reduce the force",
+    "To increase the force"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The ball's momentum change is fixed by the catch.",
+    "1": "Moving the hands cannot change the ball's mass.",
+    "2": "FΔt = Δp.",
+    "3": "A longer stopping time lowers the force."
+   },
+   "solution": {
+    "text": "FΔt = Δp.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A 2 kg mass at x = 1 m and a 2 kg mass at x = 5 m have a centre of mass at",
+   "options": [
+    "x = 2 m",
+    "x = 6 m",
+    "x = 1 m",
+    "x = 3 m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not the midpoint.",
+    "1": "This adds the positions instead of averaging them.",
+    "2": "That is one mass.",
+    "3": "Equal masses give the midpoint."
+   },
+   "solution": {
+    "text": "Equal masses give the midpoint.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The centre of mass of a system moves as if",
+   "options": [
+    "only internal forces acted",
+    "all the outside forces acted on the total mass there",
+    "there were no forces",
+    "each part moved alone"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Internal forces cancel in pairs.",
+    "1": "Internal forces cancel.",
+    "2": "Outside forces do change its motion.",
+    "3": "It is a single point."
+   },
+   "solution": {
+    "text": "Internal forces cancel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "One radian is the angle for which the arc length equals",
+   "options": [
+    "the radius",
+    "half the radius",
+    "the circumference",
+    "the diameter"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "θ = s/r.",
+    "1": "That arc would give half a radian.",
+    "2": "That gives 2π radians.",
+    "3": "That gives 2 radians."
+   },
+   "solution": {
+    "text": "θ = s/r.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A wheel of radius 0.5 m turns at 8 rad/s. The speed of a point on its rim is",
+   "options": [
+    "4 m/s",
+    "2 m/s",
+    "16 m/s",
+    "8.5 m/s"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "v = rω.",
+    "1": "This is not correct.",
+    "2": "This divides 8 by 0.5 instead of multiplying.",
+    "3": "This adds the radius to the angular speed."
+   },
+   "solution": {
+    "text": "v = rω.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A 0.5 kg ball moves in a circle of radius 2 m at 4 m/s. The centripetal force is",
+   "options": [
+    "16 N",
+    "8 N",
+    "1 N",
+    "4 N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is v² only.",
+    "1": "The mass was left out.",
+    "2": "v was not squared.",
+    "3": "0.5 × 16 ÷ 2."
+   },
+   "solution": {
+    "text": "0.5 × 16 ÷ 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "For uniform circular motion, which is true?",
+   "options": [
+    "The velocity is constant",
+    "No force is needed",
+    "The velocity changes although the speed is constant",
+    "The acceleration is zero"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The direction keeps changing, so velocity does too.",
+    "1": "A force towards the centre is needed.",
+    "2": "Direction changes.",
+    "3": "There is centripetal acceleration."
+   },
+   "solution": {
+    "text": "Direction changes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The unit of torque is",
+   "options": [
+    "J s",
+    "N/m",
+    "kg m",
+    "N m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not torque.",
+    "1": "This is a spring constant.",
+    "2": "This is mass moment.",
+    "3": "Force times distance."
+   },
+   "solution": {
+    "text": "Force times distance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "A 10 N force acts 0.3 m from a pivot at right angles. The torque is",
+   "options": [
+    "10.3 N m",
+    "0.03 N m",
+    "3 N m",
+    "33 N m"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This adds force and distance.",
+    "1": "The decimal is wrong.",
+    "2": "0.3 × 10.",
+    "3": "This divides force by distance."
+   },
+   "solution": {
+    "text": "0.3 × 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "For a body in equilibrium",
+   "options": [
+    "only the net torque is zero",
+    "only the net force is zero",
+    "both the net force and the net torque are zero",
+    "no forces act"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It might still accelerate.",
+    "1": "It might still spin up.",
+    "2": "Both are needed.",
+    "3": "Forces may act as long as they balance."
+   },
+   "solution": {
+    "text": "Both are needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A 20 kg child sits 1.5 m from a seesaw pivot. A 30 kg child balances it at",
+   "options": [
+    "2.25 m",
+    "3 m",
+    "1.5 m",
+    "1 m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This uses the ratio of masses upside down.",
+    "1": "This is not correct.",
+    "2": "A heavier child must sit closer to balance.",
+    "3": "20 × 1.5 = 30 × 1."
+   },
+   "solution": {
+    "text": "20 × 1.5 = 30 × 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Which has the larger moment of inertia about its axis, for the same mass and radius?",
+   "options": [
+    "A thin hoop",
+    "A solid disc",
+    "They are equal",
+    "A point at the centre"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "All its mass is at distance R.",
+    "1": "Some mass is near the axis.",
+    "2": "Their mass is spread differently about the axis.",
+    "3": "Its inertia is zero."
+   },
+   "solution": {
+    "text": "All its mass is at distance R.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "With no outside torque, which is conserved for a spinning body?",
+   "options": [
+    "Moment of inertia",
+    "Torque",
+    "Angular momentum",
+    "Angular velocity"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It changes if the mass is moved.",
+    "1": "No outside torque acts, so this is not it.",
+    "2": "L = Iω.",
+    "3": "It changes with I."
+   },
+   "solution": {
+    "text": "L = Iω.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A disc with I = 2 kg m² turns at 3 rad/s. Its angular momentum is",
+   "options": [
+    "1.5 kg m²/s",
+    "18 kg m²/s",
+    "5 kg m²/s",
+    "6 kg m²/s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides I by the angular speed.",
+    "1": "This wrongly squares the angular speed.",
+    "2": "This adds the two values.",
+    "3": "Iω."
+   },
+   "solution": {
+    "text": "Iω.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "The rotational kinetic energy of I = 2 kg m² at 3 rad/s is",
+   "options": [
+    "6 J",
+    "3 J",
+    "9 J",
+    "18 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is angular momentum.",
+    "1": "Half of 2 times 3 squared is 9.",
+    "2": "½ × 2 × 9.",
+    "3": "The half was left out."
+   },
+   "solution": {
+    "text": "½ × 2 × 9.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The gravitational force between two masses is proportional to",
+   "options": [
+    "the difference of the masses",
+    "the distance",
+    "the sum of the masses",
+    "the product of the masses"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The law multiplies the masses, not subtracts them.",
+    "1": "It falls with distance.",
+    "2": "It is the product.",
+    "3": "And to 1/r²."
+   },
+   "solution": {
+    "text": "And to 1/r².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "If the distance between two masses is halved, the force becomes",
+   "options": [
+    "twice as large",
+    "four times as large",
+    "half as large",
+    "a quarter"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The distance is squared, so the factor is four.",
+    "1": "1/r².",
+    "2": "Moving closer makes the force larger.",
+    "3": "Moving closer increases the force, not reduces it."
+   },
+   "solution": {
+    "text": "1/r².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A person's mass on the Moon compared with on Earth is",
+   "options": [
+    "zero",
+    "one sixth",
+    "the same",
+    "six times"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The person still has mass.",
+    "1": "That fraction applies to weight, not mass.",
+    "2": "Mass does not depend on gravity.",
+    "3": "Mass does not change from place to place."
+   },
+   "solution": {
+    "text": "Mass does not depend on gravity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The gravitational field strength at distance r from a planet of mass M is",
+   "options": [
+    "GMr²",
+    "GM/r",
+    "GM/r²",
+    "Gr/M"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This grows with r.",
+    "1": "This is a potential size.",
+    "2": "Force per unit mass.",
+    "3": "This does not follow from the inverse square law."
+   },
+   "solution": {
+    "text": "Force per unit mass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "The speed of a satellite in a circular orbit of radius r is",
+   "options": [
+    "GM/r",
+    "√(GM/r)",
+    "√(GMr)",
+    "√(2GM/r)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The square root is missing.",
+    "1": "Gravity gives the centripetal force.",
+    "2": "Speed falls as radius grows, unlike this.",
+    "3": "That is escape speed."
+   },
+   "solution": {
+    "text": "Gravity gives the centripetal force.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A satellite in a larger circular orbit moves",
+   "options": [
+    "at the same speed",
+    "without gravity",
+    "more slowly",
+    "faster"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Speed depends on r.",
+    "1": "Gravity keeps it in orbit.",
+    "2": "v = √(GM/r).",
+    "3": "A larger orbit has a smaller speed."
+   },
+   "solution": {
+    "text": "v = √(GM/r).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The escape speed from the Earth's surface is about",
+   "options": [
+    "3 × 10⁸ m/s",
+    "340 m/s",
+    "11.2 km/s",
+    "7.9 m/s"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the speed of light.",
+    "1": "That is about the speed of sound.",
+    "2": "Ignoring air.",
+    "3": "This is far too slow to escape Earth."
+   },
+   "solution": {
+    "text": "Ignoring air.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "According to Kepler, the orbits of planets are",
+   "options": [
+    "circles with the Sun at the centre",
+    "ellipses with the Sun at one focus",
+    "straight lines",
+    "parabolas"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Real orbits are slightly stretched, not perfect circles.",
+    "1": "First law.",
+    "2": "Gravity keeps bending the planet's path.",
+    "3": "Those are not closed."
+   },
+   "solution": {
+    "text": "First law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Kepler's third law says",
+   "options": [
+    "T² is proportional to a³",
+    "T is the same for all planets",
+    "T³ is proportional to a²",
+    "T is proportional to a"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "a is the semi-major axis.",
+    "1": "Farther planets take longer to orbit.",
+    "2": "The powers are swapped.",
+    "3": "The relation uses T squared and a cubed."
+   },
+   "solution": {
+    "text": "a is the semi-major axis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Astronauts in orbit feel weightless because",
+   "options": [
+    "the craft cancels gravity",
+    "there is no gravity",
+    "they have no mass",
+    "they and the craft are in free fall together"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A spacecraft cannot switch off gravity.",
+    "1": "Gravity is still strong in low orbit.",
+    "2": "Mass does not vanish in orbit.",
+    "3": "Gravity still acts."
+   },
+   "solution": {
+    "text": "Gravity still acts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "A geostationary satellite has a period of",
+   "options": [
+    "one month",
+    "one year",
+    "one day",
+    "one hour"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is near the Moon.",
+    "1": "That is the Earth's orbit.",
+    "2": "It stays above one point on the equator.",
+    "3": "Low orbits are about 90 minutes."
+   },
+   "solution": {
+    "text": "It stays above one point on the equator.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Which is an example of a perfectly inelastic collision?",
+   "options": [
+    "Gas molecules colliding ideally",
+    "A lump of clay sticking to a wall",
+    "Two steel balls bouncing apart",
+    "A ball bouncing back to the same height"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ideal gas collisions are elastic.",
+    "1": "They stick together.",
+    "2": "They separate, so it is nearly elastic.",
+    "3": "No kinetic energy is lost, so it is elastic."
+   },
+   "solution": {
+    "text": "They stick together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A force acts for 0.2 s and changes momentum by 6 kg m/s. The average force is",
+   "options": [
+    "30 N",
+    "1.2 N",
+    "3 N",
+    "6.2 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "6 ÷ 0.2.",
+    "1": "This multiplies momentum change by time.",
+    "2": "The decimal is wrong.",
+    "3": "This adds the two numbers."
+   },
+   "solution": {
+    "text": "6 ÷ 0.2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "A crane holds a load still in the air. The work done by the crane on the load while holding it is",
+   "options": [
+    "infinite",
+    "negative",
+    "mgh",
+    "zero"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Nothing moves, so no work is done.",
+    "1": "No work is done.",
+    "2": "The height is not changing.",
+    "3": "There is no displacement."
+   },
+   "solution": {
+    "text": "There is no displacement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Two equal and opposite forces whose lines do not coincide form a",
+   "options": [
+    "single larger force",
+    "balanced pair with no effect",
+    "third-law pair",
+    "couple, which turns the body"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They cancel as forces.",
+    "1": "There is a torque.",
+    "2": "Third-law forces act on different bodies.",
+    "3": "The net force is zero but the torque is not."
+   },
+   "solution": {
+    "text": "The net force is zero but the torque is not.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Which is the SI unit of angular velocity?",
+   "options": [
+    "m/s",
+    "rad/s",
+    "Hz m",
+    "rad/s²"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is linear speed.",
+    "1": "Angle over time.",
+    "2": "Hertz times metre gives a speed unit.",
+    "3": "This is angular acceleration."
+   },
+   "solution": {
+    "text": "Angle over time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A car rounds a level bend. The centripetal force is provided by",
+   "options": [
+    "gravity alone",
+    "the engine",
+    "the normal force alone",
+    "friction between tyres and road"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Gravity acts downwards, not towards the centre.",
+    "1": "The engine drives the car forward.",
+    "2": "On a level road it points straight up.",
+    "3": "It points to the centre."
+   },
+   "solution": {
+    "text": "It points to the centre.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "The work done by the net force on a body equals",
+   "options": [
+    "its mass",
+    "its change in kinetic energy",
+    "its change in momentum",
+    "its acceleration"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Work does not change the mass here.",
+    "1": "Work–energy theorem.",
+    "2": "A change in momentum equals impulse.",
+    "3": "Acceleration is not an energy quantity."
+   },
+   "solution": {
+    "text": "Work–energy theorem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "When a spring is stretched by x, its stored energy is",
+   "options": [
+    "½kx²",
+    "kx",
+    "kx²",
+    "½kx"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Area under the F–x line.",
+    "1": "This is the force.",
+    "2": "The half is missing.",
+    "3": "The square is missing."
+   },
+   "solution": {
+    "text": "Area under the F–x line.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q62",
+   "type": "written",
+   "prompt": "State Newton's three laws of motion, and give one everyday example of each.",
+   "marks": 12,
+   "rubric": "First: a body keeps at rest or in uniform motion unless a resultant force acts, for example a passenger moves forward when a bus stops. Second: resultant force equals rate of change of momentum, F = ma for constant mass, for example a loaded cart needs more force than an empty one. Third: forces come in equal and opposite pairs on different bodies, for example a swimmer pushes water back and the water pushes the swimmer forward. Two marks for each law and two for each example.",
+   "solution": {
+    "text": "First: a body keeps at rest or in uniform motion unless a resultant force acts, for example a passenger moves forward when a bus stops. Second: resultant force equals rate of change of momentum, F = ma for constant mass, for example a loaded cart needs more force than an empty one. Third: forces come in equal and opposite pairs on different bodies, for example a swimmer pushes water back and the water pushes the swimmer forward. Two marks for each law and two for each example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q63",
+   "type": "written",
+   "prompt": "A 4 kg block slides from rest 5 m down a smooth slope of 30° (g = 10 m/s²). Find its acceleration, its speed at the bottom, and its kinetic energy there.",
+   "marks": 12,
+   "rubric": "a = g sin 30° = 5 m/s². v² = 2as = 2 × 5 × 5 = 50, so v = 7.07 m/s. KE = ½ × 4 × 50 = 100 J, which equals mgh with h = 2.5 m: 4 × 10 × 2.5 = 100 J. Four marks for each part.",
+   "solution": {
+    "text": "a = g sin 30° = 5 m/s². v² = 2as = 2 × 5 × 5 = 50, so v = 7.07 m/s. KE = ½ × 4 × 50 = 100 J, which equals mgh with h = 2.5 m: 4 × 10 × 2.5 = 100 J. Four marks for each part.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q64",
+   "type": "written",
+   "prompt": "State the principle of conservation of momentum. A 3 kg trolley moving at 4 m/s collides with a 1 kg trolley at rest and they stick. Find the final speed and the kinetic energy lost.",
+   "marks": 12,
+   "rubric": "Total momentum of an isolated system is constant. Momentum before = 3 × 4 = 12 kg m/s, so v = 12 ÷ 4 = 3 m/s. KE before = ½ × 3 × 16 = 24 J; after = ½ × 4 × 9 = 18 J; lost = 6 J. Three marks for the statement, four for the speed, five for the energy.",
+   "solution": {
+    "text": "Total momentum of an isolated system is constant. Momentum before = 3 × 4 = 12 kg m/s, so v = 12 ÷ 4 = 3 m/s. KE before = ½ × 3 × 16 = 24 J; after = ½ × 4 × 9 = 18 J; lost = 6 J. Three marks for the statement, four for the speed, five for the energy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain why a body moving in a circle at constant speed is accelerating. Give the formula for the centripetal force and name what provides it for a satellite and for a stone on a string.",
+   "marks": 10,
+   "rubric": "Velocity is a vector, and its direction changes all the time, so there is an acceleration directed towards the centre. F = mv²/r. Gravity provides it for a satellite, and the tension in the string provides it for a stone.",
+   "solution": {
+    "text": "Velocity is a vector, and its direction changes all the time, so there is an acceleration directed towards the centre. F = mv²/r. Gravity provides it for a satellite, and the tension in the string provides it for a stone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q66",
+   "type": "written",
+   "prompt": "Derive the orbital speed of a satellite of mass m in a circular orbit of radius r around a planet of mass M, and explain why m does not matter.",
+   "marks": 10,
+   "rubric": "Gravity supplies the centripetal force: GMm/r² = mv²/r. Cancel m and one r: v² = GM/r, so v = √(GM/r). The mass m cancels, so all satellites at the same radius move at the same speed.",
+   "solution": {
+    "text": "Gravity supplies the centripetal force: GMm/r² = mv²/r. Cancel m and one r: v² = GM/r, so v = √(GM/r). The mass m cancels, so all satellites at the same radius move at the same speed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-101-exam-questions-q67",
+   "type": "written",
+   "prompt": "Define moment of inertia and angular momentum. Use conservation of angular momentum to explain why a skater spins faster when the arms are pulled in.",
+   "marks": 10,
+   "rubric": "Moment of inertia I = Σmr² measures resistance to change of rotation. Angular momentum L = Iω. With no outside torque L is constant. Pulling in the arms makes r smaller, so I decreases, and therefore ω must increase.",
+   "solution": {
+    "text": "Moment of inertia I = Σmr² measures resistance to change of rotation. Angular momentum L = Iω. With no outside torque L is constant. Pulling in the arms makes r smaller, so I decreases, and therefore ω must increase.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
