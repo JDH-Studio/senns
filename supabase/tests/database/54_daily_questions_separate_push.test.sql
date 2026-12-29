@@ -29,10 +29,10 @@ select is(
 );
 
 select ok(
-  (select jsonb_array_length(context->'question_ids') between 1 and 3 from public.notifications
+  (select jsonb_array_length(context->'question_ids') = 1 from public.notifications
    where user_id = current_setting('t.student')::uuid
      and event_key = 'daily_questions:' || current_setting('t.student') || ':'||current_setting('t.day')||':0'),
-  'each notification carries up to three fresh question prompts'
+  'each notification carries one fresh question'
 );
 
 select is(
