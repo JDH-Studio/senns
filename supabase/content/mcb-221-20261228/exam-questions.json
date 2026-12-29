@@ -1,0 +1,1424 @@
+{
+ "id": "mcb-221-exam-questions",
+ "courseCode": "MCB 221",
+ "courseLabel": "General Microbiology",
+ "kind": "practice",
+ "title": "MCB 221 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for MCB 221",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "mcb-221-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Microbiology is the study of",
+   "options": [
+    "only large fungi such as mushrooms",
+    "animals with backbones",
+    "organisms too small to see with the naked eye",
+    "rocks and minerals"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Most microbes studied are microscopic.",
+    "1": "That is vertebrate zoology.",
+    "2": "Including viruses.",
+    "3": "The study of rocks and minerals is geology."
+   },
+   "solution": {
+    "text": "Including viruses.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Who first described microbes with single-lens microscopes?",
+   "options": [
+    "Antonie van Leeuwenhoek",
+    "Joseph Lister",
+    "Alexander Fleming",
+    "Robert Koch"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "In the 1670s.",
+    "1": "Lister introduced antiseptic surgery.",
+    "2": "Fleming is remembered for discovering penicillin in 1928.",
+    "3": "Koch worked on germs and disease two centuries later."
+   },
+   "solution": {
+    "text": "In the 1670s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Spontaneous generation was disproved largely by",
+   "options": [
+    "Gregor Mendel",
+    "Edward Jenner",
+    "Carl Woese",
+    "Louis Pasteur"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mendel studied inheritance in peas.",
+    "1": "Jenner is known for smallpox vaccination.",
+    "2": "Woese proposed the three domains.",
+    "3": "With swan-necked flasks."
+   },
+   "solution": {
+    "text": "With swan-necked flasks.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which is part of Koch's postulates?",
+   "options": [
+    "The disease must occur without the organism",
+    "The organism must be harmless to every host",
+    "The organism must be grown in pure culture",
+    "The organism must be seen only by electron microscope"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The organism must be found in every case.",
+    "1": "The postulates concern disease causing agents.",
+    "2": "Then reproduce the disease.",
+    "3": "No particular microscope is required."
+   },
+   "solution": {
+    "text": "Then reproduce the disease.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which is a prokaryote?",
+   "options": [
+    "Bacterium",
+    "Yeast",
+    "Amoeba",
+    "Human cell"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No true nucleus.",
+    "1": "Yeast is a fungus with a nucleus.",
+    "2": "A protozoan is eukaryotic.",
+    "3": "Human cells have a nucleus."
+   },
+   "solution": {
+    "text": "No true nucleus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Prokaryotic DNA is found mainly in the",
+   "options": [
+    "Golgi apparatus",
+    "mitochondrion",
+    "nucleoid",
+    "membrane-bound nucleus"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Prokaryotes lack this organelle.",
+    "1": "Prokaryotes have no mitochondria.",
+    "2": "A region without a membrane.",
+    "3": "That belongs to eukaryotes."
+   },
+   "solution": {
+    "text": "A region without a membrane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The three domains of life are",
+   "options": [
+    "Cocci, bacilli and spirilla",
+    "Viruses, bacteria and protozoa",
+    "Plants, animals and fungi",
+    "Bacteria, Archaea and Eukarya"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These are bacterial shapes.",
+    "1": "Viruses are not placed in a domain.",
+    "2": "These are all within Eukarya.",
+    "3": "Proposed from ribosomal RNA."
+   },
+   "solution": {
+    "text": "Proposed from ribosomal RNA.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Peptidoglycan is found in the walls of",
+   "options": [
+    "viruses",
+    "fungi",
+    "bacteria",
+    "human cells"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Viruses have a protein coat.",
+    "1": "Fungal walls contain chitin.",
+    "2": "It gives shape and strength.",
+    "3": "Human cells have no wall."
+   },
+   "solution": {
+    "text": "It gives shape and strength.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Gram-negative bacteria have",
+   "options": [
+    "no cytoplasmic membrane",
+    "an outer membrane with lipopolysaccharide",
+    "a chitin wall",
+    "a very thick peptidoglycan wall only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "All cells need that membrane.",
+    "1": "And thin peptidoglycan.",
+    "2": "Chitin is found in fungi.",
+    "3": "That describes Gram-positive cells."
+   },
+   "solution": {
+    "text": "And thin peptidoglycan.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A bacterial capsule mainly helps the cell to",
+   "options": [
+    "produce energy by mitochondria",
+    "make protein",
+    "copy its DNA",
+    "resist being engulfed"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Bacteria have no mitochondria.",
+    "1": "Protein is made on ribosomes inside the cell.",
+    "2": "DNA enzymes do that.",
+    "3": "A virulence factor."
+   },
+   "solution": {
+    "text": "A virulence factor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Endospores are",
+   "options": [
+    "the way bacteria multiply",
+    "stores of genetic resistance to drugs only",
+    "resistant resting forms",
+    "the organs of movement"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One cell gives only one spore.",
+    "1": "That is often carried on plasmids.",
+    "2": "They survive heat and drying.",
+    "3": "Flagella are used for movement."
+   },
+   "solution": {
+    "text": "They survive heat and drying.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Spherical bacteria in chains are",
+   "options": [
+    "bacilli",
+    "streptococci",
+    "spirilla",
+    "staphylococci"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These are rod shaped.",
+    "1": "Chains come from division in one plane.",
+    "2": "These are spiral shaped.",
+    "3": "Staphylococci usually gather in grape-like clusters instead."
+   },
+   "solution": {
+    "text": "Chains come from division in one plane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Total magnification with a 100x objective and 10x eyepiece is",
+   "options": [
+    "10x",
+    "110x",
+    "1000x",
+    "100x"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is only the eyepiece.",
+    "1": "The values are multiplied, not added.",
+    "2": "Multiply the two.",
+    "3": "That is only the objective."
+   },
+   "solution": {
+    "text": "Multiply the two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Immersion oil is used with the",
+   "options": [
+    "condenser only",
+    "100x objective",
+    "4x objective",
+    "10x eyepiece"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The oil goes between slide and objective.",
+    "1": "To improve resolution.",
+    "2": "Low power does not need oil.",
+    "3": "Oil is not placed on the eyepiece."
+   },
+   "solution": {
+    "text": "To improve resolution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The first stain applied in the Gram method is",
+   "options": [
+    "crystal violet",
+    "carbol fuchsin",
+    "safranin",
+    "alcohol"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Then iodine.",
+    "1": "It is used in the acid-fast stain.",
+    "2": "Safranin is the counterstain at the end.",
+    "3": "Alcohol is the decolouriser."
+   },
+   "solution": {
+    "text": "Then iodine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The role of iodine in the Gram stain is to",
+   "options": [
+    "stain the background green",
+    "form a complex with crystal violet",
+    "decolourise the cells",
+    "kill all spores"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It does not do this.",
+    "1": "It acts as a mordant.",
+    "2": "Removing colour is the job of the alcohol step.",
+    "3": "It is not used for that."
+   },
+   "solution": {
+    "text": "It acts as a mordant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Mycobacteria are best shown by the",
+   "options": [
+    "methylene blue alone",
+    "Gram stain alone",
+    "Ziehl-Neelsen stain",
+    "negative stain"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It does not show acid fastness.",
+    "1": "Their waxy wall stains poorly.",
+    "2": "Acid-fast.",
+    "3": "It mainly shows capsules."
+   },
+   "solution": {
+    "text": "Acid-fast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "An autoclave sterilises using",
+   "options": [
+    "dry air at 37 degrees",
+    "ultraviolet light",
+    "cold storage",
+    "steam under pressure"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is incubator temperature.",
+    "1": "UV only treats surfaces.",
+    "2": "Cold does not sterilise.",
+    "3": "About 121 degrees."
+   },
+   "solution": {
+    "text": "About 121 degrees.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "In a laboratory you should",
+   "options": [
+    "never pipette by mouth",
+    "leave cultures open",
+    "eat at the bench",
+    "pour cultures down the sink"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Use a bulb or pipettor.",
+    "1": "Open cultures spread organisms.",
+    "2": "Food may become contaminated.",
+    "3": "They must be decontaminated first."
+   },
+   "solution": {
+    "text": "Use a bulb or pipettor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "An inoculating loop is sterilised by",
+   "options": [
+    "wiping on a coat",
+    "flaming until it glows",
+    "washing in tap water",
+    "leaving it on the bench"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A coat carries microbes, so this contaminates the loop.",
+    "1": "Then cooling.",
+    "2": "This does not kill all microbes.",
+    "3": "It will not become sterile."
+   },
+   "solution": {
+    "text": "Then cooling.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The solidifying agent in culture media is",
+   "options": [
+    "glucose",
+    "agar",
+    "sodium chloride",
+    "blood"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a nutrient that stays dissolved.",
+    "1": "From seaweed.",
+    "2": "Salt does not set media.",
+    "3": "Blood is added for enrichment."
+   },
+   "solution": {
+    "text": "From seaweed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "A medium that allows some organisms to grow while stopping others is",
+   "options": [
+    "enriched only",
+    "liquid",
+    "selective",
+    "general purpose"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It adds nutrients for fussy organisms.",
+    "1": "Liquid describes form, not selection.",
+    "2": "By adding inhibitors.",
+    "3": "It supports many organisms."
+   },
+   "solution": {
+    "text": "By adding inhibitors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The usual method to obtain isolated colonies is the",
+   "options": [
+    "streak plate",
+    "Gram stain",
+    "wet mount",
+    "autoclave"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Spreading the inoculum thinly.",
+    "1": "That is for microscopy.",
+    "2": "That is for viewing living cells.",
+    "3": "An autoclave sterilises materials and does not separate or detect them."
+   },
+   "solution": {
+    "text": "Spreading the inoculum thinly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Staphylococci and streptococci are first separated by the",
+   "options": [
+    "indole test",
+    "oxidase test",
+    "catalase test",
+    "acid-fast stain"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is used mainly for other groups.",
+    "1": "It does not separate these two.",
+    "2": "Bubbles show positive.",
+    "3": "It is for mycobacteria."
+   },
+   "solution": {
+    "text": "Bubbles show positive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Viruses are cultured in",
+   "options": [
+    "living cells",
+    "sterile sand",
+    "nutrient agar",
+    "distilled water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Cell culture or eggs.",
+    "1": "There are no cells in sand.",
+    "2": "Agar has no living host.",
+    "3": "Viruses cannot multiply in water."
+   },
+   "solution": {
+    "text": "Cell culture or eggs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "An organism using organic compounds for carbon is a",
+   "options": [
+    "phototroph",
+    "heterotroph",
+    "autotroph",
+    "lithotroph"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This refers to light as energy.",
+    "1": "Like most pathogens.",
+    "2": "It uses carbon dioxide.",
+    "3": "This refers to inorganic electron sources."
+   },
+   "solution": {
+    "text": "Like most pathogens.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Obligate anaerobes",
+   "options": [
+    "use light only",
+    "grow only in the cold",
+    "are harmed by oxygen",
+    "need high oxygen"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Light has no bearing on this term.",
+    "1": "That is about temperature.",
+    "2": "They grow without it.",
+    "3": "That describes obligate aerobes."
+   },
+   "solution": {
+    "text": "They grow without it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Bacteria usually reproduce by",
+   "options": [
+    "seed formation",
+    "mitosis",
+    "budding like yeast",
+    "binary fission"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Bacteria have no seeds.",
+    "1": "Prokaryotes have no mitotic spindle.",
+    "2": "That is typical of yeasts.",
+    "3": "One becomes two."
+   },
+   "solution": {
+    "text": "One becomes two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "One bacterium with a 30 minute generation time gives after 2 hours",
+   "options": [
+    "8 cells",
+    "16 cells",
+    "4 cells",
+    "120 cells"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is three generations.",
+    "1": "Four generations.",
+    "2": "That is only two generations.",
+    "3": "Minutes are not the number of cells."
+   },
+   "solution": {
+    "text": "Four generations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The phase in which cells adapt before dividing is the",
+   "options": [
+    "log phase",
+    "death phase",
+    "lag phase",
+    "stationary phase"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Numbers double steadily then.",
+    "1": "In the death phase the number of living cells falls.",
+    "2": "Enzymes are made.",
+    "3": "Births and deaths balance."
+   },
+   "solution": {
+    "text": "Enzymes are made.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Destroying all microbes including spores is",
+   "options": [
+    "antisepsis",
+    "sterilisation",
+    "disinfection",
+    "sanitation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It treats living tissue.",
+    "1": "Complete removal of life.",
+    "2": "It may leave spores.",
+    "3": "It reduces numbers to safe levels."
+   },
+   "solution": {
+    "text": "Complete removal of life.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A chemical used on living skin to reduce microbes is",
+   "options": [
+    "an antiseptic",
+    "a sterilant",
+    "a mutagen",
+    "a disinfectant for floors"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Gentle enough for tissue.",
+    "1": "It is too harsh for tissue.",
+    "2": "A mutagen damages DNA and would harm the skin cells.",
+    "3": "These can harm skin."
+   },
+   "solution": {
+    "text": "Gentle enough for tissue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A heat-sensitive liquid can be made bacteria-free by",
+   "options": [
+    "dry oven",
+    "boiling",
+    "autoclaving",
+    "membrane filtration"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Heat would damage it.",
+    "1": "Boiling is heat too.",
+    "2": "Heat would damage it.",
+    "3": "Pores about 0.2 micrometres."
+   },
+   "solution": {
+    "text": "Pores about 0.2 micrometres.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Pasteurisation of milk at 72 degrees is usually held for",
+   "options": [
+    "1 day",
+    "2 hours",
+    "15 seconds",
+    "15 minutes"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Milk is not heated that long.",
+    "1": "That is a dry heat oven time.",
+    "2": "High temperature short time.",
+    "3": "That is typical of autoclaving at higher heat."
+   },
+   "solution": {
+    "text": "High temperature short time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Penicillin mainly targets",
+   "options": [
+    "viral capsids",
+    "human ribosomes",
+    "fungal ergosterol",
+    "bacterial cell wall synthesis"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Antibiotics do not act on viruses.",
+    "1": "Selective drugs avoid these.",
+    "2": "That is the antifungal target.",
+    "3": "Peptidoglycan cross-links."
+   },
+   "solution": {
+    "text": "Peptidoglycan cross-links.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Selective toxicity means a drug",
+   "options": [
+    "harms only the patient",
+    "harms the microbe more than the host",
+    "kills every living cell equally",
+    "works only outside the body"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That would be useless.",
+    "1": "The basis of safe therapy.",
+    "2": "That would poison the patient.",
+    "3": "Antibiotics work inside too."
+   },
+   "solution": {
+    "text": "The basis of safe therapy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The Kirby-Bauer test measures",
+   "options": [
+    "oxygen use",
+    "cell length",
+    "colony colour",
+    "zones of inhibition"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not a respiration test.",
+    "1": "Size is not measured.",
+    "2": "Colour is not the result read.",
+    "3": "Around discs."
+   },
+   "solution": {
+    "text": "Around discs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The lowest drug concentration that stops visible growth is the",
+   "options": [
+    "zone diameter",
+    "minimum inhibitory concentration",
+    "titre",
+    "minimum bactericidal concentration"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a length on a plate.",
+    "1": "MIC.",
+    "2": "That is used in serology.",
+    "3": "That is the level that kills."
+   },
+   "solution": {
+    "text": "MIC.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Which practice encourages antibiotic resistance?",
+   "options": [
+    "Washing hands",
+    "Taking antibiotics for a common cold",
+    "Vaccination",
+    "Completing advised treatment"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Handwashing reduces the spread of microbes, including resistant ones.",
+    "1": "Unneeded exposure selects resistant bacteria.",
+    "2": "Preventing infection lowers antibiotic use.",
+    "3": "Proper use limits resistance."
+   },
+   "solution": {
+    "text": "Unneeded exposure selects resistant bacteria.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A virus genome consists of",
+   "options": [
+    "DNA or RNA",
+    "protein only",
+    "lipid only",
+    "cellulose"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Not normally both in the particle as genome.",
+    "1": "Protein forms the coat.",
+    "2": "Lipid makes up the envelope.",
+    "3": "This is a plant carbohydrate."
+   },
+   "solution": {
+    "text": "Not normally both in the particle as genome.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "The protein coat of a virus is the",
+   "options": [
+    "cell wall",
+    "capsule",
+    "nucleoid",
+    "capsid"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Viruses are not cells and have no cell wall.",
+    "1": "That is a bacterial outer layer.",
+    "2": "That is a bacterial DNA region.",
+    "3": "Made of subunits."
+   },
+   "solution": {
+    "text": "Made of subunits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Viruses that infect bacteria are",
+   "options": [
+    "retroviruses",
+    "prions",
+    "bacteriophages",
+    "mycophages"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "They are defined by reverse transcription.",
+    "1": "Prions are infectious proteins.",
+    "2": "Often called phages.",
+    "3": "Mycophages are viruses that infect fungi, not bacteria."
+   },
+   "solution": {
+    "text": "Often called phages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "HIV copies its RNA into DNA using",
+   "options": [
+    "lipase",
+    "reverse transcriptase",
+    "catalase",
+    "coagulase"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Lipase is an enzyme that breaks down fats.",
+    "1": "A retrovirus enzyme.",
+    "2": "It breaks down hydrogen peroxide.",
+    "3": "Coagulase is a bacterial enzyme that clots blood plasma."
+   },
+   "solution": {
+    "text": "A retrovirus enzyme.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The wall of fungi contains",
+   "options": [
+    "peptidoglycan",
+    "keratin",
+    "chitin",
+    "lipopolysaccharide"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Peptidoglycan belongs to the walls of bacteria.",
+    "1": "That is in skin and hair.",
+    "2": "With glucans.",
+    "3": "That is in Gram-negative bacteria."
+   },
+   "solution": {
+    "text": "With glucans.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Moulds grow as",
+   "options": [
+    "capsids",
+    "hyphae",
+    "cocci",
+    "cysts only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a viral coat.",
+    "1": "Forming a mycelium.",
+    "2": "That is a bacterial shape.",
+    "3": "That is a protozoan stage."
+   },
+   "solution": {
+    "text": "Forming a mycelium.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Aflatoxin is produced by some species of",
+   "options": [
+    "Aspergillus",
+    "Lactobacillus",
+    "Plasmodium",
+    "Saccharomyces"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "In poorly stored food.",
+    "1": "These are lactic acid bacteria.",
+    "2": "Plasmodium is the protozoan that causes malaria.",
+    "3": "Baker's yeast is not the source."
+   },
+   "solution": {
+    "text": "In poorly stored food.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Thrush is commonly caused by",
+   "options": [
+    "Plasmodium",
+    "Vibrio",
+    "Candida",
+    "Mycobacterium"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Plasmodium is a protozoan and causes malaria instead.",
+    "1": "Vibrio cholerae is the bacterium that causes cholera.",
+    "2": "A yeast.",
+    "3": "Mycobacterium tuberculosis is the organism that causes tuberculosis."
+   },
+   "solution": {
+    "text": "A yeast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Uptake of free DNA by a bacterium is",
+   "options": [
+    "transduction",
+    "transformation",
+    "conjugation",
+    "translation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That needs a phage.",
+    "1": "From the surroundings.",
+    "2": "That needs cell contact.",
+    "3": "That is making protein."
+   },
+   "solution": {
+    "text": "From the surroundings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Gene transfer by a bacteriophage is",
+   "options": [
+    "conjugation",
+    "transformation",
+    "transduction",
+    "transcription"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That uses direct contact.",
+    "1": "That is uptake of naked DNA.",
+    "2": "Virus as carrier.",
+    "3": "That copies DNA to RNA."
+   },
+   "solution": {
+    "text": "Virus as carrier.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A change in the DNA sequence is a",
+   "options": [
+    "titre",
+    "colony",
+    "capsule",
+    "mutation"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A titre measures antibody strength, not a DNA change.",
+    "1": "A visible group of cells.",
+    "2": "A capsule is a slimy layer around some bacteria.",
+    "3": "May be spontaneous or induced."
+   },
+   "solution": {
+    "text": "May be spontaneous or induced.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Antibodies are made by",
+   "options": [
+    "plasma cells",
+    "red blood cells",
+    "neutrophils",
+    "platelets"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "From B lymphocytes.",
+    "1": "Red blood cells carry oxygen around the body.",
+    "2": "Neutrophils swallow microbes but do not produce antibodies.",
+    "3": "Platelets help the blood to clot."
+   },
+   "solution": {
+    "text": "From B lymphocytes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Clumping of particles by antibody is",
+   "options": [
+    "sterilisation",
+    "agglutination",
+    "precipitation",
+    "fermentation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Sterilisation destroys microbes and involves no antibody clumping.",
+    "1": "Used in blood grouping.",
+    "2": "That involves soluble antigens.",
+    "3": "That is a metabolic process."
+   },
+   "solution": {
+    "text": "Used in blood grouping.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "ELISA detects antigens or antibodies using",
+   "options": [
+    "a culture plate only",
+    "a Gram stain",
+    "an enzyme label",
+    "an autoclave"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is not a culture method.",
+    "1": "That is for bacterial walls.",
+    "2": "A colour change.",
+    "3": "An autoclave sterilises materials and does not separate or detect them."
+   },
+   "solution": {
+    "text": "A colour change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The indicator organism for faecal pollution of water is",
+   "options": [
+    "Escherichia coli",
+    "Saccharomyces",
+    "Penicillium",
+    "Rhizobium"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "From the intestine.",
+    "1": "A yeast used in baking.",
+    "2": "Penicillium is a mould and does not signal faeces.",
+    "3": "A soil nitrogen fixer."
+   },
+   "solution": {
+    "text": "From the intestine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Which bacteria fix nitrogen in legume root nodules?",
+   "options": [
+    "Staphylococcus",
+    "Vibrio",
+    "Salmonella",
+    "Rhizobium"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Staphylococci live mainly on skin and do not fix nitrogen.",
+    "1": "It includes the cholera organism.",
+    "2": "It causes food poisoning.",
+    "3": "Symbiosis."
+   },
+   "solution": {
+    "text": "Symbiosis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Common chemical disinfection of public water uses",
+   "options": [
+    "agar",
+    "chlorine",
+    "alcohol",
+    "crystal violet"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Agar is used to set culture media, not disinfect.",
+    "1": "Cheap and effective.",
+    "2": "It is not used for bulk water.",
+    "3": "It is a stain."
+   },
+   "solution": {
+    "text": "Cheap and effective.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Food poisoning from a toxin already present in food is",
+   "options": [
+    "intoxication",
+    "colonisation",
+    "fermentation",
+    "infection"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Such as staphylococcal.",
+    "1": "This is growth without illness.",
+    "2": "Fermentation changes food usefully and is not poisoning.",
+    "3": "The organism multiplies in the body."
+   },
+   "solution": {
+    "text": "Such as staphylococcal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The bacteria that make yoghurt are mainly",
+   "options": [
+    "Mycobacterium",
+    "Vibrio cholerae",
+    "Clostridium botulinum",
+    "lactic acid bacteria"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mycobacterium tuberculosis is the organism that causes tuberculosis.",
+    "1": "Vibrio cholerae is the bacterium that causes cholera.",
+    "2": "It makes a dangerous toxin.",
+    "3": "They sour milk."
+   },
+   "solution": {
+    "text": "They sour milk.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Cooked food is most at risk when kept",
+   "options": [
+    "completely dry",
+    "below 0 degrees C",
+    "between 5 and 60 degrees C",
+    "above 75 degrees C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Without water, bacteria can hardly multiply, so risk is lower.",
+    "1": "Freezing stops multiplication, although some microbes survive.",
+    "2": "Bacteria multiply quickly.",
+    "3": "Food held this hot does not let bacteria multiply."
+   },
+   "solution": {
+    "text": "Bacteria multiply quickly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Spores of the tetanus organism are often found in",
+   "options": [
+    "pure alcohol",
+    "soil",
+    "boiled water only",
+    "an autoclaved flask"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Alcohol is not a natural source.",
+    "1": "Wounds can be contaminated.",
+    "2": "It is not their typical home.",
+    "3": "Sterile items hold none."
+   },
+   "solution": {
+    "text": "Wounds can be contaminated.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "A good way to prevent spread of airborne infection indoors is",
+   "options": [
+    "ventilation",
+    "sharing cups",
+    "dry sweeping",
+    "closing all windows"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It dilutes droplets.",
+    "1": "This spreads germs by mouth.",
+    "2": "It raises dust into the air.",
+    "3": "Closed windows let droplets build up in the room."
+   },
+   "solution": {
+    "text": "It dilutes droplets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q62",
+   "type": "written",
+   "prompt": "State Koch's postulates and one limitation.",
+   "marks": 10,
+   "rubric": "Found in every case, grown pure, causes disease in healthy host, recovered again; some organisms cannot be cultured, healthy carriers exist.",
+   "solution": {
+    "text": "Found in every case, grown pure, causes disease in healthy host, recovered again; some organisms cannot be cultured, healthy carriers exist.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q63",
+   "type": "written",
+   "prompt": "Compare Gram-positive and Gram-negative cell walls and the Gram stain.",
+   "marks": 12,
+   "rubric": "Thick peptidoglycan with teichoic acid versus thin layer plus outer membrane with LPS; violet, iodine, alcohol, safranin; purple versus red.",
+   "solution": {
+    "text": "Thick peptidoglycan with teichoic acid versus thin layer plus outer membrane with LPS; violet, iodine, alcohol, safranin; purple versus red.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q64",
+   "type": "written",
+   "prompt": "Distinguish sterilisation, disinfection and antisepsis with two methods of sterilisation.",
+   "marks": 10,
+   "rubric": "Definitions; autoclaving, dry heat, filtration, gamma irradiation.",
+   "solution": {
+    "text": "Definitions; autoclaving, dry heat, filtration, gamma irradiation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q65",
+   "type": "written",
+   "prompt": "Draw and describe the bacterial growth curve.",
+   "marks": 10,
+   "rubric": "Lag, log, stationary, death, with what happens in each.",
+   "solution": {
+    "text": "Lag, log, stationary, death, with what happens in each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe the three methods of bacterial gene transfer.",
+   "marks": 12,
+   "rubric": "Transformation, transduction, conjugation; role in spread of resistance.",
+   "solution": {
+    "text": "Transformation, transduction, conjugation; role in spread of resistance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mcb-221-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain how water is tested for faecal contamination and made safe.",
+   "marks": 10,
+   "rubric": "Indicator organisms, most probable number or membrane filtration, treatment with coagulation, filtration, chlorination, boiling.",
+   "solution": {
+    "text": "Indicator organisms, most probable number or membrane filtration, treatment with coagulation, filtration, chlorination, boiling.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
