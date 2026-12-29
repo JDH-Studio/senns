@@ -1,0 +1,1687 @@
+[
+ {
+  "logical_key": "get201-m1-l1-20261228",
+  "course_code": "GET 201",
+  "module_position": 1,
+  "module_title": "Fields and basic quantities",
+  "lesson_position": 1,
+  "title": "Charge, current, voltage and resistance",
+  "objective": "Define the basic electrical quantities and apply Ohm's law.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The quantities"
+   },
+   {
+    "type": "paragraph",
+    "text": "Electric charge is measured in coulombs. An electron carries about 1.6 x 10^-19 C of negative charge. Current is the rate of flow of charge, I = Q/t, and one ampere is one coulomb per second. Conventional current is taken from positive to negative, opposite to the drift of electrons in a metal."
+   },
+   {
+    "type": "paragraph",
+    "text": "Potential difference is the energy transferred per unit charge, V = W/Q, and one volt is one joule per coulomb. Electromotive force is the energy a source gives each coulomb."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ohm's law and power"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a conductor at constant temperature, current is proportional to the voltage across it: V = IR. Resistance in ohms depends on material and shape, R = rho L / A, where rho is the resistivity, L the length and A the cross-sectional area. Doubling the length doubles the resistance, while doubling the area halves it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Power is the rate of energy transfer: P = VI, which for a resistor also equals I squared R and V squared over R. Energy is power multiplied by time. Utility meters count kilowatt-hours, where 1 kWh is 3.6 million joules. Metals usually increase in resistance as they heat, while many semiconductors decrease."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lamps and diodes do not obey Ohm's law over their whole range, so a straight line through the origin on a current and voltage graph is the test of an ohmic device."
+   },
+   {
+    "type": "worked_example",
+    "title": "Power",
+    "problem": "A 10 ohm resistor carries 2 A. What power does it dissipate?",
+    "steps": [
+     {
+      "calculation": "P=I^{2}R=2^{2}\\times 10=40\\ \\text{W}",
+      "explanation": "Square the current and multiply by resistance."
+     }
+    ],
+    "answer": "\\text{40 W}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Units",
+    "text": "Volt is joule per coulomb; ampere is coulomb per second."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A wire's length is doubled with the same area and material. Its resistance",
+    "options": [
+     "halves",
+     "doubles",
+     "stays the same",
+     "becomes four times"
+    ],
+    "correct_index": 1,
+    "explanation": "Resistance is proportional to length.",
+    "option_explanations": {
+     "0": "Resistance rises with length and does not fall.",
+     "1": "Resistance is proportional to length.",
+     "2": "Length clearly affects resistance.",
+     "3": "That would need length doubled and area halved."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Current, voltage and resistance are linked by V = IR, and power is VI."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unit of charge?",
+    "back": "Coulomb.",
+    "tag": "focus"
+   },
+   {
+    "front": "I = ?",
+    "back": "Q divided by t.",
+    "tag": "focus"
+   },
+   {
+    "front": "Volt equals?",
+    "back": "Joule per coulomb.",
+    "tag": "focus"
+   },
+   {
+    "front": "Resistance formula?",
+    "back": "rho L over A.",
+    "tag": "focus"
+   },
+   {
+    "front": "One kWh in joules?",
+    "back": "3.6 million.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m1-l2-20261228",
+  "course_code": "GET 201",
+  "module_position": 1,
+  "module_title": "Fields and basic quantities",
+  "lesson_position": 2,
+  "title": "Electric fields and capacitance",
+  "objective": "Describe electric fields and use capacitor relations.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fields"
+   },
+   {
+    "type": "paragraph",
+    "text": "Like charges repel and unlike charges attract. Coulomb's law says the force between point charges is proportional to the product of the charges and inversely proportional to the square of their separation. An electric field is the force per unit positive charge, E = F/q, in newtons per coulomb, the same as volts per metre. Field lines point from positive to negative and never cross. Between large parallel plates the field is nearly uniform and E = V/d."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Capacitors"
+   },
+   {
+    "type": "paragraph",
+    "text": "A capacitor stores charge and energy in the field between two conductors separated by an insulator, the dielectric. Capacitance is C = Q/V, measured in farads. For parallel plates C = epsilon A / d, so a larger plate area, a smaller gap or a dielectric of higher permittivity raises the capacitance."
+   },
+   {
+    "type": "paragraph",
+    "text": "Capacitors in parallel add directly: C = C1 + C2. In series the reciprocals add: 1/C = 1/C1 + 1/C2, so the total is less than the smallest. This is the opposite of resistors."
+   },
+   {
+    "type": "paragraph",
+    "text": "The energy stored is half C V squared. A charged capacitor can keep its charge after the supply is removed, so it should be discharged through a resistor before handling. A dielectric breaks down when the field exceeds its dielectric strength, which limits the working voltage printed on a capacitor."
+   },
+   {
+    "type": "worked_example",
+    "title": "Energy",
+    "problem": "A 100 microfarad capacitor is charged to 20 V. What energy is stored?",
+    "steps": [
+     {
+      "calculation": "W=\\tfrac12 CV^{2}=\\tfrac12\\times 100\\times10^{-6}\\times 20^{2}=0.02\\ \\text{J}",
+      "explanation": "Convert microfarads to farads first."
+     }
+    ],
+    "answer": "\\text{0.02 J}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Opposite rules",
+    "text": "Capacitors in parallel add; in series they combine like parallel resistors."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Two 6 microfarad capacitors in series give",
+    "options": [
+     "12 microfarads",
+     "3 microfarads",
+     "6 microfarads",
+     "36 microfarads"
+    ],
+    "correct_index": 1,
+    "explanation": "Reciprocals add in series.",
+    "option_explanations": {
+     "0": "That is the parallel result.",
+     "1": "Reciprocals add in series.",
+     "2": "Series connection changes the total.",
+     "3": "Capacitances are not multiplied."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fields exist around charges; capacitors store energy in them."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Field unit?",
+    "back": "Volt per metre.",
+    "tag": "focus"
+   },
+   {
+    "front": "C = ?",
+    "back": "Q over V.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel plates C?",
+    "back": "epsilon A over d.",
+    "tag": "focus"
+   },
+   {
+    "front": "Series rule?",
+    "back": "Reciprocals add.",
+    "tag": "focus"
+   },
+   {
+    "front": "Energy stored?",
+    "back": "Half C V squared.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m1-l3-20261228",
+  "course_code": "GET 201",
+  "module_position": 1,
+  "module_title": "Fields and basic quantities",
+  "lesson_position": 3,
+  "title": "Magnetic fields and B-H curves",
+  "objective": "Explain magnetic quantities and hysteresis.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Magnetic quantities"
+   },
+   {
+    "type": "paragraph",
+    "text": "A current produces a magnetic field around it. The right hand grip rule gives its direction: point the thumb along the current and the fingers curl with the field. Magnetic flux is measured in webers, and flux density B in teslas, which is flux per unit area. Magnetomotive force is the number of turns multiplied by current, F = NI, and magnetic field strength is H = NI/l, in amperes per metre."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The B-H curve"
+   },
+   {
+    "type": "paragraph",
+    "text": "In free space B = mu0 H, where mu0 is 4 pi x 10^-7 H/m. In a material B = mu0 mur H, where mur is the relative permeability. Iron has a large mur, so it concentrates flux."
+   },
+   {
+    "type": "paragraph",
+    "text": "Plotting B against H for a ferromagnetic material gives a curve that rises steeply and then flattens at saturation, because nearly all the magnetic domains have lined up. When H is cycled back and forth the curve forms a loop called hysteresis. The flux density left when H returns to zero is the remanence, and the reverse field needed to bring B to zero is the coercivity."
+   },
+   {
+    "type": "paragraph",
+    "text": "The area of the loop represents energy lost as heat in each cycle. Soft magnetic materials, with narrow loops, suit transformer cores. Hard materials, with wide loops and high coercivity, suit permanent magnets. A conductor of length l carrying current I at right angles to a field B experiences a force F = BIl."
+   },
+   {
+    "type": "worked_example",
+    "title": "Force",
+    "problem": "A 0.5 m conductor carries 4 A at right angles to a 0.2 T field. What is the force?",
+    "steps": [
+     {
+      "calculation": "F=BIl=0.2\\times 4\\times 0.5=0.4\\ \\text{N}",
+      "explanation": "Multiply flux density, current and length."
+     }
+    ],
+    "answer": "\\text{0.4 N}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Loop",
+    "text": "Narrow loop: low loss, good for cores."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The magnetic field strength H of a coil is measured in",
+    "options": [
+     "webers",
+     "teslas",
+     "amperes per metre",
+     "henries"
+    ],
+    "correct_index": 2,
+    "explanation": "H equals NI divided by length.",
+    "option_explanations": {
+     "0": "The weber is the unit of flux.",
+     "1": "The tesla is the unit of flux density.",
+     "2": "H equals NI divided by length.",
+     "3": "The henry is the unit of inductance."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Current makes magnetism; iron cores raise flux but saturate and show hysteresis."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unit of flux density?",
+    "back": "Tesla.",
+    "tag": "focus"
+   },
+   {
+    "front": "NI is called?",
+    "back": "Magnetomotive force.",
+    "tag": "focus"
+   },
+   {
+    "front": "Value of mu0?",
+    "back": "4 pi x 10^-7 H/m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Loop area represents?",
+    "back": "Energy lost per cycle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Core materials need?",
+    "back": "Narrow hysteresis loops.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m1-l4-20261228",
+  "course_code": "GET 201",
+  "module_position": 1,
+  "module_title": "Fields and basic quantities",
+  "lesson_position": 4,
+  "title": "Electromagnetic induction and inductance",
+  "objective": "Apply Faraday's and Lenz's laws.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Induction"
+   },
+   {
+    "type": "paragraph",
+    "text": "A changing magnetic flux linking a circuit induces an electromotive force. Faraday's law says the emf equals the number of turns times the rate of change of flux, e = N dPhi/dt. Lenz's law adds that the induced current flows in a direction that opposes the change causing it, which is why a minus sign is often written. It agrees with conservation of energy."
+   },
+   {
+    "type": "paragraph",
+    "text": "A conductor of length l moving at speed v at right angles to a field B has an induced emf e = Blv. Generators use this principle."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Inductance"
+   },
+   {
+    "type": "paragraph",
+    "text": "Self inductance L measures the flux linkage per ampere, L = N Phi / I, in henries. The voltage across an inductor is v = L di/dt, so an inductor opposes changes of current. With steady direct current the change is zero and an ideal inductor behaves like a short circuit."
+   },
+   {
+    "type": "paragraph",
+    "text": "The energy stored in the magnetic field is half L I squared. When current in an inductive circuit is suddenly interrupted, di/dt is very large and a high voltage appears, which can spark across a switch. A diode placed across a relay coil gives the current a safe path."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mutual inductance links two coils: a changing current in one induces an emf in the other. This is the basis of the transformer, which works with alternating current because the flux must keep changing. For an ideal transformer the voltage ratio equals the turns ratio."
+   },
+   {
+    "type": "worked_example",
+    "title": "Emf",
+    "problem": "A flux of 0.02 Wb in a 100 turn coil falls to zero in 0.1 s. What is the average emf?",
+    "steps": [
+     {
+      "calculation": "e=N\\frac{\\Delta\\Phi}{\\Delta t}=100\\times\\frac{0.02}{0.1}=20\\ \\text{V}",
+      "explanation": "Change in flux over time, times turns."
+     }
+    ],
+    "answer": "\\text{20 V}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Direction",
+    "text": "Lenz: the induced effect opposes the change."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An ideal inductor carrying steady direct current behaves like",
+    "options": [
+     "an open circuit",
+     "a short circuit",
+     "a large resistor",
+     "a voltage source"
+    ],
+    "correct_index": 1,
+    "explanation": "No voltage appears when current is constant.",
+    "option_explanations": {
+     "0": "That describes a capacitor in steady DC.",
+     "1": "No voltage appears when current is constant.",
+     "2": "An ideal inductor has no resistance.",
+     "3": "It supplies no steady emf."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Changing flux induces emf; inductors resist changes of current and store energy."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Faraday: emf equals?",
+    "back": "N times rate of change of flux.",
+    "tag": "focus"
+   },
+   {
+    "front": "Law giving direction?",
+    "back": "Lenz's law.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inductor voltage?",
+    "back": "L di/dt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Energy in inductor?",
+    "back": "Half L I squared.",
+    "tag": "focus"
+   },
+   {
+    "front": "Device using mutual inductance?",
+    "back": "Transformer.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m2-l1-20261228",
+  "course_code": "GET 201",
+  "module_position": 2,
+  "module_title": "DC circuit analysis",
+  "lesson_position": 1,
+  "title": "Kirchhoff's laws and resistor networks",
+  "objective": "Analyse series and parallel circuits with Kirchhoff's laws.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The two laws"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kirchhoff's current law says that the sum of currents entering a junction equals the sum leaving it; it follows from conservation of charge. Kirchhoff's voltage law says that the algebraic sum of voltages round any closed loop is zero; it follows from conservation of energy. To use them, label currents with assumed directions, write the equations and solve. A negative answer simply means the real direction is opposite."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Series, parallel and dividers"
+   },
+   {
+    "type": "paragraph",
+    "text": "Resistors in series carry the same current and add: R = R1 + R2 + R3. Resistors in parallel share the same voltage and their reciprocals add; for two, R = R1 R2 / (R1 + R2). The parallel total is always less than the smallest branch."
+   },
+   {
+    "type": "paragraph",
+    "text": "In a series pair across a supply V, the voltage divider rule gives the voltage across R2 as V R2 / (R1 + R2). In a parallel pair fed by a total current I, the current divider rule gives the current in R1 as I R2 / (R1 + R2): more current takes the lower resistance."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mesh analysis applies the voltage law round independent loops with loop currents, while nodal analysis applies the current law at nodes using voltages measured from a reference. Choose the method that gives fewer unknowns. Always check the answer by confirming that power supplied equals power dissipated."
+   },
+   {
+    "type": "worked_example",
+    "title": "Divider",
+    "problem": "A 12 V supply feeds 2 ohm and 4 ohm in series. What is the voltage across the 4 ohm resistor?",
+    "steps": [
+     {
+      "calculation": "V_{2}=12\\times\\frac{4}{2+4}=8\\ \\text{V}",
+      "explanation": "Take the fraction of the total resistance."
+     }
+    ],
+    "answer": "\\text{8 V}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sign check",
+    "text": "A negative current means your assumed direction was reversed."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The parallel combination of 6 ohm and 3 ohm is",
+    "options": [
+     "9 ohm",
+     "2 ohm",
+     "4.5 ohm",
+     "18 ohm"
+    ],
+    "correct_index": 1,
+    "explanation": "Product over sum gives 18 over 9.",
+    "option_explanations": {
+     "0": "That is the series total.",
+     "1": "Product over sum gives 18 over 9.",
+     "2": "That is the average and not the rule.",
+     "3": "That is only the product."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "KCL and KVL, with series, parallel and divider rules, solve DC networks."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "KCL comes from?",
+    "back": "Conservation of charge.",
+    "tag": "focus"
+   },
+   {
+    "front": "KVL comes from?",
+    "back": "Conservation of energy.",
+    "tag": "focus"
+   },
+   {
+    "front": "Series resistors share?",
+    "back": "Current.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel resistors share?",
+    "back": "Voltage.",
+    "tag": "focus"
+   },
+   {
+    "front": "Current divider favours?",
+    "back": "The lower resistance.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m2-l2-20261228",
+  "course_code": "GET 201",
+  "module_position": 2,
+  "module_title": "DC circuit analysis",
+  "lesson_position": 2,
+  "title": "The superposition theorem",
+  "objective": "Solve circuits with several sources.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Statement"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a linear circuit with more than one independent source, the current or voltage anywhere equals the algebraic sum of the effects of each source acting alone. While one source is considered, the others are switched off: an ideal voltage source is replaced by a short circuit and an ideal current source by an open circuit. Internal resistances of the sources stay in place, and dependent sources remain active."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Using it"
+   },
+   {
+    "type": "paragraph",
+    "text": "Work out the chosen quantity from each source separately, keeping track of directions, then add with signs. For example, if one source drives 3 A to the right through a resistor and another drives 1 A to the left, the total is 2 A to the right."
+   },
+   {
+    "type": "paragraph",
+    "text": "The theorem applies to linear elements only, such as resistors, capacitors and inductors with constant values. It does not apply directly to circuits containing diodes operating over their non-linear range."
+   },
+   {
+    "type": "paragraph",
+    "text": "It also does not apply to power, because power depends on the square of current. To find power, first add the currents and only then calculate I squared R. In the example, the separate powers in a 2 ohm resistor would be 18 W and 2 W, but the true power with 2 A is 8 W."
+   },
+   {
+    "type": "paragraph",
+    "text": "Superposition is especially useful when a circuit contains sources of different frequencies, since each can be analysed at its own frequency and the results combined in time."
+   },
+   {
+    "type": "worked_example",
+    "title": "Add",
+    "problem": "One source gives 5 A downward and another 2 A upward in the same branch. What is the net current?",
+    "steps": [
+     {
+      "calculation": "5-2=3\\ \\text{A downward}",
+      "explanation": "Opposite directions subtract."
+     }
+    ],
+    "answer": "\\text{3 A downward}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Switching off",
+    "text": "Voltage source to short; current source to open."
+   },
+   {
+    "type": "checkpoint",
+    "question": "When applying superposition, an inactive ideal current source is replaced by",
+    "options": [
+     "a short circuit",
+     "an open circuit",
+     "a resistor of 1 ohm",
+     "a capacitor"
+    ],
+    "correct_index": 1,
+    "explanation": "No current can then flow from it.",
+    "option_explanations": {
+     "0": "That replaces an ideal voltage source.",
+     "1": "No current can then flow from it.",
+     "2": "No resistor is added.",
+     "3": "Capacitors are not used for this."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Add the effects of sources one at a time in linear circuits, but not powers."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Inactive voltage source?",
+    "back": "Short circuit.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inactive current source?",
+    "back": "Open circuit.",
+    "tag": "focus"
+   },
+   {
+    "front": "Applies to which circuits?",
+    "back": "Linear.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does it apply to power?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do dependent sources stay?",
+    "back": "Yes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m2-l3-20261228",
+  "course_code": "GET 201",
+  "module_position": 2,
+  "module_title": "DC circuit analysis",
+  "lesson_position": 3,
+  "title": "Thevenin's and Norton's theorems",
+  "objective": "Reduce a network to a simple equivalent.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two equivalents"
+   },
+   {
+    "type": "paragraph",
+    "text": "Thevenin's theorem says that any linear two-terminal network can be replaced by a single voltage source Vth in series with a resistance Rth. Norton's theorem says it can be replaced by a current source IN in parallel with a resistance RN. The two are related: RN = Rth and IN = Vth / Rth."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Finding the values"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vth is the open circuit voltage at the terminals with the load removed. IN is the current through a short circuit placed across the terminals. Rth is the resistance seen at the terminals with independent sources switched off, voltage sources shorted and current sources opened. When dependent sources are present, use Vth divided by IN instead, or apply a test source."
+   },
+   {
+    "type": "paragraph",
+    "text": "Once the equivalent is known, the load current is simply Vth / (Rth + RL). This saves work when the load changes many times."
+   },
+   {
+    "type": "paragraph",
+    "text": "As a worked case, take a 12 V source in series with 4 ohm, with 4 ohm connected across the output terminals. The open circuit voltage is half of 12 V, or 6 V, because the two resistors divide it. Shorting the source leaves the two 4 ohm resistors in parallel, so Rth is 2 ohm. The Norton current is 6 V divided by 2 ohm, or 3 A. Equivalents are valid only at the chosen terminals, and do not describe power inside the original network."
+   },
+   {
+    "type": "worked_example",
+    "title": "Load",
+    "problem": "A Thevenin source of 10 V and 2 ohm feeds a 3 ohm load. What current flows?",
+    "steps": [
+     {
+      "calculation": "I=\\frac{10}{2+3}=2\\ \\text{A}",
+      "explanation": "Series resistances add."
+     }
+    ],
+    "answer": "\\text{2 A}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Swap",
+    "text": "IN equals Vth over Rth."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The Thevenin voltage is the",
+    "options": [
+     "short circuit current",
+     "open circuit voltage at the terminals",
+     "voltage across the source only",
+     "voltage when the load is shorted"
+    ],
+    "correct_index": 1,
+    "explanation": "The load is removed to find it.",
+    "option_explanations": {
+     "0": "That is the Norton current.",
+     "1": "The load is removed to find it.",
+     "2": "It is measured at the output terminals.",
+     "3": "A short gives zero voltage."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Any linear network looks like one source and one resistance at its terminals."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Thevenin form?",
+    "back": "Voltage source and series resistance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Norton form?",
+    "back": "Current source and parallel resistance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vth is?",
+    "back": "Open circuit voltage.",
+    "tag": "focus"
+   },
+   {
+    "front": "IN is?",
+    "back": "Short circuit current.",
+    "tag": "focus"
+   },
+   {
+    "front": "IN = ?",
+    "back": "Vth over Rth.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m2-l4-20261228",
+  "course_code": "GET 201",
+  "module_position": 2,
+  "module_title": "DC circuit analysis",
+  "lesson_position": 4,
+  "title": "Reciprocity and maximum power transfer",
+  "objective": "State reciprocity and match a load.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reciprocity"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a linear, passive, bilateral network with a single source, if a voltage V in branch A produces a current I in branch B, then moving the same voltage source to branch B produces the same current I in branch A. The source must be an ideal voltage source moved with its position in the other branch left as a short circuit. The theorem does not hold for networks with dependent sources or one-way devices such as diodes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Maximum power"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a source with Thevenin voltage Vth and resistance Rth, the power in a load RL is I squared RL, where I = Vth / (Rth + RL). This is greatest when RL equals Rth, and the maximum power is Vth squared divided by 4 Rth."
+   },
+   {
+    "type": "paragraph",
+    "text": "At that point the load and the internal resistance dissipate equal power, so the efficiency is only 50 per cent. This is acceptable in signal circuits, such as matching an antenna or a loudspeaker to an amplifier, where the aim is to get the largest signal. Power supply systems instead make the source resistance very small so that efficiency is high."
+   },
+   {
+    "type": "paragraph",
+    "text": "For alternating circuits with impedances, maximum power is transferred when the load impedance is the complex conjugate of the source impedance, so the reactances cancel. Reciprocity is useful for checking calculations, since swapping the source and ammeter positions should give the same reading in a linear resistive network."
+   },
+   {
+    "type": "worked_example",
+    "title": "Matched",
+    "problem": "A source of 12 V with 3 ohm internal resistance feeds a matched load. What is the load power?",
+    "steps": [
+     {
+      "calculation": "P=\\frac{V^{2}}{4R}=\\frac{144}{12}=12\\ \\text{W}",
+      "explanation": "Use Vth squared over 4 Rth."
+     }
+    ],
+    "answer": "\\text{12 W}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Half",
+    "text": "At maximum power only half the power reaches the load."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Maximum power is delivered to a resistive load when it",
+    "options": [
+     "is zero",
+     "equals the Thevenin resistance",
+     "is very large",
+     "is half the source resistance"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the matching condition.",
+    "option_explanations": {
+     "0": "A short circuit gets no power.",
+     "1": "This is the matching condition.",
+     "2": "Little current then flows.",
+     "3": "That gives less than the maximum."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reciprocity swaps source and response; a matched load receives maximum power."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Reciprocity needs?",
+    "back": "Linear, bilateral network.",
+    "tag": "focus"
+   },
+   {
+    "front": "Matching condition?",
+    "back": "RL equals Rth.",
+    "tag": "focus"
+   },
+   {
+    "front": "Maximum power?",
+    "back": "Vth squared over 4 Rth.",
+    "tag": "focus"
+   },
+   {
+    "front": "Efficiency at matching?",
+    "back": "50 per cent.",
+    "tag": "focus"
+   },
+   {
+    "front": "AC matching?",
+    "back": "Complex conjugate.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m3-l1-20261228",
+  "course_code": "GET 201",
+  "module_position": 3,
+  "module_title": "Transient circuits",
+  "lesson_position": 1,
+  "title": "RC circuits and time constant",
+  "objective": "Describe charging and discharging of a capacitor.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Charging"
+   },
+   {
+    "type": "paragraph",
+    "text": "When a capacitor in series with a resistor is connected to a DC supply V, the capacitor voltage cannot jump. At the first instant it is zero, so all the supply is across the resistor and the current is V/R. As the capacitor charges, the current falls towards zero and the capacitor voltage rises towards V."
+   },
+   {
+    "type": "paragraph",
+    "text": "The voltage follows v = V(1 - e^(-t/RC))."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Time constant and discharge"
+   },
+   {
+    "type": "paragraph",
+    "text": "The product RC is the time constant, tau, in seconds. After one time constant the capacitor has reached about 63.2 per cent of its final voltage. After five time constants it is within 1 per cent of the final value and is usually treated as fully charged."
+   },
+   {
+    "type": "paragraph",
+    "text": "When a charged capacitor discharges through a resistor, v = V0 e^(-t/RC). After one time constant about 36.8 per cent of the starting voltage remains. The current during discharge flows opposite to the charging current."
+   },
+   {
+    "type": "paragraph",
+    "text": "In the steady state a capacitor passes no direct current and behaves like an open circuit. To find initial values, treat an uncharged capacitor as a short circuit at the instant of switching. These ideas are used in timing circuits, smoothing of rectified supplies and filtering of signals. A larger resistance or capacitance gives a slower response."
+   },
+   {
+    "type": "worked_example",
+    "title": "Tau",
+    "problem": "What is the time constant of a 10 kilohm resistor and a 100 microfarad capacitor?",
+    "steps": [
+     {
+      "calculation": "\\tau=RC=10^{4}\\times 10^{-4}=1\\ \\text{s}",
+      "explanation": "Convert to ohms and farads."
+     }
+    ],
+    "answer": "\\text{1 s}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "63 and 37",
+    "text": "Charge to 63 per cent; discharge to 37 per cent in one tau."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Just after switching on an uncharged capacitor with a resistor, the current is",
+    "options": [
+     "zero",
+     "V/R",
+     "V times RC",
+     "half of V/R"
+    ],
+    "correct_index": 1,
+    "explanation": "The capacitor initially has no voltage.",
+    "option_explanations": {
+     "0": "The current is largest at the start.",
+     "1": "The capacitor initially has no voltage.",
+     "2": "This expression is not a current.",
+     "3": "No factor of one half applies."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "RC circuits change exponentially with time constant RC."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Time constant?",
+    "back": "RC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Charging after one tau?",
+    "back": "63.2 per cent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Discharge left after one tau?",
+    "back": "36.8 per cent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Steady DC capacitor?",
+    "back": "Open circuit.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fully charged after about?",
+    "back": "Five time constants.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m3-l2-20261228",
+  "course_code": "GET 201",
+  "module_position": 3,
+  "module_title": "Transient circuits",
+  "lesson_position": 2,
+  "title": "RL and RLC circuits",
+  "objective": "Describe inductive transients and damping.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "RL circuits"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a resistor and inductor in series switched onto a supply V, the current cannot jump. It rises as i = (V/R)(1 - e^(-Rt/L)), with time constant tau = L/R. At the start the inductor takes the whole voltage; in the steady state it takes none, and the current is V/R. When the source is removed and a closed path remains, the current decays as I0 e^(-Rt/L)."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Series RLC"
+   },
+   {
+    "type": "paragraph",
+    "text": "A series RLC circuit contains two energy stores, so it is described by a second order equation. Energy can pass back and forth between the capacitor's field and the inductor's field while the resistor turns it into heat."
+   },
+   {
+    "type": "paragraph",
+    "text": "The undamped natural angular frequency is w0 = 1 / square root of (LC), and the damping factor is alpha = R / 2L. If alpha is greater than w0 the circuit is overdamped: it returns slowly without oscillating. If alpha equals w0 it is critically damped, returning as fast as possible without oscillation. If alpha is less than w0 it is underdamped and oscillates with a decaying amplitude, at angular frequency square root of (w0 squared minus alpha squared)."
+   },
+   {
+    "type": "paragraph",
+    "text": "Designers pick damping to suit the job: a meter needle or a car suspension should settle quickly, while a tuned radio circuit should have very little damping so that it responds sharply."
+   },
+   {
+    "type": "worked_example",
+    "title": "Classify",
+    "problem": "A series RLC has alpha = 500 and w0 = 1000 per second. What kind of response is it?",
+    "steps": [
+     {
+      "calculation": "\\text{alpha is less than the natural frequency}",
+      "explanation": "The circuit oscillates as it settles."
+     }
+    ],
+    "answer": "\\text{underdamped}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order",
+    "text": "Two storage elements give a second order circuit."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The time constant of a series RL circuit is",
+    "options": [
+     "RL",
+     "L/R",
+     "R/L",
+     "1/(LC)"
+    ],
+    "correct_index": 1,
+    "explanation": "Larger inductance slows the change.",
+    "option_explanations": {
+     "0": "That product is not the time constant.",
+     "1": "Larger inductance slows the change.",
+     "2": "This is the reciprocal of the time constant.",
+     "3": "That relates to natural frequency."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "RL rises with L/R; RLC may be overdamped, critically damped or underdamped."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "RL time constant?",
+    "back": "L over R.",
+    "tag": "focus"
+   },
+   {
+    "front": "Natural frequency?",
+    "back": "1 over root LC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Damping factor?",
+    "back": "R over 2L.",
+    "tag": "focus"
+   },
+   {
+    "front": "Alpha greater than w0?",
+    "back": "Overdamped.",
+    "tag": "focus"
+   },
+   {
+    "front": "Oscillating response?",
+    "back": "Underdamped.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m4-l1-20261228",
+  "course_code": "GET 201",
+  "module_position": 4,
+  "module_title": "Alternating current",
+  "lesson_position": 1,
+  "title": "Single-phase alternating quantities",
+  "objective": "Use peak, rms, frequency and phase.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Describing a sine wave"
+   },
+   {
+    "type": "paragraph",
+    "text": "An alternating voltage can be written v = Vm sin(wt + phi), where Vm is the peak value, w the angular frequency in radians per second and phi the phase angle. Frequency f is the number of cycles per second in hertz, the period is T = 1/f, and w = 2 pi f. The Nigerian mains frequency is 50 Hz, so one cycle lasts 20 ms."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "RMS, average and phase"
+   },
+   {
+    "type": "paragraph",
+    "text": "The root mean square value is the steady value that would give the same heating in a resistor. For a sine wave Vrms = Vm / square root of 2, about 0.707 Vm. Meters and supply ratings usually give rms values: a 230 V supply peaks at about 325 V."
+   },
+   {
+    "type": "paragraph",
+    "text": "The average over a full cycle of a sine wave is zero. The average over a half cycle is 2 Vm / pi, about 0.637 Vm. The form factor, rms divided by half cycle average, is about 1.11."
+   },
+   {
+    "type": "paragraph",
+    "text": "Phase difference compares two waves of the same frequency. In a resistor the current is in phase with the voltage. In a pure inductor the current lags the voltage by 90 degrees, and in a pure capacitor it leads by 90 degrees. Phasors, which are rotating arrows whose lengths represent rms or peak values, make it easy to add waves of the same frequency by vector addition."
+   },
+   {
+    "type": "worked_example",
+    "title": "RMS",
+    "problem": "A sine wave has a peak of 20 V. What is its rms value?",
+    "steps": [
+     {
+      "calculation": "V_{rms}=\\frac{20}{\\sqrt2}=14.1\\ \\text{V}",
+      "explanation": "Divide the peak by root two."
+     }
+    ],
+    "answer": "\\text{14.1 V}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Memory aid",
+    "text": "In an inductor the voltage comes before the current; in a capacitor the current comes first."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a pure capacitor the current",
+    "options": [
+     "lags the voltage by 90 degrees",
+     "leads the voltage by 90 degrees",
+     "is in phase with voltage",
+     "is always zero"
+    ],
+    "correct_index": 1,
+    "explanation": "Charge must flow before voltage builds.",
+    "option_explanations": {
+     "0": "That happens in a pure inductor.",
+     "1": "Charge must flow before voltage builds.",
+     "2": "That happens in a resistor.",
+     "3": "Alternating current does pass."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sine waves are described by peak, rms, frequency and phase."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "w equals?",
+    "back": "2 pi f.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rms of a sine?",
+    "back": "Peak over root two.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mains frequency in Nigeria?",
+    "back": "50 Hz.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inductor current?",
+    "back": "Lags by 90 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "Capacitor current?",
+    "back": "Leads by 90 degrees.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m4-l2-20261228",
+  "course_code": "GET 201",
+  "module_position": 4,
+  "module_title": "Alternating current",
+  "lesson_position": 2,
+  "title": "Complex notation, impedance and admittance",
+  "objective": "Apply j-notation to AC circuits.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactance and impedance"
+   },
+   {
+    "type": "paragraph",
+    "text": "The operator j rotates a phasor by 90 degrees anticlockwise, and j squared equals -1. Inductive reactance is XL = wL and capacitive reactance is XC = 1/(wC), both in ohms. In complex form ZL = jXL, ZC = -jXC and ZR = R. Series impedances add, and parallel impedances combine like resistors but with complex numbers."
+   },
+   {
+    "type": "paragraph",
+    "text": "A series RL or RC circuit has Z = R + jX, with magnitude square root of (R squared plus X squared) and angle arctan(X/R)."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Admittance and susceptance"
+   },
+   {
+    "type": "paragraph",
+    "text": "Admittance Y is the reciprocal of impedance, Y = 1/Z, measured in siemens. It is written Y = G + jB, where G is conductance and B is susceptance. For an inductor B is negative, and for a capacitor it is positive. Parallel branches are easiest to handle by adding their admittances."
+   },
+   {
+    "type": "paragraph",
+    "text": "To find 1/Z, multiply top and bottom by the conjugate: 1/(R + jX) = (R - jX)/(R squared + X squared). So G is R/(R squared + X squared) and B is -X/(R squared + X squared). Note that G is not simply 1/R when X is present."
+   },
+   {
+    "type": "paragraph",
+    "text": "Rectangular form suits addition and subtraction, while polar form, a magnitude with an angle, suits multiplication and division. Multiply magnitudes and add angles; divide magnitudes and subtract angles. All ordinary circuit theorems work with these complex quantities at one frequency."
+   },
+   {
+    "type": "worked_example",
+    "title": "Magnitude",
+    "problem": "A series circuit has R = 3 ohm and XL = 4 ohm. What is the impedance magnitude?",
+    "steps": [
+     {
+      "calculation": "|Z|=\\sqrt{3^{2}+4^{2}}=5\\ \\Omega",
+      "explanation": "Add squares and take the root."
+     }
+    ],
+    "answer": "\\text{5 ohm}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Conjugate",
+    "text": "Use the conjugate to clear j from a denominator."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The unit of admittance is the",
+    "options": [
+     "ohm",
+     "siemens",
+     "henry",
+     "farad"
+    ],
+    "correct_index": 1,
+    "explanation": "It is the reciprocal of the ohm.",
+    "option_explanations": {
+     "0": "The ohm measures impedance.",
+     "1": "It is the reciprocal of the ohm.",
+     "2": "The henry measures inductance.",
+     "3": "The farad measures capacitance."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Complex impedance and admittance turn AC problems into algebra."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "j squared?",
+    "back": "-1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inductive reactance?",
+    "back": "wL.",
+    "tag": "focus"
+   },
+   {
+    "front": "Capacitive reactance?",
+    "back": "1 over wC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Admittance?",
+    "back": "1 over Z.",
+    "tag": "focus"
+   },
+   {
+    "front": "Imaginary part of Y?",
+    "back": "Susceptance.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m4-l3-20261228",
+  "course_code": "GET 201",
+  "module_position": 4,
+  "module_title": "Alternating current",
+  "lesson_position": 3,
+  "title": "AC power, power factor and resonance",
+  "objective": "Calculate power and describe resonance.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three powers"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a load with rms voltage V, current I and phase angle phi, the real or active power is P = VI cos phi in watts. The reactive power is Q = VI sin phi in volt-amperes reactive, and the apparent power is S = VI in volt-amperes. They form a right-angled triangle with S squared = P squared + Q squared. The power factor is cos phi, the ratio P/S."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Correction and resonance"
+   },
+   {
+    "type": "paragraph",
+    "text": "A low power factor means more current for the same useful power, so more loss in cables. Motors are inductive and give a lagging power factor. Connecting capacitors in parallel supplies leading reactive power and improves it, without changing the real power."
+   },
+   {
+    "type": "paragraph",
+    "text": "Resonance in a series RLC circuit occurs when XL equals XC, giving f0 = 1 / (2 pi square root of LC). The impedance is then purely resistive and at its minimum, so the current is greatest and in phase with the voltage. The voltages across L and C can be much larger than the supply, by the quality factor Q = w0 L / R."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an ideal parallel LC circuit at resonance the current drawn from the supply is at its minimum, the opposite of the series case. Resonance is used to select radio stations, and must be avoided where it would cause dangerous overvoltage."
+   },
+   {
+    "type": "worked_example",
+    "title": "Real power",
+    "problem": "A load takes 5 A at 200 V with power factor 0.8. What real power is used?",
+    "steps": [
+     {
+      "calculation": "P=VI\\cos\\phi=200\\times5\\times0.8=800\\ \\text{W}",
+      "explanation": "Multiply apparent power by the power factor."
+     }
+    ],
+    "answer": "\\text{800 W}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Triangle",
+    "text": "S is the hypotenuse; P and Q are the sides."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At series resonance the circuit impedance is",
+    "options": [
+     "at its maximum",
+     "equal to R and at its minimum",
+     "zero in every case",
+     "purely capacitive"
+    ],
+    "correct_index": 1,
+    "explanation": "The reactances cancel.",
+    "option_explanations": {
+     "0": "The maximum applies to ideal parallel resonance.",
+     "1": "The reactances cancel.",
+     "2": "The circuit resistance still opposes the current.",
+     "3": "The reactances cancel, so neither one dominates."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Real, reactive and apparent power link through power factor; resonance cancels reactances."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Real power?",
+    "back": "VI cos phi.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of reactive power?",
+    "back": "var.",
+    "tag": "focus"
+   },
+   {
+    "front": "Power factor?",
+    "back": "P over S.",
+    "tag": "focus"
+   },
+   {
+    "front": "Series resonance frequency?",
+    "back": "1 over 2 pi root LC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Correction of lagging factor?",
+    "back": "Parallel capacitors.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m5-l1-20261228",
+  "course_code": "GET 201",
+  "module_position": 5,
+  "module_title": "Measurement and transducers",
+  "lesson_position": 1,
+  "title": "DC and AC bridges",
+  "objective": "Measure resistance, capacitance and inductance.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Wheatstone bridge"
+   },
+   {
+    "type": "paragraph",
+    "text": "A bridge compares an unknown component with known ones and reads balance with a sensitive detector. In the Wheatstone bridge two arms R1 and R2 form one side and R3 and the unknown Rx form the other. At balance no current flows in the detector, the two midpoints are at equal potential and R1/R2 = R3/Rx, so Rx = R2 R3 / R1. Because it is a null method, it does not depend on meter calibration or on the exact supply voltage."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "AC bridges"
+   },
+   {
+    "type": "paragraph",
+    "text": "AC bridges use an alternating source and an AC detector. Balance requires Z1 Zx = Z2 Z3, which gives two conditions, one for magnitude and one for phase, because the quantities are complex."
+   },
+   {
+    "type": "paragraph",
+    "text": "The Maxwell bridge measures inductance in terms of a standard capacitance and resistances and suits coils of moderate quality factor. The Hay bridge is preferred for high quality factor coils. The Schering bridge measures capacitance and the dissipation factor of insulation. The De Sauty bridge compares two capacitances and works best with nearly ideal capacitors. The Wien bridge can measure frequency and is used in oscillators."
+   },
+   {
+    "type": "paragraph",
+    "text": "Known arms should be of precise values. Stray capacitance and interference limit accuracy at high frequency, so shielding and a Wagner earth may be used. Very low resistances, affected by lead and contact resistance, are measured with a Kelvin bridge."
+   },
+   {
+    "type": "worked_example",
+    "title": "Unknown",
+    "problem": "A balanced bridge has R1 = 100, R2 = 200 and R3 = 150 ohm. What is Rx?",
+    "steps": [
+     {
+      "calculation": "R_{x}=\\frac{R_{2}R_{3}}{R_{1}}=\\frac{200\\times150}{100}=300\\ \\Omega",
+      "explanation": "Rearrange the balance ratio."
+     }
+    ],
+    "answer": "\\text{300 ohm}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Null",
+    "text": "At balance the detector reads zero."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A Schering bridge is mainly used to measure",
+    "options": [
+     "very low resistance",
+     "capacitance and dissipation factor",
+     "temperature",
+     "frequency only"
+    ],
+    "correct_index": 1,
+    "explanation": "It tests capacitors and insulation.",
+    "option_explanations": {
+     "0": "The Kelvin bridge does that.",
+     "1": "It tests capacitors and insulation.",
+     "2": "Temperature needs a transducer.",
+     "3": "The Wien bridge can do that."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Balanced bridges find unknown R, L and C accurately."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Balance condition Wheatstone?",
+    "back": "R1/R2 = R3/Rx.",
+    "tag": "focus"
+   },
+   {
+    "front": "AC balance needs?",
+    "back": "Magnitude and phase.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inductance bridge?",
+    "back": "Maxwell or Hay.",
+    "tag": "focus"
+   },
+   {
+    "front": "Capacitance bridge?",
+    "back": "Schering.",
+    "tag": "focus"
+   },
+   {
+    "front": "Low resistance bridge?",
+    "back": "Kelvin.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ },
+ {
+  "logical_key": "get201-m5-l2-20261228",
+  "course_code": "GET 201",
+  "module_position": 5,
+  "module_title": "Measurement and transducers",
+  "lesson_position": 2,
+  "title": "Transducers",
+  "objective": "Classify transducers and give examples.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What a transducer does"
+   },
+   {
+    "type": "paragraph",
+    "text": "A transducer converts one form of energy or signal into another. In instruments it usually turns a physical quantity such as temperature, force or displacement into an electrical signal. An active transducer produces its own voltage or current from the quantity measured; a passive one changes a property such as resistance, capacitance or inductance and needs an external supply."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Common examples"
+   },
+   {
+    "type": "paragraph",
+    "text": "A thermocouple is active: two different metals joined give an emf that depends on the temperature difference between the junctions, the Seebeck effect. A piezoelectric crystal produces charge when stressed, so it suits vibration and pressure changes but not steady loads."
+   },
+   {
+    "type": "paragraph",
+    "text": "Passive examples include the resistance temperature detector, usually platinum, whose resistance rises with temperature, and the thermistor, often with a negative coefficient, which is very sensitive over a narrow range. A strain gauge changes resistance when stretched; its gauge factor is the fractional change in resistance divided by the strain. The linear variable differential transformer measures displacement with two secondary coils. A light dependent resistor falls in resistance as light increases."
+   },
+   {
+    "type": "paragraph",
+    "text": "When choosing a transducer, consider range, sensitivity, accuracy, linearity, response time, cost and environment. Bridge circuits and amplifiers convert small changes into usable signals."
+   },
+   {
+    "type": "worked_example",
+    "title": "Classify",
+    "problem": "A thermocouple needs no external supply to give a signal. Which kind of transducer is it?",
+    "steps": [
+     {
+      "calculation": "\\text{it generates its own voltage}",
+      "explanation": "This is the meaning of active."
+     }
+    ],
+    "answer": "\\text{an active transducer}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Gauge",
+    "text": "Gauge factor = (change in R over R) divided by strain."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A thermistor with a negative temperature coefficient",
+    "options": [
+     "rises in resistance when heated",
+     "falls in resistance when heated",
+     "produces its own voltage",
+     "measures only light"
+    ],
+    "correct_index": 1,
+    "explanation": "Negative coefficient means this.",
+    "option_explanations": {
+     "0": "That is a positive coefficient.",
+     "1": "Negative coefficient means this.",
+     "2": "It is passive and needs a supply.",
+     "3": "It responds to temperature."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Transducers turn physical quantities into electrical signals, actively or passively."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Active transducer?",
+    "back": "Generates its own signal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Thermocouple effect?",
+    "back": "Seebeck.",
+    "tag": "focus"
+   },
+   {
+    "front": "Strain gauge changes?",
+    "back": "Resistance.",
+    "tag": "focus"
+   },
+   {
+    "front": "LVDT measures?",
+    "back": "Displacement.",
+    "tag": "focus"
+   },
+   {
+    "front": "Piezoelectric suits?",
+    "back": "Changing forces.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 201"
+ }
+]
