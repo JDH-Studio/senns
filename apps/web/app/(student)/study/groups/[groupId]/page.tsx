@@ -51,7 +51,7 @@ export default function StudyGroupPage() {
   const data = group.data;
   const show = (next: GroupTab) => { setTab(next); window.scrollTo(0, 0); };
   const copy = () => void navigator.clipboard.writeText(`${window.location.origin}/study/groups?code=${data.code}`).then(() => setCopied(true)).catch(() => undefined);
-  const words = !asking ? null : asking.kind === "leave" ? { title: "Leave this group?", description: "Your posts in it are removed. You can join again with the code.", label: "Leave" }
+  const words = !asking ? null : asking.kind === "leave" ? { title: "Leave this group?", description: group.data.members.length < 2 ? "You are the only person in it, so the group will be deleted." : "Your posts in it are removed. You can join again with the code.", label: "Leave" }
     : asking.kind === "remove" ? { title: `Remove ${asking.member.name}?`, description: "They cannot join this group again.", label: "Remove" }
       : asking.kind === "report" ? { title: "Report this post?", description: "You will not see it again, and an administrator will check it.", label: "Report" }
         : { title: "Delete this post?", description: "Your group will no longer see it.", label: "Delete" };
