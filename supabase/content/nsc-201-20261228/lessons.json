@@ -1,0 +1,1211 @@
+[
+ {
+  "logical_key": "nsc201-m1-l1-20261228",
+  "course_code": "NSC 201",
+  "module_position": 1,
+  "module_title": "Nursing as a profession",
+  "lesson_position": 1,
+  "title": "What nursing is",
+  "objective": "Define nursing and describe the nurse's roles.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A practice profession"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nursing is the profession concerned with promoting health, preventing illness, caring for people who are ill or disabled and supporting those who are dying. The International Council of Nurses describes it as care of individuals, families and communities, sick or well, in all settings. It is a practice profession: knowledge is used at the bedside, in homes, schools, clinics and communities."
+   },
+   {
+    "type": "paragraph",
+    "text": "A profession has a body of specialised knowledge, long education, a code of ethics, legal regulation, accountability and service to the public."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Roles of the nurse"
+   },
+   {
+    "type": "paragraph",
+    "text": "The nurse is a caregiver, meeting physical and emotional needs. As a communicator the nurse listens, explains and records. As a teacher the nurse helps patients and families learn to look after themselves. As an advocate the nurse speaks for the patient's rights and wishes. The nurse also acts as a counsellor, manager, leader, researcher and member of the health team."
+   },
+   {
+    "type": "paragraph",
+    "text": "The team may include doctors, pharmacists, laboratory scientists, physiotherapists, nutritionists, social workers and community health workers. Good nursing joins science with compassion. It treats the whole person, body, mind, spirit and social life, not only the disease, and respects each person's dignity whatever their age, religion, ethnic group or income."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which role",
+    "problem": "A nurse shows a mother how to prepare oral rehydration solution. Which role is this?",
+    "steps": [
+     {
+      "calculation": "\\text{helping someone learn}",
+      "explanation": "The mother gains a skill she can use herself."
+     }
+    ],
+    "answer": "\\text{teacher}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Advocate",
+    "text": "Advocacy means speaking up for what the patient needs when they cannot."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A nurse who defends a patient's right to refuse treatment is acting as",
+    "options": [
+     "a researcher",
+     "an advocate",
+     "a manager",
+     "a teacher"
+    ],
+    "correct_index": 1,
+    "explanation": "The nurse protects the patient's rights and wishes.",
+    "option_explanations": {
+     "0": "Research produces new knowledge through study.",
+     "1": "The nurse protects the patient's rights and wishes.",
+     "2": "Management organises staff and resources.",
+     "3": "Teaching helps people gain knowledge or skills."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nursing is a caring, knowledge-based profession with many roles."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Is nursing a practice profession?",
+    "back": "Yes.",
+    "tag": "focus"
+   },
+   {
+    "front": "One mark of a profession?",
+    "back": "A code of ethics.",
+    "tag": "focus"
+   },
+   {
+    "front": "Role that speaks for patients?",
+    "back": "Advocate.",
+    "tag": "focus"
+   },
+   {
+    "front": "Role that explains self-care?",
+    "back": "Teacher.",
+    "tag": "focus"
+   },
+   {
+    "front": "Care covers?",
+    "back": "Body, mind, spirit and social life.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m1-l2-20261228",
+  "course_code": "NSC 201",
+  "module_position": 1,
+  "module_title": "Nursing as a profession",
+  "lesson_position": 2,
+  "title": "History of nursing and professional bodies",
+  "objective": "Trace how nursing grew and name the bodies that guide it.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "From care to profession"
+   },
+   {
+    "type": "paragraph",
+    "text": "Care of the sick is as old as families, and in many societies it was given by relatives, healers and religious groups. Modern nursing is closely linked with Florence Nightingale, who worked during the Crimean War in the 1850s. She stressed clean surroundings, fresh air, clean water and careful records, used statistics to argue for reform and founded a training school for nurses at St Thomas' Hospital, London, in 1860. Mary Seacole, a Jamaican woman, also nursed soldiers in that war."
+   },
+   {
+    "type": "paragraph",
+    "text": "In Nigeria, formal training grew from mission and government hospitals in the colonial period."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Regulation and associations"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Nursing and Midwifery Council of Nigeria regulates the profession: it sets standards for training, keeps the register, conducts professional examinations, issues and renews licences and disciplines misconduct. Only registered nurses with a current licence may practise."
+   },
+   {
+    "type": "paragraph",
+    "text": "The National Association of Nigeria Nurses and Midwives is the professional association and trade union that speaks for members and supports their welfare and continuing education. Internationally, the International Council of Nurses, founded in 1899, links national associations and publishes a code of ethics. The World Health Organization supports nursing as central to health care. University programmes such as the Bachelor of Nursing Science have raised the academic base of the profession."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which body",
+    "problem": "A graduate wants to be entered on the register to practise in Nigeria. Which body does this?",
+    "steps": [
+     {
+      "calculation": "\\text{registration is a regulator's job}",
+      "explanation": "Associations speak for members but do not keep the register."
+     }
+    ],
+    "answer": "\\text{Nursing and Midwifery Council of Nigeria}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Two different jobs",
+    "text": "The Council regulates; the association represents."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Florence Nightingale's work is known especially for",
+    "options": [
+     "discovering penicillin",
+     "hygiene, records and nurse training",
+     "inventing the stethoscope",
+     "developing vaccination"
+    ],
+    "correct_index": 1,
+    "explanation": "She reformed care and founded a school.",
+    "option_explanations": {
+     "0": "Alexander Fleming discovered penicillin.",
+     "1": "She reformed care and founded a school.",
+     "2": "Laennec invented the stethoscope.",
+     "3": "Edward Jenner developed smallpox vaccination."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nightingale shaped modern nursing; in Nigeria the Council regulates and the association represents."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Nightingale's war?",
+    "back": "Crimean.",
+    "tag": "focus"
+   },
+   {
+    "front": "Her training school opened?",
+    "back": "1860.",
+    "tag": "focus"
+   },
+   {
+    "front": "Nigerian regulator?",
+    "back": "Nursing and Midwifery Council of Nigeria.",
+    "tag": "focus"
+   },
+   {
+    "front": "ICN founded?",
+    "back": "1899.",
+    "tag": "focus"
+   },
+   {
+    "front": "May an unlicensed person practise?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m2-l1-20261228",
+  "course_code": "NSC 201",
+  "module_position": 2,
+  "module_title": "Health and health care",
+  "lesson_position": 1,
+  "title": "Health and illness",
+  "objective": "Define health and illness and the levels of prevention.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What health means"
+   },
+   {
+    "type": "paragraph",
+    "text": "The World Health Organization defines health as a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity. Disease is a disorder of structure or function that can often be named; illness is the person's own experience of feeling unwell. Someone may have high blood pressure and feel well, or feel ill with no disease found."
+   },
+   {
+    "type": "paragraph",
+    "text": "Health is shaped by many determinants: income, education, water and sanitation, food, housing, work, environment, behaviour, genes and access to care."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Prevention"
+   },
+   {
+    "type": "paragraph",
+    "text": "Primary prevention stops disease before it starts, as with immunisation, clean water, mosquito nets and health education. Secondary prevention finds disease early and treats it promptly, as with blood pressure checks and cervical screening. Tertiary prevention limits the effects of established disease and restores function, as with rehabilitation after a stroke."
+   },
+   {
+    "type": "paragraph",
+    "text": "Illness can be acute, starting quickly and lasting a short time, such as malaria, or chronic, lasting long, such as diabetes. When people fall ill they often pass through stages of noticing symptoms, accepting the sick role, seeking care, depending on others and recovering. Nurses should ask what the person believes is wrong, because this affects whether advice is followed."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which level",
+    "problem": "A nurse vaccinates healthy infants against measles. Which level of prevention is this?",
+    "steps": [
+     {
+      "calculation": "\\text{disease stopped before it starts}",
+      "explanation": "The children do not yet have the illness."
+     }
+    ],
+    "answer": "\\text{primary prevention}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Think timing",
+    "text": "Before disease: primary. Early disease: secondary. Established disease: tertiary."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Cervical screening of women without symptoms is",
+    "options": [
+     "primary prevention",
+     "secondary prevention",
+     "tertiary prevention",
+     "curative surgery"
+    ],
+    "correct_index": 1,
+    "explanation": "It finds changes early so they can be treated.",
+    "option_explanations": {
+     "0": "It does not stop the disease from starting.",
+     "1": "It finds changes early so they can be treated.",
+     "2": "It is not rehabilitation of established disease.",
+     "3": "Screening is a test, not an operation."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Health is complete well-being; prevention works at three levels."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "WHO health?",
+    "back": "Physical, mental and social well-being.",
+    "tag": "focus"
+   },
+   {
+    "front": "Personal experience of feeling unwell?",
+    "back": "Illness.",
+    "tag": "focus"
+   },
+   {
+    "front": "Immunisation is?",
+    "back": "Primary prevention.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rehabilitation is?",
+    "back": "Tertiary prevention.",
+    "tag": "focus"
+   },
+   {
+    "front": "Long lasting illness?",
+    "back": "Chronic.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m2-l2-20261228",
+  "course_code": "NSC 201",
+  "module_position": 2,
+  "module_title": "Health and health care",
+  "lesson_position": 2,
+  "title": "The health care delivery system",
+  "objective": "Describe the levels of care and who provides them.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three levels"
+   },
+   {
+    "type": "paragraph",
+    "text": "A health care system is the organisations, people and resources that deliver services to meet health needs. In Nigeria there are three levels. Primary health care is the first contact, in health posts, clinics and primary health centres, and is mainly the concern of local government. Secondary care is given in general hospitals, mainly run by state governments, which receive referrals. Tertiary care is specialised care in teaching hospitals and federal medical centres, mainly the concern of the federal government."
+   },
+   {
+    "type": "paragraph",
+    "text": "Private and mission facilities provide a large share of care too."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Primary health care and partners"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Declaration of Alma-Ata of 1978 set out primary health care as essential care that is accessible, affordable and acceptable, with community participation. Its services include health education, food and nutrition, safe water and sanitation, maternal and child health and family planning, immunisation, control of local diseases, treatment of common illnesses and essential drugs."
+   },
+   {
+    "type": "paragraph",
+    "text": "Outside government, non-governmental organisations run programmes, and international bodies such as the World Health Organization and UNICEF give technical and material support. A referral system sends a patient up with a written note when more skilled care is needed, and back down for follow-up. Cost, distance and poor roads often limit access, and health insurance helps to spread cost."
+   },
+   {
+    "type": "worked_example",
+    "title": "Where first",
+    "problem": "A child with a mild fever in a village is best taken first where?",
+    "steps": [
+     {
+      "calculation": "\\text{first contact close to home}",
+      "explanation": "Common illnesses are managed there and referred if needed."
+     }
+    ],
+    "answer": "\\text{a primary health centre}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Referral",
+    "text": "A good referral letter states findings, treatment given and the reason for referring."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Teaching hospitals provide mainly",
+    "options": [
+     "primary care",
+     "tertiary care",
+     "secondary care only",
+     "home care only"
+    ],
+    "correct_index": 1,
+    "explanation": "They offer specialised services and training.",
+    "option_explanations": {
+     "0": "That is the first contact level near the community.",
+     "1": "They offer specialised services and training.",
+     "2": "General hospitals are the usual secondary level.",
+     "3": "Home care is not their main function."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Care is organised in three levels linked by referral, with primary health care as the base."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First level?",
+    "back": "Primary.",
+    "tag": "focus"
+   },
+   {
+    "front": "General hospitals?",
+    "back": "Secondary.",
+    "tag": "focus"
+   },
+   {
+    "front": "Teaching hospitals?",
+    "back": "Tertiary.",
+    "tag": "focus"
+   },
+   {
+    "front": "Alma-Ata year?",
+    "back": "1978.",
+    "tag": "focus"
+   },
+   {
+    "front": "One partner agency?",
+    "back": "UNICEF.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m3-l1-20261228",
+  "course_code": "NSC 201",
+  "module_position": 3,
+  "module_title": "The nursing process",
+  "lesson_position": 1,
+  "title": "The nursing process: assessment and diagnosis",
+  "objective": "Gather data and state nursing diagnoses.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A systematic method"
+   },
+   {
+    "type": "paragraph",
+    "text": "The nursing process is an organised way of giving care. It has five steps: assessment, diagnosis, planning, implementation and evaluation. It is cyclical, because evaluation leads back to assessment, and it is centred on the individual."
+   },
+   {
+    "type": "paragraph",
+    "text": "Assessment collects data. Subjective data are what the patient says, such as pain or nausea. Objective data are what can be observed or measured, such as temperature, rash or swelling. Sources include the patient, relatives, records and other staff; the patient is the primary source. Methods are interview, observation and physical examination by looking, feeling, tapping and listening."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Diagnosis"
+   },
+   {
+    "type": "paragraph",
+    "text": "A nursing diagnosis is a clinical judgement about a person's response to a health problem that nurses can treat, such as acute pain, risk of falls or deficient knowledge. It differs from a medical diagnosis, such as pneumonia, which names the disease. NANDA International publishes a standard list."
+   },
+   {
+    "type": "paragraph",
+    "text": "An actual diagnosis is often written with the problem, its related cause and the signs that show it: acute pain related to surgical wound, as evidenced by the patient's report and guarding. A risk diagnosis has no signs yet, only risk factors. Problems are then ranked: threats to airway, breathing and circulation come first. Maslow's hierarchy, with physical and safety needs before love, esteem and self-fulfilment, is a useful guide."
+   },
+   {
+    "type": "worked_example",
+    "title": "Sort the data",
+    "problem": "A patient says, 'I feel dizzy', and the pulse is 120. Which is subjective?",
+    "steps": [
+     {
+      "calculation": "\\text{what the patient reports}",
+      "explanation": "The pulse rate can be measured by others."
+     }
+    ],
+    "answer": "\\text{the dizziness}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Airway first",
+    "text": "When ranking problems, think airway, breathing, circulation."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is a nursing diagnosis?",
+    "options": [
+     "Malaria",
+     "Risk of falls",
+     "Appendicitis",
+     "Fracture of the femur"
+    ],
+    "correct_index": 1,
+    "explanation": "It describes a response nurses can act on.",
+    "option_explanations": {
+     "0": "This is a medical diagnosis of a disease.",
+     "1": "It describes a response nurses can act on.",
+     "2": "This is a medical diagnosis.",
+     "3": "This names an injury diagnosed medically."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Assessment gathers data; diagnosis names the responses nurses can treat."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Five steps?",
+    "back": "Assess, diagnose, plan, implement, evaluate.",
+    "tag": "focus"
+   },
+   {
+    "front": "Patient's own report is?",
+    "back": "Subjective data.",
+    "tag": "focus"
+   },
+   {
+    "front": "Primary source of data?",
+    "back": "The patient.",
+    "tag": "focus"
+   },
+   {
+    "front": "Body that lists diagnoses?",
+    "back": "NANDA International.",
+    "tag": "focus"
+   },
+   {
+    "front": "Highest priority?",
+    "back": "Airway, breathing, circulation.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m3-l2-20261228",
+  "course_code": "NSC 201",
+  "module_position": 3,
+  "module_title": "The nursing process",
+  "lesson_position": 2,
+  "title": "Planning, implementation and evaluation",
+  "objective": "Write goals, carry out care and judge results.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Planning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Planning sets priorities, goals and interventions. A good goal is about the patient and is SMART: specific, measurable, achievable, relevant and time-bound, for example: the patient will walk ten metres with a frame by Friday. 'Improve mobility' is too vague. The Nursing Outcomes Classification (NOC) lists outcomes, and the Nursing Interventions Classification (NIC) lists actions. Interventions may be independent (done on the nurse's own judgement, such as turning a patient), dependent (on a prescription, such as giving a drug) or collaborative."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Acting and judging"
+   },
+   {
+    "type": "paragraph",
+    "text": "Implementation is carrying out the plan. Check that each action is still appropriate, explain it to the patient, gain consent, keep the patient safe and private and record what was done and how the patient responded. If it is not written, others cannot know it was done."
+   },
+   {
+    "type": "paragraph",
+    "text": "Evaluation compares the patient's condition with the goals: met, partly met or not met. If a goal is not met, ask why: was the data incomplete, the diagnosis wrong, the goal unrealistic or the action not carried out? Then revise the plan. A written nursing care plan holds the diagnosis, goals, interventions, reasons and evaluation, and it helps staff on different shifts give consistent care."
+   },
+   {
+    "type": "worked_example",
+    "title": "Check the goal",
+    "problem": "Which is a measurable goal: 'patient will feel better' or 'patient will report pain below 3 out of 10 within one hour'?",
+    "steps": [
+     {
+      "calculation": "\\text{a number and a time limit}",
+      "explanation": "Others can check whether it was reached."
+     }
+    ],
+    "answer": "\\text{the pain score goal}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Record promptly",
+    "text": "Write after the action, never before it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Turning a bedridden patient every two hours on the nurse's own judgement is",
+    "options": [
+     "a dependent intervention",
+     "an independent intervention",
+     "an assessment only",
+     "a medical diagnosis"
+    ],
+    "correct_index": 1,
+    "explanation": "Nurses may decide and do it themselves.",
+    "option_explanations": {
+     "0": "That needs another professional's order.",
+     "1": "Nurses may decide and do it themselves.",
+     "2": "It is an action, not data collection.",
+     "3": "It does not name a disease."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plan SMART goals, act safely, record, then evaluate and revise."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "SMART begins with?",
+    "back": "Specific.",
+    "tag": "focus"
+   },
+   {
+    "front": "Outcomes list?",
+    "back": "NOC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Interventions list?",
+    "back": "NIC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Giving a prescribed drug is?",
+    "back": "Dependent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Goal not met means?",
+    "back": "Review and revise the plan.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m4-l1-20261228",
+  "course_code": "NSC 201",
+  "module_position": 4,
+  "module_title": "Ethics and theory",
+  "lesson_position": 1,
+  "title": "Nursing theories and models",
+  "objective": "Explain what theories do and describe key examples.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why theory"
+   },
+   {
+    "type": "paragraph",
+    "text": "A theory is an organised set of ideas that describes, explains or predicts. Nursing theories help nurses decide what to assess and why, guide research and show what is special about nursing. Most deal with four ideas: the person, the environment, health and nursing."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nightingale's environmental theory held that nurses help recovery by providing clean air, water, light, warmth, quiet and food. Virginia Henderson described fourteen basic needs, such as breathing, eating, eliminating, moving and sleeping, and said the nurse helps people do what they would do unaided if they had the strength, will or knowledge."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Further examples"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dorothea Orem's self-care deficit theory says nursing is needed when people cannot meet their own self-care needs; care may be wholly compensatory, partly compensatory or supportive and educative. Sister Callista Roy's adaptation model sees the person as adapting to changes. Hildegard Peplau described the nurse and patient relationship, moving through phases of orientation, working and resolution. Roper, Logan and Tierney based a model on activities of living."
+   },
+   {
+    "type": "paragraph",
+    "text": "A theory is a tool, not a rule. A nurse chooses the one that fits the setting: Orem suits teaching a person with diabetes to manage at home, while Peplau helps in mental health nursing, where the relationship itself is part of the treatment."
+   },
+   {
+    "type": "worked_example",
+    "title": "Choose a model",
+    "problem": "A patient must learn to care for a stoma at home. Which theorist fits best?",
+    "steps": [
+     {
+      "calculation": "\\text{building the ability to care for oneself}",
+      "explanation": "The aim is to close a gap in self-care."
+     }
+    ],
+    "answer": "\\text{Orem}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Four ideas",
+    "text": "Person, environment, health and nursing run through the theories."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The fourteen basic needs are linked with",
+    "options": [
+     "Orem",
+     "Henderson",
+     "Peplau",
+     "Roy"
+    ],
+    "correct_index": 1,
+    "explanation": "She listed fourteen components of basic care.",
+    "option_explanations": {
+     "0": "Her theory concerns self-care deficits.",
+     "1": "She listed fourteen components of basic care.",
+     "2": "She described the nurse and patient relationship.",
+     "3": "Her model concerns adaptation."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Theories guide what nurses look for and do."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Four ideas in theories?",
+    "back": "Person, environment, health, nursing.",
+    "tag": "focus"
+   },
+   {
+    "front": "Environment theory?",
+    "back": "Nightingale.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fourteen needs?",
+    "back": "Henderson.",
+    "tag": "focus"
+   },
+   {
+    "front": "Self-care deficit?",
+    "back": "Orem.",
+    "tag": "focus"
+   },
+   {
+    "front": "Nurse and patient relationship?",
+    "back": "Peplau.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m4-l2-20261228",
+  "course_code": "NSC 201",
+  "module_position": 4,
+  "module_title": "Ethics and theory",
+  "lesson_position": 2,
+  "title": "Values, ethics and the law",
+  "objective": "Apply ethical principles and legal duties.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Principles"
+   },
+   {
+    "type": "paragraph",
+    "text": "Values are beliefs about what matters; ethics is the study of right conduct; etiquette is good manners in professional settings, such as greeting patients and dressing properly. Autonomy respects a person's right to decide. Beneficence means doing good. Non-maleficence means avoiding harm. Justice means fair treatment. Fidelity is keeping promises, and veracity is telling the truth."
+   },
+   {
+    "type": "paragraph",
+    "text": "Confidentiality protects what patients share. Information goes only to those who need it for care, or where the law requires it. It should never be posted online or discussed in public places."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Consent and accountability"
+   },
+   {
+    "type": "paragraph",
+    "text": "Informed consent means a patient agrees after understanding the nature of a treatment, its benefits, risks and alternatives, freely and with the capacity to decide. It may be withdrawn. For children, a parent or guardian usually consents. In an emergency, care needed to save life may be given when no one can consent."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nurses are accountable for their own acts. Negligence is failure to give the care a reasonably careful nurse would give, causing harm; malpractice is professional negligence or misconduct. Assault is threatening harm and battery is unlawful touching, which can include treatment without consent. Accurate records, honest reporting of errors, working within one's competence and following policy protect patients and staff."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which principle",
+    "problem": "A nurse does not give a treatment the competent patient has refused. Which principle is respected?",
+    "steps": [
+     {
+      "calculation": "\\text{the patient's own decision}",
+      "explanation": "The person may accept or refuse care."
+     }
+    ],
+    "answer": "\\text{autonomy}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Privacy online",
+    "text": "Never post patients' pictures or stories on social media."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Telling a patient the truth is the principle of",
+    "options": [
+     "justice",
+     "veracity",
+     "fidelity",
+     "beneficence"
+    ],
+    "correct_index": 1,
+    "explanation": "It is the duty of truthfulness.",
+    "option_explanations": {
+     "0": "Justice concerns fair sharing of care.",
+     "1": "It is the duty of truthfulness.",
+     "2": "Fidelity is keeping promises.",
+     "3": "Beneficence is doing good in general."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ethical principles, consent, confidentiality and accountability guide practice."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Right to decide?",
+    "back": "Autonomy.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do no harm?",
+    "back": "Non-maleficence.",
+    "tag": "focus"
+   },
+   {
+    "front": "Keeping promises?",
+    "back": "Fidelity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Consent can be withdrawn?",
+    "back": "Yes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Careless care causing harm?",
+    "back": "Negligence.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m5-l1-20261228",
+  "course_code": "NSC 201",
+  "module_position": 5,
+  "module_title": "Basic nursing care",
+  "lesson_position": 1,
+  "title": "Safety, comfort and hygiene",
+  "objective": "Prevent infection and falls and give hygiene care.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Infection control"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hand hygiene is the single most important way to stop infection spreading. The World Health Organization lists five moments: before touching a patient, before a clean or aseptic procedure, after risk of exposure to body fluids, after touching a patient and after touching the patient's surroundings. Use soap and water when hands are visibly soiled; alcohol rub is suitable otherwise. Standard precautions treat all blood and body fluids as possibly infectious: gloves, masks and gowns as needed, safe sharps disposal without recapping needles."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Comfort and hygiene"
+   },
+   {
+    "type": "paragraph",
+    "text": "Safety also means preventing falls: keep the bed low with brakes on, the call bell and water within reach, floors dry and the area lit. Identify the patient correctly before any procedure."
+   },
+   {
+    "type": "paragraph",
+    "text": "Bed making keeps the patient comfortable and protects the skin: sheets should be clean, dry and free of creases. A bed bath is given to people who cannot bathe themselves. Explain, keep the room warm and private, wash from clean areas to dirty, expose only the part being washed, dry skin folds well and look for redness or sores. Give mouth care, especially to unconscious patients, positioning them on the side to prevent choking. Encourage patients to do what they can."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which moment",
+    "problem": "A nurse has just emptied a urine bag. What must be done next?",
+    "steps": [
+     {
+      "calculation": "\\text{contact with body fluid}",
+      "explanation": "Hands must be cleaned even if gloves were worn."
+     }
+    ],
+    "answer": "\\text{perform hand hygiene after removing gloves}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order of washing",
+    "text": "Clean to dirty: face first, perineal area last."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is correct about used needles?",
+    "options": [
+     "Recap them before disposal",
+     "Put them straight into a sharps container",
+     "Leave them on the bed tray",
+     "Bend them by hand"
+    ],
+    "correct_index": 1,
+    "explanation": "This protects staff and patients.",
+    "option_explanations": {
+     "0": "Recapping is a common cause of needle injuries.",
+     "1": "This protects staff and patients.",
+     "2": "Loose sharps can injure anyone.",
+     "3": "Handling them increases injury risk."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Clean hands, standard precautions, fall prevention and gentle hygiene protect patients."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Most important measure?",
+    "back": "Hand hygiene.",
+    "tag": "focus"
+   },
+   {
+    "front": "Recap needles?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Visibly soiled hands?",
+    "back": "Soap and water.",
+    "tag": "focus"
+   },
+   {
+    "front": "Wash order?",
+    "back": "Clean to dirty.",
+    "tag": "focus"
+   },
+   {
+    "front": "Position for unconscious mouth care?",
+    "back": "On the side.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m5-l2-20261228",
+  "course_code": "NSC 201",
+  "module_position": 5,
+  "module_title": "Basic nursing care",
+  "lesson_position": 2,
+  "title": "Feeding and elimination",
+  "objective": "Assist patients with food, fluids and toilet needs.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Food and fluids"
+   },
+   {
+    "type": "paragraph",
+    "text": "Good nutrition helps healing and resistance to infection. Check the prescribed diet, any allergies, religious or cultural preferences and whether the patient is to take nothing by mouth. Prepare a clean, pleasant setting, help the patient wash hands and sit upright, ideally at 90 degrees. Offer small mouthfuls, allow time and never force food. Watch for coughing, a wet voice or food left in the mouth, which may show swallowing difficulty and a risk of food entering the lungs; stop and report."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Elimination"
+   },
+   {
+    "type": "paragraph",
+    "text": "Offer bedpans, urinals or help to the toilet promptly, with privacy and dignity. Clean from front to back, especially in women, to avoid carrying bowel germs to the urinary opening. Note the colour, amount, odour and frequency of urine and stool, and report blood, very dark urine or none for many hours."
+   },
+   {
+    "type": "paragraph",
+    "text": "A fluid balance chart records intake (drinks, liquid food, intravenous fluids) and output (urine, vomit, drainage, diarrhoea). Adult urine output below about 30 mL an hour is a warning sign that needs reporting. Gentle movement, fibre and enough fluid help prevent constipation, unless the doctor has restricted fluids."
+   },
+   {
+    "type": "worked_example",
+    "title": "Balance",
+    "problem": "A patient took in 2,000 mL and passed 1,400 mL of urine and 100 mL of vomit. What is the balance?",
+    "steps": [
+     {
+      "calculation": "2000-(1400+100)=500",
+      "explanation": "Subtract all measured output from intake."
+     }
+    ],
+    "answer": "\\text{500 mL more in than out}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sit up",
+    "text": "Keep the patient upright for a while after feeding."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A patient coughs repeatedly while being fed. The nurse should",
+    "options": [
+     "give bigger spoonfuls",
+     "stop feeding and report",
+     "lay the patient flat",
+     "continue more quickly"
+    ],
+    "correct_index": 1,
+    "explanation": "This may be a swallowing problem.",
+    "option_explanations": {
+     "0": "Larger amounts raise the risk of choking.",
+     "1": "This may be a swallowing problem.",
+     "2": "Lying flat makes aspiration more likely.",
+     "3": "Hurrying increases the danger."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Feed safely upright, keep dignity in toilet care and record intake and output."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Position for feeding?",
+    "back": "Upright.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cough while eating suggests?",
+    "back": "Swallowing difficulty.",
+    "tag": "focus"
+   },
+   {
+    "front": "Wiping direction?",
+    "back": "Front to back.",
+    "tag": "focus"
+   },
+   {
+    "front": "Low urine warning for adults?",
+    "back": "Under about 30 mL an hour.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chart of intake and output?",
+    "back": "Fluid balance chart.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ },
+ {
+  "logical_key": "nsc201-m5-l3-20261228",
+  "course_code": "NSC 201",
+  "module_position": 5,
+  "module_title": "Basic nursing care",
+  "lesson_position": 3,
+  "title": "Vital signs",
+  "objective": "Measure temperature, pulse, breathing and blood pressure.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Temperature and pulse"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vital signs show how the body's basic functions are working: temperature, pulse, respiration and blood pressure, with oxygen saturation and pain often added. Take them at rest and compare with the patient's own earlier values."
+   },
+   {
+    "type": "paragraph",
+    "text": "Adult body temperature is about 36.5 to 37.5 °C; fever is usually taken as 38 °C or more, and below 35 °C is hypothermia. An adult resting pulse is about 60 to 100 beats a minute; faster is tachycardia and slower bradycardia. Feel it with two or three fingers, usually at the wrist, noting rate, rhythm and strength. Count for a full minute if irregular."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Breathing and pressure"
+   },
+   {
+    "type": "paragraph",
+    "text": "Adult breathing is about 12 to 20 breaths a minute. Count without telling the patient, since people change their breathing when watched. Note depth and effort."
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood pressure is written systolic over diastolic, in millimetres of mercury. For adults, about 90/60 to below 140/90 is commonly accepted at rest, with below 120/80 considered ideal. Use a cuff of the right size on a supported arm at heart level; a cuff that is too small reads falsely high. Children have faster pulse and breathing than adults. Record at once and report abnormal or changing values immediately, especially with other signs such as confusion, chest pain or difficulty in breathing."
+   },
+   {
+    "type": "worked_example",
+    "title": "Count the pulse",
+    "problem": "A nurse counts 22 regular beats in 15 seconds. What is the rate per minute?",
+    "steps": [
+     {
+      "calculation": "22\\times 4=88",
+      "explanation": "Fifteen seconds is a quarter of a minute."
+     }
+    ],
+    "answer": "\\text{88 beats a minute}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Quiet counting",
+    "text": "Count breaths while still appearing to feel the pulse."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A blood pressure cuff that is too small will usually give",
+    "options": [
+     "a falsely low reading",
+     "a falsely high reading",
+     "no effect on the reading",
+     "the pulse rate only"
+    ],
+    "correct_index": 1,
+    "explanation": "It needs more pressure to close the artery.",
+    "option_explanations": {
+     "0": "A small cuff tends to read the opposite way.",
+     "1": "It needs more pressure to close the artery.",
+     "2": "Cuff size clearly affects the result.",
+     "3": "The cuff still measures pressure."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Measure carefully, compare with the patient's baseline and report changes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Adult pulse?",
+    "back": "60 to 100.",
+    "tag": "focus"
+   },
+   {
+    "front": "Adult breathing rate?",
+    "back": "12 to 20.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fever from about?",
+    "back": "38 °C.",
+    "tag": "focus"
+   },
+   {
+    "front": "Pressure arm level?",
+    "back": "At heart level.",
+    "tag": "focus"
+   },
+   {
+    "front": "Small cuff reads?",
+    "back": "Falsely high.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 201"
+ }
+]
