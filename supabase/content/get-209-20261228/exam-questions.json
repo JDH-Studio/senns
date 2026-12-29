@@ -1,0 +1,1424 @@
+{
+ "id": "get-209-exam-questions",
+ "courseCode": "GET 209",
+ "courseLabel": "Engineering Mathematics I",
+ "kind": "practice",
+ "title": "GET 209 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GET 209",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "get-209-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The limit of (x^2 - 1)/(x - 1) as x approaches 1 is",
+   "options": [
+    "0",
+    "1",
+    "undefined",
+    "2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Substitution gives 0/0, not zero.",
+    "1": "The simplified value at 1 is 2.",
+    "2": "The limit exists even though f(1) does not.",
+    "3": "Cancel to x + 1."
+   },
+   "solution": {
+    "text": "Cancel to x + 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The limit of (2x + 1)/(x + 5) as x grows without bound is",
+   "options": [
+    "2",
+    "0",
+    "infinity",
+    "1/5"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Divide by x.",
+    "1": "Both top and bottom grow equally fast.",
+    "2": "The ratio stays near 2.",
+    "3": "That is the value at x = 0."
+   },
+   "solution": {
+    "text": "Divide by x.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The limit of sin(3x)/x as x approaches 0 is",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "1/3"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "3 times sin(3x)/(3x).",
+    "1": "The ratio does not vanish.",
+    "2": "The factor 3 must be kept.",
+    "3": "This inverts the factor."
+   },
+   "solution": {
+    "text": "3 times sin(3x)/(3x).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A function is continuous at a if",
+   "options": [
+    "only the limit exists",
+    "the limit at a equals f(a)",
+    "f(a) is zero",
+    "only f(a) exists"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The value must also match.",
+    "1": "All three conditions.",
+    "2": "Continuity does not need zero.",
+    "3": "The limit must also match."
+   },
+   "solution": {
+    "text": "All three conditions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The function 1/(x - 2) at x = 2 has",
+   "options": [
+    "a removable discontinuity",
+    "a maximum",
+    "an infinite discontinuity",
+    "no discontinuity"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The limit does not exist there.",
+    "1": "It has no value there.",
+    "2": "Grows without bound.",
+    "3": "It is undefined there."
+   },
+   "solution": {
+    "text": "Grows without bound.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The derivative of x^5 is",
+   "options": [
+    "5x^4",
+    "x^4",
+    "x^6/6",
+    "5x^5"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Power rule.",
+    "1": "The factor 5 is missing.",
+    "2": "That is the integral.",
+    "3": "The power must fall by one."
+   },
+   "solution": {
+    "text": "Power rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The derivative of cos x is",
+   "options": [
+    "tan x",
+    "-sin x",
+    "-cos x",
+    "sin x"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is not a ratio.",
+    "1": "Standard.",
+    "2": "It is a sine.",
+    "3": "The sign is negative."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The derivative of e^(4x) is",
+   "options": [
+    "4e^(4x)",
+    "e^4",
+    "e^(4x)",
+    "4x e^(4x-1)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Chain rule.",
+    "1": "The result still depends on the variable x.",
+    "2": "The inner derivative 4 is missing.",
+    "3": "This wrongly uses the power rule."
+   },
+   "solution": {
+    "text": "Chain rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The derivative of ln(x^2) is",
+   "options": [
+    "1/x^2",
+    "2x",
+    "1/(2x)",
+    "2/x"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The inner derivative is missing.",
+    "1": "This is only the inner derivative.",
+    "2": "This inverts the factor.",
+    "3": "2x over x^2."
+   },
+   "solution": {
+    "text": "2x over x^2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The derivative of x sin x is",
+   "options": [
+    "sin x + x cos x",
+    "cos x",
+    "1 + cos x",
+    "x cos x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Product rule.",
+    "1": "The product rule has two terms.",
+    "2": "The factors are multiplied, not added.",
+    "3": "The sin x term is missing."
+   },
+   "solution": {
+    "text": "Product rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The derivative of x/(x + 1) is",
+   "options": [
+    "1",
+    "1/(x + 1)^2",
+    "-1/(x + 1)^2",
+    "(2x + 1)/(x + 1)^2"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This differentiates top only.",
+    "1": "Quotient rule.",
+    "2": "The sign is positive.",
+    "3": "The sign in the numerator is wrong."
+   },
+   "solution": {
+    "text": "Quotient rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "For x^2 + y^2 = 25 at (3, 4), dy/dx is",
+   "options": [
+    "-3/4",
+    "3/4",
+    "-6",
+    "-4/3"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "-x/y.",
+    "1": "The sign is negative.",
+    "2": "The y term must be included.",
+    "3": "This inverts the ratio."
+   },
+   "solution": {
+    "text": "-x/y.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The function f = x^2 - 6x + 5 has its minimum at",
+   "options": [
+    "x = 6",
+    "x = 5",
+    "x = -3",
+    "x = 3"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Set 2x - 6 to zero.",
+    "1": "That is the constant term.",
+    "2": "The sign is wrong.",
+    "3": "f' = 0."
+   },
+   "solution": {
+    "text": "f' = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A point where f' = 0 and f'' > 0 is",
+   "options": [
+    "a minimum",
+    "a root",
+    "an inflection for sure",
+    "a maximum"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Curve bends up.",
+    "1": "The value of f is not given.",
+    "2": "The test shows a minimum.",
+    "3": "That needs f'' < 0."
+   },
+   "solution": {
+    "text": "Curve bends up.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The radius of a circle grows at 2 cm/s. When r = 5 cm the area grows at",
+   "options": [
+    "4 pi cm^2/s",
+    "20 pi cm^2/s",
+    "10 pi cm^2/s",
+    "25 pi cm^2/s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This omits the radius.",
+    "1": "2 pi r dr/dt.",
+    "2": "This omits the factor 2 from the rate.",
+    "3": "That is the area, not its rate."
+   },
+   "solution": {
+    "text": "2 pi r dr/dt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The order of dy/dx + y^3 = 0 is",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The power is not the order.",
+    "1": "No second derivative appears.",
+    "2": "Highest derivative.",
+    "3": "There is a derivative."
+   },
+   "solution": {
+    "text": "Highest derivative.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = 2x with y(0) = 1 is",
+   "options": [
+    "y = x^2",
+    "y = x^2 + 1",
+    "y = 2x + 1",
+    "y = e^(2x)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The condition needs the constant 1.",
+    "1": "Integrate and apply.",
+    "2": "Integrating 2x gives x^2.",
+    "3": "The right side does not involve y."
+   },
+   "solution": {
+    "text": "Integrate and apply.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = -y is",
+   "options": [
+    "y = Ce^(-x)",
+    "y = C - x",
+    "y = -Cx^2",
+    "y = Ce^x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Decay.",
+    "1": "A linear expression does not solve this decay equation.",
+    "2": "It is not a polynomial.",
+    "3": "The sign of the rate is negative."
+   },
+   "solution": {
+    "text": "Decay.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The integrating factor of dy/dx - 2y = 1 is",
+   "options": [
+    "e^(-2x)",
+    "e^x",
+    "-2x",
+    "e^(2x)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "P = -2.",
+    "1": "P is -2, not 1.",
+    "2": "The integral of P has to be exponentiated.",
+    "3": "The sign of P matters."
+   },
+   "solution": {
+    "text": "P = -2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "The general solution of dy/dx + y = 1 is",
+   "options": [
+    "y = e^(-x)",
+    "y = x + C",
+    "y = 1 + Ce^(-x)",
+    "y = Ce^x"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The steady part 1 is missing.",
+    "1": "This ignores the y term.",
+    "2": "Steady plus transient.",
+    "3": "It does not satisfy the equation."
+   },
+   "solution": {
+    "text": "Steady plus transient.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "If f = x^3 y^2 then f_x is",
+   "options": [
+    "6x^2 y",
+    "2x^3 y",
+    "3x^2 y^2",
+    "3x^2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the mixed derivative.",
+    "1": "That expression is the derivative with respect to y.",
+    "2": "y held constant.",
+    "3": "The factor y^2 remains."
+   },
+   "solution": {
+    "text": "y held constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "If f = x^3 y^2 then f_xy is",
+   "options": [
+    "6xy^2",
+    "6x^2 y",
+    "3x^2 y^2",
+    "2x^3"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the second derivative in x twice.",
+    "1": "Differentiate f_x in y.",
+    "2": "That is only the first derivative in x.",
+    "3": "That is the second derivative in y twice."
+   },
+   "solution": {
+    "text": "Differentiate f_x in y.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "For f = x^2 - y^2 the origin is",
+   "options": [
+    "not stationary",
+    "a maximum",
+    "a minimum",
+    "a saddle point"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Both first derivatives are zero at the origin.",
+    "1": "It rises along the x axis.",
+    "2": "It falls along the y axis.",
+    "3": "D < 0."
+   },
+   "solution": {
+    "text": "D < 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The total differential of z = x y is",
+   "options": [
+    "dz = x dx + y dy",
+    "dz = dx dy",
+    "dz = x y",
+    "dz = y dx + x dy"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The coefficients are swapped.",
+    "1": "The two contributions are added, not multiplied.",
+    "2": "That is z, not its change.",
+    "3": "Product."
+   },
+   "solution": {
+    "text": "Product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "If z = x^2 + y with x = 2t, y = t, then dz/dt at t = 1 is",
+   "options": [
+    "5",
+    "3",
+    "9",
+    "4"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This leaves out the factor dx/dt.",
+    "1": "The chain factors are missing.",
+    "2": "2x*2 + 1.",
+    "3": "The y term is omitted and dx/dt wrong."
+   },
+   "solution": {
+    "text": "2x*2 + 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "For F(x, y) = 0, dy/dx equals",
+   "options": [
+    "F_x / F_y",
+    "-F_x / F_y",
+    "-F_y / F_x",
+    "F_x + F_y"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sign is negative.",
+    "1": "Implicit rule.",
+    "2": "The ratio is inverted.",
+    "3": "It is a ratio."
+   },
+   "solution": {
+    "text": "Implicit rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A 1 per cent error in the radius of a sphere gives about what error in volume?",
+   "options": [
+    "1 per cent",
+    "3 per cent",
+    "2 per cent",
+    "6 per cent"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The radius is cubed.",
+    "1": "V ~ r^3.",
+    "2": "That applies to area.",
+    "3": "The exponent is 3."
+   },
+   "solution": {
+    "text": "V ~ r^3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The product of a 2 by 3 matrix and a 3 by 1 matrix has order",
+   "options": [
+    "1 by 2",
+    "2 by 1",
+    "3 by 3",
+    "2 by 3"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The order is reversed.",
+    "1": "Outer numbers.",
+    "2": "The inner numbers do not appear in the size.",
+    "3": "The result has one column."
+   },
+   "solution": {
+    "text": "Outer numbers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "For A = [[1,2],[3,4]], the transpose is",
+   "options": [
+    "[[3,4],[1,2]]",
+    "[[4,3],[2,1]]",
+    "[[1,3],[2,4]]",
+    "[[2,1],[4,3]]"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That swaps rows only.",
+    "1": "That reverses the entries.",
+    "2": "Swap rows and columns.",
+    "3": "That swaps columns only."
+   },
+   "solution": {
+    "text": "Swap rows and columns.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The determinant of [[3,1],[2,4]] is",
+   "options": [
+    "5",
+    "-10",
+    "14",
+    "10"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The entries are not added.",
+    "1": "The order of subtraction is reversed.",
+    "2": "The second product is subtracted.",
+    "3": "12 - 2."
+   },
+   "solution": {
+    "text": "12 - 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The inverse of [[2,0],[0,4]] is",
+   "options": [
+    "[[2,0],[0,4]]",
+    "[[0.5,0],[0,0.25]]",
+    "[[-2,0],[0,-4]]",
+    "[[4,0],[0,2]]"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The matrix is not its own inverse.",
+    "1": "Reciprocals on the diagonal.",
+    "2": "Negating does not invert.",
+    "3": "That swaps the diagonal without dividing."
+   },
+   "solution": {
+    "text": "Reciprocals on the diagonal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A matrix with two identical rows has determinant",
+   "options": [
+    "1",
+    "-1",
+    "2",
+    "0"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Identical rows always make the determinant zero.",
+    "1": "Identical rows always make the determinant zero.",
+    "2": "Identical rows always make the determinant zero.",
+    "3": "Property."
+   },
+   "solution": {
+    "text": "Property.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "In the system x + y = 5, x - y = 1, x equals",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Add the equations.",
+    "1": "That is the sum 2x.",
+    "2": "Check x - y = 1.",
+    "3": "Two is the value of y, not x."
+   },
+   "solution": {
+    "text": "Add the equations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The determinant of the 3 by 3 identity matrix is",
+   "options": [
+    "3",
+    "9",
+    "0",
+    "1"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The diagonal entries multiply.",
+    "1": "Entries are not summed.",
+    "2": "The identity is not singular.",
+    "3": "Product of diagonal."
+   },
+   "solution": {
+    "text": "Product of diagonal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The magnitude of (2, -3, 6) is",
+   "options": [
+    "49",
+    "11",
+    "7",
+    "5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The square root is needed.",
+    "1": "The components are not simply added.",
+    "2": "sqrt 49.",
+    "3": "The squares must be added."
+   },
+   "solution": {
+    "text": "sqrt 49.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "The dot product of (2,1,0) and (-1,2,5) is",
+   "options": [
+    "0",
+    "5",
+    "-4",
+    "4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "-2 + 2 + 0.",
+    "1": "The third term is zero times five.",
+    "2": "The signs are wrong.",
+    "3": "The terms -2 and 2 cancel to zero."
+   },
+   "solution": {
+    "text": "-2 + 2 + 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "i x j equals",
+   "options": [
+    "-k",
+    "0",
+    "k",
+    "1"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The order gives positive k.",
+    "1": "They are not parallel.",
+    "2": "Right hand rule.",
+    "3": "The result is a vector."
+   },
+   "solution": {
+    "text": "Right hand rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The area of the parallelogram formed by (3,0,0) and (0,4,0) is",
+   "options": [
+    "12",
+    "7",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Cross magnitude.",
+    "1": "Sides are not added.",
+    "2": "That is the diagonal.",
+    "3": "That is the triangle."
+   },
+   "solution": {
+    "text": "Cross magnitude.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Three vectors are coplanar when their scalar triple product is",
+   "options": [
+    "infinite",
+    "negative",
+    "zero",
+    "one"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a finite number.",
+    "1": "A negative value only shows the orientation.",
+    "2": "Volume vanishes.",
+    "3": "Volume would be one."
+   },
+   "solution": {
+    "text": "Volume vanishes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The gradient of f = x y z is",
+   "options": [
+    "(yz + xz + xy)",
+    "(yz, xz, xy)",
+    "xyz",
+    "(x, y, z)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That sums into a scalar.",
+    "1": "Partial derivatives.",
+    "2": "The gradient is a vector.",
+    "3": "These are not partials."
+   },
+   "solution": {
+    "text": "Partial derivatives.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "The divergence of (x^2, y^2, z^2) is",
+   "options": [
+    "2x + 2y + 2z",
+    "0",
+    "(2x, 2y, 2z)",
+    "x^2 + y^2 + z^2"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Sum of partials.",
+    "1": "The partials do not vanish.",
+    "2": "Divergence is a scalar.",
+    "3": "The components are not added directly."
+   },
+   "solution": {
+    "text": "Sum of partials.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "The curl of (-y, x, 0) is",
+   "options": [
+    "(0, 0, 0)",
+    "(0, 0, 2)",
+    "(2, 0, 0)",
+    "(0, 0, -2)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The field swirls, so its curl is not zero.",
+    "1": "dQ/dx - dP/dy.",
+    "2": "The rotation is about z.",
+    "3": "The sign is positive."
+   },
+   "solution": {
+    "text": "dQ/dx - dP/dy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A field with zero curl is called",
+   "options": [
+    "solenoidal",
+    "singular",
+    "irrotational",
+    "uniform"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is zero divergence.",
+    "1": "The term refers to matrices.",
+    "2": "No rotation.",
+    "3": "Curl zero does not mean constant."
+   },
+   "solution": {
+    "text": "No rotation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The directional derivative of f along unit vector u is",
+   "options": [
+    "f . u",
+    "grad f . u",
+    "grad f x u",
+    "|u| f"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The gradient is required.",
+    "1": "Dot product.",
+    "2": "A cross product is a vector.",
+    "3": "A directional derivative needs derivatives of f."
+   },
+   "solution": {
+    "text": "Dot product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "The maximum directional derivative of f = 3x + 4y is",
+   "options": [
+    "7",
+    "25",
+    "5",
+    "12"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The components are not added.",
+    "1": "The square root is needed.",
+    "2": "|grad f|.",
+    "3": "They are not multiplied."
+   },
+   "solution": {
+    "text": "|grad f|.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The gradient at a point of a level surface is",
+   "options": [
+    "zero",
+    "normal to the surface",
+    "parallel to the x axis",
+    "tangent to the surface"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It need not vanish.",
+    "1": "Perpendicular.",
+    "2": "It depends on f.",
+    "3": "The function is constant along tangents."
+   },
+   "solution": {
+    "text": "Perpendicular.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "The integral of 1/x with respect to x is",
+   "options": [
+    "-1/x^2 + C",
+    "x^0/0",
+    "e^x + C",
+    "ln|x| + C"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the derivative.",
+    "1": "The power rule fails here.",
+    "2": "That is for e^x.",
+    "3": "Standard."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The second derivative of x^4 is",
+   "options": [
+    "4x^3",
+    "12x^2",
+    "24x",
+    "x^2"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the first derivative.",
+    "1": "4x^3 then 12x^2.",
+    "2": "That is the third derivative.",
+    "3": "The factor is missing."
+   },
+   "solution": {
+    "text": "4x^3 then 12x^2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "A function is differentiable at a point implies it is",
+   "options": [
+    "discontinuous there",
+    "constant there",
+    "at a maximum there",
+    "continuous there"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Differentiability rules out a discontinuity there.",
+    "1": "A differentiable function can still change there.",
+    "2": "A point need not be a maximum to be differentiable.",
+    "3": "Theorem."
+   },
+   "solution": {
+    "text": "Theorem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "The integrating factor turns the left side into",
+   "options": [
+    "the derivative of I y",
+    "a constant",
+    "the product of P and Q",
+    "the integral of y"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Exact product.",
+    "1": "It depends on x.",
+    "2": "These are not involved there.",
+    "3": "It becomes a derivative."
+   },
+   "solution": {
+    "text": "Exact product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Lim (1 + 1/n)^n as n grows is",
+   "options": [
+    "1",
+    "e",
+    "infinity",
+    "2"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The limit is above 2.",
+    "1": "Definition.",
+    "2": "The expression stays below three as n grows.",
+    "3": "The value is about 2.718."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Newton's method updates a root estimate by",
+   "options": [
+    "x + f(x)",
+    "x - f'(x)/f(x)",
+    "x - f(x)/f'(x)",
+    "f(x)/x"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No derivative is used.",
+    "1": "The ratio is inverted.",
+    "2": "Tangent line.",
+    "3": "This is not the rule."
+   },
+   "solution": {
+    "text": "Tangent line.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "The tangent to y = x^2 at (1,1) is",
+   "options": [
+    "y = 2x",
+    "y = 2x + 1",
+    "y = x",
+    "y = 2x - 1"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It must pass through (1,1).",
+    "1": "The intercept is wrong.",
+    "2": "The slope is 2.",
+    "3": "Slope 2."
+   },
+   "solution": {
+    "text": "Slope 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The derivative of tan x is",
+   "options": [
+    "cot x",
+    "sec^2 x",
+    "-sin x",
+    "sec x"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is not the derivative.",
+    "1": "Standard.",
+    "2": "That is for cos x.",
+    "3": "The square is needed."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "The expansion of a 3 by 3 determinant uses signs in the pattern",
+   "options": [
+    "all minus",
+    "plus, minus, plus",
+    "all plus",
+    "minus, minus, plus"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cofactor signs alternate across the row.",
+    "1": "Cofactors.",
+    "2": "Cofactor signs alternate across the row.",
+    "3": "They alternate from plus."
+   },
+   "solution": {
+    "text": "Cofactors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "For matrices, AB = BA",
+   "options": [
+    "is true only for zero matrices",
+    "is always true",
+    "is not true in general",
+    "is never true"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Some nonzero pairs of matrices also commute.",
+    "1": "It fails for many pairs of matrices.",
+    "2": "Order matters.",
+    "3": "It can hold for some pairs."
+   },
+   "solution": {
+    "text": "Order matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A field that is the gradient of a potential has",
+   "options": [
+    "nonzero curl always",
+    "zero gradient",
+    "zero magnitude",
+    "zero curl"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The identity gives zero.",
+    "1": "The potential may vary.",
+    "2": "The field may be nonzero.",
+    "3": "curl grad = 0."
+   },
+   "solution": {
+    "text": "curl grad = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The derivative of sin(2x) is",
+   "options": [
+    "2 sin(2x)",
+    "-2 cos(2x)",
+    "2 cos(2x)",
+    "cos(2x)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Sine must change to cosine.",
+    "1": "The derivative of sine is positive cosine.",
+    "2": "Chain rule.",
+    "3": "The inner derivative 2 is missing."
+   },
+   "solution": {
+    "text": "Chain rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The general solution of dy/dx = 3x^2 is",
+   "options": [
+    "y = 6x + C",
+    "y = x^3 + C",
+    "y = x^3",
+    "y = 3x^3 + C"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That differentiates instead of integrating.",
+    "1": "Integrate.",
+    "2": "The arbitrary constant is missing.",
+    "3": "Integrating 3x^2 gives x^3."
+   },
+   "solution": {
+    "text": "Integrate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "For A = [[1,0],[0,1]] and any 2 by 2 matrix B, AB equals",
+   "options": [
+    "A",
+    "the zero matrix",
+    "twice B",
+    "B"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The identity leaves B unchanged.",
+    "1": "Multiplying by the identity loses nothing.",
+    "2": "The identity does not scale the matrix.",
+    "3": "Identity."
+   },
+   "solution": {
+    "text": "Identity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The unit vector along (0, 3, 4) is",
+   "options": [
+    "(0, 0.75, 1)",
+    "(0, 0.6, 0.8)",
+    "(0, 1, 1)",
+    "(0, 3, 4)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Divide by the magnitude 5.",
+    "1": "Divide by 5.",
+    "2": "This vector does not have length one.",
+    "3": "It has length 5."
+   },
+   "solution": {
+    "text": "Divide by 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q62",
+   "type": "written",
+   "prompt": "Define a limit and continuity, and evaluate two limits of the form 0/0.",
+   "marks": 10,
+   "rubric": "Definitions, factorising or L'Hopital, checks.",
+   "solution": {
+    "text": "Definitions, factorising or L'Hopital, checks.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q63",
+   "type": "written",
+   "prompt": "Solve a linear first order differential equation with an initial condition.",
+   "marks": 12,
+   "rubric": "Standard form, integrating factor, integration, constant.",
+   "solution": {
+    "text": "Standard form, integrating factor, integration, constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q64",
+   "type": "written",
+   "prompt": "Find and classify the stationary points of a function of two variables.",
+   "marks": 12,
+   "rubric": "First derivatives zero, second derivative test.",
+   "solution": {
+    "text": "First derivatives zero, second derivative test.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q65",
+   "type": "written",
+   "prompt": "Solve a system of three linear equations using determinants or elimination.",
+   "marks": 12,
+   "rubric": "Matrix form, determinant, solution and check.",
+   "solution": {
+    "text": "Matrix form, determinant, solution and check.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain gradient, divergence and curl with their meanings.",
+   "marks": 10,
+   "rubric": "Definitions, physical meaning, an example of each.",
+   "solution": {
+    "text": "Definitions, physical meaning, an example of each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-209-exam-questions-q67",
+   "type": "written",
+   "prompt": "Find the directional derivative of a function and the direction of greatest increase.",
+   "marks": 10,
+   "rubric": "Gradient, unit vector, dot product, maximum.",
+   "solution": {
+    "text": "Gradient, unit vector, dot product, maximum.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

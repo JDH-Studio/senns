@@ -1,0 +1,1517 @@
+[
+ {
+  "logical_key": "get209-m1-l1-20261228",
+  "course_code": "GET 209",
+  "module_position": 1,
+  "module_title": "Limits and differentiation",
+  "lesson_position": 1,
+  "title": "Limits",
+  "objective": "Evaluate limits of functions.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Idea of a limit"
+   },
+   {
+    "type": "paragraph",
+    "text": "The limit of f(x) as x approaches a is the value f(x) gets closer to as x gets closer to a, from both sides, whether or not f(a) exists. If the left and right hand limits differ, the limit does not exist. Limits of sums, products and quotients equal the sums, products and quotients of the limits, provided the denominator limit is not zero."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Techniques"
+   },
+   {
+    "type": "paragraph",
+    "text": "First try substitution. If it gives 0/0, simplify: factorise and cancel, or multiply by a conjugate when roots are involved. For example, (x^2 - 4)/(x - 2) equals x + 2 for x not 2, so its limit at 2 is 4."
+   },
+   {
+    "type": "paragraph",
+    "text": "Two standard results are lim sin x / x = 1 as x approaches 0, with x in radians, and lim (1 + 1/n)^n = e as n grows without bound."
+   },
+   {
+    "type": "paragraph",
+    "text": "For limits at infinity, divide top and bottom by the highest power of x. The limit of (3x^2 + 1)/(x^2 + x) is 3. L'Hopital's rule says that for a 0/0 or infinity/infinity form, the limit of f/g equals the limit of f'/g', if the latter exists. Apply it only to those forms, and differentiate the top and bottom separately, not as a quotient. The limit describes the behaviour near the point, which is why it underlies derivatives."
+   },
+   {
+    "type": "worked_example",
+    "title": "Factorise",
+    "problem": "Find the limit of (x^2 - 9)/(x - 3) as x approaches 3.",
+    "steps": [
+     {
+      "calculation": "\\lim_{x\\to 3}\\frac{(x-3)(x+3)}{x-3}=\\lim_{x\\to 3}(x+3)=6",
+      "explanation": "Cancel the common factor first."
+     }
+    ],
+    "answer": "\\text{6}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Limits also describe the long term behaviour of a system. For instance, the current in a circuit with a resistor and inductor tends to a steady value as time grows, and a limit states that value without needing to reach it at any finite time."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Radians",
+    "text": "The result sin x over x tends to 1 needs radians."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The limit of sin x / x as x approaches 0 is",
+    "options": [
+     "0",
+     "1",
+     "infinity",
+     "undefined"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the standard result in radians.",
+    "option_explanations": {
+     "0": "The ratio does not tend to zero.",
+     "1": "This is the standard result in radians.",
+     "2": "The ratio stays bounded near zero.",
+     "3": "The limit exists although the value at 0 does not."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Limits describe behaviour near a point; simplify or use rules for indeterminate forms."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Indeterminate form?",
+    "back": "0/0.",
+    "tag": "focus"
+   },
+   {
+    "front": "sin x over x limit?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "At infinity divide by?",
+    "back": "Highest power.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rule for 0/0?",
+    "back": "L'Hopital.",
+    "tag": "focus"
+   },
+   {
+    "front": "Limit needs?",
+    "back": "Both sides equal.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m1-l2-20261228",
+  "course_code": "GET 209",
+  "module_position": 1,
+  "module_title": "Limits and differentiation",
+  "lesson_position": 2,
+  "title": "Continuity",
+  "objective": "Test whether a function is continuous.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definition"
+   },
+   {
+    "type": "paragraph",
+    "text": "A function is continuous at x = a if three things hold: f(a) is defined, the limit of f(x) as x approaches a exists, and that limit equals f(a). If any fails, the function is discontinuous at a."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kinds and properties"
+   },
+   {
+    "type": "paragraph",
+    "text": "A removable discontinuity occurs when the limit exists but f(a) is missing or different, as in (x^2 - 4)/(x - 2) at x = 2; defining f(2) = 4 removes it. A jump discontinuity occurs when the left and right limits differ, as in a step function. An infinite discontinuity occurs where the function grows without bound, as in 1/x at 0."
+   },
+   {
+    "type": "paragraph",
+    "text": "Polynomials are continuous everywhere. Rational functions are continuous except where the denominator is zero. Sine, cosine and exponential functions are continuous everywhere, while the logarithm is continuous for positive x."
+   },
+   {
+    "type": "paragraph",
+    "text": "The intermediate value theorem says that a continuous function on [a, b] takes every value between f(a) and f(b). So if f(a) and f(b) have opposite signs, there is a root between them, which is the basis of the bisection method. A function differentiable at a point is continuous there, but the converse fails: the function |x| is continuous at 0 but not differentiable, because its slope jumps from -1 to 1."
+   },
+   {
+    "type": "worked_example",
+    "title": "Choose value",
+    "problem": "What value of f(2) makes (x^2 - 4)/(x - 2) continuous at 2?",
+    "steps": [
+     {
+      "calculation": "\\lim_{x\\to 2}(x+2)=4",
+      "explanation": "The value must equal the limit."
+     }
+    ],
+    "answer": "\\text{4}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineers care about continuity because a physical quantity such as displacement cannot jump instantly. A piecewise model of a load or a signal should be checked at each joining point by comparing the left limit, the right limit and the value of the function there."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sign change",
+    "text": "A sign change in a continuous function means a root inside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The function |x| at x = 0 is",
+    "options": [
+     "discontinuous",
+     "continuous but not differentiable",
+     "differentiable",
+     "undefined"
+    ],
+    "correct_index": 1,
+    "explanation": "The slope jumps there.",
+    "option_explanations": {
+     "0": "Its limit and value are both zero.",
+     "1": "The slope jumps there.",
+     "2": "The left and right slopes differ.",
+     "3": "Its value at zero is zero."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Continuity means the limit equals the value; differentiability is stronger."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Conditions for continuity?",
+    "back": "Defined, limit exists, equal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Removable means?",
+    "back": "Limit exists.",
+    "tag": "focus"
+   },
+   {
+    "front": "Jump means?",
+    "back": "One sided limits differ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sign change implies?",
+    "back": "A root.",
+    "tag": "focus"
+   },
+   {
+    "front": "Differentiable implies?",
+    "back": "Continuous.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m1-l3-20261228",
+  "course_code": "GET 209",
+  "module_position": 1,
+  "module_title": "Limits and differentiation",
+  "lesson_position": 3,
+  "title": "Differentiation rules",
+  "objective": "Differentiate using standard rules.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The derivative"
+   },
+   {
+    "type": "paragraph",
+    "text": "The derivative f'(x) is the limit of (f(x+h) - f(x))/h as h tends to 0. It gives the slope of the tangent and the rate of change. Standard derivatives are: x^n gives n x^(n-1), sin x gives cos x, cos x gives -sin x, e^x gives e^x, and ln x gives 1/x."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rules"
+   },
+   {
+    "type": "paragraph",
+    "text": "The sum rule differentiates term by term. The product rule is (uv)' = u'v + uv'. The quotient rule is (u/v)' = (u'v - uv')/v^2. The chain rule handles composite functions: if y = f(g(x)), then dy/dx = f'(g(x)) g'(x). For example, the derivative of sin(3x^2) is cos(3x^2) times 6x."
+   },
+   {
+    "type": "paragraph",
+    "text": "Implicit differentiation treats y as a function of x: from x^2 + y^2 = 25, we get 2x + 2y dy/dx = 0, so dy/dx = -x/y. Parametric differentiation uses dy/dx = (dy/dt)/(dx/dt). Logarithmic differentiation helps with powers such as x^x, whose derivative is x^x (ln x + 1)."
+   },
+   {
+    "type": "paragraph",
+    "text": "The second derivative f'' describes how the slope changes. In mechanics, if s is position, ds/dt is velocity and the second derivative is acceleration. A frequent error is forgetting the inner derivative in the chain rule."
+   },
+   {
+    "type": "worked_example",
+    "title": "Chain",
+    "problem": "Differentiate (2x + 1)^5.",
+    "steps": [
+     {
+      "calculation": "\\frac{dy}{dx}=5(2x+1)^{4}\\times 2=10(2x+1)^{4}",
+      "explanation": "Differentiate the outer power, then multiply by the inner derivative."
+     }
+    ],
+    "answer": "10(2x+1)^{4}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Higher derivatives are found by differentiating again. Before using a rule, look at the outermost operation of the expression: a product needs the product rule, a function inside another needs the chain rule, and many problems need both together in the right order."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Product",
+    "text": "Differentiate each factor in turn."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The derivative of x^3 ln x is",
+    "options": [
+     "3x^2 / x",
+     "3x^2 ln x + x^2",
+     "3x^2 ln x",
+     "x^2"
+    ],
+    "correct_index": 1,
+    "explanation": "The product rule gives these two terms.",
+    "option_explanations": {
+     "0": "This multiplies the derivatives of the factors.",
+     "1": "The product rule gives these two terms.",
+     "2": "The second product term is missing.",
+     "3": "Only one term of the rule is kept."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Power, product, quotient and chain rules cover most derivatives."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "d/dx x^n?",
+    "back": "n x^(n-1).",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx ln x?",
+    "back": "1/x.",
+    "tag": "focus"
+   },
+   {
+    "front": "Product rule?",
+    "back": "u'v + uv'.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chain rule?",
+    "back": "f'(g) g'.",
+    "tag": "focus"
+   },
+   {
+    "front": "Implicit circle slope?",
+    "back": "-x/y.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m1-l4-20261228",
+  "course_code": "GET 209",
+  "module_position": 1,
+  "module_title": "Limits and differentiation",
+  "lesson_position": 4,
+  "title": "Applications of derivatives",
+  "objective": "Find turning points and rates.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Turning points"
+   },
+   {
+    "type": "paragraph",
+    "text": "At a stationary point f'(x) = 0. If f''(x) > 0 it is a minimum; if f''(x) < 0 it is a maximum; if f'' = 0 the test is inconclusive and the sign of f' on either side decides. A point of inflection is where concavity changes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Optimisation and rates"
+   },
+   {
+    "type": "paragraph",
+    "text": "To optimise, write the quantity to be maximised or minimised as a function of one variable using the constraint, differentiate, set to zero and check the nature of the point, and remember the end points of the range."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, of all rectangles with perimeter 20, the area x(10 - x) is greatest at x = 5, a square."
+   },
+   {
+    "type": "paragraph",
+    "text": "Related rates link changing quantities through an equation differentiated with respect to time. For a circle, A = pi r^2, so dA/dt = 2 pi r dr/dt. Tangents and normals: the tangent at (a, f(a)) is y - f(a) = f'(a)(x - a), and the normal has slope -1/f'(a) when f'(a) is not zero."
+   },
+   {
+    "type": "paragraph",
+    "text": "Small changes are estimated by the differential dy = f'(x) dx. Newton's method improves a root estimate by x1 = x0 - f(x0)/f'(x0). The derivative also shows whether a function is increasing, where f' > 0, or decreasing, where f' < 0."
+   },
+   {
+    "type": "worked_example",
+    "title": "Maximum",
+    "problem": "What x maximises x(10 - x)?",
+    "steps": [
+     {
+      "calculation": "\\frac{d}{dx}(10x-x^{2})=10-2x=0\\Rightarrow x=5",
+      "explanation": "The second derivative -2 is negative, so it is a maximum."
+     }
+    ],
+    "answer": "\\text{5}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Always finish an optimisation problem by stating the answer in the units of the question and checking that it is physically possible. A negative length or a value outside the allowed range must be rejected even if the algebra produces it as a stationary point."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Test",
+    "text": "Positive second derivative means a minimum."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At a stationary point with f'' negative the function has",
+    "options": [
+     "a minimum",
+     "a maximum",
+     "a root",
+     "a discontinuity"
+    ],
+    "correct_index": 1,
+    "explanation": "The curve bends downward.",
+    "option_explanations": {
+     "0": "A positive second derivative gives a minimum.",
+     "1": "The curve bends downward.",
+     "2": "A root is where f itself is zero.",
+     "3": "The function is smooth there."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Derivatives locate maxima and minima and connect rates of change."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Stationary means?",
+    "back": "f' = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Minimum test?",
+    "back": "f'' > 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Related rate for circle area?",
+    "back": "2 pi r dr/dt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal slope?",
+    "back": "-1 over f'.",
+    "tag": "focus"
+   },
+   {
+    "front": "Newton's step?",
+    "back": "x - f/f'.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m2-l1-20261228",
+  "course_code": "GET 209",
+  "module_position": 2,
+  "module_title": "Differential equations",
+  "lesson_position": 1,
+  "title": "First order differential equations",
+  "objective": "Solve separable equations.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Terms"
+   },
+   {
+    "type": "paragraph",
+    "text": "A differential equation links a function to its derivatives. Its order is the order of the highest derivative. A first order equation involves dy/dx only. The general solution contains an arbitrary constant, fixed by an initial condition."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Separable equations"
+   },
+   {
+    "type": "paragraph",
+    "text": "If dy/dx = g(x) h(y), write dy/h(y) = g(x) dx and integrate both sides. For example, dy/dx = 2xy gives dy/y = 2x dx, so ln|y| = x^2 + C, and y = A e^(x^2). With y(0) = 3 we find A = 3."
+   },
+   {
+    "type": "paragraph",
+    "text": "Do not forget constant solutions lost by dividing: y = 0 also satisfies dy/dx = 2xy, and it is included by A = 0."
+   },
+   {
+    "type": "paragraph",
+    "text": "Many physical laws are of this form. Exponential growth or decay obeys dN/dt = kN with solution N = N0 e^(kt). Newton's law of cooling states dT/dt = -k(T - Ts), so the difference from the surroundings decays exponentially. A tank draining or a capacitor discharging leads to similar equations. To check a solution, differentiate it and substitute back, and make sure it satisfies the initial condition. The units of the constant k are one over time in growth and decay problems."
+   },
+   {
+    "type": "worked_example",
+    "title": "Solve",
+    "problem": "Solve dy/dx = 3y with y(0) = 2.",
+    "steps": [
+     {
+      "calculation": "\\frac{dy}{y}=3\\,dx\\Rightarrow \\ln y=3x+C\\Rightarrow y=2e^{3x}",
+      "explanation": "Separate, integrate and apply the condition."
+     }
+    ],
+    "answer": "y=2e^{3x}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A direction field gives a picture of the solutions without solving the equation: at each point a short line of slope f(x, y) is drawn, and solution curves follow these lines. This is helpful when the equation cannot be solved in closed form."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check",
+    "text": "Differentiate your answer and substitute it back."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The solution of dN/dt = kN is",
+    "options": [
+     "N = N0 + kt",
+     "N = N0 e^(kt)",
+     "N = N0 kt",
+     "N = e^(N0 t)"
+    ],
+    "correct_index": 1,
+    "explanation": "The rate is proportional to the amount.",
+    "option_explanations": {
+     "0": "This is linear, not exponential.",
+     "1": "The rate is proportional to the amount.",
+     "2": "This starts at zero.",
+     "3": "The initial value is misplaced."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Separable equations are solved by gathering each variable on its own side."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Order?",
+    "back": "Highest derivative.",
+    "tag": "focus"
+   },
+   {
+    "front": "General solution has?",
+    "back": "An arbitrary constant.",
+    "tag": "focus"
+   },
+   {
+    "front": "Growth law?",
+    "back": "dN/dt = kN.",
+    "tag": "focus"
+   },
+   {
+    "front": "Solution?",
+    "back": "N0 e^(kt).",
+    "tag": "focus"
+   },
+   {
+    "front": "Condition fixes?",
+    "back": "The constant.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m2-l2-20261228",
+  "course_code": "GET 209",
+  "module_position": 2,
+  "module_title": "Differential equations",
+  "lesson_position": 2,
+  "title": "Linear first order equations",
+  "objective": "Use the integrating factor.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Standard form"
+   },
+   {
+    "type": "paragraph",
+    "text": "A linear first order equation has the form dy/dx + P(x) y = Q(x). The dependent variable and its derivative appear only to the first power and are not multiplied together."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Integrating factor"
+   },
+   {
+    "type": "paragraph",
+    "text": "Multiply by I(x) = e^(integral of P dx). The left side then becomes the derivative of I y, so I y = integral of I Q dx, and y = (integral of I Q dx)/I."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, dy/dx + 2y = 4 has I = e^(2x). Then d/dx (y e^(2x)) = 4 e^(2x), so y e^(2x) = 2 e^(2x) + C and y = 2 + C e^(-2x). As x grows, y approaches the steady value 2."
+   },
+   {
+    "type": "paragraph",
+    "text": "Steps: put the equation in standard form, with coefficient 1 on dy/dx; identify P and Q including signs; find I, ignoring the constant of integration; multiply through; integrate; divide; apply the condition. For dy/dx + y/x = x^2, I = e^(ln x) = x for x > 0, giving x y = x^4/4 + C."
+   },
+   {
+    "type": "paragraph",
+    "text": "The same method solves the RL circuit, L di/dt + R i = V, giving i = V/R + C e^(-Rt/L). Applying i(0) = 0 gives C = -V/R."
+   },
+   {
+    "type": "worked_example",
+    "title": "Factor",
+    "problem": "Find the integrating factor of dy/dx + 3y = x.",
+    "steps": [
+     {
+      "calculation": "I=e^{\\int 3\\,dx}=e^{3x}",
+      "explanation": "Integrate the coefficient of y."
+     }
+    ],
+    "answer": "e^{3x}"
+   },
+   {
+    "type": "paragraph",
+    "text": "In engineering the solution is often split into a transient part, which dies away, and a steady part, which remains. In the examples the exponential term is the transient and the constant is the steady state, which you can also find by setting the derivative to zero."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Form first",
+    "text": "The coefficient of dy/dx must be 1 before reading P."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The integrating factor of dy/dx + y/x = x (x > 0) is",
+    "options": [
+     "e^x",
+     "x",
+     "1/x",
+     "x^2"
+    ],
+    "correct_index": 1,
+    "explanation": "e to the ln x equals x.",
+    "option_explanations": {
+     "0": "P is 1/x, not 1.",
+     "1": "e to the ln x equals x.",
+     "2": "That uses minus P.",
+     "3": "That would need P = 2/x."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Linear equations are solved with the factor e to the integral of P."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Standard form?",
+    "back": "y' + Py = Q.",
+    "tag": "focus"
+   },
+   {
+    "front": "Integrating factor?",
+    "back": "exp of integral of P.",
+    "tag": "focus"
+   },
+   {
+    "front": "Product becomes?",
+    "back": "Derivative of Iy.",
+    "tag": "focus"
+   },
+   {
+    "front": "RL steady current?",
+    "back": "V over R.",
+    "tag": "focus"
+   },
+   {
+    "front": "Before reading P?",
+    "back": "Make y' coefficient 1.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m3-l1-20261228",
+  "course_code": "GET 209",
+  "module_position": 3,
+  "module_title": "Functions of several variables",
+  "lesson_position": 1,
+  "title": "Partial derivatives",
+  "objective": "Differentiate functions of two or more variables.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "For f(x, y), the partial derivative with respect to x treats y as a constant and measures the rate of change in the x direction; similarly for y. They are written df/dx and df/dy with curly d's."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Second derivatives"
+   },
+   {
+    "type": "paragraph",
+    "text": "Partial derivatives can be differentiated again, giving f_xx, f_yy and the mixed derivatives f_xy and f_yx. For functions with continuous second derivatives, f_xy = f_yx."
+   },
+   {
+    "type": "paragraph",
+    "text": "For f = x^2 y + y^3, f_x = 2xy and f_y = x^2 + 3y^2; then f_xy = 2x and f_yx = 2x, which agree."
+   },
+   {
+    "type": "paragraph",
+    "text": "Geometrically, f_x is the slope of the curve made by cutting the surface z = f(x, y) with a plane of constant y. The tangent plane at (a, b) is z = f(a, b) + f_x (x - a) + f_y (y - b)."
+   },
+   {
+    "type": "paragraph",
+    "text": "Stationary points of f occur where f_x = f_y = 0. With D = f_xx f_yy - (f_xy)^2: D > 0 and f_xx > 0 gives a minimum; D > 0 and f_xx < 0 gives a maximum; D < 0 gives a saddle point; D = 0 is inconclusive. Engineers use partial derivatives whenever a quantity depends on several others, such as the pressure of a gas on volume and temperature."
+   },
+   {
+    "type": "worked_example",
+    "title": "Partial",
+    "problem": "Find f_x for f = 3x^2 y + 2y.",
+    "steps": [
+     {
+      "calculation": "f_{x}=6xy",
+      "explanation": "Treat y as constant; the 2y term disappears."
+     }
+    ],
+    "answer": "\\text{6xy}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Partial derivatives are also written with subscripts for short, so f_x means the derivative with respect to x. When a quantity depends on three variables, such as f(x, y, z), each partial derivative holds the other two fixed while it is taken."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Constant",
+    "text": "When differentiating in x, y is just a number."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If f = x^2 + y^2, the point (0,0) is",
+    "options": [
+     "a maximum",
+     "a minimum",
+     "a saddle point",
+     "not stationary"
+    ],
+    "correct_index": 1,
+    "explanation": "D = 4 and f_xx = 2 are positive.",
+    "option_explanations": {
+     "0": "The function increases away from it.",
+     "1": "D = 4 and f_xx = 2 are positive.",
+     "2": "D is positive, not negative.",
+     "3": "Both first derivatives vanish."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Partial derivatives change one variable at a time and classify stationary points."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "f_x treats y as?",
+    "back": "Constant.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mixed derivatives?",
+    "back": "Equal if continuous.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stationary when?",
+    "back": "f_x = f_y = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Saddle when?",
+    "back": "D < 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Minimum when?",
+    "back": "D > 0 and f_xx > 0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m3-l2-20261228",
+  "course_code": "GET 209",
+  "module_position": 3,
+  "module_title": "Functions of several variables",
+  "lesson_position": 2,
+  "title": "Total derivatives and composite functions",
+  "objective": "Apply the chain rule for several variables.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Total differential"
+   },
+   {
+    "type": "paragraph",
+    "text": "If z = f(x, y), a small change is approximately dz = f_x dx + f_y dy. It is used to estimate changes and errors: a small error in each measured quantity contributes in proportion to the sensitivity."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Chain rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "If x and y depend on t, then dz/dt = f_x dx/dt + f_y dy/dt. For z = x y with x = t^2 and y = t^3, dz/dt = y (2t) + x (3t^2) = 5t^4, which matches differentiating z = t^5 directly."
+   },
+   {
+    "type": "paragraph",
+    "text": "If x and y depend on u and v, then dz/du = f_x dx/du + f_y dy/du, and similarly for v. For implicit functions F(x, y) = 0, dy/dx = -F_x / F_y when F_y is not zero."
+   },
+   {
+    "type": "paragraph",
+    "text": "A typical use: the volume of a cylinder V = pi r^2 h, so dV = 2 pi r h dr + pi r^2 dh. The percentage change dV/V = 2 dr/r + dh/h, so a 1 per cent error in radius gives about 2 per cent in volume, while the same error in height gives 1 per cent. This shows which measurement must be most accurate. For products and powers z = x^a y^b, the fractional changes combine as a dx/x + b dy/y."
+   },
+   {
+    "type": "worked_example",
+    "title": "Error",
+    "problem": "The radius of a cylinder has a 2 per cent error and the height 1 per cent. Estimate the largest error in volume.",
+    "steps": [
+     {
+      "calculation": "\\frac{dV}{V}\\approx 2(2\\%)+1\\%=5\\%",
+      "explanation": "The radius counts twice."
+     }
+    ],
+    "answer": "\\text{about 5 per cent}"
+   },
+   {
+    "type": "paragraph",
+    "text": "The total differential gives a linear estimate, so it is accurate only for small changes. For measurement errors, the worst case is found by adding the sizes of all contributions, because errors of opposite sign could otherwise appear to cancel each other."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sum",
+    "text": "Each variable adds its own contribution."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If z = x y, with x = t and y = t^2, then dz/dt is",
+    "options": [
+     "3t^2",
+     "2t",
+     "t^2",
+     "3t^3"
+    ],
+    "correct_index": 0,
+    "explanation": "z = t^3 differentiates to this.",
+    "option_explanations": {
+     "0": "z = t^3 differentiates to this.",
+     "1": "That is dy/dt only.",
+     "2": "That is the term y dx/dt only.",
+     "3": "The power must fall by one."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The chain rule combines the effects of each variable."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Total differential?",
+    "back": "f_x dx + f_y dy.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chain for t?",
+    "back": "f_x x' + f_y y'.",
+    "tag": "focus"
+   },
+   {
+    "front": "Implicit slope?",
+    "back": "-F_x/F_y.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cylinder radius error counts?",
+    "back": "Twice.",
+    "tag": "focus"
+   },
+   {
+    "front": "Powers combine by?",
+    "back": "Their exponents.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m4-l1-20261228",
+  "course_code": "GET 209",
+  "module_position": 4,
+  "module_title": "Matrices and determinants",
+  "lesson_position": 1,
+  "title": "Matrices",
+  "objective": "Perform matrix operations.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definitions"
+   },
+   {
+    "type": "paragraph",
+    "text": "A matrix is a rectangular array of numbers with m rows and n columns. Matrices of the same order are added by adding entries. Multiplying by a scalar multiplies every entry."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Multiplication and special matrices"
+   },
+   {
+    "type": "paragraph",
+    "text": "The product AB is defined when the number of columns of A equals the number of rows of B. Entry (i, j) is the sum of products of row i of A with column j of B. In general AB does not equal BA."
+   },
+   {
+    "type": "paragraph",
+    "text": "The identity matrix I has ones on the diagonal and leaves a matrix unchanged: AI = IA = A. The transpose swaps rows and columns, and (AB)^T = B^T A^T. A symmetric matrix equals its transpose. A diagonal matrix has zeros off the diagonal; an upper triangular matrix has zeros below it."
+   },
+   {
+    "type": "paragraph",
+    "text": "For A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], AB = [[2, 1], [4, 3]] while BA = [[3, 4], [1, 2]], so order matters. Matrices record systems of linear equations, transformations such as rotation, and network connections in engineering. An m by n matrix times an n by p matrix gives an m by p matrix."
+   },
+   {
+    "type": "worked_example",
+    "title": "Order",
+    "problem": "A is 2 by 3 and B is 3 by 4. What is the order of AB?",
+    "steps": [
+     {
+      "calculation": "\\text{columns of A match rows of B}",
+      "explanation": "The outer numbers give the size."
+     }
+    ],
+    "answer": "\\text{2 by 4}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A system of linear equations such as 2x + y = 5 and x + 3y = 10 is written as Ax = b, where A holds the coefficients, x the unknowns and b the constants. This compact form is how computers store and solve large engineering problems."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order matters",
+    "text": "AB and BA are usually different."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If AB is defined with A of order 3 by 2, then B must have",
+    "options": [
+     "3 rows",
+     "2 rows",
+     "2 columns",
+     "3 columns"
+    ],
+    "correct_index": 1,
+    "explanation": "They equal the number of columns of A.",
+    "option_explanations": {
+     "0": "The rows of B must match the columns of A.",
+     "1": "They equal the number of columns of A.",
+     "2": "Only rows are fixed by the rule.",
+     "3": "The number of columns of B is free."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Matrices add entry by entry and multiply row by column."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Product condition?",
+    "back": "Columns of A equal rows of B.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is AB = BA?",
+    "back": "Not in general.",
+    "tag": "focus"
+   },
+   {
+    "front": "Identity property?",
+    "back": "AI = A.",
+    "tag": "focus"
+   },
+   {
+    "front": "(AB)^T?",
+    "back": "B^T A^T.",
+    "tag": "focus"
+   },
+   {
+    "front": "Symmetric means?",
+    "back": "A = A^T.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m4-l2-20261228",
+  "course_code": "GET 209",
+  "module_position": 4,
+  "module_title": "Matrices and determinants",
+  "lesson_position": 2,
+  "title": "Determinants and inverses",
+  "objective": "Evaluate determinants and solve systems.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Determinants"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a 2 by 2 matrix [[a, b], [c, d]], det = ad - bc. A 3 by 3 determinant is expanded along a row or column: each entry times its cofactor, with signs following the pattern plus, minus, plus. Swapping two rows changes the sign; a row of zeros or two equal rows give zero; adding a multiple of one row to another leaves it unchanged."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Inverse and systems"
+   },
+   {
+    "type": "paragraph",
+    "text": "A matrix has an inverse when its determinant is not zero. For 2 by 2, the inverse is (1/det) [[d, -b], [-c, a]]. A matrix with zero determinant is singular."
+   },
+   {
+    "type": "paragraph",
+    "text": "The system Ax = b has solution x = A^(-1) b when A is nonsingular. Cramer's rule gives each unknown as det(Ai)/det(A), where Ai has column i replaced by b. Gaussian elimination is usually more efficient for larger systems."
+   },
+   {
+    "type": "paragraph",
+    "text": "For 2x + y = 5 and x + 3y = 10, det = 6 - 1 = 5, x = (15 - 10)/5 = 1 and y = (20 - 5)/5 = 3. Check: 2(1) + 3 = 5 and 1 + 9 = 10."
+   },
+   {
+    "type": "paragraph",
+    "text": "If det(A) = 0, the system has either no solution or infinitely many, depending on whether the equations are consistent. Also det(AB) = det(A) det(B), and det of the transpose equals det(A)."
+   },
+   {
+    "type": "worked_example",
+    "title": "Determinant",
+    "problem": "Evaluate the determinant of [[4, 2], [1, 3]].",
+    "steps": [
+     {
+      "calculation": "4\\times 3-2\\times 1=10",
+      "explanation": "Product of the main diagonal minus the other."
+     }
+    ],
+    "answer": "\\text{10}"
+   },
+   {
+    "type": "paragraph",
+    "text": "For larger matrices, expanding by cofactors becomes slow, so row reduction is used: reduce to triangular form, then multiply the diagonal entries, keeping track of row swaps. Choose a row or column with many zeros when expanding by hand."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Zero",
+    "text": "Zero determinant means no inverse."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A square matrix is singular when",
+    "options": [
+     "it is symmetric",
+     "its determinant is zero",
+     "all entries are equal to one and nothing else",
+     "it is diagonal"
+    ],
+    "correct_index": 1,
+    "explanation": "It then has no inverse.",
+    "option_explanations": {
+     "0": "Symmetry does not make it singular.",
+     "1": "It then has no inverse.",
+     "2": "That is just one example.",
+     "3": "A diagonal matrix may have an inverse."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Determinants show whether a matrix can be inverted and solve linear systems."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "2 by 2 det?",
+    "back": "ad - bc.",
+    "tag": "focus"
+   },
+   {
+    "front": "Singular means?",
+    "back": "det = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cramer's rule?",
+    "back": "det(Ai)/det(A).",
+    "tag": "focus"
+   },
+   {
+    "front": "Row swap effect?",
+    "back": "Sign change.",
+    "tag": "focus"
+   },
+   {
+    "front": "det(AB)?",
+    "back": "det A det B.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m5-l1-20261228",
+  "course_code": "GET 209",
+  "module_position": 5,
+  "module_title": "Vectors",
+  "lesson_position": 1,
+  "title": "Vector algebra",
+  "objective": "Use dot and cross products.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Vectors"
+   },
+   {
+    "type": "paragraph",
+    "text": "A vector has magnitude and direction and can be written a = a1 i + a2 j + a3 k, with magnitude square root of (a1^2 + a2^2 + a3^2). A unit vector in its direction is a divided by its magnitude."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Products"
+   },
+   {
+    "type": "paragraph",
+    "text": "The dot product a.b = |a||b| cos theta = a1b1 + a2b2 + a3b3 is a scalar. It is zero when nonzero vectors are perpendicular. The scalar projection of a on b is a.b/|b|. The work done by a force is F.d."
+   },
+   {
+    "type": "paragraph",
+    "text": "The cross product a x b is a vector perpendicular to both, with magnitude |a||b| sin theta, direction given by the right hand rule, and b x a = -(a x b). It is zero for parallel vectors. Its magnitude is the area of the parallelogram formed by a and b. In components it is the determinant of the matrix with rows i j k, then a, then b."
+   },
+   {
+    "type": "paragraph",
+    "text": "The scalar triple product a.(b x c) gives the volume of the parallelepiped, and is zero if the three vectors are coplanar. The moment of a force about a point is r x F, with r from the point to the line of action."
+   },
+   {
+    "type": "worked_example",
+    "title": "Dot",
+    "problem": "Find a.b for a = (1, 2, 3) and b = (4, -5, 6).",
+    "steps": [
+     {
+      "calculation": "1\\times4+2\\times(-5)+3\\times6=12",
+      "explanation": "Multiply matching components and add."
+     }
+    ],
+    "answer": "\\text{12}"
+   },
+   {
+    "type": "paragraph",
+    "text": "The angle between two vectors follows from the dot product: cos theta = a.b divided by the product of the magnitudes. This is used to find angles between forces, lines and faces, and to resolve a force along a given direction."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Perpendicular",
+    "text": "Zero dot product means a right angle."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The cross product of two parallel vectors is",
+    "options": [
+     "|a||b|",
+     "the zero vector",
+     "a unit vector",
+     "a scalar"
+    ],
+    "correct_index": 1,
+    "explanation": "sin 0 is zero.",
+    "option_explanations": {
+     "0": "That is the dot product for parallel vectors.",
+     "1": "sin 0 is zero.",
+     "2": "It has zero magnitude.",
+     "3": "A cross product is a vector."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dot products give scalars and angles; cross products give perpendicular vectors and areas."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Dot product formula?",
+    "back": "a1b1+a2b2+a3b3.",
+    "tag": "focus"
+   },
+   {
+    "front": "Perpendicular test?",
+    "back": "a.b = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cross magnitude?",
+    "back": "|a||b| sin theta.",
+    "tag": "focus"
+   },
+   {
+    "front": "b x a?",
+    "back": "-(a x b).",
+    "tag": "focus"
+   },
+   {
+    "front": "Triple product zero?",
+    "back": "Coplanar.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m5-l2-20261228",
+  "course_code": "GET 209",
+  "module_position": 5,
+  "module_title": "Vectors",
+  "lesson_position": 2,
+  "title": "Gradient, divergence and curl",
+  "objective": "Differentiate scalar and vector fields.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fields and gradient"
+   },
+   {
+    "type": "paragraph",
+    "text": "A scalar field gives a number at each point, such as temperature; a vector field gives a vector, such as velocity. The del operator is i d/dx + j d/dy + k d/dz. The gradient of f, grad f, is a vector pointing in the direction of fastest increase, with magnitude equal to that rate. It is perpendicular to the level surfaces of f."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Divergence and curl"
+   },
+   {
+    "type": "paragraph",
+    "text": "The divergence of F = (P, Q, R) is dP/dx + dQ/dy + dR/dz, a scalar that measures the outflow from a small volume per unit volume. A field with zero divergence is called solenoidal, as in the velocity of incompressible flow."
+   },
+   {
+    "type": "paragraph",
+    "text": "The curl of F is the vector (dR/dy - dQ/dz, dP/dz - dR/dx, dQ/dx - dP/dy). It measures local rotation; a field with zero curl is irrotational, and on a simply connected region it is the gradient of a potential."
+   },
+   {
+    "type": "paragraph",
+    "text": "Two identities hold for smooth fields: curl of grad f is zero, and div of curl F is zero."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, f = x^2 + y^2 + z^2 has grad f = (2x, 2y, 2z), pointing outward, and its divergence, the Laplacian of f, equals 6. The position field (x, y, z) has divergence 3 and curl zero. These operators appear in heat flow, fluid motion and electromagnetism."
+   },
+   {
+    "type": "worked_example",
+    "title": "Gradient",
+    "problem": "Find grad f at (1, 2) for f = x^2 y.",
+    "steps": [
+     {
+      "calculation": "\\nabla f=(2xy,\\;x^{2})=(4,\\;1)",
+      "explanation": "Differentiate and substitute."
+     }
+    ],
+    "answer": "\\text{(4, 1)}"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Laplacian, the divergence of the gradient, appears in the equations for steady heat conduction and electrostatics. A function whose Laplacian is zero is called harmonic, and it has no local maximum or minimum inside its region."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Identities",
+    "text": "Curl of a gradient and divergence of a curl are zero."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The divergence of a vector field is",
+    "options": [
+     "a vector",
+     "a scalar",
+     "the gradient of a scalar",
+     "always zero"
+    ],
+    "correct_index": 1,
+    "explanation": "It adds the three partial derivatives.",
+    "option_explanations": {
+     "0": "The curl is a vector; divergence is not.",
+     "1": "It adds the three partial derivatives.",
+     "2": "The gradient is a different operator.",
+     "3": "Only solenoidal fields have zero divergence."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gradient gives direction of increase, divergence outflow and curl rotation."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "grad points to?",
+    "back": "Fastest increase.",
+    "tag": "focus"
+   },
+   {
+    "front": "Divergence gives?",
+    "back": "A scalar.",
+    "tag": "focus"
+   },
+   {
+    "front": "Curl measures?",
+    "back": "Rotation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Solenoidal means?",
+    "back": "Divergence zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "curl grad f?",
+    "back": "Zero.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ },
+ {
+  "logical_key": "get209-m5-l3-20261228",
+  "course_code": "GET 209",
+  "module_position": 5,
+  "module_title": "Vectors",
+  "lesson_position": 3,
+  "title": "Directional derivatives",
+  "objective": "Find rates of change in any direction.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definition"
+   },
+   {
+    "type": "paragraph",
+    "text": "The directional derivative of f at a point in the direction of a unit vector u is D_u f = grad f . u. It is the rate of change of f per unit distance moving in that direction. The direction must be given by a unit vector, so divide by its length first."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Consequences"
+   },
+   {
+    "type": "paragraph",
+    "text": "Since D_u f = |grad f| cos theta, where theta is the angle between grad f and u, the largest value is |grad f|, in the direction of grad f. The smallest is -|grad f| in the opposite direction, and it is zero at right angles to grad f, along a level curve or surface."
+   },
+   {
+    "type": "paragraph",
+    "text": "The gradient is therefore normal to level surfaces, which gives the tangent plane to F(x, y, z) = c at a point: F_x (x - x0) + F_y (y - y0) + F_z (z - z0) = 0."
+   },
+   {
+    "type": "paragraph",
+    "text": "For f = x^2 + 3y^2 at (1, 1), grad f = (2, 6). In the direction of (3, 4), the unit vector is (0.6, 0.8), so D_u f = 2(0.6) + 6(0.8) = 6. The maximum rate there is square root of 40, about 6.32. In heat flow, heat moves opposite to the temperature gradient, the direction of fastest decrease, at a rate proportional to its magnitude, which is Fourier's law."
+   },
+   {
+    "type": "worked_example",
+    "title": "Direction",
+    "problem": "For grad f = (3, 4) find the directional derivative along (1, 0).",
+    "steps": [
+     {
+      "calculation": "(3,4)\\cdot(1,0)=3",
+      "explanation": "Use a unit vector and take the dot product."
+     }
+    ],
+    "answer": "\\text{3}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Think of walking on a hillside: the gradient points straight uphill, the contour line runs at right angles to it, and walking diagonally gives a slope in between. The same picture applies to temperature, pressure or concentration fields."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Unit first",
+    "text": "Normalise the direction before taking the dot product."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The greatest rate of change of f at a point is",
+    "options": [
+     "zero",
+     "the magnitude of the gradient",
+     "the sum of the partial derivatives",
+     "the value of f"
+    ],
+    "correct_index": 1,
+    "explanation": "It occurs along the gradient.",
+    "option_explanations": {
+     "0": "That is along a level curve.",
+     "1": "It occurs along the gradient.",
+     "2": "That is not the magnitude.",
+     "3": "The function value is not a rate."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The directional derivative is the gradient dotted with a unit vector."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula?",
+    "back": "grad f . u.",
+    "tag": "focus"
+   },
+   {
+    "front": "u must be?",
+    "back": "A unit vector.",
+    "tag": "focus"
+   },
+   {
+    "front": "Max rate?",
+    "back": "|grad f|.",
+    "tag": "focus"
+   },
+   {
+    "front": "Along level curve?",
+    "back": "Zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Gradient is normal to?",
+    "back": "Level surfaces.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 209"
+ }
+]
