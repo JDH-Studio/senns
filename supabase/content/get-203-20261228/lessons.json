@@ -1,0 +1,1505 @@
+[
+ {
+  "logical_key": "get203-m1-l1-20261228",
+  "course_code": "GET 203",
+  "module_position": 1,
+  "module_title": "Design and drawing basics",
+  "lesson_position": 1,
+  "title": "Design thinking",
+  "objective": "Apply a user-centred design process.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Design thinking is an approach to solving problems that starts with the people affected and improves ideas by trying them. It suits problems where the need is not yet clear."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stages"
+   },
+   {
+    "type": "paragraph",
+    "text": "A common version has five stages. Empathise: watch and listen to users to learn what they need. Define: state the problem clearly, without assuming a solution. Ideate: generate many ideas and delay judging them. Prototype: make quick, cheap models such as sketches, card models or simple 3D prints. Test: let users try them and record what fails."
+   },
+   {
+    "type": "paragraph",
+    "text": "The process is iterative, so a test result can send the team back to define the problem again. Changing a sketch costs far less than changing a finished tool, which is why errors should be found early."
+   },
+   {
+    "type": "paragraph",
+    "text": "A good problem statement names the user, the need and the reason, for example: a market trader needs a way to carry goods over rough ground without back strain. Constraints such as cost, materials available, safety and the skills of the maker should be listed, and ideas are then compared against them. Engineering graphics records and communicates the chosen design so that someone else can make it correctly."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stage",
+    "problem": "A team builds a cardboard model to check the handle height. Which stage is this?",
+    "steps": [
+     {
+      "calculation": "\\text{a quick physical model}",
+      "explanation": "It is made to be tried and changed."
+     }
+    ],
+    "answer": "\\text{prototyping}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ideas can be compared fairly with a decision matrix: list the criteria such as cost, safety and ease of making, give each a weight, score every idea against each one and add the weighted scores. The result guides the choice but should still be checked by judgement and testing."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Iterate",
+    "text": "Testing often sends you back to an earlier stage."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The first stage of design thinking is",
+    "options": [
+     "test",
+     "empathise",
+     "manufacture",
+     "prototype"
+    ],
+    "correct_index": 1,
+    "explanation": "Understand the users before anything else.",
+    "option_explanations": {
+     "0": "Testing needs something already built.",
+     "1": "Understand the users before anything else.",
+     "2": "Making the product comes much later.",
+     "3": "Models follow once ideas exist."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Design thinking moves from understanding users to testing prototypes, repeating as needed."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First stage?",
+    "back": "Empathise.",
+    "tag": "focus"
+   },
+   {
+    "front": "Many ideas stage?",
+    "back": "Ideate.",
+    "tag": "focus"
+   },
+   {
+    "front": "Quick models?",
+    "back": "Prototypes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Process is?",
+    "back": "Iterative.",
+    "tag": "focus"
+   },
+   {
+    "front": "Problem statement names?",
+    "back": "User, need, reason.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m1-l2-20261228",
+  "course_code": "GET 203",
+  "module_position": 1,
+  "module_title": "Design and drawing basics",
+  "lesson_position": 2,
+  "title": "Drawing standards, lines, scales and dimensioning",
+  "objective": "Read and make standard technical drawings.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why standards"
+   },
+   {
+    "type": "paragraph",
+    "text": "Technical drawings follow agreed standards, such as ISO, so that anyone trained can read them in the same way. A drawing has a border and a title block giving the name, drawing number, scale, units, projection symbol, material and the person who drew it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Lines, scales and dimensions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Line types carry meaning. A continuous thick line shows visible edges. A dashed line shows hidden edges. A thin chain line, long and short dashes, shows centre lines and axes of symmetry. Thin continuous lines are used for dimension, extension and hatching lines."
+   },
+   {
+    "type": "paragraph",
+    "text": "Scale is drawing size compared with real size. 1:1 is full size, 1:2 is half size, used for large objects, and 2:1 is twice full size, used for small parts. The dimension written is always the real size, not the measured size on paper."
+   },
+   {
+    "type": "paragraph",
+    "text": "Dimensions state sizes and positions. Give each dimension once, in the view that shows the feature most clearly, keep them outside the outline where possible and avoid crossing lines. Use the diameter symbol for circles and R for radius. A tolerance states the allowed variation, for example 25 plus or minus 0.1 mm, since no part can be made exactly."
+   },
+   {
+    "type": "worked_example",
+    "title": "Scale",
+    "problem": "A part 80 mm long is drawn at 1:2. How long is the line, and what dimension is written?",
+    "steps": [
+     {
+      "calculation": "80\\div2=40\\text{ mm drawn},\\ 80\\text{ written}",
+      "explanation": "The drawing shrinks but the dimension stays real."
+     }
+    ],
+    "answer": "\\text{40 mm drawn, 80 written}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Drawing sheets come in standard sizes such as A0 to A4, each half the area of the one before. Choose a sheet and scale so that the views are clear, with space between them for dimensions and notes, and always state the units, usually millimetres."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Real size",
+    "text": "Dimensions always state the true size of the part."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A dashed line on a drawing shows",
+    "options": [
+     "a visible edge",
+     "a hidden edge",
+     "a centre line",
+     "a dimension"
+    ],
+    "correct_index": 1,
+    "explanation": "It cannot be seen from that view.",
+    "option_explanations": {
+     "0": "Visible edges are thick continuous lines.",
+     "1": "It cannot be seen from that view.",
+     "2": "Centre lines are long and short chains.",
+     "3": "Dimension lines are thin and continuous."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Standard line types, scales and dimensions make a drawing readable and buildable."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Dashed line?",
+    "back": "Hidden edge.",
+    "tag": "focus"
+   },
+   {
+    "front": "Chain line?",
+    "back": "Centre line.",
+    "tag": "focus"
+   },
+   {
+    "front": "1:2 means?",
+    "back": "Half size.",
+    "tag": "focus"
+   },
+   {
+    "front": "Dimension shows?",
+    "back": "True size.",
+    "tag": "focus"
+   },
+   {
+    "front": "Tolerance?",
+    "back": "Allowed variation.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m1-l3-20261228",
+  "course_code": "GET 203",
+  "module_position": 1,
+  "module_title": "Design and drawing basics",
+  "lesson_position": 3,
+  "title": "Freehand and guided sketching",
+  "objective": "Sketch ideas clearly before modelling.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Purpose"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sketching is the quickest way to think through and share a design. Freehand sketches use only pencil and paper; guided sketches use grid or isometric paper, or light construction lines, to control proportion."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Technique"
+   },
+   {
+    "type": "paragraph",
+    "text": "Begin with light construction lines that block out the overall box of the object, then add details and finally darken the outline. Draw long lines with arm movement, keeping the eye on the end point, and draw circles by first marking a square and its centre lines and then fitting four arcs."
+   },
+   {
+    "type": "paragraph",
+    "text": "Proportion matters more than exact size: compare height with width before drawing, and keep the same ratios throughout. Grid paper helps with straight edges and spacing. On isometric paper, dots arranged in triangles give lines at thirty degrees."
+   },
+   {
+    "type": "paragraph",
+    "text": "A useful sketch is labelled with notes, key sizes and arrows showing movement or assembly. Make several alternatives before choosing one. In modelling software, the same idea appears as a two-dimensional sketch on a plane, where lines and circles are then fixed by constraints and dimensions. A clear hand sketch beforehand saves time on the computer and makes it easier to discuss the idea with others."
+   },
+   {
+    "type": "worked_example",
+    "title": "Proportion",
+    "problem": "A box is 60 mm wide and 30 mm high. If you sketch its width as 40 mm, what height keeps the proportion?",
+    "steps": [
+     {
+      "calculation": "40\\times\\tfrac{30}{60}=20\\text{ mm}",
+      "explanation": "Keep the ratio of height to width."
+     }
+    ],
+    "answer": "\\text{20 mm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Shading and line weight can make a sketch easier to read: draw the outline heavier than inner edges and shade one side consistently, as though light comes from one direction. Do not over-shade, because the aim is to explain the form, not to produce artwork."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Light first",
+    "text": "Construction lines go in faintly; darken last."
+   },
+   {
+    "type": "checkpoint",
+    "question": "When sketching, the first step is usually to",
+    "options": [
+     "darken the final outline",
+     "block out the overall shape with light lines",
+     "add all dimensions",
+     "shade the surfaces"
+    ],
+    "correct_index": 1,
+    "explanation": "It fixes proportion first.",
+    "option_explanations": {
+     "0": "That comes after the layout is right.",
+     "1": "It fixes proportion first.",
+     "2": "Sizes are added after the shape.",
+     "3": "Shading is a finishing step."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sketch from light construction lines to detail, keeping proportion."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Fastest way to share ideas?",
+    "back": "Sketching.",
+    "tag": "focus"
+   },
+   {
+    "front": "Light lines called?",
+    "back": "Construction lines.",
+    "tag": "focus"
+   },
+   {
+    "front": "Isometric paper angle?",
+    "back": "30 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "Judge first?",
+    "back": "Proportion.",
+    "tag": "focus"
+   },
+   {
+    "front": "Software equivalent?",
+    "back": "2D sketch.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m2-l1-20261228",
+  "course_code": "GET 203",
+  "module_position": 2,
+  "module_title": "Projections",
+  "lesson_position": 1,
+  "title": "Orthographic projection: first and third angle",
+  "objective": "Lay out views correctly.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Idea"
+   },
+   {
+    "type": "paragraph",
+    "text": "Orthographic projection shows an object as separate flat views, each seen by looking straight along one direction, with parallel projection lines. The usual views are the front, top (plan) and side (end) views. Together they describe true shape and size."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "First and third angle"
+   },
+   {
+    "type": "paragraph",
+    "text": "In first angle projection the object lies between the observer and the projection plane. The top view is drawn below the front view, and the view from the left is drawn to the right of the front view. It is common in Europe and in much of the former British world."
+   },
+   {
+    "type": "paragraph",
+    "text": "In third angle projection the plane lies between the observer and the object. The top view is drawn above the front view, and the view from the left is drawn on the left. It is common in the United States and Canada."
+   },
+   {
+    "type": "paragraph",
+    "text": "The title block shows which is used, with a symbol of a truncated cone in two views. Views must line up: widths agree between front and top, heights between front and side, and depths between top and side. Choose as the front view the one that shows the most information with the fewest hidden lines, and draw only as many views as needed to describe the object."
+   },
+   {
+    "type": "worked_example",
+    "title": "Place",
+    "problem": "In third angle projection, where is the top view?",
+    "steps": [
+     {
+      "calculation": "\\text{over the front view}",
+      "explanation": "The plane is placed between you and the object."
+     }
+    ],
+    "answer": "\\text{above the front view}"
+   },
+   {
+    "type": "paragraph",
+    "text": "To complete a missing view, carry points across with light projection lines from the two given views. A mitre line at forty five degrees transfers depths between the top view and the side view, so that every edge lands in the right place."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Symbol",
+    "text": "Always state first or third angle on the drawing."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In first angle projection the top view is drawn",
+    "options": [
+     "above the front view",
+     "below the front view",
+     "to the right of the side view",
+     "in the title block"
+    ],
+    "correct_index": 1,
+    "explanation": "The plane is behind the object.",
+    "option_explanations": {
+     "0": "That is third angle practice.",
+     "1": "The plane is behind the object.",
+     "2": "The plan is aligned with the front view.",
+     "3": "Views are never drawn there."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "First and third angle differ in where the views are placed around the front view."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First angle top view?",
+    "back": "Below.",
+    "tag": "focus"
+   },
+   {
+    "front": "Third angle top view?",
+    "back": "Above.",
+    "tag": "focus"
+   },
+   {
+    "front": "Projection lines are?",
+    "back": "Parallel.",
+    "tag": "focus"
+   },
+   {
+    "front": "Front view shows?",
+    "back": "Most information.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shown by?",
+    "back": "Cone symbol.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m2-l2-20261228",
+  "course_code": "GET 203",
+  "module_position": 2,
+  "module_title": "Projections",
+  "lesson_position": 2,
+  "title": "Isometric projection",
+  "objective": "Draw three-dimensional pictorial views.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Isometric drawing shows three faces of an object in one picture. The three main axes are drawn at equal angles of 120 degrees to each other: one vertical and two at 30 degrees to the horizontal."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Drawing method"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lines parallel to an axis are called isometric lines and can be measured directly along that axis. Sloping lines are not isometric lines: locate their end points using measurements along the axes and then join them."
+   },
+   {
+    "type": "paragraph",
+    "text": "Circles on isometric faces appear as ellipses. A common construction, the four-centre method, draws the isometric box of the circle as a rhombus and then uses four arcs from four centres to approximate the ellipse."
+   },
+   {
+    "type": "paragraph",
+    "text": "True isometric projection shortens lengths along the axes to about 0.816 of real length, because the object is tilted to the viewer. An isometric drawing ignores this and uses full lengths, so it looks about 1.22 times larger but is easier to make. Isometric views are good for showing shape to non-specialists and for assembly instructions. They are not the best for dimensions or true shapes, since angles and circles are distorted, so working drawings use orthographic views with the isometric view as an aid."
+   },
+   {
+    "type": "worked_example",
+    "title": "Projection",
+    "problem": "An edge is 100 mm long. What length is it in a true isometric projection?",
+    "steps": [
+     {
+      "calculation": "100\\times0.816=81.6\\text{ mm}",
+      "explanation": "Apply the foreshortening factor."
+     }
+    ],
+    "answer": "\\text{81.6 mm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A simple method is to draw the box that just contains the object, using its overall width, depth and height along the three axes, and then remove or add shapes inside it. This keeps the proportions correct and helps to avoid lines drifting off the axes."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Axes",
+    "text": "Vertical and two at 30 degrees."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The angle between isometric axes in the drawing is",
+    "options": [
+     "90 degrees",
+     "120 degrees",
+     "30 degrees",
+     "45 degrees"
+    ],
+    "correct_index": 1,
+    "explanation": "The three axes are equally spaced.",
+    "option_explanations": {
+     "0": "That is true of the object, not the picture.",
+     "1": "The three axes are equally spaced.",
+     "2": "That is the angle to the horizontal.",
+     "3": "That is used in oblique drawings."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Isometric views show three faces with axes 120 degrees apart."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Axis angle?",
+    "back": "120 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "To horizontal?",
+    "back": "30 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "Circles appear as?",
+    "back": "Ellipses.",
+    "tag": "focus"
+   },
+   {
+    "front": "Foreshortening?",
+    "back": "0.816.",
+    "tag": "focus"
+   },
+   {
+    "front": "Non-isometric lines?",
+    "back": "Plot end points.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m3-l1-20261228",
+  "course_code": "GET 203",
+  "module_position": 3,
+  "module_title": "Sections and conics",
+  "lesson_position": 1,
+  "title": "Sectional views",
+  "objective": "Show internal features using sections.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Purpose"
+   },
+   {
+    "type": "paragraph",
+    "text": "A section view imagines the object cut by a plane and the part nearest the viewer removed, so that inner features appear as visible lines instead of hidden ones."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Types and rules"
+   },
+   {
+    "type": "paragraph",
+    "text": "The cutting plane is shown in another view by a chain line with thick ends and arrows giving the direction of sight, labelled for example A-A, and the view is titled section A-A. Cut material is shaded with hatching, thin parallel lines usually at 45 degrees, equally spaced. Adjacent parts in an assembly are hatched in different directions or spacing."
+   },
+   {
+    "type": "paragraph",
+    "text": "A full section cuts right through. A half section cuts away one quarter of a symmetrical object, showing inside and outside in one view. An offset section bends the plane to pass through several features. A broken out section removes only a small local region, and a revolved section turns a cross-section into the view to show the shape of a rib or bar."
+   },
+   {
+    "type": "paragraph",
+    "text": "By convention, solid shafts, bolts, pins, nuts, and thin ribs cut lengthwise are not hatched, because hatching them would suggest a thicker solid. Hidden lines are usually left out of section views unless needed to understand the part."
+   },
+   {
+    "type": "worked_example",
+    "title": "Choose",
+    "problem": "A symmetrical bearing needs inside and outside shown in one view. Which section?",
+    "steps": [
+     {
+      "calculation": "\\text{remove one quarter}",
+      "explanation": "The other half remains as an outside view."
+     }
+    ],
+    "answer": "\\text{half section}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sections are chosen to explain what outside views cannot, such as bores, internal steps, wall thickness and how parts sit inside one another. Place the section view where the matching ordinary view would normally go, so that the reader can follow the projection."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Hatch",
+    "text": "Thin lines, usually 45 degrees, on cut faces only."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a section view, which is normally not hatched when cut lengthwise?",
+    "options": [
+     "A cast block",
+     "A solid shaft",
+     "A bearing bush",
+     "A housing wall"
+    ],
+    "correct_index": 1,
+    "explanation": "It is left unhatched by convention.",
+    "option_explanations": {
+     "0": "Its cut face is hatched.",
+     "1": "It is left unhatched by convention.",
+     "2": "It is hatched where cut.",
+     "3": "It is hatched where cut."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sections reveal the inside; hatching marks cut material."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Cut material shown by?",
+    "back": "Hatching.",
+    "tag": "focus"
+   },
+   {
+    "front": "Usual angle?",
+    "back": "45 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "One quarter removed?",
+    "back": "Half section.",
+    "tag": "focus"
+   },
+   {
+    "front": "Bent plane?",
+    "back": "Offset section.",
+    "tag": "focus"
+   },
+   {
+    "front": "Not hatched?",
+    "back": "Shafts and bolts.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m3-l2-20261228",
+  "course_code": "GET 203",
+  "module_position": 3,
+  "module_title": "Sections and conics",
+  "lesson_position": 2,
+  "title": "Conic sections",
+  "objective": "Identify and construct conic curves.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cutting a cone"
+   },
+   {
+    "type": "paragraph",
+    "text": "Conic sections are curves formed when a plane cuts a cone. The angle of the plane decides which curve results."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four curves"
+   },
+   {
+    "type": "paragraph",
+    "text": "A plane parallel to the base gives a circle. A plane tilted, cutting all the generators of one side, gives an ellipse. A plane parallel to a generator, a slanting side line, gives a parabola. A plane steeper than the generators, cutting both halves of a double cone, gives a hyperbola."
+   },
+   {
+    "type": "paragraph",
+    "text": "Eccentricity e compares the distance of a point from a fixed focus with its distance from a fixed line, the directrix. For a circle e is 0, for an ellipse it lies between 0 and 1, for a parabola it equals 1 and for a hyperbola it is greater than 1."
+   },
+   {
+    "type": "paragraph",
+    "text": "An ellipse has major and minor axes and two foci, and the sum of the distances from any point on it to the two foci is constant, which gives the thread and pins method of drawing it. Parabolas appear in the shape of headlamp reflectors and dish antennas, which gather rays at the focus, and in suspension and arch design. Hyperbolas appear in cooling tower profiles."
+   },
+   {
+    "type": "worked_example",
+    "title": "Identify",
+    "problem": "A curve has eccentricity 0.6. Which conic is it?",
+    "steps": [
+     {
+      "calculation": "\\text{between zero and one}",
+      "explanation": "Eccentricity below one but above zero."
+     }
+    ],
+    "answer": "\\text{an ellipse}"
+   },
+   {
+    "type": "paragraph",
+    "text": "An ellipse can also be constructed with concentric circles: draw circles with the major and minor axes as diameters, draw radial lines, and take the horizontal position from the large circle and the vertical from the small one at each line. Join the points smoothly."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "e rule",
+    "text": "e = 0 circle, below 1 ellipse, 1 parabola, above 1 hyperbola."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A plane parallel to the slanting side of a cone cuts a",
+    "options": [
+     "circle",
+     "parabola",
+     "ellipse",
+     "hyperbola"
+    ],
+    "correct_index": 1,
+    "explanation": "Its eccentricity is one.",
+    "option_explanations": {
+     "0": "A circle needs a plane parallel to the base.",
+     "1": "Its eccentricity is one.",
+     "2": "An ellipse is a closed tilted cut.",
+     "3": "That needs a steeper plane."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The cutting angle of a plane decides the conic, described also by eccentricity."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Parallel to base?",
+    "back": "Circle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel to generator?",
+    "back": "Parabola.",
+    "tag": "focus"
+   },
+   {
+    "front": "e of parabola?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ellipse foci sum?",
+    "back": "Constant.",
+    "tag": "focus"
+   },
+   {
+    "front": "Dish antenna shape?",
+    "back": "Parabola.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m4-l1-20261228",
+  "course_code": "GET 203",
+  "module_position": 4,
+  "module_title": "Solid and surface modelling",
+  "lesson_position": 1,
+  "title": "Sketches and constraints in CAD",
+  "objective": "Create fully defined sketches.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Professional tools"
+   },
+   {
+    "type": "paragraph",
+    "text": "Computer aided design programs such as Fusion 360 and SolidWorks build models that can be changed easily. Work usually begins with a flat sketch on a plane or face."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Constraints and parameters"
+   },
+   {
+    "type": "paragraph",
+    "text": "A sketch is made of lines, arcs and circles. Geometric constraints state relationships, such as horizontal, vertical, parallel, perpendicular, tangent, equal, concentric and coincident. Dimensional constraints fix sizes and positions."
+   },
+   {
+    "type": "paragraph",
+    "text": "A fully constrained sketch cannot move when dragged; an under-constrained one can, which may give surprises later; an over-constrained one has conflicting or redundant rules, which the software reports. Anchoring the sketch to the origin is a good habit."
+   },
+   {
+    "type": "paragraph",
+    "text": "Parametric modelling stores dimensions as parameters that can be named and linked by formulas, for example hole spacing equal to plate width minus 20. Changing the width then updates the holes automatically. This records design intent: the reason behind a size, not just the number."
+   },
+   {
+    "type": "paragraph",
+    "text": "Keep sketches simple, and add fillets and chamfers as separate features rather than drawing them into the profile. A closed profile is needed to make a solid; gaps or overlapping lines prevent the software from recognising the region."
+   },
+   {
+    "type": "worked_example",
+    "title": "Intent",
+    "problem": "Hole spacing must always be width minus 20 mm. If width is 150 mm, what is the spacing?",
+    "steps": [
+     {
+      "calculation": "150-20=130\\text{ mm}",
+      "explanation": "The formula follows the parameter."
+     }
+    ],
+    "answer": "\\text{130 mm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Construction geometry in a sketch guides other lines without forming part of the profile, such as a centre line for a mirror or a circle that locates bolt holes. Using symmetry constraints about such lines reduces the number of dimensions that must be typed in."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Define",
+    "text": "Constrain fully before moving on."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A sketch that can still be dragged out of shape is",
+    "options": [
+     "over-constrained",
+     "under-constrained",
+     "fully constrained",
+     "a finished solid"
+    ],
+    "correct_index": 1,
+    "explanation": "Some size or position is not fixed.",
+    "option_explanations": {
+     "0": "That has conflicting rules.",
+     "1": "Some size or position is not fixed.",
+     "2": "It cannot move at all.",
+     "3": "A sketch is only flat."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Constraints and parameters make sketches predictable and easy to change."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Relationship rules?",
+    "back": "Geometric constraints.",
+    "tag": "focus"
+   },
+   {
+    "front": "Size rules?",
+    "back": "Dimensional constraints.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cannot move?",
+    "back": "Fully constrained.",
+    "tag": "focus"
+   },
+   {
+    "front": "Linked sizes?",
+    "back": "Parametric.",
+    "tag": "focus"
+   },
+   {
+    "front": "Needed for solid?",
+    "back": "Closed profile.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m4-l2-20261228",
+  "course_code": "GET 203",
+  "module_position": 4,
+  "module_title": "Solid and surface modelling",
+  "lesson_position": 2,
+  "title": "Solid modelling features",
+  "objective": "Build solids from profiles.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Features"
+   },
+   {
+    "type": "paragraph",
+    "text": "A solid model holds the volume of a part, so mass, centre of gravity and clashes can be found. It is built by a sequence of features recorded in a history or timeline."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main operations"
+   },
+   {
+    "type": "paragraph",
+    "text": "Extrude pushes a profile in a straight line, as for a plate or boss. Revolve turns a profile about an axis, as for a wheel or bottle. Sweep moves a profile along a path, as for a pipe or handle. Loft blends between two or more profiles of different shape, as for a transition duct."
+   },
+   {
+    "type": "paragraph",
+    "text": "Other features include holes, fillets (rounded edges), chamfers (bevelled edges), shell (hollow out leaving a wall), and patterns and mirrors that repeat features. Each feature can add material, cut material or keep only the overlap, the union, difference and intersection operations."
+   },
+   {
+    "type": "paragraph",
+    "text": "The order of features matters because later ones depend on earlier faces. Editing an early sketch updates the rest, though deleting a face a later feature needs can cause errors. A design that names features and starts from the largest base shape is easier to change. Check the model by inspecting the mass properties and by looking at section views."
+   },
+   {
+    "type": "worked_example",
+    "title": "Volume",
+    "problem": "A rectangle 40 mm by 25 mm is extruded 10 mm. What volume results?",
+    "steps": [
+     {
+      "calculation": "40\\times25\\times10=10\\,000\\text{ mm}^3",
+      "explanation": "Area times extrusion distance."
+     }
+    ],
+    "answer": "\\text{10 000 cubic mm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A part drawing can then be generated from the model, with views, sections and dimensions taken from the solid. If the model changes, the drawing updates, which avoids the mistakes that arise when a drawing and a design are maintained separately by hand."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Revolve",
+    "text": "Round parts such as wheels come from revolving a profile."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which feature blends between two different profiles?",
+    "options": [
+     "Extrude",
+     "Loft",
+     "Chamfer",
+     "Mirror"
+    ],
+    "correct_index": 1,
+    "explanation": "It joins profiles of different shape.",
+    "option_explanations": {
+     "0": "It pushes one profile straight.",
+     "1": "It joins profiles of different shape.",
+     "2": "It bevels an edge.",
+     "3": "It copies a feature across a plane."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Extrude, revolve, sweep and loft create solids, edited through a feature history."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Straight push?",
+    "back": "Extrude.",
+    "tag": "focus"
+   },
+   {
+    "front": "About an axis?",
+    "back": "Revolve.",
+    "tag": "focus"
+   },
+   {
+    "front": "Along a path?",
+    "back": "Sweep.",
+    "tag": "focus"
+   },
+   {
+    "front": "Between profiles?",
+    "back": "Loft.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hollow out?",
+    "back": "Shell.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m4-l3-20261228",
+  "course_code": "GET 203",
+  "module_position": 4,
+  "module_title": "Solid and surface modelling",
+  "lesson_position": 3,
+  "title": "Surface and sheet metal modelling",
+  "objective": "Model thin and freeform parts.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Surfaces"
+   },
+   {
+    "type": "paragraph",
+    "text": "A surface model has shape but no thickness, unlike a solid. It is used for smooth freeform shapes such as car bodies, bottles and consumer products."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sheet metal"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surfaces are made by extrude, revolve, sweep, loft and patch commands, then trimmed and stitched together. A closed set of stitched surfaces can be turned into a solid, and a surface can be thickened."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sheet metal parts have constant thickness and are made by cutting a flat blank and bending it. The software uses rules for thickness, bend radius and relief cuts. A flange adds a bent wall. The flat pattern shows the blank before bending, which is what the cutting machine needs."
+   },
+   {
+    "type": "paragraph",
+    "text": "When metal bends, the outside stretches and the inside compresses. The neutral axis keeps its length, and its position, expressed by the K factor as a fraction of thickness from the inside face, lets the software find the correct flat length. The bend allowance is the length of the neutral arc: angle in radians times the radius to the neutral axis. A minimum bend radius avoids cracking, and holes should not be too close to bends."
+   },
+   {
+    "type": "worked_example",
+    "title": "Allowance",
+    "problem": "A 90 degree bend has neutral axis radius 10 mm. What is the bend allowance?",
+    "steps": [
+     {
+      "calculation": "\\tfrac{\\pi}{2}\\times10\\approx15.7\\text{ mm}",
+      "explanation": "Angle in radians times neutral radius."
+     }
+    ],
+    "answer": "\\text{about 15.7 mm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surfaces are checked for smoothness with analysis tools such as zebra stripes, where a break or kink in the stripes shows that neighbouring faces do not blend well. This matters for appearance and also for how a mould or a tool will follow the surface."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Flat first",
+    "text": "The cutter needs the flat pattern, not the bent shape."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A surface model differs from a solid model because it",
+    "options": [
+     "cannot be edited",
+     "has no thickness or volume",
+     "has only straight edges",
+     "cannot be viewed in 3D"
+    ],
+    "correct_index": 1,
+    "explanation": "It describes shape only.",
+    "option_explanations": {
+     "0": "Surfaces can be changed.",
+     "1": "It describes shape only.",
+     "2": "Surfaces can be curved.",
+     "3": "It is a 3D object."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surfaces describe shape; sheet metal adds thickness, bends and a flat pattern."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Surface has thickness?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Blank before bending?",
+    "back": "Flat pattern.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unchanged length?",
+    "back": "Neutral axis.",
+    "tag": "focus"
+   },
+   {
+    "front": "Factor for its position?",
+    "back": "K factor.",
+    "tag": "focus"
+   },
+   {
+    "front": "Join surfaces?",
+    "back": "Stitch.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m5-l1-20261228",
+  "course_code": "GET 203",
+  "module_position": 5,
+  "module_title": "Materials, rendering and simulation",
+  "lesson_position": 1,
+  "title": "Material selection",
+  "objective": "Choose materials from requirements.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Start with needs"
+   },
+   {
+    "type": "paragraph",
+    "text": "Material choice follows from what the part must do: loads, temperature, environment, weight, cost, appearance, how it will be made and whether it can be recycled."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Properties and families"
+   },
+   {
+    "type": "paragraph",
+    "text": "Important properties include strength (stress before yielding or breaking), stiffness (Young's modulus), toughness (energy absorbed before fracture), hardness, ductility, density, thermal and electrical conductivity and corrosion resistance. Strength and stiffness are different: a strong material may still bend easily."
+   },
+   {
+    "type": "paragraph",
+    "text": "Families include metals (strong, ductile, conductive), polymers (light, cheap to mould, lower stiffness and heat resistance), ceramics (hard, heat resistant, brittle) and composites such as fibre reinforced plastic (high strength for weight)."
+   },
+   {
+    "type": "paragraph",
+    "text": "Density is mass per volume, so mass equals density times volume. Steel is about 7850 kg per cubic metre and aluminium about 2700, so an aluminium part of the same size weighs about a third as much, but its stiffness is also about a third. Comparing strength to density helps choose light parts. CAD programs hold material libraries so that mass and simulation results use the right values; always confirm the data with a supplier."
+   },
+   {
+    "type": "worked_example",
+    "title": "Mass",
+    "problem": "A part has volume 0.002 cubic metres and is made of steel of density 7850. What is its mass?",
+    "steps": [
+     {
+      "calculation": "7850\\times0.002=15.7\\text{ kg}",
+      "explanation": "Density times volume."
+     }
+    ],
+    "answer": "\\text{15.7 kg}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Manufacturing also limits the choice. A polymer suited to injection moulding may be poor for machining, and a metal that is easy to cut may be hard to weld. Ask how the part will be made, what is available locally and what it will cost at the number needed."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Not the same",
+    "text": "Strong is not the same as stiff."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A material that breaks suddenly with little deformation is",
+    "options": [
+     "ductile",
+     "brittle",
+     "elastic",
+     "conductive"
+    ],
+    "correct_index": 1,
+    "explanation": "Ceramics are typical.",
+    "option_explanations": {
+     "0": "Ductile materials stretch before breaking.",
+     "1": "Ceramics are typical.",
+     "2": "Elastic refers to returning after load.",
+     "3": "That is about heat or electricity."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose materials by requirements, balancing strength, stiffness, density, cost and process."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Stiffness measure?",
+    "back": "Young's modulus.",
+    "tag": "focus"
+   },
+   {
+    "front": "Energy before fracture?",
+    "back": "Toughness.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hard but brittle family?",
+    "back": "Ceramics.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mass equals?",
+    "back": "Density times volume.",
+    "tag": "focus"
+   },
+   {
+    "front": "Light strong family?",
+    "back": "Composites.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m5-l2-20261228",
+  "course_code": "GET 203",
+  "module_position": 5,
+  "module_title": "Materials, rendering and simulation",
+  "lesson_position": 2,
+  "title": "Rendering",
+  "objective": "Produce realistic images of models.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Purpose"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rendering turns a model into a realistic picture so that customers and colleagues can judge appearance before anything is made."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Settings"
+   },
+   {
+    "type": "paragraph",
+    "text": "A render workspace applies appearances, which control colour, gloss, roughness and transparency, separately from the physical material that sets mass and strength. Changing an appearance does not change the engineering properties."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lighting comes from environment maps or placed lights, and shadows and reflections add realism. The camera sets the viewpoint, focal length and perspective: a long focal length flattens the view, and a short one exaggerates depth. A ground plane gives the object somewhere to sit."
+   },
+   {
+    "type": "paragraph",
+    "text": "Rendering quality is traded against time: a quick preview while working, and a high resolution final image with more samples, since noise falls as samples increase. Choose an image size that suits the use, such as a slide or a printed poster."
+   },
+   {
+    "type": "paragraph",
+    "text": "A rendering is persuasive but not proof that a design works. Keep it honest about scale and features, and use drawings and simulation to check the engineering. Exploded views and animations help explain how parts fit together."
+   },
+   {
+    "type": "worked_example",
+    "title": "Effect",
+    "problem": "Changing a part from glossy red to matte blue appearance changes what?",
+    "steps": [
+     {
+      "calculation": "\\text{looks only}",
+      "explanation": "Appearance is separate from the material."
+     }
+    ],
+    "answer": "\\text{its look but not its mass}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Start from the material appearance of the real part, then adjust colour or finish. Use one main light and softer fill light so shapes read clearly, and check that the background does not hide edges. A neutral setting usually suits engineering presentations best."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Look vs property",
+    "text": "Appearance is visual; material is physical."
+   },
+   {
+    "type": "checkpoint",
+    "question": "To reduce noise in a rendered image, you can",
+    "options": [
+     "delete the lights",
+     "increase the number of samples",
+     "change the part's mass",
+     "use fewer dimensions"
+    ],
+    "correct_index": 1,
+    "explanation": "More samples average out the noise.",
+    "option_explanations": {
+     "0": "That leaves the scene dark.",
+     "1": "More samples average out the noise.",
+     "2": "Mass does not affect the image.",
+     "3": "Dimensions do not affect rendering."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Rendering controls appearance, lighting and camera to show a design."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Look setting?",
+    "back": "Appearance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Physical setting?",
+    "back": "Material.",
+    "tag": "focus"
+   },
+   {
+    "front": "Less noise?",
+    "back": "More samples.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shows fit of parts?",
+    "back": "Exploded view.",
+    "tag": "focus"
+   },
+   {
+    "front": "Proof of strength?",
+    "back": "Not rendering.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ },
+ {
+  "logical_key": "get203-m5-l3-20261228",
+  "course_code": "GET 203",
+  "module_position": 5,
+  "module_title": "Materials, rendering and simulation",
+  "lesson_position": 3,
+  "title": "Simulation for design",
+  "objective": "Use simulation to check and improve parts.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simulation predicts how a model behaves under loads before making it. Stress analysis commonly uses the finite element method."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Steps and checks"
+   },
+   {
+    "type": "paragraph",
+    "text": "First assign the material. Then apply constraints (where the part is held) and loads (forces, pressures or gravity). The software divides the solid into a mesh of small elements joined at nodes, solves the equations and shows stress, displacement and safety factor in colours."
+   },
+   {
+    "type": "paragraph",
+    "text": "The factor of safety is the strength of the material divided by the highest stress. A value above 1 means the predicted stress is below the strength; designers choose larger values to cover uncertainty."
+   },
+   {
+    "type": "paragraph",
+    "text": "Results depend on inputs: wrong supports or loads give wrong answers even with a fine mesh. A finer mesh is usually more accurate but takes longer; refine until results change little. A sharp inside corner can give very high stress that keeps rising as the mesh is refined, so add a fillet as real parts have. Compare with a simple hand calculation, and use the results to remove unused material or strengthen weak places, then test a physical prototype."
+   },
+   {
+    "type": "worked_example",
+    "title": "Safety",
+    "problem": "Yield strength is 250 MPa and the highest stress is 100 MPa. What is the factor of safety?",
+    "steps": [
+     {
+      "calculation": "250\\div100=2.5",
+      "explanation": "Strength divided by stress."
+     }
+    ],
+    "answer": "\\text{2.5}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Displacement should be viewed with the stress: a part can be strong enough yet bend too much to work, for example a shelf that sags. The plot is often exaggerated for visibility, so read the scale factor and the actual values before drawing conclusions."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check inputs",
+    "text": "Wrong supports give wrong answers."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In finite element analysis the model is divided into",
+    "options": [
+     "separate drawings",
+     "a mesh of small elements",
+     "colour layers",
+     "assembly joints"
+    ],
+    "correct_index": 1,
+    "explanation": "The equations are solved over them.",
+    "option_explanations": {
+     "0": "Drawings are not used to solve.",
+     "1": "The equations are solved over them.",
+     "2": "Colours only show results.",
+     "3": "Joints describe how parts move."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simulation applies loads to a meshed model; results must be checked against reality."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Method?",
+    "back": "Finite elements.",
+    "tag": "focus"
+   },
+   {
+    "front": "Strength over stress?",
+    "back": "Factor of safety.",
+    "tag": "focus"
+   },
+   {
+    "front": "Held points called?",
+    "back": "Constraints.",
+    "tag": "focus"
+   },
+   {
+    "front": "Finer mesh?",
+    "back": "More accurate, slower.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sharp corner fix?",
+    "back": "Fillet.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 203"
+ }
+]

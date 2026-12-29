@@ -1,0 +1,1424 @@
+{
+ "id": "get-203-exam-questions",
+ "courseCode": "GET 203",
+ "courseLabel": "Engineering Graphics and Solid Modelling I",
+ "kind": "practice",
+ "title": "GET 203 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GET 203",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "get-203-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The first stage of design thinking is to",
+   "options": [
+    "manufacture the product",
+    "test a prototype",
+    "empathise with users",
+    "choose a material"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Making comes after the design is settled.",
+    "1": "Testing needs a model to try.",
+    "2": "Understand need.",
+    "3": "Material choice follows the design needs."
+   },
+   "solution": {
+    "text": "Understand need.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "During ideation a team should",
+   "options": [
+    "generate many ideas before judging",
+    "write the final drawing",
+    "start mass production",
+    "accept the first idea only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Quantity first.",
+    "1": "Drawing comes after choosing an idea.",
+    "2": "Production is far later.",
+    "3": "That limits the choice of solutions."
+   },
+   "solution": {
+    "text": "Quantity first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A good problem statement describes",
+   "options": [
+    "the final product colour",
+    "a user, a need and the reason",
+    "only the manufacturing cost",
+    "the brand name"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Colour is a later detail.",
+    "1": "Clear target.",
+    "2": "Cost alone does not state the need.",
+    "3": "A name does not define the problem."
+   },
+   "solution": {
+    "text": "Clear target.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A title block usually states",
+   "options": [
+    "the user's password",
+    "the marking scheme",
+    "scale, units and drawing number",
+    "the factory's salaries"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Drawings hold no passwords.",
+    "1": "It is not an exam sheet.",
+    "2": "Identification.",
+    "3": "Payment has no place on drawings."
+   },
+   "solution": {
+    "text": "Identification.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "A continuous thick line shows",
+   "options": [
+    "visible edges",
+    "centre lines",
+    "hatching",
+    "hidden edges"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Outline.",
+    "1": "Those are thin chain lines.",
+    "2": "Hatching uses thin lines.",
+    "3": "Those are dashed lines."
+   },
+   "solution": {
+    "text": "Outline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "A thin chain line of long and short dashes shows",
+   "options": [
+    "a visible edge",
+    "a hidden edge",
+    "a cut surface",
+    "a centre line"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Visible edges are thick and continuous.",
+    "1": "Hidden edges are evenly dashed.",
+    "2": "Cut surfaces are hatched.",
+    "3": "Symmetry."
+   },
+   "solution": {
+    "text": "Symmetry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A drawing at 2:1 is",
+   "options": [
+    "four times the real size",
+    "full size",
+    "twice the real size",
+    "half the real size"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The linear factor is two, not four.",
+    "1": "That is a scale of 1:1.",
+    "2": "Enlarged.",
+    "3": "That is a scale of 1:2."
+   },
+   "solution": {
+    "text": "Enlarged.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "A 60 mm edge drawn at 1:3 has a drawn length of",
+   "options": [
+    "180 mm",
+    "20 mm",
+    "30 mm",
+    "60 mm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This multiplies by three instead of dividing.",
+    "1": "60 over 3.",
+    "2": "This uses a scale of 1:2.",
+    "3": "That would be full size."
+   },
+   "solution": {
+    "text": "60 over 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The symbol R before a dimension means",
+   "options": [
+    "radius",
+    "diameter",
+    "rotation",
+    "roughness only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Arc size.",
+    "1": "Diameter has its own circle symbol.",
+    "2": "Dimensions do not state rotation this way.",
+    "3": "Roughness uses a different symbol."
+   },
+   "solution": {
+    "text": "Arc size.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A tolerance of 30 plus or minus 0.2 mm allows a size of",
+   "options": [
+    "29.7 mm",
+    "31 mm",
+    "30.1 mm",
+    "30.3 mm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is below the lower limit of 29.8.",
+    "1": "This is far above the upper limit.",
+    "2": "Within 29.8 to 30.2.",
+    "3": "This is above the upper limit of 30.2."
+   },
+   "solution": {
+    "text": "Within 29.8 to 30.2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Construction lines in a sketch are",
+   "options": [
+    "dimension values",
+    "light lines used to set out the shape",
+    "hidden edges",
+    "the final dark outline"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Those are numbers, not guides.",
+    "1": "Guides.",
+    "2": "Hidden edges are dashed lines.",
+    "3": "That is drawn after the layout."
+   },
+   "solution": {
+    "text": "Guides.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "To sketch a circle well, first",
+   "options": [
+    "shade the whole page",
+    "mark its square and centre lines",
+    "draw the final outline at once",
+    "write its dimensions only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Shading does not help placement.",
+    "1": "Framework.",
+    "2": "Without guides the shape drifts.",
+    "3": "Numbers do not shape the circle."
+   },
+   "solution": {
+    "text": "Framework.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A box 90 mm wide and 45 mm high sketched 60 mm wide should be",
+   "options": [
+    "60 mm high",
+    "45 mm high",
+    "30 mm high",
+    "20 mm high"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That would make it square.",
+    "1": "The height must shrink with the width.",
+    "2": "Ratio 1 to 2.",
+    "3": "This gives the wrong ratio of 1 to 3."
+   },
+   "solution": {
+    "text": "Ratio 1 to 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "In orthographic projection the projection lines are",
+   "options": [
+    "meeting at a point",
+    "parallel",
+    "curved",
+    "random"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That gives a perspective view.",
+    "1": "Parallel viewing.",
+    "2": "Straight lines are used.",
+    "3": "They follow one viewing direction."
+   },
+   "solution": {
+    "text": "Parallel viewing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "In third angle projection the top view is",
+   "options": [
+    "on the back page",
+    "below the front view",
+    "to the left of the side view",
+    "above the front view"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "All views share one layout.",
+    "1": "That is first angle.",
+    "2": "The plan lines up with the front view.",
+    "3": "Plane in front."
+   },
+   "solution": {
+    "text": "Plane in front.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "In first angle projection the view from the left is placed",
+   "options": [
+    "to the right of the front view",
+    "inside the title block",
+    "above the front view",
+    "to the left of the front view"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Behind object.",
+    "1": "Views are not drawn there.",
+    "2": "Side views sit beside the front.",
+    "3": "That is third angle."
+   },
+   "solution": {
+    "text": "Behind object.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Heights of features match between the",
+   "options": [
+    "top and front only for height",
+    "title block and border",
+    "front and side views",
+    "top view and notes"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The top view shows no height.",
+    "1": "These hold no heights.",
+    "2": "Aligned.",
+    "3": "The top view shows width and depth."
+   },
+   "solution": {
+    "text": "Aligned.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The best front view usually",
+   "options": [
+    "is the smallest face",
+    "has the most hidden lines",
+    "shows the most shape with fewest hidden lines",
+    "is chosen at random"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Size alone does not decide.",
+    "1": "Hidden lines make views harder to read.",
+    "2": "Clarity.",
+    "3": "It should be chosen carefully."
+   },
+   "solution": {
+    "text": "Clarity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Isometric axes are drawn at",
+   "options": [
+    "180 degrees to one another",
+    "120 degrees to one another",
+    "45 degrees to one another",
+    "90 degrees to one another"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That would make two axes one line.",
+    "1": "Equal spacing.",
+    "2": "That is not the isometric layout.",
+    "3": "That is the angle on the real object."
+   },
+   "solution": {
+    "text": "Equal spacing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "On an isometric drawing a circle appears as",
+   "options": [
+    "a true circle",
+    "a square",
+    "an ellipse",
+    "a triangle"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Faces are seen at an angle.",
+    "1": "A curved edge stays curved in the picture.",
+    "2": "Distortion.",
+    "3": "A circle has no corners."
+   },
+   "solution": {
+    "text": "Distortion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Isometric foreshortening is about",
+   "options": [
+    "0.5",
+    "1.5",
+    "1.0",
+    "0.816"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is much too short.",
+    "1": "Lengths are shortened, not stretched.",
+    "2": "That is the drawing convention, not the projection.",
+    "3": "True projection."
+   },
+   "solution": {
+    "text": "True projection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "A sloping line in isometric drawing is drawn by",
+   "options": [
+    "using the true angle",
+    "leaving it out",
+    "measuring it directly along the slope",
+    "plotting its end points along the axes"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Angles are distorted in isometric.",
+    "1": "It is part of the shape.",
+    "2": "It is not an isometric line.",
+    "3": "Then join."
+   },
+   "solution": {
+    "text": "Then join.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "A section view is used to show",
+   "options": [
+    "the title block",
+    "the cost of parts",
+    "only the outer colour",
+    "internal features"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The title block is not a view.",
+    "1": "Cost is not drawn in a view.",
+    "2": "Sections are not about colour.",
+    "3": "Cut away."
+   },
+   "solution": {
+    "text": "Cut away.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Hatching marks",
+   "options": [
+    "dimensions",
+    "holes",
+    "cut material",
+    "hidden edges"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Dimensions use thin lines with arrows.",
+    "1": "Empty space is not hatched.",
+    "2": "Cut faces.",
+    "3": "Those are dashed lines."
+   },
+   "solution": {
+    "text": "Cut faces.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Usual hatching is at",
+   "options": [
+    "45 degrees",
+    "10 degrees only",
+    "0 degrees only",
+    "90 degrees only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Convention.",
+    "1": "That is not a usual angle.",
+    "2": "Horizontal hatching is not the usual rule.",
+    "3": "Vertical hatching is not the usual rule."
+   },
+   "solution": {
+    "text": "Convention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A cutting plane A-A is shown with",
+   "options": [
+    "hatching across the plane line",
+    "arrows giving the viewing direction",
+    "a title block only",
+    "no labels at all"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Hatching is for cut faces.",
+    "1": "Labelled.",
+    "2": "It needs a line in a view.",
+    "3": "It is named with letters."
+   },
+   "solution": {
+    "text": "Labelled.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A half section suits a",
+   "options": [
+    "flat drawing border",
+    "part with no axis",
+    "symmetrical object",
+    "solid sphere with no holes"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A border has no inside.",
+    "1": "The method uses symmetry.",
+    "2": "Inside and outside.",
+    "3": "It has nothing inside to show."
+   },
+   "solution": {
+    "text": "Inside and outside.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "A plane parallel to the base of a cone gives",
+   "options": [
+    "a circle",
+    "a triangle",
+    "a hyperbola",
+    "a parabola"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Level cut.",
+    "1": "That needs a plane through the apex.",
+    "2": "That needs a steep plane.",
+    "3": "That needs a plane parallel to a side."
+   },
+   "solution": {
+    "text": "Level cut.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A conic with eccentricity greater than 1 is a",
+   "options": [
+    "parabola",
+    "circle",
+    "hyperbola",
+    "ellipse"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A parabola has e equal to one.",
+    "1": "A circle has e equal to zero.",
+    "2": "e over 1.",
+    "3": "An ellipse has e below one."
+   },
+   "solution": {
+    "text": "e over 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "For any point on an ellipse, the sum of distances to the foci is",
+   "options": [
+    "different for every point",
+    "constant",
+    "equal to the minor axis",
+    "zero"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It does not change.",
+    "1": "Definition.",
+    "2": "It equals the major axis.",
+    "3": "Both distances are positive, so their sum cannot vanish."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Parallel rays striking a parabolic mirror reflect to",
+   "options": [
+    "the vertex only",
+    "the focus",
+    "a random point",
+    "the directrix"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The vertex is not the focus.",
+    "1": "Property.",
+    "2": "The curve directs them to one point.",
+    "3": "The directrix is a reference line."
+   },
+   "solution": {
+    "text": "Property.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A geometric constraint example is",
+   "options": [
+    "perpendicular",
+    "10 mm radius",
+    "40 degrees wide",
+    "25 mm long"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Relationship.",
+    "1": "That is a dimension.",
+    "2": "That is a dimension.",
+    "3": "That is a dimension."
+   },
+   "solution": {
+    "text": "Relationship.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "An over-constrained sketch has",
+   "options": [
+    "a finished solid",
+    "no rules at all",
+    "conflicting or redundant rules",
+    "one missing dimension"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A sketch is flat.",
+    "1": "A missing rule leaves the sketch under-constrained.",
+    "2": "Too many.",
+    "3": "That leaves it under-constrained."
+   },
+   "solution": {
+    "text": "Too many.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "In parametric modelling, changing a named dimension",
+   "options": [
+    "deletes the model",
+    "turns it into a drawing",
+    "updates dependent features",
+    "has no effect"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The model is rebuilt, not removed.",
+    "1": "It stays a model.",
+    "2": "Linked.",
+    "3": "Every feature linked to that name changes too."
+   },
+   "solution": {
+    "text": "Linked.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "To make a solid from a sketch, the profile should be",
+   "options": [
+    "made of text only",
+    "closed",
+    "overlapping itself",
+    "open with a gap"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A profile is made of curves.",
+    "1": "Region.",
+    "2": "Overlaps confuse the region.",
+    "3": "Gaps stop a region forming."
+   },
+   "solution": {
+    "text": "Region.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "A wheel rim is best made with",
+   "options": [
+    "loft",
+    "shell only",
+    "mirror only",
+    "revolve"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It blends different profiles.",
+    "1": "Shell hollows an existing solid.",
+    "2": "Mirroring only copies features across a plane.",
+    "3": "About an axis."
+   },
+   "solution": {
+    "text": "About an axis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A bent pipe is best made with",
+   "options": [
+    "pattern",
+    "sweep",
+    "chamfer",
+    "extrude in one straight line"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A pattern only repeats features that exist.",
+    "1": "Along a path.",
+    "2": "That feature only bevels sharp edges flat.",
+    "3": "A straight push cannot follow bends."
+   },
+   "solution": {
+    "text": "Along a path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A fillet is",
+   "options": [
+    "a flat pattern",
+    "a threaded hole",
+    "a bevelled edge",
+    "a rounded edge"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That belongs to sheet metal.",
+    "1": "That is a hole feature.",
+    "2": "That is a chamfer.",
+    "3": "Blend."
+   },
+   "solution": {
+    "text": "Blend.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A 20 mm by 30 mm rectangle extruded 50 mm has volume",
+   "options": [
+    "100 cubic mm",
+    "15 000 cubic mm",
+    "600 cubic mm",
+    "30 000 cubic mm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This adds the lengths instead.",
+    "1": "This halves the volume.",
+    "2": "That is only the area of the face.",
+    "3": "20 x 30 x 50."
+   },
+   "solution": {
+    "text": "20 x 30 x 50.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The shell feature",
+   "options": [
+    "adds a screw thread",
+    "joins two parts",
+    "hollows a solid leaving a wall",
+    "paints a surface"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Threads are a different feature.",
+    "1": "Joining uses assembly tools.",
+    "2": "Thin walls.",
+    "3": "Appearance is set elsewhere."
+   },
+   "solution": {
+    "text": "Thin walls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A surface model has",
+   "options": [
+    "a large mass",
+    "no 3D form",
+    "only flat faces",
+    "shape but no thickness"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It has no volume of its own.",
+    "1": "It is three dimensional.",
+    "2": "It can be curved.",
+    "3": "Skin."
+   },
+   "solution": {
+    "text": "Skin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "A sheet metal flat pattern shows",
+   "options": [
+    "the material price",
+    "the blank before bending",
+    "the finished bent part",
+    "the render lighting"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It holds no price.",
+    "1": "Cutting shape.",
+    "2": "That is the folded model.",
+    "3": "It is not an image setting."
+   },
+   "solution": {
+    "text": "Cutting shape.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The neutral axis in a bend",
+   "options": [
+    "keeps its original length",
+    "compresses the most",
+    "is always the outer face",
+    "stretches the most"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Neither stretched nor squeezed.",
+    "1": "The inner face compresses most.",
+    "2": "It lies inside the thickness.",
+    "3": "The outer face stretches most."
+   },
+   "solution": {
+    "text": "Neither stretched nor squeezed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The K factor relates to the",
+   "options": [
+    "position of the neutral axis",
+    "colour of the metal",
+    "price of the sheet",
+    "number of holes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Fraction of thickness.",
+    "1": "Colour has no role.",
+    "2": "It is a geometric value.",
+    "3": "It is not a count."
+   },
+   "solution": {
+    "text": "Fraction of thickness.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Stiffness is measured by",
+   "options": [
+    "density",
+    "hardness",
+    "Young's modulus",
+    "melting point"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Density is mass per volume.",
+    "1": "Hardness is resistance to indentation.",
+    "2": "Elastic resistance.",
+    "3": "Melting point describes behaviour with temperature."
+   },
+   "solution": {
+    "text": "Elastic resistance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Toughness is the ability to",
+   "options": [
+    "absorb energy before fracture",
+    "conduct heat",
+    "stay the same colour",
+    "resist scratching"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Energy.",
+    "1": "Passing heat along is called thermal conductivity.",
+    "2": "Colour is not toughness.",
+    "3": "Resisting scratches is called hardness."
+   },
+   "solution": {
+    "text": "Energy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Ceramics are typically",
+   "options": [
+    "electrical conductors like copper",
+    "light foams only",
+    "soft and very ductile",
+    "hard and brittle"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Most ceramics do not conduct electricity well.",
+    "1": "Foams are not typical ceramics.",
+    "2": "That fits some metals and polymers.",
+    "3": "Family traits."
+   },
+   "solution": {
+    "text": "Family traits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A 0.01 cubic metre block of density 2700 kg per cubic metre has mass",
+   "options": [
+    "27 kg",
+    "270 kg",
+    "270 000 kg",
+    "2.7 kg"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2700 x 0.01.",
+    "1": "This uses 0.1 cubic metres.",
+    "2": "This divides by the volume.",
+    "3": "This uses 0.001 cubic metres."
+   },
+   "solution": {
+    "text": "2700 x 0.01.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Fibre reinforced plastic is",
+   "options": [
+    "a composite",
+    "a pure metal",
+    "an alloy",
+    "a ceramic only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Two materials.",
+    "1": "It contains fibres in plastic.",
+    "2": "Alloys are metallic mixtures.",
+    "3": "It is mainly a polymer matrix."
+   },
+   "solution": {
+    "text": "Two materials.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Changing a part's appearance in rendering changes",
+   "options": [
+    "its strength",
+    "its dimensions",
+    "its mass",
+    "only how it looks"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Strength comes from physical material.",
+    "1": "Appearance settings leave every size unchanged.",
+    "2": "Mass comes from physical material.",
+    "3": "Visual."
+   },
+   "solution": {
+    "text": "Visual.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "A long focal length camera view",
+   "options": [
+    "exaggerates depth strongly",
+    "removes all shadows",
+    "changes the material",
+    "flattens perspective"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is a short focal length.",
+    "1": "Shadows depend on lighting.",
+    "2": "The camera does not do that.",
+    "3": "Narrow angle."
+   },
+   "solution": {
+    "text": "Narrow angle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "In finite element analysis a mesh is",
+   "options": [
+    "a set of small elements",
+    "a drawing border",
+    "a colour scale",
+    "the load itself"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Discretised.",
+    "1": "A border belongs to a drawing sheet, not analysis.",
+    "2": "Colours show the results.",
+    "3": "Loads are applied to the mesh."
+   },
+   "solution": {
+    "text": "Discretised.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Factor of safety equals",
+   "options": [
+    "stress divided by strength",
+    "load times area",
+    "strength divided by maximum stress",
+    "mass divided by volume"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the inverse ratio.",
+    "1": "That is not a ratio of strength.",
+    "2": "Definition.",
+    "3": "Mass divided by volume gives density."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "With strength 300 MPa and stress 150 MPa the factor of safety is",
+   "options": [
+    "0.5",
+    "450",
+    "150",
+    "2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides the wrong way round.",
+    "1": "This adds the values.",
+    "2": "That is a subtraction.",
+    "3": "300 over 150."
+   },
+   "solution": {
+    "text": "300 over 150.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A sharp inside corner in simulation may",
+   "options": [
+    "show stress that keeps rising with refinement",
+    "change the material",
+    "make the mesh unnecessary",
+    "remove all stress"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Singularity.",
+    "1": "Geometry does not alter material.",
+    "2": "A mesh is still needed.",
+    "3": "A sharp corner raises stress instead of removing it."
+   },
+   "solution": {
+    "text": "Singularity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Before trusting simulation results you should",
+   "options": [
+    "skip testing physical parts",
+    "only choose bright colours",
+    "check loads, supports and compare with estimates",
+    "delete the material data"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Physical tests are still valuable.",
+    "1": "Colour does not check accuracy.",
+    "2": "Verify.",
+    "3": "Material data is essential."
+   },
+   "solution": {
+    "text": "Verify.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Exploded views are used to show",
+   "options": [
+    "the price of items",
+    "how parts fit together",
+    "the melting point",
+    "the mesh size"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Price is not drawn.",
+    "1": "Assembly.",
+    "2": "That is a material property.",
+    "3": "That belongs to analysis."
+   },
+   "solution": {
+    "text": "Assembly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Third angle and first angle drawings are told apart by a",
+   "options": [
+    "length of the border",
+    "colour of the paper",
+    "number of dimensions",
+    "projection symbol of a truncated cone"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Border size does not show the method.",
+    "1": "Paper colour is irrelevant.",
+    "2": "That does not indicate projection.",
+    "3": "Title block."
+   },
+   "solution": {
+    "text": "Title block.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A hidden line is drawn",
+   "options": [
+    "dashed",
+    "as long and short chains",
+    "thick and continuous",
+    "as hatching"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Convention.",
+    "1": "That is a centre line.",
+    "2": "That is a visible edge.",
+    "3": "Hatching marks cut faces."
+   },
+   "solution": {
+    "text": "Convention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which feature repeats a hole around a circle?",
+   "options": [
+    "Loft",
+    "Circular pattern",
+    "Chamfer",
+    "Sweep"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A loft blends shapes and does not repeat holes.",
+    "1": "Copies.",
+    "2": "That feature only bevels sharp edges flat.",
+    "3": "It moves a profile along a path."
+   },
+   "solution": {
+    "text": "Copies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The CAD timeline records",
+   "options": [
+    "the user's lunch breaks",
+    "only the final mass",
+    "material prices",
+    "the order of features"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It records design steps.",
+    "1": "The timeline lists every operation, not just mass.",
+    "2": "It records no prices.",
+    "3": "History."
+   },
+   "solution": {
+    "text": "History.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the stages of design thinking with an engineering example.",
+   "marks": 10,
+   "rubric": "Empathise, define, ideate, prototype, test, iteration and example.",
+   "solution": {
+    "text": "Empathise, define, ideate, prototype, test, iteration and example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q63",
+   "type": "written",
+   "prompt": "Compare first and third angle projection and show the view layout of each.",
+   "marks": 10,
+   "rubric": "Object and plane order, positions of top and side views, symbol.",
+   "solution": {
+    "text": "Object and plane order, positions of top and side views, symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q64",
+   "type": "written",
+   "prompt": "Describe the main types of sectional views and the conventions for hatching.",
+   "marks": 10,
+   "rubric": "Full, half, offset, broken out, revolved; hatching rules and exceptions.",
+   "solution": {
+    "text": "Full, half, offset, broken out, revolved; hatching rules and exceptions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q65",
+   "type": "written",
+   "prompt": "Name the four conic sections, how each is cut and its eccentricity.",
+   "marks": 10,
+   "rubric": "Circle 0, ellipse under 1, parabola 1, hyperbola over 1.",
+   "solution": {
+    "text": "Circle 0, ellipse under 1, parabola 1, hyperbola over 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe extrude, revolve, sweep and loft with a suitable part for each.",
+   "marks": 10,
+   "rubric": "Operation, inputs and an example part.",
+   "solution": {
+    "text": "Operation, inputs and an example part.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-203-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain the steps of a stress simulation and how to check the results.",
+   "marks": 12,
+   "rubric": "Material, constraints, loads, mesh, solve, safety factor, verification.",
+   "solution": {
+    "text": "Material, constraints, loads, mesh, solve, safety factor, verification.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
