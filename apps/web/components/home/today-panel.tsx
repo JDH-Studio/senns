@@ -1,11 +1,11 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
-import { Check, Clock3, Plus } from "lucide-react";
+import { CalendarDays, Check, Clock3, Plus } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import type { HomeSummary, StudentItem } from "@semms/api";
-import { useSemmsApi } from "@semms/api/react";
+import { usePastPapers, useSemmsApi } from "@semms/api/react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Field } from "@/components/ui/field";
@@ -36,12 +36,14 @@ function when(entry: Entry, today: string) {
 }
 
 /** Today's classes from the timetable, with the student's own tasks and countdowns. */
-export function TodayPanel({ summary, owner }: { summary?: HomeSummary; owner?: string }) {
+export function TodayPanel({ summary, owner, quiz }: { summary?: HomeSummary; owner?: string; quiz?: { offeringId: string; title: string } }) {
   const api = useSemmsApi();
   const classes = useQuery({ queryKey: ["home-timetable", owner], queryFn: () => api.getTimetable(), enabled: Boolean(summary && owner && owner !== "design-preview"), staleTime: 60_000 });
   const planner = useStudentItems<Entry>("planner", "", oldPlanner(owner), Boolean(owner));
   const [showAll, setShowAll] = useState(false);
   const [form, setForm] = useState<{ kind: Kind; item?: Saved } | null>(null);
+  const [adding, setAdding] = useState(false);
+  const papers = usePastPapers(quiz?.offeringId ?? "");
   const today = localDate();
   const slots = (classes.data?.slots ?? []).filter((slot) => slot.day === new Date().getDay()).sort((a, b) => a.start.localeCompare(b.start));
   const entries = [...planner.items].sort((a, b) => a.data.date.localeCompare(b.data.date));
@@ -51,14 +53,36 @@ export function TodayPanel({ summary, owner }: { summary?: HomeSummary; owner?: 
   const courseCode = (id: string) => summary?.enrolled_courses.find((course) => course.offering_id === id)?.code ?? "Class";
   const editing = form?.item;
   const hasTimetable = Boolean(classes.data?.slots?.length);
-  const visible = showAll ? upcoming : upcoming.slice(0, 3);
+  // The nearest countdown has its own row above the tasks.
+  const exam = upcoming.find((item) => item.data.kind === "Countdown");
+  const others = upcoming.filter((item) => item !== exam);
+  const visible = showAll ? others : others.slice(0, 3);
+  const paper = papers.data?.[0];
+  const quizHref = quiz ? `/study/courses/${quiz.offeringId}/${paper ? `past-questions/${paper.id}` : "assessments"}` : "";
 
   const open = (kind: Kind, item?: Saved) => { setForm({ kind, item }); };
   const tick = ({ id, data }: Saved) => planner.save(id, { ...data, done: !data.done });
 
   return <div>
-    <Group id="plan-your-day" title="Plan your day" action={<span className="plan-date">{new Date().toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}</span>}>
+    <Group id="plan-your-day" title="Plan your day" action={<span className="plan-date">{new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" })}</span>}>
+      {!slots.length && !classes.isLoading && !classes.isError ? <p className="plan-lead">{hasTimetable ? "No classes today. Get ahead:" : "Get ahead:"}</p> : null}
       {slots.map((slot) => <Row key={slot.id} href="/timetable" lead={<span className="row-time">{slot.start}</span>} title={`${courseCode(slot.courseId)} class`} sub={slot.notes ? `Ends ${slot.end}, ${slot.notes}` : `Ends ${slot.end}`} trail={null} />)}
+      <div className="plan-item">
+        <span className="plan-tile" data-tone="amber" aria-hidden>{exam ? daysUntil(exam.data.date, today) ? `${daysUntil(exam.data.date, today)}d` : <Clock3 size={20} /> : "--"}</span>
+        <span className="row-copy">
+          <span className="row-title">{exam?.data.title ?? "Next exam countdown"}</span>
+          <span className="row-sub">{exam ? when(exam.data, today) : "Add the date to see days left"}</span>
+        </span>
+        <button type="button" className="plan-action" aria-label={exam ? `Change ${exam.data.title}` : "Set an exam countdown"} onClick={() => open("Countdown", exam)}>{exam ? "Edit" : "Set"}</button>
+      </div>
+      {quiz ? <div className="plan-item">
+        <span className="plan-tile" data-tone="teal" aria-hidden>5m</span>
+        <span className="row-copy">
+          <span className="row-title">Quick quiz</span>
+          <span className="row-sub">{quiz.title}</span>
+        </span>
+        <Link className="plan-action" href={quizHref} aria-label={`Start a quick quiz on ${quiz.title}`}>Start</Link>
+      </div> : null}
       {visible.map((item) => {
         const { title, kind, date } = item.data;
         const late = date < today;
@@ -69,20 +93,23 @@ export function TodayPanel({ summary, owner }: { summary?: HomeSummary; owner?: 
           <Row onClick={() => open(kind, item)} label={`Change ${title}, ${when(item.data, today)}`} title={title} trail={<RowValue strong={late}>{late ? "Overdue" : when(item.data, today)}</RowValue>} />
         </div>;
       })}
-      {upcoming.length > visible.length ? <button type="button" className="text-action today-more" onClick={() => setShowAll(true)}>Show all {upcoming.length}</button> : null}
-      <div className="plan-foot">
-        {!slots.length && !upcoming.length && !classes.isLoading ? <p>{hasTimetable ? "No classes today." : "Nothing planned yet."}</p> : null}
-        <div>
-          <Button asChild size="sm" variant="outline"><Link href="/timetable">{hasTimetable ? null : <Plus aria-hidden />}Timetable</Link></Button>
-          <Button size="sm" variant="outline" onClick={() => open("Task")}><Plus aria-hidden />Task</Button>
-          <Button size="sm" variant="outline" onClick={() => open("Countdown")}><Plus aria-hidden />Countdown</Button>
-        </div>
-      </div>
+      {others.length > visible.length ? <button type="button" className="text-action today-more" onClick={() => setShowAll(true)}>Show all {others.length}</button> : null}
+      <button type="button" className="plan-add" onClick={() => setAdding(true)}><Plus size={18} aria-hidden />Add task or timetable</button>
       {past.length ? <details className="past-entries"><summary>Done and earlier</summary>{past.map((item) => <div key={item.id} className="planner-row" data-done={item.data.done || undefined}>
         {item.data.kind === "Task" ? <button type="button" className="tick-button" aria-pressed={Boolean(item.data.done)} aria-label={`Mark “${item.data.title}” as not done`} onClick={() => tick(item)}><Check size={16} strokeWidth={2.6} aria-hidden /></button> : null}
         <button type="button" className="planner-old" onClick={() => open(item.data.kind, item)}>{item.data.title}, {when(item.data, today)}</button>
       </div>)}</details> : null}
     </Group>
+    <Dialog open={adding} onOpenChange={setAdding}>
+      <DialogContent aria-describedby={undefined}>
+        <DialogTitle>Add to your day</DialogTitle>
+        <div className="grid gap-3">
+          <Button block onClick={() => { setAdding(false); open("Task"); }}><Plus aria-hidden />Task</Button>
+          <Button block variant="outline" onClick={() => { setAdding(false); open("Countdown"); }}><Clock3 aria-hidden />Countdown</Button>
+          <Button asChild block variant="outline"><Link href="/timetable"><CalendarDays aria-hidden />Timetable</Link></Button>
+        </div>
+      </DialogContent>
+    </Dialog>
     <Dialog open={form !== null} onOpenChange={(value) => { if (!value) setForm(null); }}>
       <DialogContent aria-describedby={undefined}>
         <DialogTitle>{editing ? `Change this ${form?.kind.toLowerCase()}` : form?.kind === "Countdown" ? "Add a countdown" : "Add a task"}</DialogTitle>

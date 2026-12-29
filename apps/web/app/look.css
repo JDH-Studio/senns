@@ -741,3 +741,49 @@ input[type="file"] { padding-block: 0.6875rem; }
 .theme-picker button + button { border-left: 1px solid var(--color-line); }
 .theme-picker button[aria-checked="true"] { background: var(--color-surface-tint); color: var(--color-brand-primary); }
 .theme-picker button:focus-visible { outline-offset: -3px; }
+
+/* Home, from David's design: pill chips, one course card, the 1v1 card, then the day. */
+.home-header .header-greeting-mark { display: grid; place-items: center; }
+.home-header .header-greeting-mark .account-avatar { border-color: transparent; background: var(--color-brand-fill); color: #fff; }
+.home-header .header-greeting-mark img { border-radius: 50%; }
+.home-header .header-account { gap: 0.5rem; }
+.home-header .header-streak { min-height: 2.25rem; padding: 0 0.875rem; border-radius: 999px; background: var(--color-tone-amber); color: var(--color-tone-amber-ink); }
+.home-header .notification-button { border-radius: 50%; background: var(--color-surface-page); }
+.screen.home-screen { gap: 1.25rem; padding-bottom: 1rem; }
+.home-column { display: grid; gap: 1rem; }
+.home-section-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.home-section-head a { display: inline-flex; min-height: var(--tap); align-items: center; padding: 0 var(--edge); color: var(--color-brand-primary); font-weight: 600; }
+.home-screen .course-chips { margin-top: 0.25rem; }
+.home-screen .course-chips button { min-height: 2.75rem; padding: 0 1.125rem; border-radius: 999px; font-weight: 600; }
+.home-screen .course-chips [aria-pressed="true"] { border-width: 2px; }
+.home-screen .home-continue { margin-top: 0.75rem; padding: 1rem; border: 1px solid var(--color-line); border-radius: 18px; background: var(--color-surface-tint); }
+.home-course { display: flex; align-items: center; gap: 0.875rem; }
+.home-course > div { min-width: 0; flex: 1; }
+.home-course .ui-progress, .home-course [role="progressbar"] { margin-top: 0.625rem; }
+.home-screen .home-course h3 { font-size: 1.1875rem; }
+.home-course-icon { display: grid; width: 4rem; height: 4.5rem; flex: none; place-items: center; border-radius: 14px; background: var(--color-tone-blue); color: var(--color-tone-blue-ink); }
+.home-actions { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 0.5rem; margin-top: 1rem; }
+.home-screen .home-actions .ui-button { min-width: 0; margin-top: 0; padding-inline: 0.5rem; border-radius: 999px; }
+.home-battle { display: flex; align-items: center; justify-content: space-between; gap: 0.875rem; margin: 0 var(--edge); padding: 1.125rem; border-radius: 18px; background: var(--color-brand-fill); color: #fff; }
+.home-battle > div { min-width: 0; }
+.home-battle h2 { font-size: 1.1875rem; font-weight: 700; }
+.home-battle p { font-size: 0.9375rem; }
+.home-battle a { display: grid; min-height: 2.875rem; flex: none; place-items: center; padding: 0 1.375rem; border-radius: 999px; background: #ffd54a; color: #17191c; font-weight: 700; }
+.home-battle a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.home-screen #plan-your-day { margin: 0 var(--edge); padding-bottom: 0.5rem; border: 1px solid var(--color-line); border-radius: 18px; --edge: 1rem; }
+.plan-lead { padding: 0 var(--edge) 0.25rem; color: var(--color-ink-muted); }
+.plan-item { display: flex; align-items: center; gap: 0.875rem; padding: 0.5rem var(--edge); }
+.plan-item .row-copy { min-width: 0; flex: 1; }
+.plan-tile { display: grid; width: 2.75rem; height: 2.75rem; flex: none; place-items: center; border-radius: 12px; background: var(--tone); color: var(--tone-ink); font-weight: 700; }
+.plan-action { display: grid; min-width: 4.5rem; min-height: var(--tap); flex: none; place-items: center; border: 0; border-radius: 999px; background: var(--color-surface-tint); color: var(--color-brand-primary); font-weight: 700; cursor: pointer; }
+.plan-add { display: flex; width: 100%; min-height: 3.25rem; align-items: center; justify-content: center; gap: 0.375rem; border: 0; background: transparent; color: var(--color-brand-primary); font-weight: 700; cursor: pointer; }
+.home-screen .past-entries { padding-inline: var(--edge); }
+@media (min-width: 768px) {
+  .home-battle, .home-screen #plan-your-day { margin-inline: 0; }
+  .home-section-head a { padding-inline: 0; }
+  .home-screen .home-continue { margin-inline: 0; }
+}
+.home-battle h2 { color: #fff; }
+.home-course-icon { background: color-mix(in srgb, var(--color-brand-fill) 15%, var(--color-surface-card)); }
+.home-course-icon b { font-size: 0.9375rem; }
+.home-screen #plan-your-day :is(.group-head, .row, .group-note, .plan-item) { padding-inline: var(--edge); }
