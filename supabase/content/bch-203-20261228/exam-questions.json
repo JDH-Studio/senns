@@ -1,0 +1,1424 @@
+{
+ "id": "bch-203-exam-questions",
+ "courseCode": "BCH 203",
+ "courseLabel": "General Biochemistry Practical I",
+ "kind": "practice",
+ "title": "BCH 203 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for BCH 203",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "bch-203-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which action is safe when diluting concentrated sulphuric acid?",
+   "options": [
+    "Mix them in a closed bottle",
+    "Add water quickly to the acid",
+    "Add the acid slowly to water",
+    "Warm the acid before mixing"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Heat and pressure would build up.",
+    "1": "The first water can boil and spit acid.",
+    "2": "The water takes up the heat.",
+    "3": "Extra heat makes spitting more likely."
+   },
+   "solution": {
+    "text": "The water takes up the heat.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Which statement is an observation?",
+   "options": [
+    "The sugar has an aldehyde group",
+    "A brick red precipitate formed",
+    "The sample is glucose",
+    "A reducing sugar is present"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is an explanation, not something seen.",
+    "1": "It records what was seen.",
+    "2": "That identifies the sample, which is an inference.",
+    "3": "That is a conclusion drawn from the colour."
+   },
+   "solution": {
+    "text": "It records what was seen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Unused reagent taken from a stock bottle should",
+   "options": [
+    "be left unlabelled on the bench",
+    "be tasted to identify it",
+    "not be returned to the bottle",
+    "be poured back to save cost"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Unlabelled liquids are a hazard.",
+    "1": "Nothing in the laboratory is tasted.",
+    "2": "It may contaminate the stock.",
+    "3": "This risks spoiling the whole bottle."
+   },
+   "solution": {
+    "text": "It may contaminate the stock.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which liquid must be kept well away from flames?",
+   "options": [
+    "Diethyl ether",
+    "Distilled water",
+    "Sodium chloride solution",
+    "Dilute sodium hydroxide"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is very volatile and flammable.",
+    "1": "Water does not burn.",
+    "2": "This salt solution does not burn.",
+    "3": "It is corrosive but not flammable."
+   },
+   "solution": {
+    "text": "It is very volatile and flammable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which apparatus is used to make up 250 mL of a standard solution?",
+   "options": [
+    "Test tube",
+    "Conical flask",
+    "Volumetric flask",
+    "Beaker"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It has no accurate volume mark.",
+    "1": "Its graduations are approximate.",
+    "2": "It holds one accurate volume.",
+    "3": "Its marks give only rough volumes."
+   },
+   "solution": {
+    "text": "It holds one accurate volume.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "A volume of 0.25 mL equals",
+   "options": [
+    "2.5 microlitres",
+    "250 microlitres",
+    "25 microlitres",
+    "2500 microlitres"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is a hundred times too small.",
+    "1": "One millilitre is 1000 microlitres.",
+    "2": "This is ten times too small.",
+    "3": "This is ten times too large."
+   },
+   "solution": {
+    "text": "One millilitre is 1000 microlitres.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The meniscus of an aqueous solution is read",
+   "options": [
+    "at the side where it touches the glass",
+    "from below the bench",
+    "at its top from above",
+    "at its bottom with the eye level"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The liquid climbs the wall there.",
+    "1": "The eye must be level with the surface.",
+    "2": "The top edge and a high eye give error.",
+    "3": "This avoids parallax error."
+   },
+   "solution": {
+    "text": "This avoids parallax error.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Accuracy refers to closeness of a result to",
+   "options": [
+    "other repeated results",
+    "the largest reading",
+    "the true value",
+    "the volume of the pipette tip"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That describes precision instead.",
+    "1": "The biggest reading has no special standing.",
+    "2": "That is its definition.",
+    "3": "This is not what accuracy measures."
+   },
+   "solution": {
+    "text": "That is its definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which solution contains 5 g of glucose in 100 mL?",
+   "options": [
+    "5 molar",
+    "5 per cent weight by volume",
+    "50 per cent weight by volume",
+    "0.5 per cent weight by volume"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That would be five moles per litre.",
+    "1": "Percentage w/v is grams per 100 mL.",
+    "2": "That is 50 g in 100 mL.",
+    "3": "That is 0.5 g in 100 mL."
+   },
+   "solution": {
+    "text": "Percentage w/v is grams per 100 mL.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "What mass of sodium hydroxide, molar mass 40 g per mole, makes 500 mL of 0.2 M solution?",
+   "options": [
+    "4.0 g",
+    "8.0 g",
+    "0.4 g",
+    "40 g"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "0.1 mole times 40 g per mole.",
+    "1": "This is the mass for one litre.",
+    "2": "This is ten times too small.",
+    "3": "This is the mass of one whole mole."
+   },
+   "solution": {
+    "text": "0.1 mole times 40 g per mole.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Water is added to 10 mL of 1.0 M solution to give 50 mL. The new concentration is",
+   "options": [
+    "5.0 M",
+    "0.2 M",
+    "0.1 M",
+    "0.5 M"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Dilution cannot raise the concentration.",
+    "1": "The volume increased five times.",
+    "2": "That would need 100 mL.",
+    "3": "That would be a twofold dilution."
+   },
+   "solution": {
+    "text": "The volume increased five times.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Three successive 1 in 10 dilutions give an overall dilution of",
+   "options": [
+    "1 in 30",
+    "1 in 10000",
+    "1 in 100",
+    "1 in 1000"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The factors are multiplied, not added.",
+    "1": "That needs four steps.",
+    "2": "That is only two steps.",
+    "3": "The factors multiply."
+   },
+   "solution": {
+    "text": "The factors multiply.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A pH meter is calibrated with",
+   "options": [
+    "distilled water only",
+    "the unknown sample",
+    "standard buffer solutions",
+    "concentrated acid"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It has no stable known pH for calibration.",
+    "1": "Its pH is what is being measured.",
+    "2": "Their pH values are known.",
+    "3": "This is not a calibration standard."
+   },
+   "solution": {
+    "text": "Their pH values are known.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A solution of hydrogen ion concentration 0.001 mol per litre has a pH of",
+   "options": [
+    "0.001",
+    "3",
+    "11",
+    "1"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "pH is a logarithm, not the concentration.",
+    "1": "The negative log of 0.001 is 3.",
+    "2": "That is the pOH side of the scale.",
+    "3": "That corresponds to 0.1 mol per litre."
+   },
+   "solution": {
+    "text": "The negative log of 0.001 is 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A buffer is usually made from",
+   "options": [
+    "pure water and sugar",
+    "a strong acid and a strong base",
+    "a strong acid alone",
+    "a weak acid and its conjugate base"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Neither takes up hydrogen ions.",
+    "1": "Their salt gives little buffering.",
+    "2": "It cannot absorb added acid.",
+    "3": "The pair takes up added acid or base."
+   },
+   "solution": {
+    "text": "The pair takes up added acid or base.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "For a buffer with pKa 7.2 and a base to acid ratio of 0.1, the pH is",
+   "options": [
+    "8.2",
+    "6.2",
+    "7.2",
+    "7.3"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That would need a ratio of 10.",
+    "1": "7.2 plus log of 0.1.",
+    "2": "That needs a ratio of 1.",
+    "3": "The log is added, not the ratio itself."
+   },
+   "solution": {
+    "text": "7.2 plus log of 0.1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "An absorbance of 2 means the fraction of light transmitted is",
+   "options": [
+    "0.1",
+    "0.01",
+    "0.2",
+    "0.5"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is an absorbance of 1.",
+    "1": "Ten to the power of minus 2.",
+    "2": "Absorbance is logarithmic, not a direct fraction.",
+    "3": "Half transmission gives about 0.30."
+   },
+   "solution": {
+    "text": "Ten to the power of minus 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The blank in colorimetry contains",
+   "options": [
+    "the most concentrated standard",
+    "nothing at all, with no cuvette",
+    "only the substance measured",
+    "all reagents except the substance measured"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not used to set zero.",
+    "1": "The cuvette and reagents must be accounted for.",
+    "2": "That would cancel the signal.",
+    "3": "It cancels background absorbance."
+   },
+   "solution": {
+    "text": "It cancels background absorbance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "In the Beer and Lambert law the letter l stands for",
+   "options": [
+    "path length",
+    "light intensity",
+    "concentration",
+    "wavelength"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is the distance light travels in the solution.",
+    "1": "Intensity enters through transmittance.",
+    "2": "That is written as c.",
+    "3": "Wavelength is chosen but is not l."
+   },
+   "solution": {
+    "text": "It is the distance light travels in the solution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A solution reads 0.40 at 2 mg per mL. In the linear range, 0.60 corresponds to",
+   "options": [
+    "4 mg per mL",
+    "1.3 mg per mL",
+    "2.2 mg per mL",
+    "3 mg per mL"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That would read 0.80.",
+    "1": "This inverts the ratio.",
+    "2": "The relation is a ratio, not an addition.",
+    "3": "Absorbance rises in proportion."
+   },
+   "solution": {
+    "text": "Absorbance rises in proportion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "An unknown reads above the highest standard. You should",
+   "options": [
+    "dilute it and repeat",
+    "change the blank to lower it",
+    "record the highest standard",
+    "extend the line by guess"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Then it falls within the range.",
+    "1": "The blank must stay correct.",
+    "2": "That is not its concentration.",
+    "3": "The line may curve beyond the standards."
+   },
+   "solution": {
+    "text": "Then it falls within the range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which protein assay uses Coomassie brilliant blue?",
+   "options": [
+    "Bradford",
+    "Lowry",
+    "Molisch",
+    "Biuret"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The dye shifts colour on binding protein.",
+    "1": "It uses the Folin and Ciocalteu reagent.",
+    "2": "That test detects carbohydrates.",
+    "3": "It uses alkaline copper only."
+   },
+   "solution": {
+    "text": "The dye shifts colour on binding protein.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The general test for carbohydrates is",
+   "options": [
+    "the Molisch test",
+    "the Sakaguchi test",
+    "the biuret test",
+    "the emulsion test"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It gives a violet ring.",
+    "1": "That test detects arginine.",
+    "2": "That test detects proteins.",
+    "3": "That test detects lipids."
+   },
+   "solution": {
+    "text": "It gives a violet ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The brick red solid in a positive Benedict's test is",
+   "options": [
+    "lead sulphide",
+    "copper(I) oxide",
+    "copper(II) sulphate",
+    "iron(III) hydroxide"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is black, from a sulphur test.",
+    "1": "Copper(II) is reduced.",
+    "2": "That is blue and dissolved.",
+    "3": "The reagent contains no iron."
+   },
+   "solution": {
+    "text": "Copper(II) is reduced.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Which is a non reducing sugar?",
+   "options": [
+    "Maltose",
+    "Lactose",
+    "Galactose",
+    "Sucrose"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It has one free anomeric carbon.",
+    "1": "It has a free anomeric carbon.",
+    "2": "As a monosaccharide it reduces copper.",
+    "3": "Both anomeric carbons are bonded."
+   },
+   "solution": {
+    "text": "Both anomeric carbons are bonded.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Barfoed's reagent gives a quick precipitate with",
+   "options": [
+    "sucrose",
+    "triglycerides",
+    "monosaccharides",
+    "starch"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is not a reducing sugar.",
+    "1": "These are not sugars.",
+    "2": "They reduce it fastest in weak acid.",
+    "3": "Its reducing ends are too few."
+   },
+   "solution": {
+    "text": "They reduce it fastest in weak acid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Iodine solution gives a blue black colour with",
+   "options": [
+    "starch",
+    "cellulose",
+    "glucose",
+    "sucrose"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Iodine fits inside amylose coils.",
+    "1": "It does not form the blue complex here.",
+    "2": "Single sugar units give no blue colour.",
+    "3": "A disaccharide gives no blue colour."
+   },
+   "solution": {
+    "text": "Iodine fits inside amylose coils.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Seliwanoff's test quickly gives a cherry red colour with",
+   "options": [
+    "fructose",
+    "glucose",
+    "galactose",
+    "ribose"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Fructose is a ketose.",
+    "1": "An aldose reacts slowly and faintly.",
+    "2": "It is also an aldose.",
+    "3": "It is a pentose aldose, not a ketose."
+   },
+   "solution": {
+    "text": "Fructose is a ketose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Bial's test is used to detect",
+   "options": [
+    "proteins",
+    "fats",
+    "pentoses",
+    "hexose ketoses only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The biuret test serves proteins.",
+    "1": "Lipid tests use other reagents.",
+    "2": "They give a blue green colour.",
+    "3": "Seliwanoff's test is used for ketoses."
+   },
+   "solution": {
+    "text": "They give a blue green colour.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Which sugar gives the same osazone as glucose?",
+   "options": [
+    "Galactose",
+    "Lactose",
+    "Ribose",
+    "Fructose"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It differs at carbon 4.",
+    "1": "A disaccharide gives a different osazone.",
+    "2": "It has only five carbons.",
+    "3": "They differ only at carbons 1 and 2."
+   },
+   "solution": {
+    "text": "They differ only at carbons 1 and 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A milky emulsion when an ethanol extract meets water shows",
+   "options": [
+    "protein",
+    "lipid",
+    "starch",
+    "reducing sugar"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Protein is tested with biuret.",
+    "1": "Fat comes out of solution as droplets.",
+    "2": "Starch is tested with iodine.",
+    "3": "That needs Benedict's reagent."
+   },
+   "solution": {
+    "text": "Fat comes out of solution as droplets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Sudan III is used to stain",
+   "options": [
+    "DNA",
+    "amino acids",
+    "fats and oils",
+    "inorganic salts"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "DNA is not stained this way here.",
+    "1": "Ninhydrin is used for these.",
+    "2": "The red dye dissolves in them.",
+    "3": "The dye is fat soluble."
+   },
+   "solution": {
+    "text": "The red dye dissolves in them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Saponification of a triglyceride gives glycerol and",
+   "options": [
+    "salts of fatty acids",
+    "monosaccharides",
+    "amino acids",
+    "nucleotides"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "These salts are soaps.",
+    "1": "These come from carbohydrates.",
+    "2": "These come from proteins.",
+    "3": "These come from nucleic acids."
+   },
+   "solution": {
+    "text": "These salts are soaps.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The iodine value of a fat is a measure of its",
+   "options": [
+    "unsaturation",
+    "water content",
+    "free fatty acid content",
+    "average chain length"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Iodine adds to double bonds.",
+    "1": "Water does not take up iodine in this measure.",
+    "2": "The acid value measures that.",
+    "3": "The saponification value relates to that."
+   },
+   "solution": {
+    "text": "Iodine adds to double bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The test for glycerol that forms acrolein uses",
+   "options": [
+    "iodine in potassium iodide",
+    "alpha naphthol alone",
+    "potassium hydrogen sulphate with heat",
+    "cold dilute sodium chloride"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This reagent tests for starch.",
+    "1": "That belongs to the Molisch test.",
+    "2": "It dehydrates glycerol.",
+    "3": "No useful reaction occurs."
+   },
+   "solution": {
+    "text": "It dehydrates glycerol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Which does NOT give a positive biuret test?",
+   "options": [
+    "Egg albumin",
+    "Gelatin",
+    "A free amino acid",
+    "Casein"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a protein.",
+    "1": "It is a protein with many peptide bonds.",
+    "2": "It lacks the needed peptide bonds.",
+    "3": "It is a milk protein."
+   },
+   "solution": {
+    "text": "It lacks the needed peptide bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The usual colour of ninhydrin with a primary amino acid is",
+   "options": [
+    "green",
+    "purple",
+    "black",
+    "yellow"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Green belongs to other tests.",
+    "1": "Ruhemann's purple forms.",
+    "2": "Black arises in the lead sulphide test.",
+    "3": "Only ring nitrogen gives yellow."
+   },
+   "solution": {
+    "text": "Ruhemann's purple forms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The xanthoproteic test uses",
+   "options": [
+    "concentrated nitric acid",
+    "copper sulphate alone",
+    "lead acetate",
+    "glyoxylic acid"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It nitrates aromatic rings.",
+    "1": "Copper is used in biuret.",
+    "2": "That detects released sulphide.",
+    "3": "That is the Hopkins and Cole test."
+   },
+   "solution": {
+    "text": "It nitrates aromatic rings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A violet ring in the Hopkins and Cole test shows",
+   "options": [
+    "cysteine",
+    "glycine",
+    "tryptophan",
+    "arginine"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The lead sulphide test detects it.",
+    "1": "It has no reactive ring.",
+    "2": "The indole ring reacts.",
+    "3": "The Sakaguchi test detects it."
+   },
+   "solution": {
+    "text": "The indole ring reacts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The Sakaguchi test detects",
+   "options": [
+    "arginine",
+    "tyrosine",
+    "tryptophan",
+    "histidine"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It reacts with the guanidino group.",
+    "1": "Millon's test detects it.",
+    "2": "Hopkins and Cole detects it.",
+    "3": "It lacks the guanidino group."
+   },
+   "solution": {
+    "text": "It reacts with the guanidino group.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Denaturation of a protein does NOT normally",
+   "options": [
+    "lower its activity",
+    "break its peptide bonds",
+    "reduce its solubility",
+    "change its shape"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Activity is usually lost.",
+    "1": "The chain stays intact.",
+    "2": "Unfolded proteins often clump.",
+    "3": "Loss of shape is what denaturation is."
+   },
+   "solution": {
+    "text": "The chain stays intact.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Salting out is commonly done with",
+   "options": [
+    "barium sulphate",
+    "silver nitrate",
+    "concentrated nitric acid",
+    "ammonium sulphate"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is insoluble and useless here.",
+    "1": "It reacts with and damages proteins.",
+    "2": "It destroys native protein.",
+    "3": "It is very soluble and gentle."
+   },
+   "solution": {
+    "text": "It is very soluble and gentle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Casein curdles when milk is acidified because the pH nears its",
+   "options": [
+    "melting point",
+    "equivalence point of water",
+    "isoelectric point",
+    "boiling point"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is a temperature too.",
+    "1": "This is not a protein property.",
+    "2": "Net charge becomes about zero.",
+    "3": "That is a temperature."
+   },
+   "solution": {
+    "text": "Net charge becomes about zero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Trichloroacetic acid is used to",
+   "options": [
+    "stain DNA blue",
+    "calibrate pH meters",
+    "digest starch",
+    "precipitate proteins from a sample"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Diphenylamine gives the blue colour.",
+    "1": "Buffers are used for that.",
+    "2": "Amylase or hot acid does that.",
+    "3": "It leaves small molecules in solution."
+   },
+   "solution": {
+    "text": "It leaves small molecules in solution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "In DNA extraction, detergent mainly",
+   "options": [
+    "cuts DNA into bases",
+    "adds phosphate to DNA",
+    "breaks down membranes",
+    "makes DNA soluble in ethanol"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Detergent does not hydrolyse DNA.",
+    "1": "It adds no groups.",
+    "2": "It dissolves their lipids.",
+    "3": "DNA remains insoluble in it."
+   },
+   "solution": {
+    "text": "It dissolves their lipids.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The white threads that appear on adding cold ethanol are mainly",
+   "options": [
+    "sodium ions",
+    "detergent",
+    "glucose",
+    "DNA"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ions are not visible threads.",
+    "1": "It does not form fibres here.",
+    "2": "Small sugars do not form long threads.",
+    "3": "It is insoluble in ethanol."
+   },
+   "solution": {
+    "text": "It is insoluble in ethanol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "The orcinol test is used mainly for",
+   "options": [
+    "RNA",
+    "DNA",
+    "lipids",
+    "starch"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Ribose gives a green colour.",
+    "1": "Diphenylamine is used for deoxyribose.",
+    "2": "They do not give this test.",
+    "3": "Iodine is used for starch."
+   },
+   "solution": {
+    "text": "Ribose gives a green colour.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Nucleic acids absorb most strongly near",
+   "options": [
+    "540 nm",
+    "340 nm",
+    "260 nm",
+    "595 nm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is used for the biuret colour.",
+    "1": "That is used for NADH.",
+    "2": "Their bases absorb there.",
+    "3": "That is used in the Bradford assay."
+   },
+   "solution": {
+    "text": "Their bases absorb there.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "In paper chromatography the base line is drawn in pencil because",
+   "options": [
+    "pencil reacts with amino acids",
+    "pencil speeds the solvent",
+    "ink is invisible",
+    "pencil does not move with the solvent"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It takes no part.",
+    "1": "It has no such effect.",
+    "2": "Ink is visible but would run.",
+    "3": "Graphite is insoluble."
+   },
+   "solution": {
+    "text": "Graphite is insoluble.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A spot moves 4 cm and the solvent 10 cm. The Rf is",
+   "options": [
+    "6",
+    "40",
+    "0.4",
+    "2.5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This subtracts the distances.",
+    "1": "Rf cannot exceed 1.",
+    "2": "4 divided by 10.",
+    "3": "This inverts the ratio."
+   },
+   "solution": {
+    "text": "4 divided by 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Amino acid spots are located by spraying with",
+   "options": [
+    "iodine in water as for starch",
+    "ninhydrin",
+    "Benedict's reagent",
+    "Sudan III"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is not the usual amino acid test.",
+    "1": "It gives coloured spots on warming.",
+    "2": "It detects reducing sugars.",
+    "3": "That dye stains lipids."
+   },
+   "solution": {
+    "text": "It gives coloured spots on warming.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "An Rf value is useful for identification only when",
+   "options": [
+    "the paper is written on in ink",
+    "the front reaches beyond the paper",
+    "conditions match those of the standard",
+    "no standards are run"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ink would contaminate the run.",
+    "1": "Then the front cannot be measured.",
+    "2": "Solvent and support affect it.",
+    "3": "Standards give the comparison."
+   },
+   "solution": {
+    "text": "Solvent and support affect it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "During electrophoresis DNA moves towards the",
+   "options": [
+    "anode",
+    "cathode",
+    "buffer surface only",
+    "middle, and stops"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is negatively charged.",
+    "1": "The negative electrode repels it.",
+    "2": "The field drives it along the gel.",
+    "3": "It has a net charge and keeps moving."
+   },
+   "solution": {
+    "text": "It is negatively charged.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A protein at a pH below its isoelectric point is",
+   "options": [
+    "without any charged groups",
+    "positively charged",
+    "negatively charged",
+    "neutral overall"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Its side chains still carry charges.",
+    "1": "It has gained protons.",
+    "2": "That happens above the isoelectric point.",
+    "3": "That is at the isoelectric point."
+   },
+   "solution": {
+    "text": "It has gained protons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "The liquid above a pellet after centrifuging is the",
+   "options": [
+    "eluate",
+    "supernatant",
+    "precipitate",
+    "filtrate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That comes off a chromatography column.",
+    "1": "It lies over the solid.",
+    "2": "That is the solid formed.",
+    "3": "That is obtained by filtering."
+   },
+   "solution": {
+    "text": "It lies over the solid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Before a centrifuge run, tubes must be",
+   "options": [
+    "filled with unequal masses",
+    "placed all on one side",
+    "balanced opposite each other",
+    "left uncapped and overfilled"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Unequal masses cause vibration.",
+    "1": "That unbalances the rotor.",
+    "2": "This prevents rotor damage.",
+    "3": "The liquid would spill out."
+   },
+   "solution": {
+    "text": "This prevents rotor damage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Salivary amylase mainly converts starch to",
+   "options": [
+    "maltose",
+    "fatty acids",
+    "sucrose",
+    "amino acids"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It cuts inner glycosidic bonds.",
+    "1": "These come from lipids.",
+    "2": "Starch contains no fructose.",
+    "3": "Starch has no nitrogen."
+   },
+   "solution": {
+    "text": "It cuts inner glycosidic bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The achromic point is reached when",
+   "options": [
+    "the tube starts to boil",
+    "the solution turns blue black",
+    "iodine no longer gives a blue colour",
+    "the enzyme is first added"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is not about temperature.",
+    "1": "That shows starch remains.",
+    "2": "The starch has been broken down.",
+    "3": "Starch is still intact then."
+   },
+   "solution": {
+    "text": "The starch has been broken down.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The Michaelis constant is the substrate concentration giving",
+   "options": [
+    "half the maximum rate",
+    "twice the maximum rate",
+    "the maximum rate",
+    "zero rate"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "That is its definition.",
+    "1": "The rate cannot exceed the maximum.",
+    "2": "That is approached only at high substrate.",
+    "3": "No substrate gives no rate."
+   },
+   "solution": {
+    "text": "That is its definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "The optimum pH of salivary amylase is about",
+   "options": [
+    "2.0",
+    "11.0",
+    "6.8",
+    "4.0"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That suits pepsin in the stomach.",
+    "1": "It is far too alkaline.",
+    "2": "It works near neutral pH.",
+    "3": "Acid lowers its activity greatly."
+   },
+   "solution": {
+    "text": "It works near neutral pH.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "In SDS gel electrophoresis, proteins separate mainly by",
+   "options": [
+    "colour of the protein",
+    "isoelectric point alone",
+    "solubility in ethanol",
+    "size"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Most proteins have no colour.",
+    "1": "SDS masks the protein's own charge.",
+    "2": "No ethanol partition takes place.",
+    "3": "The detergent gives similar charge per unit mass."
+   },
+   "solution": {
+    "text": "The detergent gives similar charge per unit mass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q62",
+   "type": "written",
+   "prompt": "Describe the safety precautions for a biochemistry practical involving acids, solvents and saliva.",
+   "marks": 10,
+   "rubric": "Protective clothing, no mouth pipetting, acid into water, no flames near solvents, fume cupboard, saliva treated as infectious, disposal and reporting of spills.",
+   "solution": {
+    "text": "Protective clothing, no mouth pipetting, acid into water, no flames near solvents, fume cupboard, saliva treated as infectious, disposal and reporting of spills.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q63",
+   "type": "written",
+   "prompt": "Explain how you would use a standard curve to find the protein concentration of an unknown.",
+   "marks": 10,
+   "rubric": "Standards, same treatment, blank, wavelength, plot, linear range, read unknown, dilution factor, duplicates.",
+   "solution": {
+    "text": "Standards, same treatment, blank, wavelength, plot, linear range, read unknown, dilution factor, duplicates.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q64",
+   "type": "written",
+   "prompt": "Outline a scheme of tests to identify an unknown sugar solution.",
+   "marks": 12,
+   "rubric": "Molisch, iodine, Benedict's, Barfoed's, Seliwanoff's, Bial's, hydrolysis, osazone, with results and controls.",
+   "solution": {
+    "text": "Molisch, iodine, Benedict's, Barfoed's, Seliwanoff's, Bial's, hydrolysis, osazone, with results and controls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe the colour reactions used to examine amino acids and proteins.",
+   "marks": 10,
+   "rubric": "Biuret, ninhydrin, xanthoproteic, Millon, Hopkins and Cole, Sakaguchi, lead sulphide with what each detects.",
+   "solution": {
+    "text": "Biuret, ninhydrin, xanthoproteic, Millon, Hopkins and Cole, Sakaguchi, lead sulphide with what each detects.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe how paper chromatography separates amino acids and how they are identified.",
+   "marks": 10,
+   "rubric": "Phases, base line, solvent, front, ninhydrin, Rf calculation, comparison with standards.",
+   "solution": {
+    "text": "Phases, base line, solvent, front, ninhydrin, Rf calculation, comparison with standards.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-203-exam-questions-q67",
+   "type": "written",
+   "prompt": "Design a practical to study the effect of temperature on salivary amylase.",
+   "marks": 12,
+   "rubric": "Range of temperatures, controls, pre-warming, fixed volumes and pH, iodine sampling, achromic point, rate, optimum and denaturation.",
+   "solution": {
+    "text": "Range of temperatures, controls, pre-warming, fixed volumes and pH, iodine sampling, achromic point, rate, optimum and denaturation.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
