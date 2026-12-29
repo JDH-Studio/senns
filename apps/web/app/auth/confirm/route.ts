@@ -99,6 +99,8 @@ async function verifyConfirmation(request: NextRequest, token: string, type: Ema
       return finish(redirect(request, "/verify?error=link"));
     }
     if (!data.session && type !== "email_change") return finish(redirect(request, "/verify?error=confirmation-session"));
+    // A new student who opened the email on another device still counts for whoever invited them.
+    if (data.user?.user_metadata?.invite_code) await supabase.rpc("claim_invite_v1").then(undefined, () => undefined);
     return finish(redirect(request, type === "recovery" ? "/reset-password" : await accountDestination(next, supabase)));
   } catch {
     console.warn("email_confirmation_failed", { stage: "verify", code: "unavailable" });

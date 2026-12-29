@@ -58,7 +58,7 @@ function FriendsContent({ username, people }: { username: string; people: Friend
           </label>
         </form>
         {username ? <p className="group-note">Classmates can find you as @{username}</p> : null}
-        <InviteFriends />
+        <Row href="/invite" lead={<IconLead icon={UsersRound} />} title="Invite friends to Senns" />
       </Group>
       <InlineError error={results.error} />
       <InlineError error={action.error} />
@@ -84,28 +84,6 @@ function FriendsContent({ username, people }: { username: string; people: Friend
       {blocked.length ? <Group title="Blocked">{list(blocked)}</Group> : null}
     </>
   );
-}
-
-function InviteFriends() {
-  const [notice, setNotice] = useState("");
-  async function invite() {
-    setNotice("");
-    const url = `${window.location.origin}/sign-up`;
-    try {
-      if (navigator.share) await navigator.share({ title: "Join me on Senns", text: "Study with me on Senns.", url });
-      else {
-        await navigator.clipboard.writeText(url);
-        setNotice("Your invite link has been copied.");
-      }
-    } catch (error) {
-      if (error instanceof DOMException && error.name === "AbortError") return;
-      setNotice(`Sharing is unavailable. Send this link instead: ${url}`);
-    }
-  }
-  return <>
-    <Row onClick={() => void invite()} lead={<IconLead icon={UsersRound} />} title="Invite friends to Senns" />
-    {notice ? <p className="group-note pt-3" role="status">{notice}</p> : null}
-  </>;
 }
 
 function SearchState({ person, busy, onAction }: { person: FriendPerson; busy: boolean; onAction: (value: FriendAction) => void }) {

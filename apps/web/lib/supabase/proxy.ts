@@ -4,7 +4,7 @@ import { type NextRequest, NextResponse } from "next/server";
 import { SUPABASE_ANON_KEY, SUPABASE_URL } from "@/lib/env";
 import { safeNext } from "@/lib/utils";
 
-const PUBLIC_PATHS = ["/", "/home", "/welcome", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/auth", "/offline", "/moved"];
+const PUBLIC_PATHS = ["/", "/home", "/welcome", "/sign-in", "/sign-up", "/verify", "/recover", "/reset-password", "/about", "/privacy", "/terms", "/auth", "/offline", "/moved", "/i"];
 const AUTH_PAGES = ["/sign-in", "/sign-up"];
 
 function isPublic(pathname: string) {
@@ -23,7 +23,7 @@ function isPublic(pathname: string) {
  */
 export const PRIVATE_SECTIONS = new Set([
   "account", "admin", "api", "attempts", "battles", "challenges", "change-password", "classrooms",
-  "complete-registration", "course-quizzes", "courses", "design-preview", "feed", "leaderboard", "lecturer",
+  "complete-registration", "course-quizzes", "courses", "design-preview", "feed", "invite", "leaderboard", "lecturer",
   "notification-open", "notification-settings", "notifications", "onboarding", "people", "play", "profile",
   "q", "social", "study", "timetable",
 ]);
@@ -39,7 +39,7 @@ export async function updateSession(request: NextRequest) {
   }
   if (isBearerApiRequest(request)) return NextResponse.next({ request });
   if (process.env.NODE_ENV === "development" && (
-    request.nextUrl.pathname === "/design-preview" || request.nextUrl.pathname === "/design-preview/play" || request.nextUrl.pathname === "/design-preview/admin" || request.nextUrl.pathname === "/design-preview/my-materials" || /^\/design-preview\/battle-flow\/[^/]+$/.test(request.nextUrl.pathname)
+    request.nextUrl.pathname === "/design-preview" || request.nextUrl.pathname === "/design-preview/play" || request.nextUrl.pathname === "/design-preview/admin" || request.nextUrl.pathname === "/design-preview/my-materials" || request.nextUrl.pathname === "/design-preview/invite" || /^\/design-preview\/battle-flow\/[^/]+$/.test(request.nextUrl.pathname)
   )) {
     return NextResponse.next({ request });
   }

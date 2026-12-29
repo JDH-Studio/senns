@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { Award, Gauge, Pencil, School, Users } from "lucide-react";
+import { Award, Gauge, Pencil, School, UserPlus, Users } from "lucide-react";
 import { useFriends, useProfile, useXpProgress } from "@semms/api/react";
 import { formatNumber, NIGERIAN_UNIVERSITIES, xpProgress, type RegistrationAcademicInput } from "@semms/core";
 import { SignOutButton } from "@/components/auth/sign-out-button";
@@ -82,6 +82,7 @@ export function ProfileView({ registration = null, email = null }: { registratio
       {row("overview", "Strengths and activity", <IconLead icon={Gauge} tone="teal" />)}
       {row("badges", "Badges", <IconLead icon={Award} tone="amber" />, xp.data ? <RowValue>{xp.data.badges.length} earned</RowValue> : undefined)}
       {row("friends", "Friends", <IconLead icon={Users} tone="pink" />, requests ? <span className="pill">{requests} new</span> : friends.data ? <RowValue>{accepted}</RowValue> : undefined)}
+      <Row href="/invite" lead={<IconLead icon={UserPlus} tone="blue" />} title="Invite friends" />
       <Row href="/classrooms" lead={<IconLead icon={School} tone="green" />} title="Classrooms" />
     </Group>
     <Group title="Account">

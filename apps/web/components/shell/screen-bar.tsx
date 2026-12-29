@@ -45,6 +45,7 @@ const routes: [RegExp, string, ((path: string) => string) | null][] = [
   [/^\/play\//, "Games", () => "/battles"],
   [/^\/leaderboard/, "Leaderboard", () => "/battles"],
   [/^\/feed/, "Feed", () => "/home"],
+  [/^\/invite/, "Invite friends", () => "/profile"],
   [/^\/notifications/, "Notifications", () => "/home"],
   [/^\/social/, "Friends", () => "/profile"],
   [/^\/people\/[^/]+/, "Profile", () => "/people"],

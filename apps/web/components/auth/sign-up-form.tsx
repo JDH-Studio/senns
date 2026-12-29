@@ -20,6 +20,7 @@ import { GoogleSignIn } from "./google-sign-in";
 import { RegistrationLegal, useRegistrationLegal } from "./registration-legal";
 import { authHref, type AuthContext } from "./auth-navigation";
 import { safeNext } from "@/lib/utils";
+import { readInviteCookie } from "@/lib/invite";
 
 export function SignUpForm({ next, context }: { next?: string; context?: AuthContext }) {
   const legal = useRegistrationLegal();
@@ -58,7 +59,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       email: values.email,
       password: values.password,
       options: {
-        data: { username: values.username, ...registrationAcademicMetadata(values), ...legal.metadata() },
+        data: { username: values.username, ...registrationAcademicMetadata(values), ...legal.metadata(), invite_code: readInviteCookie() ?? undefined },
         emailRedirectTo: `${window.location.origin}/auth/confirm?${new URLSearchParams({ next: destination })}`,
       },
     });
