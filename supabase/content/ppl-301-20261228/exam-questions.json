@@ -1,0 +1,1424 @@
+{
+ "id": "ppl-301-exam-questions",
+ "courseCode": "PPL 301",
+ "courseLabel": "Law of Torts I",
+ "kind": "practice",
+ "title": "PPL 301 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PPL 301",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "ppl-301-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "A tort is mainly",
+   "options": [
+    "a moral wrong with no legal effect",
+    "a crime tried only by the State",
+    "a civil wrong remedied by damages",
+    "a mere breach of contract"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Tort gives a legal remedy.",
+    "1": "Torts are claimed by the injured person.",
+    "2": "Duties fixed by law.",
+    "3": "Contract duties come from agreement."
+   },
+   "solution": {
+    "text": "Duties fixed by law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The person who commits a tort is called the",
+   "options": [
+    "testator",
+    "tortfeasor",
+    "bailor",
+    "surety"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A testator makes a will.",
+    "1": "The wrongdoer.",
+    "2": "A bailor hands over goods.",
+    "3": "A surety guarantees a debt."
+   },
+   "solution": {
+    "text": "The wrongdoer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Received English law in Nigeria is fixed at",
+   "options": [
+    "1 January 1914",
+    "1 October 1960",
+    "29 May 1999",
+    "1 January 1900"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the date of amalgamation.",
+    "1": "That is the date of independence.",
+    "2": "That is when the present Constitution began.",
+    "3": "For statutes of general application."
+   },
+   "solution": {
+    "text": "For statutes of general application.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Loss without infringement of a legal right is",
+   "options": [
+    "damnum sine injuria",
+    "res ipsa loquitur",
+    "volenti non fit injuria",
+    "injuria sine damno"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No action lies.",
+    "1": "That concerns proof of negligence.",
+    "2": "That is consent to risk.",
+    "3": "That is a wrong without loss."
+   },
+   "solution": {
+    "text": "No action lies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Ashby v White shows",
+   "options": [
+    "voting is not protected",
+    "only the State may sue",
+    "a legal wrong can be actionable without loss",
+    "loss always gives a claim"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The court protected it.",
+    "1": "The voter brought the action personally.",
+    "2": "The voter case.",
+    "3": "Loss without wrong gives none."
+   },
+   "solution": {
+    "text": "The voter case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Trespass is actionable",
+   "options": [
+    "without proof of damage",
+    "only after a criminal case",
+    "only with financial loss",
+    "only with serious injury"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Per se.",
+    "1": "A civil claim stands alone.",
+    "2": "Loss is not required.",
+    "3": "Damage is not needed."
+   },
+   "solution": {
+    "text": "Per se.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "In Bradford v Pickles the court held that",
+   "options": [
+    "water cannot be owned by anyone ever",
+    "intention is never relevant",
+    "spite creates a tort",
+    "a bad motive does not make a lawful act unlawful"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The point decided was about motive.",
+    "1": "It is relevant in many torts.",
+    "2": "The claim failed because the act was lawful.",
+    "3": "Motive is usually irrelevant."
+   },
+   "solution": {
+    "text": "Motive is usually irrelevant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Rylands v Fletcher concerns",
+   "options": [
+    "liability for escape of a dangerous thing",
+    "defamation by writing",
+    "false arrest",
+    "the duty of a doctor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Strict liability.",
+    "1": "Written defamation is called libel.",
+    "2": "Unlawful restraint is called false imprisonment.",
+    "3": "That is professional negligence."
+   },
+   "solution": {
+    "text": "Strict liability.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "An employer answering for an employee's tort in the course of work is",
+   "options": [
+    "contributory negligence",
+    "vicarious liability",
+    "strict criminal liability",
+    "remoteness"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns the claimant's own fault.",
+    "1": "No personal fault needed.",
+    "2": "It is a tort rule.",
+    "3": "That concerns the limit of damage."
+   },
+   "solution": {
+    "text": "No personal fault needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "An intentional, direct application of force without justification is",
+   "options": [
+    "nuisance",
+    "assault",
+    "battery",
+    "negligence"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That concerns use of land.",
+    "1": "That is fear of force.",
+    "2": "Slight force suffices.",
+    "3": "That tort deals with careless conduct instead."
+   },
+   "solution": {
+    "text": "Slight force suffices.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Causing a person reasonably to fear immediate force is",
+   "options": [
+    "assault",
+    "defamation",
+    "conversion",
+    "battery"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No contact needed.",
+    "1": "Defamation is concerned with harm to reputation.",
+    "2": "That case is about interference with goods.",
+    "3": "Battery requires actual contact with the person."
+   },
+   "solution": {
+    "text": "No contact needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "In Stephens v Myers the defendant was liable for",
+   "options": [
+    "slander",
+    "trespass to land",
+    "assault",
+    "conversion"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No words harmed reputation.",
+    "1": "No land was involved.",
+    "2": "A clenched fist advance.",
+    "3": "No goods were involved."
+   },
+   "solution": {
+    "text": "A clenched fist advance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "In Tuberville v Savage there was no assault because",
+   "options": [
+    "the words showed no intention to strike then",
+    "the defendant was a child",
+    "no sword existed",
+    "the claimant consented"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The judges were in town.",
+    "1": "Age was not in issue.",
+    "2": "There was a sword.",
+    "3": "Consent was not the ground."
+   },
+   "solution": {
+    "text": "The judges were in town.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "False imprisonment requires",
+   "options": [
+    "a prison cell",
+    "total restraint without lawful justification",
+    "a written arrest order",
+    "physical injury"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Any place may do.",
+    "1": "Bird v Jones.",
+    "2": "An order would be a possible justification.",
+    "3": "Injury is not necessary."
+   },
+   "solution": {
+    "text": "Bird v Jones.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A person unaware of being restrained",
+   "options": [
+    "must prove injury",
+    "consents by being unaware",
+    "can never sue",
+    "may still have a claim"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is actionable without injury.",
+    "1": "Unawareness is not consent.",
+    "2": "Knowledge is not essential.",
+    "3": "Meering."
+   },
+   "solution": {
+    "text": "Meering.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "A reasonable means of escape",
+   "options": [
+    "defeats a claim of false imprisonment",
+    "turns it into battery",
+    "is irrelevant",
+    "increases damages"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The restraint is not total.",
+    "1": "Battery requires force to be applied to a person.",
+    "2": "It matters to totality.",
+    "3": "It undermines the claim."
+   },
+   "solution": {
+    "text": "The restraint is not total.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The practical joke case on intentional harm is",
+   "options": [
+    "Entick v Carrington",
+    "Wilkinson v Downton",
+    "Armory v Delamirie",
+    "Donoghue v Stevenson"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns a search.",
+    "1": "1897.",
+    "2": "That concerns a finder.",
+    "3": "Donoghue is a case about negligence."
+   },
+   "solution": {
+    "text": "1897.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Under O v Rhodes, liability needs intention to cause at least",
+   "options": [
+    "severe mental or emotional distress",
+    "property damage",
+    "slight annoyance",
+    "financial loss"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "With resulting harm.",
+    "1": "That is not the harm covered.",
+    "2": "That is too low.",
+    "3": "The tort concerns personal harm."
+   },
+   "solution": {
+    "text": "With resulting harm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Trespass to land protects mainly",
+   "options": [
+    "ownership alone",
+    "a right to vote",
+    "possession",
+    "reputation"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The owner out of possession may not be able to sue.",
+    "1": "The case is about land and not voting.",
+    "2": "A tenant may sue.",
+    "3": "Reputation is protected by the tort of defamation."
+   },
+   "solution": {
+    "text": "A tenant may sue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "In Kelsen v Imperial Tobacco there was a trespass to",
+   "options": [
+    "a stock of goods",
+    "a reputation",
+    "a person's body",
+    "airspace"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No goods were taken.",
+    "1": "No statement was made.",
+    "2": "No contact was involved.",
+    "3": "A projecting sign."
+   },
+   "solution": {
+    "text": "A projecting sign.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "In Bernstein v Skyviews the high flight for photography was",
+   "options": [
+    "not a trespass",
+    "a trespass",
+    "conversion",
+    "a battery"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Airspace not needed for ordinary use.",
+    "1": "The court found none.",
+    "2": "No goods were dealt with.",
+    "3": "No force was applied."
+   },
+   "solution": {
+    "text": "Airspace not needed for ordinary use.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Entick v Carrington concerned",
+   "options": [
+    "a jewel found by a boy",
+    "officers entering under an unlawful warrant",
+    "a snail in a bottle",
+    "a falling barrel"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The jewel and the boy are Armory v Delamirie.",
+    "1": "Trespass.",
+    "2": "That set of facts is Donoghue v Stevenson.",
+    "3": "That is Byrne v Boadle."
+   },
+   "solution": {
+    "text": "Trespass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "An honest mistake that land is one's own",
+   "options": [
+    "is generally no defence",
+    "makes it a crime",
+    "turns it into nuisance",
+    "always defeats the claim"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The entry is still a trespass.",
+    "1": "Civil liability is the issue.",
+    "2": "The entry remains a trespass despite the mistake.",
+    "3": "Mistake is rarely any excuse in trespass."
+   },
+   "solution": {
+    "text": "The entry is still a trespass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Direct intentional interference with goods in another's possession is",
+   "options": [
+    "negligence",
+    "trespass to goods",
+    "nuisance",
+    "detinue"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns careless conduct.",
+    "1": "Such as damaging a car.",
+    "2": "That concerns land use.",
+    "3": "That is refusal to return."
+   },
+   "solution": {
+    "text": "Such as damaging a car.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "In The Winkfield a bailee recovered",
+   "options": [
+    "nothing",
+    "only transport costs",
+    "only nominal damages",
+    "the full value of the goods"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The bailee actually succeeded in the claim.",
+    "1": "The award was the value.",
+    "2": "Full value was given.",
+    "3": "Holding excess for the owner."
+   },
+   "solution": {
+    "text": "Holding excess for the owner.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Dealing with goods in a way seriously inconsistent with the owner's title is",
+   "options": [
+    "conversion",
+    "trespass to land",
+    "assault",
+    "defamation"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Such as selling them.",
+    "1": "That tort protects possession of land instead.",
+    "2": "Assault is a wrong against a person.",
+    "3": "Defamation is concerned with harm to reputation."
+   },
+   "solution": {
+    "text": "Such as selling them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Detinue requires, as a rule,",
+   "options": [
+    "a criminal conviction",
+    "a sale of the goods",
+    "physical injury",
+    "a demand for return and a refusal"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The action is civil.",
+    "1": "Sale would point to conversion.",
+    "2": "Wrongful refusal to return relates to goods.",
+    "3": "Wrongful detention."
+   },
+   "solution": {
+    "text": "Wrongful detention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Armory v Delamirie concerned",
+   "options": [
+    "an advertising sign",
+    "a ginger beer bottle",
+    "a finder's title",
+    "a one-eyed workman"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The advertising sign is from Kelsen.",
+    "1": "That set of facts is Donoghue v Stevenson.",
+    "2": "A boy and a jewel.",
+    "3": "That is Paris v Stepney."
+   },
+   "solution": {
+    "text": "A boy and a jewel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Fouldes v Willoughby held that moving horses off a ferry was",
+   "options": [
+    "theft",
+    "not conversion",
+    "detinue",
+    "battery"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It was a civil action.",
+    "1": "There was no claim to them.",
+    "2": "No demand and refusal was in issue.",
+    "3": "No person was struck."
+   },
+   "solution": {
+    "text": "There was no claim to them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The first element of negligence to prove is",
+   "options": [
+    "a duty of care",
+    "a signed contract",
+    "a criminal charge",
+    "bad motive"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Then breach and damage.",
+    "1": "No contract is required.",
+    "2": "The claim is civil.",
+    "3": "A bad motive does not have to be proved."
+   },
+   "solution": {
+    "text": "Then breach and damage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The neighbour principle was stated by",
+   "options": [
+    "Baron Alderson",
+    "Lord Bridge",
+    "Lord Atkin",
+    "Lord Wilberforce"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Alderson spoke in Blyth.",
+    "1": "Lord Bridge is linked with Caparo.",
+    "2": "In Donoghue.",
+    "3": "The classic words are Atkin's."
+   },
+   "solution": {
+    "text": "In Donoghue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The Caparo test includes foreseeability, proximity and",
+   "options": [
+    "a criminal record",
+    "whether it is fair, just and reasonable",
+    "the defendant's wealth",
+    "a written agreement"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It plays no part.",
+    "1": "To impose a duty.",
+    "2": "Wealth is not part of it.",
+    "3": "No contract is needed."
+   },
+   "solution": {
+    "text": "To impose a duty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Negligence differs from trespass because negligence",
+   "options": [
+    "requires proof of damage",
+    "never involves the body",
+    "is only criminal",
+    "needs intention"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Not actionable per se.",
+    "1": "Bodily injury is common.",
+    "2": "It is a civil wrong.",
+    "3": "Negligence is about carelessness and not deliberate force."
+   },
+   "solution": {
+    "text": "Not actionable per se.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The standard of care is",
+   "options": [
+    "the defendant's best effort",
+    "that of the reasonable person",
+    "the claimant's opinion",
+    "perfection"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The test is objective.",
+    "1": "Objective.",
+    "2": "The court, not the claimant, sets the standard.",
+    "3": "Perfect care is not required."
+   },
+   "solution": {
+    "text": "Objective.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "In Bolton v Stone the club was not negligent because",
+   "options": [
+    "the risk was very small",
+    "no one was hit",
+    "cricket is illegal",
+    "the claimant consented"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Likelihood matters.",
+    "1": "A person on the road was actually struck.",
+    "2": "Playing cricket is a perfectly lawful activity.",
+    "3": "That was not the basis."
+   },
+   "solution": {
+    "text": "Likelihood matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Paris v Stepney shows that care increases with",
+   "options": [
+    "the seriousness of likely harm",
+    "the claimant's wealth",
+    "the defendant's age",
+    "the length of the contract"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "One-eyed workman.",
+    "1": "The claimant's wealth does not change the duty.",
+    "2": "Age was not the point.",
+    "3": "Contract length is irrelevant."
+   },
+   "solution": {
+    "text": "One-eyed workman.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The professional standard is associated with",
+   "options": [
+    "Ashby v White",
+    "Bolam v Friern Hospital",
+    "Kirk v Gregory",
+    "Smith v Leech Brain"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ashby v White is about infringement of a right.",
+    "1": "A responsible body of opinion.",
+    "2": "That case is about interference with goods.",
+    "3": "Smith v Leech Brain is about remoteness of damage."
+   },
+   "solution": {
+    "text": "A responsible body of opinion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Res ipsa loquitur means",
+   "options": [
+    "no wrong without loss",
+    "to a willing person no injury is done",
+    "let the buyer beware",
+    "the thing speaks for itself"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is another idea.",
+    "1": "That phrase is volenti non fit injuria.",
+    "2": "That is caveat emptor.",
+    "3": "An inference of negligence."
+   },
+   "solution": {
+    "text": "An inference of negligence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Res ipsa loquitur does not apply where",
+   "options": [
+    "the accident is unusual",
+    "the claimant is injured",
+    "the defendant controls the thing",
+    "the cause of the accident is fully known"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An unusual accident makes the inference stronger.",
+    "1": "Injury is usual in such claims.",
+    "2": "The defendant's control is what supports the inference.",
+    "3": "Decide on the facts."
+   },
+   "solution": {
+    "text": "Decide on the facts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The usual test of factual causation is",
+   "options": [
+    "thin skull",
+    "but for",
+    "neighbour",
+    "the reasonable man"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns extent of harm.",
+    "1": "Barnett.",
+    "2": "The neighbour principle is about duty of care.",
+    "3": "The reasonable person test is used for breach."
+   },
+   "solution": {
+    "text": "Barnett.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "The Wagon Mound (No 1) held liability depends on",
+   "options": [
+    "all direct consequences",
+    "the defendant's motive",
+    "the claimant's insurance",
+    "foreseeability of the kind of damage"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That was Re Polemis.",
+    "1": "Motive is not the test.",
+    "2": "Whether the claimant is insured has no bearing.",
+    "3": "Privy Council."
+   },
+   "solution": {
+    "text": "Privy Council.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Hughes v Lord Advocate shows that",
+   "options": [
+    "children can never recover",
+    "only exact events count",
+    "the precise way harm occurs need not be foreseen",
+    "lamps are dangerous things under Rylands"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The injured boy did recover damages.",
+    "1": "The case rejects that.",
+    "2": "The kind of harm was.",
+    "3": "The claim was in negligence."
+   },
+   "solution": {
+    "text": "The kind of harm was.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Under the thin skull rule the defendant",
+   "options": [
+    "takes the victim as found",
+    "must be warned in advance",
+    "is never liable for disease",
+    "is liable only for average injury"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Smith v Leech Brain.",
+    "1": "No warning is needed.",
+    "2": "The case allowed it.",
+    "3": "The defendant pays even for unusually severe harm."
+   },
+   "solution": {
+    "text": "Smith v Leech Brain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Ordinary grief without psychiatric illness",
+   "options": [
+    "is always compensated",
+    "counts as battery",
+    "is generally not recoverable",
+    "is a form of special damage"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Grief alone is not enough.",
+    "1": "No force is applied.",
+    "2": "A recognised illness is required.",
+    "3": "It is not calculable loss."
+   },
+   "solution": {
+    "text": "A recognised illness is required.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A secondary victim in Alcock must be near the event or",
+   "options": [
+    "its immediate aftermath",
+    "be a stranger to the victim",
+    "hear of it months later",
+    "read of it in a newspaper only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Perceived directly.",
+    "1": "A close tie is required.",
+    "2": "That is too remote.",
+    "3": "Their own senses are required."
+   },
+   "solution": {
+    "text": "Perceived directly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Contributory negligence today generally",
+   "options": [
+    "is a crime",
+    "increases damages",
+    "always defeats the claim",
+    "reduces damages by the claimant's share"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a defence in civil claims.",
+    "1": "It works against the claimant.",
+    "2": "That was the old common law.",
+    "3": "Under statutes."
+   },
+   "solution": {
+    "text": "Under statutes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Medical bills and lost earnings to trial are",
+   "options": [
+    "general damages",
+    "exemplary damages",
+    "special damages",
+    "nominal damages"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Those are assessed by the court.",
+    "1": "Those punish certain conduct.",
+    "2": "Plead and prove.",
+    "3": "Those are token sums."
+   },
+   "solution": {
+    "text": "Plead and prove.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The duty to mitigate requires the claimant to",
+   "options": [
+    "sue within one day",
+    "prove motive",
+    "take reasonable steps to limit loss",
+    "accept any offer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No such limit exists here.",
+    "1": "Motive is not needed.",
+    "2": "Not allow it to grow.",
+    "3": "Only reasonable steps are needed."
+   },
+   "solution": {
+    "text": "Not allow it to grow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "An occupier is one who",
+   "options": [
+    "only visits them",
+    "has sufficient control of the premises",
+    "is always the legal owner",
+    "pays rates only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A visitor is an entrant.",
+    "1": "Wheat v Lacon.",
+    "2": "Ownership is not essential.",
+    "3": "Payment is not the test."
+   },
+   "solution": {
+    "text": "Wheat v Lacon.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A social guest was classed at common law as a",
+   "options": [
+    "licensee",
+    "trespasser",
+    "bailee",
+    "invitee on business"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Warned of known concealed dangers.",
+    "1": "A guest has permission.",
+    "2": "A bailee holds goods.",
+    "3": "There is no business interest."
+   },
+   "solution": {
+    "text": "Warned of known concealed dangers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The duty to trespassers of common humanity was recognised in",
+   "options": [
+    "Addie v Dumbreck",
+    "Caparo v Dickman",
+    "Indermaur v Dames",
+    "British Railways Board v Herrington"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That case set a much narrower duty.",
+    "1": "That concerns duty of care generally.",
+    "2": "That case states the duty owed to invitees.",
+    "3": "1972."
+   },
+   "solution": {
+    "text": "1972.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "The Occupiers' Liability Act 1957 of England",
+   "options": [
+    "abolished negligence",
+    "is part of the Nigerian Constitution",
+    "does not apply in Nigeria as such",
+    "applies in every state"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It deals with occupiers.",
+    "1": "It is an English Act.",
+    "2": "It post-dates 1900.",
+    "3": "It was not received."
+   },
+   "solution": {
+    "text": "It post-dates 1900.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "A claimant who freely accepts a known risk may be met by the defence of",
+   "options": [
+    "volenti non fit injuria",
+    "damnum sine injuria",
+    "res ipsa loquitur",
+    "ultra vires"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Consent.",
+    "1": "That concerns loss without wrong.",
+    "2": "That helps prove negligence.",
+    "3": "That concerns acting beyond powers."
+   },
+   "solution": {
+    "text": "Consent.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Remedies for continuing trespass may include",
+   "options": [
+    "automatic transfer of title",
+    "imprisonment of the trespasser in the civil suit",
+    "a fine paid to the claimant by the police",
+    "damages and an injunction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Trespass gives no title.",
+    "1": "A civil court awards civil remedies.",
+    "2": "The police pay nothing.",
+    "3": "To stop it."
+   },
+   "solution": {
+    "text": "To stop it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Lawful arrest is to false imprisonment",
+   "options": [
+    "an element",
+    "a defence",
+    "irrelevant",
+    "a form of damage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It defeats the claim.",
+    "1": "Justification.",
+    "2": "Lawfulness of the arrest is very important.",
+    "3": "It is not a loss."
+   },
+   "solution": {
+    "text": "Justification.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Self-defence against a battery permits",
+   "options": [
+    "any force whatever",
+    "force after the danger ends",
+    "no force at all",
+    "reasonable force"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Force must be proportionate.",
+    "1": "Force used afterwards is retaliation, not defence.",
+    "2": "Reasonable force is allowed.",
+    "3": "No more than needed."
+   },
+   "solution": {
+    "text": "No more than needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Wheel-clamping a car without authority may be",
+   "options": [
+    "trespass to goods",
+    "libel",
+    "assault",
+    "nuisance only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Direct interference.",
+    "1": "Libel needs a published statement, and none is made.",
+    "2": "No person is threatened.",
+    "3": "The act is direct to the goods."
+   },
+   "solution": {
+    "text": "Direct interference.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Murray v Ministry of Defence approved the view that",
+   "options": [
+    "only prisons can detain",
+    "knowledge is always essential",
+    "arrest is never a defence",
+    "a person may be falsely imprisoned without knowing it"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Any place of restraint may suffice.",
+    "1": "The case rejected that requirement.",
+    "2": "Lawful arrest can justify restraint.",
+    "3": "Following Meering."
+   },
+   "solution": {
+    "text": "Following Meering.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "In Jones v Livox Quarries the worker's damages were affected by",
+   "options": [
+    "remoteness of a nervous shock",
+    "volenti as a complete bar",
+    "contributory negligence",
+    "the lack of any contract"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No psychiatric claim was involved.",
+    "1": "The court treated it as shared fault.",
+    "2": "The worker rode on the back of a vehicle.",
+    "3": "An employment contract did exist."
+   },
+   "solution": {
+    "text": "The worker rode on the back of a vehicle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Special rules on nervous shock distinguish primary victims from",
+   "options": [
+    "tortfeasors",
+    "occupiers",
+    "bailees",
+    "secondary victims"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These are the wrongdoers, not victims.",
+    "1": "Occupiers are the people who control premises.",
+    "2": "Bailees hold another's goods.",
+    "3": "Those who witness harm to another."
+   },
+   "solution": {
+    "text": "Those who witness harm to another.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Negligence in a manufacturer to the final consumer was established in",
+   "options": [
+    "Fouldes v Willoughby",
+    "Robinson v Balmain",
+    "Donoghue v Stevenson",
+    "Kirk v Gregory"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That case is about horses put off a ferry.",
+    "1": "That concerns ferry terms.",
+    "2": "No contract needed.",
+    "3": "That concerns goods moved."
+   },
+   "solution": {
+    "text": "No contract needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q62",
+   "type": "written",
+   "prompt": "Define a tort and distinguish it from a crime and a breach of contract.",
+   "marks": 10,
+   "rubric": "Civil wrong, source of duty, parties, remedy, standard of proof.",
+   "solution": {
+    "text": "Civil wrong, source of duty, parties, remedy, standard of proof.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q63",
+   "type": "written",
+   "prompt": "Distinguish assault, battery and false imprisonment with cases.",
+   "marks": 12,
+   "rubric": "Definitions, Collins v Wilcock, Stephens v Myers, Bird v Jones, Meering, defences.",
+   "solution": {
+    "text": "Definitions, Collins v Wilcock, Stephens v Myers, Bird v Jones, Meering, defences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q64",
+   "type": "written",
+   "prompt": "Compare trespass to goods, conversion and detinue.",
+   "marks": 12,
+   "rubric": "Elements of each, possession, demand and refusal, remedies.",
+   "solution": {
+    "text": "Elements of each, possession, demand and refusal, remedies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain duty of care with reference to Donoghue v Stevenson and Caparo.",
+   "marks": 12,
+   "rubric": "Neighbour principle, three-part test, categories, policy limits.",
+   "solution": {
+    "text": "Neighbour principle, three-part test, categories, policy limits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q66",
+   "type": "written",
+   "prompt": "Discuss how breach is decided and the role of res ipsa loquitur.",
+   "marks": 12,
+   "rubric": "Reasonable person, factors, professional standard, inference.",
+   "solution": {
+    "text": "Reasonable person, factors, professional standard, inference.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ppl-301-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain the categories of entrants and duties of an occupier.",
+   "marks": 12,
+   "rubric": "Contractual entrants, invitees, licensees, trespassers, Herrington, state law.",
+   "solution": {
+    "text": "Contractual entrants, invitees, licensees, trespassers, Herrington, state law.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
