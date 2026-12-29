@@ -1,0 +1,1781 @@
+[
+ {
+  "logical_key": "phy102-m3-l1-20261228",
+  "course_code": "PHY 102",
+  "module_position": 3,
+  "module_title": "Electric forces, fields and potential",
+  "lesson_position": 1,
+  "title": "Superposing Coulomb forces",
+  "objective": "Add electric forces from several charges.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Superposition"
+   },
+   {
+    "type": "paragraph",
+    "text": "The force on a charge from several others is the vector sum of the forces each would exert alone."
+   },
+   {
+    "type": "equation",
+    "expression": "F=k\\frac{|q_1q_2|}{r^{2}},\\qquad k=9\\times 10^{9}\\ \\mathrm{N\\,m^2\\,C^{-2}}",
+    "reading": "Like charges repel and unlike charges attract."
+   },
+   {
+    "type": "worked_example",
+    "title": "Charges on a line",
+    "problem": "Charge B (+1 µC) is 0.3 m from A (+2 µC) and 0.3 m from C (−2 µC), between them. Find the net force on B.",
+    "steps": [
+     {
+      "calculation": "9\\times 10^{9}\\times \\frac{2\\times 10^{-6}\\times 1\\times 10^{-6}}{0.09}=0.2",
+      "explanation": "Force from each, in N."
+     },
+     {
+      "calculation": "0.2+0.2=0.4",
+      "explanation": "A pushes B away from A and C pulls it towards C: the same direction."
+     }
+    ],
+    "answer": "0.4\\ \\mathrm{N}\\ \\text{towards C}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Use the sizes of the charges for the size of the force, and decide the direction from the signs."
+   },
+   {
+    "type": "paragraph",
+    "text": "Coulomb's law gives the size of the force between two point charges as k times the product of the charges divided by the square of the distance, where k is about 9 × 10⁹ N m² C⁻². Like charges repel and unlike charges attract, along the line joining them."
+   },
+   {
+    "type": "paragraph",
+    "text": "When more than two charges are present, work out the force from each one separately, as if the others were not there, and then add the forces as vectors. This is the principle of superposition. For charges in a straight line, choose one direction as positive and give each force a sign. For charges at the corners of a triangle or square, resolve each force into x and y components before adding. Symmetry often saves work, because equal and opposite parts cancel. Convert microcoulombs to coulombs by multiplying by 10⁻⁶, and use the distance between the two charges concerned."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Two equal positive charges sit at equal distances on both sides of a third charge. The net force on the middle charge is",
+    "options": [
+     "doubled",
+     "zero",
+     "towards the left",
+     "infinite"
+    ],
+    "correct_index": 1,
+    "explanation": "The equal forces cancel.",
+    "option_explanations": {
+     "0": "Equal pushes from opposite sides cancel rather than add together.",
+     "1": "The equal forces cancel.",
+     "2": "Neither side is stronger, so there is no leftward force.",
+     "3": "The forces are finite because the charges are some distance apart."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Find each force, then add them as vectors."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Superposition principle?",
+    "back": "Total force is the vector sum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Value of k?",
+    "back": "9 × 10⁹ N m² C⁻².",
+    "tag": "focus"
+   },
+   {
+    "front": "Unlike charges?",
+    "back": "Attract.",
+    "tag": "focus"
+   },
+   {
+    "front": "Force when distance doubles?",
+    "back": "A quarter.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of charge?",
+    "back": "Coulomb.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m3-l2-20261228",
+  "course_code": "PHY 102",
+  "module_position": 3,
+  "module_title": "Electric forces, fields and potential",
+  "lesson_position": 2,
+  "title": "Electric flux and Gauss's law",
+  "objective": "Use Gauss's law for simple symmetric charge distributions.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Flux"
+   },
+   {
+    "type": "paragraph",
+    "text": "Electric flux measures how much field passes through a surface. For a uniform field through a flat area at angle θ to the normal:"
+   },
+   {
+    "type": "equation",
+    "expression": "\\Phi=EA\\cos\\theta",
+    "reading": "Flux equals field times area times the cosine of the angle."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gauss's law"
+   },
+   {
+    "type": "equation",
+    "expression": "\\Phi_{closed}=\\frac{Q_{enclosed}}{\\varepsilon_0}",
+    "reading": "ε₀ = 8.85 × 10⁻¹² F/m."
+   },
+   {
+    "type": "paragraph",
+    "text": "Outside a charged sphere the field is the same as if all the charge were at the centre. Inside a charged hollow conductor the field is zero."
+   },
+   {
+    "type": "worked_example",
+    "title": "Flux from a charge",
+    "problem": "A closed surface encloses 17.7 pC. Find the flux through it.",
+    "steps": [
+     {
+      "calculation": "\\frac{17.7\\times 10^{-12}}{8.85\\times 10^{-12}}=2",
+      "explanation": "In N m² C⁻¹."
+     }
+    ],
+    "answer": "2\\ \\mathrm{N\\,m^2\\,C^{-1}}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Lightning safety",
+    "text": "A car's metal body acts as a shield: in a storm the field inside is small."
+   },
+   {
+    "type": "paragraph",
+    "text": "Electric flux measures how much field passes through a surface. For a uniform field it is the field strength times the area times the cosine of the angle between the field and the normal, the line at right angles to the surface. It is greatest when the surface faces the field squarely and zero when the field runs along the surface."
+   },
+   {
+    "type": "paragraph",
+    "text": "Gauss's law states that the total flux through any closed surface equals the charge enclosed divided by ε₀. Charges outside send as many field lines in as out, so they add nothing to the total. The law is most useful when there is symmetry: for a sphere, a long charged line or a large flat sheet. It shows that the excess charge on a conductor at rest sits on its outer surface and that the field inside is zero, which is why a metal case or a car body screens what is inside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The total flux through a closed surface with no charge inside is",
+    "options": [
+     "zero",
+     "infinite",
+     "Q/ε₀ with Q outside",
+     "negative"
+    ],
+    "correct_index": 0,
+    "explanation": "As much leaves as enters.",
+    "option_explanations": {
+     "0": "As much leaves as enters.",
+     "1": "With no charge inside, the total flux cannot be infinite.",
+     "2": "Outside charges add no net flux.",
+     "3": "A negative total would need negative charge inside the surface."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Net flux out of a closed surface depends only on the charge inside."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Gauss's law?",
+    "back": "Flux = Q_enclosed/ε₀.",
+    "tag": "focus"
+   },
+   {
+    "front": "Flux formula for uniform field?",
+    "back": "EA cos θ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Field inside a hollow conductor?",
+    "back": "Zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Value of ε₀?",
+    "back": "8.85 × 10⁻¹² F/m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Charge outside a closed surface adds?",
+    "back": "No net flux.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m3-l3-20261228",
+  "course_code": "PHY 102",
+  "module_position": 3,
+  "module_title": "Electric forces, fields and potential",
+  "lesson_position": 3,
+  "title": "Electric potential and potential energy",
+  "objective": "Calculate potential, potential difference and work on charges.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Potential"
+   },
+   {
+    "type": "paragraph",
+    "text": "The potential at a point is the work done per unit charge in bringing a small positive charge there from far away."
+   },
+   {
+    "type": "equation",
+    "expression": "V=\\frac{kQ}{r},\\qquad W=q\\,\\Delta V,\\qquad E=\\frac{V}{d}",
+    "reading": "E = V/d applies to a uniform field between parallel plates."
+   },
+   {
+    "type": "worked_example",
+    "title": "Point charge",
+    "problem": "Find V at 0.5 m from a 5 nC charge.",
+    "steps": [
+     {
+      "calculation": "\\frac{9\\times 10^{9}\\times 5\\times 10^{-9}}{0.5}=90",
+      "explanation": "In volts."
+     }
+    ],
+    "answer": "90\\ \\mathrm{V}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Plates",
+    "problem": "Plates 2 mm apart have a p.d. of 12 V. Find the field.",
+    "steps": [
+     {
+      "calculation": "\\frac{12}{0.002}=6000",
+      "explanation": "E in V/m."
+     }
+    ],
+    "answer": "6000\\ \\mathrm{V\\,m^{-1}}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Scalar",
+    "text": "Potential is a scalar, so potentials from several charges add as numbers, with their signs."
+   },
+   {
+    "type": "paragraph",
+    "text": "The potential at a point is the work done per unit positive charge in bringing a small test charge there from very far away, where the potential is taken as zero. It is measured in volts, which are joules per coulomb. Potential is a scalar, so the potentials from several charges are simply added, with their signs, which is easier than adding fields."
+   },
+   {
+    "type": "paragraph",
+    "text": "The potential difference between two points is the work needed per coulomb to move charge between them, so W = qV. A positive charge released from rest moves towards lower potential, while an electron moves towards higher potential. Surfaces joining points of equal potential are called equipotentials; no work is done in moving along one, and field lines cross them at right angles. An electron volt, the energy gained by an electron through one volt, is 1.6 × 10⁻¹⁹ J."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The work to move 2 C through 6 V is",
+    "options": [
+     "3 J",
+     "12 J",
+     "8 J",
+     "4 J"
+    ],
+    "correct_index": 1,
+    "explanation": "W = qV.",
+    "option_explanations": {
+     "0": "This divides voltage by charge instead of multiplying them together.",
+     "1": "W = qV.",
+     "2": "This adds the charge and the voltage instead of multiplying.",
+     "3": "Two times six is twelve joules, not four joules."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Potential is work per unit charge; the field points from high to low potential."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "V of a point charge?",
+    "back": "kQ/r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Work and p.d.?",
+    "back": "W = qΔV.",
+    "tag": "focus"
+   },
+   {
+    "front": "Field between plates?",
+    "back": "V/d.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is potential a vector?",
+    "back": "No, scalar.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of potential?",
+    "back": "Volt.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m4-l1-20261228",
+  "course_code": "PHY 102",
+  "module_position": 4,
+  "module_title": "Current and direct-current circuits",
+  "lesson_position": 1,
+  "title": "Current, resistance and resistivity",
+  "objective": "Relate current, charge, resistance and the wire's shape.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Current"
+   },
+   {
+    "type": "equation",
+    "expression": "I=\\frac{Q}{t}",
+    "reading": "Ampere: one coulomb per second."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ohm's law"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a metal conductor at constant temperature, the current is proportional to the potential difference: V = IR."
+   },
+   {
+    "type": "equation",
+    "expression": "R=\\frac{\\rho L}{A}",
+    "reading": "ρ is the resistivity, L the length and A the cross-section area."
+   },
+   {
+    "type": "worked_example",
+    "title": "Charge in a minute",
+    "problem": "A current of 0.5 A flows for 60 s. Find the charge.",
+    "steps": [
+     {
+      "calculation": "0.5\\times 60=30",
+      "explanation": "In coulombs."
+     }
+    ],
+    "answer": "30\\ \\mathrm{C}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Wire",
+    "problem": "Find R for L = 10 m, A = 1 × 10⁻⁶ m², ρ = 1.7 × 10⁻⁸ Ω m.",
+    "steps": [
+     {
+      "calculation": "\\frac{1.7\\times 10^{-8}\\times 10}{1\\times 10^{-6}}=0.17",
+      "explanation": "In ohms."
+     }
+    ],
+    "answer": "0.17\\ \\Omega"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Thick cables",
+    "text": "Heavy appliances use thick wires because a larger area means less resistance and less heating."
+   },
+   {
+    "type": "paragraph",
+    "text": "Current is the rate of flow of charge, I = Q/t. In a metal the moving charges are electrons, which drift slowly from the negative to the positive terminal, while conventional current is drawn from positive to negative. An ammeter measures current and is connected in series; a voltmeter measures potential difference and is connected across the component."
+   },
+   {
+    "type": "paragraph",
+    "text": "Resistance is potential difference divided by current. For a uniform wire, R = ρL/A, where ρ is the resistivity of the material, L the length and A the cross-sectional area. So a long thin wire resists more than a short thick one. Resistivity belongs to the material and does not depend on the wire's shape. In metals it rises with temperature because vibrating atoms scatter electrons more often, while in semiconductors it usually falls as more charge carriers are freed."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Doubling a wire's length (same area and material) makes R",
+    "options": [
+     "half",
+     "double",
+     "four times",
+     "the same"
+    ],
+    "correct_index": 1,
+    "explanation": "R is proportional to L.",
+    "option_explanations": {
+     "0": "Resistance grows with length, so it cannot become smaller.",
+     "1": "R is proportional to L.",
+     "2": "Four times would need the length and area both to change.",
+     "3": "A longer wire gives electrons more collisions, raising resistance."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "V = IR, and R = ρL/A."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Current formula?",
+    "back": "Q/t.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ohm's law?",
+    "back": "V = IR.",
+    "tag": "focus"
+   },
+   {
+    "front": "Resistance of a wire?",
+    "back": "ρL/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of resistivity?",
+    "back": "Ω m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Thicker wire means?",
+    "back": "Less resistance.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m4-l2-20261228",
+  "course_code": "PHY 102",
+  "module_position": 4,
+  "module_title": "Current and direct-current circuits",
+  "lesson_position": 2,
+  "title": "Resistors in series and parallel",
+  "objective": "Find equivalent resistance, current and voltage in simple circuits.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Series"
+   },
+   {
+    "type": "paragraph",
+    "text": "The same current flows through each and the voltages add."
+   },
+   {
+    "type": "equation",
+    "expression": "R=R_1+R_2+\\dots",
+    "reading": "Add the resistances."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parallel"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each has the same voltage and the currents add."
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{1}{R}=\\frac{1}{R_1}+\\frac{1}{R_2}+\\dots",
+    "reading": "Add the reciprocals, then invert."
+   },
+   {
+    "type": "worked_example",
+    "title": "Mixed circuit",
+    "problem": "A 2 Ω resistor is in series with 6 Ω and 3 Ω in parallel across 12 V. Find the current from the battery.",
+    "steps": [
+     {
+      "calculation": "\\frac{6\\times 3}{6+3}=2",
+      "explanation": "Parallel pair, in Ω."
+     },
+     {
+      "calculation": "2+2=4",
+      "explanation": "Total."
+     },
+     {
+      "calculation": "\\frac{12}{4}=3",
+      "explanation": "Current in A."
+     }
+    ],
+    "answer": "3\\ \\mathrm{A}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check",
+    "text": "A parallel combination is always smaller than the smallest resistor in it."
+   },
+   {
+    "type": "paragraph",
+    "text": "In series, components sit one after another on a single path. The same current passes through each, the potential differences add up to the supply voltage, and the total resistance is the sum, so it is larger than any one of them. If one bulb breaks, the whole chain goes out."
+   },
+   {
+    "type": "paragraph",
+    "text": "In parallel, components are joined between the same two points. Each has the full voltage across it, the currents add up, and the reciprocal of the total resistance is the sum of the reciprocals. The total is smaller than the smallest branch, because each new branch gives charge another way through. For two resistors, the total is the product divided by the sum. Household sockets are wired in parallel, so each appliance receives the mains voltage and can be switched on its own. Simplify mixed circuits one group at a time, starting from the innermost."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Two 8 Ω resistors in parallel give",
+    "options": [
+     "16 Ω",
+     "4 Ω",
+     "8 Ω",
+     "64 Ω"
+    ],
+    "correct_index": 1,
+    "explanation": "Half of one.",
+    "option_explanations": {
+     "0": "Sixteen ohms is the total when they are joined in series.",
+     "1": "Half of one.",
+     "2": "Parallel paths always give less than either single resistor.",
+     "3": "This multiplies the values but forgets to divide by sum."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Series adds resistances; parallel adds reciprocals."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Series resistance?",
+    "back": "Sum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel rule?",
+    "back": "1/R = sum of 1/R.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the same in series?",
+    "back": "Current.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the same in parallel?",
+    "back": "Voltage.",
+    "tag": "focus"
+   },
+   {
+    "front": "Two 6 Ω in parallel?",
+    "back": "3 Ω.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m4-l3-20261228",
+  "course_code": "PHY 102",
+  "module_position": 4,
+  "module_title": "Current and direct-current circuits",
+  "lesson_position": 3,
+  "title": "EMF, internal resistance and Kirchhoff's rules",
+  "objective": "Analyse circuits with a real cell and apply Kirchhoff's laws.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Real cells"
+   },
+   {
+    "type": "paragraph",
+    "text": "The e.m.f. ε is the energy supplied per coulomb. A real cell has internal resistance r, so the terminal voltage is less than ε when current flows."
+   },
+   {
+    "type": "equation",
+    "expression": "I=\\frac{\\varepsilon}{R+r},\\qquad V=\\varepsilon-Ir",
+    "reading": "Current from the cell, and the voltage left at its terminals."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kirchhoff's rules"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Junction rule: current into a junction equals current out (conservation of charge).",
+     "Loop rule: the sum of e.m.f.s equals the sum of the p.d.s around any closed loop (conservation of energy)."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Terminal voltage",
+    "problem": "A 9 V cell with r = 1 Ω drives a 8 Ω resistor. Find I and V.",
+    "steps": [
+     {
+      "calculation": "\\frac{9}{8+1}=1",
+      "explanation": "Current in A."
+     },
+     {
+      "calculation": "9-1\\times 1=8",
+      "explanation": "Terminal voltage."
+     }
+    ],
+    "answer": "I=1\\ \\mathrm{A},\\ V=8\\ \\mathrm{V}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Car headlights",
+    "text": "Headlights dim while the starter runs, because the large current drops voltage across the battery's internal resistance."
+   },
+   {
+    "type": "paragraph",
+    "text": "The electromotive force of a source is the energy it gives to each coulomb of charge, measured in volts. A real cell has internal resistance r, so some of that energy is spent inside the cell. With external resistance R, the current is E divided by (R + r), and the terminal voltage is E − Ir. When no current flows, the terminal voltage equals the e.m.f., which explains why a weak battery can read well on a meter and still fail under load."
+   },
+   {
+    "type": "paragraph",
+    "text": "Kirchhoff's junction rule says that the total current into a junction equals the total current out. His loop rule says that round any closed loop the sum of the e.m.f.s equals the sum of the potential drops. To solve a network, label each current with a direction, write the equations and solve them. A negative answer simply means the current flows the other way."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The junction rule comes from conservation of",
+    "options": [
+     "energy",
+     "charge",
+     "momentum",
+     "mass"
+    ],
+    "correct_index": 1,
+    "explanation": "Charge cannot pile up.",
+    "option_explanations": {
+     "0": "Conservation of energy gives the loop rule, not junctions.",
+     "1": "Charge cannot pile up.",
+     "2": "Momentum plays no part in adding up circuit currents.",
+     "3": "Mass is not what is being counted at a junction."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Terminal voltage is ε − Ir; currents balance at junctions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Terminal voltage?",
+    "back": "ε − Ir.",
+    "tag": "focus"
+   },
+   {
+    "front": "Junction rule?",
+    "back": "Current in equals current out.",
+    "tag": "focus"
+   },
+   {
+    "front": "Loop rule?",
+    "back": "e.m.f. equals sum of p.d.s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of e.m.f.?",
+    "back": "Volt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why does V drop under load?",
+    "back": "Internal resistance.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m4-l4-20261228",
+  "course_code": "PHY 102",
+  "module_position": 4,
+  "module_title": "Current and direct-current circuits",
+  "lesson_position": 4,
+  "title": "Electrical energy and power",
+  "objective": "Calculate power, energy and the cost of electricity.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Power"
+   },
+   {
+    "type": "equation",
+    "expression": "P=VI=I^{2}R=\\frac{V^{2}}{R}",
+    "reading": "Watt."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Energy"
+   },
+   {
+    "type": "equation",
+    "expression": "E=Pt",
+    "reading": "One kilowatt-hour (kWh) is 1000 W for one hour, or 3.6 × 10⁶ J."
+   },
+   {
+    "type": "worked_example",
+    "title": "Iron",
+    "problem": "A 1000 W iron is used for 3 hours. Find the energy in kWh and the cost at ₦200 per kWh.",
+    "steps": [
+     {
+      "calculation": "1\\times 3=3",
+      "explanation": "kWh."
+     },
+     {
+      "calculation": "3\\times 200=600",
+      "explanation": "Cost in naira."
+     }
+    ],
+    "answer": "3\\ \\mathrm{kWh},\\ \\text{600 naira}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Fuses",
+    "text": "A fuse melts when the current is too large and breaks the circuit."
+   },
+   {
+    "type": "paragraph",
+    "text": "Power is the rate at which energy is changed. For an electrical component it is P = IV, and with Ohm's law this also gives I²R and V²/R. Energy used is power times time, in joules when power is in watts and time in seconds."
+   },
+   {
+    "type": "paragraph",
+    "text": "Electricity bills use the kilowatt-hour, the energy used by a 1 kW appliance in one hour, equal to 3.6 million joules. To find a cost, multiply the power in kilowatts by the hours to get the units, then multiply by the price of a unit. Heating appliances such as irons, kettles and cookers use far more energy than lamps or phone chargers. A fuse or circuit breaker is chosen a little above the normal working current, and it is placed in the live wire so that a fault disconnects the appliance from the supply. The earth wire protects the user if the metal case becomes live."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A 12 V lamp draws 2 A. Its power is",
+    "options": [
+     "6 W",
+     "24 W",
+     "14 W",
+     "48 W"
+    ],
+    "correct_index": 1,
+    "explanation": "P = VI.",
+    "option_explanations": {
+     "0": "This divides voltage by current, which gives the resistance.",
+     "1": "P = VI.",
+     "2": "This adds volts and amperes, which is not allowed.",
+     "3": "Power is 12 times 2, which is only 24 watts."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Power is VI; energy is power times time."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Power formulas?",
+    "back": "VI, I²R, V²/R.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a kWh?",
+    "back": "3.6 × 10⁶ J.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of power?",
+    "back": "Watt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Job of a fuse?",
+    "back": "Break the circuit on excess current.",
+    "tag": "focus"
+   },
+   {
+    "front": "Heating in a resistor?",
+    "back": "I²Rt.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m5-l1-20261228",
+  "course_code": "PHY 102",
+  "module_position": 5,
+  "module_title": "Magnetism",
+  "lesson_position": 1,
+  "title": "Magnetic fields and the force on moving charges",
+  "objective": "Find the force on a charge moving in a magnetic field.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Magnetic field"
+   },
+   {
+    "type": "paragraph",
+    "text": "Magnetic field lines run from the north pole to the south pole outside a magnet. The field B is measured in tesla (T)."
+   },
+   {
+    "type": "equation",
+    "expression": "F=qvB\\sin\\theta",
+    "reading": "θ is between velocity and field. The force is at right angles to both."
+   },
+   {
+    "type": "paragraph",
+    "text": "A charge moving at right angles to a uniform field goes in a circle of radius r = mv/(qB). A magnetic force does no work, so the speed does not change."
+   },
+   {
+    "type": "worked_example",
+    "title": "Force on a particle",
+    "problem": "A charge of 2 µC moves at 3 × 10⁵ m/s at 90° to a 0.5 T field. Find the force.",
+    "steps": [
+     {
+      "calculation": "2\\times 10^{-6}\\times 3\\times 10^{5}\\times 0.5=0.3",
+      "explanation": "In N."
+     }
+    ],
+    "answer": "0.3\\ \\mathrm{N}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Northern lights",
+    "text": "Charged particles from the Sun are guided by Earth's field towards the poles, where they make the air glow."
+   },
+   {
+    "type": "paragraph",
+    "text": "A magnetic field is produced by magnets and by moving charges. Its strength, the magnetic flux density B, is measured in tesla. A charge q moving with speed v at an angle θ to the field feels a force F = qvB sin θ. There is no force on a charge at rest or on one moving along the field lines."
+   },
+   {
+    "type": "paragraph",
+    "text": "The force is at right angles to both the velocity and the field, so it changes the direction of motion but not the speed, and does no work. A charge entering a uniform field at right angles therefore moves in a circle, with qvB providing the centripetal force, so the radius is mv divided by qB. Faster or heavier particles make wider circles, which is used in mass spectrometers. For a negative charge the force is opposite to that on a positive one."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A charge moves parallel to a magnetic field. The magnetic force on it is",
+    "options": [
+     "maximum",
+     "zero",
+     "qvB",
+     "along the field"
+    ],
+    "correct_index": 1,
+    "explanation": "There is no sideways part.",
+    "option_explanations": {
+     "0": "The force is greatest at right angles, not when parallel.",
+     "1": "There is no sideways part.",
+     "2": "That value applies only when motion is at right angles.",
+     "3": "Magnetic force is never directed along the field lines."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "F = qvB sin θ, perpendicular to motion."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Force on a moving charge?",
+    "back": "qvB sin θ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of B?",
+    "back": "Tesla.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does magnetic force do work?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Radius of circle?",
+    "back": "mv/qB.",
+    "tag": "focus"
+   },
+   {
+    "front": "Field lines outside a magnet?",
+    "back": "North to south.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m5-l2-20261228",
+  "course_code": "PHY 102",
+  "module_position": 5,
+  "module_title": "Magnetism",
+  "lesson_position": 2,
+  "title": "Force on conductors and the motor effect",
+  "objective": "Find the force on a current-carrying wire and explain motors.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Force on a wire"
+   },
+   {
+    "type": "equation",
+    "expression": "F=BIL\\sin\\theta",
+    "reading": "B is the field, I the current, L the length."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fleming's left-hand rule gives the direction for conventional current: first finger field, second finger current, thumb motion."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Motor"
+   },
+   {
+    "type": "paragraph",
+    "text": "A coil in a magnetic field feels a turning effect. A commutator reverses the current each half turn so the coil keeps turning."
+   },
+   {
+    "type": "worked_example",
+    "title": "A wire",
+    "problem": "A 0.4 m wire carrying 5 A is at right angles to a 0.2 T field. Find the force.",
+    "steps": [
+     {
+      "calculation": "0.2\\times 5\\times 0.4=0.4",
+      "explanation": "In N."
+     }
+    ],
+    "answer": "0.4\\ \\mathrm{N}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Fans and blenders",
+    "text": "Ceiling fans and blenders use motors that work on this force."
+   },
+   {
+    "type": "paragraph",
+    "text": "A wire carrying a current in a magnetic field feels a force, because the moving charges inside it are each pushed sideways. Its size is F = BIL sin θ, where L is the length of wire in the field. It is greatest when the wire is at right angles to the field and zero when it lies along it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fleming's left-hand rule gives the direction: hold the first finger, second finger and thumb of the left hand at right angles, with the first finger along the field and the second along the current; the thumb shows the force. A coil in a field feels opposite forces on its two sides, which makes it turn. In a d.c. motor the commutator and brushes keep the turning in one direction. A stronger magnet, a larger current, more turns or a larger coil give more turning effect. Fans, pumps and blenders all use it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a simple d.c. motor, the commutator",
+    "options": [
+     "increases the field",
+     "reverses the current in the coil each half turn",
+     "reduces resistance",
+     "makes a.c. from d.c. for the mains"
+    ],
+    "correct_index": 1,
+    "explanation": "So the turning continues.",
+    "option_explanations": {
+     "0": "The field comes from the magnets, not from the commutator.",
+     "1": "So the turning continues.",
+     "2": "It is a switching contact and is not meant to cut resistance.",
+     "3": "A motor uses d.c. and does not supply the mains."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "A current in a field feels a force BIL sin θ."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Force on a wire?",
+    "back": "BIL sin θ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fleming's left hand gives?",
+    "back": "Direction of motion.",
+    "tag": "focus"
+   },
+   {
+    "front": "Job of a commutator?",
+    "back": "Reverse coil current each half turn.",
+    "tag": "focus"
+   },
+   {
+    "front": "When is the force zero?",
+    "back": "Wire parallel to field.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of B?",
+    "back": "Tesla.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m5-l3-20261228",
+  "course_code": "PHY 102",
+  "module_position": 5,
+  "module_title": "Magnetism",
+  "lesson_position": 3,
+  "title": "Fields made by currents",
+  "objective": "Find the field of a long wire and a solenoid with Ampère's law.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Currents make fields"
+   },
+   {
+    "type": "paragraph",
+    "text": "A current has a magnetic field around it. The right-hand grip rule: thumb along the current, fingers curl with the field."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ampère's law"
+   },
+   {
+    "type": "equation",
+    "expression": "\\oint \\vec B\\cdot d\\vec l=\\mu_0 I_{enc},\\qquad \\mu_0=4\\pi\\times 10^{-7}\\ \\mathrm{T\\,m/A}",
+    "reading": "The sum of B around a loop equals mu zero times the current inside."
+   },
+   {
+    "type": "equation",
+    "expression": "B_{wire}=\\frac{\\mu_0 I}{2\\pi r},\\qquad B_{solenoid}=\\mu_0 nI",
+    "reading": "n is turns per metre."
+   },
+   {
+    "type": "worked_example",
+    "title": "Long wire",
+    "problem": "Find B at 0.02 m from a wire carrying 10 A.",
+    "steps": [
+     {
+      "calculation": "\\frac{4\\pi\\times 10^{-7}\\times 10}{2\\pi\\times 0.02}=1\\times 10^{-4}",
+      "explanation": "In tesla."
+     }
+    ],
+    "answer": "1\\times 10^{-4}\\ \\mathrm{T}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Electromagnets",
+    "text": "A solenoid with a soft iron core makes a strong magnet that can be switched off, used to lift scrap iron."
+   },
+   {
+    "type": "paragraph",
+    "text": "Oersted found that a current deflects a nearby compass needle, showing that electric currents make magnetic fields. Round a long straight wire the field lines are circles centred on the wire. The right-hand grip rule gives their direction: point the thumb along the current and the curled fingers show the field. The strength is B = μ₀I/(2πr), so it grows with current and falls in proportion to distance."
+   },
+   {
+    "type": "paragraph",
+    "text": "A solenoid, a long coil, gives a nearly uniform field inside, B = μ₀nI, where n is the number of turns per metre, and it behaves like a bar magnet with a north and a south end. A soft iron core greatly strengthens it and makes an electromagnet that can be switched off, as used in relays, bells and cranes. Two parallel wires attract if their currents flow the same way and repel if they are opposite."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The field of a long straight wire at double the distance is",
+    "options": [
+     "double",
+     "half",
+     "a quarter",
+     "the same"
+    ],
+    "correct_index": 1,
+    "explanation": "B is proportional to 1/r.",
+    "option_explanations": {
+     "0": "The field weakens as you move away from the wire.",
+     "1": "B is proportional to 1/r.",
+     "2": "A quarter would follow an inverse square law, not this.",
+     "3": "Distance matters, because the field spreads over larger circles."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Wire: μ₀I/2πr. Solenoid: μ₀nI."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Rule for field direction?",
+    "back": "Right-hand grip.",
+    "tag": "focus"
+   },
+   {
+    "front": "Field of a long wire?",
+    "back": "μ₀I/2πr.",
+    "tag": "focus"
+   },
+   {
+    "front": "Field of a solenoid?",
+    "back": "μ₀nI.",
+    "tag": "focus"
+   },
+   {
+    "front": "Value of μ₀?",
+    "back": "4π × 10⁻⁷ T m/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Core of electromagnet?",
+    "back": "Soft iron.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m6-l1-20261228",
+  "course_code": "PHY 102",
+  "module_position": 6,
+  "module_title": "Electromagnetic induction and alternating current",
+  "lesson_position": 1,
+  "title": "Faraday's and Lenz's laws",
+  "objective": "Calculate induced e.m.f. and find the direction of induced current.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Magnetic flux"
+   },
+   {
+    "type": "equation",
+    "expression": "\\Phi=BA\\cos\\theta",
+    "reading": "Weber (Wb)."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Faraday's law"
+   },
+   {
+    "type": "equation",
+    "expression": "\\varepsilon=-N\\frac{\\Delta \\Phi}{\\Delta t}",
+    "reading": "N turns. The size of the e.m.f. is the rate of change of flux linkage."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Lenz's law"
+   },
+   {
+    "type": "paragraph",
+    "text": "The induced current flows so as to oppose the change that causes it. This follows from conservation of energy."
+   },
+   {
+    "type": "worked_example",
+    "title": "Coil",
+    "problem": "A 200-turn coil has flux falling from 0.05 Wb to 0.01 Wb in 0.2 s. Find the average e.m.f.",
+    "steps": [
+     {
+      "calculation": "\\frac{200\\times(0.05-0.01)}{0.2}=40",
+      "explanation": "In volts."
+     }
+    ],
+    "answer": "40\\ \\mathrm{V}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Generators",
+    "text": "A generator turns a coil in a field so the flux keeps changing, giving an alternating e.m.f."
+   },
+   {
+    "type": "paragraph",
+    "text": "Magnetic flux through a surface is B times the area times the cosine of the angle between the field and the normal, measured in webers. Flux linkage is the flux multiplied by the number of turns of the coil. Faraday found that an e.m.f. is induced only while this linkage is changing: move a magnet, change the current in a nearby coil, rotate the coil or change its area."
+   },
+   {
+    "type": "paragraph",
+    "text": "The size of the average e.m.f. is the change in flux linkage divided by the time taken, so faster changes and more turns give larger values. Lenz's law says the induced current flows in the direction that opposes the change producing it. This is why you must do work to push a magnet into a closed coil, in agreement with conservation of energy. Generators, induction cookers, microphones and wireless chargers all depend on this effect."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Pushing a north pole into a coil, the near face of the coil becomes",
+    "options": [
+     "a south pole",
+     "a north pole",
+     "neutral",
+     "positive"
+    ],
+    "correct_index": 1,
+    "explanation": "It repels the approaching magnet.",
+    "option_explanations": {
+     "0": "That would attract and speed the magnet up.",
+     "1": "It repels the approaching magnet.",
+     "2": "A current flows, so the face must act as a pole.",
+     "3": "Magnetic faces are north or south, not positive or negative."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Changing flux induces an e.m.f. that opposes the change."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unit of flux?",
+    "back": "Weber.",
+    "tag": "focus"
+   },
+   {
+    "front": "Faraday's law?",
+    "back": "e.m.f. = rate of change of flux linkage.",
+    "tag": "focus"
+   },
+   {
+    "front": "Lenz's law?",
+    "back": "Induced current opposes the change.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which conservation gives Lenz?",
+    "back": "Energy.",
+    "tag": "focus"
+   },
+   {
+    "front": "No change in flux means?",
+    "back": "No induced e.m.f.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m6-l2-20261228",
+  "course_code": "PHY 102",
+  "module_position": 6,
+  "module_title": "Electromagnetic induction and alternating current",
+  "lesson_position": 2,
+  "title": "Transformers and power transmission",
+  "objective": "Use the transformer equation and explain high-voltage transmission.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Transformer"
+   },
+   {
+    "type": "paragraph",
+    "text": "An alternating current in the primary coil makes a changing flux in an iron core, which induces a voltage in the secondary."
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{V_s}{V_p}=\\frac{N_s}{N_p}",
+    "reading": "For an ideal transformer, V_p I_p = V_s I_s."
+   },
+   {
+    "type": "worked_example",
+    "title": "Step down",
+    "problem": "A transformer has 1000 primary and 50 secondary turns, with 220 V input. Find the output.",
+    "steps": [
+     {
+      "calculation": "220\\times\\frac{50}{1000}=11",
+      "explanation": "In volts."
+     }
+    ],
+    "answer": "11\\ \\mathrm{V}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Transmission"
+   },
+   {
+    "type": "paragraph",
+    "text": "Power lost in cables is I²R. Sending power at high voltage means a small current and much less loss."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Only for a.c.",
+    "text": "A transformer does not work with steady d.c. because the flux does not change."
+   },
+   {
+    "type": "paragraph",
+    "text": "A transformer has two coils wound on a soft iron core. Alternating current in the primary produces a changing flux, which the core carries to the secondary, where it induces an e.m.f. of the same frequency. A steady direct current gives no change in flux and so no output. For an ideal transformer the voltage ratio equals the turns ratio, Vs/Vp = Ns/Np, and power in equals power out, so stepping the voltage up steps the current down."
+   },
+   {
+    "type": "paragraph",
+    "text": "Real transformers lose some energy through heating of the windings, eddy currents in the core, magnetising and demagnetising the iron, and flux that misses the secondary. Laminating the core reduces eddy currents. Power stations step the voltage up for long lines, because the heating loss I²R falls sharply when the current is small, and substations step it down again for homes."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why is power transmitted at high voltage?",
+    "options": [
+     "To speed up electrons",
+     "To reduce the current and the I²R loss",
+     "To increase resistance",
+     "To use d.c."
+    ],
+    "correct_index": 1,
+    "explanation": "P = VI.",
+    "option_explanations": {
+     "0": "High voltage is not used to make electrons travel faster.",
+     "1": "P = VI.",
+     "2": "The line resistance is not increased by raising the voltage.",
+     "3": "Transformers need alternating current, so d.c. is not used."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Voltage ratio equals turns ratio; high voltage cuts losses."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Transformer equation?",
+    "back": "Vs/Vp = Ns/Np.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does it work on d.c.?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ideal power relation?",
+    "back": "VpIp = VsIs.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cable loss formula?",
+    "back": "I²R.",
+    "tag": "focus"
+   },
+   {
+    "front": "Step-up has?",
+    "back": "More secondary turns.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m6-l3-20261228",
+  "course_code": "PHY 102",
+  "module_position": 6,
+  "module_title": "Electromagnetic induction and alternating current",
+  "lesson_position": 3,
+  "title": "Alternating current and reactance",
+  "objective": "Use r.m.s. values and describe capacitors and inductors in a.c. circuits.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Root mean square"
+   },
+   {
+    "type": "equation",
+    "expression": "V_{rms}=\\frac{V_0}{\\sqrt{2}},\\qquad I_{rms}=\\frac{I_0}{\\sqrt{2}}",
+    "reading": "V₀ is the peak."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactance"
+   },
+   {
+    "type": "equation",
+    "expression": "X_C=\\frac{1}{2\\pi fC},\\qquad X_L=2\\pi fL",
+    "reading": "Ohms."
+   },
+   {
+    "type": "paragraph",
+    "text": "In a capacitor the current leads the voltage by a quarter cycle. In an inductor it lags by a quarter cycle. For a series RLC circuit Z = √(R² + (X_L − X_C)²). At resonance X_L = X_C and the current is largest."
+   },
+   {
+    "type": "worked_example",
+    "title": "Peak",
+    "problem": "A mains supply has 230 V r.m.s. Find the peak voltage.",
+    "steps": [
+     {
+      "calculation": "230\\times 1.414=325.22",
+      "explanation": "In volts."
+     }
+    ],
+    "answer": "\\text{about}\\ 325\\ \\mathrm{V}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Meters",
+    "text": "Ordinary a.c. meters show r.m.s. values."
+   },
+   {
+    "type": "paragraph",
+    "text": "An alternating current reverses direction regularly. Its frequency is the number of cycles each second; Nigeria's mains is 50 Hz. The peak value is the greatest value reached, and the root mean square value is the steady direct value that would deliver the same average power in a resistor. For a sine wave it is the peak divided by the square root of two, and mains voltages are quoted as r.m.s. values."
+   },
+   {
+    "type": "paragraph",
+    "text": "A resistor keeps current and voltage in step. An inductor opposes changes of current, with reactance 2πfL, and its current lags the voltage by a quarter cycle. A capacitor has reactance 1/(2πfC), and its current leads by a quarter cycle. The total opposition of a series RLC circuit is the impedance. At resonance the two reactances are equal and cancel, leaving only resistance, so the current is greatest. Radio tuning uses this."
+   },
+   {
+    "type": "checkpoint",
+    "question": "As frequency increases, the reactance of a capacitor",
+    "options": [
+     "increases",
+     "decreases",
+     "is unchanged",
+     "becomes negative"
+    ],
+    "correct_index": 1,
+    "explanation": "It is inversely proportional to f.",
+    "option_explanations": {
+     "0": "Rising reactance with frequency describes an inductor instead.",
+     "1": "It is inversely proportional to f.",
+     "2": "Capacitive reactance depends directly on the frequency used.",
+     "3": "Reactance is taken as a size and does not turn negative."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use r.m.s. values; X_L rises with f and X_C falls."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Vrms?",
+    "back": "V0/√2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Capacitive reactance?",
+    "back": "1/(2πfC).",
+    "tag": "focus"
+   },
+   {
+    "front": "Inductive reactance?",
+    "back": "2πfL.",
+    "tag": "focus"
+   },
+   {
+    "front": "At resonance?",
+    "back": "XL = XC.",
+    "tag": "focus"
+   },
+   {
+    "front": "In a capacitor current?",
+    "back": "Leads voltage.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m7-l1-20261228",
+  "course_code": "PHY 102",
+  "module_position": 7,
+  "module_title": "Capacitors and dielectrics in use",
+  "lesson_position": 1,
+  "title": "Capacitors in combination and stored energy",
+  "objective": "Combine capacitors and find the energy stored.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Combinations"
+   },
+   {
+    "type": "paragraph",
+    "text": "Parallel: C = C₁ + C₂. Series: 1/C = 1/C₁ + 1/C₂. This is the reverse of resistors."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Energy"
+   },
+   {
+    "type": "equation",
+    "expression": "U=\\frac{1}{2}CV^{2}=\\frac{Q^{2}}{2C}",
+    "reading": "U is the stored energy."
+   },
+   {
+    "type": "worked_example",
+    "title": "Series pair",
+    "problem": "Find C for 6 µF and 3 µF in series.",
+    "steps": [
+     {
+      "calculation": "\\frac{6\\times 3}{6+3}=2",
+      "explanation": "In µF."
+     }
+    ],
+    "answer": "2\\ \\mu\\mathrm{F}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Energy",
+    "problem": "A 100 µF capacitor is charged to 20 V. Find U.",
+    "steps": [
+     {
+      "calculation": "\\frac{1}{2}\\times 100\\times 10^{-6}\\times 20^{2}=0.02",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "0.02\\ \\mathrm{J}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Camera flash",
+    "text": "A camera flash stores energy in a capacitor and releases it quickly."
+   },
+   {
+    "type": "paragraph",
+    "text": "A capacitor stores charge on two conductors separated by an insulator. Its capacitance C = Q/V is measured in farads, though practical values are usually microfarads or smaller. In parallel, each capacitor has the same voltage and the charges add, so the capacitances add. In series, each carries the same charge and the voltages add, so the reciprocals add and the total is less than the smallest. Notice that this is the opposite of the rule for resistors."
+   },
+   {
+    "type": "paragraph",
+    "text": "The energy stored is half QV, which can also be written as half CV² or Q² divided by 2C. The factor of one half appears because the voltage rises from zero while the capacitor charges. Capacitors smooth the output of power supplies, give the quick burst of energy in a camera flash and help to tune circuits. A large one can stay charged after the power is off, so take care."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Two 4 µF capacitors in parallel give",
+    "options": [
+     "2 µF",
+     "8 µF",
+     "4 µF",
+     "16 µF"
+    ],
+    "correct_index": 1,
+    "explanation": "Parallel adds.",
+    "option_explanations": {
+     "0": "Two microfarads is the total when they are in series.",
+     "1": "Parallel adds.",
+     "2": "Four microfarads is just one of them on its own.",
+     "3": "This multiplies the two values instead of adding them."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Parallel adds; series uses reciprocals; U = ½CV²."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Capacitors in parallel?",
+    "back": "Add.",
+    "tag": "focus"
+   },
+   {
+    "front": "In series?",
+    "back": "Add reciprocals.",
+    "tag": "focus"
+   },
+   {
+    "front": "Energy stored?",
+    "back": "½CV².",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of capacitance?",
+    "back": "Farad.",
+    "tag": "focus"
+   },
+   {
+    "front": "Two 10 µF in series?",
+    "back": "5 µF.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ },
+ {
+  "logical_key": "phy102-m7-l2-20261228",
+  "course_code": "PHY 102",
+  "module_position": 7,
+  "module_title": "Capacitors and dielectrics in use",
+  "lesson_position": 2,
+  "title": "Parallel plates and dielectrics",
+  "objective": "Explain how plate size, spacing and insulator change capacitance.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parallel plates"
+   },
+   {
+    "type": "equation",
+    "expression": "C=\\frac{\\kappa\\varepsilon_0 A}{d}",
+    "reading": "κ is the dielectric constant (relative permittivity); 1 for vacuum."
+   },
+   {
+    "type": "paragraph",
+    "text": "A dielectric is an insulator. Its molecules line up and reduce the field between the plates, so more charge can be held at the same voltage."
+   },
+   {
+    "type": "worked_example",
+    "title": "A change",
+    "problem": "The plate separation of a capacitor is halved. What happens to C?",
+    "steps": [
+     {
+      "calculation": "\\frac{1}{0.5}=2",
+      "explanation": "C is proportional to 1/d."
+     }
+    ],
+    "answer": "\\text{C doubles}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Breakdown",
+    "text": "If the field is too strong, the insulator conducts and the capacitor is damaged."
+   },
+   {
+    "type": "paragraph",
+    "text": "For two parallel plates, capacitance is C = ε₀εᵣA/d, where A is the overlapping area, d the separation and εᵣ the relative permittivity of the material between them. Larger plates or a smaller gap give more capacitance. The field between the plates is nearly uniform and equals V/d, apart from a little bulging at the edges."
+   },
+   {
+    "type": "paragraph",
+    "text": "A dielectric is an insulator placed in the gap. Its molecules become polarised, which partly cancels the field, so for a given charge the voltage falls and the capacitance rises. What happens to other quantities depends on whether the capacitor stays connected. If it remains joined to a battery, the voltage is fixed and more charge flows on. If it was disconnected first, the charge is fixed and the voltage and stored energy fall. Every dielectric also has a breakdown field, beyond which it starts to conduct."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Putting a dielectric between the plates of a disconnected, charged capacitor",
+    "options": [
+     "raises the voltage",
+     "lowers the voltage",
+     "lowers the capacitance",
+     "removes the charge"
+    ],
+    "correct_index": 1,
+    "explanation": "The charge is fixed and C increases.",
+    "option_explanations": {
+     "0": "The dielectric weakens the field, so voltage cannot rise.",
+     "1": "The charge is fixed and C increases.",
+     "2": "A dielectric always raises the capacitance of the plates.",
+     "3": "A disconnected capacitor has nowhere for its charge to go."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "C grows with area and dielectric constant, and falls with separation."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Capacitance of plates?",
+    "back": "κε0A/d.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a dielectric?",
+    "back": "An insulator between plates.",
+    "tag": "focus"
+   },
+   {
+    "front": "Effect of larger area?",
+    "back": "More capacitance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Effect of larger d?",
+    "back": "Less capacitance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Risk of too large a field?",
+    "back": "Breakdown.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 102"
+ }
+]

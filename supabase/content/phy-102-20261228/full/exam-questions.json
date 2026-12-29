@@ -1,0 +1,1424 @@
+{
+ "id": "phy-102-exam-questions",
+ "courseCode": "PHY 102",
+ "courseLabel": "General Physics II",
+ "kind": "practice",
+ "title": "PHY 102 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PHY 102",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "phy-102-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Two point charges are 2 m apart. If the distance becomes 4 m, the force becomes",
+   "options": [
+    "a quarter",
+    "double",
+    "four times",
+    "half"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "1/r².",
+    "1": "Doubling the force would need the distance to become smaller.",
+    "2": "The force weakens with distance, so it cannot grow fourfold.",
+    "3": "Half would follow one over distance, but it is squared."
+   },
+   "solution": {
+    "text": "1/r².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The SI unit of electric charge is",
+   "options": [
+    "volt",
+    "farad",
+    "ampere",
+    "coulomb"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The volt is the unit of potential difference, not charge.",
+    "1": "The farad is the unit of capacitance, meaning charge per volt.",
+    "2": "The ampere measures current, which is charge per second.",
+    "3": "Named after Coulomb."
+   },
+   "solution": {
+    "text": "Named after Coulomb.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Electric field strength is force per unit",
+   "options": [
+    "length",
+    "mass",
+    "charge",
+    "area"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Force per unit length is surface tension, not field strength.",
+    "1": "Force per unit mass gives gravitational field strength instead.",
+    "2": "E = F/q.",
+    "3": "Force per unit area is pressure, measured in pascals."
+   },
+   "solution": {
+    "text": "E = F/q.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A charge of 3 µC feels a force of 0.6 N. The field strength is",
+   "options": [
+    "5 × 10⁵ N/C",
+    "1.8 × 10⁻⁶ N/C",
+    "2 × 10⁻⁵ N/C",
+    "2 × 10⁵ N/C"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This comes from the wrong numbers; 0.6 over 3 µC differs.",
+    "1": "This multiplies force by charge instead of dividing them.",
+    "2": "This divides charge by force, the wrong way round.",
+    "3": "0.6 ÷ (3 × 10⁻⁶)."
+   },
+   "solution": {
+    "text": "0.6 ÷ (3 × 10⁻⁶).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Electric field lines start on",
+   "options": [
+    "positive charges",
+    "negative charges",
+    "magnets",
+    "neutral bodies"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They end on negative charges.",
+    "1": "Lines end on negative charges rather than starting from them.",
+    "2": "Magnets produce magnetic field lines, not electric ones.",
+    "3": "A neutral body has no net charge to begin lines."
+   },
+   "solution": {
+    "text": "They end on negative charges.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Gauss's law relates flux through a closed surface to",
+   "options": [
+    "the charge outside",
+    "the current",
+    "the charge enclosed",
+    "the surface shape only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Charges outside add as much flux in as out.",
+    "1": "Gauss's law involves static charge rather than current.",
+    "2": "Φ = Q/ε₀.",
+    "3": "The shape does not matter for the total flux."
+   },
+   "solution": {
+    "text": "Φ = Q/ε₀.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The electric field inside a hollow charged conductor at equilibrium is",
+   "options": [
+    "zero",
+    "very large",
+    "equal to the surface field",
+    "negative"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Charges sit on the outside.",
+    "1": "Charges move until the field inside the hollow vanishes.",
+    "2": "The field jumps to zero once you are inside.",
+    "3": "A field size cannot simply be negative inside a conductor."
+   },
+   "solution": {
+    "text": "Charges sit on the outside.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The unit of electric potential is",
+   "options": [
+    "joule",
+    "tesla",
+    "ohm",
+    "volt"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The joule is energy; potential is energy per coulomb.",
+    "1": "The tesla is the unit of magnetic flux density.",
+    "2": "The ohm measures resistance rather than electric potential.",
+    "3": "One joule per coulomb."
+   },
+   "solution": {
+    "text": "One joule per coulomb.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The potential at 2 m from a 4 nC charge (k = 9 × 10⁹) is",
+   "options": [
+    "72 V",
+    "18 V",
+    "9 V",
+    "36 V"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides by distance squared wrongly, using the wrong rule.",
+    "1": "9 × 10⁹ × 4 × 10⁻⁹ ÷ 2.",
+    "2": "This is half the right value of 18 volts.",
+    "3": "This forgets to divide by the distance of 2 m."
+   },
+   "solution": {
+    "text": "9 × 10⁹ × 4 × 10⁻⁹ ÷ 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The work done to move 5 C across 10 V is",
+   "options": [
+    "50 J",
+    "15 J",
+    "2 J",
+    "0.5 J"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "qV.",
+    "1": "This adds the charge and voltage instead of multiplying.",
+    "2": "This divides voltage by charge, which gives the wrong unit.",
+    "3": "This divides charge by voltage rather than multiplying them."
+   },
+   "solution": {
+    "text": "qV.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The field between parallel plates 0.01 m apart at 50 V is",
+   "options": [
+    "0.5 V/m",
+    "5000 V/m",
+    "500 V/m",
+    "50 V/m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This multiplies voltage by distance instead of dividing.",
+    "1": "V/d.",
+    "2": "This is ten times too small for 50 over 0.01.",
+    "3": "This is just the voltage, ignoring the plate separation."
+   },
+   "solution": {
+    "text": "V/d.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "An ampere is one coulomb per",
+   "options": [
+    "metre",
+    "joule",
+    "volt",
+    "second"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A coulomb per metre describes charge along a line.",
+    "1": "A joule per coulomb is the volt, not ampere.",
+    "2": "A coulomb per volt is the farad of capacitance.",
+    "3": "I = Q/t."
+   },
+   "solution": {
+    "text": "I = Q/t.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A current of 2 A flows for 5 minutes. The charge is",
+   "options": [
+    "2.5 C",
+    "600 C",
+    "150 C",
+    "10 C"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides minutes into the charge in the wrong way.",
+    "1": "2 × 300 s.",
+    "2": "This uses a wrong time; five minutes is 300 seconds.",
+    "3": "This multiplies by 5 minutes without changing to seconds."
+   },
+   "solution": {
+    "text": "2 × 300 s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Ohm's law applies to a metal conductor when",
+   "options": [
+    "the voltage is a.c. only",
+    "temperature is constant",
+    "its length changes",
+    "the current is zero"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ohm's law can hold for both a.c. and d.c. supplies.",
+    "1": "Resistance then stays fixed.",
+    "2": "Changing length changes resistance, which breaks the simple proportion.",
+    "3": "With no current there is nothing to compare with voltage."
+   },
+   "solution": {
+    "text": "Resistance then stays fixed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The resistance of a wire is doubled if",
+   "options": [
+    "its length is doubled",
+    "its area is doubled",
+    "its temperature falls",
+    "its length is halved"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "R = ρL/A.",
+    "1": "A larger area lowers the resistance instead of raising it.",
+    "2": "Cooling a metal wire reduces its resistance a little.",
+    "3": "A shorter wire has less resistance, not more."
+   },
+   "solution": {
+    "text": "R = ρL/A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The unit of resistivity is",
+   "options": [
+    "Ω m",
+    "m/Ω",
+    "Ω/m",
+    "Ω"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "ρ = RA/L.",
+    "1": "This inverts the units and is not used for resistivity.",
+    "2": "Ohm per metre would be resistance for each metre of wire.",
+    "3": "The ohm alone is the unit of resistance."
+   },
+   "solution": {
+    "text": "ρ = RA/L.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Three 6 Ω resistors in series give",
+   "options": [
+    "6 Ω",
+    "18 Ω",
+    "216 Ω",
+    "2 Ω"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Six ohms is just one resistor, but all three add.",
+    "1": "They add.",
+    "2": "This multiplies the three values instead of adding them.",
+    "3": "Two ohms is the total when they are in parallel."
+   },
+   "solution": {
+    "text": "They add.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Three 6 Ω resistors in parallel give",
+   "options": [
+    "3 Ω",
+    "6 Ω",
+    "18 Ω",
+    "2 Ω"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Three ohms comes from two of them in parallel.",
+    "1": "Six ohms is one resistor alone, ignoring the other paths.",
+    "2": "Eighteen ohms is the total when they are in series.",
+    "3": "6 ÷ 3."
+   },
+   "solution": {
+    "text": "6 ÷ 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "In a series circuit, which is the same through every resistor?",
+   "options": [
+    "Resistance",
+    "Current",
+    "Power",
+    "Voltage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Resistance belongs to each component and need not be equal.",
+    "1": "One path.",
+    "2": "Power depends on each resistance, so it can differ.",
+    "3": "Voltage divides in proportion to resistance in series."
+   },
+   "solution": {
+    "text": "One path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A 12 V battery drives 6 Ω. The current is",
+   "options": [
+    "0.5 A",
+    "72 A",
+    "18 A",
+    "2 A"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides resistance by voltage, which is upside down.",
+    "1": "This multiplies voltage by resistance instead of dividing.",
+    "2": "This adds twelve and six, which has no meaning.",
+    "3": "V/R."
+   },
+   "solution": {
+    "text": "V/R.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "A 6 V cell of internal resistance 1 Ω drives 2 Ω. The current is",
+   "options": [
+    "1 A",
+    "2 A",
+    "3 A",
+    "6 A"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This forgets that both resistances add to three ohms.",
+    "1": "6 ÷ 3.",
+    "2": "This divides by the external resistance alone, ignoring r.",
+    "3": "This divides by the internal resistance only."
+   },
+   "solution": {
+    "text": "6 ÷ 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The terminal voltage of that cell (6 V, r = 1 Ω, current 2 A) is",
+   "options": [
+    "2 V",
+    "6 V",
+    "8 V",
+    "4 V"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the voltage lost inside the cell itself.",
+    "1": "This is the e.m.f., before any internal drop.",
+    "2": "This adds the drop instead of subtracting it.",
+    "3": "ε − Ir."
+   },
+   "solution": {
+    "text": "ε − Ir.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Kirchhoff's loop rule is based on conservation of",
+   "options": [
+    "momentum",
+    "energy",
+    "mass",
+    "charge"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Momentum conservation is used in collisions, not circuit loops.",
+    "1": "The p.d.s add to the e.m.f.",
+    "2": "Mass is not tracked when summing voltages round loops.",
+    "3": "Conservation of charge gives the junction rule instead."
+   },
+   "solution": {
+    "text": "The p.d.s add to the e.m.f.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "A 2 Ω resistor carries 3 A. The power is",
+   "options": [
+    "18 W",
+    "12 W",
+    "1.5 W",
+    "6 W"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "I²R.",
+    "1": "This multiplies 2 by 3 and 2 wrongly; use I²R.",
+    "2": "This divides current by resistance, which is not power.",
+    "3": "This is voltage, I times R, rather than power."
+   },
+   "solution": {
+    "text": "I²R.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "One kilowatt-hour equals",
+   "options": [
+    "3600 J",
+    "3.6 × 10⁶ J",
+    "3.6 × 10³ J",
+    "1000 J"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the number of seconds in one hour only.",
+    "1": "1000 W × 3600 s.",
+    "2": "This is a kilowatt for only a few seconds.",
+    "3": "This is the watts in a kilowatt, not energy."
+   },
+   "solution": {
+    "text": "1000 W × 3600 s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A 100 W bulb on for 10 hours uses",
+   "options": [
+    "0.01 kWh",
+    "1 kWh",
+    "1000 kWh",
+    "10 kWh"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides by one thousand twice instead of once.",
+    "1": "0.1 kW × 10 h.",
+    "2": "This gives watt-hours, then calls them kilowatt-hours.",
+    "3": "This is ten times too large: 1000 Wh is one."
+   },
+   "solution": {
+    "text": "0.1 kW × 10 h.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A fuse protects a circuit by",
+   "options": [
+    "storing charge",
+    "melting when the current is too large",
+    "reducing resistance",
+    "increasing voltage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A capacitor stores charge, whereas a fuse simply melts.",
+    "1": "It breaks the path.",
+    "2": "A fuse adds a little resistance and never reduces it.",
+    "3": "A fuse cannot raise the voltage of a circuit."
+   },
+   "solution": {
+    "text": "It breaks the path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The unit of magnetic flux density is",
+   "options": [
+    "tesla",
+    "henry",
+    "weber",
+    "farad"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "B.",
+    "1": "The henry is the unit of inductance, not flux density.",
+    "2": "The weber measures total flux, not flux per area.",
+    "3": "The farad is the unit of capacitance."
+   },
+   "solution": {
+    "text": "B.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A 4 µC charge moves at 500 m/s at right angles to a 0.2 T field. The force is",
+   "options": [
+    "1 × 10⁻² N",
+    "4 × 10⁻² N",
+    "0.4 N",
+    "4 × 10⁻⁴ N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This misplaces powers of ten in the multiplication.",
+    "1": "This is one hundred times too large for these values.",
+    "2": "This forgets the microcoulomb factor of one millionth.",
+    "3": "qvB."
+   },
+   "solution": {
+    "text": "qvB.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A magnetic force on a moving charge",
+   "options": [
+    "speeds it up",
+    "is along the velocity",
+    "acts on a charge at rest",
+    "does no work"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The force is sideways, so the speed stays the same.",
+    "1": "The force is at right angles to the velocity.",
+    "2": "A stationary charge feels no magnetic force at all.",
+    "3": "It is at right angles to the motion."
+   },
+   "solution": {
+    "text": "It is at right angles to the motion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A 0.5 m wire with 2 A at right angles to 0.4 T feels",
+   "options": [
+    "4 N",
+    "1.6 N",
+    "0.4 N",
+    "0.2 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets the half metre length of the wire.",
+    "1": "This divides current by field instead of multiplying all.",
+    "2": "BIL.",
+    "3": "This is half the correct product of B, I and L."
+   },
+   "solution": {
+    "text": "BIL.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Fleming's left-hand rule is used to find",
+   "options": [
+    "the resistance",
+    "the direction of the force on a current in a field",
+    "the field of a charge at rest",
+    "the size of the induced e.m.f."
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Resistance is found from voltage and current, not this rule.",
+    "1": "Motor effect.",
+    "2": "A charge at rest has an electric field only.",
+    "3": "The size of induced e.m.f. comes from Faraday's law."
+   },
+   "solution": {
+    "text": "Motor effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "The field of a long straight wire is proportional to",
+   "options": [
+    "1/r²",
+    "current times distance",
+    "current divided by distance",
+    "distance only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Inverse square applies to point charges, not long wires.",
+    "1": "The field weakens with distance, so they are not multiplied.",
+    "2": "μ₀I/2πr.",
+    "3": "The current matters too, since no current means no field."
+   },
+   "solution": {
+    "text": "μ₀I/2πr.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The field inside a long solenoid depends on",
+   "options": [
+    "the radius only",
+    "the colour of the wire",
+    "the voltage only",
+    "turns per metre and current"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The radius hardly matters for a long thin solenoid.",
+    "1": "The colour of insulation has no effect on the field.",
+    "2": "Voltage matters only through the current it drives.",
+    "3": "μ₀nI."
+   },
+   "solution": {
+    "text": "μ₀nI.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Soft iron is used in an electromagnet because it",
+   "options": [
+    "keeps magnetism for ever",
+    "magnetises strongly and loses magnetism quickly",
+    "is an insulator",
+    "has no magnetic effect"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Keeping magnetism forever suits steel for permanent magnets.",
+    "1": "So it can be switched off.",
+    "2": "Iron conducts electricity, so it is not an insulator.",
+    "3": "Iron strongly increases the field, so this is false."
+   },
+   "solution": {
+    "text": "So it can be switched off.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "The unit of magnetic flux is",
+   "options": [
+    "volt",
+    "henry",
+    "weber",
+    "tesla"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The volt measures e.m.f., which comes from changing flux.",
+    "1": "The henry is the unit of inductance.",
+    "2": "Wb.",
+    "3": "The tesla is flux per unit area, not flux."
+   },
+   "solution": {
+    "text": "Wb.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Faraday's law says the induced e.m.f. is proportional to the rate of change of",
+   "options": [
+    "resistance",
+    "magnetic flux linkage",
+    "charge",
+    "current"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Resistance affects current, not the induced e.m.f. itself.",
+    "1": "NΔΦ/Δt.",
+    "2": "Charge is not what must change to induce e.m.f.",
+    "3": "The induced e.m.f. comes from changing flux, not current."
+   },
+   "solution": {
+    "text": "NΔΦ/Δt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Lenz's law gives the induced current's",
+   "options": [
+    "size",
+    "resistance",
+    "frequency",
+    "direction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Faraday's law gives the size of the e.m.f. instead.",
+    "1": "Resistance is a property of the coil, not given here.",
+    "2": "Frequency follows from how fast the change repeats.",
+    "3": "It opposes the change."
+   },
+   "solution": {
+    "text": "It opposes the change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A 100-turn coil has flux change of 0.02 Wb in 0.1 s. The average e.m.f. is",
+   "options": [
+    "2 V",
+    "200 V",
+    "20 V",
+    "0.2 V"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets to multiply by the hundred turns.",
+    "1": "This is ten times too large for these figures.",
+    "2": "100 × 0.02 ÷ 0.1.",
+    "3": "This is far too small because turns were divided."
+   },
+   "solution": {
+    "text": "100 × 0.02 ÷ 0.1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A magnet held still inside a coil gives",
+   "options": [
+    "a high voltage",
+    "alternating current",
+    "a large steady e.m.f.",
+    "no induced e.m.f."
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No change in flux means nothing at all is induced.",
+    "1": "Alternating current needs the flux to keep changing.",
+    "2": "A still magnet cannot drive any steady current.",
+    "3": "The flux is not changing."
+   },
+   "solution": {
+    "text": "The flux is not changing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A transformer has 200 primary and 800 secondary turns with 50 V input. The output is",
+   "options": [
+    "12.5 V",
+    "200 V",
+    "800 V",
+    "650 V"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This steps down, but the secondary has more turns.",
+    "1": "50 × 4.",
+    "2": "This is the number of secondary turns, not volts.",
+    "3": "This subtracts turns from voltage, which is meaningless."
+   },
+   "solution": {
+    "text": "50 × 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "A transformer works with",
+   "options": [
+    "sound",
+    "steady direct current",
+    "static charge",
+    "alternating current"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Sound waves cannot drive current through a transformer's coils.",
+    "1": "Steady current gives no changing flux, so no output.",
+    "2": "Static charge does not flow, so no flux changes.",
+    "3": "The flux must change."
+   },
+   "solution": {
+    "text": "The flux must change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "An ideal step-up transformer raises voltage and",
+   "options": [
+    "keeps current",
+    "raises current",
+    "lowers current",
+    "raises power"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Keeping current while raising voltage would create extra power.",
+    "1": "Raising both would break conservation of energy.",
+    "2": "Power is conserved.",
+    "3": "Power cannot increase in an ideal transformer."
+   },
+   "solution": {
+    "text": "Power is conserved.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The r.m.s. value of a sinusoidal voltage with peak 10 V is about",
+   "options": [
+    "5 V",
+    "10 V",
+    "7.07 V",
+    "14.1 V"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This halves the peak instead of dividing by root two.",
+    "1": "That is the peak value, not the r.m.s. value.",
+    "2": "10 ÷ √2.",
+    "3": "This multiplies by root two instead of dividing."
+   },
+   "solution": {
+    "text": "10 ÷ √2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "The reactance of an inductor",
+   "options": [
+    "does not depend on L",
+    "decreases with frequency",
+    "is zero at all frequencies",
+    "increases with frequency"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Reactance is 2πfL, so L clearly matters.",
+    "1": "Falling with frequency describes a capacitor instead.",
+    "2": "It is zero only for direct current, not all.",
+    "3": "X = 2πfL."
+   },
+   "solution": {
+    "text": "X = 2πfL.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "At resonance in a series RLC circuit",
+   "options": [
+    "there is no resistance",
+    "the current is greatest",
+    "the impedance is greatest",
+    "the current is zero"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Resistance remains; only the two reactances cancel out.",
+    "1": "Reactances cancel.",
+    "2": "Impedance is at its lowest value at resonance.",
+    "3": "The current peaks rather than vanishes at resonance."
+   },
+   "solution": {
+    "text": "Reactances cancel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "In a pure capacitor in an a.c. circuit, the current",
+   "options": [
+    "leads the voltage by a quarter cycle",
+    "lags the voltage",
+    "is in phase",
+    "is zero"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Charge flows first.",
+    "1": "An inductor makes current lag behind the voltage.",
+    "2": "Current and voltage are in phase only for resistors.",
+    "3": "Current does flow while the capacitor charges and discharges."
+   },
+   "solution": {
+    "text": "Charge flows first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Capacitance is defined as",
+   "options": [
+    "voltage per unit charge",
+    "charge per unit potential difference",
+    "charge times voltage",
+    "current per volt"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the reciprocal of capacitance, not capacitance.",
+    "1": "C = Q/V.",
+    "2": "Charge times voltage relates to energy stored.",
+    "3": "Current per volt is conductance, not capacitance."
+   },
+   "solution": {
+    "text": "C = Q/V.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "A 5 µF capacitor at 10 V stores a charge of",
+   "options": [
+    "50 µC",
+    "2 µC",
+    "500 µC",
+    "0.5 µC"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Q = CV.",
+    "1": "This divides voltage by capacitance, which is wrong.",
+    "2": "This is ten times too large for 5 by 10.",
+    "3": "This divides capacitance by voltage instead of multiplying."
+   },
+   "solution": {
+    "text": "Q = CV.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "The energy in a 2 F capacitor at 3 V is",
+   "options": [
+    "18 J",
+    "3 J",
+    "9 J",
+    "6 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This forgets the factor of one half in the formula.",
+    "1": "This uses half C V without squaring the voltage.",
+    "2": "½ × 2 × 9.",
+    "3": "This is C times V, which gives charge."
+   },
+   "solution": {
+    "text": "½ × 2 × 9.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Capacitors of 2 µF and 2 µF in series give",
+   "options": [
+    "0 µF",
+    "1 µF",
+    "4 µF",
+    "2 µF"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Capacitors in series still give a small non-zero total.",
+    "1": "Half of one.",
+    "2": "Four microfarads is the total for a parallel pair.",
+    "3": "Two microfarads is just one capacitor on its own."
+   },
+   "solution": {
+    "text": "Half of one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Capacitors of 3 µF and 5 µF in parallel give",
+   "options": [
+    "8 µF",
+    "15 µF",
+    "2 µF",
+    "1.9 µF"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Add.",
+    "1": "This multiplies the values instead of adding them.",
+    "2": "This subtracts, but parallel capacitances are added.",
+    "3": "This is the series value for these two capacitors."
+   },
+   "solution": {
+    "text": "Add.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Doubling the area of the plates of a parallel plate capacitor",
+   "options": [
+    "quadruples it",
+    "leaves it unchanged",
+    "halves it",
+    "doubles the capacitance"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Capacitance is proportional to area, not area squared.",
+    "1": "Area appears in the formula, so capacitance must change.",
+    "2": "A larger area raises capacitance rather than lowering it.",
+    "3": "C ∝ A."
+   },
+   "solution": {
+    "text": "C ∝ A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A dielectric between the plates",
+   "options": [
+    "makes it conduct",
+    "has no effect",
+    "increases capacitance",
+    "decreases capacitance"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A dielectric is an insulator, so it does not conduct.",
+    "1": "It does change capacitance by weakening the field.",
+    "2": "κ is above 1.",
+    "3": "It raises capacitance rather than lowering it."
+   },
+   "solution": {
+    "text": "κ is above 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A charged body with more electrons than protons is",
+   "options": [
+    "negative",
+    "magnetic",
+    "positive",
+    "neutral"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Electrons carry negative charge.",
+    "1": "Charging by electrons does not make a body magnetic.",
+    "2": "Positive would need fewer electrons than protons.",
+    "3": "Neutral needs equal numbers of electrons and protons."
+   },
+   "solution": {
+    "text": "Electrons carry negative charge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Rubbing a plastic rod with cloth charges it mainly by moving",
+   "options": [
+    "neutrons",
+    "electrons",
+    "atoms",
+    "protons"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Neutrons carry no charge and stay in the nucleus.",
+    "1": "Protons stay in the nuclei.",
+    "2": "Whole atoms are not moved across in charging by rubbing.",
+    "3": "Protons are locked in nuclei and do not move."
+   },
+   "solution": {
+    "text": "Protons stay in the nuclei.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which of these is an ohmic conductor at constant temperature?",
+   "options": [
+    "A metal wire",
+    "A diode",
+    "A filament lamp as it heats",
+    "A transistor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "V ∝ I.",
+    "1": "A diode conducts mainly one way, so it is not ohmic.",
+    "2": "A heating filament changes resistance, so it is not ohmic.",
+    "3": "A transistor's current is not simply proportional to voltage."
+   },
+   "solution": {
+    "text": "V ∝ I.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "In a parallel circuit, adding another resistor makes the total resistance",
+   "options": [
+    "unchanged",
+    "larger",
+    "zero",
+    "smaller"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Each extra branch lowers the total, so it changes.",
+    "1": "Adding in series would raise it, but not parallel.",
+    "2": "It falls but never reaches zero with real resistors.",
+    "3": "More paths."
+   },
+   "solution": {
+    "text": "More paths.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Fields from several charges at a point are added as",
+   "options": [
+    "vectors",
+    "products",
+    "scalars",
+    "ratios"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Direction matters.",
+    "1": "Fields have direction, so they are not simply multiplied.",
+    "2": "Plain addition ignores the direction of each field.",
+    "3": "A ratio of fields has no meaning here."
+   },
+   "solution": {
+    "text": "Direction matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "The permittivity of free space has unit",
+   "options": [
+    "H/m",
+    "V",
+    "F/m",
+    "N/C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Henry per metre is the unit of magnetic permeability.",
+    "1": "The volt is the unit of potential difference.",
+    "2": "ε₀.",
+    "3": "Newtons per coulomb is the unit of field strength."
+   },
+   "solution": {
+    "text": "ε₀.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which device converts mechanical energy to electrical energy?",
+   "options": [
+    "A capacitor",
+    "A motor",
+    "A resistor",
+    "A generator"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A capacitor only stores charge and energy in a field.",
+    "1": "A motor changes electrical energy into mechanical energy.",
+    "2": "A resistor changes electrical energy into heat.",
+    "3": "Induction."
+   },
+   "solution": {
+    "text": "Induction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q62",
+   "type": "written",
+   "prompt": "State Coulomb's law. Two charges of +3 µC and +2 µC are 0.6 m apart. Find the force and say whether it is attractive or repulsive.",
+   "marks": 10,
+   "rubric": "Force is proportional to the product of charges and inversely proportional to the distance squared: F = kq₁q₂/r². F = 9 × 10⁹ × 6 × 10⁻¹² ÷ 0.36 = 0.15 N, repulsive since both are positive. Four marks for the law, five for the calculation, one for the direction.",
+   "solution": {
+    "text": "Force is proportional to the product of charges and inversely proportional to the distance squared: F = kq₁q₂/r². F = 9 × 10⁹ × 6 × 10⁻¹² ÷ 0.36 = 0.15 N, repulsive since both are positive. Four marks for the law, five for the calculation, one for the direction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q63",
+   "type": "written",
+   "prompt": "A 12 V battery of internal resistance 0.5 Ω supplies 6 Ω and 3 Ω in parallel, in series with 3.5 Ω. Find the total current, the terminal voltage and the power in the 3.5 Ω resistor.",
+   "marks": 12,
+   "rubric": "Parallel pair = 2 Ω. Total external = 5.5 Ω, plus r gives 6 Ω. I = 12 ÷ 6 = 2 A. Terminal voltage = 12 − 2 × 0.5 = 11 V. Power in 3.5 Ω = 2² × 3.5 = 14 W. Four marks each.",
+   "solution": {
+    "text": "Parallel pair = 2 Ω. Total external = 5.5 Ω, plus r gives 6 Ω. I = 12 ÷ 6 = 2 A. Terminal voltage = 12 − 2 × 0.5 = 11 V. Power in 3.5 Ω = 2² × 3.5 = 14 W. Four marks each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q64",
+   "type": "written",
+   "prompt": "State Gauss's law and use it to explain why the field inside a charged hollow conductor is zero.",
+   "marks": 10,
+   "rubric": "The net flux through a closed surface equals the enclosed charge divided by ε₀. Draw a surface inside the metal or the hollow: it encloses no charge, since excess charge sits on the outer surface, so the flux is zero and by symmetry the field inside is zero.",
+   "solution": {
+    "text": "The net flux through a closed surface equals the enclosed charge divided by ε₀. Draw a surface inside the metal or the hollow: it encloses no charge, since excess charge sits on the outer surface, so the flux is zero and by symmetry the field inside is zero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q65",
+   "type": "written",
+   "prompt": "State Faraday's and Lenz's laws and explain how a generator produces an alternating e.m.f.",
+   "marks": 12,
+   "rubric": "Faraday: induced e.m.f. equals the rate of change of flux linkage. Lenz: the induced current opposes the change. A coil rotating in a uniform field has flux that changes sinusoidally, so the e.m.f. changes size and reverses direction every half turn.",
+   "solution": {
+    "text": "Faraday: induced e.m.f. equals the rate of change of flux linkage. Lenz: the induced current opposes the change. A coil rotating in a uniform field has flux that changes sinusoidally, so the e.m.f. changes size and reverses direction every half turn.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain how a transformer works and why electricity is transmitted at high voltage.",
+   "marks": 10,
+   "rubric": "An alternating current in the primary makes a changing flux in the iron core, which induces an e.m.f. in the secondary; Vs/Vp = Ns/Np. For the same power a high voltage gives a small current, so the I²R loss in the cables is smaller.",
+   "solution": {
+    "text": "An alternating current in the primary makes a changing flux in the iron core, which induces an e.m.f. in the secondary; Vs/Vp = Ns/Np. For the same power a high voltage gives a small current, so the I²R loss in the cables is smaller.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-102-exam-questions-q67",
+   "type": "written",
+   "prompt": "A 4 µF and a 12 µF capacitor are connected in series across 40 V. Find the combined capacitance, the charge on each and the energy stored.",
+   "marks": 12,
+   "rubric": "C = 4 × 12 ÷ 16 = 3 µF. Q = CV = 3 × 40 = 120 µC on each. Energy = ½ × 3 × 10⁻⁶ × 40² = 2.4 × 10⁻³ J. Four marks each.",
+   "solution": {
+    "text": "C = 4 × 12 ÷ 16 = 3 µF. Q = CV = 3 × 40 = 120 µC on each. Energy = ½ × 3 × 10⁻⁶ × 40² = 2.4 × 10⁻³ J. Four marks each.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
