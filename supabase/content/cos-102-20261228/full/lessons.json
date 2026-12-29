@@ -1,0 +1,1831 @@
+[
+ {
+  "logical_key": "cos102-m3-l1-20261228",
+  "course_code": "COS 102",
+  "module_position": 3,
+  "module_title": "Algorithms, flowcharts and pseudocode",
+  "lesson_position": 1,
+  "title": "A problem-solving method",
+  "objective": "Follow clear steps from a problem to a working solution.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The steps"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Understand the problem: what goes in, what must come out.",
+     "Plan: break it into smaller parts.",
+     "Carry out the plan.",
+     "Test with examples.",
+     "Improve."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Decomposition"
+   },
+   {
+    "type": "paragraph",
+    "text": "Decomposition means splitting a large problem into smaller ones. A school result system splits into entering scores, totalling them, grading and printing."
+   },
+   {
+    "type": "worked_example",
+    "title": "Making tea",
+    "problem": "Break making tea into steps.",
+    "steps": [
+     {
+      "calculation": "\\text{boil} \\rightarrow \\text{add tea} \\rightarrow \\text{pour} \\rightarrow \\text{add sugar}",
+      "explanation": "Each step is simple and in order."
+     }
+    ],
+    "answer": "\\text{an ordered list of small steps}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Pattern recognition",
+    "text": "If totalling marks is the same for every student, solve it once and reuse it."
+   },
+   {
+    "type": "paragraph",
+    "text": "A dependable method has a few stages. First, understand the problem: what is given, what is wanted and what rules apply. Restate it in your own words and work an example by hand. Second, plan: break it into smaller parts, which is called decomposition, and look for a pattern you have met before. Ignoring details that do not matter is called abstraction."
+   },
+   {
+    "type": "paragraph",
+    "text": "Third, write the steps as an algorithm and only then turn it into code. Fourth, test with ordinary values, extreme values and wrong input, and compare the results with answers you worked out yourself. Finally, look back and ask whether it could be simpler or clearer. For example, to find the average of five scores, the parts are: read each score, keep a running total, divide by five and show the result. Jumping straight to typing code is the commonest cause of confusion for beginners."
+   },
+   {
+    "type": "paragraph",
+    "text": "As a check on your plan, ask someone else to follow your steps exactly as written. Where they hesitate or guess, the algorithm is not yet precise enough, and it is far cheaper to find that out on paper than after the code is written."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is decomposition?",
+    "options": [
+     "Deleting a program",
+     "Breaking a problem into smaller parts",
+     "Running a program twice",
+     "Translating code"
+    ],
+    "correct_index": 1,
+    "explanation": "Each part is easier.",
+    "option_explanations": {
+     "0": "Deleting removes a program and solves no part of the problem.",
+     "1": "Each part is easier.",
+     "2": "Running it again does not split the problem into parts.",
+     "3": "Translating code is the work of a compiler or interpreter."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Understand, plan, do, test, improve."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Define decomposition.",
+    "back": "Splitting a problem into parts.",
+    "tag": "focus"
+   },
+   {
+    "front": "First step?",
+    "back": "Understand the problem.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why test?",
+    "back": "To find mistakes.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is pattern recognition?",
+    "back": "Seeing repeated similarities.",
+    "tag": "focus"
+   },
+   {
+    "front": "Last step?",
+    "back": "Improve.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m3-l2-20261228",
+  "course_code": "COS 102",
+  "module_position": 3,
+  "module_title": "Algorithms, flowcharts and pseudocode",
+  "lesson_position": 2,
+  "title": "Flowcharts",
+  "objective": "Draw and read flowcharts with standard symbols.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Symbols"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each shape in a flowchart has one meaning, so anyone can read the steps of a program without knowing a programming language."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Oval: start or stop.",
+     "Parallelogram: input or output.",
+     "Rectangle: process or calculation.",
+     "Diamond: decision, with yes and no branches.",
+     "Arrows: the order of flow."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Pass or fail",
+    "problem": "A flowchart reads a score and shows pass if it is at least 40.",
+    "steps": [
+     {
+      "calculation": "\\text{Start} \\rightarrow \\text{Input score} \\rightarrow \\text{score} \\ge 40?",
+      "explanation": "The question goes in a diamond."
+     },
+     {
+      "calculation": "\\text{Yes: show Pass; No: show Fail; Stop}",
+      "explanation": "Two branches."
+     }
+    ],
+    "answer": "\\text{one decision with two outputs}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check every path",
+    "text": "Every branch must lead to a stop, or back into the chart."
+   },
+   {
+    "type": "paragraph",
+    "text": "A flowchart shows an algorithm as a diagram, so that the order of steps and the points of choice can be seen at a glance. An oval marks the start or the end, a parallelogram marks input or output, a rectangle marks a process such as a calculation, and a diamond marks a decision. Arrows show the direction of flow."
+   },
+   {
+    "type": "paragraph",
+    "text": "Every flowchart should have one start, at least one end, and no path that goes nowhere. A decision has two exits, labelled yes and no. A loop appears as an arrow that goes back to an earlier point, usually after a diamond that tests whether to continue. For the larger of two numbers you would read A and B, ask whether A is greater than B, print A on the yes branch and B on the no branch, then stop. Trace each path with sample values to check it."
+   },
+   {
+    "type": "paragraph",
+    "text": "For a total of the numbers 1 to 5, set total to 0 and i to 1, test whether i is at most 5, add i to total, increase i by one and return to the test. When the answer is no, output the total, which is 15."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which symbol shows a decision?",
+    "options": [
+     "Rectangle",
+     "Diamond",
+     "Oval",
+     "Parallelogram"
+    ],
+    "correct_index": 1,
+    "explanation": "It has yes and no exits.",
+    "option_explanations": {
+     "0": "A rectangle shows a process such as a calculation.",
+     "1": "It has yes and no exits.",
+     "2": "An oval marks where the flowchart starts or ends.",
+     "3": "A parallelogram shows data being input or output."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Flowcharts show the steps and branches of an algorithm as a picture."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Start and stop symbol?",
+    "back": "Oval.",
+    "tag": "focus"
+   },
+   {
+    "front": "Process symbol?",
+    "back": "Rectangle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Input or output?",
+    "back": "Parallelogram.",
+    "tag": "focus"
+   },
+   {
+    "front": "Decision?",
+    "back": "Diamond.",
+    "tag": "focus"
+   },
+   {
+    "front": "Arrows show?",
+    "back": "Order of flow.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m3-l3-20261228",
+  "course_code": "COS 102",
+  "module_position": 3,
+  "module_title": "Algorithms, flowcharts and pseudocode",
+  "lesson_position": 3,
+  "title": "Pseudocode and tracing",
+  "objective": "Write pseudocode and trace it with a table.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pseudocode"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pseudocode describes an algorithm in simple, structured English that is not tied to one language. Common words are INPUT, OUTPUT, IF, THEN, ELSE, FOR, WHILE."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tracing"
+   },
+   {
+    "type": "paragraph",
+    "text": "A trace table records each variable after every step, to check what an algorithm does."
+   },
+   {
+    "type": "worked_example",
+    "title": "Trace",
+    "problem": "total = 0; for i from 1 to 3, total = total + i. Find the final total.",
+    "steps": [
+     {
+      "calculation": "i=1: total=1",
+      "explanation": "First pass."
+     },
+     {
+      "calculation": "i=2: total=3",
+      "explanation": "Second."
+     },
+     {
+      "calculation": "i=3: total=6",
+      "explanation": "Third."
+     }
+    ],
+    "answer": "total=6"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Average",
+    "text": "INPUT a, b, c; avg = (a + b + c) / 3; OUTPUT avg."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pseudocode writes the steps in short, structured English that looks a little like a program but follows no strict language rules. Common words are INPUT, OUTPUT, SET, IF, ELSE, WHILE and FOR, with indentation showing what belongs inside each structure. It lets you think about the logic without worrying about punctuation."
+   },
+   {
+    "type": "paragraph",
+    "text": "An assignment such as x = x + 1 does not state that the two sides are equal. It means: work out the right-hand side using the present value of x, then store the result in x. The order of assignments therefore matters, and a copy made earlier does not change when the original changes. A trace table has one column for each variable and a new row each time something changes. Filling it in carefully, without guessing what the code is meant to do, is the best way to predict output and to find mistakes, and is a favourite exam task."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, set a to 4 and b to 7, then set a to a plus b, b to a minus b and a to a minus b. Tracing gives a = 11, then b = 4, then a = 7, so the two values have been swapped."
+   },
+   {
+    "type": "checkpoint",
+    "question": "x = 2; x = x * 3; x = x + 1. What is x?",
+    "options": [
+     "6",
+     "7",
+     "9",
+     "5"
+    ],
+    "correct_index": 1,
+    "explanation": "2×3 = 6, then 7.",
+    "option_explanations": {
+     "0": "This stops before the final line that adds one.",
+     "1": "2×3 = 6, then 7.",
+     "2": "This adds 1 before multiplying, changing the order of steps.",
+     "3": "This adds 2 and 3 instead of multiplying them."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pseudocode plans; a trace table checks."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is pseudocode?",
+    "back": "Structured plain English for an algorithm.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is it tied to a language?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Use of a trace table?",
+    "back": "Track variables step by step.",
+    "tag": "focus"
+   },
+   {
+    "front": "INPUT means?",
+    "back": "Read data in.",
+    "tag": "focus"
+   },
+   {
+    "front": "OUTPUT means?",
+    "back": "Show a result.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m4-l1-20261228",
+  "course_code": "COS 102",
+  "module_position": 4,
+  "module_title": "Data and control",
+  "lesson_position": 1,
+  "title": "Variables, data types and operators",
+  "objective": "Store values and combine them with operators.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Variables"
+   },
+   {
+    "type": "paragraph",
+    "text": "A variable is a named store for a value that can change. A constant does not change."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Data types"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Integer: whole numbers such as 7.",
+     "Real (float): numbers with decimals such as 3.5.",
+     "Character: one symbol such as 'A'.",
+     "String: text such as \"Senns\".",
+     "Boolean: true or false."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Operators"
+   },
+   {
+    "type": "paragraph",
+    "text": "Arithmetic: + − * /. Integer division gives the quotient and MOD gives the remainder. Comparison: =, >, <. Logical: AND, OR, NOT."
+   },
+   {
+    "type": "worked_example",
+    "title": "Remainder",
+    "problem": "Find 17 MOD 5.",
+    "steps": [
+     {
+      "calculation": "17=5\\times 3+2",
+      "explanation": "The remainder is 2."
+     }
+    ],
+    "answer": "2"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Precedence",
+    "text": "Multiplication and division are done before addition and subtraction, and brackets first."
+   },
+   {
+    "type": "paragraph",
+    "text": "A variable is a named place in memory whose value can change, while a constant keeps the same value. Each value has a type: an integer is a whole number, a real or float has a fractional part, a character is a single symbol, a string is a sequence of characters and a Boolean is true or false. The type decides what operations make sense, so \"5\" + \"3\" joins text to give 53, while 5 + 3 gives 8."
+   },
+   {
+    "type": "paragraph",
+    "text": "Arithmetic follows precedence: brackets first, then multiplication, division and remainder, then addition and subtraction, with equal levels taken from left to right. MOD gives the remainder, which is handy for testing whether a number is even: n MOD 2 is zero. Relational operators such as greater than or equal give a Boolean result, and AND, OR and NOT combine Booleans. AND needs both parts true, while OR needs at least one."
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose names that say what is stored, such as totalMarks, and give a variable a starting value before using it. Integer division discards the fractional part in many languages, so 7 divided by 2 may give 3, with a remainder of 1 from MOD."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is 3 + 4 * 2?",
+    "options": [
+     "14",
+     "11",
+     "10",
+     "9"
+    ],
+    "correct_index": 1,
+    "explanation": "4 * 2 = 8, then add 3.",
+    "option_explanations": {
+     "0": "This adds first, but multiplication has the higher precedence.",
+     "1": "4 * 2 = 8, then add 3.",
+     "2": "This does not follow from either order of the operations.",
+     "3": "This simply adds the three numbers together without multiplying."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose a type that fits the data, and use brackets to make order clear."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a variable?",
+    "back": "A named store that can change.",
+    "tag": "focus"
+   },
+   {
+    "front": "Type of true/false?",
+    "back": "Boolean.",
+    "tag": "focus"
+   },
+   {
+    "front": "17 MOD 5?",
+    "back": "2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Type of 'A'?",
+    "back": "Character.",
+    "tag": "focus"
+   },
+   {
+    "front": "Done first: + or *?",
+    "back": "*.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m4-l2-20261228",
+  "course_code": "COS 102",
+  "module_position": 4,
+  "module_title": "Data and control",
+  "lesson_position": 2,
+  "title": "Selection: making decisions",
+  "objective": "Use IF, nested IF and CASE.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Selection"
+   },
+   {
+    "type": "paragraph",
+    "text": "Programs often need to behave differently for different data, such as giving one message for a pass and another for a fail."
+   },
+   {
+    "type": "paragraph",
+    "text": "Selection chooses what to do depending on a condition."
+   },
+   {
+    "type": "list",
+    "items": [
+     "IF ... THEN: act only if true.",
+     "IF ... ELSE: one of two.",
+     "ELSE IF chain: one of many.",
+     "CASE: choose by the value of one variable."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Grade",
+    "problem": "If score ≥ 70 print A, else if score ≥ 60 print B, else print C or lower. What does 65 give?",
+    "steps": [
+     {
+      "calculation": "65\\ge 70\\ \\text{false}",
+      "explanation": "Move on."
+     },
+     {
+      "calculation": "65\\ge 60\\ \\text{true}",
+      "explanation": "Print B."
+     }
+    ],
+    "answer": "\\text{B}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Order of tests",
+    "text": "Put the strictest test first. Testing score ≥ 40 first would give every good score the lowest grade."
+   },
+   {
+    "type": "paragraph",
+    "text": "Selection lets a program do different things depending on a condition. A simple IF runs a block only when the condition is true. IF with ELSE chooses one of two blocks, and ELSE IF tests further conditions in order. Only the first true branch runs, and then the whole structure is finished, so the order of the tests matters."
+   },
+   {
+    "type": "paragraph",
+    "text": "To grade a score, test the highest boundary first: at least 70, then at least 60, then at least 50, and so on. If you began with at least 50, a score of 90 would wrongly receive the lower grade. Check the boundaries themselves, since using greater than instead of greater than or equal is an easy mistake. A condition that can never be true, such as x > 3 AND x < 2, means that branch is never run. Some languages offer a switch or case statement for choosing among many fixed values."
+   },
+   {
+    "type": "paragraph",
+    "text": "For instance, a shop giving a discount only to students who spend over 5,000 naira needs both conditions joined by AND. If either a student or a big spender should qualify, use OR. Test one case for every combination of true and false."
+   },
+   {
+    "type": "checkpoint",
+    "question": "With x = 5, what runs: IF x > 3 AND x < 5?",
+    "options": [
+     "The THEN part",
+     "Nothing from THEN",
+     "Both parts",
+     "An error"
+    ],
+    "correct_index": 1,
+    "explanation": "AND needs both true.",
+    "option_explanations": {
+     "0": "Five is not less than 5, so the condition fails.",
+     "1": "AND needs both true.",
+     "2": "An IF statement never runs both of its branches.",
+     "3": "The condition is valid; it simply turns out to be false."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Decide with conditions, and test the order."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Selection means?",
+    "back": "Choosing by a condition.",
+    "tag": "focus"
+   },
+   {
+    "front": "AND is true when?",
+    "back": "Both are true.",
+    "tag": "focus"
+   },
+   {
+    "front": "OR is true when?",
+    "back": "At least one is true.",
+    "tag": "focus"
+   },
+   {
+    "front": "NOT true is?",
+    "back": "False.",
+    "tag": "focus"
+   },
+   {
+    "front": "CASE chooses by?",
+    "back": "The value of a variable.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m4-l3-20261228",
+  "course_code": "COS 102",
+  "module_position": 4,
+  "module_title": "Data and control",
+  "lesson_position": 3,
+  "title": "Loops: repeating steps",
+  "objective": "Choose between counted and condition loops.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kinds of loop"
+   },
+   {
+    "type": "paragraph",
+    "text": "A loop saves you from writing the same instructions again and again, for example when marking the scores of a whole class."
+   },
+   {
+    "type": "list",
+    "items": [
+     "FOR: repeat a known number of times.",
+     "WHILE: repeat while a condition is true; it may run zero times.",
+     "REPEAT ... UNTIL: run first, then check, so at least once."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Count",
+    "problem": "How many times does FOR i = 3 TO 7 run?",
+    "steps": [
+     {
+      "calculation": "7-3+1=5",
+      "explanation": "Both ends count."
+     }
+    ],
+    "answer": "5"
+   },
+   {
+    "type": "worked_example",
+    "title": "While",
+    "problem": "n = 1; WHILE n < 10: n = n * 2. Find the final n.",
+    "steps": [
+     {
+      "calculation": "1,2,4,8,16",
+      "explanation": "Stop when n is not below 10."
+     }
+    ],
+    "answer": "16"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Endless loops",
+    "text": "If nothing inside a WHILE loop changes the condition, it never ends."
+   },
+   {
+    "type": "paragraph",
+    "text": "A loop repeats a block of steps. A FOR loop is used when the number of passes is known, with a counter that starts at one value and ends at another. A WHILE loop tests its condition before each pass, so it may run zero times. A REPEAT UNTIL loop tests afterwards, so it always runs at least once, and it stops when the condition becomes true."
+   },
+   {
+    "type": "paragraph",
+    "text": "Something inside a WHILE loop must change so that the condition eventually becomes false, or the loop never ends. A common pattern is the accumulator: set a total to zero before the loop, add to it on each pass and use it afterwards. A counter works the same way. A loop inside another loop is nested; the inner one runs completely for every pass of the outer one, so 3 outer and 4 inner passes give 12 runs of the inner block."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, to keep asking for a password until it is correct, use REPEAT UNTIL, because the question must be asked at least once. To print the seven times table from 1 to 12, use FOR, since the number of passes is known."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which loop always runs at least once?",
+    "options": [
+     "WHILE",
+     "REPEAT ... UNTIL",
+     "FOR from 5 to 1",
+     "None"
+    ],
+    "correct_index": 1,
+    "explanation": "The check comes after.",
+    "option_explanations": {
+     "0": "WHILE tests first, so it may not run at all.",
+     "1": "The check comes after.",
+     "2": "Counting upwards from 5 to 1 gives no passes.",
+     "3": "One of the loops listed does test after running."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "FOR for counts, WHILE for conditions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "FOR is used when?",
+    "back": "Count is known.",
+    "tag": "focus"
+   },
+   {
+    "front": "WHILE checks?",
+    "back": "Before each pass.",
+    "tag": "focus"
+   },
+   {
+    "front": "REPEAT checks?",
+    "back": "After each pass.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cause of endless loop?",
+    "back": "Condition never changes.",
+    "tag": "focus"
+   },
+   {
+    "front": "FOR 1 to 10 runs?",
+    "back": "10 times.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m5-l1-20261228",
+  "course_code": "COS 102",
+  "module_position": 5,
+  "module_title": "Lists and functions",
+  "lesson_position": 1,
+  "title": "Arrays and lists",
+  "objective": "Store many values and process them with loops.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Arrays"
+   },
+   {
+    "type": "paragraph",
+    "text": "An array holds several values of the same type under one name. Each is reached by its index. In many languages the first index is 0."
+   },
+   {
+    "type": "worked_example",
+    "title": "Sum",
+    "problem": "scores = [50, 60, 70]. Find the total with a loop.",
+    "steps": [
+     {
+      "calculation": "total=50+60+70=180",
+      "explanation": "Add each element."
+     }
+    ],
+    "answer": "180"
+   },
+   {
+    "type": "worked_example",
+    "title": "Largest",
+    "problem": "Find the largest in [4, 9, 2].",
+    "steps": [
+     {
+      "calculation": "best=4",
+      "explanation": "Start with the first."
+     },
+     {
+      "calculation": "best=9",
+      "explanation": "9 is bigger."
+     },
+     {
+      "calculation": "2<9",
+      "explanation": "Keep 9."
+     }
+    ],
+    "answer": "9"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Index errors",
+    "text": "An index outside the array is an error."
+   },
+   {
+    "type": "paragraph",
+    "text": "An array or list holds several values under one name, each found by its position, called the index. Many languages start counting at zero, so a list of five items has indexes 0 to 4. Using an index outside that range is an error. Exam questions may number from 1, so read carefully."
+   },
+   {
+    "type": "paragraph",
+    "text": "Loops and arrays go together. To add up the items, set a total to zero and visit each index in turn. To find the largest, start by taking the first item as the largest so far, then compare every other item with it and replace it when a bigger one appears. Starting with zero would fail for a list of negative numbers. A two-dimensional array is like a table with rows and columns and needs two indexes. In some languages an array has a fixed size, while a list can grow and shrink as items are added or removed."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, with scores [45, 72, 60], a total starting at 0 becomes 45, then 117, then 177, and dividing by 3 gives an average of 59. The same single loop works for three scores or three thousand."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a list [10, 20, 30] with first index 0, the item at index 1 is",
+    "options": [
+     "10",
+     "20",
+     "30",
+     "Error"
+    ],
+    "correct_index": 1,
+    "explanation": "The second item.",
+    "option_explanations": {
+     "0": "The value 10 sits at index zero, the first place.",
+     "1": "The second item.",
+     "2": "The value 30 sits at index two, the third place.",
+     "3": "Index 1 exists in a list of three items."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use a loop to visit every element."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is an array?",
+    "back": "Values under one name.",
+    "tag": "focus"
+   },
+   {
+    "front": "First index in many languages?",
+    "back": "0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Index means?",
+    "back": "Position.",
+    "tag": "focus"
+   },
+   {
+    "front": "Find the maximum how?",
+    "back": "Compare each with the best so far.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sum of [1,2,3]?",
+    "back": "6.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m5-l2-20261228",
+  "course_code": "COS 102",
+  "module_position": 5,
+  "module_title": "Lists and functions",
+  "lesson_position": 2,
+  "title": "Functions and procedures",
+  "objective": "Reuse code and pass values in and out.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why"
+   },
+   {
+    "type": "paragraph",
+    "text": "A function is a named block that does one job. It can take parameters and return a value. A procedure does a job without returning a value. Using them avoids repeating code."
+   },
+   {
+    "type": "worked_example",
+    "title": "Area",
+    "problem": "area(l, w) returns l * w. What is area(3, 4) + area(2, 5)?",
+    "steps": [
+     {
+      "calculation": "3\\times 4+2\\times 5=22",
+      "explanation": "Each call returns a value."
+     }
+    ],
+    "answer": "22"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Scope"
+   },
+   {
+    "type": "paragraph",
+    "text": "A local variable lives only inside its function. A global one can be seen everywhere."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Grades",
+    "text": "One function grade(score) can be used for every student."
+   },
+   {
+    "type": "paragraph",
+    "text": "A function or procedure is a named block of code that does one job and can be called whenever needed. This avoids repeating the same lines, makes a program easier to read and lets each part be tested on its own. Changing the job then means changing it in one place only."
+   },
+   {
+    "type": "paragraph",
+    "text": "Parameters are the names listed in the definition, and arguments are the actual values supplied in a call. A function sends back a result with RETURN, which also ends it, while a procedure carries out an action without returning a value. Variables created inside are local: they exist only while the function runs and cannot be seen outside, so two functions can use the same name safely. Global variables can be reached anywhere but make errors harder to trace. Good names say what the function does, such as averageScore, and a short comment can describe its inputs and output."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a function area(length, width) can return length times width. A call area(5, 3) then gives 15, which can be stored, printed or used in a further calculation, while the names length and width stay private to the function."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A function that returns a value is different from a procedure because it",
+    "options": [
+     "has no name",
+     "gives back a result",
+     "cannot take input",
+     "runs only once"
+    ],
+    "correct_index": 1,
+    "explanation": "That is the difference.",
+    "option_explanations": {
+     "0": "Both functions and procedures are called by their names.",
+     "1": "That is the difference.",
+     "2": "Both kinds can receive inputs through their parameters.",
+     "3": "It can be called many times."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Break programs into small named jobs."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a parameter?",
+    "back": "A value passed in.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does return do?",
+    "back": "Sends back a result.",
+    "tag": "focus"
+   },
+   {
+    "front": "Local variable?",
+    "back": "Only inside the function.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use functions?",
+    "back": "Reuse and clarity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Procedure?",
+    "back": "A job with no returned value.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m5-l3-20261228",
+  "course_code": "COS 102",
+  "module_position": 5,
+  "module_title": "Lists and functions",
+  "lesson_position": 3,
+  "title": "Recursion",
+  "objective": "Understand functions that call themselves.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Idea"
+   },
+   {
+    "type": "paragraph",
+    "text": "A recursive function calls itself on a smaller problem. It needs a base case that stops it."
+   },
+   {
+    "type": "equation",
+    "expression": "n! = n\\times (n-1)!,\\qquad 0! = 1",
+    "reading": "Factorial."
+   },
+   {
+    "type": "worked_example",
+    "title": "Factorial",
+    "problem": "Find 4!.",
+    "steps": [
+     {
+      "calculation": "4\\times 3\\times 2\\times 1=24",
+      "explanation": "Each call multiplies by the next smaller value."
+     }
+    ],
+    "answer": "24"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "No base case",
+    "text": "Without a base case the calls never stop and the program runs out of memory."
+   },
+   {
+    "type": "paragraph",
+    "text": "Recursion is when a function calls itself to solve a smaller version of the same problem. It needs two parts: a base case that is answered directly, and a recursive case that moves towards the base case. Without a reachable base case the calls go on until the computer's stack is full, which is called stack overflow."
+   },
+   {
+    "type": "paragraph",
+    "text": "Factorial is the classic example. The factorial of 4 is 4 times the factorial of 3, which is 3 times the factorial of 2, and so on down to the factorial of 0, which is 1. The multiplications are then done on the way back up, giving 24. Each waiting call takes memory, so a loop is often more efficient. Recursion is natural for problems with a repeating structure, such as searching folders inside folders, the Tower of Hanoi and merge sort."
+   },
+   {
+    "type": "paragraph",
+    "text": "To trace a recursive function, write each call on its own line with its argument, indenting each one further than the last. When the base case is reached, work back upwards, filling in the value that each waiting call returns."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the base case for factorial?",
+    "options": [
+     "n = n",
+     "0! = 1",
+     "n! = n",
+     "n = 100"
+    ],
+    "correct_index": 1,
+    "explanation": "Recursion stops there.",
+    "option_explanations": {
+     "0": "This is true of anything and stops no recursion.",
+     "1": "Recursion stops there.",
+     "2": "This is false in general and gives no stopping value.",
+     "3": "A large number is not where factorial calls end."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reduce the problem and stop at the base case."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is recursion?",
+    "back": "A function calling itself.",
+    "tag": "focus"
+   },
+   {
+    "front": "What stops it?",
+    "back": "The base case.",
+    "tag": "focus"
+   },
+   {
+    "front": "5!?",
+    "back": "120.",
+    "tag": "focus"
+   },
+   {
+    "front": "0!?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Risk without base case?",
+    "back": "It never ends.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m6-l1-20261228",
+  "course_code": "COS 102",
+  "module_position": 6,
+  "module_title": "Classic problem-solving methods",
+  "lesson_position": 1,
+  "title": "Linear and binary search",
+  "objective": "Search lists and compare the methods.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Linear search"
+   },
+   {
+    "type": "paragraph",
+    "text": "Searching means finding where a wanted item is in a collection, such as a matriculation number in a long list of students."
+   },
+   {
+    "type": "paragraph",
+    "text": "Check items one by one. It works on any list and takes up to n checks."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Binary search"
+   },
+   {
+    "type": "paragraph",
+    "text": "On a sorted list, look at the middle and throw away half each time."
+   },
+   {
+    "type": "worked_example",
+    "title": "Binary search",
+    "problem": "Search 23 in [3, 8, 15, 23, 31, 42, 50].",
+    "steps": [
+     {
+      "calculation": "\\text{middle}=23",
+      "explanation": "The fourth item is 23, so one check."
+     }
+    ],
+    "answer": "\\text{found at the middle}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Halving",
+    "problem": "How many times can 1000 items be halved until one remains?",
+    "steps": [
+     {
+      "calculation": "2^{10}=1024\\ge 1000",
+      "explanation": "About 10 steps."
+     }
+    ],
+    "answer": "10"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sorted only",
+    "text": "Binary search gives wrong answers on unsorted data."
+   },
+   {
+    "type": "paragraph",
+    "text": "Linear search looks at items one at a time from the start until it finds the target or reaches the end. It works on any list, sorted or not, but in the worst case it checks every item."
+   },
+   {
+    "type": "paragraph",
+    "text": "Binary search needs a sorted list. It compares the target with the middle item; if they differ, it throws away the half that cannot contain the target and repeats on what remains. Because the list is halved each time, a list of 1,000 items needs at most about ten comparisons, and a list of a million about twenty. In [3, 8, 12, 19, 25, 31, 40], searching for 31 looks first at 19, then at 31, and finds it in two steps. Sorting takes work, so binary search pays off when the same list is searched many times. If the target is absent, the search ends when no items are left."
+   },
+   {
+    "type": "paragraph",
+    "text": "In binary search, keep a low index and a high index, and look at the middle one. If the target is larger, move low to just after the middle; if smaller, move high to just before it. Stop when low passes high."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which needs a sorted list?",
+    "options": [
+     "Linear search",
+     "Binary search",
+     "Both",
+     "Neither"
+    ],
+    "correct_index": 1,
+    "explanation": "It relies on order.",
+    "option_explanations": {
+     "0": "Linear search checks items in turn, in any order.",
+     "1": "It relies on order.",
+     "2": "Only one of the two methods requires sorted data.",
+     "3": "Binary search does depend on the list being sorted."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Linear is simple; binary is much faster on sorted data."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Linear search worst case?",
+    "back": "n checks.",
+    "tag": "focus"
+   },
+   {
+    "front": "Binary search needs?",
+    "back": "Sorted data.",
+    "tag": "focus"
+   },
+   {
+    "front": "Each binary step does?",
+    "back": "Halves the range.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which is faster for large sorted lists?",
+    "back": "Binary.",
+    "tag": "focus"
+   },
+   {
+    "front": "Halvings of 1024?",
+    "back": "10.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m6-l2-20261228",
+  "course_code": "COS 102",
+  "module_position": 6,
+  "module_title": "Classic problem-solving methods",
+  "lesson_position": 2,
+  "title": "Sorting: bubble, selection and insertion",
+  "objective": "Trace three simple sorting methods.",
+  "estimated_minutes": 12,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Methods"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sorting puts items in order, which makes reports easier to read and lets faster search methods be used on the data."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Bubble sort: compare neighbours and swap if out of order; repeat passes.",
+     "Selection sort: find the smallest remaining item and put it next.",
+     "Insertion sort: take the next item and slide it into its place."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Bubble pass",
+    "problem": "Do one pass of bubble sort on [5, 1, 4, 2].",
+    "steps": [
+     {
+      "calculation": "[1,5,4,2]",
+      "explanation": "Swap 5 and 1."
+     },
+     {
+      "calculation": "[1,4,5,2]",
+      "explanation": "Swap 5 and 4."
+     },
+     {
+      "calculation": "[1,4,2,5]",
+      "explanation": "Swap 5 and 2."
+     }
+    ],
+    "answer": "[1,4,2,5]"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Cost",
+    "text": "All three take about n² comparisons for large random lists, so faster methods are used for big data."
+   },
+   {
+    "type": "paragraph",
+    "text": "Sorting puts items in order, which makes searching and reading easier. Bubble sort compares neighbouring pairs and swaps those in the wrong order; after each full pass, the largest unsorted item has moved to its final place. If a pass makes no swaps, the list is already sorted and the work can stop."
+   },
+   {
+    "type": "paragraph",
+    "text": "Selection sort finds the smallest item in the unsorted part and swaps it into the next position, making few swaps but the same number of comparisons whatever the starting order. Insertion sort takes one item at a time and slides it back into place among those already sorted, much as people arrange playing cards; it is fast when the list is nearly in order. All three need roughly n squared steps for large lists, so faster methods such as merge sort are preferred for big data."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, bubble sort on [5, 2, 4, 1] gives [2, 4, 1, 5] after the first pass and [2, 1, 4, 5] after the second. The third pass produces [1, 2, 4, 5], and a further pass with no swaps confirms the order."
+   },
+   {
+    "type": "checkpoint",
+    "question": "After one pass of bubble sort in ascending order, which item is certainly in place?",
+    "options": [
+     "The smallest",
+     "The largest, at the end",
+     "The middle",
+     "None"
+    ],
+    "correct_index": 1,
+    "explanation": "It bubbles up.",
+    "option_explanations": {
+     "0": "The smallest moves only one place left in each pass.",
+     "1": "It bubbles up.",
+     "2": "The middle item is not fixed by a single pass.",
+     "3": "Every pass places at least one item correctly."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Different ways to move items into order."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Bubble sort compares?",
+    "back": "Neighbours.",
+    "tag": "focus"
+   },
+   {
+    "front": "Selection sort picks?",
+    "back": "The smallest remaining.",
+    "tag": "focus"
+   },
+   {
+    "front": "Insertion sort?",
+    "back": "Slides an item into place.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cost of simple sorts?",
+    "back": "About n².",
+    "tag": "focus"
+   },
+   {
+    "front": "After one bubble pass?",
+    "back": "The largest is last.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m6-l3-20261228",
+  "course_code": "COS 102",
+  "module_position": 6,
+  "module_title": "Classic problem-solving methods",
+  "lesson_position": 3,
+  "title": "Greedy and divide-and-conquer strategies",
+  "objective": "Recognise two common strategies.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Greedy"
+   },
+   {
+    "type": "paragraph",
+    "text": "Make the best-looking choice at each step. It is fast but does not always give the best result."
+   },
+   {
+    "type": "worked_example",
+    "title": "Change",
+    "problem": "Give ₦130 change with notes of 100, 20 and 10 using the largest first.",
+    "steps": [
+     {
+      "calculation": "130=100+20+10",
+      "explanation": "Three notes."
+     }
+    ],
+    "answer": "\\text{three notes}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Divide and conquer"
+   },
+   {
+    "type": "paragraph",
+    "text": "Split a problem into smaller ones of the same kind, solve them, and combine. Merge sort and binary search use it."
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Greedy can fail",
+    "text": "With coins of 1, 3 and 4, making 6 greedily gives 4 + 1 + 1, but 3 + 3 is better."
+   },
+   {
+    "type": "paragraph",
+    "text": "A greedy method builds a solution step by step, each time taking the choice that looks best at that moment and never going back. Giving change with the largest notes first is an example. It is simple and quick, but it does not always give the best answer. With coins of 1, 3 and 4, making 6 greedily gives 4, 1 and 1, three coins, although 3 and 3 uses only two."
+   },
+   {
+    "type": "paragraph",
+    "text": "Divide and conquer splits a problem into smaller problems of the same kind, solves them, usually by recursion, and combines the results. Merge sort splits a list in half, sorts each half and merges them; binary search keeps only one half. Brute force tries every possibility, which is sure to work but can take far too long as problems grow. Choosing a strategy means weighing correctness, speed and ease of writing."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an exam, to show that a greedy method can fail, give one small case where it does worse than another choice. To describe divide and conquer, name all three stages and say what the smallest problem is, the point where splitting stops."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which strategy splits, solves and combines?",
+    "options": [
+     "Greedy",
+     "Divide and conquer",
+     "Guessing",
+     "Tracing"
+    ],
+    "correct_index": 1,
+    "explanation": "That is its pattern.",
+    "option_explanations": {
+     "0": "It picks one choice at a time.",
+     "1": "That is its pattern.",
+     "2": "Guessing has no step of splitting and combining.",
+     "3": "Tracing checks an algorithm; it is not a solving strategy."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Greedy chooses locally; divide and conquer splits."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Greedy means?",
+    "back": "Best choice at each step.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is greedy always optimal?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Divide and conquer steps?",
+    "back": "Split, solve, combine.",
+    "tag": "focus"
+   },
+   {
+    "front": "Example?",
+    "back": "Merge sort.",
+    "tag": "focus"
+   },
+   {
+    "front": "Make 6 from 1, 3, 4 best way?",
+    "back": "3 + 3.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m7-l1-20261228",
+  "course_code": "COS 102",
+  "module_position": 7,
+  "module_title": "Testing and good practice",
+  "lesson_position": 1,
+  "title": "Errors and testing",
+  "objective": "Find the three kinds of errors and design tests.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Errors"
+   },
+   {
+    "type": "paragraph",
+    "text": "Almost every program has mistakes when it is first written. Knowing which kind of error you are facing tells you where to look for it and how to fix it."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Syntax error: breaks the language rules, so it will not run.",
+     "Runtime error: happens while running, such as dividing by zero.",
+     "Logic error: runs but gives a wrong result."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Testing"
+   },
+   {
+    "type": "paragraph",
+    "text": "Test with normal data, boundary data (the edges) and wrong data."
+   },
+   {
+    "type": "worked_example",
+    "title": "Boundaries",
+    "problem": "A pass mark is 40. Which values test the edge?",
+    "steps": [
+     {
+      "calculation": "39,\\ 40,\\ 41",
+      "explanation": "Just below, at, and above."
+     }
+    ],
+    "answer": "39,\\ 40,\\ 41"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Debugging",
+    "text": "Debugging means finding and fixing errors. Print values or trace to see where it goes wrong."
+   },
+   {
+    "type": "paragraph",
+    "text": "A syntax error breaks the rules of the language, such as a missing bracket, and the translator reports it before that code can run. A runtime error appears while the program is running, for example dividing by zero or opening a file that does not exist, and may stop it. A logic error lets the program run but gives a wrong result, so only testing against known answers reveals it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Good testing uses normal data, boundary data at the edges of the allowed range, and invalid data such as letters where a number is expected. Decide the expected result before running each test. To debug, reproduce the fault, narrow down where it happens by printing values or stepping through with a debugger, fix one thing at a time and then run all the earlier tests again, because a fix can break something that used to work."
+   },
+   {
+    "type": "paragraph",
+    "text": "For a program that accepts marks from 0 to 100, sensible tests are 50 as normal data, 0 and 100 as boundary data, and −1, 101 and a word as invalid data. Write the expected response beside each before you run it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A program runs but prints the wrong average. This is a",
+    "options": [
+     "syntax error",
+     "logic error",
+     "runtime error",
+     "hardware error"
+    ],
+    "correct_index": 1,
+    "explanation": "The steps are wrong.",
+    "option_explanations": {
+     "0": "A syntax error would stop the program from running at all.",
+     "1": "The steps are wrong.",
+     "2": "A runtime error would interrupt the program while running.",
+     "3": "Faulty hardware is unlikely when only the sum is wrong."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Test normal, edge and bad inputs."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Syntax error?",
+    "back": "Breaks language rules.",
+    "tag": "focus"
+   },
+   {
+    "front": "Runtime error?",
+    "back": "Happens while running.",
+    "tag": "focus"
+   },
+   {
+    "front": "Logic error?",
+    "back": "Wrong result.",
+    "tag": "focus"
+   },
+   {
+    "front": "Boundary test?",
+    "back": "At the edges.",
+    "tag": "focus"
+   },
+   {
+    "front": "Debugging?",
+    "back": "Finding and fixing errors.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m7-l2-20261228",
+  "course_code": "COS 102",
+  "module_position": 7,
+  "module_title": "Testing and good practice",
+  "lesson_position": 2,
+  "title": "Efficiency and good style",
+  "objective": "Compare algorithms and write clear programs.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Efficiency"
+   },
+   {
+    "type": "paragraph",
+    "text": "Compare how the number of steps grows as the input grows. Linear growth, n, is better than quadratic growth, n², for large inputs."
+   },
+   {
+    "type": "worked_example",
+    "title": "Growth",
+    "problem": "For n = 1000, compare n and n².",
+    "steps": [
+     {
+      "calculation": "1000^{2}=1000000",
+      "explanation": "A million steps against a thousand."
+     }
+    ],
+    "answer": "n^{2}\\ \\text{is much larger}"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Style"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Use clear names such as totalScore.",
+     "Indent blocks.",
+     "Comment why, not what is obvious.",
+     "Keep each function to one job."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Readable code",
+    "text": "average = total / count is clearer than a = t / c."
+   },
+   {
+    "type": "paragraph",
+    "text": "Two programs may give the same answer yet differ greatly in the time and memory they use. We compare algorithms by how the number of steps grows as the input size n grows, not by the seconds on one machine. Constant growth does not depend on n; logarithmic growth is very slow; linear growth is in step with n; and quadratic growth, typical of nested loops, rises fast: ten times the data means about a hundred times the work."
+   },
+   {
+    "type": "paragraph",
+    "text": "Style matters because programs are read far more often than they are written. Use meaningful names, consistent indentation, short functions that each do one thing and comments that explain why rather than repeat what the code says. Avoid copying blocks of code. Make the program correct and clear first, then improve speed where measurement shows that it is needed."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, finding whether a list has two equal items by comparing every pair takes about n squared steps. Sorting the list first and then comparing only neighbours is much faster for large lists, though it changes the order of the items."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which grows fastest as n increases?",
+    "options": [
+     "n",
+     "n²",
+     "log n",
+     "1"
+    ],
+    "correct_index": 1,
+    "explanation": "It squares.",
+    "option_explanations": {
+     "0": "Linear growth is slower than growth with the square.",
+     "1": "It squares.",
+     "2": "Logarithmic growth is very slow as n gets large.",
+     "3": "A constant does not grow at all with n."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose efficient methods and write for readers."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Linear growth?",
+    "back": "Steps grow with n.",
+    "tag": "focus"
+   },
+   {
+    "front": "Quadratic?",
+    "back": "Steps grow with n².",
+    "tag": "focus"
+   },
+   {
+    "front": "Good variable name?",
+    "back": "Describes its value.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why indent?",
+    "back": "Shows structure.",
+    "tag": "focus"
+   },
+   {
+    "front": "Comments explain?",
+    "back": "Why.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ },
+ {
+  "logical_key": "cos102-m7-l3-20261228",
+  "course_code": "COS 102",
+  "module_position": 7,
+  "module_title": "Testing and good practice",
+  "lesson_position": 3,
+  "title": "Programs, languages and ethics",
+  "objective": "Know language levels, translators and responsible use.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Languages"
+   },
+   {
+    "type": "paragraph",
+    "text": "Machine code is binary that the processor runs. Assembly uses short words for those instructions. High-level languages such as Python are closer to English and need a compiler or an interpreter."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Compiler: translates the whole program before running.",
+     "Interpreter: translates and runs line by line.",
+     "Assembler: translates assembly."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Responsibility"
+   },
+   {
+    "type": "paragraph",
+    "text": "Respect licences, protect personal data, and do not copy others' code and claim it as yours."
+   },
+   {
+    "type": "worked_example",
+    "title": "Choosing",
+    "problem": "A beginner wants to find errors one line at a time. Which translator helps?",
+    "steps": [
+     {
+      "calculation": "\\text{Interpreter}",
+      "explanation": "It stops at the line that fails."
+     }
+    ],
+    "answer": "\\text{an interpreter}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Privacy",
+    "text": "Collect only the data a program needs."
+   },
+   {
+    "type": "paragraph",
+    "text": "A computer runs only machine language, made of binary instructions for its particular processor. Assembly language uses short names for those instructions and is translated by an assembler. High-level languages such as Python, Java and C are closer to human language and can run on different machines after translation. A compiler translates a whole program before it runs, producing a fast file, while an interpreter translates and runs it a little at a time, which makes testing convenient. Some languages use both."
+   },
+   {
+    "type": "paragraph",
+    "text": "Programmers have duties. Write code you can stand behind, protect the personal data it handles and collect only what is needed, as the Nigeria Data Protection Act 2023 expects. Respect licences: open-source code can be reused only on its stated terms. Say where borrowed code came from, and never write software meant to deceive or harm people."
+   },
+   {
+    "type": "paragraph",
+    "text": "Source code is the text a programmer writes, and object or machine code is what translation produces. An integrated development environment brings the editor, translator and debugger together, which helps beginners find mistakes sooner and keep files organised."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which translator converts a whole program before it runs?",
+    "options": [
+     "Interpreter",
+     "Compiler",
+     "Assembler",
+     "Editor"
+    ],
+    "correct_index": 1,
+    "explanation": "The whole program.",
+    "option_explanations": {
+     "0": "An interpreter translates and runs a little at a time.",
+     "1": "The whole program.",
+     "2": "An assembler translates assembly language, not high-level programs.",
+     "3": "An editor is for typing code and translates nothing."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Different levels, different translators, one duty of care."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Machine code?",
+    "back": "Binary instructions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Compiler?",
+    "back": "Translates all first.",
+    "tag": "focus"
+   },
+   {
+    "front": "Interpreter?",
+    "back": "Line by line.",
+    "tag": "focus"
+   },
+   {
+    "front": "Assembler?",
+    "back": "Translates assembly.",
+    "tag": "focus"
+   },
+   {
+    "front": "One ethical rule?",
+    "back": "Protect personal data.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for COS 102"
+ }
+]

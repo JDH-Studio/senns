@@ -1,0 +1,1424 @@
+{
+ "id": "cos-102-exam-questions",
+ "courseCode": "COS 102",
+ "courseLabel": "Problem Solving",
+ "kind": "practice",
+ "title": "COS 102 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for COS 102",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "cos-102-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The first step in solving a problem is to",
+   "options": [
+    "test it",
+    "print the answer",
+    "understand it",
+    "write the code"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Testing comes after a solution has been written.",
+    "1": "There is nothing to print before a solution exists.",
+    "2": "Know the inputs and outputs.",
+    "3": "Code written without understanding usually solves the wrong problem."
+   },
+   "solution": {
+    "text": "Know the inputs and outputs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Breaking a problem into smaller parts is",
+   "options": [
+    "iteration",
+    "debugging",
+    "compilation",
+    "decomposition"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Iteration means repeating steps, not splitting a problem.",
+    "1": "Debugging is the finding and fixing of errors.",
+    "2": "Compilation translates source code into machine code.",
+    "3": "By definition."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which is an algorithm?",
+   "options": [
+    "A clear step-by-step method to solve a task",
+    "A programming error",
+    "A computer monitor",
+    "A file name"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It ends and is unambiguous.",
+    "1": "A programming error is a mistake, not a method.",
+    "2": "A monitor is hardware that displays output.",
+    "3": "A file name only identifies stored data."
+   },
+   "solution": {
+    "text": "It ends and is unambiguous.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A good algorithm should be",
+   "options": [
+    "finite and unambiguous",
+    "vague",
+    "tied to one computer",
+    "endless"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It must end and be clear.",
+    "1": "Vague steps cannot be carried out reliably by anyone.",
+    "2": "An algorithm should not depend on one particular machine.",
+    "3": "An algorithm must stop after a finite number of steps."
+   },
+   "solution": {
+    "text": "It must end and be clear.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "In a flowchart, a rectangle represents",
+   "options": [
+    "a process",
+    "input",
+    "start",
+    "a decision"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Calculation or action.",
+    "1": "Input is shown with a parallelogram instead.",
+    "2": "The start is drawn as an oval.",
+    "3": "A decision is drawn as a diamond."
+   },
+   "solution": {
+    "text": "Calculation or action.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "In a flowchart, input is drawn as",
+   "options": [
+    "a circle only",
+    "an oval",
+    "a diamond",
+    "a parallelogram"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A circle is normally used as a connector.",
+    "1": "An oval marks the start or end.",
+    "2": "A diamond marks a decision point.",
+    "3": "Standard symbol."
+   },
+   "solution": {
+    "text": "Standard symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "How many exits does a yes/no decision diamond have?",
+   "options": [
+    "Two",
+    "One",
+    "Three",
+    "Four"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Yes and no.",
+    "1": "A single exit would leave nothing to decide.",
+    "2": "A yes or no test has only two answers.",
+    "3": "Four exits would not fit a yes or no question."
+   },
+   "solution": {
+    "text": "Yes and no.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Pseudocode is",
+   "options": [
+    "an operating system",
+    "a compiler",
+    "a structured plain-language description of an algorithm",
+    "machine code"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An operating system manages the computer's hardware and programs.",
+    "1": "A compiler translates programs; pseudocode is never compiled.",
+    "2": "Not tied to a language.",
+    "3": "Machine code is binary and hard for people to read."
+   },
+   "solution": {
+    "text": "Not tied to a language.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "total = 0; FOR i = 1 TO 4: total = total + i. total is",
+   "options": [
+    "4",
+    "24",
+    "10",
+    "0"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is only the last value of i added.",
+    "1": "This multiplies the values rather than adding them.",
+    "2": "1+2+3+4.",
+    "3": "The total is changed on every pass of the loop."
+   },
+   "solution": {
+    "text": "1+2+3+4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "x = 5; y = x; x = 8. What is y?",
+   "options": [
+    "8",
+    "5",
+    "13",
+    "0"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "y copied the value before x was changed.",
+    "1": "y copied the old value.",
+    "2": "This adds the two values, which no line does.",
+    "3": "y was given a value, so it is not zero."
+   },
+   "solution": {
+    "text": "y copied the old value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which data type suits true or false?",
+   "options": [
+    "Boolean",
+    "String",
+    "Real",
+    "Integer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Two values.",
+    "1": "Text types hold characters, not true or false directly.",
+    "2": "A real holds numbers with a fractional part.",
+    "3": "An integer holds whole numbers, not truth values."
+   },
+   "solution": {
+    "text": "Two values.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Which data type suits 3.75?",
+   "options": [
+    "Character",
+    "Integer",
+    "Boolean",
+    "Real"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A character holds only one symbol, not a number.",
+    "1": "An integer cannot keep the fractional part.",
+    "2": "A Boolean holds only true or false.",
+    "3": "It has decimals."
+   },
+   "solution": {
+    "text": "It has decimals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "20 MOD 6 equals",
+   "options": [
+    "0",
+    "6",
+    "2",
+    "3"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The remainder is not zero, since 6 does not divide 20.",
+    "1": "The remainder must be less than 6, but 6 is not.",
+    "2": "20 = 6×3 + 2.",
+    "3": "Three is the quotient, not the remainder."
+   },
+   "solution": {
+    "text": "20 = 6×3 + 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "The value of 10 − 4 / 2 is",
+   "options": [
+    "2",
+    "6",
+    "3",
+    "8"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is only 4 divided by 2, the first step.",
+    "1": "This subtracts 4 from 10 and forgets to divide.",
+    "2": "This subtracts first and then divides 6 by 2.",
+    "3": "Division first."
+   },
+   "solution": {
+    "text": "Division first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A AND B is true when",
+   "options": [
+    "either is true",
+    "only A is true",
+    "both are true",
+    "neither is true"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "OR would be true when only one is true.",
+    "1": "AND needs B to be true as well.",
+    "2": "Definition.",
+    "3": "With neither true the result is false."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "NOT (5 > 3) is",
+   "options": [
+    "true",
+    "false",
+    "3",
+    "5"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The inner test is true, and NOT reverses it.",
+    "1": "5 > 3 is true.",
+    "2": "The result of NOT is a Boolean, not a number.",
+    "3": "Five is an operand, not the result of NOT."
+   },
+   "solution": {
+    "text": "5 > 3 is true.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Which structure chooses between actions?",
+   "options": [
+    "Iteration",
+    "Sequence",
+    "Selection",
+    "Declaration"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Iteration repeats steps instead of choosing between them.",
+    "1": "Sequence runs steps in order without any choice.",
+    "2": "IF or CASE.",
+    "3": "A declaration introduces a variable and chooses nothing."
+   },
+   "solution": {
+    "text": "IF or CASE.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Which structure repeats actions?",
+   "options": [
+    "Return",
+    "Selection",
+    "Sequence",
+    "Iteration"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Return sends a value back and ends a function.",
+    "1": "Selection chooses a path once rather than repeating.",
+    "2": "Sequence carries out each step only once.",
+    "3": "Loops."
+   },
+   "solution": {
+    "text": "Loops.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "score = 55; IF score >= 70 'A' ELSE IF score >= 50 'B' ELSE 'C' gives",
+   "options": [
+    "B",
+    "A",
+    "nothing",
+    "C"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "55 ≥ 50.",
+    "1": "The first test needs at least 70, which 55 is not.",
+    "2": "The ELSE branch guarantees that something is given.",
+    "3": "The second test is true, so C is never reached."
+   },
+   "solution": {
+    "text": "55 ≥ 50.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "FOR i = 0 TO 9 runs",
+   "options": [
+    "8 times",
+    "10 times",
+    "11 times",
+    "9 times"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This counts too few passes from 0 to 9.",
+    "1": "0 to 9 inclusive.",
+    "2": "This would need the loop to run up to 10.",
+    "3": "Counting both 0 and 9 gives one more."
+   },
+   "solution": {
+    "text": "0 to 9 inclusive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "A WHILE loop checks its condition",
+   "options": [
+    "before each pass",
+    "only once",
+    "never",
+    "after each pass"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It may run zero times.",
+    "1": "Checking once would not control repetition.",
+    "2": "The condition is certainly tested, unlike this.",
+    "3": "Checking afterwards describes a REPEAT UNTIL loop."
+   },
+   "solution": {
+    "text": "It may run zero times.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "n = 10; WHILE n > 0: n = n − 3. How many passes?",
+   "options": [
+    "10",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the starting value of n, not passes.",
+    "1": "The values 7, 4, 1 and −2 give four.",
+    "2": "10, 7, 4, 1 then −2.",
+    "3": "Five would need n still positive after reaching minus 2."
+   },
+   "solution": {
+    "text": "10, 7, 4, 1 then −2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "An array stores",
+   "options": [
+    "only text",
+    "one value only",
+    "programs",
+    "several values of the same type under one name"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An array can hold numbers and other types too.",
+    "1": "That describes a simple variable, not an array.",
+    "2": "Arrays hold data, not whole programs.",
+    "3": "Indexed."
+   },
+   "solution": {
+    "text": "Indexed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "With indexes starting at 0, the last index of 5 items is",
+   "options": [
+    "4",
+    "0",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "0 to 4.",
+    "1": "Index 0 is the first item, not the last.",
+    "2": "Five would be past the end when counting from zero.",
+    "3": "Six is well outside a list of five items."
+   },
+   "solution": {
+    "text": "0 to 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "To find the largest item, start with",
+   "options": [
+    "zero always",
+    "the last index number",
+    "nothing",
+    "the first item"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Zero fails if every item in the list is negative.",
+    "1": "The last index is a position, not a value.",
+    "2": "Without a starting value there is nothing to compare.",
+    "3": "Then compare the rest."
+   },
+   "solution": {
+    "text": "Then compare the rest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A function parameter is",
+   "options": [
+    "a value passed into a function",
+    "a returned value",
+    "a loop",
+    "a comment"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Used inside.",
+    "1": "A returned value comes out of a function.",
+    "2": "A loop repeats steps and is not an input.",
+    "3": "A comment is a note that the computer ignores."
+   },
+   "solution": {
+    "text": "Used inside.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A local variable can be used",
+   "options": [
+    "everywhere",
+    "by no one",
+    "only outside",
+    "only inside its function"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Local variables are hidden from other parts of the program.",
+    "1": "It can certainly be used inside its function.",
+    "2": "The opposite is true: it lives inside the function.",
+    "3": "Scope."
+   },
+   "solution": {
+    "text": "Scope.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "A recursive function must have",
+   "options": [
+    "two names",
+    "no parameters",
+    "a base case",
+    "a FOR loop"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Two names would not stop the function calling itself.",
+    "1": "Recursion usually passes a smaller value as a parameter.",
+    "2": "So it stops.",
+    "3": "Recursion does not require any loop at all."
+   },
+   "solution": {
+    "text": "So it stops.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "f(n) = 1 if n = 0, else n × f(n−1). f(3) is",
+   "options": [
+    "6",
+    "24",
+    "9",
+    "3"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "3×2×1.",
+    "1": "This is the factorial of 4, not of 3.",
+    "2": "This squares 3 rather than multiplying 3, 2, 1.",
+    "3": "This stops after multiplying 3 by 1."
+   },
+   "solution": {
+    "text": "3×2×1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "In the worst case, a linear search of 100 items makes",
+   "options": [
+    "50",
+    "7",
+    "1",
+    "100 comparisons"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Fifty is about the average case, not the worst.",
+    "1": "Seven is about what binary search would need.",
+    "2": "One happens only when the first item matches.",
+    "3": "Each item."
+   },
+   "solution": {
+    "text": "Each item.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Binary search requires",
+   "options": [
+    "only numbers",
+    "a small list",
+    "a sorted list",
+    "an unsorted list"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The values can be text, provided they are ordered.",
+    "1": "It works on large lists, and shows its advantage there.",
+    "2": "Order lets it discard half.",
+    "3": "Halving only works when the order is known."
+   },
+   "solution": {
+    "text": "Order lets it discard half.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Each step of binary search",
+   "options": [
+    "doubles it",
+    "removes one item",
+    "sorts the list",
+    "halves the remaining list"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The search never makes the remaining list bigger.",
+    "1": "It discards half, not just one item.",
+    "2": "The list must already be sorted before searching.",
+    "3": "Middle comparison."
+   },
+   "solution": {
+    "text": "Middle comparison.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Bubble sort works by",
+   "options": [
+    "splitting and merging",
+    "swapping neighbouring items that are out of order",
+    "halving the list",
+    "picking random items"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Splitting and merging describes merge sort.",
+    "1": "Repeated passes.",
+    "2": "Halving the list is what binary search does.",
+    "3": "Random choices are no part of bubble sort."
+   },
+   "solution": {
+    "text": "Repeated passes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Selection sort repeatedly",
+   "options": [
+    "picks the smallest remaining item",
+    "searches the middle",
+    "swaps neighbours only",
+    "deletes items"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "And places it next.",
+    "1": "Searching the middle is what binary search does.",
+    "2": "Swapping neighbours describes bubble sort.",
+    "3": "Sorting keeps all the items and only reorders them."
+   },
+   "solution": {
+    "text": "And places it next.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "One bubble-sort pass on [3, 1, 2] gives",
+   "options": [
+    "[3, 2, 1]",
+    "[1, 3, 2]",
+    "[1, 2, 3]",
+    "[2, 1, 3]"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is the reverse of ascending order.",
+    "1": "This leaves 3 ahead of 2, which the second comparison fixes.",
+    "2": "3 moves to the end.",
+    "3": "The first swap already puts 1 ahead of 2."
+   },
+   "solution": {
+    "text": "3 moves to the end.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Insertion sort takes each item and",
+   "options": [
+    "slides it into its place among those before",
+    "puts it at the end",
+    "throws it away",
+    "doubles it"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Like sorting cards.",
+    "1": "Putting it at the end would not keep order.",
+    "2": "No item is discarded while sorting.",
+    "3": "Sorting never changes the values themselves."
+   },
+   "solution": {
+    "text": "Like sorting cards.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A greedy method",
+   "options": [
+    "never stops",
+    "tries every solution",
+    "takes the best choice at each step",
+    "always gives the best answer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A greedy method makes a limited number of choices.",
+    "1": "Trying every solution is brute force.",
+    "2": "It may not be optimal.",
+    "3": "It is quick but can miss the best answer."
+   },
+   "solution": {
+    "text": "It may not be optimal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Merge sort is an example of",
+   "options": [
+    "divide and conquer",
+    "greedy",
+    "linear search",
+    "decision symbol"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Split and merge.",
+    "1": "Merge sort does not take a locally best choice.",
+    "2": "Linear search checks items one by one without splitting.",
+    "3": "A decision symbol belongs to flowcharts, not sorting."
+   },
+   "solution": {
+    "text": "Split and merge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Trying every possible solution is called",
+   "options": [
+    "compiling",
+    "brute force",
+    "recursion only",
+    "greedy"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Compiling translates code and tries no solutions.",
+    "1": "Exhaustive.",
+    "2": "Recursion is a technique and need not try everything.",
+    "3": "Greedy takes one choice at each step only."
+   },
+   "solution": {
+    "text": "Exhaustive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "Missing a closing bracket is a",
+   "options": [
+    "syntax error",
+    "data error",
+    "runtime error",
+    "logic error"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It breaks rules.",
+    "1": "Data errors concern wrong input values, not punctuation.",
+    "2": "Runtime errors appear only after translation succeeds.",
+    "3": "A logic error still follows the rules of the language."
+   },
+   "solution": {
+    "text": "It breaks rules.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Dividing by zero while a program runs is a",
+   "options": [
+    "syntax error",
+    "logic-only error",
+    "runtime error",
+    "comment"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The code is written correctly, so translation succeeds.",
+    "1": "The program stops, so the result is not merely wrong.",
+    "2": "Happens during running.",
+    "3": "A comment is ignored and cannot cause a failure."
+   },
+   "solution": {
+    "text": "Happens during running.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Using + instead of − in a formula is a",
+   "options": [
+    "logic error",
+    "hardware fault",
+    "syntax error",
+    "compiler fault"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Runs but wrong.",
+    "1": "The hardware works; the formula itself is wrong.",
+    "2": "Both symbols are legal, so the syntax is fine.",
+    "3": "The compiler translates exactly what was written."
+   },
+   "solution": {
+    "text": "Runs but wrong.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Testing with 39, 40 and 41 for a pass mark of 40 is",
+   "options": [
+    "boundary testing",
+    "random guessing",
+    "syntax testing",
+    "compilation"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Around the edge.",
+    "1": "These values are chosen deliberately around the boundary.",
+    "2": "The test is about values, not punctuation rules.",
+    "3": "Compiling translates code and tests no marks."
+   },
+   "solution": {
+    "text": "Around the edge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Finding and fixing errors is called",
+   "options": [
+    "compiling",
+    "declaring",
+    "decomposing",
+    "debugging"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Compiling translates the program into another form.",
+    "1": "Declaring introduces variables before they are used.",
+    "2": "Decomposing splits a problem into smaller parts.",
+    "3": "Definition."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A trace table is used to",
+   "options": [
+    "translate code",
+    "follow the values of variables step by step",
+    "store a database",
+    "draw shapes"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Translation is done by a compiler or interpreter.",
+    "1": "It checks the logic.",
+    "2": "A trace table is paper work, not a database.",
+    "3": "Shapes are drawn in flowcharts, not trace tables."
+   },
+   "solution": {
+    "text": "It checks the logic.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Which grows slowest as n becomes large?",
+   "options": [
+    "n",
+    "n²",
+    "log n",
+    "2ⁿ"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Linear growth increases much faster than logarithmic growth.",
+    "1": "Square growth is faster still than linear growth.",
+    "2": "Logarithms grow slowly.",
+    "3": "Exponential growth is the fastest of those listed."
+   },
+   "solution": {
+    "text": "Logarithms grow slowly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A good variable name is",
+   "options": [
+    "x1",
+    "totalScore",
+    "a",
+    "thing"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The name x1 says nothing about its contents.",
+    "1": "It says what it holds.",
+    "2": "A single letter gives no clue to the meaning.",
+    "3": "Thing is too vague to describe anything."
+   },
+   "solution": {
+    "text": "It says what it holds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Comments in code are for",
+   "options": [
+    "faster running",
+    "the processor",
+    "storing data",
+    "people who read it"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Comments are ignored and do not speed execution.",
+    "1": "The processor never sees the comments at all.",
+    "2": "Data is held in variables, not in comments.",
+    "3": "The computer ignores them."
+   },
+   "solution": {
+    "text": "The computer ignores them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Indentation mainly helps to",
+   "options": [
+    "show the structure of blocks",
+    "encrypt code",
+    "save memory",
+    "speed the CPU"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "In some languages it is required.",
+    "1": "Indentation does not protect or hide any code.",
+    "2": "Extra spaces do not reduce the memory needed.",
+    "3": "It has no effect on how fast code runs."
+   },
+   "solution": {
+    "text": "In some languages it is required.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Machine language is made of",
+   "options": [
+    "flowcharts",
+    "binary instructions",
+    "pseudocode",
+    "English words"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Flowcharts are diagrams for people, not processor instructions.",
+    "1": "The processor runs it.",
+    "2": "Pseudocode is planning text that a processor cannot run.",
+    "3": "English words must be translated before a machine acts."
+   },
+   "solution": {
+    "text": "The processor runs it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Which translates assembly language?",
+   "options": [
+    "Interpreter",
+    "Debugger",
+    "Compiler",
+    "Assembler"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An interpreter runs high-level programs a line at a time.",
+    "1": "A debugger helps find errors rather than translating.",
+    "2": "A compiler translates high-level languages.",
+    "3": "By name."
+   },
+   "solution": {
+    "text": "By name.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Python is usually described as",
+   "options": [
+    "a high-level language",
+    "an assembler",
+    "hardware",
+    "machine code"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Close to English.",
+    "1": "An assembler is a translator, not a description of Python.",
+    "2": "Python is software, not a physical device.",
+    "3": "Python code must be translated before the processor runs it."
+   },
+   "solution": {
+    "text": "Close to English.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Copying someone's program and claiming it as your own is",
+   "options": [
+    "debugging",
+    "plagiarism and may break the licence",
+    "good practice",
+    "testing"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Debugging means finding and fixing errors.",
+    "1": "Credit and permission matter.",
+    "2": "Passing off others' work is never good practice.",
+    "3": "Testing checks a program and claims no ownership."
+   },
+   "solution": {
+    "text": "Credit and permission matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A program should collect",
+   "options": [
+    "only the personal data it needs",
+    "all data possible",
+    "other users' passwords",
+    "no data ever"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Privacy.",
+    "1": "Collecting everything increases risk and breaks data rules.",
+    "2": "Other people's passwords must never be gathered.",
+    "3": "Some data is often needed to provide a service."
+   },
+   "solution": {
+    "text": "Privacy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "An IF inside another IF is",
+   "options": [
+    "an array",
+    "a loop",
+    "a function",
+    "a nested IF"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An array stores values and makes no decision.",
+    "1": "A loop repeats rather than tests one condition once.",
+    "2": "A function is a named block that must be called.",
+    "3": "Selection within selection."
+   },
+   "solution": {
+    "text": "Selection within selection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which symbol starts a flowchart?",
+   "options": [
+    "Oval",
+    "Parallelogram",
+    "Rectangle",
+    "Diamond"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Terminal.",
+    "1": "A parallelogram is used for input and output.",
+    "2": "A rectangle shows a processing step.",
+    "3": "A diamond shows a decision with two exits."
+   },
+   "solution": {
+    "text": "Terminal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which is an example of a string?",
+   "options": [
+    "true",
+    "25",
+    "2.5",
+    "\"Ade\""
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "True is a Boolean value, not text.",
+    "1": "Twenty-five without quotation marks is an integer.",
+    "2": "Two point five is a real number.",
+    "3": "Text in quotes."
+   },
+   "solution": {
+    "text": "Text in quotes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "REPEAT ... UNTIL stops when the condition is",
+   "options": [
+    "true",
+    "never",
+    "zero passes",
+    "false"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It runs until then.",
+    "1": "REPEAT always runs once before the first test.",
+    "2": "Zero passes cannot happen with REPEAT UNTIL.",
+    "3": "While the condition is false the loop continues."
+   },
+   "solution": {
+    "text": "It runs until then.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "An infinite loop happens when",
+   "options": [
+    "the loop is short",
+    "a FOR has a count",
+    "the condition never becomes false",
+    "variables have names"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A short body can still loop forever.",
+    "1": "A FOR loop with a count ends on its own.",
+    "2": "Nothing changes it.",
+    "3": "Naming variables has nothing to do with looping."
+   },
+   "solution": {
+    "text": "Nothing changes it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "To swap a and b safely you need",
+   "options": [
+    "a loop",
+    "a temporary variable",
+    "only a = b",
+    "two arrays"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A loop is not needed to exchange two values.",
+    "1": "Or an equivalent.",
+    "2": "Assigning a = b loses the old value of a.",
+    "3": "Arrays are unnecessary for swapping two variables."
+   },
+   "solution": {
+    "text": "Or an equivalent.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Sequence means instructions are",
+   "options": [
+    "repeated",
+    "skipped",
+    "random",
+    "carried out one after another"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Repeating instructions is called iteration.",
+    "1": "Skipping instructions depends on selection.",
+    "2": "A program follows a defined order, not chance.",
+    "3": "In order."
+   },
+   "solution": {
+    "text": "In order.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q62",
+   "type": "written",
+   "prompt": "Write pseudocode that reads ten scores, finds the average and the highest, and prints them.",
+   "marks": 12,
+   "rubric": "total = 0; best = −1; FOR i = 1 TO 10: INPUT s; total = total + s; IF s > best THEN best = s. avg = total / 10; OUTPUT avg, best. Marks for loop (3), total (3), highest (3), average and output (3).",
+   "solution": {
+    "text": "total = 0; best = −1; FOR i = 1 TO 10: INPUT s; total = total + s; IF s > best THEN best = s. avg = total / 10; OUTPUT avg, best. Marks for loop (3), total (3), highest (3), average and output (3).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q63",
+   "type": "written",
+   "prompt": "Draw or describe a flowchart that reads a number and says whether it is even or odd.",
+   "marks": 8,
+   "rubric": "Start (oval); input n (parallelogram); decision n MOD 2 = 0? (diamond); yes: output even; no: output odd; stop (oval). Arrows join them.",
+   "solution": {
+    "text": "Start (oval); input n (parallelogram); decision n MOD 2 = 0? (diamond); yes: output even; no: output odd; stop (oval). Arrows join them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q64",
+   "type": "written",
+   "prompt": "Explain binary search and trace a search for 42 in [3, 8, 15, 23, 31, 42, 50].",
+   "marks": 12,
+   "rubric": "Look at the middle of the sorted list and discard half. Indexes 0 to 6: middle index 3 is 23 < 42, search indexes 4 to 6; middle index 5 is 42, found after 2 comparisons.",
+   "solution": {
+    "text": "Look at the middle of the sorted list and discard half. Indexes 0 to 6: middle index 3 is 23 < 42, search indexes 4 to 6; middle index 5 is 42, found after 2 comparisons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q65",
+   "type": "written",
+   "prompt": "Trace bubble sort on [4, 3, 1, 2] in ascending order.",
+   "marks": 10,
+   "rubric": "Pass 1: [3,4,1,2], [3,1,4,2], [3,1,2,4]. Pass 2: [1,3,2,4], [1,2,3,4]. Pass 3 makes no swaps, so the list is sorted.",
+   "solution": {
+    "text": "Pass 1: [3,4,1,2], [3,1,4,2], [3,1,2,4]. Pass 2: [1,3,2,4], [1,2,3,4]. Pass 3 makes no swaps, so the list is sorted.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q66",
+   "type": "written",
+   "prompt": "Distinguish syntax, runtime and logic errors, with one example each, and explain boundary testing.",
+   "marks": 12,
+   "rubric": "Syntax: rules broken, such as a missing bracket. Runtime: fails while running, such as division by zero. Logic: wrong result, such as using + for −. Boundary testing uses values at and around limits, for example 39, 40, 41.",
+   "solution": {
+    "text": "Syntax: rules broken, such as a missing bracket. Runtime: fails while running, such as division by zero. Logic: wrong result, such as using + for −. Boundary testing uses values at and around limits, for example 39, 40, 41.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-102-exam-questions-q67",
+   "type": "written",
+   "prompt": "Write a recursive function for factorial and trace factorial(4).",
+   "marks": 10,
+   "rubric": "factorial(n): IF n = 0 RETURN 1 ELSE RETURN n × factorial(n − 1). factorial(4) = 4 × 3 × 2 × 1 × 1 = 24. The base case n = 0 stops the calls.",
+   "solution": {
+    "text": "factorial(n): IF n = 0 RETURN 1 ELSE RETURN n × factorial(n − 1). factorial(4) = 4 × 3 × 2 × 1 × 1 = 24. The base case n = 0 stops the calls.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
