@@ -134,7 +134,7 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Halfway between the axes would be i and i + j.",
+    "0": "45° is the angle between i and i + j.",
     "1": "Zero degrees means the vectors point the same way.",
     "2": "180 degrees means they point in opposite directions.",
     "3": "They are perpendicular."
@@ -467,7 +467,7 @@
     "0": "This halves 49 instead of taking the root.",
     "1": "√49.",
     "2": "This is r squared, not r.",
-    "3": "This is not the square root of 49."
+    "3": "This is the diameter, twice the radius."
    },
    "solution": {
     "text": "√49.",
@@ -488,7 +488,7 @@
    "option_explanations": {
     "0": "Opposite signs.",
     "1": "The sign of the y-coordinate is wrong.",
-    "2": "These numbers are not read from the equation.",
+    "2": "These use the 16, which gives the radius of 4.",
     "3": "Both signs are reversed here."
    },
    "solution": {
@@ -532,8 +532,8 @@
    "option_explanations": {
     "0": "(−g, −f).",
     "1": "The signs are the reverse of the correct ones.",
-    "2": "This forgets to halve the coefficients.",
-    "3": "The coefficients must be halved and signs changed."
+    "2": "This neither halves the coefficients nor changes the signs.",
+    "3": "The signs are right, but the coefficients were not halved."
    },
    "solution": {
     "text": "(−g, −f).",
@@ -641,7 +641,7 @@
    "correct": 0,
    "option_explanations": {
     "0": "Definition.",
-    "1": "That line passes through the focus side.",
+    "1": "That line passes through the focus.",
     "2": "This would be the directrix of x² = 4ay.",
     "3": "This has both the wrong axis and sign."
    },
@@ -1301,7 +1301,7 @@
    "correct": 0,
    "option_explanations": {
     "0": "Differentiate twice.",
-    "1": "This still depends on time wrongly.",
+    "1": "This drops the j part of the velocity instead of differentiating again.",
     "2": "This is the velocity, not the acceleration.",
     "3": "The velocity changes, so acceleration is not zero."
    },
