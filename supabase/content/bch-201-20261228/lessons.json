@@ -7,7 +7,7 @@
   "lesson_position": 1,
   "title": "Structure of amino acids",
   "objective": "Draw the general structure and describe chirality and zwitterions.",
-  "estimated_minutes": 8,
+  "estimated_minutes": 10,
   "blocks": [
    {
     "type": "heading",
@@ -73,6 +73,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Because the side chains differ in size, charge and attraction to water, a chain of amino acids can fold into very many shapes. When you study a new amino acid, start with the common part and then look only at the side chain."
+   },
+   {
+    "type": "paragraph",
+    "text": "Chirality matters in biology because enzymes and receptors are themselves built from L amino acids and can tell the two mirror images apart. The letters D and L describe the arrangement of groups by comparison with glyceraldehyde; they do not say which way the molecule turns polarised light."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because they carry both charges, amino acids behave like salts. They have high melting points, dissolve better in water than in non-polar solvents, and can act as buffers, taking up a proton in acid and giving one up in alkali."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an exam, draw the alpha carbon first, then place the four groups round it. Show the amino group as NH₃⁺ and the carboxyl group as COO⁻ if the question says neutral pH, and name the side chain of any example you give."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -119,7 +135,7 @@
   "lesson_position": 2,
   "title": "Classifying amino acids by side chain",
   "objective": "Sort amino acids into non-polar, polar, acidic and basic groups.",
-  "estimated_minutes": 9,
+  "estimated_minutes": 11,
   "blocks": [
    {
     "type": "heading",
@@ -176,6 +192,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Hydrophobic side chains tend to cluster in the middle of a soluble protein, away from water. In a protein that sits inside a membrane the opposite can happen, with hydrophobic side chains facing the fatty part of the membrane."
+   },
+   {
+    "type": "paragraph",
+    "text": "Polar side chains can form hydrogen bonds with water and with other groups. The hydroxyl groups of serine, threonine and tyrosine can also have phosphate added to them, which is a common way for a cell to switch a protein on or off."
+   },
+   {
+    "type": "paragraph",
+    "text": "Charged side chains usually sit on the surface, where they interact with water. A positive and a negative side chain that come close together form a salt bridge. Histidine has a pKa near 6, so it can pick up or release a proton near body pH, and for this reason it often appears in the active sites of enzymes."
+   },
+   {
+    "type": "paragraph",
+    "text": "A quick way to decide the group is to look at the end of the side chain. A carboxyl group means acidic, an amino or similar nitrogen group means basic, a hydroxyl, amide or thiol means polar, and only carbon and hydrogen usually means non-polar."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -222,7 +254,7 @@
   "lesson_position": 3,
   "title": "Essential amino acids, ionisation and isoelectric point",
   "objective": "Name the essential amino acids and find a simple pI.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -284,6 +316,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Some amino acids are called conditionally essential: the body can normally make them but may not make enough during illness or rapid growth. Arginine is an example. A diet that mixes cereals with beans or other legumes can supply all the essential ones, because each food covers what the other lacks."
+   },
+   {
+    "type": "paragraph",
+    "text": "Each ionisable group has a pKa, the pH at which half of the molecules have lost that proton. For a simple amino acid, pK₁ belongs to the carboxyl group and pK₂ to the amino group. When the side chain also ionises, the pI is the average of the two pKa values on either side of the form with no net charge."
+   },
+   {
+    "type": "paragraph",
+    "text": "The pI is useful in the laboratory. A protein is often least soluble at its pI, because molecules with no net charge repel each other less, and this is one way it can be made to precipitate."
+   },
+   {
+    "type": "paragraph",
+    "text": "To decide the charge of an amino acid at any pH, compare the pH with the pI. In electrophoresis a molecule with a net positive charge moves to the negative electrode, one with a net negative charge moves to the positive electrode, and one at its pI stays still."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -330,7 +378,7 @@
   "lesson_position": 1,
   "title": "Peptide bonds and primary structure",
   "objective": "Describe how amino acids join and what primary structure means.",
-  "estimated_minutes": 8,
+  "estimated_minutes": 10,
   "blocks": [
    {
     "type": "heading",
@@ -387,6 +435,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Each amino acid in a chain is called a residue, because part of it has been lost as water. A short chain is a peptide and a long one a polypeptide. By convention the sequence is written and read from the N-terminus to the C-terminus, so Ala-Gly and Gly-Ala are different molecules."
+   },
+   {
+    "type": "paragraph",
+    "text": "The planar peptide bond cannot rotate freely, but the bonds on either side of the alpha carbon can. These allowed rotations let the chain bend into helices and sheets while limiting which shapes are possible."
+   },
+   {
+    "type": "paragraph",
+    "text": "The order of residues is set by the gene. A change in the DNA can change one amino acid, and its effect depends on where it falls and how different the new side chain is. In sickle haemoglobin a charged residue is replaced by an oily one, so the molecules stick together when oxygen is low and distort the red cell."
+   },
+   {
+    "type": "paragraph",
+    "text": "Remember that the number of water molecules released equals the number of peptide bonds formed. Joining one hundred amino acids into one chain therefore releases ninety-nine molecules of water, and breaking the chain completely by hydrolysis uses the same number."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -433,7 +497,7 @@
   "lesson_position": 2,
   "title": "Secondary, tertiary and quaternary structure",
   "objective": "Name the four levels and the forces that hold them.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -499,6 +563,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "In the alpha helix each backbone C=O bonds to the N–H four residues further along, and the side chains point outwards. Proline fits badly into a helix. In a beta sheet, stretches of chain lie side by side, running in the same direction (parallel) or in opposite directions (antiparallel)."
+   },
+   {
+    "type": "paragraph",
+    "text": "During folding, hydrophobic side chains move away from water and pack in the centre, which is a major force behind tertiary structure. Proteins called chaperones help some chains to fold correctly and prevent them from clumping."
+   },
+   {
+    "type": "paragraph",
+    "text": "Not every protein has a quaternary level: myoglobin is a single chain. Where there are several subunits, they can influence one another. In haemoglobin, binding oxygen at one subunit makes the others bind it more readily, which helps loading in the lungs and release in the tissues."
+   },
+   {
+    "type": "paragraph",
+    "text": "Christian Anfinsen showed with the enzyme ribonuclease that some unfolded proteins can fold again into their active shape when the denaturing agents are removed. This supports the idea that the sequence of amino acids holds the information needed for folding."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -545,7 +625,7 @@
   "lesson_position": 3,
   "title": "Functions of proteins",
   "objective": "Match protein types with what they do.",
-  "estimated_minutes": 7,
+  "estimated_minutes": 9,
   "blocks": [
    {
     "type": "heading",
@@ -605,6 +685,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "An enzyme lowers the activation energy of one particular reaction. Its active site has a shape and arrangement of side chains that fit the substrate, so it is highly selective. It is not used up and can work again and again."
+   },
+   {
+    "type": "paragraph",
+    "text": "Receptors in cell membranes are also proteins. When a hormone such as insulin binds its receptor, the receptor changes shape and passes the signal into the cell. Channel and carrier proteins let ions and nutrients cross the membrane."
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood proteins show how one group can have several jobs. Albumin helps to keep water in the blood vessels and carries fatty acids and some drugs; fibrinogen forms the mesh of a clot; antibodies defend against infection."
+   },
+   {
+    "type": "paragraph",
+    "text": "When you are asked for the function of a protein, give the job and a named example together, and where you can, say how the shape suits the job. A long rope-like molecule suits strength, while a compact one with a pocket suits binding."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -651,7 +747,7 @@
   "lesson_position": 1,
   "title": "Testing for amino acids and proteins",
   "objective": "Use the common colour tests and read the results.",
-  "estimated_minutes": 8,
+  "estimated_minutes": 10,
   "blocks": [
    {
     "type": "heading",
@@ -709,6 +805,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "The biuret reagent is alkaline copper(II) sulfate. The copper ion forms a coloured complex with the nitrogen atoms of neighbouring peptide bonds, and a deeper violet suggests more protein. Ninhydrin reacts with the free amino group and is also used to show amino acids as spots on a chromatogram."
+   },
+   {
+    "type": "paragraph",
+    "text": "In the xanthoproteic test, nitric acid nitrates aromatic rings, mainly those of tyrosine and tryptophan, giving yellow that turns orange with alkali. Millon's reagent contains mercury and is poisonous, so it is handled with particular care."
+   },
+   {
+    "type": "paragraph",
+    "text": "Always run a positive control with a substance known to react and a negative control, often water. Without them you cannot tell a true result from a spoiled reagent."
+   },
+   {
+    "type": "paragraph",
+    "text": "Keep the groups and tests together: peptide bond with biuret, free amino group with ninhydrin, aromatic ring with xanthoproteic, tyrosine with Millon and tryptophan with Hopkins–Cole. A negative result suggests that the group is absent or present in too small an amount to see."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -755,7 +867,7 @@
   "lesson_position": 2,
   "title": "Isolating and purifying proteins",
   "objective": "Describe salting out, dialysis and chromatography.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -813,6 +925,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "The first step is to break the cells gently, for example by grinding or with a detergent, in a buffer that holds the pH steady. Centrifuging then removes unbroken cells and large particles and leaves a clear extract."
+   },
+   {
+    "type": "paragraph",
+    "text": "In salting out, the many ions compete with the protein for water. Proteins then stick to one another and settle. Different proteins fall out at different salt levels, so adding the salt in stages gives a partial separation, after which dialysis removes the salt."
+   },
+   {
+    "type": "paragraph",
+    "text": "No single method is usually enough, so several are used one after another. After each step the amount of total protein and the activity of the wanted protein are measured. Specific activity, the activity per milligram of protein, should rise as purification goes on."
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose a method by the property that differs most between the wanted protein and the rest: solubility for salting out, size for gel filtration and dialysis, charge for ion exchange and electrophoresis, and a specific partner molecule for affinity chromatography."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -859,7 +987,7 @@
   "lesson_position": 3,
   "title": "Measuring and identifying proteins",
   "objective": "Estimate protein amounts and molecular size.",
-  "estimated_minutes": 9,
+  "estimated_minutes": 11,
   "blocks": [
    {
     "type": "heading",
@@ -921,6 +1049,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "The Bradford assay uses a dye that turns blue when it binds protein. The Lowry method combines the copper reaction with a second reagent and is very sensitive. In each case the unknown is read against a standard curve, often made with bovine serum albumin."
+   },
+   {
+    "type": "paragraph",
+    "text": "In SDS-PAGE the sample is heated with SDS and usually with a reducing agent, which breaks disulfide bonds so that subunits separate. A lane of proteins of known size, called markers, is run beside the sample and used to estimate molecular mass."
+   },
+   {
+    "type": "paragraph",
+    "text": "To identify a protein with certainty, further methods are used. Western blotting finds it with a specific antibody, and mass spectrometry measures the masses of its fragments and compares them with databases."
+   },
+   {
+    "type": "paragraph",
+    "text": "A spectrophotometer passes light of one wavelength through the sample and measures how much is absorbed. The blank, which contains everything except the protein, is read first so that the reagents and cuvette are not counted as protein. Very concentrated samples are diluted before reading."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -967,7 +1111,7 @@
   "lesson_position": 1,
   "title": "Carbohydrates",
   "objective": "Classify sugars and recognise their bonds and tests.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -1023,6 +1167,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Many sugars have the formula Cₙ(H₂O)ₙ. Glucose and fructose share the formula C₆H₁₂O₆ but differ in structure: glucose is an aldehyde sugar and fructose a ketone sugar. In water they mostly exist as rings."
+   },
+   {
+    "type": "paragraph",
+    "text": "Starch has two parts: amylose, which is mainly unbranched, and amylopectin, which is branched. Glycogen is branched even more often, giving many ends from which glucose can be released quickly when blood sugar falls."
+   },
+   {
+    "type": "paragraph",
+    "text": "Carbohydrates are not only fuel. Ribose and deoxyribose are part of nucleic acids, and short sugar chains attached to proteins and lipids on cell surfaces help cells to recognise one another, as in the ABO blood groups."
+   },
+   {
+    "type": "paragraph",
+    "text": "A sugar is reducing when it has a free aldehyde or ketone group, or one that can open from the ring. In sucrose the two reactive carbons are joined to each other, so neither is free. Acid or the enzyme sucrase splits it into glucose and fructose."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -1069,7 +1229,7 @@
   "lesson_position": 2,
   "title": "Lipids",
   "objective": "Describe fatty acids, triglycerides, phospholipids and steroids.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -1134,6 +1294,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "Lipids are grouped together because they dissolve poorly in water and well in non-polar solvents, not because they share one structure. Some fatty acids, such as linoleic acid, cannot be made by the body and are called essential."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fats store more than twice as much energy per gram as carbohydrate, and are stored without water, so they are a compact reserve. Fat under the skin also helps to keep heat in and protects organs."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cholesterol sits between phospholipids and steadies the membrane. It is also the starting material for bile salts, vitamin D and steroid hormones. Because it does not dissolve in blood, it travels inside particles called lipoproteins."
+   },
+   {
+    "type": "paragraph",
+    "text": "The melting point of a fatty acid rises as the chain gets longer and falls as double bonds are added. Trans double bonds leave the chain fairly straight, so trans fats behave more like saturated fats, and high intake is linked to heart disease."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -1180,7 +1356,7 @@
   "lesson_position": 1,
   "title": "Nucleosides, nucleotides and nucleic acids",
   "objective": "Name the parts and tell DNA from RNA.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 12,
   "blocks": [
    {
     "type": "heading",
@@ -1244,6 +1420,22 @@
     }
    },
    {
+    "type": "paragraph",
+    "text": "The base is joined to carbon 1′ of the sugar by a glycosidic bond, and phosphate is usually attached at carbon 5′. A chain therefore has a 5′ end and a 3′ end, and sequences are written from 5′ to 3′."
+   },
+   {
+    "type": "paragraph",
+    "text": "In the DNA double helix the two strands run in opposite directions, with the sugar–phosphate backbones outside and the paired bases inside. Because of the pairing rules, each strand carries the information needed to rebuild the other."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nucleotides have other jobs too. ATP carries energy, and cyclic AMP passes signals inside cells. RNA occurs in several forms: messenger RNA carries the code, transfer RNA brings amino acids, and ribosomal RNA forms much of the ribosome."
+   },
+   {
+    "type": "paragraph",
+    "text": "Chargaff found that in double-stranded DNA the amount of adenine equals thymine and guanine equals cytosine. These equalities let you calculate all four percentages from any one of them. They do not have to hold in a single strand, such as most RNA."
+   },
+   {
     "type": "heading",
     "level": 2,
     "text": "Recap"
@@ -1290,7 +1482,7 @@
   "lesson_position": 2,
   "title": "Effects of acid and alkali on nucleic acids",
   "objective": "Predict how DNA and RNA behave with acid, alkali and heat.",
-  "estimated_minutes": 9,
+  "estimated_minutes": 11,
   "blocks": [
    {
     "type": "heading",
@@ -1354,6 +1546,22 @@
      "2": "In between.",
      "3": "G+C matters."
     }
+   },
+   {
+    "type": "paragraph",
+    "text": "Alkaline hydrolysis of RNA passes through a cyclic 2′,3′ phosphate and leaves a mixture of 2′ and 3′ nucleotides. This difference in behaviour is used in the laboratory to remove RNA from a DNA sample."
+   },
+   {
+    "type": "paragraph",
+    "text": "At high pH some bases lose protons, so the hydrogen bonds between pairs can no longer form and the two DNA strands come apart. When conditions return to normal, complementary strands can pair again, which is called annealing."
+   },
+   {
+    "type": "paragraph",
+    "text": "The rise in absorbance at 260 nm on heating is called hyperchromicity: stacked bases in a double helix absorb less than free ones. The temperature at the halfway point of the change is the melting temperature, written Tm."
+   },
+   {
+    "type": "paragraph",
+    "text": "Enzymes called nucleases also cut nucleic acids, and they do so under mild conditions. Ribonucleases are very stable and are found on skin, so people working with RNA wear gloves and use clean equipment to protect their samples."
    },
    {
     "type": "heading",

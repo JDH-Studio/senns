@@ -24,10 +24,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "That is serine.",
+    "0": "A hydroxymethyl group, CH₂OH, is the side chain of serine, not glycine.",
     "1": "The smallest amino acid.",
-    "2": "Phenylalanine.",
-    "3": "That is alanine."
+    "2": "A benzene ring attached through a CH₂ group is the side chain of phenylalanine.",
+    "3": "Methyl is the side chain of alanine, which has one carbon more than glycine's single hydrogen."
    },
    "solution": {
     "text": "The smallest amino acid.",
@@ -46,10 +46,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "No.",
-    "1": "Rare in proteins.",
+    "0": "A meso compound has internal symmetry and is not chiral, which does not describe amino acids.",
+    "1": "The D form is the mirror image; it occurs in some bacterial cell walls but is not used to build proteins on ribosomes.",
     "2": "Nature uses L.",
-    "3": "Not applicable."
+    "3": "Cis describes the arrangement around a double bond, not the arrangement of groups around the alpha carbon."
    },
    "solution": {
     "text": "Nature uses L.",
@@ -68,9 +68,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "It has two.",
-    "2": "No.",
+    "0": "With a negative charge alone the molecule would be an anion, not a zwitterion.",
+    "1": "A zwitterion does have charged groups; they are equal and opposite, so they cancel only in total.",
+    "2": "A zwitterion carries a positive charge as well; with a positive charge alone it would be a cation.",
     "3": "Dipolar ion."
    },
    "solution": {
@@ -90,10 +90,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Sulfur.",
+    "0": "Cysteine has a short side chain ending in SH and does not loop back.",
     "1": "It forms a ring.",
-    "2": "Aromatic ring, not to N.",
-    "3": "No."
+    "2": "Tyrosine carries a ring with a hydroxyl group, but the ring is not joined to the nitrogen.",
+    "3": "Leucine has a branched hydrocarbon side chain that stays separate from the backbone nitrogen."
    },
    "solution": {
     "text": "It forms a ring.",
@@ -112,9 +112,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Basic.",
-    "1": "Polar.",
-    "2": "Acidic.",
+    "0": "Lysine has an amino group that is charged at pH 7, so it is basic and very polar.",
+    "1": "Serine has a hydroxyl group that forms hydrogen bonds, so it is polar.",
+    "2": "Aspartic acid has a carboxylate group that is charged at pH 7, so it is acidic.",
     "3": "Hydrocarbon side chain."
    },
    "solution": {
@@ -135,9 +135,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Positive at pH 7.",
-    "1": "Acidic.",
-    "2": "Non-polar.",
-    "3": "Polar uncharged."
+    "1": "Glutamic acid has an extra carboxyl group and is negatively charged, so it is acidic.",
+    "2": "Alanine has only a methyl side chain, which neither gains nor loses a proton.",
+    "3": "Threonine has a hydroxyl group that is polar but stays uncharged at pH 7."
    },
    "solution": {
     "text": "Positive at pH 7.",
@@ -156,9 +156,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "OH.",
-    "1": "Its sulfur is in a thioether.",
-    "2": "H only.",
+    "0": "Serine has an OH group where cysteine has SH, and it does not form disulfide bonds.",
+    "1": "Methionine's sulfur is already bonded to two carbons, so it has no free SH group to oxidise.",
+    "2": "Glycine has only a hydrogen as its side chain and contains no sulfur.",
     "3": "It has an SH group."
    },
    "solution": {
@@ -178,10 +178,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Branched chain.",
+    "0": "Valine has a branched chain of carbon and hydrogen with no aromatic ring.",
     "1": "It has an indole ring.",
-    "2": "Amide.",
-    "3": "Basic."
+    "2": "Glutamine ends in an amide group and has no ring.",
+    "3": "Lysine has a long chain ending in an amino group and no ring."
    },
    "solution": {
     "text": "It has an indole ring.",
@@ -201,9 +201,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Must come from diet.",
-    "1": "Body makes it.",
-    "2": "Body makes it.",
-    "3": "Body makes it."
+    "1": "Alanine can be made by the body from pyruvate, so it is not essential.",
+    "2": "Aspartic acid can be made by the body from oxaloacetate, so it is not essential.",
+    "3": "Glutamic acid can be made by the body from alpha-ketoglutarate, so it is not essential."
    },
    "solution": {
     "text": "Must come from diet.",
@@ -222,10 +222,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "It still has one.",
+    "0": "The carboxyl group is still present; at the pI it is mostly in the charged COO⁻ form.",
     "1": "Definition of pI.",
-    "2": "No.",
-    "3": "No."
+    "2": "The net charge is most negative at very high pH, well above the pI.",
+    "3": "The net charge is most positive at very low pH, well below the pI."
    },
    "solution": {
     "text": "Definition of pI.",
@@ -244,9 +244,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Not divided.",
-    "1": "Only pK₁.",
-    "2": "Difference.",
+    "0": "This is the sum of the two pKa values; it still has to be divided by two.",
+    "1": "This is only pK₁, the value for the carboxyl group alone.",
+    "2": "This is the difference between the pKa values, but the pI is their average.",
     "3": "Average."
    },
    "solution": {
@@ -266,10 +266,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No.",
+    "0": "Alanine has only one group that can carry a positive charge, and at pH 12 it has lost its proton.",
     "1": "Above pI.",
-    "2": "Not near pI.",
-    "3": "Below pI."
+    "2": "The net charge is near zero only close to the pI, and pH 12 is far above it.",
+    "3": "A positive charge dominates only at a pH below the pI, about 6 for alanine."
    },
    "solution": {
     "text": "Above pI.",
@@ -289,9 +289,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Amide link.",
-    "1": "Fats.",
-    "2": "Sugars.",
-    "3": "Nucleic acids."
+    "1": "An ester bond joins fatty acids to glycerol in fats.",
+    "2": "A glycosidic bond joins sugar units in carbohydrates.",
+    "3": "A phosphodiester bond joins nucleotides in DNA and RNA."
    },
    "solution": {
     "text": "Amide link.",
@@ -310,10 +310,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Dipeptide.",
+    "0": "One peptide bond joins only two amino acids, which gives a dipeptide.",
     "1": "n − 1.",
-    "2": "One too many.",
-    "3": "No."
+    "2": "Three bonds would join four amino acids; a tripeptide has only three residues.",
+    "3": "Four bonds would join five amino acids, which is a pentapeptide."
    },
    "solution": {
     "text": "n − 1.",
@@ -332,9 +332,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Tertiary.",
-    "1": "Quaternary.",
-    "2": "Secondary.",
+    "0": "The overall folded shape of one chain is the tertiary structure.",
+    "1": "The way separate chains fit together is the quaternary structure.",
+    "2": "Alpha helices are local folds, which belong to secondary structure.",
     "3": "Order in the chain."
    },
    "solution": {
@@ -355,9 +355,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Between C=O and N–H.",
-    "1": "No.",
-    "2": "No.",
-    "3": "Tertiary."
+    "1": "Ester bonds are not what holds the alpha helix, which depends on C=O and N–H hydrogen bonds.",
+    "2": "Peptide bonds join residues along a chain; they do not link separate turns or chains to make a helix.",
+    "3": "Disulfide bonds link cysteine side chains and mainly stabilise tertiary and quaternary structure."
    },
    "solution": {
     "text": "Between C=O and N–H.",
@@ -376,9 +376,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Local.",
-    "1": "One chain.",
-    "2": "One sequence.",
+    "0": "Secondary structure is local folding within a chain.",
+    "1": "Tertiary structure is the complete folding of a single chain.",
+    "2": "Primary structure is the sequence within one chain, so it does not describe how chains combine.",
     "3": "Subunits."
    },
    "solution": {
@@ -398,10 +398,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Usually not.",
+    "0": "Mild denaturing agents such as heat usually leave the peptide bonds intact; breaking them is hydrolysis.",
     "1": "Shape is lost.",
-    "2": "No.",
-    "3": "No."
+    "2": "Denaturation is a change in the shape of an existing protein and has no effect on genes.",
+    "3": "The order of amino acids is fixed by the genetic code and is not rearranged by unfolding."
    },
    "solution": {
     "text": "Shape is lost.",
@@ -420,9 +420,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "That is haemoglobin C.",
-    "2": "No.",
+    "0": "Glycine is not the replacement in sickle haemoglobin; the new residue is non-polar valine.",
+    "1": "Lysine replacing this glutamic acid gives haemoglobin C, a different variant.",
+    "2": "Proline is not involved in the sickle cell change.",
     "3": "Position 6 of beta chain."
    },
    "solution": {
@@ -442,10 +442,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No.",
+    "0": "Enzymes are catalysts, usually compact globular proteins, while collagen forms long fibres for strength.",
     "1": "Connective tissue.",
-    "2": "No.",
-    "3": "No."
+    "2": "Hormones are chemical messengers such as insulin; collagen does not carry signals.",
+    "3": "Antibodies are immune proteins that bind foreign substances, which is not the job of collagen."
    },
    "solution": {
     "text": "Connective tissue.",
@@ -464,10 +464,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "Movement.",
-    "1": "Movement.",
+    "0": "Actin is one of the two main contractile proteins of muscle.",
+    "1": "Myosin is the motor protein that moves along actin during contraction.",
     "2": "Iron storage.",
-    "3": "Transport in blood."
+    "3": "Albumin carries substances such as fatty acids in the blood but is not the iron store."
    },
    "solution": {
     "text": "Iron storage.",
@@ -486,10 +486,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Enzymes.",
+    "0": "Digestion is carried out by enzymes such as pepsin and amylase, not by antibodies.",
     "1": "They bind foreign substances.",
-    "2": "Muscle proteins.",
-    "3": "Collagen."
+    "2": "Muscle contraction depends on actin and myosin.",
+    "3": "Structural support comes from proteins such as collagen and keratin."
    },
    "solution": {
     "text": "They bind foreign substances.",
@@ -508,10 +508,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "They lack peptide bonds.",
-    "1": "Benedict's.",
+    "0": "A single amino acid has no peptide bond, so it does not give a true biuret reaction.",
+    "1": "Free glucose has no peptide bond; reducing sugars are detected with Benedict's reagent.",
     "2": "Violet complex.",
-    "3": "No."
+    "3": "Fatty acids have no peptide bonds and so do not form the violet copper complex."
    },
    "solution": {
     "text": "Violet complex.",
@@ -531,9 +531,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Ruhemann's purple.",
-    "1": "It reacts.",
-    "2": "Benedict's.",
-    "3": "Iodine with starch."
+    "1": "Amino acids do react with ninhydrin on warming, usually giving a purple product.",
+    "2": "A brick-red precipitate is the result of Benedict's test for reducing sugars.",
+    "3": "A blue-black colour is what iodine gives with starch."
    },
    "solution": {
     "text": "Ruhemann's purple.",
@@ -552,10 +552,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Millon.",
+    "0": "Tyrosine is picked up by Millon's test, which reacts with its phenol group.",
     "1": "Violet ring.",
-    "2": "No.",
-    "3": "Not this."
+    "2": "Glycine has no indole ring, so it gives no violet ring in this test.",
+    "3": "Cysteine is found with tests for sulfur, not with the Hopkins–Cole reagent."
    },
    "solution": {
     "text": "Violet ring.",
@@ -574,10 +574,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
+    "0": "Common lipids lack aromatic rings and do not give the yellow nitro product.",
+    "1": "The test is used for aromatic amino acid residues in proteins, not for nucleic acids.",
     "2": "Nitration.",
-    "3": "No."
+    "3": "Sugars have no aromatic ring of the kind that nitric acid nitrates in this test."
    },
    "solution": {
     "text": "Nitration.",
@@ -596,10 +596,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No.",
+    "0": "Enzymes would change or digest proteins and are not the salting out agent.",
     "1": "Lowers solubility.",
-    "2": "No.",
-    "3": "No."
+    "2": "Pure water does not remove the water shell around proteins; very low salt can even keep some dissolved differently.",
+    "3": "Bubbling oxygen does not precipitate proteins in a controlled way and may damage them."
    },
    "solution": {
     "text": "Lowers solubility.",
@@ -619,9 +619,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Membrane.",
-    "1": "Hydrolysis.",
-    "2": "Spectrometer.",
-    "3": "Ion exchange."
+    "1": "Breaking peptide bonds needs hydrolysis by acid or protease; a dialysis membrane does not do it.",
+    "2": "Absorbance is measured with a spectrophotometer, not by dialysis.",
+    "3": "Separating by charge is the job of ion exchange chromatography or electrophoresis."
    },
    "solution": {
     "text": "Membrane.",
@@ -640,9 +640,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
-    "2": "Gel filtration.",
+    "0": "Proteins are not melted in chromatography; they stay in solution.",
+    "1": "Colour may help to follow a coloured protein, but the beads do not sort by colour.",
+    "2": "Separation by size is done by gel filtration, where the beads have pores.",
     "3": "Binding to charged beads."
    },
    "solution": {
@@ -663,9 +663,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Selective.",
-    "1": "No.",
-    "2": "No.",
-    "3": "Centrifugation."
+    "1": "Boiling would denature the protein and destroy the specific binding the method needs.",
+    "2": "Size alone is used in gel filtration, not affinity chromatography.",
+    "3": "Separation by density is done in a centrifuge."
    },
    "solution": {
     "text": "Selective.",
@@ -684,10 +684,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No ring.",
+    "0": "Glycine and alanine have no aromatic ring and hardly absorb at 280 nm.",
     "1": "Aromatic rings.",
-    "2": "They absorb lower.",
-    "3": "No."
+    "2": "Peptide bonds absorb strongly at much shorter wavelengths, around 190 to 230 nm.",
+    "3": "Lipids are not the source of the protein absorbance at 280 nm."
    },
    "solution": {
     "text": "Aromatic rings.",
@@ -707,9 +707,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "A = εcl.",
-    "1": "No.",
-    "2": "No.",
-    "3": "Not stated."
+    "1": "Absorbance rises as concentration rises, so it cannot be proportional to its inverse.",
+    "2": "The relation is linear in concentration, not squared.",
+    "3": "Temperature does not appear in the law, which relates absorbance to ε, c and l."
    },
    "solution": {
     "text": "A = εcl.",
@@ -728,9 +728,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Decimal.",
-    "1": "Multiplied.",
-    "2": "Inverted.",
+    "0": "The working 0.9 ÷ 1.5 gives 0.6, so this is out by a factor of ten.",
+    "1": "This multiplies 0.9 by 1.5, but c is found by dividing A by εl.",
+    "2": "This divides ε by A, which turns the formula upside down.",
     "3": "0.9/1.5."
    },
    "solution": {
@@ -750,10 +750,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
+    "0": "SDS unfolds proteins but leaves the peptide bonds whole.",
+    "1": "SDS is an anionic detergent, so the charge it adds is negative.",
     "2": "So size decides.",
-    "3": "No."
+    "3": "SDS does not remove charge; it coats the chain with many negative charges."
    },
    "solution": {
     "text": "So size decides.",
@@ -773,9 +773,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Single unit.",
-    "1": "Polysaccharide.",
-    "2": "Disaccharide.",
-    "3": "Disaccharide."
+    "1": "Starch is a polysaccharide made of many glucose units.",
+    "2": "Maltose is a disaccharide of two glucose units.",
+    "3": "Sucrose is a disaccharide of glucose and fructose."
    },
    "solution": {
     "text": "Single unit.",
@@ -795,9 +795,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Milk sugar.",
-    "1": "Maltose.",
-    "2": "No.",
-    "3": "Sucrose."
+    "1": "Two glucose units make maltose, not lactose.",
+    "2": "Lactose contains glucose with galactose, so this pair lacks the glucose unit.",
+    "3": "Glucose with fructose makes sucrose, table sugar."
    },
    "solution": {
     "text": "Milk sugar.",
@@ -816,9 +816,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Plant store.",
-    "1": "Exoskeletons.",
-    "2": "Plant walls.",
+    "0": "Starch is the storage polysaccharide of plants.",
+    "1": "Chitin forms the outer skeleton of insects and crabs and fungal walls.",
+    "2": "Cellulose is the structural polysaccharide of plant cell walls.",
     "3": "Liver and muscle."
    },
    "solution": {
@@ -838,10 +838,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Biuret.",
+    "0": "A violet colour is the positive biuret test for proteins.",
     "1": "Copper(I) oxide.",
-    "2": "No.",
-    "3": "Iodine."
+    "2": "A white precipitate is not the Benedict's result; copper(I) oxide is brick red.",
+    "3": "A blue-black colour shows starch with iodine."
    },
    "solution": {
     "text": "Copper(I) oxide.",
@@ -861,9 +861,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Different geometry.",
-    "1": "It is glucose.",
-    "2": "No.",
-    "3": "No."
+    "1": "Both cellulose and starch are built from glucose.",
+    "2": "Phosphate groups are not what distinguishes these two polymers.",
+    "3": "Neither polysaccharide contains peptide bonds, which join amino acids."
    },
    "solution": {
     "text": "Different geometry.",
@@ -882,9 +882,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Nucleoside.",
-    "1": "No.",
-    "2": "No.",
+    "0": "A base joined to a sugar is a nucleoside.",
+    "1": "Three amino acids joined together make a tripeptide.",
+    "2": "Glycerol with sugars is not a triglyceride, which carries fatty acids.",
     "3": "Ester bonds."
    },
    "solution": {
@@ -904,10 +904,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Not typical.",
+    "0": "Fatty acids are made of carbon, hydrogen and oxygen; nitrogen is not what makes them unsaturated.",
     "1": "Definition.",
-    "2": "Saturated.",
-    "3": "No."
+    "2": "A chain with no double bonds is a saturated fatty acid.",
+    "3": "A phosphate group is found in phospholipids but has nothing to do with unsaturation."
    },
    "solution": {
     "text": "Definition.",
@@ -926,10 +926,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
+    "0": "Saponification acts on ester bonds in fats, not on the oxidation of sugars.",
+    "1": "Protein folding is a change of shape and produces no soap.",
     "2": "Gives soap and glycerol.",
-    "3": "No."
+    "3": "DNA copying is replication, which is unrelated to fats."
    },
    "solution": {
     "text": "Gives soap and glycerol.",
@@ -948,10 +948,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "Head is polar.",
-    "1": "Tails are not.",
+    "0": "The phosphate head is polar and mixes well with water, so the molecule is not wholly water avoiding.",
+    "1": "The long fatty acid tails do not mix with water, so the whole molecule is not water soluble.",
     "2": "Head and tails.",
-    "3": "No."
+    "3": "Phospholipids are lipids; they contain no chain of amino acids."
    },
    "solution": {
     "text": "Head and tails.",
@@ -970,9 +970,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
-    "2": "No.",
+    "0": "A triglyceride is glycerol with three fatty acids and has no fused ring system.",
+    "1": "A nucleotide is a base, a sugar and phosphate, a part of nucleic acids.",
+    "2": "A disaccharide is a carbohydrate of two sugar units.",
     "3": "Fused rings."
    },
    "solution": {
@@ -992,10 +992,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Nucleotide.",
+    "0": "Adding phosphate to a nucleoside gives a nucleotide.",
     "1": "No phosphate.",
-    "2": "No.",
-    "3": "No."
+    "2": "Two bases joined together do not include the sugar that a nucleoside needs.",
+    "3": "A sugar phosphate without a base is not a nucleoside."
    },
    "solution": {
     "text": "No phosphate.",
@@ -1014,9 +1014,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "Pyrimidine.",
-    "1": "Pyrimidine.",
-    "2": "Pyrimidine.",
+    "0": "Cytosine has a single ring, so it is a pyrimidine.",
+    "1": "Thymine has a single ring, so it is a pyrimidine.",
+    "2": "Uracil has a single ring, so it is a pyrimidine.",
     "3": "Two rings."
    },
    "solution": {
@@ -1036,10 +1036,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "Purine.",
-    "1": "Purine.",
+    "0": "Adenine has two fused rings, so it is a purine.",
+    "1": "Guanine has two fused rings, so it is a purine.",
     "2": "One ring.",
-    "3": "A sugar."
+    "3": "Ribose is the sugar of RNA, not a nitrogen base."
    },
    "solution": {
     "text": "One ring.",
@@ -1059,9 +1059,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Three hydrogen bonds.",
-    "1": "Not normal.",
-    "2": "RNA.",
-    "3": "Pairs with A."
+    "1": "Adenine normally pairs with thymine; a pair with guanine would not fit correctly.",
+    "2": "Uracil is a base of RNA and is not normally found in DNA.",
+    "3": "In DNA thymine pairs with adenine, not with guanine."
    },
    "solution": {
     "text": "Three hydrogen bonds.",
@@ -1080,9 +1080,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "Cytosine.",
-    "2": "Adenine.",
+    "0": "There is no nucleoside of that name; the ribose nucleoside of uracil is uridine.",
+    "1": "Cytidine is the ribose nucleoside of cytosine.",
+    "2": "Adenosine is the ribose nucleoside of adenine.",
     "3": "Naming."
    },
    "solution": {
@@ -1102,10 +1102,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "Proteins.",
-    "1": "Proteins.",
+    "0": "Disulfide bonds link cysteine residues in proteins.",
+    "1": "Peptide bonds join amino acids in proteins.",
     "2": "3′–5′.",
-    "3": "Polysaccharides."
+    "3": "Glycosidic bonds join sugar units; in nucleotides one also joins base to sugar, but not nucleotide to nucleotide."
    },
    "solution": {
     "text": "3′–5′.",
@@ -1124,10 +1124,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "That is G.",
+    "0": "This is the share of guanine, which equals cytosine.",
     "1": "G 20, A + T 60.",
-    "2": "A and T together.",
-    "3": "Wrong."
+    "2": "This is adenine and thymine added together.",
+    "3": "If C and G are 20% each, the remaining 60% is split equally, so adenine cannot be 40%."
    },
    "solution": {
     "text": "G 20, A + T 60.",
@@ -1146,9 +1146,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "It has uracil.",
-    "1": "It has.",
-    "2": "Usually one.",
+    "0": "RNA normally contains uracil, not thymine, and the base is not what makes it alkali labile.",
+    "1": "RNA has a phosphate backbone, and it is that backbone which is cut.",
+    "2": "Most RNA is single stranded, and strand number is not the cause of the hydrolysis.",
     "3": "It attacks the phosphate."
    },
    "solution": {
@@ -1169,9 +1169,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Depurination.",
-    "1": "No.",
-    "2": "No.",
-    "3": "No."
+    "1": "Peptide bonds are formed between amino acids, not in DNA treated with acid.",
+    "2": "Mild acid takes purine bases off; it does not add bases to the chain.",
+    "3": "Acid treatment breaks bonds; it does not join separate strands together."
    },
    "solution": {
     "text": "Depurination.",
@@ -1190,10 +1190,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Proteins.",
+    "0": "Proteins absorb most near 280 nm, while nucleic acids peak at a shorter wavelength.",
     "1": "Bases.",
-    "2": "Infrared.",
-    "3": "Visible."
+    "2": "1000 nm is in the infrared and is not used to measure nucleic acids.",
+    "3": "500 nm is visible light, where colourless nucleic acid solutions absorb very little."
    },
    "solution": {
     "text": "Bases.",
@@ -1213,9 +1213,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Three hydrogen bonds.",
-    "1": "Content matters.",
-    "2": "Nothing to separate.",
-    "3": "Two bonds."
+    "1": "The share of G–C pairs changes the melting temperature, so samples differ.",
+    "2": "A single strand has no partner strand to separate from.",
+    "3": "A–T pairs have two hydrogen bonds and separate at a lower temperature."
    },
    "solution": {
     "text": "Three hydrogen bonds.",
@@ -1234,10 +1234,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No.",
+    "0": "Sugars may be attached to some proteins but do not define the N-terminus.",
     "1": "By definition.",
-    "2": "No.",
-    "3": "C-terminus."
+    "2": "A phosphate group is not what defines the ends of a peptide.",
+    "3": "The free carboxyl group marks the other end, called the C-terminus."
    },
    "solution": {
     "text": "By definition.",
@@ -1256,10 +1256,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "Uncharged.",
+    "0": "Serine and threonine have polar hydroxyl groups that are not charged at pH 7.",
     "1": "Carboxylate side chains.",
-    "2": "Neutral.",
-    "3": "Positive."
+    "2": "Valine and leucine have hydrocarbon side chains with no charge.",
+    "3": "Lysine and arginine carry positive charges at pH 7."
    },
    "solution": {
     "text": "Carboxylate side chains.",
@@ -1278,10 +1278,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "Collagen.",
-    "1": "No.",
+    "0": "The triple helix is the structure of collagen.",
+    "1": "Silk fibroin is highly ordered, not mainly a random coil.",
     "2": "Fibroin.",
-    "3": "Keratin."
+    "3": "The alpha helix is typical of keratin in hair and wool."
    },
    "solution": {
     "text": "Fibroin.",
@@ -1300,9 +1300,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "No.",
-    "1": "No.",
-    "2": "No.",
+    "0": "Collagen is not built from a single sheet; three chains wind round one another.",
+    "1": "The double helix describes DNA, which is not a protein.",
+    "2": "Collagen is a long rod-like fibre, not a closed ring.",
     "3": "Three chains."
    },
    "solution": {
@@ -1323,9 +1323,9 @@
    "correct": 0,
    "option_explanations": {
     "0": "Compact, soluble.",
-    "1": "Fibrous.",
-    "2": "Fibrous.",
-    "3": "Fibrous."
+    "1": "Keratin is a long insoluble fibrous protein of hair and nails.",
+    "2": "Collagen is a fibrous protein of skin, tendon and bone.",
+    "3": "Elastin is a fibrous protein that lets tissues stretch and recoil."
    },
    "solution": {
     "text": "Compact, soluble.",
@@ -1344,10 +1344,10 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "No.",
+    "0": "An enzyme acts in a solvent, usually water, but is not one.",
     "1": "It speeds reactions.",
-    "2": "No.",
-    "3": "No."
+    "2": "Enzymes are not burned to supply energy; they speed up reactions and remain afterwards.",
+    "3": "Some hormones are proteins, but an enzyme's job is catalysis."
    },
    "solution": {
     "text": "It speeds reactions.",
