@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL } from "./seo";
 
 export const BRAND_PREVIEW = {
-  url: `${SITE_URL}/opengraph-image?v=2`,
+  url: `${SITE_URL}/opengraph-image?v=3`,
   width: 1200,
   height: 630,
   alt: "Senns: Study. Compete. Rise.",

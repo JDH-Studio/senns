@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = question.topic ? `Can you solve this? · ${question.topic}` : "Can you solve this?";
   const description = studyInvitation(question.topic);
   const url = `${SITE_URL}/q/${token}`;
-  const image = { ...BRAND_PREVIEW, url: `${url}/preview?v=2`, alt: "A study question on Senns - Can you solve this?" };
+  const image = { ...BRAND_PREVIEW, url: `${url}/preview?v=3`, alt: "A study question on Senns - Can you solve this?" };
   return {
     title,
     description,
