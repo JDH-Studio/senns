@@ -8,7 +8,7 @@ import { Avatar } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { FooterBar, Group as Box, Row, RowValue, Screen } from "@/components/ui/list";
-import type { Group, GroupList, GroupMember, GroupPost } from "@/lib/groups";
+import type { Group, GroupList, GroupMember, GroupPost, ShareableCourse } from "@/lib/groups";
 import "@/components/my-materials/my-materials.css";
 import "./groups.css";
 
@@ -105,19 +105,46 @@ export function GroupShared({ posts, onTab, text, onText, onSend, sending, error
       {post.has_material ? post.material ? <Link className="group-lesson" href={`/study/groups/shared/${post.id}`}>
         <strong>{post.material}</strong><small>Lesson and {pluralize(post.questions ?? 0, "question")}</small>
       </Link> : <p className="text-sm text-ink-muted">This lesson was deleted.</p> : null}
-    </div></article>) : <Box title="Nothing shared yet" padded note="Share a study tip, or a lesson you made in My materials."><span /></Box>}
+      {post.lesson ? <Link className="group-lesson" href={post.lesson.can_open ? `/study/lessons/${post.lesson.id}` : "/onboarding/courses"}>
+        <strong>{post.lesson.title}</strong><small>{post.lesson.can_open ? `Lesson from ${post.lesson.course_code}` : `Add ${post.lesson.course_code} to your courses to open this`}</small>
+      </Link> : null}
+    </div></article>) : <Box title="Nothing shared yet" padded note="Share a study tip, a lesson from your courses, or one you made in My materials."><span /></Box>}
     <form className="contents" onSubmit={(event) => { event.preventDefault(); onSend(); }}><FooterBar className="ask-bar">
       <Input aria-label="Your tip" maxLength={500} placeholder="Share a tip" value={text} onChange={(event) => onText(event.target.value)} />
       <Button type="submit" disabled={!text.trim()} loading={sending}>Share</Button>
       <p>{error ? <span role="alert" className="text-danger">{error}</span>
-        : attached ? <>With your lesson &quot;{attached}&quot;. <button type="button" className="group-link" onClick={onDetach}>Remove</button></>
-          : <button type="button" className="group-link" onClick={onAttach}><Plus size={16} className="inline" aria-hidden /> Add a lesson from My materials</button>}</p>
+        : attached ? <>With the lesson &quot;{attached}&quot;. <button type="button" className="group-link" onClick={onDetach}>Remove</button></>
+          : <button type="button" className="group-link" onClick={onAttach}><Plus size={16} className="inline" aria-hidden /> Add a lesson</button>}</p>
     </FooterBar></form>
   </Screen>;
 }
 
-export function GroupMembers({ group, onTab, onCopy, copied, onRemove, onLeave }: {
-  group: Group; onTab: (tab: GroupTab) => void; onCopy: () => void; copied: boolean; onRemove: (member: GroupMember) => void; onLeave: () => void;
+/** What goes in the "Add a lesson" box: Senns' own lessons by course, or the student's own. */
+export function LessonPicker({ courses, mine, onPick }: {
+  courses: ShareableCourse[] | null; mine: { id: string; title: string; course_code?: string | null }[] | null;
+  onPick: (picked: { kind: "lesson" | "material"; id: string; title: string }) => void;
+}) {
+  const [own, setOwn] = useState(false);
+  const [course, setCourse] = useState<ShareableCourse | null>(null);
+  return <div className="flex min-h-0 flex-col gap-2">
+    <nav className="section-tabs" aria-label="Where the lesson is from">
+      <button type="button" aria-pressed={!own} onClick={() => setOwn(false)}>My courses</button>
+      <button type="button" aria-pressed={own} onClick={() => setOwn(true)}>My materials</button>
+    </nav>
+    <div className="group-pick">
+      {own ? mine?.length ? mine.map((item) => <Row key={item.id} title={item.title} sub={item.course_code ?? undefined} onClick={() => onPick({ kind: "material", id: item.id, title: item.title })} />)
+        : <p className="text-ink-muted">{mine ? "You have not added any notes yet." : "Loading your notes"}</p>
+        : course ? <>
+          <button type="button" className="group-link" onClick={() => setCourse(null)}>All courses</button>
+          {course.lessons.map((item) => <Row key={item.id} title={item.title} onClick={() => onPick({ kind: "lesson", id: item.id, title: item.title })} />)}
+        </> : courses?.length ? courses.map((item) => <Row key={item.id} title={item.code} sub={item.title} onClick={() => setCourse(item)} />)
+          : <p className="text-ink-muted">{courses ? "Choose your courses first, then their lessons show here." : "Loading your lessons"}</p>}
+    </div>
+  </div>;
+}
+
+export function GroupMembers({ group, onTab, onCopy, copied, onRemove, onLeave, onDelete }: {
+  group: Group; onTab: (tab: GroupTab) => void; onCopy: () => void; copied: boolean; onRemove: (member: GroupMember) => void; onLeave: () => void; onDelete: () => void;
 }) {
   return <Screen narrow>
     <GroupTabs tab="members" onTab={onTab} />
@@ -131,6 +158,9 @@ export function GroupMembers({ group, onTab, onCopy, copied, onRemove, onLeave }
         title={member.me ? "You" : member.name} sub={member.owner ? "Started the group" : undefined}
         trail={group.is_owner && !member.me ? <button type="button" className="group-link" onClick={() => onRemove(member)}>Remove</button> : null} />)}
     </Box>
-    <Box padded><Button variant="outline" onClick={onLeave}>Leave group</Button></Box>
+    <Box padded>
+      <Button variant="outline" onClick={onLeave}>Leave group</Button>
+      {group.is_owner ? <Button variant="danger-outline" onClick={onDelete}>Delete group</Button> : null}
+    </Box>
   </Screen>;
 }

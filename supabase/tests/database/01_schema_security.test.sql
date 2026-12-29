@@ -17,7 +17,7 @@ select is(
 select is(
   (select count(*)::integer from pg_class c join pg_namespace n on n.oid = c.relnamespace
    where c.relkind in ('r', 'p') and n.nspname = 'private'),
-  101, 'private schema includes students'' own notes, course word hunts, folder uploads, past papers, saved items, shared quizzes, mistakes, written work, usage counts, course challenges and attempts, confidential reviews, managed accounts, photos, push delivery, materials, material uploaders and registration records');
+  112, 'private schema includes study groups, invites, students'' own notes, course word hunts, folder uploads, past papers, saved items, shared quizzes, mistakes, written work, usage counts, course challenges and attempts, confidential reviews, managed accounts, photos, push delivery, materials, material uploaders and registration records');
 
 select ok(not has_schema_privilege('anon', 'private', 'usage'), 'anon has no usage on private');
 select ok(not has_schema_privilege('authenticated', 'private', 'usage'), 'authenticated has no usage on private');
@@ -65,8 +65,10 @@ select is(
    where n.nspname = 'public' and has_function_privilege('anon', p.oid, 'EXECUTE')
      and p.proname like '%\_v1'
      and p.proname not in ('is_username_available_v1', 'suggest_usernames_v1', 'get_registration_legal_status_v1', 'get_registration_options_v1', 'get_lecturer_registration_courses_v1',
-       'can_share_bank_question_v1','can_share_catalog_question_v1','read_shared_study_link_v1')),
-  0, 'anon can execute only the public registration and shared study RPCs');
+       'can_share_bank_question_v1','can_share_catalog_question_v1','read_shared_study_link_v1',
+       -- Shows only the inviter's first name for an invite code, before sign-up.
+       'get_invite_v1')),
+  0, 'anon can execute only the public registration, shared study and invite RPCs');
 
 select is(
   (select count(*)::integer from pg_proc p join pg_namespace n on n.oid = p.pronamespace

@@ -10,7 +10,8 @@ export type Group = {
   id: string; name: string; code: string; is_owner: boolean; streak: number; studied: number; needed: number; read_today: string | null;
   week: { date: string; earned: boolean; today: boolean }[]; members: GroupMember[];
 };
-export type GroupPost = { id: string; body: string; at: string; name: string; avatar_path: string | null; mine: boolean; has_material: boolean; material: string | null; questions: number | null };
+export type GroupPost = { id: string; body: string; at: string; name: string; avatar_path: string | null; mine: boolean; has_material: boolean; material: string | null; questions: number | null; lesson: { id: string; title: string; course_code: string; can_open: boolean } | null };
+export type ShareableCourse = { id: string; code: string; title: string; lessons: { id: string; title: string }[] };
 export type SharedMaterial = MyMaterial & { group_id: string; by: string };
 export type GroupReport = { id: string; body: string; at: string; name: string; group: string; material: string | null; reports: number };
 export type GroupReminder = { group_id: string; group: string; from: string };
@@ -32,8 +33,10 @@ export const groupsApi = {
   leave: (group: string) => rpc("leave_study_group_v1", { p_group_id: group }),
   removeMember: (group: string, user: string) => rpc("remove_study_group_member_v1", { p_group_id: group, p_user_id: user }),
   posts: (group: string) => rpc<{ items: GroupPost[] }>("list_study_group_posts_v1", { p_group_id: group }),
-  post: (group: string, body: string, material: string | null, key: string) =>
-    rpc<{ id: string }>("create_study_group_post_v1", { p_group_id: group, p_body: body, p_material_id: material, p_request_key: key }),
+  post: (group: string, body: string, material: string | null, lesson: string | null, key: string) =>
+    rpc<{ id: string }>("create_study_group_post_v1", { p_group_id: group, p_body: body, p_material_id: material, p_request_key: key, p_lesson_id: lesson }),
+  lessons: () => rpc<{ courses: ShareableCourse[] }>("list_shareable_lessons_v1"),
+  remove: (group: string) => rpc("delete_study_group_v1", { p_group_id: group }),
   shared: (post: string) => rpc<SharedMaterial>("get_study_group_material_v1", { p_post_id: post }),
   deletePost: (post: string) => rpc("delete_study_group_post_v1", { p_post_id: post }),
   report: (post: string) => rpc("report_study_group_post_v1", { p_post_id: post }),

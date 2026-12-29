@@ -3,7 +3,8 @@
 import { ShellFrame } from "@/components/shell/shell-frame";
 import { ScreenBar } from "@/components/shell/screen-bar";
 import type { Group } from "@/lib/groups";
-import { GroupMembers, GroupShared, GroupStreak, GroupsHome } from "./views";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { GroupMembers, GroupShared, GroupStreak, GroupsHome, LessonPicker } from "./views";
 
 const member = (id: string, name: string, studied: boolean, extra: Partial<Group["members"][number]> = {}) => ({ id, name, avatar_path: `presets/person-${id}`, me: false, owner: false, studied, note: null, reminded: false, ...extra });
 const group: Group = {
@@ -20,10 +21,12 @@ export function StudyGroupsPreview({ view }: { view: string }) {
       code="" onCode={none} onJoin={none} joining={false} name="" onName={none} onCreate={none} creating={false} />
       : <><ScreenBar title={group.name} back="/study/groups" />
         {view === "streak" ? <GroupStreak group={group} onTab={none} onRemind={none} onRead={none} reading={false} />
-          : view === "members" ? <GroupMembers group={group} onTab={none} onCopy={none} copied={false} onRemove={none} onLeave={none} />
+          : view === "members" ? <GroupMembers group={group} onTab={none} onCopy={none} copied={false} onRemove={none} onLeave={none} onDelete={none} />
             : <GroupShared posts={[
-              { id: "a", body: "I turned my enzyme notes into a lesson. Try the quiz before Friday.", at: "2026-12-28T18:12:00Z", name: "Amaka", avatar_path: "presets/person-1", mine: false, has_material: true, material: "Enzymes and how they work", questions: 10 },
-              { id: "b", body: "Tip: draw the Krebs cycle from memory once a day. It stuck for me after three days.", at: "2026-12-27T15:00:00Z", name: "Ibrahim", avatar_path: "presets/person-3", mine: false, has_material: false, material: null, questions: null }]}
+              { id: "a", body: "I turned my enzyme notes into a lesson. Try the quiz before Friday.", at: "2026-12-28T18:12:00Z", name: "Amaka", avatar_path: "presets/person-1", mine: false, has_material: true, material: "Enzymes and how they work", questions: 10, lesson: null },
+              { id: "b", body: "Tip: draw the Krebs cycle from memory once a day. It stuck for me after three days.", at: "2026-12-27T15:00:00Z", name: "Ibrahim", avatar_path: "presets/person-3", mine: false, has_material: false, material: null, questions: null, lesson: { id: "l", title: "Cell membrane and transport", course_code: "BIO 101", can_open: true } }]}
               onTab={none} text="" onText={none} onSend={none} sending={false} onAttach={none} attached={null} onDetach={none} onReport={none} onDelete={none} />}</>}
+    {view === "picker" ? <Dialog open><DialogContent><DialogTitle>Share a lesson</DialogTitle><DialogDescription>Pick one for your group. From your own materials, your notes themselves stay with you.</DialogDescription>
+      <LessonPicker mine={[]} onPick={none} courses={[{ id: "1", code: "BIO 101", title: "General Biology I", lessons: [] }, { id: "2", code: "CHM 101", title: "General Chemistry I", lessons: [] }, { id: "3", code: "GST 112", title: "Nigerian Peoples and Culture", lessons: [] }]} /></DialogContent></Dialog> : null}
   </ShellFrame>;
 }

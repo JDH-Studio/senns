@@ -107,6 +107,27 @@ try {
   await login(bola);
   assert.equal((await rpc('list_study_group_posts_v1', [group])).items.length, 1);
 
+  // Senns' own lessons: only from your own courses, and members who take the course can open them.
+  const lessonRow = await owner(async () => {
+    const row = await one("select id, course_id from public.lessons order by position limit 1");
+    await db.query("update public.lesson_versions set status='published', published_at=now(), reviewed_by=$2 where lesson_id=$1", [row.id, admin]);
+    const offering = (await one("select id from public.course_offerings where course_id=$1 and status='published'", [row.course_id]))
+      ?? (await one("select id from public.course_offerings where status='published' order by id limit 1"));
+    await db.query("update public.course_offerings set course_id=$2 where id=$1", [offering.id, row.course_id]);
+    await db.query('insert into public.enrollments(user_id,offering_id) values($1,$2) on conflict do nothing', [amaka, offering.id]);
+    return row;
+  }, bola);
+  await rejects(() => rpc('create_study_group_post_v1', [group, 'see this', null, '10000000-0000-4000-8000-000000000004', lessonRow.id]), /NOT_FOUND|own courses/);
+  await login(amaka);
+  const mine = await rpc('list_shareable_lessons_v1');
+  assert.ok(mine.courses.some((c) => c.lessons.some((l) => l.id === lessonRow.id)));
+  await rpc('create_study_group_post_v1', [group, 'Read this one', null, '10000000-0000-4000-8000-000000000005', lessonRow.id]);
+  assert.equal((await rpc('list_study_group_posts_v1', [group])).items[0].lesson.can_open, true);
+  await login(bola);
+  const listed = (await rpc('list_study_group_posts_v1', [group])).items[0];
+  assert.equal(listed.lesson.id, lessonRow.id); assert.equal(listed.lesson.can_open, false);
+  await rejects(() => rpc('delete_study_group_v1', [group]), /FORBIDDEN|started the group/);
+
   // Only the starter removes people, and they cannot come back.
   await rejects(() => rpc('remove_study_group_member_v1', [group, dayo]), /FORBIDDEN/);
   await login(amaka); await rpc('remove_study_group_member_v1', [group, dayo]);
@@ -121,6 +142,9 @@ try {
   await rejects(() => rpc('create_study_group_v1', ['One too many']), /RATE_LIMITED|5 groups/);
   await rpc('leave_study_group_v1', [group]);
   assert.equal((await owner(() => one('select count(*)::int as n from private.study_groups where id=$1', [group]), bola)).n, 0);
+  const { id: doomed } = await rpc('create_study_group_v1', ['Delete me']).catch(async () => { throw new Error('create failed'); });
+  await rpc('delete_study_group_v1', [doomed]);
+  await rejects(() => rpc('get_study_group_v1', [doomed]), /NOT_FOUND|not in this group/);
   await rejects(() => db.query('select * from private.study_groups'), /permission denied/);
   console.log('Study groups database checks passed');
 } finally { await db.close?.(); }
