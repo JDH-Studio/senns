@@ -1,0 +1,1424 @@
+{
+ "id": "phy-103-exam-questions",
+ "courseCode": "PHY 103",
+ "courseLabel": "General Physics III",
+ "kind": "practice",
+ "title": "PHY 103 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PHY 103",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "phy-103-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The SI unit of temperature is",
+   "options": [
+    "kelvin",
+    "watt",
+    "celsius degree",
+    "joule"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Base unit.",
+    "1": "Power.",
+    "2": "Not the SI base.",
+    "3": "Energy."
+   },
+   "solution": {
+    "text": "Base unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "25 °C in kelvin is about",
+   "options": [
+    "25 K",
+    "248 K",
+    "77 K",
+    "298 K"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Not converted.",
+    "1": "Subtracted.",
+    "2": "That is °F.",
+    "3": "25 + 273.15."
+   },
+   "solution": {
+    "text": "25 + 273.15.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The zeroth law of thermodynamics is the basis of",
+   "options": [
+    "entropy",
+    "energy conservation",
+    "temperature measurement",
+    "absolute zero only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Second law.",
+    "1": "First law.",
+    "2": "Equilibrium is transitive.",
+    "3": "Third law."
+   },
+   "solution": {
+    "text": "Equilibrium is transitive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "The specific heat capacity is the heat needed to",
+   "options": [
+    "boil 1 kg",
+    "melt 1 kg",
+    "raise 1 g by 100 K",
+    "raise 1 kg by 1 K"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Latent heat.",
+    "1": "Latent heat.",
+    "2": "No.",
+    "3": "Definition."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Heat to raise 0.5 kg of water (c = 4200) by 10 K is",
+   "options": [
+    "21 000 J",
+    "42 000 J",
+    "2100 J",
+    "210 J"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "mcΔT.",
+    "1": "1 kg.",
+    "2": "Wrong power.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "mcΔT.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Latent heat is energy that",
+   "options": [
+    "raises temperature",
+    "changes state without changing temperature",
+    "is lost always",
+    "is only in gases"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Melting or boiling.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Melting or boiling.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A metal rod expands when heated because its particles",
+   "options": [
+    "vibrate with larger amplitude and move farther apart on average",
+    "multiply",
+    "grow in size",
+    "lose mass"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Thermal expansion.",
+    "1": "No.",
+    "2": "Atoms do not grow.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Thermal expansion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which transfers heat mainly through a solid?",
+   "options": [
+    "Evaporation",
+    "Convection",
+    "Radiation",
+    "Conduction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Surface.",
+    "1": "Needs a fluid.",
+    "2": "Waves.",
+    "3": "Particle to particle."
+   },
+   "solution": {
+    "text": "Particle to particle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Convection occurs mainly in",
+   "options": [
+    "fluids",
+    "solids",
+    "metals only",
+    "vacuum"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They can flow.",
+    "1": "No flow.",
+    "2": "No.",
+    "3": "No matter."
+   },
+   "solution": {
+    "text": "They can flow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The rate of conduction through a slab is proportional to",
+   "options": [
+    "the colour only",
+    "area and temperature difference",
+    "thickness",
+    "the time squared"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "kAΔT/d.",
+    "2": "It is inverse.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "kAΔT/d.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Doubling the thickness of a wall",
+   "options": [
+    "leaves it",
+    "quarters it",
+    "doubles it",
+    "halves the conduction rate"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Inverse."
+   },
+   "solution": {
+    "text": "Inverse.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "In the first law ΔU = Q − W, W is",
+   "options": [
+    "work done by the gas",
+    "work done on the gas",
+    "the wattage",
+    "the weight"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Energy leaving.",
+    "1": "Then the sign changes.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Energy leaving.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A gas absorbs 800 J and does 300 J of work. ΔU is",
+   "options": [
+    "300 J",
+    "1100 J",
+    "−500 J",
+    "500 J"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Only work.",
+    "1": "Added.",
+    "2": "Sign.",
+    "3": "800 − 300."
+   },
+   "solution": {
+    "text": "800 − 300.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "For an ideal gas in an isothermal process",
+   "options": [
+    "W = 0",
+    "ΔU = 0",
+    "Q = 0",
+    "P is constant"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It expands.",
+    "1": "T is constant.",
+    "2": "That is adiabatic.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "T is constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "In an adiabatic process",
+   "options": [
+    "temperature is constant",
+    "no heat is exchanged",
+    "pressure is constant",
+    "volume is constant"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Isothermal.",
+    "1": "Q = 0.",
+    "2": "Isobaric.",
+    "3": "Isochoric."
+   },
+   "solution": {
+    "text": "Q = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Work done at constant pressure 1 × 10⁵ Pa for a volume rise of 0.002 m³ is",
+   "options": [
+    "20 J",
+    "5 × 10⁷ J",
+    "200 J",
+    "2000 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Divided.",
+    "2": "PΔV.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "PΔV.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "In an isochoric process heat added",
+   "options": [
+    "does work",
+    "raises internal energy only",
+    "is zero",
+    "leaves as work"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No volume change.",
+    "1": "No work.",
+    "2": "It can be added.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "No work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Which is an adiabatic process in daily life, nearly?",
+   "options": [
+    "Rapidly pumping air",
+    "A sealed can cooling slowly",
+    "Slow melting of ice",
+    "Boiling water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Too fast for heat to leave.",
+    "1": "Heat leaves.",
+    "2": "Isothermal.",
+    "3": "Constant T."
+   },
+   "solution": {
+    "text": "Too fast for heat to leave.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The maximum efficiency of an engine between 600 K and 300 K is",
+   "options": [
+    "50%",
+    "25%",
+    "100%",
+    "200%"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "1 − 300/600.",
+    "1": "Wrong.",
+    "2": "Impossible.",
+    "3": "Impossible."
+   },
+   "solution": {
+    "text": "1 − 300/600.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Which is a statement of the second law?",
+   "options": [
+    "Energy is conserved",
+    "Force is rate of change of momentum",
+    "Temperature is transitive",
+    "Heat does not flow spontaneously from cold to hot"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "First law.",
+    "1": "Newton.",
+    "2": "Zeroth.",
+    "3": "Clausius."
+   },
+   "solution": {
+    "text": "Clausius.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "An engine absorbs 2000 J and rejects 1500 J. Work done is",
+   "options": [
+    "1500 J",
+    "2000 J",
+    "500 J",
+    "3500 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Rejected.",
+    "1": "Input.",
+    "2": "Difference.",
+    "3": "Added."
+   },
+   "solution": {
+    "text": "Difference.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Entropy of an isolated system",
+   "options": [
+    "never decreases",
+    "always decreases",
+    "is always zero",
+    "is conserved"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Second law.",
+    "1": "No.",
+    "2": "No.",
+    "3": "It can rise."
+   },
+   "solution": {
+    "text": "Second law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The average translational kinetic energy of a molecule is",
+   "options": [
+    "kT",
+    "RT",
+    "3kT/2",
+    "3kT"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong factor.",
+    "1": "Per mole quantity.",
+    "2": "Kinetic theory.",
+    "3": "Doubled."
+   },
+   "solution": {
+    "text": "Kinetic theory.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The rms speed of gas molecules is proportional to",
+   "options": [
+    "T",
+    "1/T",
+    "√T",
+    "T²"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Square root.",
+    "1": "No.",
+    "2": "√(3RT/M).",
+    "3": "No."
+   },
+   "solution": {
+    "text": "√(3RT/M).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The mean free path is the average distance",
+   "options": [
+    "of one molecule's size",
+    "travelled in one second",
+    "between container walls",
+    "between successive collisions"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Diameter.",
+    "1": "Speed.",
+    "2": "No.",
+    "3": "By definition."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Gas pressure arises from",
+   "options": [
+    "attraction only",
+    "molecules striking the walls",
+    "the container's weight",
+    "molecules at rest"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ideal gas.",
+    "1": "Momentum change.",
+    "2": "No.",
+    "3": "They move."
+   },
+   "solution": {
+    "text": "Momentum change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Hooke's law states that within the elastic limit",
+   "options": [
+    "force is inversely proportional to extension",
+    "stress is zero",
+    "extension is proportional to force",
+    "strain is constant"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "F = kx.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "F = kx.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Stress is defined as",
+   "options": [
+    "force per unit area",
+    "force times area",
+    "force per unit length",
+    "extension per unit length"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "F/A.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Strain."
+   },
+   "solution": {
+    "text": "F/A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A 4 m wire stretches by 2 mm. The strain is",
+   "options": [
+    "8",
+    "0.5",
+    "2000",
+    "0.0005"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Multiplied.",
+    "1": "Units.",
+    "2": "Inverted.",
+    "3": "0.002/4."
+   },
+   "solution": {
+    "text": "0.002/4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The unit of Young's modulus is",
+   "options": [
+    "no unit",
+    "N/m",
+    "Pa",
+    "N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Strain has none.",
+    "1": "Spring constant.",
+    "2": "Stress over strain.",
+    "3": "Force."
+   },
+   "solution": {
+    "text": "Stress over strain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A spring of constant 200 N/m is stretched 0.1 m. The force is",
+   "options": [
+    "2 N",
+    "2000 N",
+    "20 N",
+    "0.0005 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Divided.",
+    "2": "kx.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "kx.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The bulk modulus relates to a change of",
+   "options": [
+    "shape",
+    "volume",
+    "length only",
+    "temperature"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Shear.",
+    "1": "Uniform pressure.",
+    "2": "Young.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Uniform pressure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Gauge pressure 5 m under water (ρ = 1000, g = 10) is",
+   "options": [
+    "5000 Pa",
+    "50 Pa",
+    "500 000 Pa",
+    "50 000 Pa"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Wrong.",
+    "2": "Wrong.",
+    "3": "ρgh."
+   },
+   "solution": {
+    "text": "ρgh.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Pressure in a liquid at a given depth acts",
+   "options": [
+    "downwards only",
+    "sideways only",
+    "equally in all directions",
+    "upwards only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Fluid pressure.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Fluid pressure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Pascal's principle is used in",
+   "options": [
+    "hydraulic brakes",
+    "a magnet",
+    "a thermometer",
+    "a capacitor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pressure transmits.",
+    "1": "No.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Pressure transmits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "A 10 N force on 0.001 m² piston creates a pressure of",
+   "options": [
+    "100 Pa",
+    "1000 Pa",
+    "10 000 Pa",
+    "0.01 Pa"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Wrong.",
+    "2": "F/A.",
+    "3": "Multiplied."
+   },
+   "solution": {
+    "text": "F/A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The upthrust on a body equals",
+   "options": [
+    "the weight of fluid displaced",
+    "the body's volume",
+    "the body's mass",
+    "the fluid's density"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Archimedes.",
+    "1": "No.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Archimedes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A 3 N block floats. The upthrust on it is",
+   "options": [
+    "1.5 N",
+    "0 N",
+    "3 N",
+    "6 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Then it would sink.",
+    "2": "It balances the weight.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "It balances the weight.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Ice floats on water because ice",
+   "options": [
+    "is warmer",
+    "is less dense",
+    "is heavier",
+    "has no weight"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "0.92 g/cm³.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "0.92 g/cm³.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The continuity equation A₁v₁ = A₂v₂ expresses conservation of",
+   "options": [
+    "mass",
+    "charge",
+    "momentum",
+    "temperature"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Same flow rate.",
+    "1": "No.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Same flow rate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Water flows at 3 m/s through area 0.02 m². The flow rate is",
+   "options": [
+    "0.6 m³/s",
+    "150 m³/s",
+    "3.02 m³/s",
+    "0.06 m³/s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Divided.",
+    "2": "Added.",
+    "3": "Av."
+   },
+   "solution": {
+    "text": "Av.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Bernoulli's equation assumes the fluid is",
+   "options": [
+    "very viscous",
+    "compressible",
+    "non-viscous and incompressible",
+    "turbulent"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "With steady flow.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "With steady flow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A liquid with high viscosity",
+   "options": [
+    "has no drag",
+    "flows slowly",
+    "is a gas",
+    "flows fast"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Much internal friction.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Much internal friction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Stokes' law gives the drag on",
+   "options": [
+    "a small sphere moving slowly in a viscous fluid",
+    "a rocket in space",
+    "a sliding block",
+    "a plane"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "6πηrv.",
+    "1": "No fluid.",
+    "2": "Solid friction.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "6πηrv.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A ball falls through oil at terminal velocity. Its acceleration is",
+   "options": [
+    "negative g",
+    "increasing",
+    "zero",
+    "g"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Forces balance.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Forces balance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Surface tension is measured in",
+   "options": [
+    "N/m",
+    "Pa",
+    "N",
+    "J"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Force per length.",
+    "1": "Pressure.",
+    "2": "Force.",
+    "3": "Energy."
+   },
+   "solution": {
+    "text": "Force per length.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Water rises in a narrow glass tube mainly due to",
+   "options": [
+    "magnetism",
+    "gravity",
+    "electric current",
+    "adhesion and surface tension"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Pulls down.",
+    "2": "No.",
+    "3": "Capillarity."
+   },
+   "solution": {
+    "text": "Capillarity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The excess pressure inside a soap bubble of radius r is",
+   "options": [
+    "8γ/r",
+    "γ/r",
+    "2γ/r",
+    "4γ/r"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Single surface.",
+    "3": "Two surfaces."
+   },
+   "solution": {
+    "text": "Two surfaces.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The attraction between molecules of the same substance is",
+   "options": [
+    "upthrust",
+    "friction",
+    "adhesion",
+    "cohesion"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Unlike.",
+    "3": "Definition."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Heat flows between two bodies until they have the same",
+   "options": [
+    "mass",
+    "temperature",
+    "volume",
+    "internal energy"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Thermal equilibrium.",
+    "2": "No.",
+    "3": "Need not be."
+   },
+   "solution": {
+    "text": "Thermal equilibrium.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "A vacuum flask reduces conduction using",
+   "options": [
+    "a vacuum between walls",
+    "a fan",
+    "a metal wall",
+    "black paint"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No particles.",
+    "1": "No.",
+    "2": "Conducts.",
+    "3": "Radiates."
+   },
+   "solution": {
+    "text": "No particles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Dark matt surfaces compared with shiny ones are",
+   "options": [
+    "identical",
+    "worse",
+    "better absorbers and emitters of radiation",
+    "perfect reflectors"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "So panels are dark.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "So panels are dark.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "The melting point of pure ice at normal pressure is",
+   "options": [
+    "373.15 K",
+    "0 K",
+    "100 K",
+    "273.15 K"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Boiling.",
+    "1": "Absolute zero.",
+    "2": "No.",
+    "3": "0 °C."
+   },
+   "solution": {
+    "text": "0 °C.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "For an ideal gas, PV = nRT shows that at constant T",
+   "options": [
+    "P is proportional to V",
+    "V is constant",
+    "P is inversely proportional to V",
+    "P is constant"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Boyle.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Boyle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "At constant pressure, the volume of a fixed mass of ideal gas is proportional to",
+   "options": [
+    "T²",
+    "its absolute temperature",
+    "its Celsius temperature",
+    "1/T"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Charles.",
+    "2": "Offset.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Charles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Elastic potential energy stored in a stretched spring is",
+   "options": [
+    "½kx",
+    "kx",
+    "kx²",
+    "½kx²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Square.",
+    "1": "Force.",
+    "2": "Half missing.",
+    "3": "Area under F–x."
+   },
+   "solution": {
+    "text": "Area under F–x.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which of these is a fluid?",
+   "options": [
+    "Only gases",
+    "Only liquids",
+    "Both liquids and gases",
+    "Only solids"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Liquids too.",
+    "1": "Gases flow too.",
+    "2": "They flow.",
+    "3": "Solids do not flow."
+   },
+   "solution": {
+    "text": "They flow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The density of a 2 kg object of volume 0.004 m³ is",
+   "options": [
+    "2000 kg/m³",
+    "500 kg/m³",
+    "8 kg/m³",
+    "0.002 kg/m³"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "m/V.",
+    "2": "Wrong.",
+    "3": "Inverted."
+   },
+   "solution": {
+    "text": "m/V.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The atmosphere exerts a pressure of about",
+   "options": [
+    "1 × 10⁵ Pa",
+    "1 Pa",
+    "100 Pa",
+    "1 × 10⁹ Pa"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "At sea level.",
+    "1": "Far too small.",
+    "2": "Too small.",
+    "3": "Too large."
+   },
+   "solution": {
+    "text": "At sea level.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which increases the viscosity of a gas?",
+   "options": [
+    "Removing it",
+    "Raising its temperature",
+    "Nothing",
+    "Cooling it"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No gas.",
+    "1": "Faster molecules transfer more momentum.",
+    "2": "No.",
+    "3": "It falls."
+   },
+   "solution": {
+    "text": "Faster molecules transfer more momentum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The unit of specific heat capacity is",
+   "options": [
+    "J kg⁻¹ K⁻¹",
+    "W/m K",
+    "J/K",
+    "J/kg"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Energy per mass per kelvin.",
+    "1": "Conductivity.",
+    "2": "Heat capacity of a body.",
+    "3": "That is latent heat."
+   },
+   "solution": {
+    "text": "Energy per mass per kelvin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q62",
+   "type": "written",
+   "prompt": "Define specific heat capacity and latent heat. Find the total heat to melt 0.2 kg of ice at 0 °C and warm the water to 50 °C (L = 334 000 J/kg, c = 4200 J/kg K).",
+   "marks": 12,
+   "rubric": "c is the heat to raise 1 kg by 1 K; L is the heat to change the state of 1 kg at constant temperature. Melting: 0.2 × 334 000 = 66 800 J. Warming: 0.2 × 4200 × 50 = 42 000 J. Total 108 800 J.",
+   "solution": {
+    "text": "c is the heat to raise 1 kg by 1 K; L is the heat to change the state of 1 kg at constant temperature. Melting: 0.2 × 334 000 = 66 800 J. Warming: 0.2 × 4200 × 50 = 42 000 J. Total 108 800 J.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q63",
+   "type": "written",
+   "prompt": "State the first law of thermodynamics and apply it to isothermal, adiabatic and isochoric processes for an ideal gas.",
+   "marks": 12,
+   "rubric": "ΔU = Q − W. Isothermal: ΔU = 0, so Q = W. Adiabatic: Q = 0, ΔU = −W. Isochoric: W = 0, ΔU = Q.",
+   "solution": {
+    "text": "ΔU = Q − W. Isothermal: ΔU = 0, so Q = W. Adiabatic: Q = 0, ΔU = −W. Isochoric: W = 0, ΔU = Q.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q64",
+   "type": "written",
+   "prompt": "A wire of length 3 m and cross-section 2 × 10⁻⁶ m² carries a 200 N load and stretches 1.5 mm. Find the stress, strain and Young's modulus.",
+   "marks": 10,
+   "rubric": "Stress = 200 ÷ (2 × 10⁻⁶) = 1 × 10⁸ Pa. Strain = 0.0015 ÷ 3 = 0.0005. Y = 1 × 10⁸ ÷ 0.0005 = 2 × 10¹¹ Pa.",
+   "solution": {
+    "text": "Stress = 200 ÷ (2 × 10⁻⁶) = 1 × 10⁸ Pa. Strain = 0.0015 ÷ 3 = 0.0005. Y = 1 × 10⁸ ÷ 0.0005 = 2 × 10¹¹ Pa.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q65",
+   "type": "written",
+   "prompt": "State Archimedes' principle. A body weighs 25 N in air and 15 N when fully in water. Find its volume and density (g = 10).",
+   "marks": 12,
+   "rubric": "Upthrust equals weight of fluid displaced = 10 N. V = 10 ÷ (1000 × 10) = 0.001 m³. Mass 2.5 kg, density 2500 kg/m³.",
+   "solution": {
+    "text": "Upthrust equals weight of fluid displaced = 10 N. V = 10 ÷ (1000 × 10) = 0.001 m³. Mass 2.5 kg, density 2500 kg/m³.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q66",
+   "type": "written",
+   "prompt": "Water flows through a horizontal pipe from an area of 0.04 m² at 1 m/s to an area of 0.01 m². Find the new speed and the pressure drop (ρ = 1000).",
+   "marks": 12,
+   "rubric": "v₂ = 0.04 × 1 ÷ 0.01 = 4 m/s. p₁ − p₂ = ½ρ(v₂² − v₁²) = 500 × (16 − 1) = 7500 Pa.",
+   "solution": {
+    "text": "v₂ = 0.04 × 1 ÷ 0.01 = 4 m/s. p₁ − p₂ = ½ρ(v₂² − v₁²) = 500 × (16 − 1) = 7500 Pa.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "phy-103-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain surface tension and capillarity, using cohesion and adhesion.",
+   "marks": 10,
+   "rubric": "Surface molecules are pulled inward, giving a force per unit length along the surface. Cohesion is between like molecules, adhesion between unlike. If adhesion is stronger, a liquid wets the tube and rises in a narrow tube; h = 2γcosθ/(ρgr).",
+   "solution": {
+    "text": "Surface molecules are pulled inward, giving a force per unit length along the surface. Cohesion is between like molecules, adhesion between unlike. If adhesion is stronger, a liquid wets the tube and rises in a narrow tube; h = 2γcosθ/(ρgr).",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
