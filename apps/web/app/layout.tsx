@@ -25,6 +25,8 @@ export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
   metadataBase: new URL(SITE_URL),
   verification: { google: "-pTEF3WmHVIBlSQ5aZ7fS2rEyPDtTjB1iO8KpiGIYjY" },
+  // AdSense site ownership only: no ad script loads and no ads show.
+  other: { "google-adsense-account": "ca-pub-1408806141917526" },
   robots: { index: false, follow: true },
   ...socialMetadata("Senns", SITE_DESCRIPTION, "/"),
   appleWebApp: {
