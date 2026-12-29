@@ -2,6 +2,14 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { parseRpcError } from "@semms/api";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 
+/** Asks for the automatic check of a new post. Null when it could not be asked, so the post waits for a person. */
+async function checkNewPost(postId: string): Promise<{ status: FeedStatus; reason?: FeedReason | null } | null> {
+  try {
+    const response = await fetch("/api/feed/check", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ postId }), signal: AbortSignal.timeout(20_000) });
+    return response.ok ? await response.json() : null;
+  } catch { return null; }
+}
+
 /** The database enforces every rule of the feed. The screens only explain them. */
 export const FEED_REASONS = [
   { value: "rude", label: "Rude or makes fun of someone", told: "It was rude or made fun of someone." },
@@ -42,6 +50,7 @@ export const feedApi = {
   list: (before?: { at: string; id: string }) =>
     rpc<{ items: FeedItem[]; more: boolean }>("list_feed_v1", { p_before: before?.at ?? null, p_before_id: before?.id ?? null }),
   post: (body: string, requestKey: string) => rpc<{ id: string; status: FeedStatus }>("create_feed_post_v1", { p_body: body, p_request_key: requestKey }),
+  check_new: checkNewPost,
   remove: (id: string) => rpc<{ id: string }>("delete_my_feed_post_v1", { p_post_id: id }),
   report: (id: string, reason: FeedReason) => rpc<{ reported: boolean }>("report_feed_post_v1", { p_post_id: id, p_reason: reason }),
   waiting: () => rpc<{ total: number; items: WaitingPost[] }>("list_feed_waiting_v1"),

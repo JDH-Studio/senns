@@ -61,13 +61,15 @@ function Composer({ feed }: { feed: OpenFeed }) {
   const [requestKey, setRequestKey] = useState(newRequestKey);
   const post = useFeedChange(async () => {
     const result = await feedApi.post(body, requestKey);
-    setSent(result.status === "live" ? "Your post is in the feed." : "Sent. It will show here once it is approved.");
+    const checked = result.status === "waiting" ? await feedApi.check_new(result.id) : null;
+    const status = checked?.status ?? result.status;
+    const why = FEED_REASONS.find((item) => item.value === checked?.reason)?.told;
+    setSent(status === "live" ? "Your post is in the feed." : status === "refused" ? `Your post was not approved. ${why ?? ""}`.trim() : "Sent. It will show here once someone has checked it.");
     setBody("");
     setRequestKey(newRequestKey());
     setOpen(false);
   });
   const closed = closedReason(feed);
-  const trusted = feed.good_posts >= feed.good_posts_needed;
   const left = FEED_POST_LIMIT - body.trim().length;
   return <>
     {sent ? <p role="status" className="feed-note">{sent}</p> : null}
@@ -76,7 +78,7 @@ function Composer({ feed }: { feed: OpenFeed }) {
     <Dialog open={open} onOpenChange={(next) => { if (!post.isPending) setOpen(next); }}>
       <DialogContent>
         <DialogTitle>New post</DialogTitle>
-        <DialogDescription>{trusted ? "Your name and level show on it." : "Your name and level show on it. Someone checks it before other students see it."}</DialogDescription>
+        <DialogDescription>Your name and level show on it. It is checked before other students see it.</DialogDescription>
         <form className="feed-form" onSubmit={(event) => { event.preventDefault(); post.mutate(undefined); }}>
           <Textarea aria-label="Your post" autoFocus rows={6} value={body} onChange={(event) => setBody(event.target.value)} placeholder="A tip, a question or news for other students" />
           <p>{left < 0 ? <span className="text-danger" role="status">{-left} characters too many</span> : left <= 100 ? `${left} characters left` : "No links or phone numbers"}</p>
@@ -142,7 +144,7 @@ function PostMenu({ name, items }: { name: string; items: { label: string; disab
 }
 
 const STATUS: Record<FeedStatus, { label: string; tone: Tone }> = {
-  waiting: { label: "Waiting for approval", tone: "grey" },
+  waiting: { label: "Waiting to be checked", tone: "grey" },
   live: { label: "In the feed", tone: "green" },
   refused: { label: "Not approved", tone: "red" },
   hidden: { label: "Being checked", tone: "grey" },
@@ -152,11 +154,9 @@ const STATUS: Record<FeedStatus, { label: string; tone: Tone }> = {
 function MyPosts({ feed }: { feed: OpenFeed }) {
   const [deleting, setDeleting] = useState<MyFeedPost | null>(null);
   const remove = useFeedChange(async (id: string) => { await feedApi.remove(id); setDeleting(null); });
-  const trusted = feed.good_posts >= feed.good_posts_needed;
   return <>
-    <p className="feed-note">{feed.stopped || feed.paused_until ? closedReason(feed)
-      : feed.strikes ? "One of your posts broke the rules. If it happens again, you cannot post for a week."
-        : trusted ? "You have earned posting without waiting." : `${feed.good_posts} of ${feed.good_posts_needed} good posts. After that, your posts go up straight away.`}</p>
+    {feed.stopped || feed.paused_until ? <p className="feed-note">{closedReason(feed)}</p>
+      : feed.strikes ? <p className="feed-note">One of your posts broke the rules. If it happens again, you cannot post for a week.</p> : null}
     {feed.mine.length ? <ul className="feed-list">{feed.mine.map((post) => {
       const why = FEED_REASONS.find((item) => item.value === post.reason)?.told;
       return <li key={post.id}><article className="feed-post">

@@ -10,7 +10,7 @@ import { ReasonDialog } from "./reason-dialog";
 
 type Choice = { post: WaitingPost; decision: "approve" | "refuse" | "pass"; reason?: FeedReason; strike?: boolean };
 
-/** Posts nobody has checked yet, oldest first. Administrators can also give a strike; approvers can pass a post on. */
+/** Posts the automatic check did not clear, oldest first. Administrators can also give a strike; approvers can pass a post on. */
 export function WaitingList({ admin }: { admin: boolean }) {
   const client = useQueryClient();
   const waiting = useQuery({ queryKey: feedKeys.waiting, queryFn: feedApi.waiting, refetchInterval: 60_000 });
@@ -25,7 +25,7 @@ export function WaitingList({ admin }: { admin: boolean }) {
   if (waiting.isPending) return <LoadingState label="Loading posts to check" />;
   if (waiting.isError) return <ErrorState error={waiting.error} onRetry={() => void waiting.refetch()} />;
   const { items, total } = waiting.data;
-  if (!items.length) return <EmptyState title="Nothing to check" description="New posts wait here until someone approves them." />;
+  if (!items.length) return <EmptyState title="Nothing to check" description="Posts the automatic check is not sure about wait here." />;
   const busy = check.isPending ? check.variables.post.id : null;
   return <section aria-label="Posts waiting to be checked">
     {total > items.length ? <p className="feed-note">Showing the oldest {items.length} of {total}.</p> : null}

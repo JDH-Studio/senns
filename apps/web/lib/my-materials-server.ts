@@ -7,7 +7,7 @@ import { type AiRequest, NOTES_MODEL } from "./my-materials-ai";
 export class AiBusy extends Error {}
 
 /** One question to Google's AI. The key must belong to a Google project without billing, so it can never cost money. */
-export async function askNotesAi({ system, parts, schema, maxOutputTokens }: AiRequest): Promise<unknown> {
+export async function askNotesAi({ system, parts, schema, maxOutputTokens }: AiRequest, timeoutMs = 55_000): Promise<unknown> {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) throw new AiBusy("GEMINI_NOT_CONFIGURED");
   const { GoogleGenAI } = await import("@google/genai");
@@ -15,7 +15,7 @@ export async function askNotesAi({ system, parts, schema, maxOutputTokens }: AiR
     const response = await new GoogleGenAI({ apiKey }).models.generateContent({
       model: NOTES_MODEL,
       contents: [{ role: "user", parts }],
-      config: { systemInstruction: system, responseMimeType: "application/json", responseSchema: schema, maxOutputTokens, temperature: 0.1, abortSignal: AbortSignal.timeout(55_000) },
+      config: { systemInstruction: system, responseMimeType: "application/json", responseSchema: schema, maxOutputTokens, temperature: 0.1, abortSignal: AbortSignal.timeout(timeoutMs) },
     });
     return response.text ? parseGeminiJsonText(response.text) : null;
   } catch (error) {

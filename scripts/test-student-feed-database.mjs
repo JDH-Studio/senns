@@ -160,24 +160,28 @@ try {
   await as(admin,'admin_cancel_feed_strike_v1',[settings.strikes[0].id]);
   same((await mine(ada)).stopped,false);
 
-  // Five good posts earn posting without waiting. A strike or a new name takes it away.
-  for(let n=0;n<5;n++){const p=await post(chi,`Useful note ${n}`);same(p.status,'waiting');await as(bayo,'check_feed_post_v1',[p.id,'approve',null]);await age(chi);}
-  same((await mine(chi)).good_posts,5);
-  const auto=await post(chi,'Straight away');
-  same(auto.status,'live');same((await feed(dayo))[0].body,'Straight away');
-  await no(post(chi,'call 08031234567'),'VALIDATION_FAILED');
-  same((await mine(chi)).good_posts,5,'a post nobody checked does not count');
+  // The automatic check: only the server can use it, once a post, and a person who decided first wins.
+  const service=async(name,args)=>{await db.exec('reset role;set role service_role');return (await db.query(`select public.${name}(${args.map((_,i)=>'$'+(i+1)).join(',')}) r`,args)).rows[0].r;};
+  const fresh=await post(chi,'Who has the outline for CHM 101?');
+  await login(chi);
+  await assert.rejects(()=>db.query('select public.claim_feed_check_v1($1,$2)',[fresh.id,chi]),/permission denied/);
+  await assert.rejects(()=>db.query("select public.finish_feed_check_v1($1,'publish',null)",[fresh.id]),/permission denied/);
+  same(await service('finish_feed_check_v1',[fresh.id,'publish',null]),'waiting','not claimed, so not published');
+  same(await service('claim_feed_check_v1',[fresh.id,efe]),null,'only the writer');
+  same(await service('claim_feed_check_v1',[fresh.id,chi]),'Who has the outline for CHM 101?');
+  same(await service('claim_feed_check_v1',[fresh.id,chi]),null,'once only');
+  same(await service('finish_feed_check_v1',[fresh.id,'publish',null]),'live');
+  same((await feed(dayo))[0].body,'Who has the outline for CHM 101?');
+  same((await mine(chi)).good_posts,0,'a post no person checked does not count');
   await age(chi);
-  await owner(()=>db.query("update public.profiles set display_name='Funny Name' where id=$1",[chi]));
-  same((await post(chi,'Under a new name')).status,'waiting');
-  same((await feed(dayo))[0].name,'Chi Eze','a change of name does not change posts already checked');
-  await age(chi);
-  await owner(()=>db.query("update public.profiles set display_name='Mumu Eze' where id=$1",[chi]));
-  await no(post(chi,'Under a rude name'),'VALIDATION_FAILED',/real name/);
-  await owner(()=>db.query("update public.profiles set display_name='Chi Eze' where id=$1",[chi]));
-  await as(admin,'admin_decide_feed_post_v1',[auto.id,false,'off_topic',true]);
-  same((await mine(chi)).good_posts,0);
-  same((await post(chi,'After a strike')).status,'waiting');
+  const sold=await post(chi,'Exam runs, pay me');
+  await service('claim_feed_check_v1',[sold.id,chi]);
+  same(await service('finish_feed_check_v1',[sold.id,'block','advert']),'refused');
+  same([(await mine(chi)).mine[0].status,(await mine(chi)).mine[0].reason,(await mine(chi)).strikes],['refused','advert',0]);
+  const raced=await post(chi,'A person gets here first');
+  await service('claim_feed_check_v1',[raced.id,chi]);
+  await as(admin,'check_feed_post_v1',[raced.id,'refuse','rude']);
+  same(await service('finish_feed_check_v1',[raced.id,'publish',null]),'refused');
 
   // An approver with a strike stops checking. So does one whose access is taken away.
   await age(bayo);
@@ -199,7 +203,7 @@ try {
   await owner(()=>db.query("insert into private.feed_posts(author_id,author_name,author_level,university_id,body,status,request_key,live_at) select $1,'Fay Udo','100 Level',$2,'Page '||n,'live',gen_random_uuid(),now()-interval '40 days' from generate_series(1,45) n",[fay,dept.university_id]));
   const seen=[];let page=await as(dayo,'list_feed_v1');
   for(;;){seen.push(...page.items.map(i=>i.id));if(!page.more)break;const last=page.items.at(-1);page=await as(dayo,'list_feed_v1',[last.at,last.id]);}
-  same(new Set(seen).size,seen.length);same(seen.length,50);
+  same(new Set(seen).size,seen.length);same(seen.length,46);
 
   // An administrator can limit the feed to a level or close it.
   let s=await as(admin,'admin_get_feed_settings_v1');
