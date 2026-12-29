@@ -1,0 +1,3016 @@
+[
+ {
+  "logical_key": "gst111-m3-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 3,
+  "module_title": "Sounds of English",
+  "lesson_position": 1,
+  "title": "Vowels: pure vowels and diphthongs",
+  "objective": "Tell pure vowels from diphthongs and connect sounds with spelling.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sounds are not letters"
+   },
+   {
+    "type": "paragraph",
+    "text": "English has 26 letters but about 44 sounds. So one letter can stand for several sounds, and one sound can be spelled in several ways. The letter a sounds different in cat, car, cake and call. Phonetics studies how speech sounds are made and heard. Phonology studies how a language uses its sounds to make meaning. Symbols between slashes, such as /iː/, show sounds and not letters."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is a vowel?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A vowel is a sound made with no block in the flow of air through the mouth. Standard British English has 20 vowel sounds: 12 pure vowels and 8 diphthongs. All are voiced."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pure vowels"
+   },
+   {
+    "type": "paragraph",
+    "text": "A pure vowel (monophthong) keeps the same quality from start to end. Some are short and some long. The sign ː marks length."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Short: /ɪ/ ship, /e/ bed, /æ/ cat, /ʌ/ cup, /ɒ/ pot, /ʊ/ book, /ə/ the first sound in about.",
+     "Long: /iː/ sheep, /ɑː/ car, /ɔː/ door, /uː/ food, /ɜː/ bird."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Length and quality change meaning: ship and sheep, pull and pool, full and fool."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Diphthongs"
+   },
+   {
+    "type": "paragraph",
+    "text": "A diphthong glides from one vowel to another in one syllable. There are eight."
+   },
+   {
+    "type": "list",
+    "items": [
+     "/eɪ/ day, /aɪ/ my, /ɔɪ/ boy",
+     "/aʊ/ now, /əʊ/ go",
+     "/ɪə/ ear, /eə/ air, /ʊə/ tour"
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "One sound, many spellings",
+    "text": "The sound /iː/ is spelled in seven different ways in see, sea, key, field, receive, people and machine. When you want to know the vowel in a word, say the word. Do not look only at the letters."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which word contains a diphthong?",
+    "options": [
+     "sheep",
+     "boy",
+     "cat",
+     "bird"
+    ],
+    "correct_index": 1,
+    "explanation": "It has /ɔɪ/, which glides from one vowel to another.",
+    "option_explanations": {
+     "0": "It has the pure vowel /iː/.",
+     "1": "It has /ɔɪ/, which glides from one vowel to another.",
+     "2": "It has the pure vowel /æ/.",
+     "3": "It has the pure vowel /ɜː/."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Twelve pure vowels and eight diphthongs make 20 vowel sounds. A pure vowel stays the same, and a diphthong glides."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How many vowel sounds has standard British English?",
+    "back": "20: 12 pure vowels and 8 diphthongs.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a diphthong?",
+    "back": "A glide from one vowel to another in one syllable.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vowel in ship?",
+    "back": "/ɪ/.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vowel in sheep?",
+    "back": "/iː/.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does phonology study?",
+    "back": "How a language uses its sounds to make meaning.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m3-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 3,
+  "module_title": "Sounds of English",
+  "lesson_position": 2,
+  "title": "Consonants and voicing",
+  "objective": "Describe consonants by voice, place and manner.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is a consonant?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A consonant is made when the flow of air is stopped or narrowed somewhere in the mouth or throat. English has 24 consonant sounds. Three questions describe each one."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "1. Does the voice box vibrate?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Put your fingers on your throat and say zzz, then sss. You feel a vibration with /z/ but not with /s/. Sounds with vibration are voiced. The others are voiceless."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Voiceless and voiced pairs: /p/ /b/, /t/ /d/, /k/ /g/, /f/ /v/, /s/ /z/, /θ/ /ð/, /ʃ/ /ʒ/, /tʃ/ /dʒ/.",
+     "/h/ is voiceless. /m/ /n/ /ŋ/ /l/ /r/ /w/ /j/ are voiced."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "2. Where? (place)"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Two lips (bilabial): /p/ /b/ /m/",
+     "Lip and teeth (labiodental): /f/ /v/",
+     "Tongue and teeth (dental): /θ/ thin, /ð/ this",
+     "Tongue and the ridge behind the teeth (alveolar): /t/ /d/ /s/ /z/ /n/ /l/",
+     "Back of the tongue and soft palate (velar): /k/ /g/ /ŋ/"
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "3. How? (manner)"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Plosive: air is stopped and then let go. /p/ /b/ /t/ /d/ /k/ /g/",
+     "Fricative: air rubs through a narrow space. /f/ /v/ /θ/ /ð/ /s/ /z/ /ʃ/ /ʒ/ /h/",
+     "Affricate: a stop and then a rub. /tʃ/ chair, /dʒ/ judge",
+     "Nasal: air goes through the nose. /m/ /n/ /ŋ/",
+     "Lateral: air passes the sides of the tongue. /l/",
+     "Approximant: /r/ /w/ /j/ (as in yes)"
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Three endings for one plural",
+    "text": "The plural -s sounds /s/ after most voiceless sounds (cats), /z/ after voiced ones (dogs), and /ɪz/ after hissing sounds (buses, watches). The spelling stays s or es, but the sound follows its neighbour."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which pair differs only in voicing?",
+    "options": [
+     "/p/ and /b/",
+     "/m/ and /k/",
+     "/f/ and /l/",
+     "/h/ and /n/"
+    ],
+    "correct_index": 0,
+    "explanation": "Both are bilabial plosives. Only /b/ is voiced.",
+    "option_explanations": {
+     "0": "Both are bilabial plosives. Only /b/ is voiced.",
+     "1": "They differ in place and manner too.",
+     "2": "They differ in place and manner too.",
+     "3": "They differ in place and manner too."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "24 consonants, each described by voice, place and manner. /θ/ and /ð/ are both spelled th."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How many consonant sounds has English?",
+    "back": "24.",
+    "tag": "focus"
+   },
+   {
+    "front": "Voiced partner of /t/?",
+    "back": "/d/.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which sounds are nasals?",
+    "back": "/m/, /n/ and /ŋ/.",
+    "tag": "focus"
+   },
+   {
+    "front": "How does the plural sound in dogs?",
+    "back": "/z/.",
+    "tag": "focus"
+   },
+   {
+    "front": "Difference between /θ/ and /ð/?",
+    "back": "/θ/ (thin) is voiceless, /ð/ (this) is voiced.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m3-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 3,
+  "module_title": "Sounds of English",
+  "lesson_position": 3,
+  "title": "Syllables, stress and intonation",
+  "objective": "Divide words into syllables, stress the right one, and use the voice to show meaning.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Syllables"
+   },
+   {
+    "type": "paragraph",
+    "text": "A syllable is a unit of sound with one vowel sound at its centre. Count the vowel sounds and not the vowel letters. Cake has two vowel letters but one syllable. Education has four: ed-u-ca-tion. In a few words, such as bottle and button, /l/ or /n/ can take the place of the vowel in the last syllable."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Word stress"
+   },
+   {
+    "type": "paragraph",
+    "text": "In a word with two or more syllables, one is said with more force, length or pitch. This is the main stress. We can show it with capital letters: TAble, aGREE, eduCAtion."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Many two-syllable nouns are stressed on the first syllable: a REcord, an EXport.",
+     "Many verbs with the same spelling are stressed on the second: to reCORD, to exPORT.",
+     "Words that end in -tion, -sion and -ic are usually stressed on the syllable before the ending: eduCAtion, deCIsion, ecoNOmic."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "There are exceptions, so check a new word in a dictionary."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sentence stress"
+   },
+   {
+    "type": "paragraph",
+    "text": "Words that carry the main meaning (nouns, main verbs, adjectives, adverbs) are usually stressed. Small grammar words are weak. You can move the stress to change the meaning. \"MARY took my bag\" means Mary and no one else. \"Mary took MY bag\" means mine and not another person's."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Intonation"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Falling tone: statements, commands and wh- questions. \"Where do you live?\" ↘",
+     "Rising tone: most yes/no questions, and lists that are not finished. \"Are you ready?\" ↗",
+     "A fall and then a rise often shows doubt or politeness."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "One spelling, two words",
+    "text": "\"The committee will preSENT the student with a PREsent.\" The first is a verb with stress on the second syllable. The second is a noun with stress on the first."
+   },
+   {
+    "type": "checkpoint",
+    "question": "On which syllable is the main stress in \"education\"?",
+    "options": [
+     "ed",
+     "u",
+     "ca",
+     "tion"
+    ],
+    "correct_index": 2,
+    "explanation": "The stress falls on the syllable before -tion.",
+    "option_explanations": {
+     "0": "This has only a weaker stress.",
+     "1": "This syllable is weak.",
+     "2": "The stress falls on the syllable before -tion.",
+     "3": "This ending is weak."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "One vowel sound makes one syllable. Stress can tell a noun from a verb, and the tone of voice shows the kind of sentence."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How many syllables has cake?",
+    "back": "One.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where is the stress in the verb \"to export\"?",
+    "back": "On the second syllable: exPORT.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where is the stress in words that end in -tion?",
+    "back": "On the syllable before the ending.",
+    "tag": "focus"
+   },
+   {
+    "front": "Usual tone of a yes/no question?",
+    "back": "Rising.",
+    "tag": "focus"
+   },
+   {
+    "front": "Usual tone of a wh- question?",
+    "back": "Falling.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m4-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 4,
+  "module_title": "Words and how they are formed",
+  "lesson_position": 1,
+  "title": "Lexical words: nouns, verbs, adjectives, adverbs",
+  "objective": "Recognise the four lexical classes by form and function.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two families of words"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lexical (content) words carry the main meaning. They are nouns, main verbs, adjectives and adverbs. New ones come into the language all the time, so they are called open classes. Grammatical words, such as the, of and and, join them together."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The four classes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Noun: names a person, place, thing or idea. Ada, Osun, chair, honesty. It can be a subject or an object. Many form a plural.",
+     "Verb: shows an action, an event or a state. write, happen, know. It changes with tense: write, wrote, written.",
+     "Adjective: describes a noun. a clever student. The student is clever.",
+     "Adverb: tells how, when, where or how much. It works with a verb, an adjective, another adverb or a whole sentence. She spoke clearly. It is very hot. Fortunately, we won."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kinds of noun"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Proper (Lagos) and common (city).",
+     "Countable (a book, two books) and uncountable (water, information, furniture, equipment, advice). Uncountable nouns have no plural -s in normal use. Say \"a piece of advice\" and not \"an advice\".",
+     "Collective (team, committee) and abstract (freedom)."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Look at the work, not the word"
+   },
+   {
+    "type": "paragraph",
+    "text": "The same word can belong to different classes. Its place and its job in the sentence decide."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Please water the plants. (verb)",
+     "The water is cold. (noun)",
+     "She runs fast. (adverb) It was a fast car. (adjective)"
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Is it an adverb because of -ly?",
+    "text": "Many adverbs end in -ly, but friendly, lovely and lonely are adjectives: a friendly man. And some adverbs have no -ly: soon, well, often."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In \"The committee made a quick decision\", what class is \"quick\"?",
+    "options": [
+     "Noun",
+     "Adverb",
+     "Adjective",
+     "Verb"
+    ],
+    "correct_index": 2,
+    "explanation": "It describes the noun decision.",
+    "option_explanations": {
+     "0": "It does not name anything here.",
+     "1": "The adverb is quickly.",
+     "2": "It describes the noun decision.",
+     "3": "It shows no action."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lexical words carry meaning. Decide the class by what the word does in the sentence."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Four classes of lexical words?",
+    "back": "Nouns, main verbs, adjectives and adverbs.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is information countable?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does an adverb work with?",
+    "back": "A verb, an adjective, another adverb or a whole sentence.",
+    "tag": "focus"
+   },
+   {
+    "front": "What class is friendly?",
+    "back": "Adjective.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why are lexical classes called open?",
+    "back": "New words join them all the time.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m4-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 4,
+  "module_title": "Words and how they are formed",
+  "lesson_position": 2,
+  "title": "Grammatical words",
+  "objective": "Use pronouns, determiners, prepositions, conjunctions and auxiliaries correctly.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Small but necessary"
+   },
+   {
+    "type": "paragraph",
+    "text": "Grammatical (function) words show how the lexical words are connected. There are few of them, and new ones are rare, so these are called closed classes."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Determiners: a, an, the, this, my, some, every. They come before a noun.",
+     "Pronouns: I, me, she, him, they, who, itself. They stand in place of a noun or noun phrase.",
+     "Prepositions: in, on, at, by, for, between. They show the relation of a noun to another word: the book on the table.",
+     "Conjunctions: and, but, or, because, although, if. They join words, phrases or clauses.",
+     "Auxiliary verbs: be, have, do, can, will, must. They help the main verb."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "a or an?"
+   },
+   {
+    "type": "paragraph",
+    "text": "The sound decides and not the letter. Use an before a vowel sound: an hour, an MTN line, an honest man. Use a before a consonant sound: a university, a one-day event, a European."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pronouns that cause trouble"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Subject form before the verb: She and I went. Object form after a verb or preposition: He called her and me. between you and me.",
+     "its shows possession. it's means it is or it has.",
+     "who for the subject: the man who called. whom for the object in formal style: the man whom I called.",
+     "Make it clear whom a pronoun means. In \"Ade told Obi that he had won\", he is not clear."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Prepositions of time and place"
+   },
+   {
+    "type": "list",
+    "items": [
+     "at a point: at 9 o'clock, at the gate",
+     "on a day or a surface: on Monday, on the wall",
+     "in a longer period or an enclosed space: in July, in 2026, in the room"
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Leave one out",
+    "text": "Although and but both show contrast, so do not use both. Write \"Although it rained, we went\" or \"It rained, but we went\"."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Choose the correct sentence.",
+    "options": [
+     "Between you and I, the test was easy.",
+     "Between you and me, the test was easy.",
+     "Between you and myself, the test was easy.",
+     "Between you and mine, the test was easy."
+    ],
+    "correct_index": 1,
+    "explanation": "Me is the object of the preposition between.",
+    "option_explanations": {
+     "0": "After a preposition the object form me is needed.",
+     "1": "Me is the object of the preposition between.",
+     "2": "Myself is used when I is the subject, or for emphasis.",
+     "3": "Mine shows possession."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Closed classes connect. The sound decides between a and an, and the job in the sentence decides the form of a pronoun."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Why \"an hour\" but \"a university\"?",
+    "back": "The first sound decides: a vowel sound in hour, a consonant sound in university.",
+    "tag": "focus"
+   },
+   {
+    "front": "its or it's: which shows possession?",
+    "back": "its.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which preposition goes with days?",
+    "back": "on.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can you use although and but for the same contrast?",
+    "back": "No, use one of them.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a preposition show?",
+    "back": "The relation of a noun to another word.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m4-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 4,
+  "module_title": "Words and how they are formed",
+  "lesson_position": 3,
+  "title": "How English words are formed",
+  "objective": "Name the main word formation processes and give examples.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Building with parts"
+   },
+   {
+    "type": "paragraph",
+    "text": "A morpheme is the smallest unit with a meaning. Un-help-ful has three. The part that carries the main meaning is the root. An affix is added to it: a prefix in front, and a suffix behind."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The major processes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Affixation (derivation): happy, unhappy, happiness. Prefixes often change the meaning, and suffixes often change the word class.",
+     "Compounding: two or more words make one. blackboard, classroom, mother-in-law.",
+     "Conversion: the class changes, but the form does not. to google (from Google), a must, to bottle.",
+     "Blending: parts of two words are joined. brunch (breakfast + lunch), smog (smoke + fog).",
+     "Clipping: a word is cut. exam, phone, lab.",
+     "Acronym: first letters said as a word. NASA, AIDS, NAFDAC.",
+     "Initialism: first letters said one by one. BBC, ATM, UTME.",
+     "Back-formation: what looks like a suffix is removed to make a new word. edit from editor, televise from television.",
+     "Reduplication: a sound or word is repeated. zigzag, chit-chat.",
+     "Borrowing: a word is taken from another language. bureau (French), safari (Swahili)."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Inflection is different"
+   },
+   {
+    "type": "paragraph",
+    "text": "Inflection changes the grammar of a word and does not make a new word: book, books; walk, walked. Derivation makes a new word, often in another class: teach, teacher."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Counting morphemes",
+    "text": "Unfriendliness = un + friend + li + ness. (The y of friendly changes to i.) Friend is the root. -ly makes an adjective, un- makes it negative, and -ness makes a noun."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which process formed the word \"brunch\"?",
+    "options": [
+     "Clipping",
+     "Blending",
+     "Compounding",
+     "Borrowing"
+    ],
+    "correct_index": 1,
+    "explanation": "Parts of breakfast and lunch are joined.",
+    "option_explanations": {
+     "0": "Only one word would be cut.",
+     "1": "Parts of breakfast and lunch are joined.",
+     "2": "Whole words would be joined.",
+     "3": "It was formed inside English."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Affixation and compounding are the most common. In blending, parts are joined. In clipping, one word is cut. In conversion, only the class changes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a morpheme?",
+    "back": "The smallest unit with a meaning.",
+    "tag": "focus"
+   },
+   {
+    "front": "Difference between acronym and initialism?",
+    "back": "An acronym is said as a word, an initialism letter by letter.",
+    "tag": "focus"
+   },
+   {
+    "front": "How was the verb \"edit\" formed?",
+    "back": "By back-formation from editor.",
+    "tag": "focus"
+   },
+   {
+    "front": "What kind of process gave classroom?",
+    "back": "Compounding.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does inflection make a new word?",
+    "back": "No, it changes only the grammar.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m4-l4-20261228",
+  "course_code": "GST 111",
+  "module_position": 4,
+  "module_title": "Words and how they are formed",
+  "lesson_position": 4,
+  "title": "Collocations and confused words",
+  "objective": "Choose words that normally go together and avoid common mix-ups.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is a collocation?"
+   },
+   {
+    "type": "paragraph",
+    "text": "Some words usually go together. We say make a mistake and not do a mistake. We say heavy rain and not strong rain. Such a pair is a collocation. There is often no rule, so learn the whole phrase."
+   },
+   {
+    "type": "list",
+    "items": [
+     "make a decision, make progress, make an effort",
+     "do homework, do research, do your best",
+     "take an exam, take notes, take responsibility",
+     "pay attention, keep a promise, tell the truth",
+     "depend on, interested in, good at, responsible for, consist of"
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Words that are often confused"
+   },
+   {
+    "type": "list",
+    "items": [
+     "affect (usually a verb: to influence) and effect (usually a noun: a result).",
+     "advice (noun) and advise (verb).",
+     "practice (noun) and practise (verb) in British spelling.",
+     "principal (head, main) and principle (rule).",
+     "lose (not win, not keep) and loose (not tight).",
+     "stationary (not moving) and stationery (paper and pens).",
+     "fewer with countable nouns: fewer books. less with uncountable nouns: less water."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nigerian English"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nigerian English has expressions that everyone here understands but that readers elsewhere may not. For formal writing to an international reader, use the standard form."
+   },
+   {
+    "type": "list",
+    "items": [
+     "\"Off the light\" becomes \"Turn off the light\".",
+     "\"I am hearing you\" becomes \"I can hear you\".",
+     "\"Dash me\" becomes \"Give me as a gift\"."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two fixes in one line",
+    "text": "\"The principle adviced us to do a decision.\" The head of a school is a principal. Adviced is not a word: the verb is advise, so write advised. And decisions are made. \"The principal advised us to make a decision.\""
+   },
+   {
+    "type": "checkpoint",
+    "question": "Complete: \"The new rule will ___ every student.\"",
+    "options": [
+     "effect",
+     "affect",
+     "affects",
+     "effects"
+    ],
+    "correct_index": 1,
+    "explanation": "Here a verb that means influence is needed.",
+    "option_explanations": {
+     "0": "As a verb this means to bring about, which does not fit.",
+     "1": "Here a verb that means influence is needed.",
+     "2": "After will the base form is needed.",
+     "3": "After will the base form of the right verb is needed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Learn words in groups. Check pairs that look or sound alike, and use standard forms in formal writing."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "affect or effect: which is usually the noun?",
+    "back": "effect.",
+    "tag": "focus"
+   },
+   {
+    "front": "make or do: research?",
+    "back": "do research.",
+    "tag": "focus"
+   },
+   {
+    "front": "fewer or less: students?",
+    "back": "fewer students.",
+    "tag": "focus"
+   },
+   {
+    "front": "principal or principle: a rule of conduct?",
+    "back": "principle.",
+    "tag": "focus"
+   },
+   {
+    "front": "Preposition after \"responsible\"?",
+    "back": "for.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m5-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 5,
+  "module_title": "Sentences and grammar",
+  "lesson_position": 1,
+  "title": "Types of sentences",
+  "objective": "Classify sentences by structure and by function.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Clause and phrase"
+   },
+   {
+    "type": "paragraph",
+    "text": "A clause has a subject and a verb. An independent (main) clause can stand alone: The bell rang. A dependent (subordinate) clause cannot: when the bell rang. A phrase is a group of words without its own subject and verb: after the bell."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By structure"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Simple: one independent clause. The students wrote the test.",
+     "Compound: two or more independent clauses joined by a conjunction such as and, but or or, or by a semicolon. It rained, but we went out.",
+     "Complex: one independent clause and at least one dependent clause. We stayed because it rained.",
+     "Compound-complex: at least two independent clauses and at least one dependent clause. When it rained, we stayed in, but Ada went out."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Simple does not mean short. \"The tall girl from the library and her two brothers walked home slowly\" is long, but it has one clause."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By function"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Declarative: makes a statement. The library is open.",
+     "Interrogative: asks a question. Is the library open?",
+     "Imperative: gives a command, request or instruction. Open the library. Its subject, you, is usually left out.",
+     "Exclamatory: shows strong feeling. What a big library it is!"
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three common mistakes"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Fragment: a piece of a sentence. \"Because he was late.\" Add a main clause.",
+     "Comma splice: two main clauses joined only by a comma. \"He was late, he missed the bus.\" Use a full stop, a semicolon or a conjunction.",
+     "Fused sentence: two main clauses with nothing between them."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Repairing a comma splice",
+    "text": "\"The lecturer came early, we were not ready.\" Three good repairs: The lecturer came early, but we were not ready. The lecturer came early; we were not ready. When the lecturer came early, we were not ready."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What type of sentence is \"Although she was tired, she finished the work\"?",
+    "options": [
+     "Simple",
+     "Compound",
+     "Complex",
+     "Compound-complex"
+    ],
+    "correct_index": 2,
+    "explanation": "It has one dependent and one independent clause.",
+    "option_explanations": {
+     "0": "It has two clauses.",
+     "1": "The first clause cannot stand alone.",
+     "2": "It has one dependent and one independent clause.",
+     "3": "It has only one independent clause."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Count the clauses, and ask which can stand alone. Structure and function are two separate ways to classify a sentence."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does a compound sentence contain?",
+    "back": "Two or more independent clauses.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a complex sentence contain?",
+    "back": "One independent and at least one dependent clause.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a comma splice?",
+    "back": "Two main clauses joined only by a comma.",
+    "tag": "focus"
+   },
+   {
+    "front": "Function of an imperative sentence?",
+    "back": "To command, request or instruct.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can a simple sentence be long?",
+    "back": "Yes, if it has only one clause.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m5-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 5,
+  "module_title": "Sentences and grammar",
+  "lesson_position": 2,
+  "title": "Tense and aspect",
+  "objective": "Choose the right tense and aspect for the time and the meaning.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two ideas"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tense puts an action in time. Aspect shows how we look at the action: complete, still going on, or connected with another time. English verbs change their form for present and past. For the future we use will, be going to and other forms."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The main forms"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Simple present: habits and facts. She teaches chemistry. Water boils at 100 °C at sea level.",
+     "Present progressive: happening now, or for a limited time. She is teaching now.",
+     "Present perfect: a past action that matters now, or that goes on until now. I have lost my key. We have lived here since 2020.",
+     "Simple past: a finished action at a finished time. We arrived yesterday.",
+     "Past progressive: going on at a moment in the past. I was reading when you called.",
+     "Past perfect: earlier than another past action. The train had left before we arrived.",
+     "Future: She will teach tomorrow."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Points that cost marks"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Do not use the present perfect with a finished time. Not \"I have seen him yesterday\", but \"I saw him yesterday\".",
+     "since + starting point (since Monday). for + length of time (for three days).",
+     "Verbs of knowing, owning and sensing are not usually progressive: I know, she has a car, I hear you.",
+     "After did, use the base form: Did he go? He did not go.",
+     "In time clauses about the future use the present: I will call you when I arrive."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Two actions in the past",
+    "text": "\"When I got to the hall, the exam started\" and \"When I got to the hall, the exam had started\" are both correct, but they mean different things. In the first, I was in time. In the second, I was late."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Choose the correct sentence.",
+    "options": [
+     "I have submitted the form yesterday.",
+     "I submitted the form yesterday.",
+     "I had submit the form yesterday.",
+     "I did submitted the form yesterday."
+    ],
+    "correct_index": 1,
+    "explanation": "The simple past goes with a finished time.",
+    "option_explanations": {
+     "0": "Yesterday is a finished time, so the simple past is needed.",
+     "1": "The simple past goes with a finished time.",
+     "2": "After had the past participle submitted is needed.",
+     "3": "After did the base form is needed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simple past for finished times, present perfect for a link to now, and past perfect for the earlier of two past actions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "since or for: \"___ three years\"?",
+    "back": "for.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which form shows the earlier of two past actions?",
+    "back": "Past perfect.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is \"I am knowing him\" standard?",
+    "back": "No. Say \"I know him\".",
+    "tag": "focus"
+   },
+   {
+    "front": "What form follows did?",
+    "back": "The base form.",
+    "tag": "focus"
+   },
+   {
+    "front": "Difference between tense and aspect?",
+    "back": "Tense puts an action in time. Aspect shows how the action is seen.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m5-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 5,
+  "module_title": "Sentences and grammar",
+  "lesson_position": 3,
+  "title": "Mood and modality",
+  "objective": "Use the three moods and choose modal verbs for the right strength.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mood"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mood shows the speaker's attitude to what is said."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Indicative: facts and questions. He is here. Is he here?",
+     "Imperative: commands and requests. Be here at eight.",
+     "Subjunctive: wishes, demands and unreal conditions. I suggest that he be here. If I were you, I would go."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "After verbs such as suggest, demand, insist and recommend, formal English uses the base form: The Senate recommended that the student be allowed to resit. (Not is or was.) British English also uses should be."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Modality"
+   },
+   {
+    "type": "paragraph",
+    "text": "Modality shows how certain, possible, necessary or permitted something is. The modal verbs are can, could, may, might, must, shall, should, will and would. They are followed by the base form without to, and they have no -s: she can swim."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Ability: She can swim.",
+     "Permission: May I come in? Can is less formal.",
+     "Possibility: It might rain. It may rain.",
+     "Duty: You must register. You should revise. Should is advice and weaker than must.",
+     "Strong conclusion: The light is on, so he must be at home."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Note the difference: must not means it is forbidden. Do not have to means it is not necessary."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conditions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Real: If it rains, we will stay.",
+     "Unreal now: If I had money, I would buy it.",
+     "Unreal past: If you had studied, you would have passed."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "From an order to a polite request",
+    "text": "Open the window. Can you open the window? Could you open the window, please? Would you mind opening the window? The wish is the same. Modality makes it more polite."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What does \"You must not park here\" mean?",
+    "options": [
+     "Parking here is not necessary",
+     "Parking here is forbidden",
+     "Parking here is possible",
+     "Parking here is advised"
+    ],
+    "correct_index": 1,
+    "explanation": "Must not shows prohibition.",
+    "option_explanations": {
+     "0": "This is do not have to.",
+     "1": "Must not shows prohibition.",
+     "2": "This would be may or can.",
+     "3": "This would be should."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Three moods, and modals for ability, permission, possibility, duty and certainty. Must not and do not have to are very different."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Complete: \"If I ___ you, I would apologise.\"",
+    "back": "were.",
+    "tag": "focus"
+   },
+   {
+    "front": "What form follows a modal verb?",
+    "back": "The base form without to.",
+    "tag": "focus"
+   },
+   {
+    "front": "must not or do not have to: not necessary?",
+    "back": "do not have to.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which mood gives commands?",
+    "back": "Imperative.",
+    "tag": "focus"
+   },
+   {
+    "front": "Correct: \"I recommend that she ___ (be) invited.\"",
+    "back": "be.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m5-l4-20261228",
+  "course_code": "GST 111",
+  "module_position": 5,
+  "module_title": "Sentences and grammar",
+  "lesson_position": 4,
+  "title": "Concord: making words agree",
+  "objective": "Make verbs agree with their subjects in difficult cases.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The basic rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "A singular subject takes a singular verb, and a plural subject a plural verb: The student writes. The students write. Find the real subject first. Cross out what stands between it and the verb."
+   },
+   {
+    "type": "list",
+    "items": [
+     "The box of old books is heavy. (The subject is box.)",
+     "The quality of the mangoes was poor."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Difficult cases"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Two subjects with and: plural. Ade and Bisi are here. But one person or one unit is singular: My friend and adviser is here (one person).",
+     "as well as, together with, along with: the verb follows the first subject. The teacher, as well as the students, is happy.",
+     "either ... or, neither ... nor: in formal English the verb follows the nearer subject. Neither the students nor the teacher is ready. Neither the teacher nor the students are ready.",
+     "each, every, everyone, nobody: singular. Each of the boys has a book.",
+     "the number of: singular. The number of students is rising. a number of: plural. A number of students are absent.",
+     "Amounts seen as one: singular. Five thousand naira is enough. Ten kilometres is a long way.",
+     "Some nouns look plural but are singular: news, mathematics, physics. The news is good.",
+     "people, police and cattle are plural: The police are here."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Collective nouns"
+   },
+   {
+    "type": "paragraph",
+    "text": "In British English, team, family and committee can take a singular verb when seen as one unit, and a plural verb when seen as separate members. Choose one and keep to it in a piece of writing."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Other agreement"
+   },
+   {
+    "type": "paragraph",
+    "text": "A pronoun agrees with its noun: The students did their work. This with singular and these with plural: this kind, these kinds. One of is followed by a plural noun: one of my friends."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Find the subject",
+    "text": "\"The list of the names of all the new students (is/are) on the board.\" Cross out of the names of all the new students. The list is on the board."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Choose the correct sentence.",
+    "options": [
+     "Each of the girls have a laptop.",
+     "Each of the girls has a laptop.",
+     "Each of the girl has a laptop.",
+     "Each of the girls are having a laptop."
+    ],
+    "correct_index": 1,
+    "explanation": "The subject is each, so the verb is singular.",
+    "option_explanations": {
+     "0": "Each is singular.",
+     "1": "The subject is each, so the verb is singular.",
+     "2": "After each of the, a plural noun is needed.",
+     "3": "Each is singular, and have in this sense is not progressive."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Find the true subject. Each and the number of are singular. A number of is plural. As well as does not change the verb."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "\"The number of cars ___ (is/are) rising.\"",
+    "back": "is.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"A number of cars ___ (was/were) damaged.\"",
+    "back": "were.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"The news ___ (is/are) good.\"",
+    "back": "is.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"One of my ___ (friend/friends) is a nurse.\"",
+    "back": "friends.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"The captain, together with the players, ___ (has/have) arrived.\"",
+    "back": "has.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m5-l5-20261228",
+  "course_code": "GST 111",
+  "module_position": 5,
+  "module_title": "Sentences and grammar",
+  "lesson_position": 5,
+  "title": "Punctuation and capital letters",
+  "objective": "Use the main punctuation marks and capital letters correctly.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The marks"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Full stop (.): ends a statement.",
+     "Comma (,): separates items in a list, comes after an opening clause (When it rained, we left), and goes round extra information (My brother, a doctor, lives in Ede).",
+     "Semicolon (;): joins two closely related main clauses. I called; nobody answered.",
+     "Colon (:): brings in a list, an explanation or a quotation. Bring three things: a pen, a ruler and your ID card.",
+     "Apostrophe ('): shows possession or missing letters.",
+     "Question mark (?): ends a direct question. An indirect question has none: He asked where I lived.",
+     "Quotation marks: go round someone's exact words.",
+     "Hyphen (-): joins words: a ten-year-old boy."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Apostrophe for possession"
+   },
+   {
+    "type": "list",
+    "items": [
+     "One owner: add 's. the student's book",
+     "Plural that ends in s: add only the apostrophe. the students' books",
+     "Plural without s: add 's. the children's books",
+     "Never for a normal plural: not \"tomato's for sale\"."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Capital letters"
+   },
+   {
+    "type": "list",
+    "items": [
+     "First word of a sentence, and the word I.",
+     "Names of people, places, languages, days, months and organisations: Yoruba, Monday, July, Adeleke University.",
+     "Not for seasons or for general words: the dry season, a university, my uncle."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A comma can change the meaning",
+    "text": "\"My sister, who lives in Kano, is a nurse\" means that I have one sister, and she happens to live in Kano. \"My sister who lives in Kano is a nurse\" suggests that I have more than one sister, and tells you which."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is correct for a room used by several lecturers?",
+    "options": [
+     "the lecturer's room",
+     "the lecturers' room",
+     "the lecturers room",
+     "the lecturers's room"
+    ],
+    "correct_index": 1,
+    "explanation": "The plural already ends in s, so only the apostrophe is added.",
+    "option_explanations": {
+     "0": "This is one lecturer.",
+     "1": "The plural already ends in s, so only the apostrophe is added.",
+     "2": "The apostrophe is missing.",
+     "3": "No second s is added after a plural in s."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Two main clauses need more than a comma. The place of the apostrophe shows one owner or several. Capitals are for names, not for general words."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which mark joins two related main clauses?",
+    "back": "The semicolon.",
+    "tag": "focus"
+   },
+   {
+    "front": "Possessive of children?",
+    "back": "children's.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does an indirect question need a question mark?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which mark brings in a list after a full clause?",
+    "back": "The colon.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do names of languages take capital letters?",
+    "back": "Yes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m6-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 6,
+  "module_title": "Clear thinking",
+  "lesson_position": 1,
+  "title": "Arguments, deduction and syllogisms",
+  "objective": "Find premises and conclusions, and test whether a deductive argument is valid.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is an argument?"
+   },
+   {
+    "type": "paragraph",
+    "text": "In logic an argument is not a quarrel. It is a set of statements in which some, the premises, give reasons for another, the conclusion. Words such as therefore, so and thus point to a conclusion. Because, since and for point to a premise."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Deduction"
+   },
+   {
+    "type": "paragraph",
+    "text": "A deductive argument claims that its conclusion must follow. If it does follow, the argument is valid. If it is valid and its premises are also true, it is sound."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Syllogism"
+   },
+   {
+    "type": "paragraph",
+    "text": "A syllogism has two premises and a conclusion."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Major premise: All mammals breathe air.",
+     "Minor premise: Whales are mammals.",
+     "Conclusion: Therefore whales breathe air."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "It is valid, and the premises are true, so it is sound."
+   },
+   {
+    "type": "paragraph",
+    "text": "Now look at this one: All birds can fly. A penguin is a bird. Therefore a penguin can fly. The form is valid, but the first premise is false. So it is valid but not sound."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Forms with if"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Valid: If it rains, the road is wet. It rains. So the road is wet.",
+     "Valid: If it rains, the road is wet. The road is not wet. So it is not raining.",
+     "Not valid: If it rains, the road is wet. The road is wet. So it is raining. (A burst pipe could be the cause.)",
+     "Not valid: If it rains, the road is wet. It is not raining. So the road is not wet."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Same shape, clear mistake",
+    "text": "\"All lecturers are people. My father is a person. So my father is a lecturer.\" Being in the larger group does not put you in the smaller one. To test a form, put in words for which you know the answer."
+   },
+   {
+    "type": "checkpoint",
+    "question": "All A are B. All B are C. What follows?",
+    "options": [
+     "All C are A",
+     "All A are C",
+     "No A is C",
+     "All B are A"
+    ],
+    "correct_index": 1,
+    "explanation": "A lies inside B, and B inside C.",
+    "option_explanations": {
+     "0": "The larger group need not lie inside the smaller.",
+     "1": "A lies inside B, and B inside C.",
+     "2": "The opposite follows.",
+     "3": "This is not given and does not follow."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Premises support a conclusion. Valid is about form. Sound means valid with true premises."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a premise?",
+    "back": "A statement that gives a reason for the conclusion.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes an argument sound?",
+    "back": "It is valid, and its premises are true.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many premises has a syllogism?",
+    "back": "Two.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which word signals a conclusion: because or therefore?",
+    "back": "therefore.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can a valid argument have a false conclusion?",
+    "back": "Yes, if a premise is false.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m6-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 6,
+  "module_title": "Clear thinking",
+  "lesson_position": 2,
+  "title": "Induction, analogy, generalisation and explanation",
+  "objective": "Judge how strong an argument is when it cannot give certainty.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Induction"
+   },
+   {
+    "type": "paragraph",
+    "text": "An inductive argument goes from what we have observed to a wider claim. Its conclusion is probable and not certain. We call it strong or weak, not valid or invalid."
+   },
+   {
+    "type": "paragraph",
+    "text": "The market has opened every Monday for ten years. So it will open next Monday. This is strong, but a strike or a holiday could still prove it wrong."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Generalisation"
+   },
+   {
+    "type": "paragraph",
+    "text": "A generalisation applies what is true of some cases to a whole group. It is strong if the sample is large, varied and chosen without bias. \"I met two rude traders, so all traders are rude\" is a hasty generalisation."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Ask: How many cases were seen?",
+     "Ask: Were they typical of the whole group?",
+     "Ask: Is the claim too wide? Many is safer than all."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Analogy"
+   },
+   {
+    "type": "paragraph",
+    "text": "An analogy compares two things that are alike in some ways, and concludes that they are alike in another. The brain is like a computer. A computer needs power, so the brain needs energy. An analogy is strong if the likenesses matter for the conclusion, and weak if the differences matter more."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Explanation"
+   },
+   {
+    "type": "paragraph",
+    "text": "An argument tries to prove that something is so. An explanation takes it as known and says why. \"The street is flooded, so the drains must be blocked\" is an argument. \"The street flooded because the drains were blocked\" is an explanation if everyone already knows about the flood."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Improving a survey",
+    "text": "A student asks 10 friends in one hall and says \"All students want longer library hours\". To make it stronger: ask 200 students from all levels and halls, chosen by chance, and say \"Most of the students we asked want longer library hours\"."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which conclusion comes from induction?",
+    "options": [
+     "All squares have four sides. This is a square. So it has four sides.",
+     "Every mango I have tasted from this tree was sweet. So the next one will probably be sweet.",
+     "If x = 2, then x + 1 = 3.",
+     "No fish are mammals. A shark is a fish. So a shark is not a mammal."
+    ],
+    "correct_index": 1,
+    "explanation": "It goes from observed cases to a probable claim.",
+    "option_explanations": {
+     "0": "This is deduction. It must follow.",
+     "1": "It goes from observed cases to a probable claim.",
+     "2": "This is deduction.",
+     "3": "This is deduction."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Deduction aims at certainty, induction at probability. Test the size and fairness of a sample, and ask if a likeness really matters."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which kind of reasoning gives probable conclusions?",
+    "back": "Induction.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a hasty generalisation?",
+    "back": "A wide claim from too few or unusual cases.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes a sample good?",
+    "back": "It is large, varied and chosen without bias.",
+    "tag": "focus"
+   },
+   {
+    "front": "What makes an analogy strong?",
+    "back": "The likenesses matter for the conclusion.",
+    "tag": "focus"
+   },
+   {
+    "front": "How does an explanation differ from an argument?",
+    "back": "It says why something is so. An argument tries to prove that it is so.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m6-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 6,
+  "module_title": "Clear thinking",
+  "lesson_position": 3,
+  "title": "Common fallacies",
+  "objective": "Recognise mistakes in reasoning in speech and writing.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What is a fallacy?"
+   },
+   {
+    "type": "paragraph",
+    "text": "A fallacy is a mistake in reasoning that may still sound convincing. If you know the common ones, you can avoid them in essays and notice them in adverts, politics and social media."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Attack on the person (ad hominem): \"Don't listen to his plan. He failed mathematics.\" The plan is not examined.",
+     "Popularity: \"Everyone buys this phone, so it is the best.\"",
+     "False cause: \"I wore a red shirt and passed. The shirt brings luck.\" One thing after another does not prove that it caused it.",
+     "False choice: \"Either you support this policy or you hate the school.\" Other positions are possible.",
+     "Straw man: changing what someone said into something easier to attack.",
+     "Circular reasoning: \"The book is reliable because it says that it is.\" The conclusion is used as a reason.",
+     "Slippery slope: \"If we allow one late submission, soon nobody will attend lectures.\" The steps are not shown.",
+     "Wrong authority: \"This footballer says that the medicine works.\""
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fact and opinion"
+   },
+   {
+    "type": "paragraph",
+    "text": "A fact can be checked. An opinion is a view or a judgement. \"The library closes at 9 p.m.\" can be checked. \"The library closes too early\" is an opinion. Opinions are welcome in an essay, but they need reasons."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Critical questions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "What exactly is claimed?",
+     "What is the evidence, and who collected it?",
+     "Who gains if I believe it?",
+     "Is there another explanation?",
+     "What would show that it is wrong?"
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A message on your phone",
+    "text": "\"Doctors don't want you to know: this leaf cures malaria! Forward to 10 people.\" There is no name, no study and no source. It appeals to fear and hurry. Do not forward it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "\"You can't trust her view on fees, because she is only a first-year student.\" Which fallacy is this?",
+    "options": [
+     "False cause",
+     "Attack on the person",
+     "Circular reasoning",
+     "Slippery slope"
+    ],
+    "correct_index": 1,
+    "explanation": "Her level is attacked and not her reasons.",
+    "option_explanations": {
+     "0": "No cause is claimed.",
+     "1": "Her level is attacked and not her reasons.",
+     "2": "The conclusion is not used as a reason.",
+     "3": "No chain of results is claimed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Test the reasons and not the person, the crowd or the fear. Facts can be checked, and opinions need support."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is a fallacy?",
+    "back": "A mistake in reasoning that may sound convincing.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"Everyone does it, so it is right.\" Which fallacy?",
+    "back": "Popularity.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a straw man?",
+    "back": "A changed, weaker version of someone's view that is easier to attack.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which can be checked, a fact or an opinion?",
+    "back": "A fact.",
+    "tag": "focus"
+   },
+   {
+    "front": "\"B came after A, so A caused B.\" Which fallacy?",
+    "back": "False cause.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m7-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 7,
+  "module_title": "Reading and speaking",
+  "lesson_position": 1,
+  "title": "Reading strategies and SQ3R",
+  "objective": "Choose a way of reading for your purpose and study with SQ3R.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four ways of reading"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Skimming: moving fast over a page for the main idea. Read the title, headings, first and last sentences.",
+     "Scanning: looking for one item, such as a date or a name.",
+     "Intensive reading: slow and careful, for full understanding.",
+     "Extensive reading: long reading for pleasure and general knowledge. It builds vocabulary."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "A good reader changes speed. You scan a timetable, skim a newspaper, and read an exam question intensively."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "SQ3R (also written 3RsQ)"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Survey: look over headings, pictures and summary for a few minutes.",
+     "Question: turn each heading into a question.",
+     "Read: look for the answers.",
+     "Recite: close the book and say the answers in your own words.",
+     "Review: go over it again later the same day, and again after some days."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Most students only read. The gain is in reciting and reviewing, because they make your memory work."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Levels of understanding"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Literal: what is said. Who, what, when, where?",
+     "Inferential: what is meant but not said.",
+     "Critical: is it true, fair and well supported?"
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "New words"
+   },
+   {
+    "type": "paragraph",
+    "text": "Do not stop at every new word. Look for a clue near it: a definition, an example, or a contrast with but or unlike. Look at its parts. Use a dictionary for words that you cannot guess and that matter."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A clue from contrast",
+    "text": "\"Unlike his talkative brother, Musa is taciturn.\" Unlike shows a contrast. So taciturn is the opposite of talkative: he says little."
+   },
+   {
+    "type": "checkpoint",
+    "question": "You need the date of a test from a long notice. Which way of reading is best?",
+    "options": [
+     "Intensive reading",
+     "Scanning",
+     "Extensive reading",
+     "Reading aloud"
+    ],
+    "correct_index": 1,
+    "explanation": "You look only for one item.",
+    "option_explanations": {
+     "0": "This takes more time than you need.",
+     "1": "You look only for one item.",
+     "2": "This is for pleasure and general knowledge.",
+     "3": "This does not help you to find it quickly."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Skim for the main idea and scan for an item. Survey, question, read, recite, review."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What do the letters in SQ3R stand for?",
+    "back": "Survey, Question, Read, Recite, Review.",
+    "tag": "focus"
+   },
+   {
+    "front": "Skimming or scanning: main idea?",
+    "back": "Skimming.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is inferential understanding?",
+    "back": "Seeing what is meant but not said.",
+    "tag": "focus"
+   },
+   {
+    "front": "What happens in the recite step?",
+    "back": "You close the book and say the answers in your own words.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which kind of reading builds vocabulary through long, enjoyable reading?",
+    "back": "Extensive reading.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m7-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 7,
+  "module_title": "Reading and speaking",
+  "lesson_position": 2,
+  "title": "Making notes and writing a summary",
+  "objective": "Make useful notes and write a short, honest summary.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Notes"
+   },
+   {
+    "type": "paragraph",
+    "text": "Write ideas, not whole sentences. Copying a lecture word for word stops you from thinking."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Linear: headings with numbered points below.",
+     "Cornell method: a wide column for notes, a narrow one for key words and questions, and a summary at the bottom of the page.",
+     "Mind map: the topic in the middle and branches for main ideas.",
+     "Table: good for comparing."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Use signs and short forms that you can still read next month: & (and), → (leads to), ∴ (therefore), e.g., i.e. Always write the source and the date."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Summary"
+   },
+   {
+    "type": "paragraph",
+    "text": "A summary gives the main points of a longer piece in your own words, in much less space."
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Read the whole piece. Say its main idea in one sentence.",
+     "Read again and mark the main points. Leave out examples, repetition, figures of speech and small details.",
+     "Write the points in your own words, in the third person where it fits.",
+     "Join them into a smooth paragraph.",
+     "Count the words, and compare with the original. Do not add your own opinion."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Paraphrase and quotation"
+   },
+   {
+    "type": "paragraph",
+    "text": "A paraphrase says one passage again in your own words, at about the same length. A quotation uses the exact words, in quotation marks. All three need the source."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "From 38 words to 13",
+    "text": "Original: \"Many students, especially those in their first year, leave their assignments until the night before they are due. As a result, they sleep badly, make careless mistakes and often receive marks that are far below what they could achieve.\" Summary: \"Students who delay their assignments until the last night sleep badly and score low.\""
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which of these belongs in a summary?",
+    "options": [
+     "Your own opinion of the topic",
+     "The main points in your own words",
+     "All the examples",
+     "Sentences copied without quotation marks"
+    ],
+    "correct_index": 1,
+    "explanation": "This is what a summary is.",
+    "option_explanations": {
+     "0": "A summary only reports the writer's ideas.",
+     "1": "This is what a summary is.",
+     "2": "Examples are usually left out.",
+     "3": "This is plagiarism."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Notes record ideas in few words. A summary keeps the main points, in your own words, without opinions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What goes in the narrow column in the Cornell method?",
+    "back": "Key words and questions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is an opinion allowed in a summary?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "How does a paraphrase differ from a summary?",
+    "back": "It keeps about the same length. A summary is much shorter.",
+    "tag": "focus"
+   },
+   {
+    "front": "What do you leave out of a summary?",
+    "back": "Examples, repetition and small details.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does i.e. mean?",
+    "back": "That is.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m7-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 7,
+  "module_title": "Reading and speaking",
+  "lesson_position": 3,
+  "title": "Public speaking",
+  "objective": "Plan and give a clear talk.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Know your purpose and audience"
+   },
+   {
+    "type": "paragraph",
+    "text": "A talk can inform, persuade, entertain or mark an occasion. Ask who will listen, what they know already, and how much time you have. Then write your message in one sentence. If you can't, you are not ready."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three parts"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Opening: catch attention with a question, a short story or a surprising fact. Say the topic and your plan.",
+     "Body: two to four main points, each with a reason and an example. Use signposts: First, On the other hand, This brings me to.",
+     "Closing: repeat the main message, and end with a strong last line. Do not bring in new points."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four ways to deliver"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Impromptu: with little or no preparation.",
+     "Extemporaneous: prepared and practised, spoken from short cue words. This is best for most talks.",
+     "Manuscript: read from a full page. For official statements.",
+     "Memorised: learned by heart. For short pieces. Forgetting one line can stop you."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Voice and body"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Look at people in all parts of the room.",
+     "Speak a little slower than in conversation, and pause after main points.",
+     "Change your pitch and volume. One flat tone sends people to sleep.",
+     "Stand still and use natural gestures.",
+     "Slides support you. Use few words on each, and do not read them out."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nerves"
+   },
+   {
+    "type": "paragraph",
+    "text": "Almost everyone feels nervous. Practise aloud several times with a clock. Know your first two sentences very well. Breathe out slowly before you begin. Answer questions honestly. \"I don't know, but I will find out\" is a good answer."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "One-sentence message",
+    "text": "Weak: \"My talk is about water.\" Strong: \"If each hall repairs its leaking taps this month, we will not need to ration water.\" The listener knows at once what you want."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which way of speaking uses good preparation but only short cue words?",
+    "options": [
+     "Impromptu",
+     "Extemporaneous",
+     "Manuscript",
+     "Memorised"
+    ],
+    "correct_index": 1,
+    "explanation": "It is prepared and practised, but not read or memorised.",
+    "option_explanations": {
+     "0": "It has little or no preparation.",
+     "1": "It is prepared and practised, but not read or memorised.",
+     "2": "The whole speech is read.",
+     "3": "Every word is learned by heart."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "One clear message, three parts, short cue words, eye contact, pauses, and practice aloud."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three parts of a speech?",
+    "back": "Opening, body and closing.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is impromptu speaking?",
+    "back": "Speaking with little or no preparation.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many main points suit a short talk?",
+    "back": "Two to four.",
+    "tag": "focus"
+   },
+   {
+    "front": "Should new points come in the closing?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "What are signposts?",
+    "back": "Words that show the listener where you are in the talk.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m8-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 8,
+  "module_title": "Writing",
+  "lesson_position": 1,
+  "title": "The writing process",
+  "objective": "Move from a topic to a finished piece in clear steps.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three stages"
+   },
+   {
+    "type": "paragraph",
+    "text": "Good writing is rewritten. Do not try to think, write and correct at the same time."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "1. Pre-writing"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Study the task. Underline the instruction word: describe, discuss, compare, evaluate.",
+     "Brainstorm: write down every idea for five minutes without judging.",
+     "Free-write: write without stopping to get started.",
+     "Choose and group ideas. Then make an outline: the order of points, with evidence for each."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "2. Writing (drafting)"
+   },
+   {
+    "type": "paragraph",
+    "text": "Write quickly from the outline. Begin with the part that you find easiest. Leave a gap where a word or fact is missing, and go on."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "3. Post-writing"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Revising: look at ideas and order. Is the question answered? Is a paragraph missing or in the wrong place?",
+     "Editing: improve sentences, word choice, grammar and tone.",
+     "Proofreading: the last check, for spelling, punctuation, missing words and layout."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Do them in this order. There is no point in correcting the commas of a paragraph that you will delete. Leave some hours before you proofread, read aloud, and read from the last sentence to the first to catch spelling mistakes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Instruction words"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Describe: say what something is like.",
+     "Explain: say how or why.",
+     "Discuss: give different sides, and then a view.",
+     "Compare: show likenesses (and often differences).",
+     "Evaluate: judge the value with reasons."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A quick outline",
+    "text": "Topic: Should phones be allowed in lectures? 1. Introduction and position: yes, with rules. 2. Reason 1: quick research. 3. Reason 2: recording for revision. 4. Other side: distraction. Reply: silent mode, and set times. 5. Conclusion."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At which stage do you check spelling and punctuation last of all?",
+    "options": [
+     "Brainstorming",
+     "Outlining",
+     "Proofreading",
+     "Revising"
+    ],
+    "correct_index": 2,
+    "explanation": "It is the final check of the surface.",
+    "option_explanations": {
+     "0": "This is for finding ideas.",
+     "1": "This is for ordering ideas.",
+     "2": "It is the final check of the surface.",
+     "3": "This looks at ideas and order."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plan, draft, revise, edit, proofread. Answer the instruction word in the task."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three stages of writing?",
+    "back": "Pre-writing, writing and post-writing.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is brainstorming?",
+    "back": "Writing down many ideas quickly without judging them.",
+    "tag": "focus"
+   },
+   {
+    "front": "Revising or proofreading: ideas and order?",
+    "back": "Revising.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does \"evaluate\" ask for?",
+    "back": "A judgement of value with reasons.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why wait some hours before proofreading?",
+    "back": "You see mistakes more easily with fresh eyes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m8-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 8,
+  "module_title": "Writing",
+  "lesson_position": 2,
+  "title": "Paragraphs and essays",
+  "objective": "Build a paragraph round one idea, and choose the right type of essay.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The paragraph"
+   },
+   {
+    "type": "paragraph",
+    "text": "A paragraph develops one main idea. The topic sentence states it, often at the start. Supporting sentences give reasons, facts or examples. A closing sentence may sum up or lead on."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Unity: every sentence belongs to the one idea.",
+     "Coherence: the sentences follow in a clear order and are linked.",
+     "Adequate development: there is enough support."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Linking words"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Adding: also, in addition, moreover",
+     "Contrast: however, on the other hand",
+     "Result: therefore, as a result",
+     "Example: for example, for instance",
+     "Order: first, next, finally"
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Repeating a key word and using pronouns also link sentences. Don't begin every sentence with a linking word."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The essay"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Introduction: background, and a thesis statement that gives your main point.",
+     "Body: one paragraph for each main point.",
+     "Conclusion: answers the question again in new words. No new points."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Types"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Narrative: tells a story, usually in time order.",
+     "Descriptive: makes the reader see, hear or feel something.",
+     "Expository: explains facts or a process without taking sides.",
+     "Argumentative: takes a position, gives evidence, and answers the other side. A persuasive essay is similar but also appeals to feelings."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Which sentence breaks unity?",
+    "text": "\"Regular sleep helps students to learn. It gives the brain time to store new facts. Many students sleep only four hours. My hostel was painted last year. Those who sleep well remember more in tests.\" The sentence about the hostel does not belong."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which type of essay explains how something works without taking a side?",
+    "options": [
+     "Narrative",
+     "Argumentative",
+     "Expository",
+     "Descriptive"
+    ],
+    "correct_index": 2,
+    "explanation": "It explains facts or a process.",
+    "option_explanations": {
+     "0": "It tells a story.",
+     "1": "It takes a position.",
+     "2": "It explains facts or a process.",
+     "3": "It paints a picture in words."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "One idea for each paragraph, with a topic sentence and support. Four main essay types: narrative, descriptive, expository and argumentative."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does a topic sentence do?",
+    "back": "It states the main idea of the paragraph.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is unity in a paragraph?",
+    "back": "Every sentence belongs to one main idea.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is coherence?",
+    "back": "A clear order and clear links between sentences.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is a thesis statement?",
+    "back": "A sentence that gives the main point of the essay.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which essay type answers the other side?",
+    "back": "Argumentative.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m8-l3-20261228",
+  "course_code": "GST 111",
+  "module_position": 8,
+  "module_title": "Writing",
+  "lesson_position": 3,
+  "title": "Formal and informal letters",
+  "objective": "Write a formal letter with the right parts and tone.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three kinds"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Informal: to family and friends. One address, a warm greeting (Dear Tola,), relaxed language, and an ending such as Yours sincerely or With love.",
+     "Formal: applications, complaints, requests. Two addresses, a title, and formal language.",
+     "Semi-formal: to someone you know but must respect, such as a teacher or an older neighbour."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parts of a formal letter"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Your address and the date.",
+     "The title and address of the person you are writing to.",
+     "Salutation: Dear Sir, or Dear Madam, if you don't know the name. Dear Dr Bello, if you do.",
+     "Heading: what the letter is about.",
+     "Body: purpose first, then details, then what you want to happen.",
+     "Close: Yours faithfully after Dear Sir or Madam. Yours sincerely after a name.",
+     "Signature, and your full name below it."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Style"
+   },
+   {
+    "type": "list",
+    "items": [
+     "No short forms: do not, not don't.",
+     "No slang, no emojis, no texting spelling.",
+     "Be polite even in a complaint. Give facts, dates and what you ask for.",
+     "Keep it to one page if you can."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Email"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use a clear subject line (\"Request for a transcript: 200 level, Biology\"), a greeting, short paragraphs and your full name and matric number at the end. Check the address and the attachment before you send it."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "An opening that wastes no time",
+    "text": "Weak: \"I am writing this letter to you with much joy, hoping that it meets you well.\" Strong: \"I am writing to apply for a change of course from Physics to Computer Engineering.\""
+   },
+   {
+    "type": "checkpoint",
+    "question": "A formal letter begins \"Dear Sir,\". How should it close?",
+    "options": [
+     "Yours sincerely,",
+     "Yours faithfully,",
+     "Love,",
+     "Cheers,"
+    ],
+    "correct_index": 1,
+    "explanation": "This goes with Dear Sir or Dear Madam.",
+    "option_explanations": {
+     "0": "This goes with a name.",
+     "1": "This goes with Dear Sir or Dear Madam.",
+     "2": "This is for family and friends.",
+     "3": "This is informal."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Two addresses, a heading, purpose first, polite and exact language, and the close that matches the salutation."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Close after \"Dear Mrs Ojo\"?",
+    "back": "Yours sincerely.",
+    "tag": "focus"
+   },
+   {
+    "front": "Close after \"Dear Madam\"?",
+    "back": "Yours faithfully.",
+    "tag": "focus"
+   },
+   {
+    "front": "How many addresses has a formal letter?",
+    "back": "Two.",
+    "tag": "focus"
+   },
+   {
+    "front": "Are short forms such as can't used in a formal letter?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "What comes first in the body?",
+    "back": "The purpose of the letter.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m8-l4-20261228",
+  "course_code": "GST 111",
+  "module_position": 8,
+  "module_title": "Writing",
+  "lesson_position": 4,
+  "title": "CVs and reports",
+  "objective": "Prepare a clear CV and a well-ordered report.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Curriculum vitae"
+   },
+   {
+    "type": "paragraph",
+    "text": "A CV is a short record of your education, experience and skills. It should help a busy reader to see in a minute why you fit."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Name, telephone number and email address.",
+     "A short profile of two or three lines.",
+     "Education, with the latest first: school, qualification, dates.",
+     "Experience, with the latest first. Include volunteer work and posts in clubs. Start each line with an action verb: organised, taught, repaired.",
+     "Skills and languages.",
+     "Awards.",
+     "Referees, with their permission."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Keep it to one or two pages. Never lie. Send it with a cover letter written for that post. Many employers abroad don't want a photo, age or religion on a CV, but some local forms ask for them, so read the instructions."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reports"
+   },
+   {
+    "type": "paragraph",
+    "text": "A report gives information that someone needs to act on. It is formal, factual and divided by headings."
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     "Title page: title, writer, reader, date.",
+     "Summary (abstract): the whole report in a few lines. Written last and placed first.",
+     "Introduction: purpose, scope and background.",
+     "Method: how the information was collected.",
+     "Findings: facts, with tables or charts.",
+     "Conclusion: what the findings mean.",
+     "Recommendations: what should be done.",
+     "References and appendices."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "A technical report, such as one on a laboratory experiment, follows the same pattern, with results and discussion in place of findings. Do not mix findings and recommendations. First say what is so, and then what should be done."
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Finding, conclusion, recommendation",
+    "text": "Finding: 62 of the 80 students asked wait more than 30 minutes for food. Conclusion: one serving point is not enough at lunch time. Recommendation: open a second serving point from 12 to 2 p.m."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In which part of a report do you say what should be done?",
+    "options": [
+     "Introduction",
+     "Findings",
+     "Recommendations",
+     "Appendix"
+    ],
+    "correct_index": 2,
+    "explanation": "These are proposals for action.",
+    "option_explanations": {
+     "0": "It gives the purpose and background.",
+     "1": "These are the facts.",
+     "2": "These are proposals for action.",
+     "3": "This holds extra material."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "A CV: honest, short, latest first. A report: summary, introduction, method, findings, conclusion and recommendations."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "In a CV, which education comes first?",
+    "back": "The latest.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which part of a report is written last but placed first?",
+    "back": "The summary (abstract).",
+    "tag": "focus"
+   },
+   {
+    "front": "What do findings contain?",
+    "back": "Facts, without advice.",
+    "tag": "focus"
+   },
+   {
+    "front": "What goes with a CV when you apply for a post?",
+    "back": "A cover letter.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why use action verbs in a CV?",
+    "back": "They show clearly what you did.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m9-l1-20261228",
+  "course_code": "GST 111",
+  "module_position": 9,
+  "module_title": "Honest and modern use of language",
+  "lesson_position": 1,
+  "title": "Copyright and plagiarism",
+  "objective": "Respect other people's work and give credit correctly.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two different problems"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plagiarism is using someone else's words or ideas as if they were your own. It is an academic offence. Copyright infringement is using a protected work without permission, in a way the law does not allow. It is a legal offence. You can do one without the other. If you copy a whole textbook and put the author's name on it, it is not plagiarism, but it is still infringement."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Copyright in Nigeria"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Copyright Act 2022 protects literary, musical and artistic works, audiovisual works, sound recordings and broadcasts. Protection is automatic when a work is original and fixed in some form, such as writing or a recording. You don't have to register it. For books, protection normally lasts for the author's life and 70 years after the end of the year of death. The Nigerian Copyright Commission is in charge."
+   },
+   {
+    "type": "paragraph",
+    "text": "The law allows fair dealing for purposes such as research, private use, criticism, review and reporting of news, with credit where it is needed. Copying a whole book to avoid buying it is not fair."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ideas and facts are not protected. The way they are expressed is."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Avoiding plagiarism"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Use quotation marks and a citation for exact words.",
+     "Cite the source for ideas and figures too, even in your own words.",
+     "Changing a few words is not a paraphrase. Close the source, write, and then compare.",
+     "Common knowledge, such as the date of Nigeria's independence, needs no citation.",
+     "Copying your own old assignment without saying so (self-plagiarism) is also a problem at most universities.",
+     "Follow your lecturer's rules on artificial intelligence tools, and say when you have used them."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A citation in APA style",
+    "text": "In the sentence: Sleep helps memory (Okoro, 2021). In the list at the end: Okoro, A. (2021). Sleep and learning. Unity Press. The name and year in the sentence lead the reader to the full entry. (This source is made up to show the pattern.)"
+   },
+   {
+    "type": "checkpoint",
+    "question": "A student puts a friend's idea in new words in an essay and gives no source. What is this?",
+    "options": [
+     "A correct paraphrase",
+     "Plagiarism",
+     "Fair dealing",
+     "Common knowledge"
+    ],
+    "correct_index": 1,
+    "explanation": "The idea is presented as the student's own.",
+    "option_explanations": {
+     "0": "A paraphrase still needs a source.",
+     "1": "The idea is presented as the student's own.",
+     "2": "Fair dealing is a rule of copyright law and does not remove the need for credit.",
+     "3": "A friend's own idea is not common knowledge."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plagiarism is about credit, and copyright is about permission. Quote, paraphrase properly and cite."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is plagiarism?",
+    "back": "Using someone else's words or ideas as if they were your own.",
+    "tag": "focus"
+   },
+   {
+    "front": "Must a book be registered to have copyright in Nigeria?",
+    "back": "No, protection is automatic.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does copyright protect ideas?",
+    "back": "No, only the way they are expressed.",
+    "tag": "focus"
+   },
+   {
+    "front": "Does a paraphrase need a citation?",
+    "back": "Yes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Which body is in charge of copyright in Nigeria?",
+    "back": "The Nigerian Copyright Commission.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ },
+ {
+  "logical_key": "gst111-m9-l2-20261228",
+  "course_code": "GST 111",
+  "module_position": 9,
+  "module_title": "Honest and modern use of language",
+  "lesson_position": 2,
+  "title": "Technology for learning English",
+  "objective": "Use digital tools well and judge what you find online.",
+  "estimated_minutes": 6,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tools and what they are good for"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Online dictionaries: meaning, example sentences and a recording of the sound. Choose one for learners.",
+     "Corpus and search tools: show which words really go together.",
+     "Spelling and grammar checkers: catch many slips.",
+     "Speech to text: shows whether your pronunciation is understood.",
+     "Podcasts, videos and audiobooks: train your ear. Use subtitles in English first, then turn them off.",
+     "Learning platforms and video calls: classes, feedback and practice with others.",
+     "Flashcard apps: bring back words just before you forget them."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Limits"
+   },
+   {
+    "type": "paragraph",
+    "text": "A checker does not know what you mean. It may miss a wrong word that is spelled correctly, such as \"there\" for \"their\", or it may offer a wrong change. Translation tools can miss tone and idioms. An AI chatbot can write smooth sentences that are false, and can make up sources. Read every suggestion, and decide yourself."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Judging a web page"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Who wrote it, and what do they know about the subject?",
+     "When was it written or updated?",
+     "Why was it made: to inform, to sell, or to persuade?",
+     "Can you find the same facts in another independent source?"
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Online manners"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Read before you reply, and don't write in anger.",
+     "Capital letters throughout look like shouting.",
+     "Keep texting forms out of academic work.",
+     "Don't share other people's messages, photos or data without permission."
+    ]
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A 20-minute routine",
+    "text": "Listen to a five-minute podcast without help. Listen again with the transcript and mark three new words. Look them up, and say them aloud with the recording. Write two sentences with each. Come back to them after three days."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Why should you not accept every change that a grammar checker offers?",
+    "options": [
+     "It cannot find any mistakes",
+     "It does not understand what you want to say",
+     "It works only for poems",
+     "It always changes the topic"
+    ],
+    "correct_index": 1,
+    "explanation": "So some of its suggestions are wrong.",
+    "option_explanations": {
+     "0": "It finds many.",
+     "1": "So some of its suggestions are wrong.",
+     "2": "It works for any writing.",
+     "3": "It suggests changes to words and grammar."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use tools to hear, check and practise. Keep the thinking for yourself, and test what you find online."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What can speech to text show a learner?",
+    "back": "Whether the pronunciation is understood.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name one danger of AI chatbots.",
+    "back": "They can state false things and make up sources.",
+    "tag": "focus"
+   },
+   {
+    "front": "Four things to check on a web page?",
+    "back": "Who, when, why, and whether other sources agree.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does writing in all capitals suggest online?",
+    "back": "Shouting.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does a corpus tool show?",
+    "back": "Which words really go together.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GST 111"
+ }
+]

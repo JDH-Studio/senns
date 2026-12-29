@@ -1,0 +1,1424 @@
+{
+ "id": "gst-111-exam-questions",
+ "courseCode": "GST 111",
+ "courseLabel": "Communication in English",
+ "kind": "practice",
+ "title": "GST 111 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GST 111",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "gst-111-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which word contains a diphthong?",
+   "options": [
+    "seat",
+    "hot",
+    "night",
+    "sit"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It has the long pure vowel /iː/.",
+    "1": "It has the short pure vowel /ɒ/.",
+    "2": "It has /aɪ/, a glide from one vowel to another.",
+    "3": "It has the short pure vowel /ɪ/."
+   },
+   "solution": {
+    "text": "It has /aɪ/, a glide from one vowel to another.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "How many consonant sounds does standard British English have?",
+   "options": [
+    "24",
+    "20",
+    "44",
+    "21"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each is described by voice, place and manner.",
+    "1": "This is the number of vowel sounds.",
+    "2": "This is about the number of all sounds, vowels and consonants.",
+    "3": "This is the number of consonant letters."
+   },
+   "solution": {
+    "text": "Each is described by voice, place and manner.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which of these sounds is voiceless?",
+   "options": [
+    "/z/",
+    "/m/",
+    "/b/",
+    "/s/"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is the voiced partner of /s/.",
+    "1": "All nasals in English are voiced.",
+    "2": "It is voiced.",
+    "3": "The vocal cords do not vibrate."
+   },
+   "solution": {
+    "text": "The vocal cords do not vibrate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which sound is bilabial (made with both lips)?",
+   "options": [
+    "/t/",
+    "/p/",
+    "/f/",
+    "/k/"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It uses the tongue and the ridge behind the teeth.",
+    "1": "Both lips close and then open.",
+    "2": "It uses the lower lip and the upper teeth.",
+    "3": "It uses the back of the tongue and the soft palate."
+   },
+   "solution": {
+    "text": "Both lips close and then open.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which sound is a nasal?",
+   "options": [
+    "/g/",
+    "/s/",
+    "/ŋ/, as at the end of sing",
+    "/l/"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a plosive.",
+    "1": "It is a fricative.",
+    "2": "The air goes out through the nose.",
+    "3": "The air passes the sides of the tongue."
+   },
+   "solution": {
+    "text": "The air goes out through the nose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "How is the plural ending pronounced in the word \"cats\"?",
+   "options": [
+    "/s/",
+    "It is silent",
+    "/ɪz/",
+    "/z/"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It follows the voiceless sound /t/.",
+    "1": "The ending is heard.",
+    "2": "This follows hissing sounds, as in buses.",
+    "3": "This follows voiced sounds, as in dogs."
+   },
+   "solution": {
+    "text": "It follows the voiceless sound /t/.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "How many syllables are in the word \"cake\"?",
+   "options": [
+    "Three",
+    "Four",
+    "One",
+    "Two"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "There is only one vowel sound.",
+    "1": "There is only one vowel sound.",
+    "2": "There is only one vowel sound.",
+    "3": "The final e is silent."
+   },
+   "solution": {
+    "text": "There is only one vowel sound.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Where is the main stress in the verb \"to record\"?",
+   "options": [
+    "On the first syllable",
+    "Equally on both",
+    "There is no stress",
+    "On the second syllable"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the noun.",
+    "1": "English gives one syllable the main stress.",
+    "2": "Words of two syllables have a main stress.",
+    "3": "We say reCORD for the verb and REcord for the noun."
+   },
+   "solution": {
+    "text": "We say reCORD for the verb and REcord for the noun.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which tone is usual at the end of a wh- question such as \"Where is the hall?\"",
+   "options": [
+    "No tone",
+    "A falling tone",
+    "A level tone",
+    "A rising tone"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "All speech has pitch.",
+    "1": "Wh- questions normally fall.",
+    "2": "This suggests something is not finished.",
+    "3": "This is usual for yes/no questions."
+   },
+   "solution": {
+    "text": "Wh- questions normally fall.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Which group contains only lexical (content) words?",
+   "options": [
+    "can, will, must, should",
+    "the, of, and, but",
+    "farmer, plant, green, slowly",
+    "she, they, it, who"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "These are modal auxiliaries.",
+    "1": "These are grammatical words.",
+    "2": "They are a noun, a verb, an adjective and an adverb.",
+    "3": "These are pronouns, which are grammatical words."
+   },
+   "solution": {
+    "text": "They are a noun, a verb, an adjective and an adverb.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which of these nouns is normally uncountable in standard English?",
+   "options": [
+    "information",
+    "chair",
+    "report",
+    "student"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "We say a piece of information and not an information.",
+    "1": "We can count chairs.",
+    "2": "We say a report and two reports.",
+    "3": "We can count students."
+   },
+   "solution": {
+    "text": "We say a piece of information and not an information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Which word in \"She sang beautifully\" is an adverb?",
+   "options": [
+    "sang",
+    "She",
+    "beautifully",
+    "None of them"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is the verb.",
+    "1": "It is a pronoun.",
+    "2": "It tells how she sang.",
+    "3": "There is an adverb."
+   },
+   "solution": {
+    "text": "It tells how she sang.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Which of these words is an adjective, although it ends in -ly?",
+   "options": [
+    "slowly",
+    "carefully",
+    "quickly",
+    "friendly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is an adverb.",
+    "1": "It is an adverb.",
+    "2": "It is an adverb.",
+    "3": "It describes a noun: a friendly man."
+   },
+   "solution": {
+    "text": "It describes a noun: a friendly man.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Which word completes the sentence correctly: \"She waited for ___ hour.\"",
+   "options": [
+    "the a",
+    "some",
+    "an",
+    "a"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Two articles cannot be used together.",
+    "1": "Some does not go with a single hour here.",
+    "2": "The h in hour is silent, so the word begins with a vowel sound.",
+    "3": "A is used before a consonant sound."
+   },
+   "solution": {
+    "text": "The h in hour is silent, so the word begins with a vowel sound.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Which sentence uses its or it's correctly?",
+   "options": [
+    "The cat licked it's paw.",
+    "The cat licked its paw.",
+    "The dog wagged its' tail.",
+    "Its raining heavily."
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It's means it is or it has.",
+    "1": "Its shows possession.",
+    "2": "The form its' does not exist.",
+    "3": "It should be It's, meaning it is."
+   },
+   "solution": {
+    "text": "Its shows possession.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Choose the correct preposition: \"The meeting is ___ Monday.\"",
+   "options": [
+    "by",
+    "at",
+    "on",
+    "in"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "By means not later than, which changes the meaning.",
+    "1": "At goes with points of time such as 9 o'clock.",
+    "2": "On goes with days.",
+    "3": "In goes with months, years and longer periods."
+   },
+   "solution": {
+    "text": "On goes with days.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Which is correct?",
+   "options": [
+    "Because it was late, but we continued.",
+    "Although it was late, but we continued.",
+    "Despite it was late, we continued.",
+    "Although it was late, we continued."
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Two joining words are used.",
+    "1": "Although and but should not both be used.",
+    "2": "Despite is followed by a noun or -ing form, not a clause.",
+    "3": "One word is enough to show the contrast."
+   },
+   "solution": {
+    "text": "One word is enough to show the contrast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The word \"smog\" (smoke + fog) was formed by",
+   "options": [
+    "clipping",
+    "blending",
+    "conversion",
+    "compounding"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Clipping cuts down one word.",
+    "1": "Parts of two words were joined.",
+    "2": "Conversion changes only the class.",
+    "3": "Compounding joins whole words."
+   },
+   "solution": {
+    "text": "Parts of two words were joined.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Which of these is an acronym, said as one word?",
+   "options": [
+    "NASA",
+    "ATM",
+    "BBC",
+    "UTME"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The letters are pronounced as a word.",
+    "1": "Its letters are said one by one.",
+    "2": "Its letters are said one by one.",
+    "3": "Its letters are said one by one."
+   },
+   "solution": {
+    "text": "The letters are pronounced as a word.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "In the word \"unhappiness\", how many morphemes are there?",
+   "options": [
+    "Two",
+    "One",
+    "Four",
+    "Three"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "There is a prefix, a root and a suffix.",
+    "1": "The word can be divided.",
+    "2": "Happy has one unit of meaning.",
+    "3": "They are un, happy and ness."
+   },
+   "solution": {
+    "text": "They are un, happy and ness.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Which shows inflection and not the making of a new word?",
+   "options": [
+    "teach → teacher",
+    "black + board → blackboard",
+    "walk → walked",
+    "happy → unhappy"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A new noun is made.",
+    "1": "This is compounding.",
+    "2": "The past ending changes only the grammar.",
+    "3": "A new word with a new meaning is made."
+   },
+   "solution": {
+    "text": "The past ending changes only the grammar.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The noun \"email\" used as a verb (\"Email me\") is an example of",
+   "options": [
+    "reduplication",
+    "conversion",
+    "borrowing",
+    "back-formation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Nothing is repeated.",
+    "1": "The class changes and the form stays the same.",
+    "2": "It was not taken from another language for this use.",
+    "3": "Nothing is removed."
+   },
+   "solution": {
+    "text": "The class changes and the form stays the same.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Which phrase is the standard collocation?",
+   "options": [
+    "make a decision",
+    "cook a decision",
+    "build a decision",
+    "do a decision"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "We make decisions in English.",
+    "1": "This is not a normal phrase.",
+    "2": "Build does not normally go with decision.",
+    "3": "Do does not go with decision."
+   },
+   "solution": {
+    "text": "We make decisions in English.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Complete: \"We were ___ by the noise, and the lecture had to stop.\"",
+   "options": [
+    "affect",
+    "effected",
+    "effect",
+    "affected"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The past participle is needed.",
+    "1": "To effect means to bring about.",
+    "2": "A verb in the past participle form is needed.",
+    "3": "The verb meaning influenced is affected."
+   },
+   "solution": {
+    "text": "The verb meaning influenced is affected.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Which sentence uses the correct word?",
+   "options": [
+    "Fewer students came today.",
+    "Less students came today.",
+    "Much students came today.",
+    "Little students came today."
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Fewer goes with countable plural nouns.",
+    "1": "In formal English less goes with uncountable nouns.",
+    "2": "Much goes with uncountable nouns.",
+    "3": "Little with a plural noun means small in size."
+   },
+   "solution": {
+    "text": "Fewer goes with countable plural nouns.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Which sentence is a compound sentence?",
+   "options": [
+    "We went out after the rain.",
+    "When the rain stopped, we went out.",
+    "The rain stopped, and we went out.",
+    "After the rain stopped."
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is simple.",
+    "1": "This is complex.",
+    "2": "Two independent clauses are joined by and.",
+    "3": "This is a fragment."
+   },
+   "solution": {
+    "text": "Two independent clauses are joined by and.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which is a complex sentence?",
+   "options": [
+    "Stay indoors.",
+    "We stayed indoors, and they went out.",
+    "We stayed indoors because it was raining.",
+    "We stayed indoors."
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is a simple imperative.",
+    "1": "This is compound.",
+    "2": "One independent clause and one dependent clause.",
+    "3": "This is simple."
+   },
+   "solution": {
+    "text": "One independent clause and one dependent clause.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "\"Please close the door.\" What type of sentence is this by function?",
+   "options": [
+    "Imperative",
+    "Declarative",
+    "Interrogative",
+    "Exclamatory"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It makes a request.",
+    "1": "It does not state a fact.",
+    "2": "It does not ask a question.",
+    "3": "It does not express strong feeling."
+   },
+   "solution": {
+    "text": "It makes a request.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Which of these is a comma splice?",
+   "options": [
+    "Because the bus was late, we walked to class.",
+    "The bus was late; we walked to class.",
+    "The bus was late, so we walked to class.",
+    "The bus was late, we walked to class."
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The first clause is dependent.",
+    "1": "A semicolon is correct.",
+    "2": "A comma and a conjunction join them correctly.",
+    "3": "Two main clauses are joined only by a comma."
+   },
+   "solution": {
+    "text": "Two main clauses are joined only by a comma.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Choose the correct sentence.",
+   "options": [
+    "I see the film last week.",
+    "I have seen the film last week.",
+    "I saw the film last week.",
+    "I have saw the film last week."
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The verb should be in the past.",
+    "1": "The present perfect does not go with a finished time.",
+    "2": "A finished time takes the simple past.",
+    "3": "Saw is not a past participle."
+   },
+   "solution": {
+    "text": "A finished time takes the simple past.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "\"By the time we arrived, the match ___.\"",
+   "options": [
+    "starts",
+    "had started",
+    "has started",
+    "had start"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sentence is about the past.",
+    "1": "It shows the earlier of two past actions.",
+    "2": "The present perfect links to now, not to a past moment.",
+    "3": "The past participle is started."
+   },
+   "solution": {
+    "text": "It shows the earlier of two past actions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Complete: \"She has lived in Ede ___ 2019.\"",
+   "options": [
+    "since",
+    "from",
+    "for",
+    "during"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Since gives a starting point.",
+    "1": "From needs an end point or another tense here.",
+    "2": "For goes with a length of time.",
+    "3": "During does not go with a starting year here."
+   },
+   "solution": {
+    "text": "Since gives a starting point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Which sentence is in the subjunctive mood?",
+   "options": [
+    "Leave now!",
+    "He leaves now.",
+    "I suggest that he leave now.",
+    "Does he leave now?"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is imperative.",
+    "1": "This is indicative.",
+    "2": "After suggest, the base form leave shows the subjunctive.",
+    "3": "This is a question in the indicative."
+   },
+   "solution": {
+    "text": "After suggest, the base form leave shows the subjunctive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Which modal verb shows that something is forbidden?",
+   "options": [
+    "can",
+    "must not",
+    "might",
+    "need not"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This shows ability or permission.",
+    "1": "Must not shows prohibition.",
+    "2": "This shows possibility.",
+    "3": "This means it is not necessary."
+   },
+   "solution": {
+    "text": "Must not shows prohibition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Choose the correct sentence.",
+   "options": [
+    "The list of names is on the board.",
+    "The lists of names is on the board.",
+    "The list of names are on the board.",
+    "The list of name are on the board."
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The subject is list, which is singular.",
+    "1": "Lists is plural and needs are.",
+    "2": "The verb agrees with list, not names.",
+    "3": "The verb and the noun are both wrong."
+   },
+   "solution": {
+    "text": "The subject is list, which is singular.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Complete: \"Neither the students nor the lecturer ___ present.\"",
+   "options": [
+    "are being",
+    "have been",
+    "were",
+    "was"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The form does not agree and does not fit here.",
+    "1": "The nearer subject is singular.",
+    "2": "This would follow students, which is farther from the verb.",
+    "3": "In formal English the verb follows the nearer subject, lecturer."
+   },
+   "solution": {
+    "text": "In formal English the verb follows the nearer subject, lecturer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Complete: \"Five thousand naira ___ too much for that book.\"",
+   "options": [
+    "were",
+    "is",
+    "are",
+    "have been"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sentence is about the present.",
+    "1": "The amount is seen as one sum.",
+    "2": "The money is not counted note by note here.",
+    "3": "This does not fit the meaning."
+   },
+   "solution": {
+    "text": "The amount is seen as one sum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Which is correct for the shoes belonging to several children?",
+   "options": [
+    "the children's shoes",
+    "the childrens shoes",
+    "the childrens' shoes",
+    "the childrens's shoes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Children is a plural without s, so add 's.",
+    "1": "The apostrophe and the form are wrong.",
+    "2": "There is no plural childrens.",
+    "3": "This form does not exist."
+   },
+   "solution": {
+    "text": "Children is a plural without s, so add 's.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Which sentence is punctuated correctly?",
+   "options": [
+    "Bring the following; a pen, a ruler and a calculator.",
+    "Bring the following a pen, a ruler, and, a calculator.",
+    "Bring, the following a pen a ruler and a calculator.",
+    "Bring the following: a pen, a ruler and a calculator."
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A semicolon does not introduce a list in this way.",
+    "1": "The colon is missing and the comma after and is wrong.",
+    "2": "The commas are in the wrong places.",
+    "3": "A colon introduces the list."
+   },
+   "solution": {
+    "text": "A colon introduces the list.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "Which of these needs a capital letter?",
+   "options": [
+    "monday (a day of the week)",
+    "a university",
+    "harmattan season",
+    "my uncle"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Names of days take capital letters.",
+    "1": "A general noun is written small.",
+    "2": "Seasons are usually written small.",
+    "3": "A general family word is written small here."
+   },
+   "solution": {
+    "text": "Names of days take capital letters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "All fruits have seeds. A mango is a fruit. So a mango has seeds. This argument is",
+   "options": [
+    "an analogy",
+    "inductive",
+    "deductive",
+    "circular"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It does not compare two things.",
+    "1": "It does not go from observed cases to a probable claim.",
+    "2": "The conclusion must follow from the premises.",
+    "3": "The conclusion is not used as a premise."
+   },
+   "solution": {
+    "text": "The conclusion must follow from the premises.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "A deductive argument is sound when",
+   "options": [
+    "it is valid, even if a premise is false",
+    "it is long and detailed",
+    "its conclusion is popular",
+    "it is valid and its premises are true"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A false premise means it is not sound.",
+    "1": "Length does not matter.",
+    "2": "Popularity does not show truth.",
+    "3": "Both conditions are needed."
+   },
+   "solution": {
+    "text": "Both conditions are needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "If it rains, the field gets wet. The field is wet. So it rained. Why is this not valid?",
+   "options": [
+    "It is an analogy",
+    "The conclusion is too short",
+    "Something else could have made the field wet",
+    "Rain never wets a field"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It does not compare two things.",
+    "1": "Length does not matter.",
+    "2": "A wet field does not prove rain.",
+    "3": "The first premise says it does."
+   },
+   "solution": {
+    "text": "A wet field does not prove rain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "\"Every swan I have seen is white, so all swans are white.\" This reasoning is",
+   "options": [
+    "an explanation",
+    "inductive generalisation",
+    "deductive",
+    "a syllogism"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It does not say why something is so.",
+    "1": "It goes from observed cases to a general claim.",
+    "2": "The conclusion does not have to follow.",
+    "3": "It does not have two premises that force it."
+   },
+   "solution": {
+    "text": "It goes from observed cases to a general claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "\"My brother tried this drink once and slept well, so it cures sleeplessness.\" The main weakness is",
+   "options": [
+    "it is deductive",
+    "the conclusion is negative",
+    "too many premises",
+    "too small a sample"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not.",
+    "1": "It is positive.",
+    "2": "There is only one.",
+    "3": "One case cannot support a general claim."
+   },
+   "solution": {
+    "text": "One case cannot support a general claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "\"Either you buy this book or you will fail.\" Which fallacy is this?",
+   "options": [
+    "Straw man",
+    "Circular reasoning",
+    "False choice",
+    "Attack on the person"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No view is being twisted.",
+    "1": "The conclusion is not repeated as a reason.",
+    "2": "Other ways of passing are left out.",
+    "3": "No person is attacked."
+   },
+   "solution": {
+    "text": "Other ways of passing are left out.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "\"She says we should recycle, but she is always late, so ignore her.\" Which fallacy is this?",
+   "options": [
+    "Popularity",
+    "Slippery slope",
+    "False cause",
+    "Attack on the person"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It does not appeal to numbers.",
+    "1": "No chain of results is claimed.",
+    "2": "No cause is claimed.",
+    "3": "Her habit is attacked, not her reasons."
+   },
+   "solution": {
+    "text": "Her habit is attacked, not her reasons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Which statement is an opinion and not a fact that can be checked?",
+   "options": [
+    "Nigeria became independent in 1960.",
+    "The new hostel is the most beautiful building on campus.",
+    "The new hostel has four floors.",
+    "The library opens at 8 a.m."
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This can be checked.",
+    "1": "Beauty is a judgement.",
+    "2": "Floors can be counted.",
+    "3": "This can be checked."
+   },
+   "solution": {
+    "text": "Beauty is a judgement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "You want only the date of an event in a long notice. You should",
+   "options": [
+    "scan",
+    "skim for the main idea",
+    "read for pleasure",
+    "read every word intensively"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "You look for one item.",
+    "1": "Skimming gets the gist, not one detail.",
+    "2": "This is extensive reading.",
+    "3": "This takes longer than needed."
+   },
+   "solution": {
+    "text": "You look for one item.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "What is the first step of SQ3R?",
+   "options": [
+    "Read",
+    "Recite",
+    "Review",
+    "Survey"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Surveying and questioning come first.",
+    "1": "This comes after reading.",
+    "2": "This is the last step.",
+    "3": "You look over the headings and summary first."
+   },
+   "solution": {
+    "text": "You look over the headings and summary first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "\"Unlike her talkative sister, Ada is taciturn.\" What does taciturn most likely mean?",
+   "options": [
+    "quiet",
+    "lazy",
+    "noisy",
+    "tall"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The word unlike shows a contrast with talkative.",
+    "1": "The contrast is about talking.",
+    "2": "This agrees with talkative, not contrasts.",
+    "3": "The contrast is about talking."
+   },
+   "solution": {
+    "text": "The word unlike shows a contrast with talkative.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Which of these should a summary leave out?",
+   "options": [
+    "The writer's conclusion",
+    "The main idea",
+    "Your own opinion",
+    "The main points"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is usually included.",
+    "1": "This is central.",
+    "2": "A summary reports only the writer's ideas.",
+    "3": "These are needed."
+   },
+   "solution": {
+    "text": "A summary reports only the writer's ideas.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which way of speaking has little or no preparation?",
+   "options": [
+    "Memorised",
+    "Manuscript",
+    "Impromptu",
+    "Extemporaneous"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is learned by heart.",
+    "1": "The whole text is read.",
+    "2": "It is given at once.",
+    "3": "It is prepared and practised."
+   },
+   "solution": {
+    "text": "It is given at once.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "What should you NOT do in the closing of a talk?",
+   "options": [
+    "End with a strong last line",
+    "Bring in a new main point",
+    "Thank the audience",
+    "Repeat the main message"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is good practice.",
+    "1": "The closing sums up.",
+    "2": "This is polite.",
+    "3": "This helps the listener."
+   },
+   "solution": {
+    "text": "The closing sums up.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "The sentence that states the main idea of a paragraph is the",
+   "options": [
+    "title",
+    "closing sentence",
+    "supporting sentence",
+    "topic sentence"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It names the whole piece.",
+    "1": "It sums up or leads on.",
+    "2": "It gives details.",
+    "3": "It tells the reader what the paragraph is about."
+   },
+   "solution": {
+    "text": "It tells the reader what the paragraph is about.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which linking word shows contrast?",
+   "options": [
+    "however",
+    "for instance",
+    "moreover",
+    "therefore"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It introduces a difference.",
+    "1": "It gives an example.",
+    "2": "It adds.",
+    "3": "It shows a result."
+   },
+   "solution": {
+    "text": "It introduces a difference.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A letter begins \"Dear Dr Bello,\". Which close is correct in formal British style?",
+   "options": [
+    "Yours faithfully,",
+    "Bye,",
+    "Yours sincerely,",
+    "Love,"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This goes with Dear Sir or Dear Madam.",
+    "1": "This is informal.",
+    "2": "It goes with a name.",
+    "3": "This is for family and friends."
+   },
+   "solution": {
+    "text": "It goes with a name.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Where does the summary (abstract) of a report appear, although it is written last?",
+   "options": [
+    "Inside the method",
+    "Near the beginning",
+    "In an appendix",
+    "At the very end, after the references"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a separate part.",
+    "1": "A reader sees it first.",
+    "2": "An appendix holds extra material.",
+    "3": "It is placed at the front."
+   },
+   "solution": {
+    "text": "A reader sees it first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Copying a friend's paragraph and handing it in as your own is",
+   "options": [
+    "paraphrase with citation",
+    "common knowledge",
+    "fair dealing",
+    "plagiarism"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No source is given.",
+    "1": "A paragraph written by a friend is not.",
+    "2": "Fair dealing does not allow passing work off as yours.",
+    "3": "The words are presented as yours."
+   },
+   "solution": {
+    "text": "The words are presented as yours.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Under Nigeria's Copyright Act 2022, when does protection of an eligible work begin?",
+   "options": [
+    "Automatically, once the work is original and fixed",
+    "Only when it is sold",
+    "Only after registration",
+    "Only when a lawyer signs it"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No registration is needed.",
+    "1": "Sale is not a condition.",
+    "2": "Registration is not a condition.",
+    "3": "This is not required."
+   },
+   "solution": {
+    "text": "No registration is needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which is the best check of a fact found on a web page?",
+   "options": [
+    "See how bright the page is",
+    "Count the adverts",
+    "Find it in another independent, reliable source",
+    "Share it and wait for replies"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Design does not show truth.",
+    "1": "This says nothing about the fact.",
+    "2": "Agreement between sources adds support.",
+    "3": "This spreads the claim."
+   },
+   "solution": {
+    "text": "Agreement between sources adds support.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the difference between a pure vowel and a diphthong. Give three examples of each with their words.",
+   "marks": 10,
+   "rubric": "A pure vowel keeps one quality from start to end, for example /iː/ in see, /ɪ/ in sit and /ɑː/ in car. A diphthong glides from one vowel to another in one syllable, for example /eɪ/ in day, /aɪ/ in my and /ɔɪ/ in boy. Standard British English has 12 pure vowels and 8 diphthongs. Two marks for each definition and one mark for each correct example.",
+   "solution": {
+    "text": "A pure vowel keeps one quality from start to end, for example /iː/ in see, /ɪ/ in sit and /ɑː/ in car. A diphthong glides from one vowel to another in one syllable, for example /eɪ/ in day, /aɪ/ in my and /ɔɪ/ in boy. Standard British English has 12 pure vowels and 8 diphthongs. Two marks for each definition and one mark for each correct example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q63",
+   "type": "written",
+   "prompt": "Name five ways in which English words are formed, and give an example of each.",
+   "marks": 10,
+   "rubric": "Any five: affixation (happiness), compounding (classroom), conversion (to email), blending (brunch), clipping (lab), acronym (NASA), initialism (ATM), back-formation (edit), reduplication (zigzag), borrowing (safari). One mark for each process and one for each correct example.",
+   "solution": {
+    "text": "Any five: affixation (happiness), compounding (classroom), conversion (to email), blending (brunch), clipping (lab), acronym (NASA), initialism (ATM), back-formation (edit), reduplication (zigzag), borrowing (safari). One mark for each process and one for each correct example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q64",
+   "type": "written",
+   "prompt": "Explain the difference between a simple, a compound and a complex sentence, and give one example of each.",
+   "marks": 9,
+   "rubric": "A simple sentence has one independent clause: The bell rang. A compound sentence has two or more independent clauses joined by a conjunction or semicolon: The bell rang, and we left. A complex sentence has one independent clause and at least one dependent clause: We left when the bell rang. Two marks for each definition and one for each example.",
+   "solution": {
+    "text": "A simple sentence has one independent clause: The bell rang. A compound sentence has two or more independent clauses joined by a conjunction or semicolon: The bell rang, and we left. A complex sentence has one independent clause and at least one dependent clause: We left when the bell rang. Two marks for each definition and one for each example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q65",
+   "type": "written",
+   "prompt": "Distinguish between a deductive and an inductive argument. Give one example of each.",
+   "marks": 10,
+   "rubric": "A deductive argument claims that its conclusion must follow from the premises. It is valid or invalid. Example: All students have matric numbers. Tayo is a student. So Tayo has a matric number. An inductive argument goes from observed cases to a probable conclusion. It is strong or weak. Example: The bus has come at 8 every morning this month, so it will probably come at 8 tomorrow. Three marks for each explanation and two for each example.",
+   "solution": {
+    "text": "A deductive argument claims that its conclusion must follow from the premises. It is valid or invalid. Example: All students have matric numbers. Tayo is a student. So Tayo has a matric number. An inductive argument goes from observed cases to a probable conclusion. It is strong or weak. Example: The bus has come at 8 every morning this month, so it will probably come at 8 tomorrow. Three marks for each explanation and two for each example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe the three stages of writing, and say what happens in each.",
+   "marks": 9,
+   "rubric": "Pre-writing: study the task, brainstorm, group ideas and make an outline. Writing: draft from the outline without stopping to correct every detail. Post-writing: revise ideas and order, edit sentences and grammar, then proofread for spelling, punctuation and layout. Three marks for each stage.",
+   "solution": {
+    "text": "Pre-writing: study the task, brainstorm, group ideas and make an outline. Writing: draft from the outline without stopping to correct every detail. Post-writing: revise ideas and order, edit sentences and grammar, then proofread for spelling, punctuation and layout. Three marks for each stage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-111-exam-questions-q67",
+   "type": "written",
+   "prompt": "A friend asks you to copy a chapter from a published book into your assignment without saying where it came from. Explain the two problems with this and what you should do instead.",
+   "marks": 10,
+   "rubric": "It is plagiarism, because the writer's words would be presented as your own. It may also be copyright infringement, because copying a whole chapter in this way is unlikely to be fair dealing. Instead, write in your own words from your understanding, quote short passages in quotation marks, cite the source, and list it in the references. Follow your lecturer's rules. Three marks for each problem and four for the right action.",
+   "solution": {
+    "text": "It is plagiarism, because the writer's words would be presented as your own. It may also be copyright infringement, because copying a whole chapter in this way is unlikely to be fair dealing. Instead, write in your own words from your understanding, quote short passages in quotation marks, cite the source, and list it in the references. Follow your lecturer's rules. Three marks for each problem and four for the right action.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
