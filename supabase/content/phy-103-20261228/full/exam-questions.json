@@ -1,7 +1,7 @@
 {
  "id": "phy-103-exam-questions",
  "courseCode": "PHY 103",
- "courseLabel": "General Physics III",
+ "courseLabel": "General Physics III (Behaviour of Matters)",
  "kind": "practice",
  "title": "PHY 103 · Exam questions",
  "year": "",
@@ -533,7 +533,7 @@
     "0": "The speed follows the square root of temperature.",
     "1": "Speed rises with temperature rather than falling.",
     "2": "√(3RT/M).",
-    "3": "This would be true of speed squared, not speed."
+    "3": "It is the speed squared that is proportional to T, not the reverse."
    },
    "solution": {
     "text": "√(3RT/M).",
@@ -663,9 +663,9 @@
    "correct": 2,
    "option_explanations": {
     "0": "It has units because strain has none but stress has.",
-    "1": "The newton is force, not force per area.",
+    "1": "Newtons per metre is the unit of a spring constant.",
     "2": "Stress over strain.",
-    "3": "Newtons per metre is a spring constant."
+    "3": "The newton is force, not force per area."
    },
    "solution": {
     "text": "Stress over strain.",
@@ -794,7 +794,7 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "This divides wrongly; 10 over 0.001 is larger.",
+    "0": "This is one hundred times too small: 10 ÷ 0.001 is 10 000.",
     "1": "This is ten times too small.",
     "2": "F/A.",
     "3": "This multiplies force by area instead of dividing."
@@ -841,7 +841,7 @@
     "0": "Half would mean only part of the weight is held.",
     "1": "Without upthrust the block would sink.",
     "2": "It balances the weight.",
-    "3": "Twice the weight would push it upwards out."
+    "3": "Twice the weight would push the block upwards."
    },
    "solution": {
     "text": "It balances the weight.",
@@ -950,7 +950,7 @@
    "option_explanations": {
     "0": "Viscosity means internal friction, so there is drag.",
     "1": "Much internal friction.",
-    "2": "Gases have low viscosity and it does not make one.",
+    "2": "Gases have low viscosity, not high.",
     "3": "High viscosity slows flow rather than speeding it."
    },
    "solution": {
@@ -1278,7 +1278,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This does not divide 2 by 0.004 correctly.",
+    "0": "This is four times too large: 2 ÷ 0.004 is 500.",
     "1": "m/V.",
     "2": "This multiplies 2 by 4 and ignores the decimals.",
     "3": "This divides volume by mass, the wrong way round."

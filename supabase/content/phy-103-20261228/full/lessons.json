@@ -1070,7 +1070,7 @@
      "0": "The shape of the container does not affect ρgh.",
      "1": "p = ρgh.",
      "2": "Base area does not appear in the pressure formula.",
-     "3": "Total mass matters less than depth below surface."
+     "3": "The container's mass does not appear in ρgh."
     }
    },
    {
