@@ -3480,6 +3480,54 @@ const SOURCES: Record<string, { youtube_id: string; title: string; start_seconds
   "Enzyme assays with salivary amylase": [
     { youtube_id: "1Fa2sSIt4_I", title: "Effect of temperature on digestion of starch by amylase" },
   ],
+  "Objects, classes and the object-oriented approach": [
+    { youtube_id: "m_MQYyJpIjg", title: "Fundamental Concepts of Object Oriented Programming | Computer Science Lessons" },
+  ],
+  "Abstraction and encapsulation": [
+    { youtube_id: "eboNNUADeIc", title: "Java encapsulation | Bro Code" },
+  ],
+  "Inheritance and polymorphism": [
+    { youtube_id: "jhDUxynEQRI", title: "Java Polymorphism Fully Explained In 7 Minutes | Coding with John" },
+  ],
+  "Why we model and the principles of modelling": [
+    { youtube_id: "N2x0h4nX0Qo", title: "Unified Modelling Language and importance of modelling" },
+  ],
+  "The conceptual model of the UML": [
+    { youtube_id: "kDYUoBFtDKU", title: "Let's Learn UML: UML Building Blocks - Things in UML" },
+  ],
+  "UML architecture and the development life cycle": [
+    { youtube_id: "qbhR5Ke5-II", title: "Kruchten's 4+1 Architecture View Model" },
+  ],
+  "Problem statements and the software requirements specification": [
+    { youtube_id: "5T9kbviwxcc", title: "What is a Software Requirements Specification (SRS)? With an Example | Modern Requirements" },
+  ],
+  "Use case diagrams": [
+    { youtube_id: "4emxjxonNRI", title: "UML use case diagrams: Everything you need to know | Lucid Software" },
+  ],
+  "Use case descriptions": [
+    { youtube_id: "vJTXBNfGvXg", title: "How to write a use case description" },
+  ],
+  "Class diagrams and relationships": [
+    { youtube_id: "6XrL5jXmTwM", title: "UML class diagrams | Lucid Software" },
+  ],
+  "Activity diagrams": [
+    { youtube_id: "F8nmfMsLaSI", title: "UML activity diagram tutorial | Lucid Software" },
+  ],
+  "Sequence and communication diagrams": [
+    { youtube_id: "pCK6prSq8aw", title: "How to Make a UML Sequence Diagram" },
+  ],
+  "State machine diagrams": [
+    { youtube_id: "4tLQ9CoR10g", title: "UML state machine diagram tutorial | Lucid Software" },
+  ],
+  "Layered architecture and package diagrams": [
+    { youtube_id: "ZfdeN_62TsM", title: "The Separation of Concerns Principle - Software Architecture | The Software Mentor" },
+  ],
+  "Component and deployment diagrams": [
+    { youtube_id: "LnBnH0Xw8dY", title: "UML deployment diagram tutorial | Lucid Software" },
+  ],
+  "CASE tools: a UML case study": [
+    { youtube_id: "Pej1BR3DXg8", title: "Introduction to StarUML" },
+  ],
 };
 export function curatedVideosForLesson(title: string): LessonVideo[] {
   return (SOURCES[title.trim()] ?? []).map((v) => ({
