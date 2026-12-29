@@ -1,0 +1,1424 @@
+{
+ "id": "ana-201-exam-questions",
+ "courseCode": "ANA 201",
+ "courseLabel": "Anatomy of the Upper and Lower Limbs",
+ "kind": "practice",
+ "title": "ANA 201 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for ANA 201",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "ana-201-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "In the anatomical position the palms face",
+   "options": [
+    "upward",
+    "towards the thighs",
+    "backward",
+    "forward"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The palms cannot face upward when the arms hang by the sides in this position.",
+    "1": "Palms turned to the thighs is how arms often hang at rest, but it is not the anatomical position.",
+    "2": "With the palms facing backwards the forearm is pronated, which is not the standard position.",
+    "3": "Standard."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The plane dividing the body into right and left halves is the",
+   "options": [
+    "transverse plane",
+    "median sagittal plane",
+    "oblique plane",
+    "coronal plane"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A transverse plane is horizontal and separates upper from lower parts.",
+    "1": "Midline.",
+    "2": "An oblique plane cuts at a slant and does not give equal right and left halves.",
+    "3": "A coronal plane runs from side to side and separates the front of the body from the back."
+   },
+   "solution": {
+    "text": "Midline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Distal means",
+   "options": [
+    "farther from the root of the limb",
+    "towards the front",
+    "nearer the root",
+    "nearer the midline"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Away from the trunk.",
+    "1": "Towards the front is called anterior.",
+    "2": "Nearer the root of the limb is called proximal, the opposite of distal.",
+    "3": "Nearer the midline is called medial."
+   },
+   "solution": {
+    "text": "Away from the trunk.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Moving a limb towards the midline is",
+   "options": [
+    "flexion",
+    "extension",
+    "abduction",
+    "adduction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Flexion bends a joint and is not defined by movement towards the midline.",
+    "1": "Extension straightens a joint or increases the angle, usually in the sagittal plane.",
+    "2": "Abduction is movement away from the midline, the opposite of what is described.",
+    "3": "Adding to the body."
+   },
+   "solution": {
+    "text": "Adding to the body.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which is a synovial joint?",
+   "options": [
+    "Shoulder",
+    "Pubic symphysis",
+    "Intervertebral disc joint",
+    "Skull suture"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Capsule and fluid.",
+    "1": "The pubic symphysis is a cartilaginous joint with a disc of fibrocartilage.",
+    "2": "The joint between vertebral bodies is cartilaginous, joined by a disc.",
+    "3": "Skull sutures are fibrous joints that allow almost no movement."
+   },
+   "solution": {
+    "text": "Capsule and fluid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The joint at the base of the thumb is a",
+   "options": [
+    "pivot joint",
+    "saddle joint",
+    "hinge joint",
+    "plane joint"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A pivot joint only rotates, as at the proximal radio-ulnar joint.",
+    "1": "Allows opposition.",
+    "2": "A hinge joint moves mainly in one plane, as in the joints between phalanges, so it cannot give opposition.",
+    "3": "A plane joint allows only small gliding movements, as between some carpals."
+   },
+   "solution": {
+    "text": "Allows opposition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The muscle mainly responsible for winging of the scapula when weak is",
+   "options": [
+    "trapezius only",
+    "serratus anterior",
+    "deltoid",
+    "pectoralis minor"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Trapezius weakness can disturb the scapula too, but the classic winging on pushing is from serratus anterior.",
+    "1": "Long thoracic nerve.",
+    "2": "Deltoid moves the humerus and does not hold the scapula against the chest wall.",
+    "3": "Pectoralis minor draws the scapula forward and down; its weakness does not cause classic winging."
+   },
+   "solution": {
+    "text": "Long thoracic nerve.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Pectoralis major does NOT",
+   "options": [
+    "abduct the arm",
+    "flex the arm",
+    "medially rotate the arm",
+    "adduct the arm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It adducts.",
+    "1": "Its clavicular head helps to flex the arm at the shoulder.",
+    "2": "It inserts on the front of the humerus and turns the arm inwards.",
+    "3": "Pectoralis major pulls the arm towards the body, so adduction is one of its actions."
+   },
+   "solution": {
+    "text": "It adducts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The posterior wall of the axilla includes",
+   "options": [
+    "serratus anterior",
+    "latissimus dorsi",
+    "biceps",
+    "pectoralis major"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Serratus anterior with the upper ribs forms the medial wall.",
+    "1": "With subscapularis and teres major.",
+    "2": "Biceps lies in the arm and its heads pass near the lateral wall, but it is not part of the posterior wall.",
+    "3": "Pectoralis major lies in the anterior wall of the axilla."
+   },
+   "solution": {
+    "text": "With subscapularis and teres major.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The brachial plexus arises from",
+   "options": [
+    "C5 to T1",
+    "L1 to L4",
+    "S1 to S4",
+    "C1 to C4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Ventral rami.",
+    "1": "L1 to L4 form the lumbar plexus, which supplies part of the lower limb.",
+    "2": "S1 to S4 belong to the sacral plexus, which supplies the lower limb and pelvis.",
+    "3": "C1 to C4 form the cervical plexus, which mainly supplies the neck and diaphragm."
+   },
+   "solution": {
+    "text": "Ventral rami.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The cords of the brachial plexus are named by position around the",
+   "options": [
+    "subclavian vein",
+    "clavicle",
+    "axillary artery",
+    "humerus"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The subclavian vein is not the landmark used to name the cords.",
+    "1": "The plexus passes behind the clavicle, but the cords are named by their relation to the artery.",
+    "2": "Lateral, posterior, medial.",
+    "3": "The cords lie in the axilla around the artery, above the shaft of the humerus."
+   },
+   "solution": {
+    "text": "Lateral, posterior, medial.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "The nerve injured in a fracture of the surgical neck of the humerus is",
+   "options": [
+    "axillary",
+    "median",
+    "ulnar",
+    "musculocutaneous"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It winds round the neck.",
+    "1": "The median nerve runs in front of the arm and is more at risk in supracondylar fractures.",
+    "2": "The ulnar nerve is most at risk behind the medial epicondyle.",
+    "3": "The musculocutaneous nerve runs through coracobrachialis and is well away from the surgical neck."
+   },
+   "solution": {
+    "text": "It winds round the neck.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Wrist drop results from injury to the",
+   "options": [
+    "ulnar nerve",
+    "axillary nerve",
+    "radial nerve",
+    "median nerve"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ulnar nerve injury affects small muscles of the hand and causes clawing of the ring and little fingers.",
+    "1": "Axillary nerve injury weakens the deltoid at the shoulder.",
+    "2": "Extensors lose supply.",
+    "3": "Median nerve injury affects forearm flexors and the thumb, not wrist extension."
+   },
+   "solution": {
+    "text": "Extensors lose supply.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Which nerve supplies biceps brachii?",
+   "options": [
+    "Ulnar",
+    "Radial",
+    "Axillary",
+    "Musculocutaneous"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The ulnar nerve supplies no muscle in the arm.",
+    "1": "The radial nerve supplies the extensor muscles such as triceps.",
+    "2": "The axillary nerve supplies deltoid and teres minor.",
+    "3": "Arm flexors."
+   },
+   "solution": {
+    "text": "Arm flexors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The rotator cuff muscle that starts abduction is",
+   "options": [
+    "teres minor",
+    "subscapularis",
+    "supraspinatus",
+    "infraspinatus"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Teres minor rotates the arm laterally and does not start abduction.",
+    "1": "Subscapularis rotates the arm medially.",
+    "2": "First part of movement.",
+    "3": "Infraspinatus is a lateral rotator of the arm."
+   },
+   "solution": {
+    "text": "First part of movement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The shoulder most commonly dislocates",
+   "options": [
+    "posteriorly",
+    "superiorly",
+    "medially into the chest",
+    "antero-inferiorly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Posterior dislocation happens but is much less common, for example after a fit.",
+    "1": "The acromion and coracoacromial arch block upward movement of the head.",
+    "2": "The chest wall and socket rim make a medial dislocation into the chest very rare.",
+    "3": "The weak lower front."
+   },
+   "solution": {
+    "text": "The weak lower front.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The contents of the cubital fossa include the",
+   "options": [
+    "ulnar nerve",
+    "brachial artery",
+    "axillary nerve",
+    "femoral vein"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The ulnar nerve passes behind the medial epicondyle, outside the fossa.",
+    "1": "With median nerve and biceps tendon.",
+    "2": "The axillary nerve is at the shoulder.",
+    "3": "The femoral vein is in the thigh, not at the elbow."
+   },
+   "solution": {
+    "text": "With median nerve and biceps tendon.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The ulnar nerve at the elbow passes",
+   "options": [
+    "in front of the elbow",
+    "behind the lateral epicondyle",
+    "behind the medial epicondyle",
+    "through the carpal tunnel"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The ulnar nerve does not cross the front of the elbow; the median nerve does.",
+    "1": "Behind the lateral epicondyle is not its path; it lies behind the medial one.",
+    "2": "The funny bone.",
+    "3": "The carpal tunnel is at the wrist and carries the median nerve, not the ulnar."
+   },
+   "solution": {
+    "text": "The funny bone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The cephalic vein runs on the",
+   "options": [
+    "lateral side of the upper limb",
+    "centre of the palm",
+    "back of the leg",
+    "medial side"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Thumb side.",
+    "1": "The cephalic vein begins on the lateral side of the back of the hand, not in the palm's centre.",
+    "2": "The leg has the saphenous veins; the cephalic is an upper limb vein.",
+    "3": "The medial superficial vein of the upper limb is the basilic."
+   },
+   "solution": {
+    "text": "Thumb side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "The common extensor origin is on the",
+   "options": [
+    "olecranon",
+    "lateral epicondyle",
+    "coronoid process",
+    "medial epicondyle"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The olecranon is where triceps inserts.",
+    "1": "Extensors.",
+    "2": "The coronoid process of the ulna receives brachialis and is not the extensor origin.",
+    "3": "The medial epicondyle gives origin to the common flexor tendon."
+   },
+   "solution": {
+    "text": "Extensors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Flexor digitorum profundus, medial half, is supplied by the",
+   "options": [
+    "ulnar nerve",
+    "radial nerve",
+    "musculocutaneous nerve",
+    "axillary nerve"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Medial half.",
+    "1": "The radial nerve supplies the extensors, not flexor digitorum profundus.",
+    "2": "The musculocutaneous nerve supplies the flexors of the arm only.",
+    "3": "The axillary nerve does not reach the forearm."
+   },
+   "solution": {
+    "text": "Medial half.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The number of carpal bones is",
+   "options": [
+    "14",
+    "8",
+    "5",
+    "7"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Fourteen is the number of phalanges in the hand.",
+    "1": "Two rows of four.",
+    "2": "Five is the number of metacarpals in the hand.",
+    "3": "Seven is the number of tarsal bones in the foot."
+   },
+   "solution": {
+    "text": "Two rows of four.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Which carpal is most often fractured?",
+   "options": [
+    "Scaphoid",
+    "Hamate",
+    "Pisiform",
+    "Trapezoid"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Fall on outstretched hand.",
+    "1": "The hamate can break, often at its hook, but much less often than the scaphoid.",
+    "2": "The pisiform is small and protected and is seldom broken.",
+    "3": "Fracture of the trapezoid is rare because it is firmly held."
+   },
+   "solution": {
+    "text": "Fall on outstretched hand.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Carpal tunnel syndrome affects the",
+   "options": [
+    "ulnar nerve",
+    "median nerve",
+    "axillary nerve",
+    "radial nerve"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The ulnar nerve passes outside the carpal tunnel, superficial to the flexor retinaculum.",
+    "1": "Compressed under the retinaculum.",
+    "2": "The axillary nerve ends at the shoulder.",
+    "3": "The radial nerve reaches the hand on the back and side, not through the tunnel."
+   },
+   "solution": {
+    "text": "Compressed under the retinaculum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The interossei of the hand are supplied by the",
+   "options": [
+    "radial nerve",
+    "musculocutaneous",
+    "ulnar nerve",
+    "median nerve"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The radial nerve supplies no small muscles inside the hand.",
+    "1": "The musculocutaneous nerve stops at the arm and only carries skin sensation into the forearm.",
+    "2": "Finger spreading.",
+    "3": "The median nerve supplies the thenar muscles and the first two lumbricals, not the interossei."
+   },
+   "solution": {
+    "text": "Finger spreading.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The hip bone is formed by the",
+   "options": [
+    "sacrum, coccyx and ilium",
+    "ilium, ischium and pubis",
+    "femur and tibia",
+    "pubis and femur"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sacrum and coccyx belong to the vertebral column, not the hip bone.",
+    "1": "Fuse at the acetabulum.",
+    "2": "The femur and tibia are bones of the thigh and leg.",
+    "3": "The femur is a separate bone that joins the hip bone at the hip joint."
+   },
+   "solution": {
+    "text": "Fuse at the acetabulum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "The head of the femur fits into the",
+   "options": [
+    "talus",
+    "patella",
+    "glenoid cavity",
+    "acetabulum"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The talus is an ankle bone.",
+    "1": "The patella is the knee cap and has no socket for the femoral head.",
+    "2": "The glenoid cavity of the scapula receives the head of the humerus.",
+    "3": "Hip joint."
+   },
+   "solution": {
+    "text": "Hip joint.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The lateral border of the femoral triangle is",
+   "options": [
+    "adductor longus",
+    "sartorius",
+    "inguinal ligament",
+    "gracilis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Adductor longus forms the medial boundary of the triangle.",
+    "1": "Crosses the thigh.",
+    "2": "The inguinal ligament is the upper boundary, or base.",
+    "3": "Gracilis runs down the inner thigh and does not bound the triangle."
+   },
+   "solution": {
+    "text": "Crosses the thigh.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "The order in the femoral triangle from lateral to medial is",
+   "options": [
+    "artery, nerve, vein",
+    "artery, vein, nerve",
+    "nerve, artery, vein",
+    "vein, artery, nerve"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The femoral nerve is the most lateral of the three, so the artery cannot come first.",
+    "1": "The nerve lies outside the femoral sheath and comes before the artery, not after the vein.",
+    "2": "NAVEL.",
+    "3": "This is the order from medial to lateral, the reverse of what is asked."
+   },
+   "solution": {
+    "text": "NAVEL.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Quadriceps femoris is supplied by the",
+   "options": [
+    "sciatic nerve",
+    "femoral nerve",
+    "tibial nerve",
+    "obturator nerve"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sciatic nerve supplies the hamstrings and everything below the knee.",
+    "1": "Knee extensors.",
+    "2": "The tibial nerve supplies the back of the leg and sole.",
+    "3": "The obturator nerve supplies the adductors on the inner side of the thigh."
+   },
+   "solution": {
+    "text": "Knee extensors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The adductor group of the thigh is mainly supplied by the",
+   "options": [
+    "obturator nerve",
+    "deep fibular nerve",
+    "superior gluteal nerve",
+    "femoral nerve"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Medial compartment.",
+    "1": "The deep fibular nerve supplies the front of the leg.",
+    "2": "The superior gluteal nerve supplies gluteus medius, minimus and tensor fasciae latae.",
+    "3": "The femoral nerve mainly supplies the front of the thigh."
+   },
+   "solution": {
+    "text": "Medial compartment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The main extensor of the hip is",
+   "options": [
+    "gluteus minimus",
+    "gluteus maximus",
+    "iliopsoas",
+    "sartorius"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Gluteus minimus abducts and medially rotates the hip.",
+    "1": "Rising and climbing.",
+    "2": "Iliopsoas is the chief flexor of the hip, the opposite action.",
+    "3": "Sartorius helps to flex the hip and knee."
+   },
+   "solution": {
+    "text": "Rising and climbing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "The Trendelenburg sign shows weakness of",
+   "options": [
+    "the toe extensors",
+    "the knee extensors",
+    "the hip abductors",
+    "the calf"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Weak toe extensors affect lifting the toes, not the pelvis.",
+    "1": "Knee extension depends on quadriceps, which the sign does not test.",
+    "2": "Gluteus medius and minimus.",
+    "3": "Calf weakness affects standing on tiptoe, not the level of the pelvis."
+   },
+   "solution": {
+    "text": "Gluteus medius and minimus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The sciatic nerve usually leaves the pelvis",
+   "options": [
+    "through the obturator foramen",
+    "above the iliac crest",
+    "below piriformis",
+    "under the inguinal ligament"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The obturator foramen carries the obturator nerve and vessels.",
+    "1": "The nerve leaves the pelvis through the greater sciatic foramen, well below the crest.",
+    "2": "Through the greater sciatic foramen.",
+    "3": "The femoral nerve and vessels pass under the inguinal ligament."
+   },
+   "solution": {
+    "text": "Through the greater sciatic foramen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The hamstring muscles",
+   "options": [
+    "flex the hip and extend the knee",
+    "extend the hip and flex the knee",
+    "abduct the hip",
+    "evert the foot"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Those are the actions of muscles such as rectus femoris at the front.",
+    "1": "Two joints.",
+    "2": "Hip abduction is mainly by gluteus medius and minimus.",
+    "3": "Eversion of the foot is by the fibular muscles of the leg."
+   },
+   "solution": {
+    "text": "Two joints.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "The popliteal fossa is found",
+   "options": [
+    "behind the knee",
+    "in front of the elbow",
+    "on the sole",
+    "in the groin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Posterior.",
+    "1": "The hollow in front of the elbow is the cubital fossa.",
+    "2": "The sole has layers of muscles but no popliteal fossa.",
+    "3": "The hollow in the groin region is the femoral triangle."
+   },
+   "solution": {
+    "text": "Posterior.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which nerve supplies the lateral compartment of the leg?",
+   "options": [
+    "Saphenous",
+    "Tibial",
+    "Superficial fibular",
+    "Deep fibular"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The saphenous nerve is sensory only and supplies skin on the medial side.",
+    "1": "The tibial nerve supplies the posterior compartment.",
+    "2": "Eversion.",
+    "3": "The deep fibular nerve supplies the anterior compartment."
+   },
+   "solution": {
+    "text": "Eversion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Plantar flexion is mainly by muscles supplied by the",
+   "options": [
+    "femoral",
+    "tibial nerve",
+    "obturator",
+    "deep fibular"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The femoral nerve does not supply muscles below the knee.",
+    "1": "Posterior compartment.",
+    "2": "The obturator nerve stays in the thigh.",
+    "3": "The deep fibular nerve supplies the dorsiflexors, which lift the foot."
+   },
+   "solution": {
+    "text": "Posterior compartment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Foot drop commonly follows injury near the neck of the",
+   "options": [
+    "fibula",
+    "femur",
+    "tibia only at the ankle",
+    "humerus"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Common fibular nerve.",
+    "1": "The femur is in the thigh; the nerve at risk near the knee winds round the fibula.",
+    "2": "Injury at the ankle is too low to paralyse the dorsiflexor muscles in the leg.",
+    "3": "The humerus is a bone of the arm and has nothing to do with foot drop."
+   },
+   "solution": {
+    "text": "Common fibular nerve.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The Achilles tendon attaches to the",
+   "options": [
+    "talus",
+    "navicular",
+    "calcaneus",
+    "fibula"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The talus sits above the heel bone and receives no Achilles attachment.",
+    "1": "The navicular is in front of the talus and receives tibialis posterior.",
+    "2": "Heel bone.",
+    "3": "The fibula is a leg bone; the tendon ends on the heel."
+   },
+   "solution": {
+    "text": "Heel bone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "How many tarsal bones are in a foot?",
+   "options": [
+    "5",
+    "12",
+    "8",
+    "7"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Five is the number of metatarsals.",
+    "1": "Twelve does not match any group of bones in the foot.",
+    "2": "Eight is the number of carpal bones in the wrist.",
+    "3": "Talus, calcaneus, navicular, cuboid, three cuneiforms."
+   },
+   "solution": {
+    "text": "Talus, calcaneus, navicular, cuboid, three cuneiforms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Weight passes from the tibia first to the",
+   "options": [
+    "calcaneus",
+    "navicular",
+    "cuboid",
+    "talus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The calcaneus receives weight from the talus, not directly from the tibia.",
+    "1": "The navicular receives weight from the head of the talus.",
+    "2": "The cuboid is on the lateral side and does not meet the tibia.",
+    "3": "Ankle joint."
+   },
+   "solution": {
+    "text": "Ankle joint.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The medial longitudinal arch is supported partly by",
+   "options": [
+    "deltoid",
+    "biceps femoris",
+    "tibialis posterior",
+    "triceps"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The deltoid muscle is at the shoulder; the similarly named deltoid ligament is at the ankle.",
+    "1": "Biceps femoris is a hamstring and does not reach the foot.",
+    "2": "And the spring ligament.",
+    "3": "Triceps brachii is in the arm."
+   },
+   "solution": {
+    "text": "And the spring ligament.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The plantar nerves are branches of the",
+   "options": [
+    "femoral",
+    "deep fibular",
+    "obturator",
+    "tibial nerve"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The femoral nerve ends above the foot, apart from its saphenous branch to skin.",
+    "1": "The deep fibular nerve supplies the dorsum and the first web space.",
+    "2": "The obturator nerve supplies the inner thigh only.",
+    "3": "Sole."
+   },
+   "solution": {
+    "text": "Sole.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "The dorsalis pedis artery is felt on the",
+   "options": [
+    "top of the foot",
+    "groin",
+    "wrist",
+    "back of the knee"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pulse.",
+    "1": "The pulse in the groin is the femoral pulse.",
+    "2": "The pulse at the wrist is usually the radial pulse.",
+    "3": "The pulse behind the knee is the popliteal pulse."
+   },
+   "solution": {
+    "text": "Pulse.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The great saphenous vein lies",
+   "options": [
+    "on the back of the thigh only",
+    "deep in the calf",
+    "behind the lateral malleolus",
+    "in front of the medial malleolus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It runs up the whole medial side of the limb, starting in front of the medial malleolus.",
+    "1": "The great saphenous vein is superficial, not deep in the calf.",
+    "2": "The vein behind the lateral malleolus is the small saphenous.",
+    "3": "Constant position."
+   },
+   "solution": {
+    "text": "Constant position.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "The small saphenous vein usually drains into the",
+   "options": [
+    "popliteal vein",
+    "femoral vein at the groin",
+    "portal vein",
+    "axillary vein"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Behind knee.",
+    "1": "The great saphenous vein, not the small one, joins the femoral vein near the groin.",
+    "2": "The portal vein carries blood from the gut to the liver.",
+    "3": "The axillary vein drains the upper limb."
+   },
+   "solution": {
+    "text": "Behind knee.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Varicose veins are mainly due to",
+   "options": [
+    "nerve cuts",
+    "broken bones",
+    "failure of venous valves",
+    "low blood sugar"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Cutting nerves affects movement and sensation, not the valves.",
+    "1": "Fractures do not cause the valve failure that typically leads to varicose veins.",
+    "2": "Blood pools.",
+    "3": "Blood sugar level does not produce dilated veins in this way."
+   },
+   "solution": {
+    "text": "Blood pools.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The first event of the stance phase is",
+   "options": [
+    "heel strike",
+    "mid-swing",
+    "toe off",
+    "knee lift"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Foot lands.",
+    "1": "Mid-swing happens when the foot is in the air.",
+    "2": "Toe off ends the stance phase and begins the swing.",
+    "3": "A knee lift is not one of the named events that start stance."
+   },
+   "solution": {
+    "text": "Foot lands.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Which vessel continues from the femoral artery behind the knee?",
+   "options": [
+    "Brachial artery",
+    "Axillary artery",
+    "Popliteal artery",
+    "Radial artery"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The brachial artery is the main artery of the arm.",
+    "1": "The axillary artery runs through the armpit.",
+    "2": "Name changes.",
+    "3": "The radial artery runs in the forearm."
+   },
+   "solution": {
+    "text": "Name changes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The elbow joint is mainly a",
+   "options": [
+    "ball and socket",
+    "fibrous",
+    "hinge joint",
+    "saddle"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A ball and socket joint moves in many directions, as at the shoulder and hip.",
+    "1": "A fibrous joint hardly moves at all.",
+    "2": "Flexion and extension.",
+    "3": "A saddle joint, as at the base of the thumb, moves in two main planes."
+   },
+   "solution": {
+    "text": "Flexion and extension.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Pronation and supination occur at the",
+   "options": [
+    "wrist only",
+    "radio-ulnar joints",
+    "knee",
+    "shoulder"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The wrist joint does not turn the radius round the ulna.",
+    "1": "Forearm rotation.",
+    "2": "The knee is in the lower limb.",
+    "3": "The shoulder rotates the whole limb but is not where the radius turns round the ulna."
+   },
+   "solution": {
+    "text": "Forearm rotation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which muscle extends the elbow?",
+   "options": [
+    "Coracobrachialis",
+    "Brachialis",
+    "Biceps",
+    "Triceps brachii"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Coracobrachialis acts on the shoulder, not the elbow.",
+    "1": "Brachialis is the main flexor of the elbow.",
+    "2": "Biceps flexes the elbow and supinates the forearm.",
+    "3": "Posterior arm."
+   },
+   "solution": {
+    "text": "Posterior arm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The breast's lymph drains mainly to the",
+   "options": [
+    "axillary nodes",
+    "cervical nodes only",
+    "inguinal nodes",
+    "popliteal nodes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Clinically important.",
+    "1": "Cervical nodes receive a little from nearby regions but are not the main route.",
+    "2": "The inguinal nodes receive lymph from the lower limb and lower trunk.",
+    "3": "The popliteal nodes are behind the knee."
+   },
+   "solution": {
+    "text": "Clinically important.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Superficial inguinal nodes receive lymph from much of the",
+   "options": [
+    "upper limb",
+    "thorax organs",
+    "head",
+    "lower limb"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The upper limb drains to the axillary nodes.",
+    "1": "Organs of the chest drain to nodes inside the chest.",
+    "2": "Lymph from the head drains to nodes in the neck.",
+    "3": "And lower trunk."
+   },
+   "solution": {
+    "text": "And lower trunk.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "The muscle forming the rounded contour of the shoulder is",
+   "options": [
+    "trapezius",
+    "latissimus dorsi",
+    "deltoid",
+    "biceps"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Trapezius gives the slope between neck and shoulder.",
+    "1": "Latissimus dorsi forms the broad muscle of the lower back.",
+    "2": "Abducts.",
+    "3": "Biceps forms the bulge at the front of the arm."
+   },
+   "solution": {
+    "text": "Abducts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which compartment of the forearm contains pronator teres?",
+   "options": [
+    "Anterior",
+    "Lateral leg",
+    "Medial thigh",
+    "Posterior"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Flexor-pronator.",
+    "1": "The lateral compartment of the leg is in the lower limb.",
+    "2": "The medial thigh holds the adductors, not forearm muscles.",
+    "3": "The posterior compartment holds the extensors and supinator, not the pronator teres."
+   },
+   "solution": {
+    "text": "Flexor-pronator.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The knee cap is the",
+   "options": [
+    "talus",
+    "patella",
+    "scapula",
+    "lunate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The talus is the ankle bone under the tibia.",
+    "1": "Sesamoid bone.",
+    "2": "The scapula is the shoulder blade.",
+    "3": "The lunate is a carpal bone of the wrist."
+   },
+   "solution": {
+    "text": "Sesamoid bone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The strongest part of the calf that pushes off in walking is formed by gastrocnemius and",
+   "options": [
+    "soleus",
+    "tibialis anterior",
+    "popliteus",
+    "sartorius"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Triceps surae.",
+    "1": "Tibialis anterior is at the front of the leg and lifts the foot.",
+    "2": "Popliteus is small and unlocks the knee; it does not push off.",
+    "3": "Sartorius is a long muscle of the thigh."
+   },
+   "solution": {
+    "text": "Triceps surae.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "The clavicle joins the sternum at the",
+   "options": [
+    "acromioclavicular joint",
+    "glenohumeral joint",
+    "costovertebral joint",
+    "sternoclavicular joint"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is at the lateral end of the clavicle, where it meets the scapula.",
+    "1": "That is between the scapula and the humerus.",
+    "2": "That is between a rib and a vertebra.",
+    "3": "This synovial joint is the only bony link between the upper limb and the trunk skeleton."
+   },
+   "solution": {
+    "text": "This synovial joint is the only bony link between the upper limb and the trunk skeleton.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The longest and strongest bone in the body is the",
+   "options": [
+    "femur",
+    "humerus",
+    "fibula",
+    "tibia"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It carries the weight of the body from the hip to the knee.",
+    "1": "It is the longest bone of the upper limb only.",
+    "2": "It is slender and bears little weight.",
+    "3": "It is the second longest bone."
+   },
+   "solution": {
+    "text": "It carries the weight of the body from the hip to the knee.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q62",
+   "type": "written",
+   "prompt": "Describe the brachial plexus and name its five main terminal branches with one muscle group each.",
+   "marks": 12,
+   "rubric": "Roots C5-T1, trunks, divisions, cords, branches: musculocutaneous (arm flexors), axillary (deltoid), radial (extensors), median (forearm flexors), ulnar (hand intrinsics).",
+   "solution": {
+    "text": "Roots C5-T1, trunks, divisions, cords, branches: musculocutaneous (arm flexors), axillary (deltoid), radial (extensors), median (forearm flexors), ulnar (hand intrinsics).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe the boundaries and contents of the femoral triangle.",
+   "marks": 10,
+   "rubric": "Inguinal ligament above, sartorius laterally, adductor longus medially. Contents lateral to medial: femoral nerve, artery, vein, lymphatics.",
+   "solution": {
+    "text": "Inguinal ligament above, sartorius laterally, adductor longus medially. Contents lateral to medial: femoral nerve, artery, vein, lymphatics.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q64",
+   "type": "written",
+   "prompt": "Explain the rotator cuff and why the shoulder is prone to dislocation.",
+   "marks": 10,
+   "rubric": "Four muscles: supraspinatus, infraspinatus, teres minor, subscapularis. The glenoid is shallow, giving mobility at the cost of stability; the weak lower front gives antero-inferior dislocation.",
+   "solution": {
+    "text": "Four muscles: supraspinatus, infraspinatus, teres minor, subscapularis. The glenoid is shallow, giving mobility at the cost of stability; the weak lower front gives antero-inferior dislocation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe the compartments of the leg, their nerves and actions.",
+   "marks": 12,
+   "rubric": "Anterior: deep fibular, dorsiflexion. Lateral: superficial fibular, eversion. Posterior: tibial, plantar flexion.",
+   "solution": {
+    "text": "Anterior: deep fibular, dorsiflexion. Lateral: superficial fibular, eversion. Posterior: tibial, plantar flexion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain the venous drainage of the lower limb and why varicose veins develop.",
+   "marks": 10,
+   "rubric": "Superficial great and small saphenous veins drain into deep femoral and popliteal veins; calf pump and valves move blood upward; valve failure leads to pooling and dilated veins.",
+   "solution": {
+    "text": "Superficial great and small saphenous veins drain into deep femoral and popliteal veins; calf pump and valves move blood upward; valve failure leads to pooling and dilated veins.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-201-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe the gait cycle.",
+   "marks": 8,
+   "rubric": "Stance about 60% (heel strike, foot flat, mid-stance, heel off, toe off) and swing about 40%.",
+   "solution": {
+    "text": "Stance about 60% (heel strike, foot flat, mid-stance, heel off, toe off) and swing about 40%.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
