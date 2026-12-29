@@ -1,0 +1,1424 @@
+{
+ "id": "get-101-exam-questions",
+ "courseCode": "GET 101",
+ "courseLabel": "Engineer in Society",
+ "kind": "practice",
+ "title": "GET 101 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GET 101",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "get-101-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Science is mainly concerned with",
+   "options": [
+    "understanding nature",
+    "only drawing",
+    "selling products",
+    "making laws"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Through observation and experiment.",
+    "1": "Drawing is a tool used in science, not its aim.",
+    "2": "Selling is business, which is not what science does.",
+    "3": "Laws of a country are made by legislatures."
+   },
+   "solution": {
+    "text": "Through observation and experiment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Engineering is best described as",
+   "options": [
+    "writing laws",
+    "buying machines",
+    "applying science and mathematics to design solutions",
+    "pure observation"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Writing laws is the work of lawmakers, not engineers.",
+    "1": "Buying machines uses engineering but does not design.",
+    "2": "To meet human needs.",
+    "3": "Observation alone builds nothing, which engineering must."
+   },
+   "solution": {
+    "text": "To meet human needs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A smartphone is an example of",
+   "options": [
+    "a code of conduct",
+    "technology",
+    "a professional body",
+    "a scientific law"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A code of conduct is a set of rules of behaviour.",
+    "1": "A product of engineering.",
+    "2": "A professional body is an organisation of members.",
+    "3": "A scientific law describes nature; it is not a device."
+   },
+   "solution": {
+    "text": "A product of engineering.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Innovation means",
+   "options": [
+    "copying exactly",
+    "repairing only",
+    "putting a new or improved idea to use",
+    "studying history"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Copying brings nothing new or improved into use.",
+    "1": "Repair restores what exists rather than improving it.",
+    "2": "Use matters.",
+    "3": "Studying history gives knowledge but changes nothing."
+   },
+   "solution": {
+    "text": "Use matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which ancient Nigerian culture is known for early iron working?",
+   "options": [
+    "Roman",
+    "Inca",
+    "Viking",
+    "Nok"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The Romans were an ancient people of Italy.",
+    "1": "The Inca lived in South America, not Nigeria.",
+    "2": "The Vikings came from northern Europe.",
+    "3": "Central Nigeria."
+   },
+   "solution": {
+    "text": "Central Nigeria.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The Industrial Revolution began in about",
+   "options": [
+    "500",
+    "1760",
+    "2000",
+    "1960"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is far too early for steam powered factories.",
+    "1": "In Britain.",
+    "2": "This is when the digital age was under way.",
+    "3": "By 1960 industry had long been transformed."
+   },
+   "solution": {
+    "text": "In Britain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A design constraint is",
+   "options": [
+    "a scientific theory",
+    "an award",
+    "a limit such as cost or material",
+    "a society"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A theory explains nature and does not limit design.",
+    "1": "An award recognises achievement and restricts nothing.",
+    "2": "It bounds the choice.",
+    "3": "A society is a group of people, not a limit."
+   },
+   "solution": {
+    "text": "It bounds the choice.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The professional who leads complex design is the",
+   "options": [
+    "salesman",
+    "craftsman",
+    "clerk",
+    "engineer"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A salesman sells products rather than designing them.",
+    "1": "A craftsman makes and fits parts using hand skills.",
+    "2": "A clerk keeps records and does office work.",
+    "3": "Degree-level role."
+   },
+   "solution": {
+    "text": "Degree-level role.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Routine testing and maintenance is mainly done by the",
+   "options": [
+    "investor",
+    "technician",
+    "banker",
+    "lawyer"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An investor provides money, not testing or maintenance.",
+    "1": "Practical role.",
+    "2": "A banker manages money rather than equipment.",
+    "3": "A lawyer advises on the law, not machines."
+   },
+   "solution": {
+    "text": "Practical role.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Welding and machining are typical work of the",
+   "options": [
+    "accountant",
+    "registrar",
+    "pharmacist",
+    "craftsman"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An accountant looks after financial records.",
+    "1": "A registrar keeps official records of an institution.",
+    "2": "A pharmacist prepares and dispenses medicines.",
+    "3": "Skilled manual work."
+   },
+   "solution": {
+    "text": "Skilled manual work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "COREN is",
+   "options": [
+    "a student club",
+    "the body that registers and regulates engineers in Nigeria",
+    "a university",
+    "a bank"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A student club has no legal power to register.",
+    "1": "Set up by law.",
+    "2": "A university trains engineers but does not license them.",
+    "3": "A bank handles money and regulates no profession."
+   },
+   "solution": {
+    "text": "Set up by law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "COREN was established by law in",
+   "options": [
+    "2015",
+    "1958",
+    "1999",
+    "1970"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "By 2015 the council had existed for decades.",
+    "1": "1958 is when the Society of Engineers began.",
+    "2": "This is long after the council was set up.",
+    "3": "Decree 55."
+   },
+   "solution": {
+    "text": "Decree 55.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The Nigerian Society of Engineers was founded in",
+   "options": [
+    "1958",
+    "2000",
+    "1980",
+    "1970"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Before independence.",
+    "1": "This is decades after the society was founded.",
+    "2": "This is later than the actual founding date.",
+    "3": "1970 is the year of the law creating COREN."
+   },
+   "solution": {
+    "text": "Before independence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Which body regulates Nigerian universities?",
+   "options": [
+    "NSE",
+    "NUC",
+    "COREN",
+    "WHO"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "NSE is a society of engineers, not a regulator.",
+    "1": "National Universities Commission.",
+    "2": "COREN regulates engineering practice, not universities.",
+    "3": "WHO is the World Health Organization."
+   },
+   "solution": {
+    "text": "National Universities Commission.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Practising engineering without registration is",
+   "options": [
+    "a safety control",
+    "allowed for anyone",
+    "an offence",
+    "encouraged"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A safety control reduces harm; this creates it.",
+    "1": "Registration is required by law before practising.",
+    "2": "The law requires it.",
+    "3": "The law forbids it rather than encouraging it."
+   },
+   "solution": {
+    "text": "The law requires it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The first duty of an engineer is to",
+   "options": [
+    "protect public safety, health and welfare",
+    "please the client at any cost",
+    "make the most profit",
+    "finish quickly"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Code of conduct.",
+    "1": "A client's wishes never override public safety.",
+    "2": "Profit comes second to protecting people.",
+    "3": "Speed cannot justify putting lives at risk."
+   },
+   "solution": {
+    "text": "Code of conduct.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "An engineer asked to do work outside their competence should",
+   "options": [
+    "copy another design blindly",
+    "decline or get qualified help",
+    "guess",
+    "charge more"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Copying blindly may carry a design into wrong conditions.",
+    "1": "Competence.",
+    "2": "Guessing puts people and property in danger.",
+    "3": "Charging more does not make anyone competent."
+   },
+   "solution": {
+    "text": "Competence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Accepting a gift to approve poor work is",
+   "options": [
+    "bribery",
+    "networking",
+    "good practice",
+    "safety"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It breaks the code.",
+    "1": "Networking is making contacts, not paying for approval.",
+    "2": "Approving poor work for a gift is dishonest.",
+    "3": "The act puts people's safety at risk."
+   },
+   "solution": {
+    "text": "It breaks the code.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "A conflict of interest arises when",
+   "options": [
+    "a project is finished",
+    "personal gain clashes with professional duty",
+    "two engineers agree",
+    "a design is cheap"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Finishing a project creates no clash of interests.",
+    "1": "Declare it.",
+    "2": "Agreement between colleagues is not a conflict.",
+    "3": "Low cost alone does not involve personal gain."
+   },
+   "solution": {
+    "text": "Declare it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Whistleblowing is",
+   "options": [
+    "reporting serious wrongdoing",
+    "spreading rumours",
+    "copying files for fun",
+    "leaving work early"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Especially where the public is at risk.",
+    "1": "Rumours lack evidence and can harm innocent people.",
+    "2": "Copying files for fun reports no wrongdoing.",
+    "3": "Leaving early is poor conduct, not reporting."
+   },
+   "solution": {
+    "text": "Especially where the public is at risk.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "In an ethical dilemma, the first step is to",
+   "options": [
+    "act at once",
+    "hide the issue",
+    "blame a colleague",
+    "gather the facts"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Acting before knowing the facts can do harm.",
+    "1": "Hiding the issue leaves people in danger.",
+    "2": "Blaming someone solves nothing and may be unfair.",
+    "3": "Decide on evidence."
+   },
+   "solution": {
+    "text": "Decide on evidence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "An engineer's signature on a design means",
+   "options": [
+    "no one is responsible",
+    "they accept responsibility for checking it",
+    "it was never read",
+    "the design is free"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The signature shows that someone is answerable.",
+    "1": "Professional accountability.",
+    "2": "Signing means the work has been checked.",
+    "3": "A signature concerns responsibility, not price."
+   },
+   "solution": {
+    "text": "Professional accountability.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Sustainable development meets present needs",
+   "options": [
+    "for one group only",
+    "by using all resources now",
+    "without harming future generations' ability to meet theirs",
+    "by stopping all building"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Development must consider everyone, not one group.",
+    "1": "Using everything now leaves nothing for later.",
+    "2": "Brundtland idea.",
+    "3": "Development continues, but in a careful way."
+   },
+   "solution": {
+    "text": "Brundtland idea.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The SDGs were adopted in",
+   "options": [
+    "2000",
+    "1992",
+    "2030",
+    "2015"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "2000 saw the earlier Millennium Development Goals.",
+    "1": "1992 was the year of the Rio Earth Summit.",
+    "2": "2030 is the target date, not adoption.",
+    "3": "By the United Nations."
+   },
+   "solution": {
+    "text": "By the United Nations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The SDGs aim to be achieved by",
+   "options": [
+    "2030",
+    "2100",
+    "2025",
+    "2050"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Agenda 2030.",
+    "1": "This date is far beyond the agreed deadline.",
+    "2": "This is earlier than the agreed deadline.",
+    "3": "2050 is often used for climate targets, not SDGs."
+   },
+   "solution": {
+    "text": "Agenda 2030.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Clean water and sanitation is SDG",
+   "options": [
+    "1",
+    "6",
+    "13",
+    "9"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Goal 1 is about ending poverty.",
+    "1": "Goal 6.",
+    "2": "Goal 13 is climate action.",
+    "3": "Goal 9 is industry, innovation and infrastructure."
+   },
+   "solution": {
+    "text": "Goal 6.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Industry, innovation and infrastructure is SDG",
+   "options": [
+    "9",
+    "11",
+    "3",
+    "7"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Goal 9.",
+    "1": "Goal 11 is sustainable cities and communities.",
+    "2": "Goal 3 is good health and well-being.",
+    "3": "Goal 7 is affordable and clean energy."
+   },
+   "solution": {
+    "text": "Goal 9.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The three pillars of sustainability are",
+   "options": [
+    "economy, society and environment",
+    "science, sport and art",
+    "money, speed and size",
+    "air, water and fire"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Balance them.",
+    "1": "These are areas of life, not the three pillars.",
+    "2": "These are aims of a business, not pillars.",
+    "3": "These are old ideas of natural elements."
+   },
+   "solution": {
+    "text": "Balance them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Which is infrastructure?",
+   "options": [
+    "A novel",
+    "A national power grid",
+    "A football",
+    "A recipe"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A novel is a book for reading.",
+    "1": "Basic services.",
+    "2": "A football is an item of sports equipment.",
+    "3": "A recipe is a set of cooking instructions."
+   },
+   "solution": {
+    "text": "Basic services.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Life-cycle costing considers",
+   "options": [
+    "colour",
+    "brand",
+    "price only",
+    "all costs over the life of a product"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Colour is one small feature, not a life cost.",
+    "1": "The brand name does not total the costs.",
+    "2": "Price alone ignores running and repair costs.",
+    "3": "Not just purchase."
+   },
+   "solution": {
+    "text": "Not just purchase.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Neglecting maintenance usually",
+   "options": [
+    "saves money forever",
+    "improves safety",
+    "shortens the life of infrastructure",
+    "has no effect"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Small faults grow into costly failures over time.",
+    "1": "Poorly maintained equipment is more dangerous.",
+    "2": "Damage grows.",
+    "3": "Neglect clearly affects how long things last."
+   },
+   "solution": {
+    "text": "Damage grows.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A hazard is",
+   "options": [
+    "a law",
+    "a kind of profit",
+    "a safety helmet",
+    "a source of potential harm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A law is a rule, not a source of harm.",
+    "1": "Profit is a gain rather than a danger.",
+    "2": "A helmet protects against harm.",
+    "3": "Risk adds likelihood."
+   },
+   "solution": {
+    "text": "Risk adds likelihood.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Risk combines",
+   "options": [
+    "speed and weight",
+    "likelihood and severity of harm",
+    "cost and colour",
+    "age and height"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Speed and weight describe motion, not risk.",
+    "1": "Both matter.",
+    "2": "Cost and colour say nothing about harm.",
+    "3": "Age and height do not define risk in general."
+   },
+   "solution": {
+    "text": "Both matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The most effective control of a hazard is",
+   "options": [
+    "elimination",
+    "supervision only",
+    "warning signs",
+    "PPE"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Remove it.",
+    "1": "Supervision helps but leaves the hazard in place.",
+    "2": "Signs only warn people about the hazard.",
+    "3": "Protective equipment is the last resort."
+   },
+   "solution": {
+    "text": "Remove it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A guard fitted over moving parts is",
+   "options": [
+    "substitution",
+    "an engineering control",
+    "elimination",
+    "PPE"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Substitution swaps the hazard for a safer one.",
+    "1": "Physical barrier.",
+    "2": "Elimination would remove the moving parts entirely.",
+    "3": "PPE is worn by the person, not fitted on machines."
+   },
+   "solution": {
+    "text": "Physical barrier.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Safety training is",
+   "options": [
+    "an engineering control",
+    "substitution",
+    "elimination",
+    "an administrative control"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An engineering control is a physical measure.",
+    "1": "Substitution changes the material or process.",
+    "2": "Elimination removes the hazard altogether.",
+    "3": "Rules and training."
+   },
+   "solution": {
+    "text": "Rules and training.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which is personal protective equipment?",
+   "options": [
+    "A fire exit",
+    "A permit form",
+    "Safety goggles",
+    "A guard rail"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A fire exit is part of the building's design.",
+    "1": "A permit form is an administrative control.",
+    "2": "Worn by the worker.",
+    "3": "A guard rail is an engineering control."
+   },
+   "solution": {
+    "text": "Worn by the worker.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A hazard with likelihood 5 and severity 5 has score",
+   "options": [
+    "10",
+    "25",
+    "5",
+    "55"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This adds 5 and 5 instead of multiplying.",
+    "1": "5 × 5.",
+    "2": "This is just one of the two factors.",
+    "3": "This writes the two digits side by side."
+   },
+   "solution": {
+    "text": "5 × 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "After controls are put in place, the risk should be",
+   "options": [
+    "scored again",
+    "ignored",
+    "hidden",
+    "doubled"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "To check it fell.",
+    "1": "Controls may not remove all the risk, so check.",
+    "2": "Hiding a risk leaves people unprotected.",
+    "3": "Controls aim to lower the risk, not raise it."
+   },
+   "solution": {
+    "text": "To check it fell.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "Which is a soft skill?",
+   "options": [
+    "Surveying",
+    "Using a lathe",
+    "Communication",
+    "Programming"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Surveying is a technical skill of measurement.",
+    "1": "Using a lathe is a workshop skill.",
+    "2": "Working with people.",
+    "3": "Programming is a technical and digital skill."
+   },
+   "solution": {
+    "text": "Working with people.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Which is a digital skill?",
+   "options": [
+    "Public speaking",
+    "Computer-aided design",
+    "Time keeping",
+    "Filing metal"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Public speaking is a communication skill.",
+    "1": "Software.",
+    "2": "Time keeping is a personal soft skill.",
+    "3": "Filing metal is a hand workshop skill."
+   },
+   "solution": {
+    "text": "Software.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Engineering literacy is",
+   "options": [
+    "understanding how engineered things work and affect people",
+    "reading novels",
+    "only typing",
+    "memorising codes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Wider than a job.",
+    "1": "Reading novels does not explain engineered things.",
+    "2": "Typing is one small skill among many.",
+    "3": "Memorising codes is not the same as understanding."
+   },
+   "solution": {
+    "text": "Wider than a job.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Which is a professional engineering honour body in Nigeria?",
+   "options": [
+    "Nigerian Bar Association",
+    "Nigeria Medical Association",
+    "Football Federation",
+    "Nigerian Academy of Engineering"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The Bar Association is for lawyers.",
+    "1": "The Medical Association is for doctors.",
+    "2": "The Football Federation governs a sport.",
+    "3": "Leading engineers."
+   },
+   "solution": {
+    "text": "Leading engineers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A good engineering report should be",
+   "options": [
+    "vague",
+    "clear, honest and complete",
+    "exaggerated",
+    "secret from the client"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Vague reports can be misread and cause harm.",
+    "1": "People act on it.",
+    "2": "Exaggeration misleads the people who decide.",
+    "3": "The client is entitled to know the findings."
+   },
+   "solution": {
+    "text": "People act on it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Which of these is an ancient engineering work?",
+   "options": [
+    "A jet engine",
+    "The internet",
+    "The pyramids of Egypt",
+    "A smartphone"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Jet engines date from the twentieth century.",
+    "1": "The internet is a very recent development.",
+    "2": "Built long ago.",
+    "3": "Smartphones are a twenty-first century product."
+   },
+   "solution": {
+    "text": "Built long ago.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Seminars by professional societies help students to",
+   "options": [
+    "learn about practice and meet engineers",
+    "avoid all study",
+    "replace their courses",
+    "skip registration"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Career exposure.",
+    "1": "Seminars add to study and do not replace it.",
+    "2": "They do not take the place of courses.",
+    "3": "Attending them does not register anyone."
+   },
+   "solution": {
+    "text": "Career exposure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Engineers support nation-building mainly by",
+   "options": [
+    "only importing goods",
+    "providing and maintaining infrastructure and services",
+    "ignoring budgets",
+    "avoiding public work"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Imports alone build no local capacity.",
+    "1": "Development.",
+    "2": "Budgets limit what can be built and must count.",
+    "3": "Public works are where engineers serve most."
+   },
+   "solution": {
+    "text": "Development.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Where safety and cost conflict, an engineer should",
+   "options": [
+    "ignore standards",
+    "cut safety first",
+    "hide the change",
+    "not reduce safety below the required standard"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Standards set the minimum for safe work.",
+    "1": "Safety is not the first thing to cut.",
+    "2": "Hiding a change is dishonest and dangerous.",
+    "3": "Safety first."
+   },
+   "solution": {
+    "text": "Safety first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Which shows respect for the environment in design?",
+   "options": [
+    "Burning refuse",
+    "Dumping waste in rivers",
+    "Choosing recyclable materials",
+    "Wasting energy"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Burning refuse pollutes the air.",
+    "1": "Dumping in rivers poisons water used by people.",
+    "2": "Less waste.",
+    "3": "Wasting energy harms the environment."
+   },
+   "solution": {
+    "text": "Less waste.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A standard is",
+   "options": [
+    "a personal opinion",
+    "a tax",
+    "a rumour",
+    "an agreed specification that a product or practice should meet"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An opinion is not an agreed specification.",
+    "1": "A tax is money paid to government.",
+    "2": "A rumour is an unconfirmed report.",
+    "3": "SON sets many."
+   },
+   "solution": {
+    "text": "SON sets many.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Continuing professional development means",
+   "options": [
+    "never reading again",
+    "repeating first year",
+    "keeping skills current after graduation",
+    "changing names"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Skills fade and methods change without reading.",
+    "1": "It is not about repeating university years.",
+    "2": "Lifelong learning.",
+    "3": "A change of name is unrelated to skills."
+   },
+   "solution": {
+    "text": "Lifelong learning.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Public trust in engineers depends mainly on",
+   "options": [
+    "speaking loudly",
+    "competence and integrity",
+    "advertising",
+    "wealth"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Loudness says nothing about quality of work.",
+    "1": "Skill and honesty.",
+    "2": "Advertising may attract attention but not trust.",
+    "3": "Wealth does not show that work is safe."
+   },
+   "solution": {
+    "text": "Skill and honesty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which is an example of innovation?",
+   "options": [
+    "A cheaper, better water filter put into use",
+    "An unused idea in a notebook",
+    "A broken pump",
+    "A copied textbook"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "New and used.",
+    "1": "An unused idea benefits nobody yet.",
+    "2": "A broken pump solves no problem.",
+    "3": "Copying adds nothing new or improved."
+   },
+   "solution": {
+    "text": "New and used.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "An abandoned road project mainly wastes",
+   "options": [
+    "air",
+    "public money and materials",
+    "nothing",
+    "sunlight"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Air is not what an abandoned road uses up.",
+    "1": "No benefit delivered.",
+    "2": "Money and materials have clearly been spent.",
+    "3": "Sunlight is free and is not wasted by it."
+   },
+   "solution": {
+    "text": "No benefit delivered.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Which is a humane reason for a safety rule?",
+   "options": [
+    "It hides faults",
+    "It protects workers and the public",
+    "It slows work for no reason",
+    "It adds paper"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A safety rule is meant to expose faults.",
+    "1": "People matter.",
+    "2": "Good rules prevent harm and are not for delay.",
+    "3": "Paperwork is not the purpose of the rule."
+   },
+   "solution": {
+    "text": "People matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "The body responsible for product standards in Nigeria is",
+   "options": [
+    "COREN",
+    "NUC",
+    "SON",
+    "CBN"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "COREN registers engineers rather than products.",
+    "1": "NUC regulates the universities.",
+    "2": "Standards Organisation of Nigeria.",
+    "3": "CBN is the central bank."
+   },
+   "solution": {
+    "text": "Standards Organisation of Nigeria.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Goal 13 of the SDGs is about",
+   "options": [
+    "gender equality",
+    "quality education",
+    "life below water",
+    "climate action"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Gender equality is goal 5.",
+    "1": "Quality education is goal 4.",
+    "2": "Life below water is goal 14.",
+    "3": "Goal 13."
+   },
+   "solution": {
+    "text": "Goal 13.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Engineers should be objective in statements, meaning",
+   "options": [
+    "based on favouritism",
+    "always positive",
+    "based on rumour",
+    "based on facts, not personal interest"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Favouritism is the opposite of objectivity.",
+    "1": "Objective statements may be bad news.",
+    "2": "Rumours are not facts.",
+    "3": "Honesty."
+   },
+   "solution": {
+    "text": "Honesty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A compromise in design is needed because",
+   "options": [
+    "materials are free",
+    "needs such as cost, safety and performance pull in different ways",
+    "laws forbid design",
+    "engineers are careless"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Materials cost money, which forces choices.",
+    "1": "Balance.",
+    "2": "Laws set limits but do not forbid design.",
+    "3": "Careful engineers still face competing needs."
+   },
+   "solution": {
+    "text": "Balance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which is a good example of teamwork?",
+   "options": [
+    "Blaming others",
+    "Refusing advice",
+    "Working in secret",
+    "Engineers and technicians planning a repair together"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Blaming others damages trust within a team.",
+    "1": "Refusing advice wastes the team's knowledge.",
+    "2": "Secrecy stops others from helping or checking.",
+    "3": "Cadres cooperate."
+   },
+   "solution": {
+    "text": "Cadres cooperate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "An engineer finds an error in their own design after construction began. The right step is to",
+   "options": [
+    "wait for collapse",
+    "report it and correct it",
+    "hide it",
+    "delete the drawings"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Waiting risks injury and greater loss.",
+    "1": "Honesty protects people.",
+    "2": "Hiding an error breaks the duty of honesty.",
+    "3": "Deleting drawings destroys needed evidence."
+   },
+   "solution": {
+    "text": "Honesty protects people.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q62",
+   "type": "written",
+   "prompt": "Distinguish science, engineering and technology, and give one example of how each supports the others.",
+   "marks": 10,
+   "rubric": "Science explains nature, engineering designs solutions with that knowledge, technology is the resulting tools. Example: semiconductor physics let engineers design chips, which give computers that help scientists analyse data.",
+   "solution": {
+    "text": "Science explains nature, engineering designs solutions with that knowledge, technology is the resulting tools. Example: semiconductor physics let engineers design chips, which give computers that help scientists analyse data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q63",
+   "type": "written",
+   "prompt": "List the engineering cadres and state one role of each.",
+   "marks": 8,
+   "rubric": "Engineer (design and management), technologist (applying methods), technician (testing, maintenance), craftsman (skilled hands-on work).",
+   "solution": {
+    "text": "Engineer (design and management), technologist (applying methods), technician (testing, maintenance), craftsman (skilled hands-on work).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q64",
+   "type": "written",
+   "prompt": "State five duties in an engineer's code of conduct.",
+   "marks": 10,
+   "rubric": "Put public safety first, work within competence, be honest and objective, avoid conflicts of interest and bribes, respect the environment and colleagues, keep learning. Two marks each.",
+   "solution": {
+    "text": "Put public safety first, work within competence, be honest and objective, avoid conflicts of interest and bribes, respect the environment and colleagues, keep learning. Two marks each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain sustainable development and describe how one engineering project could support two SDGs.",
+   "marks": 12,
+   "rubric": "Meeting present needs without harming future ones, balancing economy, society and environment. Example: a solar water pump supports clean water (6) and clean energy (7).",
+   "solution": {
+    "text": "Meeting present needs without harming future ones, balancing economy, society and environment. Example: a solar water pump supports clean water (6) and clean energy (7).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain hazard and risk, and list the order of controls with an example of each.",
+   "marks": 12,
+   "rubric": "Hazard: source of harm; risk: likelihood and severity. Eliminate (remove the task), substitute (safer chemical), engineering (guard), administrative (training), PPE (gloves).",
+   "solution": {
+    "text": "Hazard: source of harm; risk: likelihood and severity. Eliminate (remove the task), substitute (safer chemical), engineering (guard), administrative (training), PPE (gloves).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-101-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe the roles of COREN and the Nigerian Society of Engineers.",
+   "marks": 8,
+   "rubric": "COREN registers engineering personnel and regulates practice by law. NSE is the professional society for networking, training and promoting the profession.",
+   "solution": {
+    "text": "COREN registers engineering personnel and regulates practice by law. NSE is the professional society for networking, training and promoting the profession.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
