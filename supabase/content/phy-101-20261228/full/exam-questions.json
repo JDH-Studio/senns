@@ -157,7 +157,7 @@
    "correct": 3,
    "option_explanations": {
     "0": "The sine is zero.",
-    "1": "It has no size.",
+    "1": "The size of a vector is never negative, and here it is zero.",
     "2": "This is their dot product.",
     "3": "sin 0° = 0."
    },
@@ -181,7 +181,7 @@
     "0": "W = F · s.",
     "1": "Force times time gives impulse, not work.",
     "2": "Force dotted with velocity gives power.",
-    "3": "It is not used."
+    "3": "Force dotted with momentum is not work, which needs a distance moved."
    },
    "solution": {
     "text": "W = F · s.",
@@ -334,7 +334,7 @@
    "option_explanations": {
     "0": "Only on level ground.",
     "1": "This is along the slope.",
-    "2": "This is not correct.",
+    "2": "Resolving the weight at right angles to the slope gives cos θ, not tan θ.",
     "3": "It balances the part of weight into the slope."
    },
    "solution": {
@@ -422,7 +422,7 @@
    "option_explanations": {
     "0": "It goes with v².",
     "1": "It depends on speed.",
-    "2": "This is not correct.",
+    "2": "This doubles the 3 instead of squaring it.",
     "3": "It goes with the square."
    },
    "solution": {
@@ -464,7 +464,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "The square root was left out.",
+    "0": "This is only g × h. Speed comes from √(2gh).",
     "1": "v² = 2 × 10 × 20 = 400.",
     "2": "This is double the speed given by √(2gh).",
     "3": "This uses 5 m."
@@ -576,7 +576,7 @@
    "option_explanations": {
     "0": "The momentum is shared by the larger total mass.",
     "1": "Momentum is not lost.",
-    "2": "This is not correct.",
+    "2": "This divides 4 by 2, but the total mass moving is 4 kg.",
     "3": "4 ÷ 4 = 1."
    },
    "solution": {
@@ -665,7 +665,7 @@
     "0": "Internal forces cancel in pairs.",
     "1": "Internal forces cancel.",
     "2": "Outside forces do change its motion.",
-    "3": "It is a single point."
+    "3": "The parts are treated together, as one total mass at one point."
    },
    "solution": {
     "text": "Internal forces cancel.",
@@ -707,7 +707,7 @@
    "correct": 0,
    "option_explanations": {
     "0": "v = rω.",
-    "1": "This is not correct.",
+    "1": "This uses 0.25 m, half the radius, instead of 0.5 m.",
     "2": "This divides 8 by 0.5 instead of multiplying.",
     "3": "This adds the radius to the angular speed."
    },
@@ -772,7 +772,7 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "This is not torque.",
+    "0": "This is the unit of angular momentum, not torque.",
     "1": "This is a spring constant.",
     "2": "This is mass moment.",
     "3": "Force times distance."
@@ -839,7 +839,7 @@
    "correct": 3,
    "option_explanations": {
     "0": "This uses the ratio of masses upside down.",
-    "1": "This is not correct.",
+    "1": "Here the 30 kg child's moment would be 90, three times too large.",
     "2": "A heavier child must sit closer to balance.",
     "3": "20 × 1.5 = 30 × 1."
    },
@@ -904,7 +904,7 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "This divides I by the angular speed.",
+    "0": "This divides the angular speed by I instead of multiplying.",
     "1": "This wrongly squares the angular speed.",
     "2": "This adds the two values.",
     "3": "Iω."

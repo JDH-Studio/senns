@@ -1226,7 +1226,7 @@
     "option_explanations": {
      "0": "That would change the speed.",
      "1": "It changes the direction.",
-     "2": "This is not the case.",
+     "2": "The velocity turns inwards, so the acceleration cannot point outwards.",
      "3": "Not for a level circle."
     }
    },
