@@ -5,20 +5,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Lesson } from "@semms/api";
 import { splitLessonIntoSteps } from "@/lib/lesson-steps";
 import { normalizeNoteBlocks } from "@/lib/lesson-note-blocks";
-import { spokenLesson } from "@/lib/spoken-lesson";
+import { bestVoice, spokenLesson } from "@/lib/spoken-lesson";
 
 const RATES = [1, 1.25, 1.5, 0.8];
 const RATE_KEY = "senns:listen-speed";
 
-/** A clear English voice, Nigerian or British first. Null lets the phone choose. */
-function pickVoice() {
-  const voices = window.speechSynthesis.getVoices().filter((voice) => /^en/i.test(voice.lang));
-  for (const lang of ["en-NG", "en-GB"]) {
-    const match = voices.find((voice) => voice.lang.replace("_", "-") === lang);
-    if (match) return match;
-  }
-  return voices.find((voice) => voice.default) ?? null;
-}
+/** A little under the device's normal pace, which is easier to follow. */
+const PACE = 0.95;
+/** Online voices that did not work on this visit, for example with no network. */
+const broken = new Set<string>();
 
 /** Reads the lesson aloud with the device's own voice. No sound files are downloaded. */
 export function useLessonVoice(lesson: Lesson) {
@@ -31,14 +26,17 @@ export function useLessonVoice(lesson: Lesson) {
   const [failed, setFailed] = useState(false);
   // Goes up on every stop, so the end event of a stopped piece is not taken for a finished one.
   const run = useRef(0);
+  const wait = useRef(0);
 
   const stop = useCallback(() => {
     run.current += 1;
+    window.clearTimeout(wait.current);
     window.speechSynthesis?.cancel();
     setPlaying(false);
   }, []);
   const playFrom = useCallback((from: number, speed: number) => {
     const current = ++run.current;
+    window.clearTimeout(wait.current);
     window.speechSynthesis.cancel();
     setFailed(false);
     setOpen(true);
@@ -49,12 +47,16 @@ export function useLessonVoice(lesson: Lesson) {
       setIndex(at);
       if (at > from && parts[at - 1]?.page !== part.page) document.getElementById(`reader-page-${part.page}`)?.scrollIntoView();
       const words = new SpeechSynthesisUtterance(part.text);
-      const voice = pickVoice();
+      const voice = bestVoice(window.speechSynthesis.getVoices().filter((item) => !broken.has(item.name)));
       if (voice) words.voice = voice;
       words.lang = voice?.lang ?? "en-GB";
-      words.rate = speed;
-      words.onend = () => { if (run.current === current) say(at + 1); };
-      words.onerror = () => { if (run.current === current) { setPlaying(false); setFailed(true); } };
+      words.rate = speed * PACE;
+      words.onend = () => { if (run.current === current) wait.current = window.setTimeout(() => say(at + 1), part.pause / speed); };
+      words.onerror = () => {
+        if (run.current !== current) return;
+        if (voice && !voice.localService) { broken.add(voice.name); say(at); return; }
+        setPlaying(false); setFailed(true);
+      };
       window.speechSynthesis.speak(words);
     };
     say(from);
@@ -73,7 +75,7 @@ export function useLessonVoice(lesson: Lesson) {
         playFrom(0, speed);
       }
     }, 0);
-    return () => { window.clearTimeout(timer); run.current += 1; if (has) window.speechSynthesis.cancel(); };
+    return () => { window.clearTimeout(timer); window.clearTimeout(wait.current); run.current += 1; if (has) window.speechSynthesis.cancel(); };
   }, [playFrom]);
 
   const move = (to: number) => {

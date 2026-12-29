@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { spokenLesson, spokenText } from "./spoken-lesson.ts";
+import { bestVoice, spokenFormula, spokenLesson, spokenText } from "./spoken-lesson.ts";
 
 test("maths is said in words", () => {
   assert.equal(spokenText("\\(x^2 + 3 = \\frac{a}{b}\\)"), "x squared plus 3 equals a over b");
@@ -15,5 +15,19 @@ test("long text is cut into short pieces and nothing is lost", () => {
 });
 test("decimal numbers stay together and pages are kept", () => {
   const parts = spokenLesson("T", [{ blocks: [{ type: "paragraph", text: "It is 2.5 metres long." }] }, { blocks: [{ type: "list", items: ["One", "Two"] }] }]);
-  assert.deepEqual(parts, [{ page: 0, text: "T" }, { page: 0, text: "It is 2.5 metres long." }, { page: 1, text: "One" }, { page: 1, text: "Two" }]);
+  assert.deepEqual(parts.map(({ page, text }) => ({ page, text })), [{ page: 0, text: "T." }, { page: 0, text: "It is 2.5 metres long." }, { page: 1, text: "One." }, { page: 1, text: "Two." }]);
+});
+test("nested roots, functions and Greek letters are not lost", () => {
+  assert.equal(spokenFormula("R=\\sqrt{A^{2}+B^{2}},\\qquad \\tan\\theta=\\frac{B}{A}"), "R equals the square root of A squared plus B squared, tan theta equals B over A");
+  assert.equal(spokenFormula("p=\\rho g h"), "p equals rho g h");
+});
+test("a formula is said before its note", () => {
+  const parts = spokenLesson("T", [{ blocks: [{ type: "equation", expression: "c=\\frac{n}{V}", reading: "V in litres." }] }]);
+  assert.deepEqual(parts.slice(1).map((part) => part.text).join(" "), "c equals n over V. V in litres.");
+});
+test("the better voice wins, and novelty voices are never used", () => {
+  const voices = [{ name: "Zarvox", lang: "en-US" }, { name: "Daniel (compact)", lang: "en-GB" }, { name: "Google UK English Female", lang: "en-GB" }, { name: "Ezinne Online (Natural)", lang: "en-NG" }, { name: "Amelie Premium", lang: "fr-FR" }];
+  assert.equal(bestVoice(voices).name, "Ezinne Online (Natural)");
+  assert.equal(bestVoice(voices.slice(0, 3)).name, "Google UK English Female");
+  assert.equal(bestVoice(voices.slice(0, 1)), null);
 });
