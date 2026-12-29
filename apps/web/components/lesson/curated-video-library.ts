@@ -3435,6 +3435,51 @@ const SOURCES: Record<string, { youtube_id: string; title: string; start_seconds
   "Sexual and other serious offences against the person": [
     { youtube_id: "IYWh6g2Xj8k", title: "\"Consent Can Be Withdrawn\": The Legal Truth About Rape in Nigeria | You & The Law | Ogtv Abeokuta" },
   ],
+  "Safety and good practice in the biochemistry practical": [
+    { youtube_id: "_X6cCpONibE", title: "General Safety in Laboratory | Workplace Safety and Health Council" },
+  ],
+  "Measuring volumes with pipettes and micropipettes": [
+    { youtube_id: "BNCu1Nk8CdA", title: "Using a micropipette - Proper technique" },
+  ],
+  "Preparing solutions and dilutions": [
+    { youtube_id: "MG86IFZi_XM", title: "How to Dilute a Solution | Carolina Science" },
+  ],
+  "Using a pH meter and preparing a buffer": [
+    { youtube_id: "jdmHjFp_35I", title: "Acid-Base Equilibria and Buffer Solutions | Professor Dave Explains" },
+  ],
+  "Colorimetry and the Beer-Lambert law": [
+    { youtube_id: "rllHziqWlgU", title: "Beer Lambert's Law, Absorbance & Transmittance - Spectrophotometry, Basic Introduction" },
+  ],
+  "Standard curves and protein estimation": [
+    { youtube_id: "Ool9Vair-O0", title: "BSA Protein Standard Curve - Bradford Assay" },
+  ],
+  "General and reducing tests for sugars": [
+    { youtube_id: "5BkPVT1-nwc", title: "A-level BIOCHEMICAL TESTS- test for starch, reducing sugars, non-reducing sugars, proteins, lipids | Miss Estruch Biology" },
+  ],
+  "Tests that tell carbohydrates apart": [
+    { youtube_id: "6J2i5amtpcs", title: "Carbohydrates lab tests : Molich , Iodine , Fehling , Benedict , Barfoed , seliwanoff" },
+  ],
+  "Tests and chemical constants of lipids": [
+    { youtube_id: "fju6l4nrhks", title: "Fats and Oils: Saponification Value, Iodine Value" },
+  ],
+  "Colour tests for amino acids and proteins": [
+    { youtube_id: "wmhmAESv72E", title: "Qualitative Analysis of Amino Acids - Amrita University | Amrita Vlab" },
+  ],
+  "Precipitation and denaturation of proteins": [
+    { youtube_id: "AmMzLI0YVck", title: "Protein Precipitation (UPDATED)" },
+  ],
+  "Extracting and testing nucleic acids": [
+    { youtube_id: "VlG8OAac8WM", title: "How to extract DNA from fruit" },
+  ],
+  "Paper and thin layer chromatography": [
+    { youtube_id: "ChWwcPh_lKw", title: "Paper chromatography: Separation and identification of amino acids" },
+  ],
+  "Electrophoresis and centrifugation": [
+    { youtube_id: "lDWL_EEhReo", title: "Protein Isolation (Electrophoresis, Isoelectric Focusing, Chromatography) & Protein Analysis 🧐 🧪 | Medicosis Perfectionalis" },
+  ],
+  "Enzyme assays with salivary amylase": [
+    { youtube_id: "1Fa2sSIt4_I", title: "Effect of temperature on digestion of starch by amylase" },
+  ],
 };
 export function curatedVideosForLesson(title: string): LessonVideo[] {
   return (SOURCES[title.trim()] ?? []).map((v) => ({
