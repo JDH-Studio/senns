@@ -1,0 +1,1424 @@
+{
+ "id": "get-207-exam-questions",
+ "courseCode": "GET 207",
+ "courseLabel": "Applied Mechanics",
+ "kind": "practice",
+ "title": "GET 207 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GET 207",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "get-207-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Force is a",
+   "options": [
+    "pure number",
+    "form of energy",
+    "scalar quantity",
+    "vector quantity"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It has units of newtons.",
+    "1": "Energy is measured in joules.",
+    "2": "A scalar has size only.",
+    "3": "It has size and direction."
+   },
+   "solution": {
+    "text": "It has size and direction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Forces of 6 N and 8 N act at right angles. The resultant is",
+   "options": [
+    "10 N",
+    "48 N",
+    "2 N",
+    "14 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pythagoras.",
+    "1": "This multiplies the sizes.",
+    "2": "This subtracts them as if opposite.",
+    "3": "This adds the sizes as if they were parallel."
+   },
+   "solution": {
+    "text": "Pythagoras.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The vertical component of 40 N at 30 degrees above the horizontal is",
+   "options": [
+    "34.6 N",
+    "40 N",
+    "20 N",
+    "10 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the horizontal component.",
+    "1": "The whole force is not vertical.",
+    "2": "40 sin 30.",
+    "3": "This divides by four."
+   },
+   "solution": {
+    "text": "40 sin 30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Two 10 N forces act in the same direction along one line. Their resultant is",
+   "options": [
+    "20 N",
+    "14.1 N",
+    "100 N",
+    "0 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They add.",
+    "1": "That is for forces at right angles.",
+    "2": "This multiplies the sizes.",
+    "3": "That would need opposite directions."
+   },
+   "solution": {
+    "text": "They add.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The moment of a force about a point is",
+   "options": [
+    "force divided by distance",
+    "force plus distance",
+    "force times perpendicular distance",
+    "mass times velocity"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That gives a force per length.",
+    "1": "The units cannot be added.",
+    "2": "Turning effect.",
+    "3": "Mass times velocity is momentum, not a moment."
+   },
+   "solution": {
+    "text": "Turning effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "A 40 N force acts at right angles 0.5 m from a pivot. The moment is",
+   "options": [
+    "80 N m",
+    "20 N m",
+    "40.5 N m",
+    "10 N m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides force by distance.",
+    "1": "F d.",
+    "2": "This adds force and distance.",
+    "3": "This takes half of the correct value."
+   },
+   "solution": {
+    "text": "F d.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A couple consists of",
+   "options": [
+    "two forces in the same direction",
+    "equal, opposite, non-collinear parallel forces",
+    "equal forces along one line in opposite directions",
+    "a single force"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Their resultant would not be zero.",
+    "1": "Pure turning effect.",
+    "2": "These cancel with no turning effect.",
+    "3": "One force is not a couple."
+   },
+   "solution": {
+    "text": "Pure turning effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The moment of a couple of 30 N forces 0.4 m apart is",
+   "options": [
+    "6 N m",
+    "12 N m",
+    "75 N m",
+    "24 N m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This halves the distance.",
+    "1": "F d.",
+    "2": "This divides force by distance.",
+    "3": "This counts both forces separately."
+   },
+   "solution": {
+    "text": "F d.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The number of independent equilibrium equations for a plane rigid body is",
+   "options": [
+    "2",
+    "1",
+    "6",
+    "3"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is for a particle.",
+    "1": "Force and moment equations are both needed.",
+    "2": "That is for three dimensions.",
+    "3": "Two forces, one moment."
+   },
+   "solution": {
+    "text": "Two forces, one moment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A fixed support in a plane provides",
+   "options": [
+    "two force components only",
+    "two force components and a moment",
+    "a moment only",
+    "one force only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a pin support.",
+    "1": "It resists all movement.",
+    "2": "It also resists translation.",
+    "3": "That is a roller."
+   },
+   "solution": {
+    "text": "It resists all movement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "A 5 m beam on simple supports carries 1000 N at its middle. Each reaction is",
+   "options": [
+    "200 N",
+    "1000 N",
+    "5000 N",
+    "500 N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides load by span.",
+    "1": "The two supports share the load.",
+    "2": "This multiplies load by span.",
+    "3": "Symmetry."
+   },
+   "solution": {
+    "text": "Symmetry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "A beam of 6 m has 900 N at 2 m from support A. The reaction at B is",
+   "options": [
+    "600 N",
+    "150 N",
+    "300 N",
+    "450 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the reaction at A.",
+    "1": "This uses the wrong distance ratio.",
+    "2": "900 x 2 / 6.",
+    "3": "That assumes a central load."
+   },
+   "solution": {
+    "text": "900 x 2 / 6.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "In an ideal truss, members carry",
+   "options": [
+    "axial forces only",
+    "no force at all",
+    "torsion",
+    "bending moments only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pin joints, joint loads.",
+    "1": "Loads must be carried.",
+    "2": "Members are not twisted.",
+    "3": "Pins cannot transmit moments."
+   },
+   "solution": {
+    "text": "Pin joints, joint loads.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A truss member found to have a negative force, assuming tension, is in",
+   "options": [
+    "torsion",
+    "tension",
+    "shear",
+    "compression"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A truss member is not being twisted.",
+    "1": "A positive value would show tension.",
+    "2": "The member carries axial force.",
+    "3": "Sign convention."
+   },
+   "solution": {
+    "text": "Sign convention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The method of joints treats each joint as",
+   "options": [
+    "a support",
+    "a particle in equilibrium",
+    "a moving mass",
+    "a rigid beam"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Only some joints are supports.",
+    "1": "Two equations.",
+    "2": "The truss is at rest.",
+    "3": "A joint is treated as a point."
+   },
+   "solution": {
+    "text": "Two equations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Friction on a surface acts",
+   "options": [
+    "downward always",
+    "in the direction of motion",
+    "normal to the surface",
+    "along the surface, opposing relative motion"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It depends on the surfaces.",
+    "1": "Friction acts against motion rather than with it.",
+    "2": "That is the normal reaction.",
+    "3": "Tangential."
+   },
+   "solution": {
+    "text": "Tangential.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The maximum static friction is",
+   "options": [
+    "mu_s / N",
+    "mu_s N",
+    "N / mu_s",
+    "mu_s A N"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Friction rises with normal force.",
+    "1": "Coulomb.",
+    "2": "This inverts the relation.",
+    "3": "Apparent area does not enter."
+   },
+   "solution": {
+    "text": "Coulomb.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "A 500 N block on level ground with mu = 0.2 needs a horizontal force to start of",
+   "options": [
+    "10 N",
+    "100 N",
+    "500 N",
+    "2500 N"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is ten times too small.",
+    "1": "0.2 x 500.",
+    "2": "That is the weight, not the friction.",
+    "3": "This divides weight by mu."
+   },
+   "solution": {
+    "text": "0.2 x 500.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The angle of repose satisfies",
+   "options": [
+    "tan theta = mu_s",
+    "cos theta = mu_s",
+    "sin theta = mu_s",
+    "theta = mu_s degrees"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Incline.",
+    "1": "This is not the balance.",
+    "2": "The ratio includes cosine.",
+    "3": "The coefficient is a tangent, not an angle."
+   },
+   "solution": {
+    "text": "Incline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A 100 N block rests on a 30 degree incline. The component of weight down the plane is",
+   "options": [
+    "86.6 N",
+    "57.7 N",
+    "100 N",
+    "50 N"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the normal component.",
+    "1": "This uses the tangent.",
+    "2": "The whole weight is vertical.",
+    "3": "W sin 30."
+   },
+   "solution": {
+    "text": "W sin 30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The centroid of a rectangle is",
+   "options": [
+    "outside the area",
+    "at the midpoint of the base",
+    "at its geometric centre",
+    "at one corner"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is inside for a rectangle.",
+    "1": "It must be mid height too.",
+    "2": "Symmetry.",
+    "3": "The area lies to one side."
+   },
+   "solution": {
+    "text": "Symmetry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "A triangle of height 9 cm has its centroid above the base at",
+   "options": [
+    "3 cm",
+    "4.5 cm",
+    "6 cm",
+    "9 cm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "h/3.",
+    "1": "That is for a rectangle.",
+    "2": "That is measured from the apex.",
+    "3": "That is the apex."
+   },
+   "solution": {
+    "text": "h/3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "When finding a centroid, a hole is treated as",
+   "options": [
+    "a positive area",
+    "a negative area",
+    "having no effect",
+    "a force"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A hole takes material away from the area.",
+    "1": "Subtract it.",
+    "2": "It changes the centroid.",
+    "3": "It is an area."
+   },
+   "solution": {
+    "text": "Subtract it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Parts of 2 cm^2 at x = 1 and 8 cm^2 at x = 6 give x bar of",
+   "options": [
+    "5 cm",
+    "7 cm",
+    "3.5 cm",
+    "50 cm"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Weighted average.",
+    "1": "This adds the positions.",
+    "2": "That is the simple average of positions.",
+    "3": "This omits division by total area."
+   },
+   "solution": {
+    "text": "Weighted average.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The second moment of area of a rectangle about its centroidal axis is",
+   "options": [
+    "b h^3 / 3",
+    "b h / 2",
+    "b h^3 / 12",
+    "b^3 h / 3"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is about the base.",
+    "1": "That is the area of a triangle.",
+    "2": "Standard.",
+    "3": "The depth must be cubed."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Doubling the depth of a rectangular beam, with width unchanged, multiplies I by",
+   "options": [
+    "4",
+    "16",
+    "2",
+    "8"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That would be square of depth.",
+    "1": "The power is three.",
+    "2": "That would be linear in depth.",
+    "3": "h cubed."
+   },
+   "solution": {
+    "text": "h cubed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "I about a parallel axis d from the centroid is",
+   "options": [
+    "I_c + A d",
+    "I_c d^2",
+    "I_c + A d^2",
+    "I_c - A d^2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The distance is squared.",
+    "1": "The area term is added.",
+    "2": "Parallel axis.",
+    "3": "The centroidal value is the minimum."
+   },
+   "solution": {
+    "text": "Parallel axis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The radius of gyration is",
+   "options": [
+    "A over I",
+    "the square root of I over A",
+    "I times A",
+    "the square root of I times A"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This inverts the ratio.",
+    "1": "Definition.",
+    "2": "The units would be wrong.",
+    "3": "This is dimensionally wrong."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Velocity is the rate of change of",
+   "options": [
+    "distance squared",
+    "displacement",
+    "force",
+    "acceleration"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No such definition exists.",
+    "1": "ds/dt.",
+    "2": "Force is not the quantity here.",
+    "3": "Acceleration is the rate of velocity."
+   },
+   "solution": {
+    "text": "ds/dt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A body starting from rest at 4 m/s^2 travels in 5 s",
+   "options": [
+    "10 m",
+    "50 m",
+    "20 m",
+    "100 m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This halves a t.",
+    "1": "half a t^2.",
+    "2": "This multiplies a by t only.",
+    "3": "This omits the half."
+   },
+   "solution": {
+    "text": "half a t^2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A car brakes from 30 m/s to rest at 5 m/s^2. The stopping distance is",
+   "options": [
+    "6 m",
+    "45 m",
+    "180 m",
+    "90 m"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides speed by deceleration, which gives time.",
+    "1": "This halves the correct value.",
+    "2": "This omits the factor of two.",
+    "3": "v^2 = u^2 + 2as."
+   },
+   "solution": {
+    "text": "v^2 = u^2 + 2as.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "A ball is thrown up at 20 m/s (g = 10). The maximum height is",
+   "options": [
+    "40 m",
+    "20 m",
+    "2 m",
+    "200 m"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This omits the factor of two.",
+    "1": "u^2 / 2g.",
+    "2": "This divides u by g.",
+    "3": "This multiplies u by g."
+   },
+   "solution": {
+    "text": "u^2 / 2g.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "The path of a projectile without air resistance is",
+   "options": [
+    "a straight line",
+    "a circle",
+    "a hyperbola",
+    "a parabola"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Gravity curves the path into a parabola.",
+    "1": "Gravity is constant in direction.",
+    "2": "It is not this curve.",
+    "3": "Uniform x, accelerated y."
+   },
+   "solution": {
+    "text": "Uniform x, accelerated y.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "For level ground, projectile range is greatest at",
+   "options": [
+    "90 degrees",
+    "45 degrees",
+    "30 degrees",
+    "60 degrees"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It then lands where launched.",
+    "1": "sin 90.",
+    "2": "That gives less than the maximum.",
+    "3": "That gives less than the maximum."
+   },
+   "solution": {
+    "text": "sin 90.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A car moving in a circle at steady speed has",
+   "options": [
+    "acceleration along the tangent only",
+    "acceleration away from the centre",
+    "no acceleration",
+    "acceleration towards the centre"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That would change speed.",
+    "1": "The acceleration points towards the centre instead.",
+    "2": "The direction of velocity changes all the time.",
+    "3": "Direction changes."
+   },
+   "solution": {
+    "text": "Direction changes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "A wheel of radius 0.5 m turns at 10 rad/s. The rim speed is",
+   "options": [
+    "5 m/s",
+    "20 m/s",
+    "10.5 m/s",
+    "50 m/s"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "omega r.",
+    "1": "This divides omega by r.",
+    "2": "This adds the numbers.",
+    "3": "This misplaces the decimal."
+   },
+   "solution": {
+    "text": "omega r.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The instantaneous centre of a wheel rolling without slip is at",
+   "options": [
+    "the wheel centre",
+    "infinity",
+    "the top of the wheel",
+    "the point of contact with the ground"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The centre is moving.",
+    "1": "That would be pure translation.",
+    "2": "That has the greatest speed.",
+    "3": "Zero velocity."
+   },
+   "solution": {
+    "text": "Zero velocity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Newton's third law concerns",
+   "options": [
+    "conservation of energy",
+    "force equals mass times acceleration",
+    "equal and opposite forces on different bodies",
+    "zero acceleration without force"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is another principle.",
+    "1": "That is the second law.",
+    "2": "Action and reaction.",
+    "3": "That is the first law."
+   },
+   "solution": {
+    "text": "Action and reaction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A 2 kg mass accelerating at 6 m/s^2 has resultant force",
+   "options": [
+    "12 N",
+    "36 N",
+    "3 N",
+    "8 N"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "F = ma.",
+    "1": "This squares the acceleration.",
+    "2": "This divides a by m.",
+    "3": "This adds the values."
+   },
+   "solution": {
+    "text": "F = ma.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The weight of a 70 kg person where g = 9.81 is about",
+   "options": [
+    "70 N",
+    "687 N",
+    "7.1 N",
+    "343 N"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This answer leaves out the value of g.",
+    "1": "mg.",
+    "2": "This divides mass by g.",
+    "3": "This halves the answer."
+   },
+   "solution": {
+    "text": "mg.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A 1000 kg car takes a 50 m radius bend at 10 m/s. The centripetal force is",
+   "options": [
+    "5000 N",
+    "200 N",
+    "2000 N",
+    "20000 N"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This halves the mass times the speed.",
+    "1": "This omits squaring the speed.",
+    "2": "m v^2 / r.",
+    "3": "This divides by 5 instead of 50."
+   },
+   "solution": {
+    "text": "m v^2 / r.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Work done by a force perpendicular to the motion is",
+   "options": [
+    "negative F s",
+    "zero",
+    "equal to F s",
+    "half F s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is for opposite direction.",
+    "1": "cos 90.",
+    "2": "That is for a parallel force.",
+    "3": "No factor of half applies."
+   },
+   "solution": {
+    "text": "cos 90.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A 10 N force moves a body 3 m along its line. The work done is",
+   "options": [
+    "13 J",
+    "3.33 J",
+    "7 J",
+    "30 J"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This adds the numbers.",
+    "1": "This divides force by distance.",
+    "2": "This subtracts one number from the other.",
+    "3": "F s."
+   },
+   "solution": {
+    "text": "F s.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A 4 kg body moving at 5 m/s has kinetic energy",
+   "options": [
+    "20 J",
+    "100 J",
+    "50 J",
+    "10 J"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is mass times speed.",
+    "1": "This omits the half.",
+    "2": "half m v^2.",
+    "3": "This forgets to square the speed."
+   },
+   "solution": {
+    "text": "half m v^2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A spring of stiffness 200 N/m stretched 0.1 m stores",
+   "options": [
+    "1 J",
+    "2 J",
+    "20 J",
+    "10 J"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "half k x^2.",
+    "1": "This omits the half.",
+    "2": "This is k times x.",
+    "3": "This uses k x over two."
+   },
+   "solution": {
+    "text": "half k x^2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "A pump does 6000 J of work in 20 s. Its power is",
+   "options": [
+    "5980 W",
+    "0.0033 W",
+    "120000 W",
+    "300 W"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This subtracts time from work.",
+    "1": "This divides time by work.",
+    "2": "This multiplies work by time.",
+    "3": "W/t."
+   },
+   "solution": {
+    "text": "W/t.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Momentum of a 5 kg body at 3 m/s is",
+   "options": [
+    "15 kg m/s",
+    "8 kg m/s",
+    "22.5 kg m/s",
+    "1.7 kg m/s"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "mv.",
+    "1": "This adds mass and speed.",
+    "2": "That is the kinetic energy in joules.",
+    "3": "This divides mass by speed."
+   },
+   "solution": {
+    "text": "mv.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A force of 20 N acts for 4 s. The impulse is",
+   "options": [
+    "24 N s",
+    "80 N s",
+    "5 N s",
+    "16 N s"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This adds the two numbers together.",
+    "1": "F t.",
+    "2": "This divides force by time.",
+    "3": "This subtracts one number from the other."
+   },
+   "solution": {
+    "text": "F t.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "A 2 kg ball at 3 m/s hits a 4 kg ball at rest and they stick. The speed after is",
+   "options": [
+    "0.5 m/s",
+    "3 m/s",
+    "2 m/s",
+    "1 m/s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This divides speed by total mass.",
+    "1": "Speed falls when mass is added.",
+    "2": "This uses the struck ball's mass in place of the other.",
+    "3": "6 over 6."
+   },
+   "solution": {
+    "text": "6 over 6.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "In an elastic collision",
+   "options": [
+    "only momentum is conserved",
+    "neither is conserved",
+    "momentum and kinetic energy are conserved",
+    "only kinetic energy is conserved"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Momentum alone being conserved describes an inelastic collision.",
+    "1": "Momentum is always conserved without external forces.",
+    "2": "Definition.",
+    "3": "Momentum is also conserved."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The coefficient of restitution for a perfectly elastic impact is",
+   "options": [
+    "0",
+    "infinity",
+    "0.5",
+    "1"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That means the bodies stick.",
+    "1": "It cannot exceed one.",
+    "2": "That is partly elastic.",
+    "3": "Separation equals approach."
+   },
+   "solution": {
+    "text": "Separation equals approach.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "A skater pulling in the arms spins faster because of conservation of",
+   "options": [
+    "mass",
+    "charge",
+    "angular momentum",
+    "linear momentum"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Mass does not change the spin rate.",
+    "1": "No electricity is involved.",
+    "2": "I omega constant.",
+    "3": "The motion is rotation."
+   },
+   "solution": {
+    "text": "I omega constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "D'Alembert's principle adds",
+   "options": [
+    "an inertia force of -ma",
+    "a friction force",
+    "a buoyancy force",
+    "a new mass"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Dynamic equilibrium.",
+    "1": "Friction is a real force, not the added one.",
+    "2": "That is fluid statics.",
+    "3": "No mass is added."
+   },
+   "solution": {
+    "text": "Dynamic equilibrium.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The principle of transmissibility says a force on a rigid body",
+   "options": [
+    "changes size when moved",
+    "may be moved anywhere",
+    "must act at the centre",
+    "may be moved along its line of action"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Magnitude does not change.",
+    "1": "A couple would then be needed.",
+    "2": "It may act anywhere on its line.",
+    "3": "Same external effect."
+   },
+   "solution": {
+    "text": "Same external effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Lami's theorem applies to",
+   "options": [
+    "any number of forces",
+    "three concurrent coplanar forces in equilibrium",
+    "forces on moving bodies only",
+    "parallel forces only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is for three.",
+    "1": "Sine rule form.",
+    "2": "It is for equilibrium.",
+    "3": "They must be concurrent."
+   },
+   "solution": {
+    "text": "Sine rule form.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "A two-force member in equilibrium has forces that are",
+   "options": [
+    "of different sizes",
+    "equal and parallel in the same direction",
+    "at right angles",
+    "equal, opposite and collinear"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They must be equal.",
+    "1": "They would not balance.",
+    "2": "They could not cancel.",
+    "3": "Along the joining line."
+   },
+   "solution": {
+    "text": "Along the joining line.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "The polar moment of area of a plane section equals",
+   "options": [
+    "I_x divided by I_y",
+    "I_x - I_y",
+    "I_x + I_y",
+    "I_x times I_y"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is not a ratio.",
+    "1": "The two second moments are added together.",
+    "2": "Perpendicular axis.",
+    "3": "It is a sum."
+   },
+   "solution": {
+    "text": "Perpendicular axis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Kinetic friction is usually",
+   "options": [
+    "zero",
+    "much larger than static",
+    "independent of normal force",
+    "a little less than limiting static friction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Sliding surfaces still resist.",
+    "1": "It is normally smaller.",
+    "2": "It is proportional to N.",
+    "3": "Sliding."
+   },
+   "solution": {
+    "text": "Sliding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "A uniformly distributed load on a beam can be replaced for reactions by its total acting at",
+   "options": [
+    "the middle of the loaded length",
+    "the support",
+    "one end",
+    "one third from an end"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Centroid.",
+    "1": "It would then add no moment.",
+    "2": "That changes the moments.",
+    "3": "That is for a triangular load."
+   },
+   "solution": {
+    "text": "Centroid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Efficiency of a machine is",
+   "options": [
+    "output minus input",
+    "input over output",
+    "input times output",
+    "useful output over input"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is a difference, not efficiency.",
+    "1": "This exceeds one for losses.",
+    "2": "It is a ratio.",
+    "3": "Ratio."
+   },
+   "solution": {
+    "text": "Ratio.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Angular speed of 120 rev/min in rad/s is about",
+   "options": [
+    "2",
+    "19.1",
+    "12.6",
+    "754"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is revolutions per second.",
+    "1": "This divides 120 by 2 pi.",
+    "2": "4 pi.",
+    "3": "This multiplies by 2 pi without dividing by 60."
+   },
+   "solution": {
+    "text": "4 pi.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q62",
+   "type": "written",
+   "prompt": "Draw a free body diagram and solve a beam with two loads for its reactions.",
+   "marks": 10,
+   "rubric": "All forces, moments about a support, check with vertical sum.",
+   "solution": {
+    "text": "All forces, moments about a support, check with vertical sum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q63",
+   "type": "written",
+   "prompt": "Explain the method of joints and the method of sections.",
+   "marks": 10,
+   "rubric": "Reactions first, equilibrium at joints or cut sections, zero force members.",
+   "solution": {
+    "text": "Reactions first, equilibrium at joints or cut sections, zero force members.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q64",
+   "type": "written",
+   "prompt": "State the laws of dry friction and solve a block on an incline.",
+   "marks": 12,
+   "rubric": "Static and kinetic friction, angle of repose, equations along and normal to plane.",
+   "solution": {
+    "text": "Static and kinetic friction, angle of repose, equations along and normal to plane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q65",
+   "type": "written",
+   "prompt": "Find the centroid and second moment of area of a T section.",
+   "marks": 12,
+   "rubric": "Composite areas, parallel axis theorem, table of values.",
+   "solution": {
+    "text": "Composite areas, parallel axis theorem, table of values.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q66",
+   "type": "written",
+   "prompt": "Derive or use the equations of projectile motion.",
+   "marks": 10,
+   "rubric": "Separate horizontal and vertical motion, range and maximum height.",
+   "solution": {
+    "text": "Separate horizontal and vertical motion, range and maximum height.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-207-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain conservation of momentum and energy in collisions.",
+   "marks": 10,
+   "rubric": "Impulse, momentum, elastic and inelastic, restitution.",
+   "solution": {
+    "text": "Impulse, momentum, elastic and inelastic, restitution.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

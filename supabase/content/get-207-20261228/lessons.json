@@ -1,0 +1,1374 @@
+[
+ {
+  "logical_key": "get207-m1-l1-20261228",
+  "course_code": "GET 207",
+  "module_position": 1,
+  "module_title": "Forces and moments",
+  "lesson_position": 1,
+  "title": "Forces as vectors",
+  "objective": "Resolve and combine forces.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What a force is"
+   },
+   {
+    "type": "paragraph",
+    "text": "A force is a push or pull, described by its size, direction and point of application. It is a vector, measured in newtons. Forces whose lines of action meet at a point are concurrent; forces in one plane are coplanar. A rigid body is a model that does not deform, so only the line of action matters for its overall equilibrium, the principle of transmissibility."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Components and resultants"
+   },
+   {
+    "type": "paragraph",
+    "text": "A force F at angle theta to the x axis has components Fx = F cos theta and Fy = F sin theta. To add forces, add their components: Rx is the sum of Fx and Ry the sum of Fy. The resultant has magnitude square root of (Rx squared + Ry squared) and direction with tan of the angle equal to Ry/Rx. Check the signs to place the angle in the right quadrant."
+   },
+   {
+    "type": "paragraph",
+    "text": "Two forces may also be added with the parallelogram law: R squared = P squared + Q squared + 2PQ cos a, where a is the angle between them. When three concurrent coplanar forces are in equilibrium, Lami's theorem says each force is proportional to the sine of the angle between the other two. Vectors must be added by direction and size, never by size alone, unless they act along the same line."
+   },
+   {
+    "type": "worked_example",
+    "title": "Resultant",
+    "problem": "Forces of 3 N and 4 N act at right angles. What is the resultant?",
+    "steps": [
+     {
+      "calculation": "R=\\sqrt{3^{2}+4^{2}}=5\\ \\text{N}",
+      "explanation": "Perpendicular components add by Pythagoras."
+     }
+    ],
+    "answer": "\\text{5 N}"
+   },
+   {
+    "type": "paragraph",
+    "text": "In engineering drawings and calculations, state the direction with every answer. A resultant of 5 N means little unless it is said to act, for example, at 53 degrees above the positive x axis. A quick scale sketch of the vectors is a useful check that the computed size and angle are sensible."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Draw the axes first and take care with negative components."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A 20 N force at 30 degrees to the horizontal has horizontal component",
+    "options": [
+     "10 N",
+     "17.3 N",
+     "20 N",
+     "34.6 N"
+    ],
+    "correct_index": 1,
+    "explanation": "It is 20 times cos 30.",
+    "option_explanations": {
+     "0": "That is the vertical component.",
+     "1": "It is 20 times cos 30.",
+     "2": "The whole force is not horizontal.",
+     "3": "The component cannot exceed the force."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Forces are vectors that are resolved into components and added."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unit of force?",
+    "back": "Newton.",
+    "tag": "focus"
+   },
+   {
+    "front": "x component?",
+    "back": "F cos theta.",
+    "tag": "focus"
+   },
+   {
+    "front": "y component?",
+    "back": "F sin theta.",
+    "tag": "focus"
+   },
+   {
+    "front": "Lines meeting at a point?",
+    "back": "Concurrent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Three force equilibrium rule?",
+    "back": "Lami's theorem.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m1-l2-20261228",
+  "course_code": "GET 207",
+  "module_position": 1,
+  "module_title": "Forces and moments",
+  "lesson_position": 2,
+  "title": "Moments and couples",
+  "objective": "Calculate turning effects.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Moment of a force"
+   },
+   {
+    "type": "paragraph",
+    "text": "The moment of a force about a point is the force times the perpendicular distance from the point to the line of action: M = F d, in newton metres. It measures the tendency to turn. Choose anticlockwise as positive and keep that choice throughout."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Varignon and couples"
+   },
+   {
+    "type": "paragraph",
+    "text": "Varignon's theorem says that the moment of a force about a point equals the sum of the moments of its components about that point. It is often easier to take components than to find a perpendicular distance."
+   },
+   {
+    "type": "paragraph",
+    "text": "A couple is a pair of equal and opposite parallel forces whose lines of action do not coincide. Its resultant force is zero, but it tends to turn the body. The moment of a couple is F times the perpendicular distance between the lines, and it is the same about every point, so it is a free vector."
+   },
+   {
+    "type": "paragraph",
+    "text": "A force can be moved from one point to another if a couple equal to its moment about the new point is added. A system of coplanar forces can be reduced to a single force at a chosen point together with a couple. When the resultant force is not zero, it can also be placed on one line where the couple is absorbed. Moments are used to find reactions of beams and forces in levers, spanners and linkages."
+   },
+   {
+    "type": "worked_example",
+    "title": "Spanner",
+    "problem": "A 50 N force acts at right angles 0.3 m from a bolt. What is the moment?",
+    "steps": [
+     {
+      "calculation": "M=Fd=50\\times 0.3=15\\ \\text{N m}",
+      "explanation": "Use the perpendicular distance."
+     }
+    ],
+    "answer": "\\text{15 N m}"
+   },
+   {
+    "type": "paragraph",
+    "text": "The principle of moments states that for a body in equilibrium the sum of clockwise moments about any point equals the sum of anticlockwise moments. A balanced beam balance and a see-saw are familiar examples, where a smaller force farther from the pivot balances a larger one close to it."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Couple",
+    "text": "Its moment is the same about any point."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The resultant force of a couple is",
+    "options": [
+     "twice one force",
+     "zero",
+     "the moment of one force",
+     "equal to one force"
+    ],
+    "correct_index": 1,
+    "explanation": "The forces are equal and opposite.",
+    "option_explanations": {
+     "0": "The two forces are opposite.",
+     "1": "The forces are equal and opposite.",
+     "2": "A moment is not a force.",
+     "3": "They cancel each other."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Moments measure turning; couples turn without a resultant force."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Moment formula?",
+    "back": "F times perpendicular distance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit?",
+    "back": "N m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Varignon?",
+    "back": "Moment of force equals sum of component moments.",
+    "tag": "focus"
+   },
+   {
+    "front": "Couple resultant?",
+    "back": "Zero force.",
+    "tag": "focus"
+   },
+   {
+    "front": "Couple moment depends on point?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m2-l1-20261228",
+  "course_code": "GET 207",
+  "module_position": 2,
+  "module_title": "Equilibrium and friction",
+  "lesson_position": 1,
+  "title": "Equilibrium of rigid bodies",
+  "objective": "Draw free body diagrams and apply equilibrium.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conditions"
+   },
+   {
+    "type": "paragraph",
+    "text": "A rigid body at rest or moving with constant velocity is in equilibrium. In a plane this requires three independent equations: sum of Fx = 0, sum of Fy = 0 and sum of moments = 0 about any point. In three dimensions there are six."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Free body diagrams and supports"
+   },
+   {
+    "type": "paragraph",
+    "text": "A free body diagram shows the body isolated from its surroundings with all external forces and couples, including its weight acting at the centre of gravity. A smooth surface gives a force normal to the surface. A roller support gives one force perpendicular to the track. A pin or hinge gives two force components. A fixed or built-in support gives two force components and a moment. A cable can only pull along its length."
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose the moment point where several unknown forces act, so that they drop out of the equation. A two-force member in equilibrium has its forces equal, opposite and along the line joining the points. A structure is statically determinate when equilibrium equations are enough to find all unknowns; with too many unknowns it is statically indeterminate and needs deformation conditions."
+   },
+   {
+    "type": "worked_example",
+    "title": "Beam",
+    "problem": "A 4 m simply supported beam carries 600 N at 1 m from the left support. What is the right support reaction?",
+    "steps": [
+     {
+      "calculation": "R_{B}=\\frac{600\\times 1}{4}=150\\ \\text{N}",
+      "explanation": "Take moments about the left support."
+     }
+    ],
+    "answer": "\\text{150 N}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Solve in an orderly way: draw the diagram, choose axes and a sign convention, write the moment equation first where it removes unknowns, then use the force equations. Finally, check the answer with a moment equation about a different point, which should also give zero."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Diagram first",
+    "text": "Draw every external force before writing equations."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A pin support in a plane can provide",
+    "options": [
+     "only a vertical force",
+     "horizontal and vertical force components",
+     "a moment only",
+     "two forces and a moment"
+    ],
+    "correct_index": 1,
+    "explanation": "It does not resist rotation.",
+    "option_explanations": {
+     "0": "It also resists horizontal movement.",
+     "1": "It does not resist rotation.",
+     "2": "A pin lets the body rotate, giving no moment.",
+     "3": "That describes a fixed support."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Equilibrium needs zero net force and zero net moment, found from a free body diagram."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Equations in a plane?",
+    "back": "Three.",
+    "tag": "focus"
+   },
+   {
+    "front": "Roller reaction?",
+    "back": "One force normal to the track.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fixed support gives?",
+    "back": "Two forces and a moment.",
+    "tag": "focus"
+   },
+   {
+    "front": "Weight acts at?",
+    "back": "Centre of gravity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Too many unknowns?",
+    "back": "Statically indeterminate.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m2-l2-20261228",
+  "course_code": "GET 207",
+  "module_position": 2,
+  "module_title": "Equilibrium and friction",
+  "lesson_position": 2,
+  "title": "Simple structures and machine parts",
+  "objective": "Analyse pin-jointed trusses.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Trusses"
+   },
+   {
+    "type": "paragraph",
+    "text": "A truss is a structure of straight members joined at their ends. Ideal trusses have frictionless pins and loads applied only at joints, so each member carries only an axial force, tension or compression."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Methods"
+   },
+   {
+    "type": "paragraph",
+    "text": "First find the support reactions from the whole truss. In the method of joints, take each joint as a particle and apply sum of Fx and sum of Fy equal to zero, starting where only two unknown forces meet. In the method of sections, cut the truss through not more than three members whose forces are unknown, then apply the three equilibrium equations to one part; moments about the point where two cut members meet give the third force directly."
+   },
+   {
+    "type": "paragraph",
+    "text": "Some members carry no force. If two non-collinear members meet at an unloaded joint, both are zero force members. If three members meet at an unloaded joint and two are collinear, the third carries no force. Assume tension in every unknown member; a negative answer shows compression. Triangulated shapes are rigid, which is why trusses use triangles. Machine parts such as levers, shafts and linkages are analysed with the same free body method, separating each part and applying action and reaction at the joints."
+   },
+   {
+    "type": "worked_example",
+    "title": "Zero force",
+    "problem": "Two members that are not in line meet at a joint with no load or support. What force do they carry?",
+    "steps": [
+     {
+      "calculation": "\\text{no third force can balance either}",
+      "explanation": "Both must be zero for equilibrium."
+     }
+    ],
+    "answer": "\\text{zero}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Trusses are used in roofs, bridges and towers because straight members carrying only axial force use material efficiently. Members in compression must also be checked for buckling, so long slender struts may need to be heavier than ties that carry the same size of force in tension."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sign",
+    "text": "Assumed tension; negative means compression."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The method of sections cuts members so that",
+    "options": [
+     "any number of unknowns appear",
+     "no more than three unknown forces appear",
+     "the supports are removed",
+     "only zero force members remain"
+    ],
+    "correct_index": 1,
+    "explanation": "A planar body gives three equations.",
+    "option_explanations": {
+     "0": "Only three equations are available.",
+     "1": "A planar body gives three equations.",
+     "2": "The support reactions are still needed for equilibrium.",
+     "3": "The cut is chosen for the unknowns."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Trusses are solved joint by joint or section by section."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Members carry?",
+    "back": "Axial force only.",
+    "tag": "focus"
+   },
+   {
+    "front": "Method of joints uses?",
+    "back": "Two equations per joint.",
+    "tag": "focus"
+   },
+   {
+    "front": "Method of sections limit?",
+    "back": "Three unknowns.",
+    "tag": "focus"
+   },
+   {
+    "front": "Negative assumed tension?",
+    "back": "Compression.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rigid shape?",
+    "back": "Triangle.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m2-l3-20261228",
+  "course_code": "GET 207",
+  "module_position": 2,
+  "module_title": "Equilibrium and friction",
+  "lesson_position": 3,
+  "title": "Dry friction",
+  "objective": "Apply Coulomb's laws of friction.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nature of friction"
+   },
+   {
+    "type": "paragraph",
+    "text": "Friction is the force that resists relative motion between surfaces in contact. It acts along the surface, opposite to the impending or actual motion. Static friction adjusts to balance the applied force up to a maximum, F_max = mu_s N, where N is the normal reaction and mu_s the coefficient of static friction."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Laws and angles"
+   },
+   {
+    "type": "paragraph",
+    "text": "Once sliding occurs, kinetic friction is F = mu_k N, with mu_k usually a little smaller than mu_s. To a good approximation, friction is independent of the apparent contact area and, for kinetic friction, of sliding speed within moderate ranges."
+   },
+   {
+    "type": "paragraph",
+    "text": "The angle of friction phi is the angle between the resultant contact force and the normal at the point of slipping, with tan phi = mu_s. A body on a rough incline just begins to slide when the slope angle equals this angle, the angle of repose."
+   },
+   {
+    "type": "paragraph",
+    "text": "On an incline of angle theta, the weight component along the plane is W sin theta and the normal force is W cos theta. Friction is useful in brakes, clutches, belts and walking, and a nuisance in bearings, where lubrication reduces it. A common mistake is to set friction equal to mu N when the body is not about to slip; then it equals only what equilibrium requires. Also check whether a block will tip before it slides."
+   },
+   {
+    "type": "worked_example",
+    "title": "Limit",
+    "problem": "A 200 N block rests on a level floor with mu_s = 0.3. What horizontal force starts it moving?",
+    "steps": [
+     {
+      "calculation": "F=\\mu_{s}N=0.3\\times 200=60\\ \\text{N}",
+      "explanation": "The normal force equals the weight on a level floor."
+     }
+    ],
+    "answer": "\\text{60 N}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Typical coefficients depend strongly on the materials and their condition, so tables give only estimates. Dry steel on steel behaves very differently from the same metals with a film of oil. Rolling resistance is much smaller than sliding friction, which explains the usefulness of wheels and ball bearings."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Not always maximum",
+    "text": "Static friction is only as large as needed."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A block on an incline just starts to slide when the angle satisfies",
+    "options": [
+     "sin theta = mu",
+     "tan theta = mu_s",
+     "cos theta = mu",
+     "theta = 90 degrees"
+    ],
+    "correct_index": 1,
+    "explanation": "The ratio of the weight components gives this.",
+    "option_explanations": {
+     "0": "The ratio is sine over cosine.",
+     "1": "The ratio of the weight components gives this.",
+     "2": "This is not the condition.",
+     "3": "Sliding occurs well before that."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Friction opposes motion; limiting static friction is mu N."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Maximum static friction?",
+    "back": "mu_s N.",
+    "tag": "focus"
+   },
+   {
+    "front": "Kinetic friction?",
+    "back": "mu_k N.",
+    "tag": "focus"
+   },
+   {
+    "front": "Angle of repose?",
+    "back": "tan phi = mu_s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Depends on apparent area?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal on incline?",
+    "back": "W cos theta.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m3-l1-20261228",
+  "course_code": "GET 207",
+  "module_position": 3,
+  "module_title": "Areas and their moments",
+  "lesson_position": 1,
+  "title": "First moment of area and centroids",
+  "objective": "Locate centroids of areas.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "First moment"
+   },
+   {
+    "type": "paragraph",
+    "text": "The first moment of an area about an axis is the sum of each small area times its distance from the axis. The centroid is the point where the area could be considered concentrated: x bar = sum of A_i x_i / sum of A_i, and similarly for y bar. The first moment about an axis through the centroid is zero."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Standard shapes and composites"
+   },
+   {
+    "type": "paragraph",
+    "text": "The centroid of a rectangle is at the middle. A triangle's centroid is one third of the height from its base. A semicircle's centroid lies 4r / (3 pi) from its diameter. An area with a line of symmetry has its centroid on that line."
+   },
+   {
+    "type": "paragraph",
+    "text": "For composite shapes, divide the area into simple parts, note each area and centroid from a reference axis, and use the formula. A hole or cut out is treated as a negative area. A table of part, area, x, y, Ax and Ay keeps the work clear."
+   },
+   {
+    "type": "paragraph",
+    "text": "The centre of gravity of a uniform body of constant thickness coincides with the centroid of its area. For general bodies it is found by weighting each part by its weight. Centroids are needed to place self weight on diagrams, to find the neutral axis of a beam and to find resultants of distributed loads: a uniform load acts at the middle of its length, and a triangular load at one third from its heavy end."
+   },
+   {
+    "type": "worked_example",
+    "title": "Composite",
+    "problem": "An L shape is made of a 4 cm^2 part with centroid at x = 1 cm and a 6 cm^2 part with centroid at x = 3 cm. What is x bar?",
+    "steps": [
+     {
+      "calculation": "\\bar x=\\frac{4\\times1+6\\times3}{4+6}=2.2\\ \\text{cm}",
+      "explanation": "Weight each x by its area."
+     }
+    ],
+    "answer": "\\text{2.2 cm}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A practical check is that the centroid of a composite shape must lie within the limits of the parts, and closer to the larger part. If a calculated value falls outside the outline for a shape without holes, look for a sign error or a wrong reference distance."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Symmetry",
+    "text": "The centroid lies on any axis of symmetry."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The centroid of a triangle is at what height above the base",
+    "options": [
+     "half the height",
+     "one third of the height",
+     "two thirds of the height",
+     "at the base"
+    ],
+    "correct_index": 1,
+    "explanation": "The area is larger near the base.",
+    "option_explanations": {
+     "0": "That is for a rectangle.",
+     "1": "The area is larger near the base.",
+     "2": "That is measured from the apex.",
+     "3": "The area extends upwards."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The centroid comes from first moments, with holes counted as negative areas."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "x bar?",
+    "back": "Sum of Ax over sum of A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Triangle centroid?",
+    "back": "h/3 from base.",
+    "tag": "focus"
+   },
+   {
+    "front": "Semicircle centroid?",
+    "back": "4r over 3 pi.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hole is treated as?",
+    "back": "Negative area.",
+    "tag": "focus"
+   },
+   {
+    "front": "Uniform load acts at?",
+    "back": "Mid length.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m3-l2-20261228",
+  "course_code": "GET 207",
+  "module_position": 3,
+  "module_title": "Areas and their moments",
+  "lesson_position": 2,
+  "title": "Second moment of area",
+  "objective": "Calculate second moments of area.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definition"
+   },
+   {
+    "type": "paragraph",
+    "text": "The second moment of area about an axis is I = integral of y squared dA, where y is the distance from the axis. It has units of length to the fourth power and measures how the area is spread about the axis, which governs bending stiffness of beams."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Formulas and theorems"
+   },
+   {
+    "type": "paragraph",
+    "text": "For a rectangle of width b and depth h about its centroidal axis parallel to b, I = b h^3 / 12; about its base it is b h^3 / 3. For a circle about a diameter, I = pi d^4 / 64, and its polar moment about the centre is pi d^4 / 32. For a triangle about its centroidal axis parallel to the base, I = b h^3 / 36."
+   },
+   {
+    "type": "paragraph",
+    "text": "The parallel axis theorem says I = I_c + A d^2, where I_c is about the centroidal axis and d the distance between axes. It is used to combine parts of a built up section. The perpendicular axis theorem for a plane area says the polar moment J equals I_x + I_y. The radius of gyration k is the square root of I/A."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because I depends strongly on distance, material far from the neutral axis resists bending most, which explains the shape of I beams. A deeper section is much stiffer than a wider one of the same area."
+   },
+   {
+    "type": "worked_example",
+    "title": "Rectangle",
+    "problem": "A rectangle 6 cm wide and 10 cm deep bends about its centroidal axis. What is I?",
+    "steps": [
+     {
+      "calculation": "I=\\frac{bh^{3}}{12}=\\frac{6\\times 10^{3}}{12}=500\\ \\text{cm}^{4}",
+      "explanation": "Cube the depth, not the width."
+     }
+    ],
+    "answer": "\\text{500 cm to the fourth}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Always state the axis, since the same section has different values about different axes. A plank laid flat bends far more than the same plank stood on its edge, because standing it on edge puts more of the material far from the neutral axis, and the depth is cubed."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Depth",
+    "text": "Doubling the depth multiplies I by eight."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The parallel axis theorem is",
+    "options": [
+     "I = I_c times A d",
+     "I = I_c + A d^2",
+     "I = I_c - A d^2",
+     "I = A d"
+    ],
+    "correct_index": 1,
+    "explanation": "The squared distance times area is added.",
+    "option_explanations": {
+     "0": "The two terms are added, not multiplied.",
+     "1": "The squared distance times area is added.",
+     "2": "The centroidal value is the smallest.",
+     "3": "It needs the square of d."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Second moments measure how area is spread and are shifted with the parallel axis theorem."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Rectangle centroidal I?",
+    "back": "b h^3 / 12.",
+    "tag": "focus"
+   },
+   {
+    "front": "Circle I?",
+    "back": "pi d^4 / 64.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel axis?",
+    "back": "Ic + Ad^2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Radius of gyration?",
+    "back": "Root of I/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Units of I?",
+    "back": "Length to the fourth.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m4-l1-20261228",
+  "course_code": "GET 207",
+  "module_position": 4,
+  "module_title": "Kinematics",
+  "lesson_position": 1,
+  "title": "Kinematics of particles",
+  "objective": "Describe straight and curved motion.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Quantities"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kinematics describes motion without asking what causes it. Displacement is change of position, velocity is its rate of change, v = ds/dt, and acceleration is a = dv/dt. All three are vectors. Speed is the size of velocity."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Equations and curves"
+   },
+   {
+    "type": "paragraph",
+    "text": "For constant acceleration: v = u + at, s = ut + half a t^2 and v^2 = u^2 + 2as. These apply only when acceleration is constant; otherwise use calculus. The area under a velocity time graph is displacement, and its slope is acceleration."
+   },
+   {
+    "type": "paragraph",
+    "text": "Falling freely near the earth's surface, neglecting air resistance, a body accelerates downward at g, about 9.81 m/s^2. A projectile has constant horizontal velocity and uniform vertical acceleration, so the two motions are treated separately. For a launch speed u at angle theta on level ground, the range is u^2 sin 2 theta / g and is greatest at 45 degrees."
+   },
+   {
+    "type": "paragraph",
+    "text": "In curved motion the acceleration has a tangential part, which changes speed, and a normal part v^2 / r towards the centre, which changes direction. So a car going round a bend at steady speed is still accelerating. Relative velocity of B with respect to A is vB minus vA, found by vector subtraction."
+   },
+   {
+    "type": "worked_example",
+    "title": "Acceleration",
+    "problem": "A car starts from rest and reaches 20 m/s in 8 s. What is its acceleration?",
+    "steps": [
+     {
+      "calculation": "a=\\frac{v-u}{t}=\\frac{20-0}{8}=2.5\\ \\text{m/s}^{2}",
+      "explanation": "Change in velocity over time."
+     }
+    ],
+    "answer": "\\text{2.5 m/s squared}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose a positive direction and give every quantity its sign. For a ball thrown upwards with up taken as positive, the acceleration is minus g throughout the flight, including at the top, and the velocity is positive on the way up and negative on the way down."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Constant only",
+    "text": "The three equations need constant acceleration."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At the top of a projectile's path the acceleration is",
+    "options": [
+     "zero",
+     "g downwards",
+     "g upwards",
+     "horizontal"
+    ],
+    "correct_index": 1,
+    "explanation": "Only gravity acts, neglecting air.",
+    "option_explanations": {
+     "0": "Gravity still acts on it.",
+     "1": "Only gravity acts, neglecting air.",
+     "2": "Gravity acts towards the earth.",
+     "3": "There is no horizontal force."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Motion is described by displacement, velocity and acceleration, in components if curved."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "v =?",
+    "back": "ds/dt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Area under v-t graph?",
+    "back": "Displacement.",
+    "tag": "focus"
+   },
+   {
+    "front": "Range is greatest at?",
+    "back": "45 degrees.",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal acceleration?",
+    "back": "v^2/r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Relative velocity of B to A?",
+    "back": "vB - vA.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m4-l2-20261228",
+  "course_code": "GET 207",
+  "module_position": 4,
+  "module_title": "Kinematics",
+  "lesson_position": 2,
+  "title": "Plane motion of rigid bodies",
+  "objective": "Describe translation, rotation and general motion.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Types"
+   },
+   {
+    "type": "paragraph",
+    "text": "A rigid body in plane motion may translate, rotate about a fixed axis, or do both. In translation every line stays parallel to itself and all points have the same velocity. In rotation each point moves in a circle about the axis."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Angular quantities and general motion"
+   },
+   {
+    "type": "paragraph",
+    "text": "Angular displacement theta, angular velocity omega = d theta / dt and angular acceleration alpha = d omega / dt follow equations like those for straight motion when alpha is constant. A point at radius r has speed v = omega r, tangential acceleration alpha r and normal acceleration omega^2 r. One revolution per minute is 2 pi / 60 radians per second."
+   },
+   {
+    "type": "paragraph",
+    "text": "General plane motion combines translation of a chosen point with rotation about it: the velocity of B equals the velocity of A plus omega times AB, acting perpendicular to AB. The instantaneous centre of zero velocity is a point about which the body is momentarily rotating; velocities of all points are perpendicular to lines from it and proportional to distance."
+   },
+   {
+    "type": "paragraph",
+    "text": "For a wheel rolling without slipping, the point of contact with the ground is the instantaneous centre, so the centre moves at v = omega R and the top of the wheel moves at 2v. These ideas are used in linkages, gears and mechanisms such as the slider crank of an engine."
+   },
+   {
+    "type": "worked_example",
+    "title": "Speed",
+    "problem": "A wheel rotates at 300 rev/min. What is its angular velocity?",
+    "steps": [
+     {
+      "calculation": "\\omega=\\frac{2\\pi\\times 300}{60}=31.4\\ \\text{rad/s}",
+      "explanation": "Convert revolutions to radians per second."
+     }
+    ],
+    "answer": "\\text{about 31.4 rad/s}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gears in mesh have equal speeds at their pitch points, so the angular speeds are in inverse ratio to their radii or numbers of teeth. A small driving gear turning a large one gives a lower speed and a larger torque, which is the principle of a reduction gearbox."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Contact",
+    "text": "A rolling wheel's contact point is momentarily at rest."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For a wheel rolling without slipping at centre speed v, the top point moves at",
+    "options": [
+     "v",
+     "2v",
+     "zero",
+     "v/2"
+    ],
+    "correct_index": 1,
+    "explanation": "It is twice as far from the contact point.",
+    "option_explanations": {
+     "0": "The centre moves at v.",
+     "1": "It is twice as far from the contact point.",
+     "2": "The contact point has zero speed.",
+     "3": "The top is farther from the contact."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plane motion is translation, rotation or both, often simplified with an instantaneous centre."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Rim speed?",
+    "back": "omega r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal acceleration?",
+    "back": "omega^2 r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rev per min to rad/s?",
+    "back": "Multiply by 2 pi over 60.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rolling contact point speed?",
+    "back": "Zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Top of rolling wheel?",
+    "back": "2v.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m5-l1-20261228",
+  "course_code": "GET 207",
+  "module_position": 5,
+  "module_title": "Kinetics",
+  "lesson_position": 1,
+  "title": "Newton's laws and dynamics",
+  "objective": "Apply the second law to particles and bodies.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The laws"
+   },
+   {
+    "type": "paragraph",
+    "text": "First: a body stays at rest or in uniform motion unless a resultant force acts. Second: the resultant force equals the rate of change of momentum, so for constant mass F = ma. Third: forces between two bodies are equal and opposite and act on different bodies."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Using them"
+   },
+   {
+    "type": "paragraph",
+    "text": "Draw a free body diagram, choose axes, and write sum of F = ma in each direction. Mass is measured in kilograms and weight W = mg in newtons. Connected bodies with a light inextensible cord share the same magnitude of acceleration, and the tension is the same throughout a cord over a smooth light pulley."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an accelerating lift, a person's apparent weight is m(g + a) when accelerating up and m(g - a) when accelerating down."
+   },
+   {
+    "type": "paragraph",
+    "text": "For circular motion at steady speed the resultant towards the centre is m v^2 / r. This is not an extra force but the job done by whatever real forces act, such as friction on a car or tension in a string."
+   },
+   {
+    "type": "paragraph",
+    "text": "For a rigid body rotating about a fixed axis, the sum of moments equals I alpha, where I is the mass moment of inertia about the axis. D'Alembert's principle treats a dynamic problem like a static one by adding an inertia force of -ma, which is useful in machine analysis."
+   },
+   {
+    "type": "worked_example",
+    "title": "Lift",
+    "problem": "A 60 kg person is in a lift accelerating upwards at 2 m/s^2. What force does the floor exert (g = 9.81)?",
+    "steps": [
+     {
+      "calculation": "N=m(g+a)=60\\times 11.81\\approx 708.6\\ \\text{N}",
+      "explanation": "Add the acceleration to g."
+     }
+    ],
+    "answer": "\\text{about 709 N}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Be careful to distinguish mass from weight. Mass measures the resistance of a body to acceleration and is the same everywhere, while weight depends on the local value of g. A force of one newton gives a mass of one kilogram an acceleration of one metre per second squared."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Different bodies",
+    "text": "Action and reaction never cancel on one body."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A 10 kg body with a resultant force of 50 N accelerates at",
+    "options": [
+     "500 m/s^2",
+     "5 m/s^2",
+     "0.2 m/s^2",
+     "40 m/s^2"
+    ],
+    "correct_index": 1,
+    "explanation": "F over m.",
+    "option_explanations": {
+     "0": "This multiplies force by mass.",
+     "1": "F over m.",
+     "2": "This divides mass by force.",
+     "3": "This subtracts mass from force."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Forces cause acceleration according to Newton's laws."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Second law form?",
+    "back": "F = ma.",
+    "tag": "focus"
+   },
+   {
+    "front": "Weight?",
+    "back": "mg.",
+    "tag": "focus"
+   },
+   {
+    "front": "Apparent weight going up faster?",
+    "back": "m(g+a).",
+    "tag": "focus"
+   },
+   {
+    "front": "Centripetal resultant?",
+    "back": "mv^2/r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rotation equation?",
+    "back": "Sum of moments = I alpha.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m5-l2-20261228",
+  "course_code": "GET 207",
+  "module_position": 5,
+  "module_title": "Kinetics",
+  "lesson_position": 2,
+  "title": "Work, energy and power",
+  "objective": "Use work and energy principles.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Work and energy"
+   },
+   {
+    "type": "paragraph",
+    "text": "Work is done when a force moves its point of application: W = F s cos theta, in joules. A force at right angles to the motion does no work. Kinetic energy is half m v^2, and for rotation half I omega^2. Gravitational potential energy is mgh, and a spring stores half k x^2."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The principles"
+   },
+   {
+    "type": "paragraph",
+    "text": "The work-energy theorem states that the net work done on a body equals the change in its kinetic energy. When only conservative forces such as gravity and springs do work, mechanical energy is conserved: kinetic plus potential energy stays constant. Friction converts mechanical energy into heat, so it must be accounted as work lost."
+   },
+   {
+    "type": "paragraph",
+    "text": "Power is the rate of doing work, P = dW/dt = F v, in watts; rotational power is torque times angular velocity. Efficiency is useful output over input."
+   },
+   {
+    "type": "paragraph",
+    "text": "Energy methods are often quicker than force methods when the question relates speed and distance and does not ask for time. State the reference level for potential energy and keep it throughout. For a body sliding down a smooth incline through vertical drop h from rest, the speed is square root of 2gh, the same as for free fall, regardless of the slope."
+   },
+   {
+    "type": "worked_example",
+    "title": "Speed",
+    "problem": "A 2 kg body falls 5 m from rest, neglecting air (g = 9.81). What is its speed?",
+    "steps": [
+     {
+      "calculation": "v=\\sqrt{2gh}=\\sqrt{2\\times9.81\\times5}\\approx 9.9\\ \\text{m/s}",
+      "explanation": "Equate mgh and half m v squared."
+     }
+    ],
+    "answer": "\\text{about 9.9 m/s}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Power ratings matter in choosing motors and pumps. A small motor can lift a heavy load if it does so slowly, but the same work done quickly needs more power. A kilowatt is one thousand joules each second, and input power exceeds useful output by the losses."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Perpendicular",
+    "text": "A normal force does no work on a sliding body."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Kinetic energy of a body is doubled in speed. Its energy is",
+    "options": [
+     "doubled",
+     "four times as large",
+     "unchanged",
+     "halved"
+    ],
+    "correct_index": 1,
+    "explanation": "It is half m v squared.",
+    "option_explanations": {
+     "0": "Energy depends on speed squared.",
+     "1": "It is half m v squared.",
+     "2": "Energy depends on speed.",
+     "3": "Energy rises with speed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Work changes energy; conserved energy gives speeds without finding time."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Work formula?",
+    "back": "F s cos theta.",
+    "tag": "focus"
+   },
+   {
+    "front": "Kinetic energy?",
+    "back": "half m v^2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Spring energy?",
+    "back": "half k x^2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Power?",
+    "back": "F v.",
+    "tag": "focus"
+   },
+   {
+    "front": "Friction does what to mechanical energy?",
+    "back": "Reduces it.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ },
+ {
+  "logical_key": "get207-m5-l3-20261228",
+  "course_code": "GET 207",
+  "module_position": 5,
+  "module_title": "Kinetics",
+  "lesson_position": 3,
+  "title": "Impulse and momentum",
+  "objective": "Use momentum and collisions.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Momentum"
+   },
+   {
+    "type": "paragraph",
+    "text": "Linear momentum is mass times velocity, p = mv, a vector in kg m/s. The impulse of a force is its integral over time, or force times time if constant, and equals the change of momentum: F t = mv - mu. Spreading a collision over a longer time reduces the average force, which is the idea behind air bags and crumple zones."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conservation and collisions"
+   },
+   {
+    "type": "paragraph",
+    "text": "If no external resultant force acts on a system, its total momentum is conserved. This holds in collisions and explosions because internal forces cancel in pairs."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an elastic collision kinetic energy is also conserved. In an inelastic collision some kinetic energy becomes heat, sound or deformation; in a perfectly inelastic collision the bodies stick together. The coefficient of restitution e is the relative speed of separation divided by the relative speed of approach, with e = 1 for perfectly elastic and e = 0 for sticking."
+   },
+   {
+    "type": "paragraph",
+    "text": "Angular momentum is I omega for a rotating body, and it is conserved when no external moment acts, which is why a spinning skater speeds up on pulling in the arms. Always choose a positive direction and include signs on velocities, because momentum is a vector. In two dimensions conserve each component separately."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stick",
+    "problem": "A 3 kg trolley at 4 m/s hits and sticks to a 1 kg trolley at rest. What is the common speed?",
+    "steps": [
+     {
+      "calculation": "v=\\frac{3\\times 4}{3+1}=3\\ \\text{m/s}",
+      "explanation": "Conserve momentum."
+     }
+    ],
+    "answer": "\\text{3 m/s}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A gun recoils because the momentum of the bullet forward is balanced by the momentum of the gun backward, the total being zero before firing. Since the gun has much more mass than the bullet, its recoil speed is much smaller, though its momentum has the same size."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Opposite directions get opposite signs."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a perfectly inelastic collision",
+    "options": [
+     "kinetic energy is conserved",
+     "momentum is conserved and the bodies move together",
+     "momentum is lost",
+     "both bodies stop always"
+    ],
+    "correct_index": 1,
+    "explanation": "They stick after impact.",
+    "option_explanations": {
+     "0": "Some kinetic energy is lost.",
+     "1": "They stick after impact.",
+     "2": "Momentum is still conserved.",
+     "3": "They move with a common velocity."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Impulse changes momentum, and momentum is conserved without external forces."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Momentum?",
+    "back": "mv.",
+    "tag": "focus"
+   },
+   {
+    "front": "Impulse equals?",
+    "back": "Change in momentum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Elastic means?",
+    "back": "Kinetic energy conserved.",
+    "tag": "focus"
+   },
+   {
+    "front": "Restitution for sticking?",
+    "back": "0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Angular momentum?",
+    "back": "I omega.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 207"
+ }
+]
