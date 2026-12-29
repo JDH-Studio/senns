@@ -1,0 +1,1163 @@
+[
+ {
+  "logical_key": "get101-m1-l1-20261228",
+  "course_code": "GET 101",
+  "module_position": 1,
+  "module_title": "Science, engineering and technology",
+  "lesson_position": 1,
+  "title": "Science, engineering and technology",
+  "objective": "Tell the three apart and see how they feed each other.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meanings"
+   },
+   {
+    "type": "paragraph",
+    "text": "Science seeks to understand nature through observation and experiment. Engineering uses that knowledge, with mathematics and judgement, to design solutions to human needs. Technology is the tools, processes and systems that result."
+   },
+   {
+    "type": "paragraph",
+    "text": "They support one another: better instruments help science, and new science makes new engineering possible. Innovation is putting a new or improved idea to use."
+   },
+   {
+    "type": "worked_example",
+    "title": "Sorting examples",
+    "problem": "Classify: studying why metals corrode; designing a rust-proof bridge; the welding machine.",
+    "steps": [
+     {
+      "calculation": "\\text{study} \\rightarrow \\text{science}",
+      "explanation": "Understanding."
+     },
+     {
+      "calculation": "\\text{design} \\rightarrow \\text{engineering}",
+      "explanation": "Solving a need."
+     },
+     {
+      "calculation": "\\text{machine} \\rightarrow \\text{technology}",
+      "explanation": "A tool."
+     }
+    ],
+    "answer": "\\text{science, engineering, technology}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Mobile money",
+    "text": "Banking by phone is an innovation that joins electronics, software and finance."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is mainly engineering?",
+    "options": [
+     "Discovering a new particle",
+     "Designing a water supply for a town",
+     "A finished hammer",
+     "Counting stars"
+    ],
+    "correct_index": 1,
+    "explanation": "Using knowledge to meet a need.",
+    "option_explanations": {
+     "0": "That is science.",
+     "1": "Using knowledge to meet a need.",
+     "2": "That is a tool.",
+     "3": "Observation."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Science explains, engineering designs, technology is what we use."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does science seek?",
+    "back": "Understanding of nature.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does engineering do?",
+    "back": "Designs solutions.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is technology?",
+    "back": "Tools, processes and systems.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is innovation?",
+    "back": "Putting a new idea to use.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do science and engineering help each other?",
+    "back": "Yes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m1-l2-20261228",
+  "course_code": "GET 101",
+  "module_position": 1,
+  "module_title": "Science, engineering and technology",
+  "lesson_position": 2,
+  "title": "A short history and philosophy of engineering",
+  "objective": "Trace how engineering grew and what guides it.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Milestones"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Ancient works: pyramids, roads, aqueducts and irrigation.",
+     "Early Nigeria: iron smelting by the Nok people and the Benin walls and moats.",
+     "The Industrial Revolution (from about 1760): steam engines, factories, railways.",
+     "The twentieth century: electricity, flight, computers and the internet."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Philosophy"
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineering thinking asks what problem we are solving, for whom, within what limits of cost, safety and materials. A design is always a compromise between these."
+   },
+   {
+    "type": "worked_example",
+    "title": "Constraints",
+    "problem": "A rural community needs water. Name three constraints.",
+    "steps": [
+     {
+      "calculation": "\\text{cost, power supply, maintenance}",
+      "explanation": "The design must fit them."
+     }
+    ],
+    "answer": "\\text{cost, power and upkeep}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Nok iron",
+    "text": "Iron working in the Nok area of central Nigeria is among the earliest known in West Africa."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The Industrial Revolution is most associated with",
+    "options": [
+     "steam power and factories",
+     "the internet",
+     "the pyramids",
+     "stone tools"
+    ],
+    "correct_index": 0,
+    "explanation": "It began in Britain.",
+    "option_explanations": {
+     "0": "It began in Britain.",
+     "1": "Much later.",
+     "2": "Ancient.",
+     "3": "Prehistory."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineering has a long history, and good design balances limits."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Ancient engineering example?",
+    "back": "Pyramids.",
+    "tag": "focus"
+   },
+   {
+    "front": "Nigerian ancient iron culture?",
+    "back": "Nok.",
+    "tag": "focus"
+   },
+   {
+    "front": "Industrial Revolution began about?",
+    "back": "1760.",
+    "tag": "focus"
+   },
+   {
+    "front": "A design is often a?",
+    "back": "Compromise.",
+    "tag": "focus"
+   },
+   {
+    "front": "Name a constraint.",
+    "back": "Cost.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m2-l1-20261228",
+  "course_code": "GET 101",
+  "module_position": 2,
+  "module_title": "The engineering profession",
+  "lesson_position": 1,
+  "title": "The engineering family: cadres and roles",
+  "objective": "Describe engineers, technologists, technicians and craftsmen.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The team"
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineering work is done by a team of people with different kinds of training, and each kind of worker has a clear part to play."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Engineer: a degree-level professional who conceives, designs and manages complex work.",
+     "Engineering technologist: applies established engineering methods, strong on practice.",
+     "Engineering technician: carries out testing, installation and maintenance.",
+     "Craftsman: skilled hands-on work such as welding, wiring and machining."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Good projects need all of them working together."
+   },
+   {
+    "type": "worked_example",
+    "title": "Who does what",
+    "problem": "A new borehole pump is designed, set up and welded. Who leads each?",
+    "steps": [
+     {
+      "calculation": "\\text{design: engineer; setup: technician; welding: craftsman}",
+      "explanation": "Each has a role."
+     }
+    ],
+    "answer": "\\text{engineer, technician, craftsman}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Respect",
+    "text": "No cadre can deliver a project alone."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Who mainly conceives and designs a complex system?",
+    "options": [
+     "Craftsman",
+     "Engineer",
+     "Customer",
+     "Technician"
+    ],
+    "correct_index": 1,
+    "explanation": "Design and management.",
+    "option_explanations": {
+     "0": "Skilled hands-on work.",
+     "1": "Design and management.",
+     "2": "Not the designer.",
+     "3": "Mostly testing and maintenance."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Four cadres, different strengths, one team."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Who designs complex systems?",
+    "back": "Engineer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who maintains equipment?",
+    "back": "Technician.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who does skilled hands-on work?",
+    "back": "Craftsman.",
+    "tag": "focus"
+   },
+   {
+    "front": "Technologist focuses on?",
+    "back": "Applying methods.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why teamwork?",
+    "back": "Roles complement each other.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m2-l2-20261228",
+  "course_code": "GET 101",
+  "module_position": 2,
+  "module_title": "The engineering profession",
+  "lesson_position": 2,
+  "title": "Professional bodies and registration in Nigeria",
+  "objective": "Know who regulates engineering and who the societies are.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Regulator"
+   },
+   {
+    "type": "paragraph",
+    "text": "COREN, the Council for the Regulation of Engineering in Nigeria, registers engineering personnel and regulates practice. It was set up by law in 1970. Practising engineering without registration is an offence."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Societies"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Nigerian Society of Engineers (NSE), founded in 1958, is the main professional society. It has divisions for different fields, such as civil and electrical engineering. The Nigerian Academy of Engineering honours leading engineers."
+   },
+   {
+    "type": "worked_example",
+    "title": "After graduation",
+    "problem": "What should a graduate do to practise?",
+    "steps": [
+     {
+      "calculation": "\\text{gain supervised experience, then register with COREN}",
+      "explanation": "Registration is required."
+     }
+    ],
+    "answer": "\\text{register with COREN}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Difference",
+    "text": "COREN regulates; NSE is a society that members join for professional growth."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which body registers engineers in Nigeria?",
+    "options": [
+     "NSE",
+     "COREN",
+     "NUC",
+     "SON"
+    ],
+    "correct_index": 1,
+    "explanation": "The statutory regulator.",
+    "option_explanations": {
+     "0": "It is the society.",
+     "1": "The statutory regulator.",
+     "2": "It regulates universities.",
+     "3": "It sets product standards."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "COREN regulates; NSE brings engineers together."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "COREN stands for?",
+    "back": "Council for the Regulation of Engineering in Nigeria.",
+    "tag": "focus"
+   },
+   {
+    "front": "NSE founded?",
+    "back": "1958.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who regulates universities?",
+    "back": "NUC.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is registration needed to practise?",
+    "back": "Yes.",
+    "tag": "focus"
+   },
+   {
+    "front": "NSE is a?",
+    "back": "Professional society.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m3-l1-20261228",
+  "course_code": "GET 101",
+  "module_position": 3,
+  "module_title": "Ethics and conduct",
+  "lesson_position": 1,
+  "title": "The engineer's code of conduct",
+  "objective": "State the main duties of an ethical engineer.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main duties"
+   },
+   {
+    "type": "paragraph",
+    "text": "A code of conduct is a short set of duties that every engineer accepts, so that the public can trust the work they approve."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Put the safety, health and welfare of the public first.",
+     "Work only within your competence.",
+     "Be honest and objective in reports.",
+     "Avoid conflicts of interest and reject bribes.",
+     "Respect the environment and colleagues.",
+     "Keep learning."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Pressure",
+    "problem": "A client asks you to sign off a weak beam to save money. What do you do?",
+    "steps": [
+     {
+      "calculation": "\\text{refuse, explain the risk, report if needed}",
+      "explanation": "Public safety comes first."
+     }
+    ],
+    "answer": "\\text{refuse and explain}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Signing off",
+    "text": "An engineer's signature means they have checked the work and accept responsibility."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which comes first for an engineer?",
+    "options": [
+     "The client's wishes",
+     "Public safety and welfare",
+     "Personal profit",
+     "Speed"
+    ],
+    "correct_index": 1,
+    "explanation": "The first duty.",
+    "option_explanations": {
+     "0": "Not above safety.",
+     "1": "The first duty.",
+     "2": "No.",
+     "3": "No."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Safety, competence, honesty and no bribes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First duty?",
+    "back": "Public safety.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is competence?",
+    "back": "Being able to do the work well.",
+    "tag": "focus"
+   },
+   {
+    "front": "A conflict of interest is?",
+    "back": "Personal gain clashing with duty.",
+    "tag": "focus"
+   },
+   {
+    "front": "Should you accept a bribe?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why keep learning?",
+    "back": "Technology changes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m3-l2-20261228",
+  "course_code": "GET 101",
+  "module_position": 3,
+  "module_title": "Ethics and conduct",
+  "lesson_position": 2,
+  "title": "Ethical dilemmas and whistleblowing",
+  "objective": "Reason through a conflict of duties.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A method"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Gather the facts.",
+     "Identify who is affected.",
+     "Check the code and the law.",
+     "List options and consequences.",
+     "Choose, record and act."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Whistleblowing means reporting serious wrongdoing, first inside the organisation, and to a regulator when that fails and the public is in danger."
+   },
+   {
+    "type": "worked_example",
+    "title": "Dumping",
+    "problem": "You see your firm dumping chemicals into a stream.",
+    "steps": [
+     {
+      "calculation": "\\text{record the facts, report to management, then the regulator}",
+      "explanation": "Escalate in order."
+     }
+    ],
+    "answer": "\\text{report through proper channels}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Write it down",
+    "text": "Keep dated notes of what you saw and whom you told."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Before reporting, an engineer should first",
+    "options": [
+     "post it online",
+     "gather the facts",
+     "ignore it",
+     "resign"
+    ],
+    "correct_index": 1,
+    "explanation": "Claims need evidence.",
+    "option_explanations": {
+     "0": "Not the first step.",
+     "1": "Claims need evidence.",
+     "2": "That breaks the duty.",
+     "3": "Not necessary."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Facts, people, rules, options, action."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First step?",
+    "back": "Gather facts.",
+    "tag": "focus"
+   },
+   {
+    "front": "Whistleblowing?",
+    "back": "Reporting serious wrongdoing.",
+    "tag": "focus"
+   },
+   {
+    "front": "First channel?",
+    "back": "Inside the organisation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why keep notes?",
+    "back": "Evidence.",
+    "tag": "focus"
+   },
+   {
+    "front": "Public in danger?",
+    "back": "Report to the regulator.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m4-l1-20261228",
+  "course_code": "GET 101",
+  "module_position": 4,
+  "module_title": "Engineering and development",
+  "lesson_position": 1,
+  "title": "Sustainable development and the SDGs",
+  "objective": "Explain sustainability and the global goals.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sustainable development"
+   },
+   {
+    "type": "paragraph",
+    "text": "It meets the needs of the present without reducing the ability of future generations to meet theirs. It balances the economy, society and the environment."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The Sustainable Development Goals"
+   },
+   {
+    "type": "paragraph",
+    "text": "The United Nations adopted 17 goals in 2015, to be reached by 2030. Examples are no poverty (1), good health (3), clean water and sanitation (6), affordable and clean energy (7), industry, innovation and infrastructure (9) and climate action (13)."
+   },
+   {
+    "type": "worked_example",
+    "title": "Matching",
+    "problem": "A solar mini-grid serves a village. Which goal does it support most directly?",
+    "steps": [
+     {
+      "calculation": "\\text{Goal 7}",
+      "explanation": "Affordable and clean energy."
+     }
+    ],
+    "answer": "\\text{Goal 7}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Design choice",
+    "text": "Choosing materials that can be recycled reduces waste."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How many Sustainable Development Goals are there?",
+    "options": [
+     "8",
+     "17",
+     "10",
+     "21"
+    ],
+    "correct_index": 1,
+    "explanation": "Adopted in 2015.",
+    "option_explanations": {
+     "0": "The older Millennium goals were 8.",
+     "1": "Adopted in 2015.",
+     "2": "No.",
+     "3": "No."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Meet today's needs without harming tomorrow's."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Number of SDGs?",
+    "back": "17.",
+    "tag": "focus"
+   },
+   {
+    "front": "Target year?",
+    "back": "2030.",
+    "tag": "focus"
+   },
+   {
+    "front": "Three pillars?",
+    "back": "Economy, society, environment.",
+    "tag": "focus"
+   },
+   {
+    "front": "Goal 6?",
+    "back": "Clean water and sanitation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Goal 7?",
+    "back": "Affordable and clean energy.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m4-l2-20261228",
+  "course_code": "GET 101",
+  "module_position": 4,
+  "module_title": "Engineering and development",
+  "lesson_position": 2,
+  "title": "Infrastructure, economics and nation-building",
+  "objective": "See how engineering supports development and money matters.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Infrastructure"
+   },
+   {
+    "type": "paragraph",
+    "text": "Roads, power, water, communication and buildings let an economy work. Poor maintenance wastes what was built."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Engineering and money"
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineers compare costs and benefits over a project's life, not only the price of buying. Politics and business affect which projects go ahead."
+   },
+   {
+    "type": "worked_example",
+    "title": "Life cost",
+    "problem": "Pump A costs ₦200,000 and ₦50,000 a year to run; B costs ₦300,000 and ₦20,000. Compare over 5 years.",
+    "steps": [
+     {
+      "calculation": "200000+5\\times 50000=450000",
+      "explanation": "Pump A."
+     },
+     {
+      "calculation": "300000+5\\times 20000=400000",
+      "explanation": "Pump B."
+     }
+    ],
+    "answer": "\\text{B is cheaper over 5 years}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Corruption",
+    "text": "Diverted funds lead to weak structures and abandoned projects."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Life-cycle cost includes",
+    "options": [
+     "only the purchase price",
+     "purchase, running, maintenance and disposal",
+     "only advertising",
+     "only taxes"
+    ],
+    "correct_index": 1,
+    "explanation": "All costs over life.",
+    "option_explanations": {
+     "0": "Running costs matter.",
+     "1": "All costs over life.",
+     "2": "No.",
+     "3": "No."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Good infrastructure needs wise choice and upkeep."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Infrastructure example?",
+    "back": "Roads.",
+    "tag": "focus"
+   },
+   {
+    "front": "Life-cycle cost?",
+    "back": "All costs over the life.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why maintain?",
+    "back": "To keep value.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who else affects projects?",
+    "back": "Politics and business.",
+    "tag": "focus"
+   },
+   {
+    "front": "Harm of corruption?",
+    "back": "Weak or abandoned works.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m5-l1-20261228",
+  "course_code": "GET 101",
+  "module_position": 5,
+  "module_title": "Safety, risk and skills",
+  "lesson_position": 1,
+  "title": "Safety in engineering practice",
+  "objective": "Recognise hazards and apply the order of controls.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hazard and risk"
+   },
+   {
+    "type": "paragraph",
+    "text": "A hazard is something that can cause harm. Risk is the chance of harm together with how bad it would be."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Order of controls"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Eliminate the hazard.",
+     "Substitute with something safer.",
+     "Engineering controls, such as guards.",
+     "Administrative controls, such as training and rules.",
+     "Personal protective equipment (PPE), last."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Noisy machine",
+    "problem": "Which is better: earplugs or an enclosure around the machine?",
+    "steps": [
+     {
+      "calculation": "\\text{enclosure}",
+      "explanation": "An engineering control ranks above PPE."
+     }
+    ],
+    "answer": "\\text{the enclosure}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "PPE",
+    "text": "Helmets, boots, gloves and goggles protect, but they do not remove the hazard."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which control is the most effective?",
+    "options": [
+     "PPE",
+     "Elimination",
+     "Warning signs",
+     "Training"
+    ],
+    "correct_index": 1,
+    "explanation": "No hazard, no harm.",
+    "option_explanations": {
+     "0": "It is last.",
+     "1": "No hazard, no harm.",
+     "2": "Administrative.",
+     "3": "Administrative."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Remove the hazard first; PPE last."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Hazard?",
+    "back": "Source of harm.",
+    "tag": "focus"
+   },
+   {
+    "front": "Risk?",
+    "back": "Chance and severity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Best control?",
+    "back": "Elimination.",
+    "tag": "focus"
+   },
+   {
+    "front": "Last control?",
+    "back": "PPE.",
+    "tag": "focus"
+   },
+   {
+    "front": "Machine guard is?",
+    "back": "An engineering control.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m5-l2-20261228",
+  "course_code": "GET 101",
+  "module_position": 5,
+  "module_title": "Safety, risk and skills",
+  "lesson_position": 2,
+  "title": "Risk analysis",
+  "objective": "Score and rank risks with a simple matrix.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Scoring"
+   },
+   {
+    "type": "paragraph",
+    "text": "Risk analysis gives a simple way to compare very different dangers, so that time and money go first to the ones that matter most."
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{risk}=\\text{likelihood}\\times\\text{severity}",
+    "reading": "Each is often scored 1 to 5."
+   },
+   {
+    "type": "paragraph",
+    "text": "High scores are handled first. After controls, the risk is scored again."
+   },
+   {
+    "type": "worked_example",
+    "title": "Ranking",
+    "problem": "Hazard A has likelihood 2 and severity 5; hazard B has 4 and 2. Which is higher?",
+    "steps": [
+     {
+      "calculation": "2\\times 5=10",
+      "explanation": "A."
+     },
+     {
+      "calculation": "4\\times 2=8",
+      "explanation": "B."
+     }
+    ],
+    "answer": "\\text{A has the higher risk}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Failure modes",
+    "text": "Engineers list how a part can fail and what happens, to fix weak points early."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A hazard with likelihood 3 and severity 4 has a risk score of",
+    "options": [
+     "7",
+     "12",
+     "1",
+     "34"
+    ],
+    "correct_index": 1,
+    "explanation": "3 × 4.",
+    "option_explanations": {
+     "0": "This adds.",
+     "1": "3 × 4.",
+     "2": "This subtracts.",
+     "3": "This joins digits."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Likelihood times severity ranks what to deal with first."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Risk formula?",
+    "back": "Likelihood × severity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Handle first?",
+    "back": "Highest scores.",
+    "tag": "focus"
+   },
+   {
+    "front": "After controls?",
+    "back": "Re-score.",
+    "tag": "focus"
+   },
+   {
+    "front": "Failure analysis finds?",
+    "back": "Weak points.",
+    "tag": "focus"
+   },
+   {
+    "front": "Severity means?",
+    "back": "How bad the harm is.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ },
+ {
+  "logical_key": "get101-m5-l3-20261228",
+  "course_code": "GET 101",
+  "module_position": 5,
+  "module_title": "Safety, risk and skills",
+  "lesson_position": 3,
+  "title": "Engineering skills and literacy",
+  "objective": "Name the technical, soft and digital skills an engineer needs.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three kinds of skill"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Technical: mathematics, science, design, drawing, using tools and instruments.",
+     "Soft: communication, teamwork, leadership, time management, ethics.",
+     "Digital: computer-aided design, programming, data and simulation."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineering literacy means being able to understand and discuss how engineered things work and affect people."
+   },
+   {
+    "type": "worked_example",
+    "title": "A report",
+    "problem": "Why must an engineer write clearly?",
+    "steps": [
+     {
+      "calculation": "\\text{so others can act safely on it}",
+      "explanation": "Design is useless if misunderstood."
+     }
+    ],
+    "answer": "\\text{clear communication}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Start now",
+    "text": "Join a student society and practise presenting your work."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Computer-aided design is mainly a",
+    "options": [
+     "soft skill",
+     "digital skill",
+     "safety rule",
+     "legal duty"
+    ],
+    "correct_index": 1,
+    "explanation": "Software for design.",
+    "option_explanations": {
+     "0": "It is digital.",
+     "1": "Software for design.",
+     "2": "No.",
+     "3": "No."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Technical skill alone is not enough."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "A soft skill?",
+    "back": "Teamwork.",
+    "tag": "focus"
+   },
+   {
+    "front": "A digital skill?",
+    "back": "CAD.",
+    "tag": "focus"
+   },
+   {
+    "front": "A technical skill?",
+    "back": "Design.",
+    "tag": "focus"
+   },
+   {
+    "front": "Engineering literacy?",
+    "back": "Understanding how engineered things affect us.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why practise presenting?",
+    "back": "To communicate.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 101"
+ }
+]
