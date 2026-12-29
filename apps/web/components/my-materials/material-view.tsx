@@ -19,30 +19,32 @@ import { lessonBlocks, type MyAnswer, type MyMaterial } from "@/lib/my-materials
 export type MaterialTab = "lesson" | "quiz" | "ask";
 const tabs: { id: MaterialTab; label: string }[] = [{ id: "lesson", label: "Lesson" }, { id: "quiz", label: "Quiz" }, { id: "ask", label: "Ask" }];
 
-export function MaterialTabs({ tab, onTab }: { tab: MaterialTab; onTab: (tab: MaterialTab) => void }) {
+export function MaterialTabs({ tab, onTab, shared }: { tab: MaterialTab; onTab: (tab: MaterialTab) => void; shared?: boolean }) {
   return <nav className="section-tabs" aria-label="Parts of these notes">
-    {tabs.map(({ id, label }) => <button key={id} type="button" aria-pressed={tab === id} onClick={() => onTab(id)}>{label}</button>)}
+    {tabs.filter(({ id }) => !shared || id !== "ask").map(({ id, label }) => <button key={id} type="button" aria-pressed={tab === id} onClick={() => onTab(id)}>{label}</button>)}
   </nav>;
 }
 
-export function MaterialLesson({ material, onTab }: { material: MyMaterial; onTab: (tab: MaterialTab) => void }) {
+/** `sharedBy` names the owner when a study group member is reading. Asking is for the owner only. */
+export function MaterialLesson({ material, onTab, sharedBy }: { material: MyMaterial; onTab: (tab: MaterialTab) => void; sharedBy?: string }) {
+  const whose = sharedBy ? `${sharedBy}'s` : "your";
   const { key_points: points, sections } = material.lesson;
   const spoken = useMemo(() => ({ title: material.title, blocks: [
     { type: "heading", level: 3, text: "Key points" }, { type: "list", ordered: false, items: points.map((point) => point.text) },
     ...sections.flatMap(lessonBlocks)] }) as unknown as Lesson, [material.title, points, sections]);
   const voice = useLessonVoice(spoken);
   return <Screen narrow>
-    <MaterialTabs tab="lesson" onTab={onTab} />
+    <MaterialTabs tab="lesson" onTab={onTab} shared={Boolean(sharedBy)} />
     <Group title="Key points">
       <ol className="key-points">{points.map((point) => <li key={point.text}><span><MathText text={point.text} /></span><span className="page-label">Page {point.page}</span></li>)}</ol>
     </Group>
     <article className="group-box document-sheet">
       {sections.map((section) => <section key={section.heading} className="notes-section">
         <LessonBlocks blocks={lessonBlocks(section)} />
-        <span className="page-label">From page {section.page} of your notes</span>
+        <span className="page-label">From page {section.page} of {whose} notes</span>
       </section>)}
     </article>
-    <p className="screen-pad text-sm text-ink-muted">Written by AI from your notes. It can make mistakes, so check anything important in the notes themselves.</p>
+    <p className="screen-pad text-sm text-ink-muted">Written by AI from {whose} notes. It can make mistakes, so check anything important.</p>
     <FooterBar className={voice.open ? "with-listen" : undefined}>
       {voice.open ? <ListenBar voice={voice} /> : voice.supported ? <Button variant="outline" onClick={voice.start}><Headphones size={19} aria-hidden />Listen</Button> : null}
       <Button onClick={() => onTab("quiz")}>Take the quiz</Button>
@@ -50,7 +52,7 @@ export function MaterialLesson({ material, onTab }: { material: MyMaterial; onTa
   </Screen>;
 }
 
-export function MaterialQuiz({ material, onTab, onFinish }: { material: MyMaterial; onTab: (tab: MaterialTab) => void; onFinish: (answers: Record<number, number>) => void }) {
+export function MaterialQuiz({ material, onTab, onFinish, sharedBy }: { material: MyMaterial; onTab: (tab: MaterialTab) => void; onFinish: (answers: Record<number, number>) => void; sharedBy?: string }) {
   const all = material.questions;
   const heading = useRef<HTMLHeadingElement>(null);
   const [round, setRound] = useState(() => all.map((_, index) => index));
@@ -65,7 +67,7 @@ export function MaterialQuiz({ material, onTab, onFinish }: { material: MyMateri
     const missed = round.filter((index) => answers[index] !== all[index]!.correct);
     const right = round.length - missed.length;
     return <Screen narrow>
-      <MaterialTabs tab="quiz" onTab={onTab} />
+      <MaterialTabs tab="quiz" onTab={onTab} shared={Boolean(sharedBy)} />
       <Group title={`You got ${right} of ${round.length} right`} note={missed.length ? "Read these parts again, then try them once more." : "Nothing missed. Well done."}>
         {missed.length ? <ol className="key-points">{missed.map((index) => <li key={index}><span><MathText text={all[index]!.prompt} /></span><span className="page-label">Page {all[index]!.page}</span></li>)}</ol> : null}
       </Group>
@@ -83,13 +85,13 @@ export function MaterialQuiz({ material, onTab, onFinish }: { material: MyMateri
     requestAnimationFrame(() => heading.current?.focus());
   };
   return <Screen narrow>
-    <div className="notes-quiz-head"><MaterialTabs tab="quiz" onTab={onTab} /><StageProgress value={at + (shown ? 1 : 0)} max={round.length} label="Questions answered" /></div>
+    <div className="notes-quiz-head"><MaterialTabs tab="quiz" onTab={onTab} shared={Boolean(sharedBy)} /><StageProgress value={at + (shown ? 1 : 0)} max={round.length} label="Questions answered" /></div>
     <div className="group-box stage"><div className="stage-middle">
       <QuestionOptions name={`notes-${number}`} legend={<QuestionLegend ref={heading} position={at + 1} total={round.length} prompt={question.prompt} />}
         options={options} value={picked} onChange={setPicked} disabled={shown} reveal={shown ? { correctOptionId: String(question.correct) } : null} />
     </div></div>
     <div aria-live="polite">{shown ? <>
-      <AnswerFeedback correct={picked === String(question.correct)} explanation={`${question.explanation} (Page ${question.page} of your notes.)`} options={options} correctOptionId={String(question.correct)} selectedOptionId={picked} animate />
+      <AnswerFeedback correct={picked === String(question.correct)} explanation={`${question.explanation} (Page ${question.page} of ${sharedBy ? `${sharedBy}'s` : "your"} notes.)`} options={options} correctOptionId={String(question.correct)} selectedOptionId={picked} animate />
     </> : null}</div>
     <FooterBar>{shown ? <Button onClick={next}>{at === round.length - 1 ? "Finish" : "Next question"}</Button>
       : <Button disabled={picked === null} onClick={() => { setAnswers({ ...answers, [number]: Number(picked) }); setShown(true); }}>Check answer</Button>}</FooterBar>

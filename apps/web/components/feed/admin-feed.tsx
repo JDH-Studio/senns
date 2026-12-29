@@ -11,6 +11,7 @@ import { Textarea } from "@/components/ui/input";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
 import { Switch } from "@/components/ui/switch";
 import { FEED_REASONS, feedApi, feedKeys, type FeedReason, type FeedSettings, type ReportedPost, useFeedChange } from "@/lib/feed";
+import { AdminGroupReports, useGroupReports } from "@/components/groups/admin-reports";
 import { Posts } from "./feed-page";
 import { FeedPost } from "./feed-post";
 import { ReasonDialog } from "./reason-dialog";
@@ -24,9 +25,10 @@ export function AdminFeed() {
   const [tab, setTab] = useState<Tab>("check");
   const waiting = useQuery({ queryKey: feedKeys.waiting, queryFn: feedApi.waiting });
   const reported = useQuery({ queryKey: feedKeys.reported, queryFn: feedApi.reported, refetchInterval: 60_000 });
+  const groupReports = useGroupReports();
   const tabs: { value: Tab; label: string; count?: number }[] = [
     { value: "check", label: "To check", count: waiting.data?.total },
-    { value: "reported", label: "Reported", count: reported.data?.total },
+    { value: "reported", label: "Reported", count: (reported.data?.total ?? 0) + (groupReports.data?.items.length ?? 0) },
     { value: "live", label: "In the feed" },
     { value: "settings", label: "Settings" },
   ];
@@ -37,7 +39,7 @@ export function AdminFeed() {
         {item.label}{item.count ? <b>{item.count > 99 ? "99+" : item.count}</b> : null}
       </button>)}
     </div>
-    {tab === "check" ? <WaitingList admin /> : tab === "reported" ? <ReportedList /> : tab === "live" ? <Posts admin /> : <Settings />}
+    {tab === "check" ? <WaitingList admin /> : tab === "reported" ? <><ReportedList /><AdminGroupReports /></> : tab === "live" ? <Posts admin /> : <Settings />}
   </div>;
 }
 

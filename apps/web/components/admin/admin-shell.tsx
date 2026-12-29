@@ -1,5 +1,6 @@
 "use client";
 
+import { useGroupReports } from "@/components/groups/admin-reports";
 import {
   ArrowLeft,
   BadgeCheck,
@@ -156,7 +157,8 @@ export function AdminShell({
   const actualPathname = usePathname();
   const pathname = previewPathname ?? actualPathname;
   const [menuOpen, setMenuOpen] = useState(false);
-  const toDo = useFeedToDo();
+  const feedToDo = useFeedToDo();
+  const toDo = feedToDo + (useGroupReports().data?.items.length ?? 0);
 
   return (
     <div className="admin-workspace min-h-dvh bg-surface-page">

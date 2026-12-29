@@ -1,0 +1,19 @@
+.group-streak { text-align: center; }
+.group-streak b { display: block; font-size: 3.5rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.group-streak span { font-weight: 600; }
+.group-week { display: flex; justify-content: space-between; gap: 0.25rem; }
+.group-week li { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; color: var(--color-ink-muted); font-size: 0.75rem; }
+.group-week i { display: grid; width: 2.25rem; height: 2.25rem; place-items: center; border-radius: 50%; background: var(--color-surface-page); }
+.group-week i[data-earned="true"] { background: var(--color-brand-primary); color: #fff; }
+.group-week i[data-today="true"][data-earned="false"] { border: 2px dashed var(--color-brand-primary); background: transparent; }
+.group-done { display: grid; width: 1.75rem; height: 1.75rem; flex: none; place-items: center; border-radius: 50%; background: var(--color-success); color: #fff; }
+.group-link { min-height: var(--tap); flex: none; padding: 0 0.25rem; border: 0; background: transparent; color: var(--color-brand-primary); font: inherit; font-weight: 600; cursor: pointer; }
+.group-link:disabled { color: var(--color-ink-muted); cursor: default; }
+.group-code { display: block; font-size: 2.25rem; font-weight: 700; letter-spacing: 0.2em; text-align: center; }
+.group-post > header { display: flex; align-items: center; gap: 0.75rem; }
+.group-who { flex: 1; min-width: 0; }
+.group-who strong, .group-who small { display: block; }
+.group-who small { color: var(--color-ink-muted); }
+.group-post > p { overflow-wrap: anywhere; white-space: pre-wrap; }
+.group-lesson { display: block; padding: 0.875rem 1rem; border: 1px solid var(--color-line); border-radius: 8px; color: var(--color-ink); text-decoration: none; }
+.group-lesson small { display: block; color: var(--color-ink-muted); }

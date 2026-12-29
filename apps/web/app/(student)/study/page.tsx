@@ -1,6 +1,6 @@
 "use client";
 
-import { AlarmClock, BookOpenCheck, Calculator, CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, FilePlus2, FileText, RotateCcw, UsersRound } from "lucide-react";
+import { AlarmClock, BookOpenCheck, Flame, Calculator, CalendarDays, ChevronRight, ClipboardCheck, ClipboardList, FilePlus2, FileText, RotateCcw, UsersRound } from "lucide-react";
 import Link from "next/link";
 import { useHomeSummary, useMyMistakes, useProfile } from "@semms/api/react";
 import { Button } from "@/components/ui/button";
@@ -12,6 +12,7 @@ const tools = [
   { href: "/study/tests", label: "Tests", icon: ClipboardList, tone: "blue" },
   { href: "/study/past-questions", label: "Exam questions", icon: FileText, tone: "green" },
   { href: "/study/materials", label: "My materials", icon: FilePlus2, tone: "amber" },
+  { href: "/study/groups", label: "Study groups", icon: Flame, tone: "amber" },
   { href: "/study/mistakes", label: "My mistakes", icon: RotateCcw, tone: "pink" },
   { href: "/study/shared-quizzes", label: "Shared quizzes", icon: UsersRound, tone: "teal" },
   { href: "/study/panic", label: "Panic mode", icon: AlarmClock, tone: "amber" },

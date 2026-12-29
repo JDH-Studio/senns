@@ -8,6 +8,7 @@ import { useMyAnnouncements } from "@semms/api/react";
 import { FeedPage } from "@/components/feed/feed-page";
 import { SennsMotion } from "@/components/senns-motion";
 import { Button } from "@/components/ui/button";
+import { GroupReminders } from "@/components/groups/home-reminder";
 import { Screen } from "@/components/ui/list";
 import { Progress } from "@/components/ui/misc";
 import { useMyFeed } from "@/lib/feed";
@@ -31,6 +32,7 @@ export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: 
       {feedOpen ? <Link href="/home?tab=feed" scroll={false} aria-current={showFeed ? "page" : undefined}>Feed</Link> : null}
     </nav>
     {showFeed ? <FeedPage /> : showNews ? <AnnouncementsFeed /> : <>
+      <GroupReminders />
       <ContinueCard summary={summary} />
       <TodayPanel summary={summary} owner={owner} />
     </>}

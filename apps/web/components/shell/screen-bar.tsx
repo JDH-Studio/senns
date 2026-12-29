@@ -14,6 +14,9 @@ const actions = createSlot();
 /** Titles for screens that do not name themselves. The longest match wins. */
 const routes: [RegExp, string, ((path: string) => string) | null][] = [
   [/^\/study$/, "Study", null],
+  [/^\/study\/groups\/shared\//, "Shared lesson", () => "/study/groups"],
+  [/^\/study\/groups\/[^/]+/, "Study group", () => "/study/groups"],
+  [/^\/study\/groups/, "Study groups", () => "/study"],
   [/^\/study\/mistakes/, "My mistakes", () => "/study"],
   [/^\/study\/materials\/add/, "Add notes", () => "/study/materials"],
   [/^\/study\/materials\/[^/]+/, "My materials", () => "/study/materials"],
