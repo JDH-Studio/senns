@@ -45,7 +45,7 @@ exception when others then
 end $$;
 
 alter table private.welcome_email_events add column if not exists claimed_at timestamptz;
-alter table private.engagement_email_jobs add column if not exists claimed_at timestamptz;
+alter table if exists private.engagement_email_jobs add column if not exists claimed_at timestamptz;
 
 create or replace function private.prepare_daily_questions(p_now timestamptz default now())
 returns integer language plpgsql security definer set search_path='' as $$
