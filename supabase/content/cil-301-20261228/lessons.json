@@ -1,0 +1,1647 @@
+[
+ {
+  "logical_key": "cil301-m1-l1-20261228",
+  "course_code": "CIL 301",
+  "module_position": 1,
+  "module_title": "The contract of sale",
+  "lesson_position": 1,
+  "title": "Commercial law and the sale of goods",
+  "objective": "Define a sale of goods and name the governing law.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sources"
+   },
+   {
+    "type": "paragraph",
+    "text": "Commercial law governs dealings in trade: sale of goods, agency, hire purchase, negotiable instruments and payment. For sale of goods in Nigeria the basic statute is the Sale of Goods Act 1893 of England, received as a statute of general application. Some states have their own Sale of Goods Law that largely repeats it, so check which applies."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The definition"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 1 defines a contract of sale of goods as a contract whereby the seller transfers or agrees to transfer the property in goods to the buyer for a money consideration, called the price. Property means ownership. Where ownership passes at once it is a sale; where it is to pass later or subject to a condition it is an agreement to sell, which becomes a sale when the time passes or the condition is met."
+   },
+   {
+    "type": "paragraph",
+    "text": "Goods include movable personal property other than things in action and money. Land, shares and debts are not goods. The consideration must be money: a pure exchange of goods for goods is barter, though a part exchange with money added may be a sale. A contract mainly for work and skill, where materials pass only incidentally, may not be a sale of goods. The general law of contract on offer, acceptance, consideration and intention still applies, and the Act preserves common law rules that do not conflict with it."
+   },
+   {
+    "type": "worked_example",
+    "title": "Classify",
+    "problem": "Bola agrees to give Ade a goat in exchange for two bags of rice, with no money. Is this a sale of goods under section 1?",
+    "steps": [
+     {
+      "calculation": "\\text{no money price is involved}",
+      "explanation": "It is an exchange."
+     }
+    ],
+    "answer": "\\text{No, it is barter}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Money",
+    "text": "Without a money price it is not a sale under the Act."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A contract where property is to pass at a later time is",
+    "options": [
+     "a sale",
+     "an agreement to sell",
+     "a gift",
+     "a bailment"
+    ],
+    "correct_index": 1,
+    "explanation": "It becomes a sale later.",
+    "option_explanations": {
+     "0": "A sale passes property at once.",
+     "1": "It becomes a sale later.",
+     "2": "A gift has no price.",
+     "3": "Property is not intended to pass."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sale of goods is the transfer of ownership in movable goods for money."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Main statute?",
+    "back": "Sale of Goods Act 1893.",
+    "tag": "focus"
+   },
+   {
+    "front": "Definition section?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Exchange without money?",
+    "back": "Barter.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ownership passing later?",
+    "back": "Agreement to sell.",
+    "tag": "focus"
+   },
+   {
+    "front": "Are debts goods?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m1-l2-20261228",
+  "course_code": "CIL 301",
+  "module_position": 1,
+  "module_title": "The contract of sale",
+  "lesson_position": 2,
+  "title": "Formation, capacity and form",
+  "objective": "Explain how a sale contract is made.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Making the contract"
+   },
+   {
+    "type": "paragraph",
+    "text": "A sale is formed like other contracts: offer, acceptance, consideration, intention to create legal relations and capacity. It may be in writing, by word of mouth, partly each, or implied from conduct, as when a shopper brings goods to the till. Section 3 recognises these forms, subject to any statute that requires writing for particular transactions."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Capacity and price"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 2 applies the general law of capacity. Where necessaries are sold and delivered to a minor, or to a person who by reason of mental incapacity or drunkenness is incompetent to contract, that person must pay a reasonable price. Necessaries are goods suitable to the condition in life of the person and to actual requirements at the time of sale and delivery."
+   },
+   {
+    "type": "paragraph",
+    "text": "Under section 8 the price may be fixed by the contract, left to be fixed in an agreed manner or determined by the course of dealing. Where it is not so determined the buyer must pay a reasonable price, which is a question of fact. Section 9 deals with valuation by a third party: if the valuer cannot or does not value, the agreement is avoided, but a buyer who has received and used part must pay a reasonable price for it. Where one party prevents the valuation, the other may claim damages. Display of goods is normally an invitation to treat, not an offer, so the customer makes the offer at the counter."
+   },
+   {
+    "type": "worked_example",
+    "title": "Price",
+    "problem": "Goods are ordered without any price being mentioned. What must the buyer pay?",
+    "steps": [
+     {
+      "calculation": "\\text{section 8 implies a reasonable price}",
+      "explanation": "It depends on the facts."
+     }
+    ],
+    "answer": "\\text{a reasonable price}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Offer",
+    "text": "Shelf display invites offers; it does not make one."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A minor who receives necessaries must",
+    "options": [
+     "pay nothing",
+     "pay a reasonable price",
+     "pay double the price",
+     "return them in every case"
+    ],
+    "correct_index": 1,
+    "explanation": "Not necessarily the agreed price.",
+    "option_explanations": {
+     "0": "Section 2 requires payment.",
+     "1": "Not necessarily the agreed price.",
+     "2": "There is no penalty rule.",
+     "3": "The duty is to pay a reasonable price."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sale contracts need ordinary contract elements; missing price becomes a reasonable price."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Capacity section?",
+    "back": "2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Price section?",
+    "back": "8.",
+    "tag": "focus"
+   },
+   {
+    "front": "Valuation section?",
+    "back": "9.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is writing always needed?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Shelf display is?",
+    "back": "An invitation to treat.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m1-l3-20261228",
+  "course_code": "CIL 301",
+  "module_position": 1,
+  "module_title": "The contract of sale",
+  "lesson_position": 3,
+  "title": "Kinds of goods",
+  "objective": "Classify goods and see why it matters.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Existing and future"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 5 says goods may be existing goods, owned or possessed by the seller, or future goods, to be manufactured or acquired by the seller after the contract. A purported present sale of future goods operates as an agreement to sell, because a person cannot pass ownership in what they do not yet have."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Specific, unascertained and perished"
+   },
+   {
+    "type": "paragraph",
+    "text": "Specific goods are identified and agreed upon when the contract is made, such as that particular blue car. Unascertained goods are defined only by description, such as fifty bags of rice from stock, and become ascertained when identified later. The distinction governs when ownership and risk pass and whether specific performance is available."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 6 provides that where there is a contract for the sale of specific goods which, without the seller's knowledge, have perished at the time the contract is made, the contract is void. In Couturier v Hastie (1856), a cargo of corn had already been sold elsewhere because it was deteriorating, and the buyer was not liable to pay. Section 7 deals with specific goods that perish after an agreement to sell but before risk passes to the buyer, without fault of either side: the agreement is avoided. These rules apply to specific goods. If unascertained goods are destroyed, the seller usually must still find other goods of the description, because generic goods do not perish in the same sense."
+   },
+   {
+    "type": "worked_example",
+    "title": "Classify",
+    "problem": "A buyer orders any ten cartons from the seller's large store. What kind of goods are they?",
+    "steps": [
+     {
+      "calculation": "\\text{not yet identified}",
+      "explanation": "No particular cartons were agreed."
+     }
+    ],
+    "answer": "\\text{unascertained goods}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Specific",
+    "text": "Specific means this very item."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Specific goods that had perished, unknown to the seller, make the contract",
+    "options": [
+     "voidable by the buyer only",
+     "void",
+     "a sale of barter",
+     "fully enforceable"
+    ],
+    "correct_index": 1,
+    "explanation": "Section 6 provides this.",
+    "option_explanations": {
+     "0": "The Act says void.",
+     "1": "Section 6 provides this.",
+     "2": "Exchange without money is about barter.",
+     "3": "Nothing exists to sell."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Existing, future, specific and unascertained goods follow different rules."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Goods section on kinds?",
+    "back": "5.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sale of perished goods?",
+    "back": "Void under section 6.",
+    "tag": "focus"
+   },
+   {
+    "front": "Perishing before risk passes?",
+    "back": "Section 7.",
+    "tag": "focus"
+   },
+   {
+    "front": "Couturier v Hastie concerned?",
+    "back": "A cargo of corn.",
+    "tag": "focus"
+   },
+   {
+    "front": "Goods identified at contract?",
+    "back": "Specific.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m2-l1-20261228",
+  "course_code": "CIL 301",
+  "module_position": 2,
+  "module_title": "Terms of the contract",
+  "lesson_position": 1,
+  "title": "Conditions, warranties and representations",
+  "objective": "Distinguish the terms of a sale.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Terms and mere statements"
+   },
+   {
+    "type": "paragraph",
+    "text": "A representation is a statement that induces a contract but is not part of it; if false, the remedies are for misrepresentation. A term is part of the contract, and its breach is breach of contract. Sales talk such as the best in town is a mere puff with no legal effect."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Condition and warranty"
+   },
+   {
+    "type": "paragraph",
+    "text": "A condition is a major term going to the root of the contract; its breach allows the innocent party to reject the goods and treat the contract as ended, as well as to claim damages. A warranty is collateral to the main purpose; its breach gives only damages, not a right to reject. Section 62 defines warranty this way."
+   },
+   {
+    "type": "paragraph",
+    "text": "Under section 11 a buyer may waive a condition or choose to treat its breach as a breach of warranty. Where the contract is not severable and the buyer has accepted the goods or part of them, or where property in specific goods has passed to the buyer, the breach of a condition can generally only be treated as a breach of warranty. Whether a term is a condition or a warranty depends on the construction of the contract, not merely on the label used. In Poussard v Spiers (1876) a singer's absence from the opening performances went to the root, while in Bettini v Gye (1876) missing some rehearsals did not. Some terms, called innominate, are judged by how serious the effect of the breach is. Section 10 provides that stipulations as to time of payment are not of the essence unless the contract shows otherwise."
+   },
+   {
+    "type": "worked_example",
+    "title": "Result",
+    "problem": "A warranty is broken by the seller. Can the buyer reject the goods for that reason alone?",
+    "steps": [
+     {
+      "calculation": "\\text{warranty gives damages only}",
+      "explanation": "Rejection is for conditions."
+     }
+    ],
+    "answer": "\\text{No}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Label",
+    "text": "Calling a term a condition does not always make it one."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Breach of a condition ordinarily allows the buyer to",
+    "options": [
+     "reject the goods and claim damages",
+     "claim damages only",
+     "keep the goods without paying",
+     "sue only for a crime"
+    ],
+    "correct_index": 0,
+    "explanation": "The root of the contract is broken.",
+    "option_explanations": {
+     "0": "The root of the contract is broken.",
+     "1": "That describes a warranty.",
+     "2": "No such right arises.",
+     "3": "It is a civil matter."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Conditions go to the root; warranties are secondary; representations are not terms."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Breach allowing rejection?",
+    "back": "Condition.",
+    "tag": "focus"
+   },
+   {
+    "front": "Breach giving damages only?",
+    "back": "Warranty.",
+    "tag": "focus"
+   },
+   {
+    "front": "Section on waiver?",
+    "back": "11.",
+    "tag": "focus"
+   },
+   {
+    "front": "Time of payment essential?",
+    "back": "Not normally.",
+    "tag": "focus"
+   },
+   {
+    "front": "Singer case where root affected?",
+    "back": "Poussard v Spiers.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m2-l2-20261228",
+  "course_code": "CIL 301",
+  "module_position": 2,
+  "module_title": "Terms of the contract",
+  "lesson_position": 2,
+  "title": "Implied terms as to title",
+  "objective": "State the seller's implied promises on ownership.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Right to sell"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 12 implies, unless a different intention appears, a condition that the seller has a right to sell the goods, or will have it when property is to pass. It also implies warranties that the buyer shall have and enjoy quiet possession, and that the goods are free from any charge or encumbrance in favour of a third party not declared or known to the buyer."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cases"
+   },
+   {
+    "type": "paragraph",
+    "text": "In Rowland v Divall (1923) a buyer bought a car that turned out to be stolen and used it for some months before it was taken back. The buyer recovered the whole price, because the seller had no right to sell and there was a total failure of consideration. The use of the car did not reduce the refund, since the buyer had not received what they contracted for, namely ownership."
+   },
+   {
+    "type": "paragraph",
+    "text": "In Niblett v Confectioners' Materials (1921) tins of milk carried labels that infringed another maker's trade mark. The seller could have been restrained from selling them, so the seller had no right to sell within the meaning of the section, even though the seller owned the goods. The buyer had to remove the labels and recovered damages."
+   },
+   {
+    "type": "paragraph",
+    "text": "These terms protect the buyer against defects in title, not against physical faults. A seller who only intends to transfer such title as they or a third person have may say so clearly, and then the wider promise is limited. The claim for breach of the right to sell is usually for return of the price, plus other losses that follow naturally."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stolen car",
+    "problem": "A buyer pays 2000000 naira for a car later reclaimed by its true owner. How much of the price can the buyer usually recover?",
+    "steps": [
+     {
+      "calculation": "\\text{the seller had no right to sell}",
+      "explanation": "Following Rowland v Divall, the use does not reduce it."
+     }
+    ],
+    "answer": "\\text{the full 2000000 naira}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Title",
+    "text": "Section 12 protects ownership and possession."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Niblett v Confectioners' Materials shows the right to sell is broken where",
+    "options": [
+     "the goods are slightly scratched",
+     "the sale would infringe another's trade mark",
+     "the price is high",
+     "delivery is late"
+    ],
+    "correct_index": 1,
+    "explanation": "The seller could be restrained.",
+    "option_explanations": {
+     "0": "That is about quality.",
+     "1": "The seller could be restrained.",
+     "2": "Price is not title.",
+     "3": "That is a question about delivery, not title."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The seller must have the right to sell and give quiet, unencumbered possession."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Title section?",
+    "back": "12.",
+    "tag": "focus"
+   },
+   {
+    "front": "Right to sell is a?",
+    "back": "Condition.",
+    "tag": "focus"
+   },
+   {
+    "front": "Quiet possession is a?",
+    "back": "Warranty.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stolen car case?",
+    "back": "Rowland v Divall.",
+    "tag": "focus"
+   },
+   {
+    "front": "Trade mark tins case?",
+    "back": "Niblett.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m2-l3-20261228",
+  "course_code": "CIL 301",
+  "module_position": 2,
+  "module_title": "Terms of the contract",
+  "lesson_position": 3,
+  "title": "Sale by description and by sample",
+  "objective": "Apply sections 13 and 15.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Description"
+   },
+   {
+    "type": "paragraph",
+    "text": "Where there is a contract for the sale of goods by description, section 13 implies a condition that the goods shall correspond with the description. It applies to unascertained goods and also to specific goods bought relying on the description, even if the buyer has seen them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sample"
+   },
+   {
+    "type": "paragraph",
+    "text": "In Beale v Taylor (1967) a buyer saw a car advertised as a particular 1961 model, inspected it and bought it; it was in fact two halves of different cars welded together. The buyer relied partly on the description and succeeded. In Re Moore and Co and Landauer and Co (1921) tinned fruit was to be packed thirty tins to a case; delivering some cases of twenty four allowed the buyer to reject, although the value was the same. In Arcos v Ronaasen (1933) timber slightly different from the stated thickness could be rejected."
+   },
+   {
+    "type": "paragraph",
+    "text": "If the sale is by sample as well as description, section 13 says it is not enough that the bulk matches the sample: it must also match the description."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 15 governs a sale by sample, where there is a term, express or implied, that the sale is by sample. There are implied conditions that the bulk shall correspond with the sample in quality, that the buyer shall have a reasonable opportunity to compare the bulk with the sample, and that the goods shall be free from any defect rendering them unmerchantable which would not be apparent on reasonable examination of the sample."
+   },
+   {
+    "type": "worked_example",
+    "title": "Apply",
+    "problem": "A seller shows a sample of beans and delivers beans of a clearly lower quality. Which implied condition is broken?",
+    "steps": [
+     {
+      "calculation": "\\text{bulk must match the sample}",
+      "explanation": "Section 15 requires correspondence in quality."
+     }
+    ],
+    "answer": "\\text{correspondence with sample}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Both",
+    "text": "With sample and description, the goods must satisfy both."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In Re Moore and Landauer the buyer could reject because",
+    "options": [
+     "the fruit was rotten",
+     "the packing did not match the description",
+     "the price had fallen",
+     "delivery was too early"
+    ],
+    "correct_index": 1,
+    "explanation": "Case sizes were part of it.",
+    "option_explanations": {
+     "0": "The fruit was not the issue.",
+     "1": "Case sizes were part of it.",
+     "2": "Price was not the legal ground.",
+     "3": "Timing was not in issue."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Goods must match their description and, in sample sales, their sample."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Description section?",
+    "back": "13.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sample section?",
+    "back": "15.",
+    "tag": "focus"
+   },
+   {
+    "front": "Welded car case?",
+    "back": "Beale v Taylor.",
+    "tag": "focus"
+   },
+   {
+    "front": "Tins packing case?",
+    "back": "Re Moore and Landauer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Buyer's chance to compare?",
+    "back": "A condition under section 15.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m2-l4-20261228",
+  "course_code": "CIL 301",
+  "module_position": 2,
+  "module_title": "Terms of the contract",
+  "lesson_position": 4,
+  "title": "Quality and fitness for purpose",
+  "objective": "Apply section 14 to goods sold in business.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "General rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "The starting point is caveat emptor, let the buyer beware: apart from statute there is no general implied promise of quality or fitness. Section 14 makes two important exceptions that apply where the seller is in business."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The two conditions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 14(1) implies a condition of reasonable fitness for purpose where the buyer expressly or by implication makes known the particular purpose so as to show reliance on the seller's skill or judgment, and the goods are of a description which it is in the course of the seller's business to supply. Where the goods have one ordinary use, that purpose is implied. A buyer who buys a specified article under its patent or trade name has no such implied condition, though courts read that exception narrowly where the buyer still relies on the seller."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 14(2) implies that goods bought by description from a seller who deals in goods of that description shall be of merchantable quality. Where the buyer has examined the goods, there is no implied condition as regards defects that the examination ought to have revealed."
+   },
+   {
+    "type": "paragraph",
+    "text": "In Grant v Australian Knitting Mills (1936) woollen underwear containing excess sulphite caused dermatitis; the goods were neither merchantable nor fit for purpose. In Godley v Perry (1960) a child's toy catapult broke and injured an eye, and the seller was liable. Merchantable does not mean perfect: it means goods that a reasonable buyer would accept, given the description and price."
+   },
+   {
+    "type": "worked_example",
+    "title": "Purpose",
+    "problem": "A buyer says she needs a pump to lift water two storeys and relies on the shop's advice; it cannot do so. Which condition is broken?",
+    "steps": [
+     {
+      "calculation": "\\text{she made the purpose known and relied on skill}",
+      "explanation": "Section 14(1) applies."
+     }
+    ],
+    "answer": "\\text{fitness for purpose}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Business",
+    "text": "Section 14 binds sellers who deal in the course of business."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A defect that the buyer's own examination ought to have revealed is",
+    "options": [
+     "covered by merchantability",
+     "excluded from the merchantable quality condition",
+     "always the seller's crime",
+     "a breach of title"
+    ],
+    "correct_index": 1,
+    "explanation": "The buyer examined the goods.",
+    "option_explanations": {
+     "0": "The proviso removes it.",
+     "1": "The buyer examined the goods.",
+     "2": "It is not a criminal matter.",
+     "3": "This rule is about quality and not about title."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Business sellers impliedly promise fitness and merchantable quality in the stated cases."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Old maxim?",
+    "back": "Caveat emptor.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fitness section?",
+    "back": "14(1).",
+    "tag": "focus"
+   },
+   {
+    "front": "Quality section?",
+    "back": "14(2).",
+    "tag": "focus"
+   },
+   {
+    "front": "Underwear case?",
+    "back": "Grant v Australian Knitting Mills.",
+    "tag": "focus"
+   },
+   {
+    "front": "Toy catapult case?",
+    "back": "Godley v Perry.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m2-l5-20261228",
+  "course_code": "CIL 301",
+  "module_position": 2,
+  "module_title": "Terms of the contract",
+  "lesson_position": 5,
+  "title": "Exclusion clauses and consumer protection",
+  "objective": "Explain limits on excluding terms.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Freedom to vary"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 55 allows rights, duties and liabilities implied by law to be negatived or varied by express agreement, the course of dealing or usage that binds both parties. Sellers therefore often try to exclude the implied terms."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Controls"
+   },
+   {
+    "type": "paragraph",
+    "text": "The courts control this. A clause must be properly incorporated: notice must be given before or when the contract is made, so a notice on a receipt handed over afterwards is normally too late. In L'Estrange v Graucob (1934) a buyer who signed a document was bound by its terms even without reading them, so signature matters. Ambiguity is construed against the party relying on the clause, the contra proferentem rule, and clear words are needed to exclude liability for negligence or for a condition."
+   },
+   {
+    "type": "paragraph",
+    "text": "The Federal Competition and Consumer Protection Act 2018 gives consumers statutory rights, including to goods of good quality that are reasonably suitable for their purpose and to information in plain language. It restricts unfair, unreasonable or unjust contract terms and notices, and creates the Federal Competition and Consumer Protection Commission to enforce it. It repealed the earlier Consumer Protection Council Act. A consumer may therefore have rights that a contract cannot remove, even where the old Sale of Goods Act would allow exclusion between businesses. Check both the Act and the contract when a consumer complains."
+   },
+   {
+    "type": "worked_example",
+    "title": "Timing",
+    "problem": "A shop prints no refunds only on the receipt given after payment. Is the clause normally part of the contract?",
+    "steps": [
+     {
+      "calculation": "\\text{notice came after the contract}",
+      "explanation": "Incorporation needs notice in time."
+     }
+    ],
+    "answer": "\\text{No}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sign",
+    "text": "Signing usually binds, even unread."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The commission created by the 2018 consumer Act is the",
+    "options": [
+     "Consumer Protection Council",
+     "Federal Competition and Consumer Protection Commission",
+     "Central Bank",
+     "Corporate Affairs Commission"
+    ],
+    "correct_index": 1,
+    "explanation": "The Act created it.",
+    "option_explanations": {
+     "0": "The earlier body was replaced.",
+     "1": "The Act created it.",
+     "2": "The Central Bank is the regulator of banking.",
+     "3": "The Corporate Affairs Commission registers companies."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Exclusions are limited by incorporation, construction and consumer protection law."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Exclusion section of 1893 Act?",
+    "back": "55.",
+    "tag": "focus"
+   },
+   {
+    "front": "Signature case?",
+    "back": "L'Estrange v Graucob.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ambiguity rule?",
+    "back": "Contra proferentem.",
+    "tag": "focus"
+   },
+   {
+    "front": "Consumer Act year?",
+    "back": "2018.",
+    "tag": "focus"
+   },
+   {
+    "front": "Act replaced?",
+    "back": "Consumer Protection Council Act.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m3-l1-20261228",
+  "course_code": "CIL 301",
+  "module_position": 3,
+  "module_title": "Property, risk and title",
+  "lesson_position": 1,
+  "title": "Passing of property",
+  "objective": "Determine when ownership moves to the buyer.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why it matters"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ownership decides who bears the risk, who may sue third parties and what happens on insolvency. Section 16 provides that where there is a contract for unascertained goods, no property passes unless and until the goods are ascertained. For specific or ascertained goods, section 17 says property passes when the parties intend it to pass, having regard to the contract, their conduct and the circumstances."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The rules"
+   },
+   {
+    "type": "paragraph",
+    "text": "If intention is not shown, section 18 supplies rules. Rule 1: in an unconditional contract for specific goods in a deliverable state, property passes when the contract is made, even if payment or delivery is later (Tarling v Baxter, 1827). Rule 2: where the seller must do something to put specific goods in a deliverable state, property passes when it is done and the buyer has notice. Rule 3: where the seller must weigh, measure or test to fix the price, property passes when this is done and notified."
+   },
+   {
+    "type": "paragraph",
+    "text": "Rule 4: goods delivered on approval or on sale or return pass when the buyer signifies approval, does an act adopting the transaction, or keeps them beyond the time fixed, or a reasonable time, without rejecting. Rule 5: for unascertained or future goods sold by description, property passes when goods of that description in a deliverable state are unconditionally appropriated to the contract by one party with the assent of the other."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 19 allows the seller to reserve the right of disposal, so that property does not pass until conditions such as payment are met."
+   },
+   {
+    "type": "worked_example",
+    "title": "Rule 1",
+    "problem": "A buyer agrees to buy a particular ready table today and collect it next week. When does property usually pass?",
+    "steps": [
+     {
+      "calculation": "\\text{specific goods, deliverable, unconditional}",
+      "explanation": "Section 18 rule 1 applies."
+     }
+    ],
+    "answer": "\\text{when the contract is made}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Unascertained",
+    "text": "Ascertain first, then ownership can pass."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Property in unascertained goods can pass",
+    "options": [
+     "at once on agreement",
+     "only when the goods are ascertained",
+     "only after ten years",
+     "only if the seller is a company"
+    ],
+    "correct_index": 1,
+    "explanation": "Section 16 says so.",
+    "option_explanations": {
+     "0": "Section 16 prevents it.",
+     "1": "Section 16 says so.",
+     "2": "No such rule exists.",
+     "3": "Being a company makes no difference here."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Intention governs; the section 18 rules apply where intention is unclear."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unascertained goods section?",
+    "back": "16.",
+    "tag": "focus"
+   },
+   {
+    "front": "Intention section?",
+    "back": "17.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ready specific goods pass when?",
+    "back": "At contract.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sale or return rule?",
+    "back": "Rule 4.",
+    "tag": "focus"
+   },
+   {
+    "front": "Right of disposal section?",
+    "back": "19.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m3-l2-20261228",
+  "course_code": "CIL 301",
+  "module_position": 3,
+  "module_title": "Property, risk and title",
+  "lesson_position": 2,
+  "title": "Risk and frustration of the goods",
+  "objective": "Decide who bears loss or damage.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The general rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "Under section 20, unless otherwise agreed, goods remain at the seller's risk until the property in them is transferred to the buyer, and once property passes they are at the buyer's risk whether or not delivery has been made. The Latin phrase is res perit domino, the thing perishes to the owner."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Exceptions"
+   },
+   {
+    "type": "paragraph",
+    "text": "The parties may separate risk from ownership by express terms or usage; in international sales, terms about carriage and insurance often do this. Where delivery is delayed through the fault of either party, the goods are at the risk of the party at fault as regards any loss that might not have occurred but for the fault. So a buyer who fails to collect on time may bear a loss although property has not passed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 20 also preserves the duties of either party as a bailee of the other's goods. A seller who keeps the buyer's goods must take reasonable care of them."
+   },
+   {
+    "type": "paragraph",
+    "text": "In Demby Hamilton v Barden (1949) a buyer who delayed taking delivery of apple juice bore the loss when it went bad. In Head v Tattersall (1870) a buyer with a right to return a horse was able to return it, although injured without the buyer's fault. For specific goods that perish before risk passes without fault, section 7 avoids the agreement. Insurance should follow risk: the party at risk should insure."
+   },
+   {
+    "type": "worked_example",
+    "title": "Who bears",
+    "problem": "Property has passed but the seller still holds the goods, which are destroyed without anyone's fault. Who normally bears the loss?",
+    "steps": [
+     {
+      "calculation": "\\text{risk follows property}",
+      "explanation": "Delivery is not needed under section 20."
+     }
+    ],
+    "answer": "\\text{the buyer}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Fault",
+    "text": "Delay caused by one party puts the related risk on that party."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Under section 20, risk normally passes",
+    "options": [
+     "on delivery only",
+     "with property",
+     "on payment only",
+     "never to the buyer"
+    ],
+    "correct_index": 1,
+    "explanation": "Unless otherwise agreed.",
+    "option_explanations": {
+     "0": "Delivery is not the test.",
+     "1": "Unless otherwise agreed.",
+     "2": "Payment is not the test.",
+     "3": "It passes with ownership."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Risk follows ownership unless agreed otherwise or delay by fault shifts it."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Risk section?",
+    "back": "20.",
+    "tag": "focus"
+   },
+   {
+    "front": "Latin phrase?",
+    "back": "Res perit domino.",
+    "tag": "focus"
+   },
+   {
+    "front": "Delay case?",
+    "back": "Demby Hamilton v Barden.",
+    "tag": "focus"
+   },
+   {
+    "front": "Seller keeping goods is a?",
+    "back": "Bailee.",
+    "tag": "focus"
+   },
+   {
+    "front": "Should insurance follow?",
+    "back": "The risk.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m3-l3-20261228",
+  "course_code": "CIL 301",
+  "module_position": 3,
+  "module_title": "Property, risk and title",
+  "lesson_position": 3,
+  "title": "Transfer of title by a non-owner",
+  "objective": "State nemo dat and its exceptions.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The general rule"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 21 states that where goods are sold by a person who is not the owner, and without the owner's authority or consent, the buyer gets no better title than the seller had. This is nemo dat quod non habet: no one gives what they do not have. It protects owners, but it can hurt innocent buyers."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Exceptions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Estoppel: where the owner's conduct precludes them from denying the seller's authority, the buyer gets title. Agents: a mercantile agent in possession with consent may pass title in the ordinary course of business under the Factors Act. Market overt: section 22 protected a buyer in open market in good faith, though the rule has limited application and has been abolished in England."
+   },
+   {
+    "type": "paragraph",
+    "text": "Voidable title: section 23 provides that a seller with a voidable title not yet avoided gives a good title to a buyer in good faith without notice of the defect. In Car and Universal Finance v Caldwell (1965), an owner who could not trace a rogue avoided the contract by telling the police and the motoring association."
+   },
+   {
+    "type": "paragraph",
+    "text": "Seller in possession: section 25(1) allows a seller who remains in possession after a sale to pass title to a second buyer in good faith."
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyer in possession: section 25(2) allows a buyer who has agreed to buy and obtained possession with consent to pass title to a sub-buyer in good faith. In each exception the second buyer must usually act honestly and without notice."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stolen goods",
+    "problem": "A thief sells a stolen phone to an innocent buyer in a private sale. Does the buyer get good title?",
+    "steps": [
+     {
+      "calculation": "\\text{thief had no title}",
+      "explanation": "Nemo dat applies."
+     }
+    ],
+    "answer": "\\text{No}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Void and voidable",
+    "text": "Void title passes nothing; voidable title can pass before avoidance."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A buyer in good faith from a seller whose voidable title has not been avoided gets",
+    "options": [
+     "no title at all",
+     "a good title",
+     "only a right to use for a week",
+     "ownership of the seller's business"
+    ],
+    "correct_index": 1,
+    "explanation": "Provided there is no notice.",
+    "option_explanations": {
+     "0": "Section 23 protects the buyer.",
+     "1": "Provided there is no notice.",
+     "2": "No such limit exists.",
+     "3": "Title to goods only passes."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nemo dat applies unless an exception protects the innocent buyer."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Nemo dat section?",
+    "back": "21.",
+    "tag": "focus"
+   },
+   {
+    "front": "Voidable title section?",
+    "back": "23.",
+    "tag": "focus"
+   },
+   {
+    "front": "Seller and buyer in possession section?",
+    "back": "25.",
+    "tag": "focus"
+   },
+   {
+    "front": "Caldwell case subject?",
+    "back": "Avoiding a voidable contract.",
+    "tag": "focus"
+   },
+   {
+    "front": "Thief's buyer gets title?",
+    "back": "Generally no.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m4-l1-20261228",
+  "course_code": "CIL 301",
+  "module_position": 4,
+  "module_title": "Performance and remedies",
+  "lesson_position": 1,
+  "title": "Duties of seller and buyer",
+  "objective": "Explain delivery, payment and acceptance.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Delivery and payment"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 27 states that it is the duty of the seller to deliver the goods and of the buyer to accept and pay for them. Section 28 makes delivery and payment concurrent conditions unless otherwise agreed: the seller must be ready to give possession in exchange for the price."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Details"
+   },
+   {
+    "type": "paragraph",
+    "text": "Delivery means voluntary transfer of possession; it may be physical, symbolic, such as handing over keys, or by a third party acknowledging that they hold for the buyer. Under section 29, without agreement the place of delivery is the seller's place of business or residence, but for specific goods known to be elsewhere it is that place. Delivery should be at a reasonable time."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 30 deals with wrong quantity. If less is delivered the buyer may reject, or accept and pay at the contract rate. If more, the buyer may accept the contract quantity and reject the rest, or reject all, or accept all and pay for it. Section 31 says the buyer need not accept delivery by instalments unless agreed. Section 34 gives a buyer a reasonable opportunity to examine goods not previously examined before being deemed to accept them."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 35 says the buyer accepts when they tell the seller so, or act inconsistently with the seller's ownership after delivery, or keep the goods after a reasonable time without saying they reject. A buyer who rightly rejects need not return the goods; it is enough to notify the refusal (section 36). Under section 37 a buyer who unreasonably delays in taking delivery is liable for losses and storage."
+   },
+   {
+    "type": "worked_example",
+    "title": "Short delivery",
+    "problem": "A seller contracted to deliver 100 bags brings 80. What may the buyer do?",
+    "steps": [
+     {
+      "calculation": "\\text{section 30 gives a choice}",
+      "explanation": "Reject, or accept and pay for 80 at the contract rate."
+     }
+    ],
+    "answer": "\\text{reject or accept and pay pro rata}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Keys",
+    "text": "Handing over keys can be delivery."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Unless agreed, delivery and payment are",
+    "options": [
+     "independent duties",
+     "concurrent conditions",
+     "the buyer's duty only",
+     "both warranties only"
+    ],
+    "correct_index": 1,
+    "explanation": "Section 28 says so.",
+    "option_explanations": {
+     "0": "Each depends on the other being performed.",
+     "1": "Section 28 says so.",
+     "2": "Delivery is the duty of the seller.",
+     "3": "The Act calls them conditions."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sellers deliver and buyers accept and pay, with rules on quantity, place and examination."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Duties section?",
+    "back": "27.",
+    "tag": "focus"
+   },
+   {
+    "front": "Concurrent conditions section?",
+    "back": "28.",
+    "tag": "focus"
+   },
+   {
+    "front": "Default place of delivery?",
+    "back": "Seller's place of business.",
+    "tag": "focus"
+   },
+   {
+    "front": "Wrong quantity section?",
+    "back": "30.",
+    "tag": "focus"
+   },
+   {
+    "front": "Acceptance section?",
+    "back": "35.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m4-l2-20261228",
+  "course_code": "CIL 301",
+  "module_position": 4,
+  "module_title": "Performance and remedies",
+  "lesson_position": 2,
+  "title": "Remedies of the unpaid seller",
+  "objective": "State the seller's rights against goods and buyer.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Who is unpaid"
+   },
+   {
+    "type": "paragraph",
+    "text": "Under section 38 a seller is unpaid when the whole of the price has not been paid or tendered, or when a bill of exchange or other instrument received as conditional payment has been dishonoured."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Real remedies and personal actions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 39 gives an unpaid seller, even after property has passed, a lien on the goods while in possession, a right of stoppage in transit if the buyer is insolvent and the seller has parted with possession, and a limited right of resale. The lien (sections 41 to 43) lets the seller keep the goods until paid where they were sold without credit, the credit period has expired or the buyer is insolvent. It is lost by delivering to a carrier without reserving disposal, by the buyer lawfully obtaining possession or by waiver."
+   },
+   {
+    "type": "paragraph",
+    "text": "Stoppage in transit (sections 44 to 46) lets the seller retake goods from a carrier before they reach the buyer, when the buyer becomes insolvent. Section 48 governs resale: it is allowed where goods are perishable, where the seller gives notice of intention to resell and the buyer does not pay within a reasonable time, or where the contract reserves it."
+   },
+   {
+    "type": "paragraph",
+    "text": "The seller may also sue the buyer. Section 49 permits an action for the price where property has passed or payment is due on a fixed day. Section 50 gives damages for wrongful refusal to accept; where there is an available market, the measure is usually the difference between contract and market price."
+   },
+   {
+    "type": "worked_example",
+    "title": "Measure",
+    "problem": "Goods contracted at 500000 naira are refused, and the market price then is 440000 naira. What is the usual measure of damages?",
+    "steps": [
+     {
+      "calculation": "500000-440000=60000",
+      "explanation": "The difference between contract and market price."
+     }
+    ],
+    "answer": "\\text{60000 naira}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Lien",
+    "text": "Possession is the heart of a lien."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Stoppage in transit is available mainly when the buyer",
+    "options": [
+     "is insolvent and the goods are still in transit",
+     "complains about quality",
+     "has already received the goods",
+     "pays in full"
+    ],
+    "correct_index": 0,
+    "explanation": "Section 44 covers this.",
+    "option_explanations": {
+     "0": "Section 44 covers this.",
+     "1": "That is the buyer's remedy.",
+     "2": "Transit must not have ended.",
+     "3": "A paid seller has no need."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "An unpaid seller has lien, stoppage, resale and actions for price or damages."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unpaid seller section?",
+    "back": "38.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rights against goods section?",
+    "back": "39.",
+    "tag": "focus"
+   },
+   {
+    "front": "Lien needs?",
+    "back": "Possession.",
+    "tag": "focus"
+   },
+   {
+    "front": "Price action section?",
+    "back": "49.",
+    "tag": "focus"
+   },
+   {
+    "front": "Damages for non-acceptance section?",
+    "back": "50.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m4-l3-20261228",
+  "course_code": "CIL 301",
+  "module_position": 4,
+  "module_title": "Performance and remedies",
+  "lesson_position": 3,
+  "title": "Remedies of the buyer",
+  "objective": "Set out the buyer's options for breach.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rejection and damages"
+   },
+   {
+    "type": "paragraph",
+    "text": "If a condition is broken the buyer may reject the goods, treat the contract as ended and recover any price paid. If a warranty is broken, or the buyer must treat the breach as one of warranty, the remedy is damages."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The statutory actions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 51 gives damages for non-delivery: the estimated loss directly and naturally resulting, and where there is a market, usually the difference between the market price at the time delivery was due and the contract price."
+   },
+   {
+    "type": "paragraph",
+    "text": "Section 52 allows the court to order specific performance of a contract to deliver specific or ascertained goods, where damages are not adequate, for instance for a rare article. Section 53 covers breach of warranty: the buyer may set it off against the price or sue for damages, the measure being the loss naturally arising, such as the difference between the value of goods as delivered and as warranted. Section 54 preserves interest and special damages."
+   },
+   {
+    "type": "paragraph",
+    "text": "The general principle of remoteness from Hadley v Baxendale (1854) applies: recoverable losses are those arising naturally from the breach, or those both parties had in contemplation when contracting as probable. The buyer must also take reasonable steps to mitigate loss, for example by buying substitute goods in the market. Consumers have additional remedies under consumer protection law, such as repair, replacement or refund in defined situations. Keep receipts and give prompt notice of rejection, since delay may amount to acceptance."
+   },
+   {
+    "type": "worked_example",
+    "title": "Non-delivery",
+    "problem": "Goods agreed at 200000 naira are not delivered; the market price on the due date is 260000 naira. What is the usual loss?",
+    "steps": [
+     {
+      "calculation": "260000-200000=60000",
+      "explanation": "The buyer must pay more in the market."
+     }
+    ],
+    "answer": "\\text{60000 naira}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Rare",
+    "text": "Specific performance suits unique goods."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The case on remoteness of damage in contract is",
+    "options": [
+     "Hadley v Baxendale",
+     "Rowland v Divall",
+     "Beale v Taylor",
+     "Tarling v Baxter"
+    ],
+    "correct_index": 0,
+    "explanation": "It states the two limbs.",
+    "option_explanations": {
+     "0": "It states the two limbs.",
+     "1": "That rule deals with title and not this.",
+     "2": "That rule deals with sale by description.",
+     "3": "That concerns passing of property."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyers may reject, claim damages, or in special cases obtain specific performance."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Non-delivery section?",
+    "back": "51.",
+    "tag": "focus"
+   },
+   {
+    "front": "Specific performance section?",
+    "back": "52.",
+    "tag": "focus"
+   },
+   {
+    "front": "Warranty remedy section?",
+    "back": "53.",
+    "tag": "focus"
+   },
+   {
+    "front": "Remoteness case?",
+    "back": "Hadley v Baxendale.",
+    "tag": "focus"
+   },
+   {
+    "front": "Buyer should also?",
+    "back": "Mitigate loss.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ },
+ {
+  "logical_key": "cil301-m5-l1-20261228",
+  "course_code": "CIL 301",
+  "module_position": 5,
+  "module_title": "Payment devices",
+  "lesson_position": 1,
+  "title": "Cheques, cards and electronic payment",
+  "objective": "Outline the main payment devices.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bills and cheques"
+   },
+   {
+    "type": "paragraph",
+    "text": "A negotiable instrument lets a right to money pass by delivery or endorsement. Under the Bills of Exchange Act a bill of exchange is an unconditional written order by one person to another, signed by the giver, to pay on demand or at a fixed or determinable future time a sum certain in money to a specified person, to their order or to bearer. A cheque is a bill drawn on a banker payable on demand. The drawer gives the order, the drawee bank pays and the payee receives."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cards, transfers and vouchers"
+   },
+   {
+    "type": "paragraph",
+    "text": "A crossed cheque is normally payable only through a bank account, which makes misuse easier to trace. Payment by cheque is usually conditional: the debt is suspended until the cheque is met and revives if it is dishonoured. The Dishonoured Cheques (Offences) Act makes it an offence, in the stated circumstances, to obtain goods or credit with a cheque that is dishonoured for lack of funds when presented within the statutory period."
+   },
+   {
+    "type": "paragraph",
+    "text": "Debit cards draw money from the holder's account, while credit cards draw on a credit line repaid later. Electronic transfers move funds between accounts through banking and payment systems regulated by the Central Bank of Nigeria, which also regulates payment service providers. Records generated by computer can be evidence if the conditions in section 84 of the Evidence Act are met. Vouchers and prepaid codes represent value redeemable with a stated issuer on stated terms. Users should guard cards, PINs and one time passwords, and report loss promptly; fraud may also be punished under cybercrime law."
+   },
+   {
+    "type": "worked_example",
+    "title": "Parties",
+    "problem": "Amaka writes a cheque on her bank to pay Chidi. Who is the drawee?",
+    "steps": [
+     {
+      "calculation": "\\text{the bank is ordered to pay}",
+      "explanation": "Amaka is drawer, Chidi payee."
+     }
+    ],
+    "answer": "\\text{Amaka's bank}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Conditional",
+    "text": "A dishonoured cheque revives the debt."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A cheque is",
+    "options": [
+     "a promise by a buyer to deliver goods",
+     "a bill of exchange drawn on a banker payable on demand",
+     "a receipt for cash",
+     "a loan agreement"
+    ],
+    "correct_index": 1,
+    "explanation": "This is its definition.",
+    "option_explanations": {
+     "0": "It is about payment.",
+     "1": "This is its definition.",
+     "2": "A receipt records payment.",
+     "3": "No loan is made by it."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cheques, cards and transfers move money under banking and payment law."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Cheque is drawn on?",
+    "back": "A banker.",
+    "tag": "focus"
+   },
+   {
+    "front": "Who pays?",
+    "back": "The drawee bank.",
+    "tag": "focus"
+   },
+   {
+    "front": "Crossed cheque paid through?",
+    "back": "An account.",
+    "tag": "focus"
+   },
+   {
+    "front": "Computer evidence section?",
+    "back": "84.",
+    "tag": "focus"
+   },
+   {
+    "front": "Regulator of payment systems?",
+    "back": "Central Bank of Nigeria.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for CIL 301"
+ }
+]

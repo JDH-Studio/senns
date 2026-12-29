@@ -1,0 +1,1424 @@
+{
+ "id": "cil-301-exam-questions",
+ "courseCode": "CIL 301",
+ "courseLabel": "Commercial Law I",
+ "kind": "practice",
+ "title": "CIL 301 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for CIL 301",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "cil-301-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The basic statute on sale of goods received in Nigeria is the Sale of Goods Act of",
+   "options": [
+    "1979",
+    "1960",
+    "1893",
+    "2018"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That later English Act was not received as such.",
+    "1": "That is the year of independence.",
+    "2": "A statute of general application.",
+    "3": "That is the year of the consumer Act."
+   },
+   "solution": {
+    "text": "A statute of general application.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "A contract of sale of goods requires a consideration that is",
+   "options": [
+    "other goods only",
+    "a promise of friendship",
+    "labour only",
+    "money"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That would be barter.",
+    "1": "It is not a price.",
+    "2": "That would not be a sale.",
+    "3": "The price."
+   },
+   "solution": {
+    "text": "The price.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Exchange of goods for goods is called",
+   "options": [
+    "hire purchase",
+    "agency",
+    "barter",
+    "bailment"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is hire with an option to buy.",
+    "1": "This is acting for another.",
+    "2": "No money price.",
+    "3": "This transfers possession for a purpose."
+   },
+   "solution": {
+    "text": "No money price.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Property in the Act means",
+   "options": [
+    "ownership",
+    "the price paid",
+    "physical possession only",
+    "the building where goods are stored"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The general property.",
+    "1": "The price is consideration.",
+    "2": "Possession differs from ownership.",
+    "3": "It is not a building."
+   },
+   "solution": {
+    "text": "The general property.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Where property is to pass later the contract is",
+   "options": [
+    "a loan",
+    "an agreement to sell",
+    "a gift",
+    "a completed sale"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Money is not lent here.",
+    "1": "It becomes a sale later.",
+    "2": "A gift has no price.",
+    "3": "A sale passes property at once."
+   },
+   "solution": {
+    "text": "It becomes a sale later.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Which of these is not goods?",
+   "options": [
+    "A motorcycle",
+    "A bag of cement",
+    "A cow",
+    "A debt"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is movable property.",
+    "1": "This is movable property.",
+    "2": "Livestock are movable property and count as goods.",
+    "3": "A thing in action."
+   },
+   "solution": {
+    "text": "A thing in action.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A sale contract may be made",
+   "options": [
+    "only in court",
+    "only by email",
+    "orally, in writing or by conduct",
+    "only by deed"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Courts do not make sales.",
+    "1": "No single form is required.",
+    "2": "Section 3.",
+    "3": "A deed is not generally required."
+   },
+   "solution": {
+    "text": "Section 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Necessaries sold to a minor must be paid for at",
+   "options": [
+    "twice the market price",
+    "a reasonable price",
+    "no price at all",
+    "whatever the seller later chooses"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No penalty price is imposed on the minor.",
+    "1": "Section 2.",
+    "2": "Some payment is due.",
+    "3": "The law fixes reasonableness."
+   },
+   "solution": {
+    "text": "Section 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Where no price is fixed, the buyer pays",
+   "options": [
+    "nothing",
+    "the seller's cost only",
+    "the highest price in the market",
+    "a reasonable price"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A price is still payable.",
+    "1": "Cost is not the measure.",
+    "2": "Reasonable is the test.",
+    "3": "Section 8."
+   },
+   "solution": {
+    "text": "Section 8.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A sale of future goods operates as",
+   "options": [
+    "a lease",
+    "a void contract",
+    "an agreement to sell",
+    "an immediate sale"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Nothing is being let out, so no lease arises.",
+    "1": "Such sales are valid agreements.",
+    "2": "Section 5.",
+    "3": "Ownership cannot pass yet."
+   },
+   "solution": {
+    "text": "Section 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Goods identified and agreed upon when the contract is made are",
+   "options": [
+    "specific goods",
+    "necessaries",
+    "future goods",
+    "unascertained goods"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This very item.",
+    "1": "These relate to a buyer's needs.",
+    "2": "These are yet to be acquired.",
+    "3": "These are identified later."
+   },
+   "solution": {
+    "text": "This very item.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "A contract for specific goods already perished, unknown to the seller, is",
+   "options": [
+    "voidable",
+    "void",
+    "a contract of insurance",
+    "binding on the buyer"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The Act says void.",
+    "1": "Section 6.",
+    "2": "It is a sale contract.",
+    "3": "There is nothing to sell."
+   },
+   "solution": {
+    "text": "Section 6.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A condition is a term that",
+   "options": [
+    "goes to the root of the contract",
+    "has no legal effect",
+    "is made before negotiation",
+    "gives damages only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Breach allows rejection.",
+    "1": "Contract terms have legal effect on the parties.",
+    "2": "Timing is not the test.",
+    "3": "That is a warranty."
+   },
+   "solution": {
+    "text": "Breach allows rejection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Breach of a warranty gives a right to",
+   "options": [
+    "cancel the contract without cause",
+    "imprison the seller",
+    "reject the goods",
+    "damages only"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It does not end the contract.",
+    "1": "No criminal sanction follows.",
+    "2": "That is for conditions.",
+    "3": "Not rejection."
+   },
+   "solution": {
+    "text": "Not rejection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A buyer may treat a breach of condition as a breach of warranty under section",
+   "options": [
+    "11",
+    "23",
+    "51",
+    "38"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Waiver.",
+    "1": "That concerns voidable title.",
+    "2": "Section 51 deals with damages for non-delivery.",
+    "3": "That concerns unpaid sellers."
+   },
+   "solution": {
+    "text": "Waiver.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "A statement that induces a contract but is not a term is",
+   "options": [
+    "a condition",
+    "a representation",
+    "a warranty",
+    "a lien"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a major term.",
+    "1": "Misrepresentation remedies.",
+    "2": "That is a minor term.",
+    "3": "That is a right to retain goods."
+   },
+   "solution": {
+    "text": "Misrepresentation remedies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The implied condition that the seller has a right to sell is in section",
+   "options": [
+    "12",
+    "13",
+    "15",
+    "14"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Title.",
+    "1": "That rule deals with sale by description.",
+    "2": "Section 15 deals with sales by sample.",
+    "3": "That complaint is about quality, not title."
+   },
+   "solution": {
+    "text": "Title.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "In Rowland v Divall the buyer recovered",
+   "options": [
+    "a new car",
+    "the whole price",
+    "nothing",
+    "only the value of use"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The award was money.",
+    "1": "Total failure of consideration.",
+    "2": "The buyer did succeed in the claim.",
+    "3": "No deduction was made."
+   },
+   "solution": {
+    "text": "Total failure of consideration.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Niblett v Confectioners' Materials concerned labels that",
+   "options": [
+    "infringed a trade mark",
+    "were too small",
+    "used a foreign language",
+    "were wrongly priced"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No right to sell.",
+    "1": "Size was not the point.",
+    "2": "Language was not the ground.",
+    "3": "Price was not the issue."
+   },
+   "solution": {
+    "text": "No right to sell.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "In a sale by description the goods must",
+   "options": [
+    "be imported",
+    "correspond with the description",
+    "be the cheapest available",
+    "be new in every case"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Origin is not implied.",
+    "1": "Section 13.",
+    "2": "Price is not the test.",
+    "3": "Whether goods must be new depends on the description."
+   },
+   "solution": {
+    "text": "Section 13.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "In Beale v Taylor the buyer succeeded because",
+   "options": [
+    "there was no agreement",
+    "the seller was a minor",
+    "the price was too high",
+    "the car did not match its description"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A valid contract of sale did exist.",
+    "1": "Capacity was not in issue.",
+    "2": "That was not the ground.",
+    "3": "Welded halves."
+   },
+   "solution": {
+    "text": "Welded halves.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Where a sale is by sample and description the goods must",
+   "options": [
+    "match the description only",
+    "match neither if the price is low",
+    "match both",
+    "match the sample only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The sample also counts.",
+    "1": "Price does not excuse.",
+    "2": "Section 13.",
+    "3": "The description also counts."
+   },
+   "solution": {
+    "text": "Section 13.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Under section 15 the buyer must have",
+   "options": [
+    "a free replacement in all cases",
+    "a written guarantee",
+    "a reasonable opportunity to compare bulk with sample",
+    "the right to choose any goods"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No such term is implied.",
+    "1": "Writing is not required.",
+    "2": "A condition.",
+    "3": "That is not implied."
+   },
+   "solution": {
+    "text": "A condition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The rule that the buyer takes the risk of quality unless statute or contract says otherwise is",
+   "options": [
+    "res ipsa loquitur",
+    "caveat emptor",
+    "nemo dat",
+    "volenti non fit injuria"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns proof of negligence.",
+    "1": "Let the buyer beware.",
+    "2": "That rule deals with title and not this.",
+    "3": "That concerns consent to risk."
+   },
+   "solution": {
+    "text": "Let the buyer beware.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The implied condition of fitness arises where the buyer",
+   "options": [
+    "says nothing and needs something unusual",
+    "pays in cash only",
+    "makes the purpose known and relies on the seller's skill",
+    "buys from a private friend"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The purpose must be known.",
+    "1": "Method of payment is irrelevant.",
+    "2": "Section 14(1).",
+    "3": "The seller must deal in such goods."
+   },
+   "solution": {
+    "text": "Section 14(1).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The implied merchantable quality condition applies to goods bought",
+   "options": [
+    "only by minors",
+    "from anyone, always",
+    "only at auction",
+    "by description from a dealer"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The buyer's age has no effect on this term.",
+    "1": "The seller must deal in such goods.",
+    "2": "No such limit applies.",
+    "3": "Section 14(2)."
+   },
+   "solution": {
+    "text": "Section 14(2).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Grant v Australian Knitting Mills concerned",
+   "options": [
+    "underwear containing a harmful chemical",
+    "a stolen car",
+    "a ship's cargo of corn",
+    "tinned fruit cases"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Dermatitis.",
+    "1": "The stolen car was in Rowland v Divall.",
+    "2": "The cargo of corn was in Couturier v Hastie.",
+    "3": "That was Re Moore."
+   },
+   "solution": {
+    "text": "Dermatitis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Section 55 allows implied terms to be",
+   "options": [
+    "never altered",
+    "removed after the goods are delivered",
+    "varied by agreement",
+    "altered only by police"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The section permits variation.",
+    "1": "Terms are fixed at contract.",
+    "2": "Subject to controls.",
+    "3": "Police have no such role."
+   },
+   "solution": {
+    "text": "Subject to controls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "The rule that ambiguity is read against the party relying on the clause is",
+   "options": [
+    "lien",
+    "contra proferentem",
+    "laches",
+    "estoppel"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a right to retain.",
+    "1": "Construction.",
+    "2": "That concerns delay in equity.",
+    "3": "That bars denial of a state of affairs."
+   },
+   "solution": {
+    "text": "Construction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "L'Estrange v Graucob shows that a person who signs a document",
+   "options": [
+    "is generally bound by it",
+    "is never bound",
+    "may ignore small print",
+    "must have a lawyer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Even unread.",
+    "1": "The buyer was bound.",
+    "2": "Small print binds after signature.",
+    "3": "No such rule applies."
+   },
+   "solution": {
+    "text": "Even unread.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The consumer protection Act of 2018 establishes",
+   "options": [
+    "a new Sale of Goods Act",
+    "the Federal Competition and Consumer Protection Commission",
+    "the Central Bank",
+    "the Standards Organisation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It did not re-enact sale of goods.",
+    "1": "Enforcement body.",
+    "2": "It was established separately.",
+    "3": "That body predates it."
+   },
+   "solution": {
+    "text": "Enforcement body.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Property in unascertained goods passes",
+   "options": [
+    "only when ascertained",
+    "only on payment",
+    "when the price is first discussed",
+    "at once on agreement"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 16.",
+    "1": "Payment is not the test.",
+    "2": "No property passes then.",
+    "3": "Section 16 prevents this."
+   },
+   "solution": {
+    "text": "Section 16.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "For specific goods, property passes when",
+   "options": [
+    "the buyer tells a friend",
+    "the seller dies",
+    "the goods are photographed",
+    "the parties intend"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That has no legal effect.",
+    "1": "Death is not the test.",
+    "2": "Photographing goods does not move ownership.",
+    "3": "Section 17."
+   },
+   "solution": {
+    "text": "Section 17.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Section 18 rule 1 passes property in ready specific goods",
+   "options": [
+    "after a month",
+    "when payment is made",
+    "when the contract is made",
+    "when delivery is made"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No such delay applies.",
+    "1": "Payment may be later.",
+    "2": "Tarling v Baxter.",
+    "3": "Delivery may be later."
+   },
+   "solution": {
+    "text": "Tarling v Baxter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Goods sent on approval pass when the buyer",
+   "options": [
+    "sends them back",
+    "first sees them",
+    "receives the invoice",
+    "signifies approval or adopts the transaction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Sending goods back amounts to rejecting them.",
+    "1": "Seeing is not approval.",
+    "2": "An invoice is not approval.",
+    "3": "Rule 4."
+   },
+   "solution": {
+    "text": "Rule 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Under section 20 risk generally passes",
+   "options": [
+    "only with delivery",
+    "with property",
+    "only with payment",
+    "never"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Delivery is not the test.",
+    "1": "Res perit domino.",
+    "2": "Payment is not the test.",
+    "3": "Risk passes with ownership."
+   },
+   "solution": {
+    "text": "Res perit domino.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A party whose fault delays delivery",
+   "options": [
+    "gets the goods free",
+    "bears no risk at all",
+    "bears loss that might not have occurred but for the fault",
+    "may cancel any contract"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No such consequence follows.",
+    "1": "The party at fault takes on the related risk.",
+    "2": "Section 20 proviso.",
+    "3": "It does not give cancellation."
+   },
+   "solution": {
+    "text": "Section 20 proviso.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Nemo dat quod non habet means",
+   "options": [
+    "let the buyer beware",
+    "no one gives what they do not have",
+    "the thing speaks for itself",
+    "the thing perishes to the owner"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is caveat emptor.",
+    "1": "Title.",
+    "2": "That is res ipsa loquitur.",
+    "3": "That is res perit domino."
+   },
+   "solution": {
+    "text": "Title.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A thief's buyer generally obtains",
+   "options": [
+    "full ownership",
+    "a lien for the price",
+    "no title",
+    "half ownership"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The thief had none.",
+    "1": "No lien arises against the owner.",
+    "2": "Nemo dat.",
+    "3": "Title is not divided."
+   },
+   "solution": {
+    "text": "Nemo dat.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A voidable title can be passed to a good faith buyer",
+   "options": [
+    "never",
+    "after it is avoided",
+    "only by a court",
+    "before it is avoided"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The Act permits it.",
+    "1": "The title has then ended.",
+    "2": "No order is needed.",
+    "3": "Section 23."
+   },
+   "solution": {
+    "text": "Section 23.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Car and Universal Finance v Caldwell shows a contract may be avoided by",
+   "options": [
+    "notifying the police when the rogue cannot be found",
+    "waiting ten years",
+    "paying the rogue",
+    "saying nothing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Clear intention.",
+    "1": "Delay does not avoid.",
+    "2": "That affirms the deal.",
+    "3": "Silence does not avoid it."
+   },
+   "solution": {
+    "text": "Clear intention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Section 25 protects a second buyer from",
+   "options": [
+    "a person who only advertised the goods",
+    "a thief who never had consent",
+    "the true owner who was never a party to any sale",
+    "a seller or buyer left in possession"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The second sale needs possession by that person.",
+    "1": "Consent is needed for the buyer exception.",
+    "2": "The section concerns possession after a sale.",
+    "3": "Good faith."
+   },
+   "solution": {
+    "text": "Good faith.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Delivery means",
+   "options": [
+    "voluntary transfer of possession",
+    "payment of the price",
+    "transfer of ownership",
+    "signing an invoice only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Actual or symbolic.",
+    "1": "That is the buyer's act.",
+    "2": "Transfer of ownership is the passing of property.",
+    "3": "A signature alone does not move possession."
+   },
+   "solution": {
+    "text": "Actual or symbolic.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Without agreement the place of delivery is usually",
+   "options": [
+    "the bank",
+    "the nearest court",
+    "the buyer's home",
+    "the seller's place of business"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Banks deal with payment.",
+    "1": "Courts are not places of delivery.",
+    "2": "The buyer's home is not the default place.",
+    "3": "Section 29."
+   },
+   "solution": {
+    "text": "Section 29.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "If more goods than ordered are delivered the buyer may",
+   "options": [
+    "keep all without paying",
+    "refuse to pay for anything kept",
+    "demand damages for theft",
+    "accept the contract quantity and reject the rest"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Extra goods accepted must be paid for.",
+    "1": "Goods that are kept must be paid for.",
+    "2": "It is not theft.",
+    "3": "Section 30."
+   },
+   "solution": {
+    "text": "Section 30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The buyer must accept delivery by instalments",
+   "options": [
+    "only if agreed",
+    "only if the seller is large",
+    "in every contract",
+    "only for food"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 31.",
+    "1": "The size of the seller's business does not matter.",
+    "2": "The default is the opposite.",
+    "3": "Type of goods does not decide."
+   },
+   "solution": {
+    "text": "Section 31.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A rightful rejecter must",
+   "options": [
+    "pay the price first",
+    "carry the goods back at their own cost",
+    "destroy the goods",
+    "tell the seller of the rejection"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Payment is not a condition of rejection.",
+    "1": "Return is not required.",
+    "2": "That would be wrong.",
+    "3": "Need not return."
+   },
+   "solution": {
+    "text": "Need not return.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "An unpaid seller includes one whose",
+   "options": [
+    "cheque received as conditional payment was dishonoured",
+    "full price was paid in cash",
+    "buyer signed an invoice and paid",
+    "goods were praised"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 38.",
+    "1": "Then the seller is paid.",
+    "2": "Payment removes the status.",
+    "3": "Praise is not payment."
+   },
+   "solution": {
+    "text": "Section 38.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The unpaid seller's lien depends on",
+   "options": [
+    "a court judgment first",
+    "the buyer's consent",
+    "owning a warehouse",
+    "possession of the goods"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No judgment is required.",
+    "1": "The right arises by law.",
+    "2": "Ownership of premises is not needed.",
+    "3": "Sections 41 to 43."
+   },
+   "solution": {
+    "text": "Sections 41 to 43.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Stoppage in transit applies when the buyer",
+   "options": [
+    "pays early",
+    "moves house",
+    "becomes insolvent",
+    "complains of quality"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No need to stop goods.",
+    "1": "Address change alone is not enough.",
+    "2": "Goods still in transit.",
+    "3": "Sending goods back amounts to rejecting them."
+   },
+   "solution": {
+    "text": "Goods still in transit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "A seller may sue for the price when",
+   "options": [
+    "property has passed and the buyer wrongfully refuses to pay",
+    "the seller refuses to deliver",
+    "the buyer has merely enquired",
+    "the goods were never agreed upon at all"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 49.",
+    "1": "That is the seller's breach.",
+    "2": "There is no contract.",
+    "3": "Without a contract there is no price to claim."
+   },
+   "solution": {
+    "text": "Section 49.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Damages for non-acceptance where there is a market are usually",
+   "options": [
+    "double the contract price",
+    "a fixed statutory sum",
+    "the difference between contract and market price",
+    "the full price and the goods"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Damages are not found by multiplying the price.",
+    "1": "No fixed sum applies.",
+    "2": "Section 50.",
+    "3": "Giving both would pay the seller twice over."
+   },
+   "solution": {
+    "text": "Section 50.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Specific performance under section 52 is available for",
+   "options": [
+    "services",
+    "specific or ascertained goods where damages are inadequate",
+    "unascertained goods only",
+    "every sale"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The section concerns goods.",
+    "1": "Discretionary.",
+    "2": "The section covers specific or ascertained.",
+    "3": "Specific performance is an unusual remedy."
+   },
+   "solution": {
+    "text": "Discretionary.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Hadley v Baxendale concerns",
+   "options": [
+    "passing of property",
+    "bills of exchange",
+    "remoteness of damage",
+    "the right to sell"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is governed by the Act.",
+    "1": "It is a contract damages case.",
+    "2": "Natural or contemplated loss.",
+    "3": "That is section 12."
+   },
+   "solution": {
+    "text": "Natural or contemplated loss.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "The duty to mitigate requires the injured buyer to",
+   "options": [
+    "sue the carrier first",
+    "buy the dearest substitute",
+    "do nothing and let loss grow",
+    "take reasonable steps to limit loss"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No such rule applies.",
+    "1": "The buyer must act reasonably, not extravagantly.",
+    "2": "Letting loss grow reduces what can be recovered.",
+    "3": "For example by buying substitutes."
+   },
+   "solution": {
+    "text": "For example by buying substitutes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Section 7 applies where specific goods perish",
+   "options": [
+    "after an agreement to sell but before risk passes",
+    "after the buyer has taken ownership and risk",
+    "because of the buyer's deliberate act",
+    "before any negotiation starts"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Without fault of either party.",
+    "1": "The loss then falls on the buyer.",
+    "2": "The section requires no fault of either side.",
+    "3": "No agreement would exist to avoid."
+   },
+   "solution": {
+    "text": "Without fault of either party.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A sale on approval where the buyer keeps the goods beyond a reasonable time without rejecting",
+   "options": [
+    "leaves ownership with the seller for ever",
+    "makes the contract one of barter",
+    "passes property to the buyer",
+    "turns the buyer into a carrier"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Keeping too long passes it.",
+    "1": "No goods are exchanged.",
+    "2": "Section 18 rule 4.",
+    "3": "Keeping goods does not do that."
+   },
+   "solution": {
+    "text": "Section 18 rule 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A cheque is a bill of exchange drawn on",
+   "options": [
+    "a buyer",
+    "a court",
+    "a carrier",
+    "a banker"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is not a cheque.",
+    "1": "Courts are not drawees.",
+    "2": "Carriers do not pay cheques.",
+    "3": "Payable on demand."
+   },
+   "solution": {
+    "text": "Payable on demand.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The person who signs a cheque ordering payment is the",
+   "options": [
+    "endorsee",
+    "drawer",
+    "payee",
+    "drawee"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That receives by endorsement.",
+    "1": "The maker of the order.",
+    "2": "The payee is the person who receives payment.",
+    "3": "That is the bank."
+   },
+   "solution": {
+    "text": "The maker of the order.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "A debit card payment",
+   "options": [
+    "creates a long term loan",
+    "needs no account",
+    "draws on money in the holder's account",
+    "is a sale of goods"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Borrowing to repay later describes a credit card.",
+    "1": "An account is needed.",
+    "2": "Immediate.",
+    "3": "It is a payment method."
+   },
+   "solution": {
+    "text": "Immediate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Computer generated records can be evidence under section",
+   "options": [
+    "36 of the Constitution",
+    "84 of the Evidence Act",
+    "3 of the Criminal Code",
+    "12 of the Sale of Goods Act"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is fair hearing.",
+    "1": "Subject to conditions.",
+    "2": "Section 3 of that Code classifies offences.",
+    "3": "That rule deals with title and not this."
+   },
+   "solution": {
+    "text": "Subject to conditions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q62",
+   "type": "written",
+   "prompt": "Define a contract of sale of goods and distinguish it from barter and an agreement to sell.",
+   "marks": 10,
+   "rubric": "Section 1, money price, property, timing of transfer.",
+   "solution": {
+    "text": "Section 1, money price, property, timing of transfer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q63",
+   "type": "written",
+   "prompt": "Explain conditions, warranties and representations with the effect of breach.",
+   "marks": 10,
+   "rubric": "Root of the contract, rejection, damages, section 11.",
+   "solution": {
+    "text": "Root of the contract, rejection, damages, section 11.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q64",
+   "type": "written",
+   "prompt": "Discuss the implied terms as to title, description, quality, fitness and sample.",
+   "marks": 15,
+   "rubric": "Sections 12 to 15 with cases.",
+   "solution": {
+    "text": "Sections 12 to 15 with cases.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q65",
+   "type": "written",
+   "prompt": "State the rules on passing of property and risk.",
+   "marks": 15,
+   "rubric": "Sections 16 to 20 and the section 18 rules.",
+   "solution": {
+    "text": "Sections 16 to 20 and the section 18 rules.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain the exceptions to nemo dat.",
+   "marks": 12,
+   "rubric": "Estoppel, agents, market overt, voidable title, section 25.",
+   "solution": {
+    "text": "Estoppel, agents, market overt, voidable title, section 25.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cil-301-exam-questions-q67",
+   "type": "written",
+   "prompt": "Compare the remedies of the unpaid seller and the buyer.",
+   "marks": 12,
+   "rubric": "Lien, stoppage, resale, price, damages; rejection, damages, specific performance.",
+   "solution": {
+    "text": "Lien, stoppage, resale, price, damages; rejection, damages, specific performance.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
