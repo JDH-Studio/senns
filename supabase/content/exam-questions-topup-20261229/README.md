@@ -16,3 +16,4 @@ These files were run on the live database, once each, in number order. Do not ru
 - `04-gst221.fix.sql` only changes the hyphen character in French number words, because the app was drawing "dix-huit" as a subtraction.
 - The earlier version of each set stays stored in `private.past_paper_versions`.
 - No notifications were sent.
+- `09-gst221-lessons-hyphen.sql` fixes the same hyphen in three lines of two AUE-GST 221 lessons and adds a reason for every option in their check questions. Older lesson versions stay stored.
