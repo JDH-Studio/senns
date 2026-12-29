@@ -14,6 +14,12 @@ select is((select count(*)::int from public.notifications),1,'bulk lessons creat
 select is((select (context->>'updates')::int from public.notifications),2,'summary counts grouped events');
 select private.notification_event('90000000-0000-4000-8000-000000000001','course_content','Lesson 2 retry','/study','calm-lesson-2','academic','{"lesson_id":"22000000-0000-4000-8000-000000000002"}');
 select is((select (context->>'updates')::int from public.notifications),2,'retries do not inflate grouped event count');
+-- Another course, later the same day: still one notification.
+update public.notifications set created_at=date_trunc('day',now() at time zone 'Africa/Lagos') at time zone 'Africa/Lagos' where kind='course_content';
+select private.notification_event('90000000-0000-4000-8000-000000000001','course_content','Other course','/study','calm-lesson-3','academic',jsonb_build_object('lesson_id',(select id from public.lessons where course_id<>(select course_id from public.lessons where id='22000000-0000-4000-8000-000000000001') limit 1)));
+select is((select count(*)::int from public.notifications),1,'one course update a day');
+select is((select (context->>'updates')::int from public.notifications),3,'the other course joins the same update');
+update public.notifications set created_at=now();
 select is((select count(*)::int from private.push_jobs),1,'grouped update does not queue another push');
 select public.claim_push_jobs_v1();
 select ok((select public.authorize_push_job_v1(id,lease) is null from private.push_jobs limit 1),'course summary waits five minutes');
