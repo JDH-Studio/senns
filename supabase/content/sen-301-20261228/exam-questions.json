@@ -1,0 +1,1424 @@
+{
+ "id": "sen-301-exam-questions",
+ "courseCode": "SEN 301",
+ "courseLabel": "Object-Oriented Analysis and Design",
+ "kind": "practice",
+ "title": "SEN 301 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for SEN 301",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "sen-301-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The three features of an object are",
+   "options": [
+    "identity, state and behaviour",
+    "class, package and node",
+    "input, process and output",
+    "name, colour and size"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "These define any object.",
+    "1": "These are different model elements.",
+    "2": "This describes a simple system flow.",
+    "3": "These are only possible attributes."
+   },
+   "solution": {
+    "text": "These define any object.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "A class is best described as",
+   "options": [
+    "a group of hardware devices",
+    "a diagram showing message order",
+    "a description of objects with shared features",
+    "one particular thing in memory"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Hardware is shown with nodes.",
+    "1": "That is a sequence diagram.",
+    "2": "Objects are its instances.",
+    "3": "That is an object or instance."
+   },
+   "solution": {
+    "text": "Objects are its instances.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Object-oriented analysis mainly asks",
+   "options": [
+    "what the system must do",
+    "which server to buy",
+    "which colours the screens use",
+    "how to indent the code"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Design then decides how.",
+    "1": "Hardware choice comes much later.",
+    "2": "Screen styling is a later detail.",
+    "3": "Code layout is not analysis."
+   },
+   "solution": {
+    "text": "Design then decides how.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Leaving out details that do not matter is",
+   "options": [
+    "abstraction",
+    "inheritance",
+    "deployment",
+    "overriding"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It keeps what matters for the purpose.",
+    "1": "That shares features between classes.",
+    "2": "That places software on hardware.",
+    "3": "That replaces an inherited operation."
+   },
+   "solution": {
+    "text": "It keeps what matters for the purpose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Hiding data behind an interface is",
+   "options": [
+    "multiplicity",
+    "generalisation",
+    "encapsulation",
+    "iteration"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That counts objects in a link.",
+    "1": "That forms a shared parent class.",
+    "2": "Users depend on operations only.",
+    "3": "That repeats a cycle of work."
+   },
+   "solution": {
+    "text": "Users depend on operations only.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The UML symbol # means",
+   "options": [
+    "package",
+    "protected",
+    "public",
+    "private"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Package uses a tilde sign.",
+    "1": "It is visible to subclasses.",
+    "2": "Public uses a plus sign.",
+    "3": "Private uses a minus sign."
+   },
+   "solution": {
+    "text": "It is visible to subclasses.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "A subclass providing its own version of an inherited operation is",
+   "options": [
+    "overriding",
+    "overloading",
+    "encapsulation",
+    "composition"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The same signature is redefined.",
+    "1": "That uses different parameter lists.",
+    "2": "That hides internal details.",
+    "3": "That is a whole and part link."
+   },
+   "solution": {
+    "text": "The same signature is redefined.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which sentence justifies inheritance?",
+   "options": [
+    "An order is a product",
+    "A library is a book",
+    "A nurse is a member of staff",
+    "A car is an engine"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An order refers to products.",
+    "1": "A library holds many books.",
+    "2": "The is a test holds.",
+    "3": "A car has an engine instead."
+   },
+   "solution": {
+    "text": "The is a test holds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "An abstract class",
+   "options": [
+    "must appear in a deployment diagram",
+    "holds only private data",
+    "can have no subclasses",
+    "cannot be instantiated directly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It belongs to class diagrams.",
+    "1": "Abstractness says nothing about visibility.",
+    "2": "It exists to be subclassed.",
+    "3": "Only concrete subclasses are created."
+   },
+   "solution": {
+    "text": "Only concrete subclasses are created.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A model is",
+   "options": [
+    "a list of staff salaries",
+    "the final compiled program",
+    "a simplification of reality",
+    "a copy of every detail"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is unrelated to modelling.",
+    "1": "That is an artifact.",
+    "2": "It helps understanding.",
+    "3": "It deliberately leaves detail out."
+   },
+   "solution": {
+    "text": "It helps understanding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which is true of modelling?",
+   "options": [
+    "No single model is enough",
+    "Models need no link to reality",
+    "One level of detail suits everyone",
+    "The model never shapes the answer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Several views are needed.",
+    "1": "Good models stay connected to it.",
+    "2": "Readers need different levels.",
+    "3": "The choice strongly affects it."
+   },
+   "solution": {
+    "text": "Several views are needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "The UML is",
+   "options": [
+    "a database product",
+    "a programming language only",
+    "a development process",
+    "a standard modelling language"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It stores no data by itself.",
+    "1": "It is mainly graphical modelling notation.",
+    "2": "It does not prescribe the order of work.",
+    "3": "It defines notation and meaning."
+   },
+   "solution": {
+    "text": "It defines notation and meaning.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Which is one of the four basic UML relationships?",
+   "options": [
+    "Compilation",
+    "Elicitation",
+    "Realisation",
+    "Iteration"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This turns code into programs.",
+    "1": "This activity gathers requirements.",
+    "2": "It links a specification with its implementer.",
+    "3": "This belongs to the process."
+   },
+   "solution": {
+    "text": "It links a specification with its implementer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A UML note is which kind of thing?",
+   "options": [
+    "Structural",
+    "Annotational",
+    "Behavioural",
+    "Grouping"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Classes and nodes are structural.",
+    "1": "It explains other elements.",
+    "2": "Interactions are behavioural things.",
+    "3": "Packages are grouping things."
+   },
+   "solution": {
+    "text": "It explains other elements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A tagged value is used to",
+   "options": [
+    "start a parallel flow",
+    "delete a diagram",
+    "show the order of messages",
+    "add a property to an element"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A fork does that.",
+    "1": "It removes nothing at all.",
+    "2": "Sequence diagrams do that.",
+    "3": "It extends the information held."
+   },
+   "solution": {
+    "text": "It extends the information held.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The view showing hardware and where software runs is",
+   "options": [
+    "the use case view",
+    "the deployment view",
+    "the process view",
+    "the design view"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It shows behaviour users see.",
+    "1": "It maps software to nodes.",
+    "2": "It deals with concurrency and flow.",
+    "3": "It shows classes and collaborations."
+   },
+   "solution": {
+    "text": "It maps software to nodes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The Unified Process is",
+   "options": [
+    "a diagram type in UML",
+    "a single pass with no testing",
+    "iterative and incremental",
+    "used only for hardware"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a process, not a diagram.",
+    "1": "Each iteration includes testing.",
+    "2": "It repeats short cycles that add value.",
+    "3": "It is a software process."
+   },
+   "solution": {
+    "text": "It repeats short cycles that add value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The first phase of the Unified Process is",
+   "options": [
+    "inception",
+    "transition",
+    "elaboration",
+    "construction"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Vision and scope are set.",
+    "1": "It delivers to users.",
+    "2": "It is the second phase.",
+    "3": "It builds most of the system."
+   },
+   "solution": {
+    "text": "Vision and scope are set.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Moving the system to users with training happens mainly in",
+   "options": [
+    "elaboration",
+    "construction",
+    "inception",
+    "transition"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That stabilises the architecture.",
+    "1": "That builds the remaining features.",
+    "2": "That sets the business case.",
+    "3": "This is the final phase."
+   },
+   "solution": {
+    "text": "This is the final phase.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A good problem statement should",
+   "options": [
+    "omit who is affected",
+    "describe the problem, not fix the technology",
+    "name the programming language first",
+    "list only the screen colours"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The affected people matter greatly.",
+    "1": "Solutions are chosen later.",
+    "2": "That decides the solution too early.",
+    "3": "Colours say nothing about the problem."
+   },
+   "solution": {
+    "text": "Solutions are chosen later.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Which requirement is testable?",
+   "options": [
+    "The system should be nice",
+    "Users will like the design",
+    "The app must be very fast",
+    "Search returns results within 2 seconds"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Nice cannot be measured.",
+    "1": "Liking is not defined here.",
+    "2": "No figure says how fast.",
+    "3": "It gives a measurable limit."
+   },
+   "solution": {
+    "text": "It gives a measurable limit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which is a functional requirement?",
+   "options": [
+    "Uptime shall be 99 per cent",
+    "Pages shall load within 3 seconds",
+    "The system shall record payments",
+    "Data shall be encrypted in transit"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is an availability quality.",
+    "1": "This is a performance quality.",
+    "2": "It is a service provided.",
+    "3": "This is a security constraint."
+   },
+   "solution": {
+    "text": "It is a service provided.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "In a use case diagram an actor is",
+   "options": [
+    "a role outside the system",
+    "a class inside the database",
+    "a physical network cable",
+    "a step within a use case"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It interacts with the system.",
+    "1": "Internal classes are not actors.",
+    "2": "Cables are not roles.",
+    "3": "Steps are written in descriptions."
+   },
+   "solution": {
+    "text": "It interacts with the system.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The system boundary separates",
+   "options": [
+    "public and private attributes",
+    "one iteration from the next",
+    "the system from what lies outside",
+    "states from transitions"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is shown by visibility marks.",
+    "1": "Iterations are not drawn this way.",
+    "2": "Actors stay outside it.",
+    "3": "That concerns state diagrams."
+   },
+   "solution": {
+    "text": "Actors stay outside it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Behaviour always needed by a base use case is shown with",
+   "options": [
+    "include",
+    "generalisation of actors",
+    "extend",
+    "composition"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The base case depends on it.",
+    "1": "That relates roles to one another.",
+    "2": "That is for conditional additions.",
+    "3": "That belongs to class relationships."
+   },
+   "solution": {
+    "text": "The base case depends on it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The extend arrow points from",
+   "options": [
+    "the actor to the boundary",
+    "one actor to a class",
+    "the extension to the base use case",
+    "the base to the extension"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Actors use association lines.",
+    "1": "Classes do not appear here.",
+    "2": "The base stays complete alone.",
+    "3": "That direction is used by include."
+   },
+   "solution": {
+    "text": "The base stays complete alone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "The normal path through a use case is the",
+   "options": [
+    "main success scenario",
+    "precondition",
+    "stakeholder list",
+    "trigger"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It lists the usual steps.",
+    "1": "That must hold beforehand.",
+    "2": "That names interested parties.",
+    "3": "That is the starting event."
+   },
+   "solution": {
+    "text": "It lists the usual steps.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "What is true after a use case succeeds is the",
+   "options": [
+    "trigger",
+    "guard",
+    "precondition",
+    "postcondition"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That only starts the flow.",
+    "1": "Guards control flows and transitions.",
+    "2": "That applies before the start.",
+    "3": "It is the guarantee at the end."
+   },
+   "solution": {
+    "text": "It is the guarantee at the end.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "A scenario is",
+   "options": [
+    "one path through a use case",
+    "a UML stereotype",
+    "a hardware node",
+    "a kind of class"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A use case has several.",
+    "1": "Stereotypes extend the language.",
+    "2": "Software runs on nodes.",
+    "3": "A class describes objects instead."
+   },
+   "solution": {
+    "text": "A use case has several.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The middle compartment of a class box holds",
+   "options": [
+    "actors",
+    "attributes",
+    "multiplicities",
+    "operations"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Actors are not part of a class box.",
+    "1": "Name is above and operations below.",
+    "2": "These are written on association ends.",
+    "3": "They are in the lowest compartment."
+   },
+   "solution": {
+    "text": "Name is above and operations below.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The multiplicity 1..* means",
+   "options": [
+    "one or more",
+    "any number including none",
+    "exactly one",
+    "none or one"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "At least one is required.",
+    "1": "That is a star alone.",
+    "2": "That is written 1.",
+    "3": "That is written 0..1."
+   },
+   "solution": {
+    "text": "At least one is required.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Parts that are destroyed with their whole indicate",
+   "options": [
+    "realisation",
+    "aggregation",
+    "composition",
+    "dependency"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It links class and interface.",
+    "1": "Those parts can live on.",
+    "2": "It is strong ownership.",
+    "3": "It only shows possible effect of change."
+   },
+   "solution": {
+    "text": "It is strong ownership.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A team and its players, who remain if the team ends, is",
+   "options": [
+    "aggregation",
+    "realisation",
+    "composition",
+    "generalisation"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a weak whole and part link.",
+    "1": "No interface is implemented here.",
+    "2": "The players would then be destroyed.",
+    "3": "A player is not a kind of team."
+   },
+   "solution": {
+    "text": "It is a weak whole and part link.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "A hollow triangle on a solid line shows",
+   "options": [
+    "aggregation",
+    "generalisation",
+    "dependency",
+    "realisation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That uses a hollow diamond.",
+    "1": "It points to the superclass.",
+    "2": "That uses a dashed arrow.",
+    "3": "That uses a dashed line."
+   },
+   "solution": {
+    "text": "It points to the superclass.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "An object diagram shows",
+   "options": [
+    "hardware and artifacts",
+    "messages over time",
+    "instances at a particular moment",
+    "actors and their goals"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A deployment diagram does that.",
+    "1": "A sequence diagram does that.",
+    "2": "It gives a snapshot.",
+    "3": "A use case diagram does that."
+   },
+   "solution": {
+    "text": "It gives a snapshot.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "The initial node of an activity diagram is",
+   "options": [
+    "a filled circle",
+    "a rounded rectangle",
+    "a diamond",
+    "a thick bar"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It marks the start.",
+    "1": "That is an action.",
+    "2": "That is a decision or merge.",
+    "3": "That is a fork or join."
+   },
+   "solution": {
+    "text": "It marks the start.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A decision node's outgoing paths carry",
+   "options": [
+    "guards",
+    "visibility marks",
+    "multiplicities",
+    "lifelines"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each states its condition.",
+    "1": "These belong to class members.",
+    "2": "These belong on associations.",
+    "3": "These belong to sequence diagrams."
+   },
+   "solution": {
+    "text": "Each states its condition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A fork in an activity diagram",
+   "options": [
+    "chooses one path",
+    "ends the whole activity",
+    "starts parallel flows",
+    "waits for all flows"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is a decision.",
+    "1": "That is the final node.",
+    "2": "One input gives several outputs.",
+    "3": "That is a join."
+   },
+   "solution": {
+    "text": "One input gives several outputs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Swimlanes show",
+   "options": [
+    "which database is used",
+    "how long each action takes",
+    "the class hierarchy",
+    "who performs each action"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Storage is not their purpose.",
+    "1": "They do not measure time.",
+    "2": "That is for class diagrams.",
+    "3": "They partition responsibility."
+   },
+   "solution": {
+    "text": "They partition responsibility.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "In a sequence diagram a lifeline is",
+   "options": [
+    "a solid oval",
+    "a dashed vertical line",
+    "a filled diamond",
+    "a folder shape"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ovals mark use cases.",
+    "1": "It runs below a participant.",
+    "2": "That symbol marks composition.",
+    "3": "That marks a package."
+   },
+   "solution": {
+    "text": "It runs below a participant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A sender that does not wait has sent",
+   "options": [
+    "a reply message",
+    "a synchronous message",
+    "an asynchronous message",
+    "a generalisation"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A reply answers an earlier call.",
+    "1": "The sender then waits.",
+    "2": "It carries on at once.",
+    "3": "That is a class relationship."
+   },
+   "solution": {
+    "text": "It carries on at once.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Which fragment chooses between two or more paths?",
+   "options": [
+    "alt",
+    "loop",
+    "ref",
+    "par"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each operand has its own condition.",
+    "1": "This fragment repeats messages.",
+    "2": "It points to another interaction.",
+    "3": "It runs behaviour in parallel."
+   },
+   "solution": {
+    "text": "Each operand has its own condition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A communication diagram shows order by",
+   "options": [
+    "numbering the messages",
+    "placing them top to bottom",
+    "colouring the objects",
+    "using swimlanes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Numbers give the sequence.",
+    "1": "That is the sequence diagram method.",
+    "2": "Colour carries no standard order.",
+    "3": "These belong to activity diagrams."
+   },
+   "solution": {
+    "text": "Numbers give the sequence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A state machine diagram is most useful for",
+   "options": [
+    "recording staff names",
+    "listing all source files",
+    "an object with a meaningful life cycle",
+    "showing server hardware"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It records no personal lists.",
+    "1": "That is not its purpose.",
+    "2": "Behaviour depends on state.",
+    "3": "Deployment diagrams do that."
+   },
+   "solution": {
+    "text": "Behaviour depends on state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "In the label event [guard] / action, the action comes",
+   "options": [
+    "inside the initial circle",
+    "before the brackets",
+    "inside the brackets",
+    "after the slash"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The circle holds no label.",
+    "1": "That is the event.",
+    "2": "That is the guard.",
+    "3": "It runs when the transition fires."
+   },
+   "solution": {
+    "text": "It runs when the transition fires.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "An entry action is performed",
+   "options": [
+    "when leaving the state",
+    "before the diagram is drawn",
+    "each time the state is entered",
+    "only when the system shuts down"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the exit action.",
+    "1": "It is a run time behaviour.",
+    "2": "It runs on the way in.",
+    "3": "It is tied to the state."
+   },
+   "solution": {
+    "text": "It runs on the way in.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A transition whose guard is false",
+   "options": [
+    "does not fire",
+    "fires immediately",
+    "creates a new class",
+    "ends the object"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The condition must be true.",
+    "1": "The guard blocks it.",
+    "2": "A guard creates nothing.",
+    "3": "Nothing is destroyed by this."
+   },
+   "solution": {
+    "text": "The condition must be true.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "In a strict layered architecture a layer uses",
+   "options": [
+    "every layer equally",
+    "no other layer at all",
+    "any layer above it",
+    "only the layer directly below"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That removes the layering.",
+    "1": "The layers must still cooperate.",
+    "2": "Upward dependence is avoided.",
+    "3": "This limits dependencies."
+   },
+   "solution": {
+    "text": "This limits dependencies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Business rules belong mainly in the",
+   "options": [
+    "domain layer",
+    "database backup",
+    "network cable",
+    "user interface layer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It holds the logic of the problem.",
+    "1": "A backup only stores copies.",
+    "2": "Cables hold no logic.",
+    "3": "That presents and collects information."
+   },
+   "solution": {
+    "text": "It holds the logic of the problem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A package is drawn as",
+   "options": [
+    "an oval",
+    "a folder",
+    "a cube",
+    "a stick figure"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a use case.",
+    "1": "It groups elements.",
+    "2": "That is a node.",
+    "3": "That is an actor."
+   },
+   "solution": {
+    "text": "It groups elements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Coupling is",
+   "options": [
+    "the speed of a program",
+    "how focused one part is",
+    "the degree of dependence between parts",
+    "the number of pages of code"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Performance is a separate matter.",
+    "1": "That is what cohesion means.",
+    "2": "Low coupling eases change.",
+    "3": "Size is a different measure."
+   },
+   "solution": {
+    "text": "Low coupling eases change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "A required interface is drawn as",
+   "options": [
+    "a filled diamond",
+    "a ringed circle",
+    "a socket",
+    "a ball"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That symbol shows composition.",
+    "1": "That ends a flow or state.",
+    "2": "It shows what is needed.",
+    "3": "That shows what is provided."
+   },
+   "solution": {
+    "text": "It shows what is needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "A program file placed on a server is",
+   "options": [
+    "an artifact",
+    "an actor",
+    "a guard",
+    "a use case"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a physical product.",
+    "1": "Actors are roles outside.",
+    "2": "A guard is a condition.",
+    "3": "Use cases are goals."
+   },
+   "solution": {
+    "text": "It is a physical product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A line between two nodes shows",
+   "options": [
+    "a state transition",
+    "a communication path",
+    "an include relationship",
+    "inheritance between classes"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A transition links states.",
+    "1": "It may name the protocol.",
+    "2": "That links use cases.",
+    "3": "That uses a hollow triangle."
+   },
+   "solution": {
+    "text": "It may name the protocol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A component can be replaced by another that",
+   "options": [
+    "has the same file size",
+    "was written the same day",
+    "has the same icon colour",
+    "offers the same interfaces"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Size does not give compatibility.",
+    "1": "Dates do not matter here.",
+    "2": "Icon appearance does not matter.",
+    "3": "Users depend on the interface."
+   },
+   "solution": {
+    "text": "Users depend on the interface.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "CASE stands for",
+   "options": [
+    "computer aided software engineering",
+    "class and state editor",
+    "coded analysis of system errors",
+    "central application server engine"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Tools support engineering work.",
+    "1": "This is not the expansion.",
+    "2": "This is not the expansion.",
+    "3": "This is not the meaning."
+   },
+   "solution": {
+    "text": "Tools support engineering work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Generating code from a model is",
+   "options": [
+    "elicitation",
+    "forward engineering",
+    "reverse engineering",
+    "transition"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That activity gathers requirements.",
+    "1": "It goes from design to code.",
+    "2": "That goes from code to model.",
+    "3": "That delivers the system to users."
+   },
+   "solution": {
+    "text": "It goes from design to code.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A limit of CASE tools is that they",
+   "options": [
+    "cannot draw class diagrams",
+    "never save their work",
+    "cannot rename elements",
+    "cannot tell if the model meets real needs"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Drawing them is a basic feature.",
+    "1": "They do save models.",
+    "2": "Renaming is commonly supported.",
+    "3": "Meaning needs human judgement."
+   },
+   "solution": {
+    "text": "Meaning needs human judgement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Which diagram best shows what users can do with a system?",
+   "options": [
+    "Object diagram",
+    "State machine diagram",
+    "Deployment diagram",
+    "Use case diagram"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It shows instances at one moment.",
+    "1": "It follows one object's states.",
+    "2": "It shows where software runs.",
+    "3": "It links actors to goals."
+   },
+   "solution": {
+    "text": "It links actors to goals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which diagram is behavioural?",
+   "options": [
+    "Activity diagram",
+    "Class diagram",
+    "Component diagram",
+    "Deployment diagram"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It shows flow of actions.",
+    "1": "It shows static structure.",
+    "2": "It shows the parts of a system.",
+    "3": "It shows physical structure."
+   },
+   "solution": {
+    "text": "It shows flow of actions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Low cohesion in a class suggests it",
+   "options": [
+    "is an interface",
+    "cannot be compiled",
+    "has very few dependencies",
+    "does several unrelated jobs"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Cohesion does not define interfaces.",
+    "1": "Cohesion does not affect compiling.",
+    "2": "That is low coupling.",
+    "3": "Its parts do not belong together."
+   },
+   "solution": {
+    "text": "Its parts do not belong together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the main object-oriented concepts with examples.",
+   "marks": 10,
+   "rubric": "Object, class, abstraction, encapsulation, inheritance, polymorphism.",
+   "solution": {
+    "text": "Object, class, abstraction, encapsulation, inheritance, polymorphism.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe the conceptual model of the UML.",
+   "marks": 10,
+   "rubric": "Building blocks, rules and common mechanisms, with examples.",
+   "solution": {
+    "text": "Building blocks, rules and common mechanisms, with examples.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q64",
+   "type": "written",
+   "prompt": "Draw and explain a use case diagram and one use case description for a library system.",
+   "marks": 10,
+   "rubric": "Actors, boundary, use cases, include or extend, conditions and flows.",
+   "solution": {
+    "text": "Actors, boundary, use cases, include or extend, conditions and flows.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain the relationships used in class diagrams, with notation.",
+   "marks": 10,
+   "rubric": "Association, multiplicity, aggregation, composition, generalisation, realisation, dependency.",
+   "solution": {
+    "text": "Association, multiplicity, aggregation, composition, generalisation, realisation, dependency.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q66",
+   "type": "written",
+   "prompt": "Compare activity, sequence and state machine diagrams and say when each is used.",
+   "marks": 10,
+   "rubric": "Flow of actions, messages over time, states of one object.",
+   "solution": {
+    "text": "Flow of actions, messages over time, states of one object.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "sen-301-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe a three layer architecture and how component and deployment diagrams document it.",
+   "marks": 10,
+   "rubric": "Layers, dependencies, components, interfaces, nodes, artifacts, paths.",
+   "solution": {
+    "text": "Layers, dependencies, components, interfaces, nodes, artifacts, paths.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
