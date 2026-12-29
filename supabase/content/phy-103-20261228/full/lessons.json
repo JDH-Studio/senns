@@ -1,0 +1,1607 @@
+[
+ {
+  "logical_key": "phy103-m1-l1-20261228",
+  "course_code": "PHY 103",
+  "module_position": 1,
+  "module_title": "Heat and temperature",
+  "lesson_position": 1,
+  "title": "Temperature and temperature scales",
+  "objective": "Convert between scales and explain the zeroth law.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Temperature"
+   },
+   {
+    "type": "paragraph",
+    "text": "Temperature tells which way heat will flow: from the hotter body to the colder one. The zeroth law says that if A and B are each in thermal equilibrium with C, then A and B are in equilibrium with each other. This is why thermometers work."
+   },
+   {
+    "type": "equation",
+    "expression": "T_K=T_C+273.15,\\qquad T_F=\\frac{9}{5}T_C+32",
+    "reading": "Kelvin and Fahrenheit from Celsius."
+   },
+   {
+    "type": "worked_example",
+    "title": "Body temperature",
+    "problem": "Convert 37 °C to kelvin and Fahrenheit.",
+    "steps": [
+     {
+      "calculation": "37+273.15=310.15",
+      "explanation": "Kelvin."
+     },
+     {
+      "calculation": "\\frac95\\times 37+32=98.6",
+      "explanation": "Fahrenheit."
+     }
+    ],
+    "answer": "310.15\\ \\mathrm{K},\\ 98.6\\ ^{\\circ}\\mathrm{F}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Absolute zero",
+    "text": "0 K is the lowest possible temperature, about −273 °C."
+   },
+   {
+    "type": "paragraph",
+    "text": "Temperature tells us how hot a body is and decides which way heat will flow: from higher temperature to lower. Heat is energy in transit, so the two are not the same; a bath of warm water holds more heat energy than a red-hot pin, although the pin is hotter. The zeroth law says that if two bodies are each in thermal equilibrium with a third, they are in equilibrium with each other, which is what allows a thermometer to work."
+   },
+   {
+    "type": "paragraph",
+    "text": "A thermometer uses a property that changes steadily with temperature, such as the length of a mercury column, the resistance of a wire or the voltage of a thermocouple. To convert, add 273.15 to a Celsius value to get kelvin, and use F = 9C/5 + 32 for Fahrenheit. A change of 1 K is the same size as a change of 1 °C. Absolute zero, 0 K, is the lowest possible temperature."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a body temperature of 37 °C is 310.15 K and 98.6 °F. Celsius and Fahrenheit agree at minus 40, which you can find by setting F equal to C in the conversion formula and solving."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At what temperature do Celsius and Fahrenheit read the same?",
+    "options": [
+     "0",
+     "−40",
+     "100",
+     "32"
+    ],
+    "correct_index": 1,
+    "explanation": "−40 × 9/5 + 32 = −40.",
+    "option_explanations": {
+     "0": "At 0 °C the Fahrenheit thermometer reads 32, not zero.",
+     "1": "−40 × 9/5 + 32 = −40.",
+     "2": "At 100 °C the Fahrenheit reading is 212 degrees.",
+     "3": "At 32 °C the Fahrenheit reading is about 90 degrees."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Zeroth law underlies thermometry; K = °C + 273.15."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Zeroth law?",
+    "back": "Equilibrium is transitive.",
+    "tag": "focus"
+   },
+   {
+    "front": "0 °C in K?",
+    "back": "273.15.",
+    "tag": "focus"
+   },
+   {
+    "front": "100 °C in °F?",
+    "back": "212.",
+    "tag": "focus"
+   },
+   {
+    "front": "Heat flows from?",
+    "back": "Hot to cold.",
+    "tag": "focus"
+   },
+   {
+    "front": "Absolute zero in °C?",
+    "back": "−273.15.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m1-l2-20261228",
+  "course_code": "PHY 103",
+  "module_position": 1,
+  "module_title": "Heat and temperature",
+  "lesson_position": 2,
+  "title": "Heat capacity, latent heat and expansion",
+  "objective": "Calculate heat for temperature and state changes.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Heat"
+   },
+   {
+    "type": "equation",
+    "expression": "Q=mc\\,\\Delta T,\\qquad Q=mL",
+    "reading": "c is specific heat capacity; L is latent heat."
+   },
+   {
+    "type": "paragraph",
+    "text": "During melting or boiling the temperature stays constant while heat is absorbed."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Expansion"
+   },
+   {
+    "type": "equation",
+    "expression": "\\Delta L=\\alpha L_0\\,\\Delta T",
+    "reading": "α is the linear expansivity."
+   },
+   {
+    "type": "worked_example",
+    "title": "Heating water",
+    "problem": "How much heat raises 2 kg of water by 30 K? (c = 4200 J kg⁻¹ K⁻¹)",
+    "steps": [
+     {
+      "calculation": "2\\times 4200\\times 30=252000",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "252\\ \\mathrm{kJ}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Melting ice",
+    "problem": "Heat to melt 0.5 kg of ice at 0 °C? (L = 3.34 × 10⁵ J/kg)",
+    "steps": [
+     {
+      "calculation": "0.5\\times 334000=167000",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "167\\ \\mathrm{kJ}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Gaps in rails",
+    "text": "Small gaps in rails and bridges allow for expansion on hot days."
+   },
+   {
+    "type": "paragraph",
+    "text": "The heat needed to warm a body without changing its state is Q = mcΔT, where c is the specific heat capacity. Water has a high value, about 4200 J per kilogram per kelvin, so it warms and cools slowly, which makes coastal climates mild and makes water a good coolant."
+   },
+   {
+    "type": "paragraph",
+    "text": "During melting or boiling, the temperature stays fixed while energy is used to loosen or separate the particles; the amount is Q = mL, with L the specific latent heat. Sweating cools us because evaporation takes latent heat from the skin. Most substances expand on heating, with linear expansion ΔL = αLΔT, so bridges have expansion gaps and power lines sag more on hot days. Water is unusual: it is densest at about 4 °C, so ponds in cold countries freeze from the top and fish survive below."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, warming 2 kg of water from 20 °C to 100 °C needs 2 × 4200 × 80, which is 672 000 J. Turning all of it into steam then needs far more energy, which explains why steam burns are severe."
+   },
+   {
+    "type": "checkpoint",
+    "question": "While ice melts at 0 °C, its temperature",
+    "options": [
+     "rises",
+     "stays constant",
+     "falls",
+     "doubles"
+    ],
+    "correct_index": 1,
+    "explanation": "It is latent heat.",
+    "option_explanations": {
+     "0": "The heat is used to change state.",
+     "1": "It is latent heat.",
+     "2": "The heat melts the ice instead of cooling it.",
+     "3": "Temperature does not double while a solid is melting."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "mcΔT for warming, mL for a change of state."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Formula for warming?",
+    "back": "mcΔT.",
+    "tag": "focus"
+   },
+   {
+    "front": "For change of state?",
+    "back": "mL.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of c?",
+    "back": "J kg⁻¹ K⁻¹.",
+    "tag": "focus"
+   },
+   {
+    "front": "Expansion formula?",
+    "back": "αL₀ΔT.",
+    "tag": "focus"
+   },
+   {
+    "front": "Temperature during boiling?",
+    "back": "Constant.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m1-l3-20261228",
+  "course_code": "PHY 103",
+  "module_position": 1,
+  "module_title": "Heat and temperature",
+  "lesson_position": 3,
+  "title": "Transfer of heat: conduction, convection and radiation",
+  "objective": "Explain the three ways heat moves and calculate conduction.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three ways"
+   },
+   {
+    "type": "paragraph",
+    "text": "Heat always moves from a hotter place to a colder one, and it can travel in three different ways depending on what lies between them."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Conduction: energy passed from particle to particle, strongest in metals.",
+     "Convection: a warm fluid rises and carries heat.",
+     "Radiation: electromagnetic waves, needs no medium."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conduction rate"
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{Q}{t}=\\frac{kA\\,\\Delta T}{d}",
+    "reading": "k is thermal conductivity."
+   },
+   {
+    "type": "worked_example",
+    "title": "A window",
+    "problem": "Glass (k = 0.8 W m⁻¹ K⁻¹), area 2 m², thickness 0.004 m, ΔT = 10 K. Find the rate.",
+    "steps": [
+     {
+      "calculation": "\\frac{0.8\\times 2\\times 10}{0.004}=4000",
+      "explanation": "In watts."
+     }
+    ],
+    "answer": "4000\\ \\mathrm{W}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Vacuum flask",
+    "text": "A flask cuts conduction and convection with a vacuum and radiation with silvered walls."
+   },
+   {
+    "type": "paragraph",
+    "text": "Conduction passes energy from particle to particle without the material moving as a whole. Metals are good conductors because their free electrons carry energy quickly, while wood, plastic, cork and still air are poor conductors, or insulators. The rate through a slab is kAΔT divided by the thickness d."
+   },
+   {
+    "type": "paragraph",
+    "text": "Convection needs a fluid: warmed fluid expands, becomes less dense and rises, and cooler fluid sinks to take its place. This makes sea breezes by day and land breezes by night. Radiation is carried by electromagnetic waves and needs no material, which is how the Sun's energy crosses space. Dull black surfaces absorb and emit well, and shiny light surfaces reflect. A vacuum flask fights all three: the vacuum stops conduction and convection, the silvered walls cut radiation and the stopper limits evaporation and convection at the top."
+   },
+   {
+    "type": "paragraph",
+    "text": "In homes, a ceiling slows heat from a hot roof, light coloured paint reflects sunlight and windows placed on opposite walls let convection carry warm air away. Each design choice targets one of the three methods of transfer."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How does heat from the Sun reach the Earth?",
+    "options": [
+     "Conduction",
+     "Radiation",
+     "Convection",
+     "All equally"
+    ],
+    "correct_index": 1,
+    "explanation": "Waves cross empty space.",
+    "option_explanations": {
+     "0": "There is no medium in space.",
+     "1": "Waves cross empty space.",
+     "2": "Convection needs a fluid, and space is almost empty.",
+     "3": "Conduction and convection cannot cross a vacuum."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Conduction through matter, convection in fluids, radiation as waves."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which needs no medium?",
+    "back": "Radiation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Good conductors?",
+    "back": "Metals.",
+    "tag": "focus"
+   },
+   {
+    "front": "Convection happens in?",
+    "back": "Liquids and gases.",
+    "tag": "focus"
+   },
+   {
+    "front": "Conduction rate?",
+    "back": "kAΔT/d.",
+    "tag": "focus"
+   },
+   {
+    "front": "Silvered surfaces reduce?",
+    "back": "Radiation.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m2-l1-20261228",
+  "course_code": "PHY 103",
+  "module_position": 2,
+  "module_title": "Thermodynamics",
+  "lesson_position": 1,
+  "title": "The first law of thermodynamics",
+  "objective": "Apply conservation of energy to a gas.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The law"
+   },
+   {
+    "type": "equation",
+    "expression": "\\Delta U=Q-W",
+    "reading": "Q is heat added to the gas, W is work done by the gas."
+   },
+   {
+    "type": "paragraph",
+    "text": "Internal energy U is the total random kinetic and potential energy of the particles. For an ideal gas it depends only on temperature."
+   },
+   {
+    "type": "worked_example",
+    "title": "Balance",
+    "problem": "A gas receives 500 J of heat and does 200 J of work. Find ΔU.",
+    "steps": [
+     {
+      "calculation": "500-200=300",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "\\Delta U=300\\ \\mathrm{J}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Some books write ΔU = Q + W with W the work done on the gas. Check which is meant."
+   },
+   {
+    "type": "paragraph",
+    "text": "A thermodynamic system is whatever we choose to study, such as the gas in a cylinder, and everything else is the surroundings. Internal energy is the total kinetic and potential energy of its particles, and it depends only on the state of the system, not on how that state was reached. Heat and work are both ways of transferring energy, and they do depend on the path."
+   },
+   {
+    "type": "paragraph",
+    "text": "The first law is conservation of energy: ΔU = Q − W. Here Q is positive when heat enters the system and W is positive when the system does work on its surroundings. If a gas is compressed, W is negative and the internal energy rises unless heat escapes, which is why a bicycle pump gets warm. Some chemistry books write ΔU = Q + W, with W as work done on the system, so always check which convention is in use before putting in signs."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, if 500 J of heat enters a gas and the gas does 200 J of work in expanding, its internal energy rises by 300 J. If instead 200 J of work is done on it, the rise is 700 J."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If a gas does 100 J of work with no heat added, its internal energy",
+    "options": [
+     "rises by 100 J",
+     "falls by 100 J",
+     "is unchanged",
+     "becomes zero"
+    ],
+    "correct_index": 1,
+    "explanation": "ΔU = 0 − 100.",
+    "option_explanations": {
+     "0": "Work done by the gas takes energy away from it.",
+     "1": "ΔU = 0 − 100.",
+     "2": "Energy leaves as work, so it must change.",
+     "3": "Losing 100 J does not mean losing all energy."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Energy in as heat either raises U or leaves as work."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "First law?",
+    "back": "ΔU = Q − W.",
+    "tag": "focus"
+   },
+   {
+    "front": "U of an ideal gas depends on?",
+    "back": "Temperature.",
+    "tag": "focus"
+   },
+   {
+    "front": "Q positive means?",
+    "back": "Heat added.",
+    "tag": "focus"
+   },
+   {
+    "front": "W positive means?",
+    "back": "Work done by gas.",
+    "tag": "focus"
+   },
+   {
+    "front": "The first law expresses?",
+    "back": "Conservation of energy.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m2-l2-20261228",
+  "course_code": "PHY 103",
+  "module_position": 2,
+  "module_title": "Thermodynamics",
+  "lesson_position": 2,
+  "title": "Thermodynamic processes",
+  "objective": "Tell isothermal, adiabatic, isobaric and isochoric processes apart.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Four processes"
+   },
+   {
+    "type": "paragraph",
+    "text": "A gas can be changed in many ways, but four special processes come up again and again because one quantity is held fixed in each."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Isothermal: temperature constant, so ΔU = 0 for an ideal gas and Q = W.",
+     "Adiabatic: no heat exchange, so ΔU = −W.",
+     "Isobaric: pressure constant, W = PΔV.",
+     "Isochoric: volume constant, W = 0, so ΔU = Q."
+    ]
+   },
+   {
+    "type": "equation",
+    "expression": "PV^{\\gamma}=\\text{constant}",
+    "reading": "Adiabatic ideal gas, γ = Cp/Cv."
+   },
+   {
+    "type": "worked_example",
+    "title": "Expansion at constant pressure",
+    "problem": "A gas expands from 0.01 to 0.03 m³ at 2 × 10⁵ Pa. Find the work.",
+    "steps": [
+     {
+      "calculation": "2\\times 10^{5}\\times (0.03-0.01)=4000",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "4000\\ \\mathrm{J}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A bicycle pump",
+    "text": "Pumping quickly warms the air: a nearly adiabatic compression."
+   },
+   {
+    "type": "paragraph",
+    "text": "Four special processes are worth knowing. In an isobaric process the pressure is constant, and the work done by the gas is PΔV. In an isochoric process the volume is constant, so no work is done and all the heat changes the internal energy. In an isothermal process the temperature is constant; for an ideal gas the internal energy does not change, so Q equals W, and PV stays constant."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an adiabatic process no heat enters or leaves, either because the system is insulated or because the change is too fast for heat to flow. Then ΔU = −W, so a gas that expands cools and one that is compressed warms. On a graph of pressure against volume, the work done is the area under the curve, and for a complete cycle it is the area enclosed. A diesel engine uses adiabatic compression to make air hot enough to ignite fuel."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a gas at a constant pressure of 200 000 Pa that expands by 0.003 cubic metres does 600 J of work. If 1000 J of heat was supplied during the change, the internal energy rose by 400 J."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In an isochoric process, the work done by the gas is",
+    "options": [
+     "PΔV > 0",
+     "zero",
+     "equal to Q",
+     "negative"
+    ],
+    "correct_index": 1,
+    "explanation": "No volume change.",
+    "option_explanations": {
+     "0": "The volume does not change, so ΔV is zero.",
+     "1": "No volume change.",
+     "2": "Heat goes into internal energy, not into work.",
+     "3": "Negative work would need the gas to be compressed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Name the quantity held fixed, then apply the first law."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Isothermal means?",
+    "back": "Constant temperature.",
+    "tag": "focus"
+   },
+   {
+    "front": "Adiabatic means?",
+    "back": "No heat transfer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Isobaric work?",
+    "back": "PΔV.",
+    "tag": "focus"
+   },
+   {
+    "front": "Isochoric work?",
+    "back": "Zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Adiabatic equation?",
+    "back": "PV^γ constant.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m2-l3-20261228",
+  "course_code": "PHY 103",
+  "module_position": 2,
+  "module_title": "Thermodynamics",
+  "lesson_position": 3,
+  "title": "Heat engines, the second law and entropy",
+  "objective": "Calculate efficiency and state the second law.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Second law"
+   },
+   {
+    "type": "paragraph",
+    "text": "Heat does not flow by itself from a cold body to a hot one. No engine working in a cycle can turn all the heat from one source into work. The total entropy of an isolated system never decreases."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Efficiency"
+   },
+   {
+    "type": "equation",
+    "expression": "\\eta=\\frac{W}{Q_H}=1-\\frac{Q_C}{Q_H},\\qquad \\eta_{max}=1-\\frac{T_C}{T_H}",
+    "reading": "Temperatures in kelvin. The second is the Carnot limit."
+   },
+   {
+    "type": "worked_example",
+    "title": "Carnot",
+    "problem": "Find the maximum efficiency between 500 K and 300 K.",
+    "steps": [
+     {
+      "calculation": "1-\\frac{300}{500}=0.4",
+      "explanation": "Forty per cent."
+     }
+    ],
+    "answer": "40\\%"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Entropy",
+    "text": "Entropy measures how spread out the energy is."
+   },
+   {
+    "type": "paragraph",
+    "text": "A heat engine takes heat Qh from a hot source, does work W and rejects heat Qc to a cold sink, so W = Qh − Qc. Its efficiency is W divided by Qh. No engine working between two temperatures can beat the ideal Carnot efficiency, 1 − Tc/Th, with temperatures in kelvin, and real engines do much worse because of friction and heat losses."
+   },
+   {
+    "type": "paragraph",
+    "text": "The second law can be stated in several ways: heat does not flow by itself from a colder body to a hotter one, and no engine can turn heat from a single source entirely into work. A refrigerator does move heat from cold to hot, but only because work is supplied. Entropy measures how spread out energy is among the particles. In an isolated system it never decreases, which gives natural processes a direction: a broken egg does not reassemble itself."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, an engine that takes in 5000 J and rejects 3500 J does 1500 J of work, an efficiency of 30 per cent. Between 600 K and 300 K the best possible efficiency would have been 50 per cent."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An engine takes 1000 J and does 250 J of work. Its efficiency is",
+    "options": [
+     "75%",
+     "25%",
+     "4%",
+     "250%"
+    ],
+    "correct_index": 1,
+    "explanation": "250/1000.",
+    "option_explanations": {
+     "0": "This is the fraction of heat rejected, not used.",
+     "1": "250/1000.",
+     "2": "This divides the input by the work done.",
+     "3": "No engine can do more work than heat taken in."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "No engine is 100% efficient; the Carnot limit depends on temperatures."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Second law?",
+    "back": "Entropy of isolated system never falls.",
+    "tag": "focus"
+   },
+   {
+    "front": "Efficiency?",
+    "back": "W/Q_H.",
+    "tag": "focus"
+   },
+   {
+    "front": "Carnot limit?",
+    "back": "1 − Tc/Th.",
+    "tag": "focus"
+   },
+   {
+    "front": "Units of T in Carnot?",
+    "back": "Kelvin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Can an engine be 100%?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m3-l1-20261228",
+  "course_code": "PHY 103",
+  "module_position": 3,
+  "module_title": "Kinetic theory and elasticity",
+  "lesson_position": 1,
+  "title": "Kinetic theory and mean free path",
+  "objective": "Relate pressure and temperature to molecular motion.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pressure from molecules"
+   },
+   {
+    "type": "equation",
+    "expression": "P=\\frac13\\rho\\,\\overline{c^{2}},\\qquad \\overline{E_k}=\\frac32 kT",
+    "reading": "k = 1.38 × 10⁻²³ J/K, ρ is the density."
+   },
+   {
+    "type": "paragraph",
+    "text": "The root mean square speed rises with temperature and falls with molar mass."
+   },
+   {
+    "type": "equation",
+    "expression": "c_{rms}=\\sqrt{\\frac{3RT}{M}}",
+    "reading": "M in kg per mole."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mean free path"
+   },
+   {
+    "type": "paragraph",
+    "text": "This is the average distance a molecule travels between collisions. It is larger when molecules are few or small."
+   },
+   {
+    "type": "worked_example",
+    "title": "Kinetic energy",
+    "problem": "Find the average translational KE at 300 K.",
+    "steps": [
+     {
+      "calculation": "\\frac32\\times 1.38\\times 10^{-23}\\times 300=6.21\\times 10^{-21}",
+      "explanation": "In joules."
+     }
+    ],
+    "answer": "6.21\\times 10^{-21}\\ \\mathrm{J}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Lighter gases",
+    "text": "Hydrogen molecules move faster than oxygen at the same temperature."
+   },
+   {
+    "type": "paragraph",
+    "text": "Kinetic theory explains a gas as a huge number of tiny molecules in rapid random motion, colliding elastically with each other and with the walls, with no forces between collisions. Pressure is the result of countless impacts on the walls; it rises if the molecules hit harder, because of higher temperature, or more often, because of a smaller volume."
+   },
+   {
+    "type": "paragraph",
+    "text": "The average translational kinetic energy of a molecule is 3kT/2, where k is the Boltzmann constant, so temperature measures this energy. The root mean square speed is the square root of 3RT divided by the molar mass, so light molecules move faster than heavy ones at the same temperature. The mean free path is the average distance travelled between collisions. It grows when the molecules are fewer in a given volume or smaller in size, which is why it is long in a near vacuum."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because the rms speed varies with the square root of temperature, doubling the kelvin temperature raises the speed by a factor of about 1.41, not 2. A gas four times as massive moves at half the speed at the same temperature."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At a given temperature, which gas has the highest rms speed?",
+    "options": [
+     "O₂",
+     "H₂",
+     "N₂",
+     "CO₂"
+    ],
+    "correct_index": 1,
+    "explanation": "Smallest M.",
+    "option_explanations": {
+     "0": "Oxygen molecules are sixteen times heavier than hydrogen.",
+     "1": "Smallest M.",
+     "2": "Nitrogen is much heavier, so it moves more slowly.",
+     "3": "Carbon dioxide is the heaviest and slowest listed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Temperature measures average kinetic energy; collisions make pressure."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Average KE of a molecule?",
+    "back": "3kT/2.",
+    "tag": "focus"
+   },
+   {
+    "front": "rms speed?",
+    "back": "√(3RT/M).",
+    "tag": "focus"
+   },
+   {
+    "front": "Pressure formula?",
+    "back": "ρc²/3.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mean free path?",
+    "back": "Average distance between collisions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Lighter molecules move?",
+    "back": "Faster.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m3-l2-20261228",
+  "course_code": "PHY 103",
+  "module_position": 3,
+  "module_title": "Kinetic theory and elasticity",
+  "lesson_position": 2,
+  "title": "Elasticity: stress, strain and Young's modulus",
+  "objective": "Use Hooke's law and calculate Young's modulus.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hooke's law"
+   },
+   {
+    "type": "paragraph",
+    "text": "Within the elastic limit, extension is proportional to force: F = kx."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stress and strain"
+   },
+   {
+    "type": "equation",
+    "expression": "\\text{stress}=\\frac{F}{A},\\quad \\text{strain}=\\frac{e}{L},\\quad Y=\\frac{\\text{stress}}{\\text{strain}}",
+    "reading": "Y is Young's modulus, in Pa. Strain has no unit."
+   },
+   {
+    "type": "paragraph",
+    "text": "The shear modulus deals with a change of shape, and the bulk modulus with a change of volume."
+   },
+   {
+    "type": "worked_example",
+    "title": "A wire",
+    "problem": "A force of 100 N stretches a 2 m wire of area 1 × 10⁻⁶ m² by 1 mm. Find Y.",
+    "steps": [
+     {
+      "calculation": "\\frac{100}{1\\times 10^{-6}}=1\\times 10^{8}",
+      "explanation": "Stress in Pa."
+     },
+     {
+      "calculation": "\\frac{0.001}{2}=0.0005",
+      "explanation": "Strain."
+     },
+     {
+      "calculation": "\\frac{1\\times 10^{8}}{0.0005}=2\\times 10^{11}",
+      "explanation": "Modulus."
+     }
+    ],
+    "answer": "2\\times 10^{11}\\ \\mathrm{Pa}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Elastic limit",
+    "text": "Beyond it the material does not return to its original length."
+   },
+   {
+    "type": "paragraph",
+    "text": "A body is elastic if it returns to its original shape when the deforming force is removed. Hooke's law says extension is proportional to force, F = kx, as long as the limit of proportionality is not passed. Beyond the elastic limit a permanent stretch remains, and a large enough force breaks the material."
+   },
+   {
+    "type": "paragraph",
+    "text": "To compare materials rather than particular samples, we use stress, the force per unit cross-sectional area, and strain, the extension divided by the original length. Young's modulus is stress divided by strain, measured in pascals. A large value means a stiff material: steel is much stiffer than rubber. The energy stored in a stretched spring is half kx². The shear modulus describes resistance to change of shape, and the bulk modulus resistance to change of volume. Engineers choose working loads well below the elastic limit for safety."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a force of 100 N on a wire of area one millionth of a square metre gives a stress of 100 million pascals. If the strain is 0.0005, Young's modulus is 200 thousand million pascals, typical of steel."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which quantity has no unit?",
+    "options": [
+     "Stress",
+     "Strain",
+     "Young's modulus",
+     "Force constant"
+    ],
+    "correct_index": 1,
+    "explanation": "It is a ratio of lengths.",
+    "option_explanations": {
+     "0": "Stress is force over area, measured in pascals.",
+     "1": "It is a ratio of lengths.",
+     "2": "Young's modulus has the same unit as stress.",
+     "3": "A force constant is measured in newtons per metre."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Y = stress ÷ strain, valid within the elastic limit."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Hooke's law?",
+    "back": "F = kx.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stress?",
+    "back": "F/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Strain?",
+    "back": "e/L.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of Y?",
+    "back": "Pascal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Beyond the elastic limit?",
+    "back": "Permanent deformation.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m4-l1-20261228",
+  "course_code": "PHY 103",
+  "module_position": 4,
+  "module_title": "Fluids at rest",
+  "lesson_position": 1,
+  "title": "Pressure in fluids and Pascal's principle",
+  "objective": "Calculate fluid pressure and use Pascal's principle.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pressure"
+   },
+   {
+    "type": "equation",
+    "expression": "p=\\frac{F}{A},\\qquad p=\\rho g h",
+    "reading": "Gauge pressure at depth h."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pressure at a depth acts equally in all directions. Total pressure includes the atmosphere above."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pascal's principle"
+   },
+   {
+    "type": "paragraph",
+    "text": "A change in pressure applied to an enclosed fluid is passed on undiminished to all parts of it."
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{F_1}{A_1}=\\frac{F_2}{A_2}",
+    "reading": "The hydraulic press."
+   },
+   {
+    "type": "worked_example",
+    "title": "Depth",
+    "problem": "Find the gauge pressure 10 m under water. (ρ = 1000 kg/m³, g = 10 m/s²)",
+    "steps": [
+     {
+      "calculation": "1000\\times 10\\times 10=100000",
+      "explanation": "In Pa."
+     }
+    ],
+    "answer": "1\\times 10^{5}\\ \\mathrm{Pa}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Press",
+    "problem": "F₁ = 50 N on A₁ = 0.01 m². A₂ = 0.5 m². Find F₂.",
+    "steps": [
+     {
+      "calculation": "\\frac{50}{0.01}=5000",
+      "explanation": "Pressure."
+     },
+     {
+      "calculation": "5000\\times 0.5=2500",
+      "explanation": "Force in N."
+     }
+    ],
+    "answer": "2500\\ \\mathrm{N}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Car brakes",
+    "text": "The pedal pressure is carried by brake fluid to all wheels."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pressure is force divided by the area on which it acts at right angles, measured in pascals. A sharp knife cuts well because the small area gives a large pressure, while wide tyres spread a load on soft ground. In a still liquid the pressure due to depth is ρgh; it depends on depth, density and g, not on the shape or width of the container. Dam walls are therefore thicker at the bottom."
+   },
+   {
+    "type": "paragraph",
+    "text": "The total or absolute pressure adds atmospheric pressure to this gauge value. Pascal's principle says that a change of pressure applied to an enclosed fluid is passed on undiminished to every part of it. In a hydraulic press a small force on a small piston gives a large force on a large one, in proportion to the areas. Energy is not gained, since the large piston moves a shorter distance."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, in a press with pistons of area 0.01 and 0.5 square metres, a force of 100 N on the small one produces 5000 N on the large one, but the large piston rises only one fiftieth as far."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Pressure at a given depth in a still liquid depends on",
+    "options": [
+     "the shape of the container",
+     "depth, density and g",
+     "the area of the base",
+     "the mass of the container"
+    ],
+    "correct_index": 1,
+    "explanation": "p = ρgh.",
+    "option_explanations": {
+     "0": "The shape of the container does not affect ρgh.",
+     "1": "p = ρgh.",
+     "2": "Base area does not appear in the pressure formula.",
+     "3": "Total mass matters less than depth below surface."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pressure grows with depth; a small force over a small area can give a large force."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pressure formula?",
+    "back": "F/A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Liquid pressure?",
+    "back": "ρgh.",
+    "tag": "focus"
+   },
+   {
+    "front": "Pascal's principle?",
+    "back": "Pressure change passes to all parts.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of pressure?",
+    "back": "Pascal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hydraulic press multiplies?",
+    "back": "Force.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m4-l2-20261228",
+  "course_code": "PHY 103",
+  "module_position": 4,
+  "module_title": "Fluids at rest",
+  "lesson_position": 2,
+  "title": "Archimedes' principle and flotation",
+  "objective": "Find upthrust and decide whether a body floats.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Principle"
+   },
+   {
+    "type": "paragraph",
+    "text": "A body wholly or partly in a fluid experiences an upthrust equal to the weight of the fluid it displaces."
+   },
+   {
+    "type": "equation",
+    "expression": "U=\\rho_f V g",
+    "reading": "U is the upthrust and V the volume of fluid displaced."
+   },
+   {
+    "type": "paragraph",
+    "text": "A floating body displaces its own weight of fluid. It sinks if its density is greater than the fluid's."
+   },
+   {
+    "type": "worked_example",
+    "title": "Block",
+    "problem": "A block of volume 0.002 m³ is fully under water. Find the upthrust. (g = 10)",
+    "steps": [
+     {
+      "calculation": "1000\\times 0.002\\times 10=20",
+      "explanation": "In N."
+     }
+    ],
+    "answer": "20\\ \\mathrm{N}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Floating",
+    "problem": "A 0.6 kg block of volume 0.001 m³ floats in water. What fraction is under?",
+    "steps": [
+     {
+      "calculation": "\\frac{600}{1000}=0.6",
+      "explanation": "Density ratio; its density is 600."
+     }
+    ],
+    "answer": "0.6"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Ships",
+    "text": "A steel ship floats because its hollow shape displaces a large weight of water."
+   },
+   {
+    "type": "paragraph",
+    "text": "A body in a fluid experiences an upward force, the upthrust, because the pressure on its lower surface is greater than on its upper surface. Archimedes' principle states that the upthrust equals the weight of the fluid displaced, ρVg, where ρ is the density of the fluid and V the volume of fluid pushed aside."
+   },
+   {
+    "type": "paragraph",
+    "text": "A body sinks if its weight exceeds the upthrust when fully under, and rises if the upthrust is greater. A floating body displaces its own weight of fluid, and the fraction of its volume below the surface equals its density divided by the density of the fluid. This is why about nine tenths of an iceberg is hidden. A steel ship floats because its hollow hull makes the average density less than that of water. A hydrometer floats higher in denser liquids, and submarines change depth by taking in or pumping out water."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a block weighing 10 N in air and 6 N when fully under water has an upthrust of 4 N. Its density is its weight divided by the upthrust, times the density of water, which gives 2500 kg per cubic metre."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A body floats when its density is",
+    "options": [
+     "greater than the fluid",
+     "less than the fluid",
+     "equal to zero",
+     "twice the fluid"
+    ],
+    "correct_index": 1,
+    "explanation": "Upthrust can equal weight.",
+    "option_explanations": {
+     "0": "A denser body than the fluid sinks to the bottom.",
+     "1": "Upthrust can equal weight.",
+     "2": "A body with mass cannot have zero density.",
+     "3": "Twice the fluid density would make it sink."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Upthrust equals weight of displaced fluid."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Archimedes' principle?",
+    "back": "Upthrust = weight of displaced fluid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Floating body displaces?",
+    "back": "Its own weight.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sinks when?",
+    "back": "Denser than fluid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Upthrust formula?",
+    "back": "ρVg.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fraction submerged?",
+    "back": "Density ratio.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m5-l1-20261228",
+  "course_code": "PHY 103",
+  "module_position": 5,
+  "module_title": "Fluids in motion and surfaces",
+  "lesson_position": 1,
+  "title": "Continuity and Bernoulli's equation",
+  "objective": "Apply conservation of mass and energy to flowing fluids.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Continuity"
+   },
+   {
+    "type": "paragraph",
+    "text": "In steady flow the same amount of fluid passes every section of a pipe each second, so what goes in at one end must come out at the other."
+   },
+   {
+    "type": "equation",
+    "expression": "A_1v_1=A_2v_2",
+    "reading": "For an incompressible fluid."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bernoulli"
+   },
+   {
+    "type": "equation",
+    "expression": "p+\\tfrac12\\rho v^{2}+\\rho gh=\\text{constant}",
+    "reading": "Along a streamline for steady, non-viscous, incompressible flow."
+   },
+   {
+    "type": "paragraph",
+    "text": "Where the fluid speeds up, the pressure falls."
+   },
+   {
+    "type": "worked_example",
+    "title": "Narrow pipe",
+    "problem": "Water moves at 2 m/s in a pipe of area 0.03 m². What speed in a section of area 0.01 m²?",
+    "steps": [
+     {
+      "calculation": "\\frac{0.03\\times 2}{0.01}=6",
+      "explanation": "In m/s."
+     }
+    ],
+    "answer": "6\\ \\mathrm{m\\,s^{-1}}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Aircraft wing",
+    "text": "Faster air over the top of a wing goes with lower pressure, helping lift."
+   },
+   {
+    "type": "paragraph",
+    "text": "In steady flow the path followed by each bit of fluid is a streamline. Because fluid is neither created nor destroyed, the volume passing any cross-section each second is the same for an incompressible fluid: A₁v₁ = A₂v₂. So water speeds up where a pipe narrows, and putting a thumb over a hose makes a faster jet."
+   },
+   {
+    "type": "paragraph",
+    "text": "Bernoulli's equation expresses conservation of energy for an ideal fluid that is incompressible and has no viscosity: the pressure plus half ρv² plus ρgh is constant along a streamline. Where the speed is greater at the same height, the pressure is lower. This helps to explain the lift on an aircraft wing, the action of a spray gun and why a roof may be lifted by a strong wind. Real fluids lose some energy to friction, so pressure falls along a long pipe."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, if a pipe narrows from an area of 4 square centimetres to 1 square centimetre and water enters at 2 metres per second, it leaves the narrow part at 8 metres per second, and the pressure there is lower."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a horizontal pipe that narrows, the fluid's pressure in the narrow part is",
+    "options": [
+     "higher",
+     "lower",
+     "unchanged",
+     "zero"
+    ],
+    "correct_index": 1,
+    "explanation": "Speed rises, pressure falls.",
+    "option_explanations": {
+     "0": "Faster flow goes with lower pressure, not higher.",
+     "1": "Speed rises, pressure falls.",
+     "2": "The speed changes, so the pressure must change too.",
+     "3": "The pressure falls but does not vanish."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Narrow means fast, and fast means lower pressure."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Continuity equation?",
+    "back": "A1v1 = A2v2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Bernoulli conserves?",
+    "back": "Energy per unit volume.",
+    "tag": "focus"
+   },
+   {
+    "front": "Faster flow, pressure?",
+    "back": "Lower.",
+    "tag": "focus"
+   },
+   {
+    "front": "Assumption about viscosity?",
+    "back": "Negligible.",
+    "tag": "focus"
+   },
+   {
+    "front": "Assumption about density?",
+    "back": "Constant.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m5-l2-20261228",
+  "course_code": "PHY 103",
+  "module_position": 5,
+  "module_title": "Fluids in motion and surfaces",
+  "lesson_position": 2,
+  "title": "Viscosity",
+  "objective": "Describe viscous drag and terminal velocity.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Viscosity"
+   },
+   {
+    "type": "paragraph",
+    "text": "Viscosity is the internal friction of a fluid. Honey has a much higher viscosity than water."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stokes' law"
+   },
+   {
+    "type": "equation",
+    "expression": "F=6\\pi\\eta rv",
+    "reading": "Drag on a small sphere at low speed; η is the viscosity."
+   },
+   {
+    "type": "paragraph",
+    "text": "A sphere falling in a fluid speeds up until drag and upthrust balance its weight. It then falls at terminal velocity."
+   },
+   {
+    "type": "worked_example",
+    "title": "Forces",
+    "problem": "A small ball weighs 0.01 N and the upthrust is 0.004 N. Find the drag at terminal velocity.",
+    "steps": [
+     {
+      "calculation": "0.01-0.004=0.006",
+      "explanation": "Weight = upthrust + drag."
+     }
+    ],
+    "answer": "0.006\\ \\mathrm{N}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Raindrops",
+    "text": "Air drag stops raindrops from speeding up without limit."
+   },
+   {
+    "type": "paragraph",
+    "text": "Viscosity is the internal friction of a fluid, its resistance to flow. Honey and engine oil are very viscous, while water and air are not. Neighbouring layers moving at different speeds drag on one another, and the force is the coefficient of viscosity times the area times the velocity gradient. The unit of the coefficient is the pascal second."
+   },
+   {
+    "type": "paragraph",
+    "text": "Liquids become less viscous when warmed, so oil flows more easily in a hot engine, while gases become more viscous because their faster molecules carry more momentum between layers. A small sphere moving slowly through a viscous fluid feels a drag given by Stokes' law, 6πηrv. A falling ball speeds up until the drag and upthrust together balance its weight; it then falls at a constant terminal velocity. Raindrops and parachutists reach terminal velocity in the same way."
+   },
+   {
+    "type": "paragraph",
+    "text": "Engine oils are chosen by viscosity: the oil must be thin enough to reach moving parts when the engine is cold and thick enough to keep a film between them when it is hot, so that metal surfaces do not rub."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At terminal velocity the net force on the sphere is",
+    "options": [
+     "its weight",
+     "zero",
+     "the drag",
+     "upthrust only"
+    ],
+    "correct_index": 1,
+    "explanation": "No acceleration.",
+    "option_explanations": {
+     "0": "Drag and upthrust together cancel the weight.",
+     "1": "No acceleration.",
+     "2": "Drag is balanced by weight less the upthrust.",
+     "3": "Upthrust alone is not what remains unbalanced."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Drag rises with speed until the forces balance."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Viscosity?",
+    "back": "Internal friction of a fluid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stokes' law?",
+    "back": "F = 6πηrv.",
+    "tag": "focus"
+   },
+   {
+    "front": "Terminal velocity?",
+    "back": "Constant speed when forces balance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of viscosity?",
+    "back": "Pa s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Liquids when heated?",
+    "back": "Viscosity usually falls.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ },
+ {
+  "logical_key": "phy103-m5-l3-20261228",
+  "course_code": "PHY 103",
+  "module_position": 5,
+  "module_title": "Fluids in motion and surfaces",
+  "lesson_position": 3,
+  "title": "Surface tension and capillarity",
+  "objective": "Explain surface effects and capillary rise.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Surface tension"
+   },
+   {
+    "type": "paragraph",
+    "text": "Molecules at a liquid surface are pulled inward, so the surface behaves like a stretched skin. Surface tension γ is the force per unit length."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cohesion and adhesion"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cohesion is attraction between like molecules; adhesion is between unlike ones. Water wets glass because adhesion is stronger."
+   },
+   {
+    "type": "equation",
+    "expression": "h=\\frac{2\\gamma\\cos\\theta}{\\rho g r},\\qquad \\Delta p=\\frac{2\\gamma}{r}",
+    "reading": "Capillary rise, and excess pressure inside a liquid drop. A soap bubble has two surfaces, so 4γ/r."
+   },
+   {
+    "type": "worked_example",
+    "title": "Drop",
+    "problem": "Find the excess pressure in a water drop of radius 1 mm. (γ = 0.072 N/m)",
+    "steps": [
+     {
+      "calculation": "\\frac{2\\times 0.072}{0.001}=144",
+      "explanation": "In Pa."
+     }
+    ],
+    "answer": "144\\ \\mathrm{Pa}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Insects",
+    "text": "Some insects stand on water because their weight does not break the surface."
+   },
+   {
+    "type": "paragraph",
+    "text": "Molecules inside a liquid are pulled equally in all directions, but those at the surface are pulled inwards. The surface therefore behaves like a stretched skin that tends to have the smallest possible area, which is why small drops are nearly spherical and some insects can walk on water. Surface tension, γ, is the force per unit length in the surface, measured in newtons per metre."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cohesion is the attraction between like molecules and adhesion between unlike ones. Where adhesion to glass is stronger, as for water, the liquid wets it, forms a concave meniscus and rises in a narrow tube; mercury does the opposite. The rise is 2γ cos θ divided by ρgr, so it is greater in narrower tubes. The excess pressure inside a liquid drop is 2γ/r and inside a soap bubble 4γ/r, because a bubble has two surfaces. Soap and heat both lower surface tension."
+   },
+   {
+    "type": "paragraph",
+    "text": "Capillarity helps water move up through the fine spaces in soil and into a paper towel or a lamp wick. Detergents lower surface tension, so that water spreads over greasy cloth and gets between the fibres to clean them."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Capillary rise is greater in a tube that is",
+    "options": [
+     "wider",
+     "narrower",
+     "longer",
+     "warmer"
+    ],
+    "correct_index": 1,
+    "explanation": "Smaller r gives larger h.",
+    "option_explanations": {
+     "0": "A wider tube gives a smaller rise in height.",
+     "1": "Smaller r gives larger h.",
+     "2": "Length of the tube does not set the rise.",
+     "3": "Warming lowers surface tension and the rise."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surface tension gives drops their shape and pulls liquid up fine tubes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Surface tension?",
+    "back": "Force per unit length.",
+    "tag": "focus"
+   },
+   {
+    "front": "Adhesion?",
+    "back": "Between unlike molecules.",
+    "tag": "focus"
+   },
+   {
+    "front": "Capillary rise formula?",
+    "back": "2γcosθ/ρgr.",
+    "tag": "focus"
+   },
+   {
+    "front": "Excess pressure in a drop?",
+    "back": "2γ/r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Soap bubble?",
+    "back": "4γ/r.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PHY 103"
+ }
+]
