@@ -1,0 +1,1424 @@
+{
+ "id": "cos-101-exam-questions",
+ "courseCode": "COS 101",
+ "courseLabel": "Introduction to Computing Sciences",
+ "kind": "practice",
+ "title": "COS 101 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for COS 101",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "cos-101-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Who built an adding and subtracting machine with wheels in 1642?",
+   "options": [
+    "Ada Lovelace",
+    "Blaise Pascal",
+    "Charles Babbage",
+    "Herman Hollerith"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "She wrote about Babbage's machine.",
+    "1": "It is known as the Pascaline.",
+    "2": "Babbage lived in the 1800s.",
+    "3": "Hollerith built tabulating machines in the 1880s."
+   },
+   "solution": {
+    "text": "It is known as the Pascaline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Which device used punched cards to control the pattern on cloth?",
+   "options": [
+    "Leibniz's calculator",
+    "The abacus",
+    "Jacquard's loom",
+    "ENIAC"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It used wheels.",
+    "1": "It uses beads.",
+    "2": "Holes in the cards chose the threads.",
+    "3": "It was an electronic computer."
+   },
+   "solution": {
+    "text": "Holes in the cards chose the threads.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "In Babbage's Analytical Engine, which part did the arithmetic?",
+   "options": [
+    "The mill",
+    "The store",
+    "The punched cards",
+    "The printer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is like a processor.",
+    "1": "It held numbers, like memory.",
+    "2": "They gave input and instructions.",
+    "3": "It gave output."
+   },
+   "solution": {
+    "text": "It is like a processor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which census first used Hollerith's punched card machines?",
+   "options": [
+    "The 1801 British census",
+    "The 1945 United States census",
+    "The 1890 United States census",
+    "The 1952 Nigerian census"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This was long before.",
+    "1": "Hollerith's machines were used decades earlier.",
+    "2": "They counted the data much faster.",
+    "3": "This was much later."
+   },
+   "solution": {
+    "text": "They counted the data much faster.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "What technology did first generation computers use?",
+   "options": [
+    "Vacuum tubes",
+    "Transistors",
+    "Integrated circuits",
+    "Microprocessors"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They were large and produced much heat.",
+    "1": "These define the second generation.",
+    "2": "These define the third.",
+    "3": "These define the fourth."
+   },
+   "solution": {
+    "text": "They were large and produced much heat.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The microprocessor is linked with which generation?",
+   "options": [
+    "First",
+    "Fourth",
+    "Second",
+    "Third"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It used vacuum tubes.",
+    "1": "A whole processor on one chip.",
+    "2": "It used transistors.",
+    "3": "It used integrated circuits."
+   },
+   "solution": {
+    "text": "A whole processor on one chip.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "What is the stored-program idea?",
+   "options": [
+    "Programs are kept only on punched cards",
+    "Each program needs new wiring",
+    "Instructions are held in memory together with data",
+    "Data is never stored"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is not the idea.",
+    "1": "The idea removes this need.",
+    "2": "It lets the computer change programs easily.",
+    "3": "Memory holds data."
+   },
+   "solution": {
+    "text": "It lets the computer change programs easily.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which computer is best suited to weather forecasting over a continent?",
+   "options": [
+    "Supercomputer",
+    "Embedded computer",
+    "Smartphone",
+    "Tablet"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It can do very many calculations quickly.",
+    "1": "It controls one device.",
+    "2": "It is too small.",
+    "3": "It is too small."
+   },
+   "solution": {
+    "text": "It can do very many calculations quickly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The computer that controls a washing machine is an",
+   "options": [
+    "server",
+    "mainframe",
+    "embedded computer",
+    "supercomputer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It provides services on a network.",
+    "1": "It serves many users.",
+    "2": "It is built into the machine.",
+    "3": "It does very large calculations."
+   },
+   "solution": {
+    "text": "It is built into the machine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Which printer uses toner?",
+   "options": [
+    "3D printer",
+    "Laser printer",
+    "Dot matrix printer",
+    "Inkjet printer"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It builds solid objects.",
+    "1": "Toner is a fine powder.",
+    "2": "It strikes a ribbon.",
+    "3": "It sprays liquid ink."
+   },
+   "solution": {
+    "text": "Toner is a fine powder.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which device is both input and output?",
+   "options": [
+    "Microphone",
+    "Speaker",
+    "Touch screen",
+    "Monitor without touch"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It only takes input.",
+    "1": "It only gives output.",
+    "2": "It displays and also senses touch.",
+    "3": "It only shows."
+   },
+   "solution": {
+    "text": "It displays and also senses touch.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Which of these is a hard copy?",
+   "options": [
+    "A printed page",
+    "A sound from a speaker",
+    "Data in RAM",
+    "A file on a screen"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Hard copy is on paper.",
+    "1": "It is not on paper.",
+    "2": "It is not printed.",
+    "3": "This is soft copy."
+   },
+   "solution": {
+    "text": "Hard copy is on paper.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "Which is volatile memory?",
+   "options": [
+    "Solid state drive",
+    "RAM",
+    "DVD",
+    "ROM"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It keeps data without power.",
+    "1": "Its contents are lost without power.",
+    "2": "The disc keeps data.",
+    "3": "It keeps its contents."
+   },
+   "solution": {
+    "text": "Its contents are lost without power.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "How many bits are in two bytes?",
+   "options": [
+    "2",
+    "16",
+    "1024",
+    "8"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is the number of bytes.",
+    "1": "One byte has 8 bits.",
+    "2": "This relates to kibibytes, not bits in two bytes.",
+    "3": "This is one byte."
+   },
+   "solution": {
+    "text": "One byte has 8 bits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "Which storage has no moving parts?",
+   "options": [
+    "CD",
+    "DVD",
+    "Solid state drive",
+    "Hard disk drive"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The disc spins.",
+    "1": "The disc spins.",
+    "2": "It uses flash memory.",
+    "3": "Its disks spin."
+   },
+   "solution": {
+    "text": "It uses flash memory.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "How many 5 MB songs fit into 2 GB, if 1 GB is 1000 MB?",
+   "options": [
+    "40",
+    "10 000",
+    "400",
+    "4000"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The unit change was too small.",
+    "1": "This multiplies instead of dividing.",
+    "2": "2000 ÷ 5 = 400.",
+    "3": "The division is wrong."
+   },
+   "solution": {
+    "text": "2000 ÷ 5 = 400.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "What is a device driver?",
+   "options": [
+    "Software that lets the operating system use a device",
+    "A cable for a printer",
+    "A person who drives a computer",
+    "A part of the monitor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Without it the device may not work.",
+    "1": "A cable is hardware.",
+    "2": "This is not its meaning.",
+    "3": "It is software."
+   },
+   "solution": {
+    "text": "Without it the device may not work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Which connection carries pictures but not sound?",
+   "options": [
+    "HDMI",
+    "VGA",
+    "Audio jack",
+    "USB-C with audio"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It carries sound too.",
+    "1": "It is an older video connection.",
+    "2": "It carries only sound.",
+    "3": "It can carry sound."
+   },
+   "solution": {
+    "text": "It is an older video connection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Which of these is application software?",
+   "options": [
+    "An operating system",
+    "A spreadsheet program",
+    "Firmware in a chip",
+    "A device driver"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is system software.",
+    "1": "It does a task for the user.",
+    "2": "It is low-level software, not an application.",
+    "3": "It is system software."
+   },
+   "solution": {
+    "text": "It does a task for the user.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Which word describes the people in a computer system?",
+   "options": [
+    "Hardware",
+    "Software",
+    "Firmware",
+    "Liveware"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The physical parts.",
+    "1": "The programs.",
+    "2": "Software stored in hardware.",
+    "3": "Users, programmers and managers."
+   },
+   "solution": {
+    "text": "Users, programmers and managers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "\"Garbage in, garbage out\" means that",
+   "options": [
+    "computers make waste",
+    "output is always right",
+    "wrong input gives wrong output",
+    "old computers should be thrown away"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is about data.",
+    "1": "It can be wrong.",
+    "2": "The computer processes what it is given.",
+    "3": "It is not about disposal."
+   },
+   "solution": {
+    "text": "The computer processes what it is given.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which task is NOT done by an operating system?",
+   "options": [
+    "Deciding what an essay should argue",
+    "Managing files",
+    "Controlling devices",
+    "Managing memory"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This is the writer's work.",
+    "1": "The OS does this.",
+    "2": "The OS does this through drivers.",
+    "3": "The OS does this."
+   },
+   "solution": {
+    "text": "This is the writer's work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Which interface uses typed commands?",
+   "options": [
+    "Command line interface",
+    "Voice interface",
+    "Graphical user interface",
+    "Touch interface"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The user types instructions.",
+    "1": "It uses speech.",
+    "2": "It uses windows and icons.",
+    "3": "It uses taps."
+   },
+   "solution": {
+    "text": "The user types instructions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Which is a mobile operating system?",
+   "options": [
+    "Firefox",
+    "Microsoft Excel",
+    "iOS",
+    "Google Drive"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a browser.",
+    "1": "It is a spreadsheet.",
+    "2": "It runs on iPhones.",
+    "3": "It is a cloud service."
+   },
+   "solution": {
+    "text": "It runs on iPhones.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "What does the cell address C4 mean?",
+   "options": [
+    "Column 4, row C",
+    "Row C, column 4",
+    "The fourth sheet, cell C",
+    "Column C, row 4"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The order is reversed.",
+    "1": "Letters name columns.",
+    "2": "It names a cell.",
+    "3": "Letters name columns and numbers name rows."
+   },
+   "solution": {
+    "text": "Letters name columns and numbers name rows.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Which formula finds the average of cells A1 to A3?",
+   "options": [
+    "=SUM(A1:A3)",
+    "AVERAGE(A1:A3)",
+    "=A1:A3/3",
+    "=AVERAGE(A1:A3)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This gives only the total.",
+    "1": "A formula needs =.",
+    "2": "This is not the standard way and does not give the mean.",
+    "3": "It adds and divides by the count."
+   },
+   "solution": {
+    "text": "It adds and divides by the count.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Cells A1, A2 and A3 hold 4, 5 and 9. What is =MAX(A1:A3)?",
+   "options": [
+    "9",
+    "18",
+    "6",
+    "4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "MAX gives the largest.",
+    "1": "This is the sum.",
+    "2": "This is the average.",
+    "3": "This is the smallest."
+   },
+   "solution": {
+    "text": "MAX gives the largest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Which reference does not change when a formula is copied?",
+   "options": [
+    "2B",
+    "$B$2",
+    "B$",
+    "B2"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not a reference.",
+    "1": "Dollar signs fix the column and row.",
+    "2": "This is not a complete reference.",
+    "3": "A relative reference changes."
+   },
+   "solution": {
+    "text": "Dollar signs fix the column and row.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Which network covers only one room or building?",
+   "options": [
+    "MAN",
+    "LAN",
+    "WAN",
+    "The Internet"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It covers a city.",
+    "1": "A local area network.",
+    "2": "It covers a large area.",
+    "3": "It spans the world."
+   },
+   "solution": {
+    "text": "A local area network.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "What is sent across the Internet in small pieces?",
+   "options": [
+    "Bytes of memory only",
+    "Pixels",
+    "Packets",
+    "Folders"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Data travels in packets.",
+    "1": "These are screen dots.",
+    "2": "Each carries an address.",
+    "3": "These organise files."
+   },
+   "solution": {
+    "text": "Each carries an address.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Which device passes packets between networks?",
+   "options": [
+    "Monitor",
+    "Scanner",
+    "Speaker",
+    "Router"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It shows pictures.",
+    "1": "It reads paper.",
+    "2": "It plays sound.",
+    "3": "It chooses the path."
+   },
+   "solution": {
+    "text": "It chooses the path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "What does DNS do?",
+   "options": [
+    "Encrypts every message",
+    "Turns a domain name into an IP address",
+    "Connects a printer",
+    "Stores web pages"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not its job.",
+    "1": "So people can use names.",
+    "2": "It does not.",
+    "3": "Web servers do."
+   },
+   "solution": {
+    "text": "So people can use names.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Who invented the World Wide Web in 1989?",
+   "options": [
+    "Tim Berners-Lee",
+    "Bill Gates",
+    "Alan Turing",
+    "Charles Babbage"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "He worked at CERN.",
+    "1": "He co-founded Microsoft.",
+    "2": "He died in 1954.",
+    "3": "He lived in the 1800s."
+   },
+   "solution": {
+    "text": "He worked at CERN.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Which is a web browser?",
+   "options": [
+    "Gmail",
+    "Google Search",
+    "Firefox",
+    "Windows"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is an email service.",
+    "1": "It is a search engine.",
+    "2": "It displays web pages.",
+    "3": "It is an operating system."
+   },
+   "solution": {
+    "text": "It displays web pages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "What does HTTPS add to a web connection?",
+   "options": [
+    "Faster electricity",
+    "Free Internet",
+    "Proof that the site is truthful",
+    "Encryption between browser and site"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not about power.",
+    "1": "It does not.",
+    "2": "It only protects the data in transit.",
+    "3": "It does not prove the site is honest."
+   },
+   "solution": {
+    "text": "It does not prove the site is honest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Which search finds the exact phrase past questions?",
+   "options": [
+    "past + questions",
+    "\"past questions\"",
+    "past, questions",
+    "PAST QUESTIONS"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This may find the words apart.",
+    "1": "Quotation marks keep the words together.",
+    "2": "Commas do not keep them together.",
+    "3": "Capitals do not matter."
+   },
+   "solution": {
+    "text": "Quotation marks keep the words together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "In an email, which field hides its recipients from the others?",
+   "options": [
+    "Bcc",
+    "Subject",
+    "To",
+    "Cc"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Blind carbon copy.",
+    "1": "It holds no recipients.",
+    "2": "Others see it.",
+    "3": "Others see it."
+   },
+   "solution": {
+    "text": "Blind carbon copy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "What is cloud computing?",
+   "options": [
+    "Using programs or storage over the Internet",
+    "Computing done only during rainy weather",
+    "A computer made of glass",
+    "Keeping data only on a flash drive"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Files sit on the provider's computers.",
+    "1": "It is not about weather.",
+    "2": "It is not hardware.",
+    "3": "That is local storage."
+   },
+   "solution": {
+    "text": "Files sit on the provider's computers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "What are data?",
+   "options": [
+    "Only printed reports",
+    "Raw facts before processing",
+    "Facts that have been given meaning",
+    "Only pictures"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These are output.",
+    "1": "They become information when processed.",
+    "2": "This is information.",
+    "3": "Data can be many things."
+   },
+   "solution": {
+    "text": "They become information when processed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The correct order of the processing cycle is",
+   "options": [
+    "input, processing, output (with storage)",
+    "storage, output, input",
+    "processing, output, input",
+    "output, input, processing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Data goes in, is worked on, and results come out.",
+    "1": "This is not the cycle.",
+    "2": "Input comes first.",
+    "3": "The order is wrong."
+   },
+   "solution": {
+    "text": "Data goes in, is worked on, and results come out.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Which is an example of phishing?",
+   "options": [
+    "A scheduled software update",
+    "Locking your screen",
+    "Saving a backup",
+    "A message asking you to click and enter your PIN"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is normal.",
+    "1": "This protects you.",
+    "2": "This protects you.",
+    "3": "It pretends to be trusted."
+   },
+   "solution": {
+    "text": "It pretends to be trusted.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Malware that locks files and demands money is",
+   "options": [
+    "ransomware",
+    "a driver",
+    "a spreadsheet",
+    "a firewall"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It holds data for payment.",
+    "1": "It runs devices.",
+    "2": "It is an application.",
+    "3": "It protects networks."
+   },
+   "solution": {
+    "text": "It holds data for payment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Which makes an account safer?",
+   "options": [
+    "Using one password everywhere",
+    "Sharing your OTP with a friend",
+    "Two-factor authentication",
+    "Writing the PIN on the card"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One leak opens all.",
+    "1": "It should never be shared.",
+    "2": "A second proof is needed.",
+    "3": "Anyone with the card gets the PIN."
+   },
+   "solution": {
+    "text": "A second proof is needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Which Nigerian law deals with the protection of personal data?",
+   "options": [
+    "Nigeria Data Protection Act 2023",
+    "Companies and Allied Matters Act",
+    "Copyright Act 2022",
+    "Cybercrimes Act 2015"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It sets rules on handling data.",
+    "1": "It governs companies.",
+    "2": "It protects creative works.",
+    "3": "It deals mainly with offences such as hacking."
+   },
+   "solution": {
+    "text": "It sets rules on handling data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Which is an example of the Internet of Things?",
+   "options": [
+    "A smart meter that sends readings by itself",
+    "A wooden chair",
+    "A paper notebook",
+    "A printed map"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is a connected everyday device.",
+    "1": "It is not connected.",
+    "2": "It is not connected.",
+    "3": "It is not connected."
+   },
+   "solution": {
+    "text": "It is a connected everyday device.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The digital divide refers to",
+   "options": [
+    "the division of a hard disk",
+    "a fault in a network cable",
+    "the gap between people with and without access to technology",
+    "two computers sharing a screen"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is partitioning.",
+    "1": "This is a fault.",
+    "2": "Some are left behind.",
+    "3": "This is not it."
+   },
+   "solution": {
+    "text": "Some are left behind.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Which field designs the hardware and low-level software of computers?",
+   "options": [
+    "Data science",
+    "Information systems",
+    "Cybersecurity",
+    "Computer engineering"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It studies data.",
+    "1": "It focuses on organisations.",
+    "2": "It protects.",
+    "3": "It joins electronics and computing."
+   },
+   "solution": {
+    "text": "It joins electronics and computing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Which field protects computers and data from attack?",
+   "options": [
+    "Information systems",
+    "Software engineering",
+    "Cybersecurity",
+    "Data science"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It focuses on needs of organisations.",
+    "1": "It builds software.",
+    "2": "This is its focus.",
+    "3": "It studies data."
+   },
+   "solution": {
+    "text": "This is its focus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Which field builds large software in an organised way, with testing?",
+   "options": [
+    "Information technology",
+    "Data science",
+    "Computer engineering",
+    "Software engineering"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It supports users.",
+    "1": "It analyses data.",
+    "2": "It focuses on hardware.",
+    "3": "It applies engineering methods."
+   },
+   "solution": {
+    "text": "It applies engineering methods.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Who keeps the organisation's networks running?",
+   "options": [
+    "Network administrator",
+    "User experience designer",
+    "Database administrator",
+    "Systems analyst"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They install and maintain networks.",
+    "1": "They improve ease of use.",
+    "2": "They manage data.",
+    "3": "They study needs."
+   },
+   "solution": {
+    "text": "They install and maintain networks.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Quantum computers are expected to",
+   "options": [
+    "replace every phone",
+    "need no electricity",
+    "remove all software",
+    "solve certain special problems much faster"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is not expected.",
+    "1": "They need much equipment.",
+    "2": "Programs are still needed.",
+    "3": "Not every task."
+   },
+   "solution": {
+    "text": "Not every task.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Edge computing means processing",
+   "options": [
+    "close to where the data are produced",
+    "only in one central building",
+    "after deleting the data",
+    "only on paper"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It reduces the need to send everything far.",
+    "1": "This is the opposite.",
+    "2": "Data must exist to be processed.",
+    "3": "It is computing."
+   },
+   "solution": {
+    "text": "It reduces the need to send everything far.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which is a benefit of the cloud?",
+   "options": [
+    "No one else holds the data",
+    "Files can be reached from different devices",
+    "Files can never be lost",
+    "No connection is ever needed"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The provider holds it.",
+    "1": "Only an Internet connection is needed.",
+    "2": "Providers can fail.",
+    "3": "A connection is usually needed."
+   },
+   "solution": {
+    "text": "Only an Internet connection is needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Which is an example of artificial intelligence?",
+   "options": [
+    "A program that recognises speech",
+    "A printed calendar",
+    "A wall clock",
+    "A light switch"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It does a task that needs judgement.",
+    "1": "It does not learn.",
+    "2": "It only shows time.",
+    "3": "It only turns on and off."
+   },
+   "solution": {
+    "text": "It does a task that needs judgement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Which act shows good computer ethics?",
+   "options": [
+    "Spreading unchecked news",
+    "Asking before copying another person's work",
+    "Reading a friend's messages secretly",
+    "Using pirated software"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This can harm.",
+    "1": "It respects rights.",
+    "2": "This breaks privacy.",
+    "3": "This breaks the law."
+   },
+   "solution": {
+    "text": "It respects rights.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which should a student do before sharing a shocking message?",
+   "options": [
+    "Add more exclamation marks",
+    "Check it with a reliable source",
+    "Forward it at once",
+    "Delete the source"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This does not test truth.",
+    "1": "False news spreads fast.",
+    "2": "This spreads errors.",
+    "3": "The source helps to check."
+   },
+   "solution": {
+    "text": "False news spreads fast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which component is part of the hardware?",
+   "options": [
+    "Web browser",
+    "Operating system",
+    "Password",
+    "Keyboard"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is software.",
+    "1": "It is software.",
+    "2": "It is data.",
+    "3": "It can be touched."
+   },
+   "solution": {
+    "text": "It can be touched.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Which of these stores start-up instructions and keeps them without power?",
+   "options": [
+    "ROM",
+    "Cache",
+    "Processor registers",
+    "RAM"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is non-volatile.",
+    "1": "It is temporary.",
+    "2": "They are temporary.",
+    "3": "It is lost without power."
+   },
+   "solution": {
+    "text": "It is non-volatile.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Which of these measures the detail of a screen?",
+   "options": [
+    "Bandwidth",
+    "Resolution",
+    "Voltage",
+    "Capacity"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It measures data rate.",
+    "1": "It is counted in pixels.",
+    "2": "It measures electricity.",
+    "3": "It measures storage."
+   },
+   "solution": {
+    "text": "It is counted in pixels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which describes a server?",
+   "options": [
+    "A computer that only plays games",
+    "A type of keyboard",
+    "A computer that provides services to other computers",
+    "A cable for networks"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is not its meaning.",
+    "1": "It is not input hardware.",
+    "2": "Clients connect to it.",
+    "3": "A server is a computer."
+   },
+   "solution": {
+    "text": "Clients connect to it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which of these computers works with continuously changing quantities?",
+   "options": [
+    "Server",
+    "Embedded computer",
+    "Digital computer",
+    "Analogue computer"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It provides services on a network.",
+    "1": "This names where it sits, not the kind of signal.",
+    "2": "It works with separate values such as 0 and 1.",
+    "3": "It handles values such as voltage that change smoothly."
+   },
+   "solution": {
+    "text": "It handles values such as voltage that change smoothly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q62",
+   "type": "written",
+   "prompt": "Describe the generations of computers, giving the main technology of each.",
+   "marks": 10,
+   "rubric": "First: vacuum tubes. Second: transistors. Third: integrated circuits. Fourth: microprocessors. Fifth: artificial intelligence and parallel processing (developing). Two marks for each generation with its technology. Dates are approximate and vary between books.",
+   "solution": {
+    "text": "First: vacuum tubes. Second: transistors. Third: integrated circuits. Fourth: microprocessors. Fifth: artificial intelligence and parallel processing (developing). Two marks for each generation with its technology. Dates are approximate and vary between books.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q63",
+   "type": "written",
+   "prompt": "Explain the difference between RAM and ROM, and between primary memory and secondary storage. Give two examples of secondary storage.",
+   "marks": 10,
+   "rubric": "RAM is temporary (volatile) and holds what is in use. ROM keeps start-up instructions without power. Primary memory is used directly by the processor and is fast and small. Secondary storage keeps files for a long time and is larger, for example a hard disk, a solid state drive or a flash drive. Four marks for RAM and ROM, four for the two levels, two for the examples.",
+   "solution": {
+    "text": "RAM is temporary (volatile) and holds what is in use. ROM keeps start-up instructions without power. Primary memory is used directly by the processor and is fast and small. Secondary storage keeps files for a long time and is larger, for example a hard disk, a solid state drive or a flash drive. Four marks for RAM and ROM, four for the two levels, two for the examples.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q64",
+   "type": "written",
+   "prompt": "State five functions of an operating system and give two examples of operating systems.",
+   "marks": 9,
+   "rubric": "Functions: manages the processor and processes, memory, files and folders, devices through drivers, provides a user interface, and controls access and security. One and a half marks for each function. Examples: Windows, macOS, Linux, Android, iOS. Half a mark each for two.",
+   "solution": {
+    "text": "Functions: manages the processor and processes, memory, files and folders, devices through drivers, provides a user interface, and controls access and security. One and a half marks for each function. Examples: Windows, macOS, Linux, Android, iOS. Half a mark each for two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain the difference between the Internet and the World Wide Web. What does a browser do, and what does a search engine do?",
+   "marks": 10,
+   "rubric": "The Internet is the worldwide network of networks. The Web is a service that runs on it, made of pages linked by hyperlinks. A browser displays web pages. A search engine finds pages that match the words you type. Four marks for the difference and three each for browser and search engine.",
+   "solution": {
+    "text": "The Internet is the worldwide network of networks. The Web is a service that runs on it, made of pages linked by hyperlinks. A browser displays web pages. A search engine finds pages that match the words you type. Four marks for the difference and three each for browser and search engine.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q66",
+   "type": "written",
+   "prompt": "Describe four threats to computer security and one way to guard against each.",
+   "marks": 12,
+   "rubric": "Malware: keep software updated and use security tools. Phishing: check links and never give passwords or codes to messages. Weak passwords: use long, different passwords with a password manager and two-factor authentication. Theft or loss: lock the screen and keep backups. Two marks for each threat and one for each protection.",
+   "solution": {
+    "text": "Malware: keep software updated and use security tools. Phishing: check links and never give passwords or codes to messages. Weak passwords: use long, different passwords with a password manager and two-factor authentication. Theft or loss: lock the screen and keep backups. Two marks for each threat and one for each protection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-101-exam-questions-q67",
+   "type": "written",
+   "prompt": "Name four areas of computing and explain what each one does.",
+   "marks": 10,
+   "rubric": "Any four: computer science studies algorithms and programming; computer engineering designs hardware and low-level software; software engineering builds large software in an organised way; information systems use technology to meet organisations' needs; information technology supports users; cybersecurity protects systems; data science gets knowledge from data. Two and a half marks each.",
+   "solution": {
+    "text": "Any four: computer science studies algorithms and programming; computer engineering designs hardware and low-level software; software engineering builds large software in an organised way; information systems use technology to meet organisations' needs; information technology supports users; cybersecurity protects systems; data science gets knowledge from data. Two and a half marks each.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
