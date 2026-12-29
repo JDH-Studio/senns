@@ -2,7 +2,7 @@ import type { PolicySection } from "@/components/legal/policy-layout";
 
 export const privacySections: PolicySection[] = [
   { id: "operator", title: "1. About this policy", paragraphs: [
-    "Senns is a university learning platform. This policy explains how we handle your information when you use our website and learning accounts. For questions or requests, email info@senns.app.",
+    "Senns is a university learning platform. This policy explains how we handle your information when you use our website, our Android app and learning accounts. For questions or requests, email info@senns.app.",
     "University names and course titles describe learning content. They do not imply a partnership or endorsement. Other websites and university systems have their own privacy policies."
   ] },
   { id: "information", title: "2. Information we collect", paragraphs: [
