@@ -1,0 +1,1424 @@
+{
+ "id": "pio-201-exam-questions",
+ "courseCode": "PIO 201",
+ "courseLabel": "Introductory Physiology and Blood",
+ "kind": "practice",
+ "title": "PIO 201 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PIO 201",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "pio-201-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Homeostasis means",
+   "options": [
+    "the growth of new cells",
+    "stopping all change outside the body",
+    "keeping the internal environment fairly constant",
+    "the breakdown of food"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Growth is a separate process from keeping conditions steady.",
+    "1": "The body cannot control its surroundings, only its own internal state.",
+    "2": "The body holds temperature, glucose and pH within limits.",
+    "3": "That is digestion, which supplies materials but is not the steady state itself."
+   },
+   "solution": {
+    "text": "The body holds temperature, glucose and pH within limits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "In negative feedback the response",
+   "options": [
+    "opposes the original change",
+    "removes the receptor",
+    "increases the original change",
+    "has no effect on the change"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This returns the value towards the set point.",
+    "1": "The receptor stays in place to keep monitoring.",
+    "2": "That describes positive feedback.",
+    "3": "A control loop acts in order to affect the change."
+   },
+   "solution": {
+    "text": "This returns the value towards the set point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The body's main temperature control centre is the",
+   "options": [
+    "medulla of the kidney",
+    "cerebellum",
+    "liver",
+    "hypothalamus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This part of the kidney deals with water and salt, not temperature.",
+    "1": "The cerebellum mainly coordinates movement and balance.",
+    "2": "The liver produces heat but is not the control centre.",
+    "3": "It compares blood temperature with the set point."
+   },
+   "solution": {
+    "text": "It compares blood temperature with the set point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Total body water in an average 70 kg man is about",
+   "options": [
+    "5 litres",
+    "70 litres",
+    "42 litres",
+    "14 litres"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is about the volume of blood alone.",
+    "1": "That would make the whole body water.",
+    "2": "About 60 per cent of body weight.",
+    "3": "That is about the extracellular fluid only."
+   },
+   "solution": {
+    "text": "About 60 per cent of body weight.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which compartment holds the most body water?",
+   "options": [
+    "Plasma",
+    "Intracellular fluid",
+    "Interstitial fluid",
+    "Cerebrospinal fluid"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Plasma is only about 3 litres.",
+    "1": "About two thirds of total body water.",
+    "2": "It is larger than plasma but much smaller than the fluid inside cells.",
+    "3": "This is a very small volume around the brain and cord."
+   },
+   "solution": {
+    "text": "About two thirds of total body water.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The main positive ion in extracellular fluid is",
+   "options": [
+    "sodium",
+    "potassium",
+    "iron",
+    "magnesium"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It largely decides the volume of that compartment.",
+    "1": "Potassium is mainly inside cells.",
+    "2": "Iron is carried bound to proteins in tiny amounts.",
+    "3": "Magnesium is present in much smaller amounts."
+   },
+   "solution": {
+    "text": "It largely decides the volume of that compartment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The organelle that packages and sorts proteins is the",
+   "options": [
+    "centriole",
+    "mitochondrion",
+    "nucleus",
+    "Golgi apparatus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Centrioles help with cell division.",
+    "1": "Mitochondria are the site of most ATP production.",
+    "2": "The nucleus stores genetic information.",
+    "3": "It modifies proteins and puts them into vesicles."
+   },
+   "solution": {
+    "text": "It modifies proteins and puts them into vesicles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Lysosomes contain",
+   "options": [
+    "ribosomes",
+    "haemoglobin",
+    "digestive enzymes",
+    "DNA only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ribosomes are separate structures that make proteins.",
+    "1": "Haemoglobin is in the cytoplasm of red cells.",
+    "2": "They break down worn-out parts and material taken in.",
+    "3": "The cell's DNA is mainly in the nucleus."
+   },
+   "solution": {
+    "text": "They break down worn-out parts and material taken in.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which cell lacks a nucleus when mature?",
+   "options": [
+    "Red blood cell",
+    "Neutrophil",
+    "Liver cell",
+    "Lymphocyte"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The nucleus is lost before it enters the blood.",
+    "1": "Neutrophils have a lobed nucleus.",
+    "2": "Liver cells have one or more nuclei.",
+    "3": "Lymphocytes have a large round nucleus."
+   },
+   "solution": {
+    "text": "The nucleus is lost before it enters the blood.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The cell membrane is mainly made of",
+   "options": [
+    "only triglycerides",
+    "phospholipids and proteins",
+    "cellulose and starch",
+    "DNA and RNA"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Triglycerides are storage fats and do not form a bilayer.",
+    "1": "With cholesterol and some carbohydrate.",
+    "2": "These are plant carbohydrates, and cellulose belongs to the plant cell wall.",
+    "3": "Nucleic acids carry information and do not form membranes."
+   },
+   "solution": {
+    "text": "With cholesterol and some carbohydrate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "Which substance diffuses most easily through the lipid bilayer?",
+   "options": [
+    "Proteins",
+    "Carbon dioxide",
+    "Glucose",
+    "Sodium ions"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "They are far too large to diffuse through.",
+    "1": "It is small and non-polar.",
+    "2": "Glucose is polar and needs a carrier.",
+    "3": "Charged particles cannot easily pass the oily middle layer."
+   },
+   "solution": {
+    "text": "It is small and non-polar.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Osmosis is the movement of",
+   "options": [
+    "salt from low to high concentration using ATP",
+    "proteins in vesicles",
+    "gases through the lungs only",
+    "water across a selectively permeable membrane"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That would be active transport of a solute.",
+    "1": "That is vesicular transport.",
+    "2": "Gas movement is diffusion.",
+    "3": "Towards the more concentrated solution."
+   },
+   "solution": {
+    "text": "Towards the more concentrated solution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A solution of 0.9 per cent sodium chloride is, for red cells,",
+   "options": [
+    "acidic enough to destroy them",
+    "hypertonic",
+    "isotonic",
+    "hypotonic"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Saline is close to neutral and does not do this.",
+    "1": "A hypertonic solution would make the cells shrink.",
+    "2": "It causes no net change in cell volume.",
+    "3": "A hypotonic solution would make the cells swell."
+   },
+   "solution": {
+    "text": "It causes no net change in cell volume.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Facilitated diffusion differs from simple diffusion because it",
+   "options": [
+    "uses a membrane protein",
+    "needs ATP directly",
+    "moves substances against the gradient",
+    "only moves water"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is still passive and down the gradient.",
+    "1": "It needs no energy from the cell.",
+    "2": "That is active transport.",
+    "3": "It moves many substances such as glucose."
+   },
+   "solution": {
+    "text": "It is still passive and down the gradient.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The sodium-potassium pump is an example of",
+   "options": [
+    "phagocytosis",
+    "osmosis",
+    "primary active transport",
+    "simple diffusion"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the engulfing of solid particles.",
+    "1": "Osmosis is the movement of water.",
+    "2": "It splits ATP to move ions against their gradients.",
+    "3": "Diffusion needs no pump and no energy."
+   },
+   "solution": {
+    "text": "It splits ATP to move ions against their gradients.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Taking in a bacterium by folding the membrane round it is",
+   "options": [
+    "pinocytosis",
+    "diffusion",
+    "exocytosis",
+    "phagocytosis"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Pinocytosis takes in droplets of fluid.",
+    "1": "Diffusion moves dissolved particles, not whole cells.",
+    "2": "Exocytosis releases material from the cell.",
+    "3": "Cell eating by neutrophils and macrophages."
+   },
+   "solution": {
+    "text": "Cell eating by neutrophils and macrophages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The share of blood volume made up by plasma is about",
+   "options": [
+    "25 per cent",
+    "55 per cent",
+    "10 per cent",
+    "90 per cent"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is also too low for a healthy adult.",
+    "1": "The rest is mostly red cells.",
+    "2": "This is far below the usual value.",
+    "3": "About 90 per cent of plasma is water, but plasma is not 90 per cent of blood."
+   },
+   "solution": {
+    "text": "The rest is mostly red cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Haematocrit is the proportion of blood that is",
+   "options": [
+    "white cells",
+    "water",
+    "plasma protein",
+    "red cells"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "White cells make up a very small volume.",
+    "1": "Water content is not what the term means.",
+    "2": "Protein concentration is measured separately.",
+    "3": "Also called packed cell volume."
+   },
+   "solution": {
+    "text": "Also called packed cell volume.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Serum differs from plasma in that serum",
+   "options": [
+    "has more platelets",
+    "has no water",
+    "lacks fibrinogen",
+    "contains red cells"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Platelets are removed with the clot.",
+    "1": "Serum is mostly water.",
+    "2": "It has been used up in forming a clot.",
+    "3": "Neither serum nor plasma contains cells."
+   },
+   "solution": {
+    "text": "It has been used up in forming a clot.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Most plasma proteins are made in the",
+   "options": [
+    "liver",
+    "pancreas",
+    "spleen",
+    "kidney"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Albumin, fibrinogen and many clotting factors.",
+    "1": "The pancreas makes digestive enzymes and hormones.",
+    "2": "The spleen filters blood and takes part in immunity.",
+    "3": "The kidney normally keeps proteins in the blood rather than making them."
+   },
+   "solution": {
+    "text": "Albumin, fibrinogen and many clotting factors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "A normal lifespan of a red blood cell is about",
+   "options": [
+    "10 days",
+    "5 years",
+    "1 day",
+    "120 days"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is about the life of a platelet.",
+    "1": "Red cells are replaced much sooner than this.",
+    "2": "This is far too short for red cells.",
+    "3": "After this they are removed."
+   },
+   "solution": {
+    "text": "After this they are removed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The biconcave shape of red cells helps to",
+   "options": [
+    "divide more quickly",
+    "engulf bacteria",
+    "increase surface area for gas exchange",
+    "make antibodies"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Mature red cells cannot divide.",
+    "1": "That is the work of phagocytes.",
+    "2": "It also lets them bend.",
+    "3": "Antibodies are made by plasma cells."
+   },
+   "solution": {
+    "text": "It also lets them bend.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Each haem group contains",
+   "options": [
+    "one iron atom",
+    "one calcium atom",
+    "four oxygen atoms permanently",
+    "one zinc atom"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Which binds one oxygen molecule.",
+    "1": "Calcium is used in clotting, not in haem.",
+    "2": "Oxygen binds reversibly, one molecule at a time.",
+    "3": "Zinc is found in some enzymes but not haem."
+   },
+   "solution": {
+    "text": "Which binds one oxygen molecule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The oxygen dissociation curve shifts to the right when",
+   "options": [
+    "carbon dioxide falls",
+    "pH rises",
+    "carbon dioxide and acidity rise",
+    "temperature falls"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Less carbon dioxide shifts it to the left.",
+    "1": "A higher pH shifts it to the left.",
+    "2": "This releases more oxygen to working tissues.",
+    "3": "Cooling shifts the curve to the left."
+   },
+   "solution": {
+    "text": "This releases more oxygen to working tissues.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "In adults red cells are made mainly in the",
+   "options": [
+    "lymph nodes",
+    "kidneys",
+    "spleen",
+    "red bone marrow"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Lymph nodes house lymphocytes.",
+    "1": "The kidneys release the hormone that stimulates production.",
+    "2": "The spleen mainly removes old cells in adults.",
+    "3": "In flat bones and vertebrae."
+   },
+   "solution": {
+    "text": "In flat bones and vertebrae.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The hormone that stimulates red cell production is",
+   "options": [
+    "erythropoietin",
+    "thyroxine",
+    "adrenaline",
+    "insulin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Released mainly by the kidneys.",
+    "1": "It affects metabolic rate and is not the main signal.",
+    "2": "Adrenaline prepares the body for action.",
+    "3": "Insulin controls blood glucose."
+   },
+   "solution": {
+    "text": "Released mainly by the kidneys.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which vitamins are needed for DNA synthesis in developing red cells?",
+   "options": [
+    "C and K only",
+    "E and biotin only",
+    "B12 and folic acid",
+    "A and D"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Vitamin K is for clotting factors.",
+    "1": "These are not the key ones here.",
+    "2": "Lack gives large cells.",
+    "3": "These deal with vision and calcium."
+   },
+   "solution": {
+    "text": "Lack gives large cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Bilirubin comes from the breakdown of",
+   "options": [
+    "plasma albumin",
+    "haem",
+    "globin",
+    "platelets"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Albumin carries bilirubin but is not its source.",
+    "1": "After the iron has been removed.",
+    "2": "Globin is broken into amino acids.",
+    "3": "Platelets are not the source of bile pigment."
+   },
+   "solution": {
+    "text": "After the iron has been removed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Iron is carried in plasma by",
+   "options": [
+    "fibrinogen",
+    "ferritin",
+    "albumin",
+    "transferrin"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a clotting protein.",
+    "1": "Ferritin is mainly the storage form.",
+    "2": "Albumin carries many things but iron travels on transferrin.",
+    "3": "A transport protein."
+   },
+   "solution": {
+    "text": "A transport protein.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Anaemia is defined by a low",
+   "options": [
+    "haemoglobin concentration",
+    "platelet count",
+    "blood sugar",
+    "white cell count"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "For age and sex.",
+    "1": "A low platelet count is called thrombocytopenia.",
+    "2": "Low blood sugar is hypoglycaemia.",
+    "3": "A low white cell count is called leucopenia."
+   },
+   "solution": {
+    "text": "For age and sex.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The commonest cause of anaemia worldwide is lack of",
+   "options": [
+    "iodine",
+    "sodium",
+    "iron",
+    "vitamin D"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Iodine lack affects the thyroid.",
+    "1": "Sodium lack does not cause this.",
+    "2": "From diet, blood loss or pregnancy.",
+    "3": "It affects bones mainly."
+   },
+   "solution": {
+    "text": "From diet, blood loss or pregnancy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Pernicious anaemia is due to poor absorption of",
+   "options": [
+    "vitamin B12",
+    "calcium",
+    "vitamin C",
+    "iron"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Intrinsic factor is missing.",
+    "1": "Calcium is not involved.",
+    "2": "Vitamin C lack causes scurvy.",
+    "3": "Iron deficiency is a different condition."
+   },
+   "solution": {
+    "text": "Intrinsic factor is missing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Which is a haemolytic condition?",
+   "options": [
+    "Aplastic anaemia",
+    "Haemophilia",
+    "Sickle cell disease",
+    "Iron deficiency"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is failure of the marrow to produce cells.",
+    "1": "This is a clotting disorder.",
+    "2": "Red cells are destroyed early.",
+    "3": "This is a failure of production."
+   },
+   "solution": {
+    "text": "Red cells are destroyed early.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The normal white cell count per microlitre is about",
+   "options": [
+    "150,000 to 400,000",
+    "5 million",
+    "100 to 200",
+    "4,000 to 11,000"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the platelet count.",
+    "1": "That is the order of the red cell count.",
+    "2": "This would be a severe lack.",
+    "3": "Values vary a little between laboratories."
+   },
+   "solution": {
+    "text": "Values vary a little between laboratories.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The first white cells to arrive at a bacterial infection are usually",
+   "options": [
+    "neutrophils",
+    "basophils",
+    "lymphocytes",
+    "eosinophils"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They are numerous and mobile.",
+    "1": "Basophils are rare and linked to allergy.",
+    "2": "The specific response takes longer to build.",
+    "3": "They act mainly against parasites and in allergy."
+   },
+   "solution": {
+    "text": "They are numerous and mobile.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Monocytes in the tissues become",
+   "options": [
+    "red cells",
+    "platelets",
+    "macrophages",
+    "plasma cells"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Red cells come from a different line in the marrow.",
+    "1": "Platelets come from megakaryocytes.",
+    "2": "Large phagocytes.",
+    "3": "Plasma cells come from B lymphocytes."
+   },
+   "solution": {
+    "text": "Large phagocytes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which cells secrete antibodies?",
+   "options": [
+    "Red cells",
+    "Plasma cells",
+    "Cytotoxic T cells",
+    "Neutrophils"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Red cells carry oxygen and carbon dioxide.",
+    "1": "They develop from B lymphocytes.",
+    "2": "They kill infected cells directly.",
+    "3": "They mainly engulf microbes."
+   },
+   "solution": {
+    "text": "They develop from B lymphocytes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The normal platelet count per microlitre is about",
+   "options": [
+    "4,000 to 11,000",
+    "500 to 1,000",
+    "150,000 to 400,000",
+    "5 million"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the white cell count.",
+    "1": "This would be very dangerously low.",
+    "2": "A low count causes bleeding.",
+    "3": "That is the red cell count."
+   },
+   "solution": {
+    "text": "A low count causes bleeding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "The first response of a cut blood vessel is",
+   "options": [
+    "fibrinolysis",
+    "dilation",
+    "constriction",
+    "production of antibodies"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That removes clots later.",
+    "1": "Widening would increase blood loss.",
+    "2": "It reduces blood flow at once.",
+    "3": "This takes days and is not haemostasis."
+   },
+   "solution": {
+    "text": "It reduces blood flow at once.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "Platelets stick to an injured vessel mainly because",
+   "options": [
+    "plasmin is formed",
+    "the lining releases prostacyclin",
+    "collagen is exposed",
+    "red cells push them"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Plasmin breaks clots down afterwards.",
+    "1": "Prostacyclin stops platelets sticking.",
+    "2": "With the help of von Willebrand factor.",
+    "3": "Flow helps them reach the wall but does not make them stick."
+   },
+   "solution": {
+    "text": "With the help of von Willebrand factor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Which ion is essential for clotting?",
+   "options": [
+    "Calcium",
+    "Chloride",
+    "Potassium",
+    "Sodium"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Several steps need it.",
+    "1": "It has no key role in the cascade.",
+    "2": "It matters for nerves and muscle, not this.",
+    "3": "It is not a clotting factor."
+   },
+   "solution": {
+    "text": "Several steps need it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Thrombin is formed from",
+   "options": [
+    "plasminogen",
+    "fibrinogen",
+    "albumin",
+    "prothrombin"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Plasminogen is the inactive form of plasmin.",
+    "1": "Fibrinogen is turned into fibrin by thrombin.",
+    "2": "Albumin is not a clotting factor.",
+    "3": "By activated factor X with factor V."
+   },
+   "solution": {
+    "text": "By activated factor X with factor V.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Vitamin K is needed to make factors",
+   "options": [
+    "none of the factors",
+    "II, VII, IX and X",
+    "I, V, VIII and XIII",
+    "only factor XII"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Several factors need it.",
+    "1": "In the liver.",
+    "2": "These are not the vitamin K dependent set.",
+    "3": "Factor XII does not need vitamin K."
+   },
+   "solution": {
+    "text": "In the liver.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A clot is dissolved by",
+   "options": [
+    "plasmin",
+    "calcium",
+    "thrombin",
+    "factor XIII"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Formed from plasminogen.",
+    "1": "Calcium helps the clot to form.",
+    "2": "Thrombin helps to form clots.",
+    "3": "It strengthens the fibrin."
+   },
+   "solution": {
+    "text": "Formed from plasminogen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Haemophilia A is caused by lack of factor",
+   "options": [
+    "VII",
+    "II",
+    "VIII",
+    "XIII"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This starts the extrinsic pathway.",
+    "1": "Factor II is prothrombin, not this one.",
+    "2": "An inherited X-linked condition.",
+    "3": "Factor XIII cross-links the fibrin threads."
+   },
+   "solution": {
+    "text": "An inherited X-linked condition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Citrate stops blood clotting in a bag by",
+   "options": [
+    "lowering temperature",
+    "binding calcium",
+    "destroying platelets",
+    "dissolving fibrinogen"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cooling is done by the fridge, not citrate.",
+    "1": "So the cascade cannot proceed.",
+    "2": "The platelets are not destroyed.",
+    "3": "The protein remains in the plasma."
+   },
+   "solution": {
+    "text": "So the cascade cannot proceed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "A person of blood group B has",
+   "options": [
+    "both antibodies",
+    "no antibodies",
+    "anti-A antibodies",
+    "anti-B antibodies"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is group O.",
+    "1": "That is group AB.",
+    "2": "And B antigen on the red cells.",
+    "3": "That would attack their own cells."
+   },
+   "solution": {
+    "text": "And B antigen on the red cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The blood group with both A and B antigens is",
+   "options": [
+    "AB",
+    "B",
+    "O",
+    "A"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It has neither anti-A nor anti-B.",
+    "1": "Group B has only the B antigen.",
+    "2": "Group O has neither antigen.",
+    "3": "Group A has only the A antigen."
+   },
+   "solution": {
+    "text": "It has neither anti-A nor anti-B.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "In an emergency the red cells most often given when the group is unknown are",
+   "options": [
+    "O negative",
+    "B negative",
+    "A positive",
+    "AB positive"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They lack A, B and D antigens.",
+    "1": "These would harm people with anti-B.",
+    "2": "These would harm people with anti-A.",
+    "3": "These would react in most recipients."
+   },
+   "solution": {
+    "text": "They lack A, B and D antigens.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Haemolytic disease of the newborn from Rhesus incompatibility can occur when",
+   "options": [
+    "the mother is group AB",
+    "both parents are Rhesus negative",
+    "a Rhesus positive mother carries a negative baby",
+    "a Rhesus negative mother carries a Rhesus positive baby"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "ABO group AB is not the cause here.",
+    "1": "The baby would be negative.",
+    "2": "A positive mother does not make anti-D.",
+    "3": "After she has been sensitised."
+   },
+   "solution": {
+    "text": "After she has been sensitised.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Anti-D immunoglobulin is given to",
+   "options": [
+    "prevent a Rhesus negative mother making anti-D",
+    "increase the baby's platelets",
+    "cure sickle cell disease",
+    "treat iron deficiency"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It removes the baby's cells before her system responds.",
+    "1": "It has no such effect.",
+    "2": "It does not affect the genes.",
+    "3": "Iron is used for that."
+   },
+   "solution": {
+    "text": "It removes the baby's cells before her system responds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Which belongs to innate immunity?",
+   "options": [
+    "Specific antibody after vaccination",
+    "Memory B cells",
+    "Cytotoxic T cell response to one virus",
+    "Skin barrier"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is a specific, adaptive response.",
+    "1": "These are part of adaptive immunity.",
+    "2": "This is a specific, adaptive response.",
+    "3": "It acts at once against many things."
+   },
+   "solution": {
+    "text": "It acts at once against many things.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "The most abundant antibody in plasma is",
+   "options": [
+    "IgE",
+    "IgA",
+    "IgG",
+    "IgD"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is present in very small amounts.",
+    "1": "It is the main one in secretions.",
+    "2": "It also crosses the placenta.",
+    "3": "It is mainly on B cell surfaces."
+   },
+   "solution": {
+    "text": "It also crosses the placenta.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Vaccination produces",
+   "options": [
+    "active immunity",
+    "passive immunity",
+    "innate immunity only",
+    "no lasting protection"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The body makes its own response and memory.",
+    "1": "That is ready-made antibody.",
+    "2": "Vaccines work through adaptive immunity.",
+    "3": "Memory cells give lasting protection for many vaccines."
+   },
+   "solution": {
+    "text": "The body makes its own response and memory.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "HIV mainly attacks",
+   "options": [
+    "red blood cells",
+    "neutrophils",
+    "helper T lymphocytes",
+    "platelets"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It does not mainly infect them.",
+    "1": "Their loss is not the central feature.",
+    "2": "Which direct the immune response.",
+    "3": "Platelets are not its main target."
+   },
+   "solution": {
+    "text": "Which direct the immune response.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which plasma protein forms the threads of a clot?",
+   "options": [
+    "Fibrinogen",
+    "Albumin",
+    "Transferrin",
+    "Globulin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It becomes fibrin.",
+    "1": "It maintains osmotic pressure.",
+    "2": "Transferrin is the iron transport protein.",
+    "3": "Many are antibodies or carriers."
+   },
+   "solution": {
+    "text": "It becomes fibrin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Carbon monoxide is dangerous because it",
+   "options": [
+    "binds haemoglobin more strongly than oxygen",
+    "makes blood clot at once",
+    "raises blood sugar",
+    "destroys platelets"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "So less oxygen is carried.",
+    "1": "It does not act on the clotting cascade.",
+    "2": "That is not the mechanism.",
+    "3": "Its main harm is not on platelets."
+   },
+   "solution": {
+    "text": "So less oxygen is carried.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A reticulocyte is",
+   "options": [
+    "a type of platelet",
+    "a mature white cell",
+    "an old red cell about to be destroyed",
+    "a young red blood cell"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Platelets are fragments of megakaryocytes.",
+    "1": "It belongs to the red cell line.",
+    "2": "It is young, not old.",
+    "3": "Just released from the marrow."
+   },
+   "solution": {
+    "text": "Just released from the marrow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Eosinophils typically increase in",
+   "options": [
+    "worm infections and allergy",
+    "dehydration only",
+    "haemophilia",
+    "iron deficiency"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "They act against parasites.",
+    "1": "Dehydration concentrates all cells.",
+    "2": "That is a clotting disorder.",
+    "3": "That affects red cells."
+   },
+   "solution": {
+    "text": "They act against parasites.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Jaundice is caused by a build-up of",
+   "options": [
+    "urea",
+    "bilirubin",
+    "fibrin",
+    "haemoglobin in the nails"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Raised urea occurs in kidney failure but is not yellow.",
+    "1": "A yellow pigment from haem.",
+    "2": "Fibrin makes the mesh of a clot.",
+    "3": "This does not give jaundice."
+   },
+   "solution": {
+    "text": "A yellow pigment from haem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which statement about plasma and interstitial fluid is correct?",
+   "options": [
+    "Plasma has much more protein",
+    "Interstitial fluid has far more sodium",
+    "Plasma has no water",
+    "They are inside cells"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Capillary walls hold protein back.",
+    "1": "Their ion contents are very similar.",
+    "2": "Plasma is mostly water.",
+    "3": "Both are outside cells."
+   },
+   "solution": {
+    "text": "Capillary walls hold protein back.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain homeostasis and negative feedback using the control of body temperature.",
+   "marks": 12,
+   "rubric": "Homeostasis keeps the internal environment steady. Receptors in skin and hypothalamus detect change, the hypothalamus compares with the set point, effectors (sweat glands, skin vessels, muscles) act to oppose the change.",
+   "solution": {
+    "text": "Homeostasis keeps the internal environment steady. Receptors in skin and hypothalamus detect change, the hypothalamus compares with the set point, effectors (sweat glands, skin vessels, muscles) act to oppose the change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q63",
+   "type": "written",
+   "prompt": "Compare diffusion, osmosis and active transport, with an example of each.",
+   "marks": 12,
+   "rubric": "Diffusion: passive, down the gradient, oxygen in lungs. Osmosis: water to the more concentrated side, red cells in solutions. Active: against the gradient using ATP, sodium-potassium pump.",
+   "solution": {
+    "text": "Diffusion: passive, down the gradient, oxygen in lungs. Osmosis: water to the more concentrated side, red cells in solutions. Active: against the gradient using ATP, sodium-potassium pump.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q64",
+   "type": "written",
+   "prompt": "Describe the composition of blood and state four of its functions.",
+   "marks": 10,
+   "rubric": "Plasma (water, proteins, salts, nutrients) and cells (red, white, platelets). Functions: transport, temperature and pH regulation, defence, clotting.",
+   "solution": {
+    "text": "Plasma (water, proteins, salts, nutrients) and cells (red, white, platelets). Functions: transport, temperature and pH regulation, defence, clotting.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe the stages of haemostasis.",
+   "marks": 12,
+   "rubric": "Vessel constriction, platelet plug (adhesion to collagen, release of ADP and thromboxane), coagulation ending in thrombin converting fibrinogen to fibrin, later fibrinolysis by plasmin.",
+   "solution": {
+    "text": "Vessel constriction, platelet plug (adhesion to collagen, release of ADP and thromboxane), coagulation ending in thrombin converting fibrinogen to fibrin, later fibrinolysis by plasmin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain the ABO system and why group O negative blood is used in emergencies.",
+   "marks": 10,
+   "rubric": "Antigens A and B on red cells and antibodies in plasma; O negative cells lack A, B and D so are unlikely to be attacked. Cross-matching is still done when possible.",
+   "solution": {
+    "text": "Antigens A and B on red cells and antibodies in plasma; O negative cells lack A, B and D so are unlikely to be attacked. Cross-matching is still done when possible.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pio-201-exam-questions-q67",
+   "type": "written",
+   "prompt": "Define anaemia and give three causes with one feature of each.",
+   "marks": 10,
+   "rubric": "Low haemoglobin for age and sex. Iron deficiency: small pale cells. B12 or folate deficiency: large cells. Haemolysis, such as sickle cell disease: jaundice and raised reticulocytes.",
+   "solution": {
+    "text": "Low haemoglobin for age and sex. Iron deficiency: small pale cells. B12 or folate deficiency: large cells. Haemolysis, such as sickle cell disease: jaundice and raised reticulocytes.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1735 @@
+[
+ {
+  "logical_key": "pio201-m1-l1-20261228",
+  "course_code": "PIO 201",
+  "module_position": 1,
+  "module_title": "The cell and its environment",
+  "lesson_position": 1,
+  "title": "What physiology studies and homeostasis",
+  "objective": "Define homeostasis and describe a feedback loop.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The subject"
+   },
+   {
+    "type": "paragraph",
+    "text": "Physiology is the study of how living things work, from molecules and cells to organs and the whole body. It asks what each part does, how it does it and how its activity is controlled. Anatomy tells us where a structure is; physiology tells us how it behaves."
+   },
+   {
+    "type": "paragraph",
+    "text": "The body is organised in levels. Cells of one kind form tissues, tissues form organs, and organs work together in systems such as the circulatory, respiratory, digestive, renal, nervous and endocrine systems."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Homeostasis"
+   },
+   {
+    "type": "paragraph",
+    "text": "Homeostasis is the maintenance of a fairly constant internal environment even when conditions outside change. Body temperature, blood glucose, blood pH and the water content of the blood are all held within narrow limits."
+   },
+   {
+    "type": "paragraph",
+    "text": "A control system has a receptor that detects change, a control centre that compares it with a set point, and an effector that acts. In negative feedback the response opposes the change. This is the common arrangement. In positive feedback the response adds to the change, as in blood clotting or the contractions of childbirth, and it continues until something ends it."
+   },
+   {
+    "type": "paragraph",
+    "text": "Failure of homeostasis is at the root of much illness. In diabetes mellitus, for example, blood glucose is not held within its limits because insulin is lacking or the tissues respond poorly to it. Doctors measure temperature, pulse, blood pressure and blood chemistry to see whether control is working."
+   },
+   {
+    "type": "worked_example",
+    "title": "Temperature control",
+    "problem": "Body temperature rises during exercise. Describe the loop.",
+    "steps": [
+     {
+      "calculation": "\\text{receptors} \\rightarrow \\text{hypothalamus} \\rightarrow \\text{sweat glands and skin vessels}",
+      "explanation": "Thermoreceptors detect the rise, the hypothalamus compares it with the set point, and sweating and widening of skin vessels lose heat."
+     }
+    ],
+    "answer": "\\text{negative feedback}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Set point",
+    "text": "A fever is a raised set point, which is why a patient with a rising fever can feel cold and shiver."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is an example of positive feedback?",
+    "options": [
+     "Control of blood glucose by insulin",
+     "Contractions during childbirth",
+     "Sweating when hot",
+     "Shivering when cold"
+    ],
+    "correct_index": 1,
+    "explanation": "Each contraction leads to more oxytocin and stronger contractions.",
+    "option_explanations": {
+     "0": "Insulin lowers a raised glucose level, which opposes the change.",
+     "1": "Each contraction leads to more oxytocin and stronger contractions.",
+     "2": "Sweating cools the body and opposes the rise.",
+     "3": "Shivering warms the body and opposes the fall."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Homeostasis keeps the inside steady, mostly by negative feedback through receptor, control centre and effector."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Define homeostasis.",
+    "back": "Keeping the internal environment fairly constant.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parts of a control loop?",
+    "back": "Receptor, control centre, effector.",
+    "tag": "focus"
+   },
+   {
+    "front": "Negative feedback?",
+    "back": "The response opposes the change.",
+    "tag": "focus"
+   },
+   {
+    "front": "Positive feedback example?",
+    "back": "Childbirth contractions.",
+    "tag": "focus"
+   },
+   {
+    "front": "Temperature control centre?",
+    "back": "Hypothalamus.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m1-l2-20261228",
+  "course_code": "PIO 201",
+  "module_position": 1,
+  "module_title": "The cell and its environment",
+  "lesson_position": 2,
+  "title": "Body fluid compartments",
+  "objective": "Divide body water into its compartments and compare them.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "How much water"
+   },
+   {
+    "type": "paragraph",
+    "text": "Water makes up about 60 per cent of the body weight of an average adult man, a little less in women because they usually have more fat, and more in babies. For a 70 kg man this is about 42 litres."
+   },
+   {
+    "type": "paragraph",
+    "text": "About two thirds of it is inside cells (intracellular fluid, about 28 litres). The remaining third is outside cells (extracellular fluid, about 14 litres). Of the extracellular fluid, about three quarters is interstitial fluid between cells and about one quarter is plasma."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Different make-up"
+   },
+   {
+    "type": "paragraph",
+    "text": "The main positive ion outside cells is sodium, with chloride and bicarbonate as the main negative ions. Inside cells the main positive ion is potassium, and phosphates and proteins carry much of the negative charge."
+   },
+   {
+    "type": "paragraph",
+    "text": "Plasma and interstitial fluid are very alike, except that plasma contains much more protein, because protein crosses the capillary wall poorly. The differences between inside and outside are kept up by the cell membrane and its pumps, which use energy."
+   },
+   {
+    "type": "paragraph",
+    "text": "Fluid moves between plasma and interstitial fluid across capillary walls. Blood pressure pushes water out, while plasma proteins draw it back, and the lymphatic system returns what is left over. If plasma protein falls, or venous pressure rises, fluid collects in the tissues and causes swelling called oedema."
+   },
+   {
+    "type": "worked_example",
+    "title": "Estimating volumes",
+    "problem": "Find the total body water and intracellular water of a 70 kg man.",
+    "steps": [
+     {
+      "calculation": "0.6\\times 70=42",
+      "explanation": "Total body water in litres."
+     },
+     {
+      "calculation": "\\frac{2}{3}\\times 42=28",
+      "explanation": "Intracellular water."
+     }
+    ],
+    "answer": "42\\ \\mathrm{L}\\ \\text{total},\\ 28\\ \\mathrm{L}\\ \\text{inside cells}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Remember 60-40-20",
+    "text": "As shares of body weight: about 60 per cent water, 40 per cent inside cells, 20 per cent outside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which ion is the main positive ion inside cells?",
+    "options": [
+     "Sodium",
+     "Potassium",
+     "Calcium",
+     "Chloride"
+    ],
+    "correct_index": 1,
+    "explanation": "Potassium is concentrated inside cells by the sodium-potassium pump.",
+    "option_explanations": {
+     "0": "Sodium is the main positive ion outside cells.",
+     "1": "Potassium is concentrated inside cells by the sodium-potassium pump.",
+     "2": "Free calcium inside cells is kept very low.",
+     "3": "Chloride is a negative ion, mainly outside cells."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Two thirds of body water is inside cells, one third outside, with sodium outside and potassium inside."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Body water share in an adult man?",
+    "back": "About 60 per cent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Larger compartment?",
+    "back": "Intracellular.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main extracellular cation?",
+    "back": "Sodium.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main intracellular cation?",
+    "back": "Potassium.",
+    "tag": "focus"
+   },
+   {
+    "front": "What has more protein, plasma or interstitial fluid?",
+    "back": "Plasma.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m1-l3-20261228",
+  "course_code": "PIO 201",
+  "module_position": 1,
+  "module_title": "The cell and its environment",
+  "lesson_position": 3,
+  "title": "The cell and its organelles",
+  "objective": "Match organelles with their functions.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The basic unit"
+   },
+   {
+    "type": "paragraph",
+    "text": "The cell is the smallest unit that can carry out the processes of life. It is bounded by a plasma membrane and filled with cytoplasm, a watery fluid in which the organelles sit. Each organelle is a compartment or structure with a particular job."
+   },
+   {
+    "type": "paragraph",
+    "text": "The nucleus holds the DNA and controls which proteins are made. The nucleolus inside it makes ribosomal RNA. Ribosomes build proteins, either free in the cytoplasm or attached to the rough endoplasmic reticulum, which handles proteins for membranes and export."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Other organelles"
+   },
+   {
+    "type": "paragraph",
+    "text": "The smooth endoplasmic reticulum makes lipids, helps to deal with some drugs and stores calcium in muscle. The Golgi apparatus modifies, sorts and packs proteins into vesicles. Lysosomes contain digestive enzymes that break down worn-out parts and material taken in by the cell."
+   },
+   {
+    "type": "paragraph",
+    "text": "Mitochondria produce most of the cell's ATP by aerobic respiration, so very active cells such as heart muscle have many of them. The cytoskeleton of microtubules and filaments gives shape and allows movement. Mature red blood cells are unusual in having no nucleus and no mitochondria."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cells also divide. In mitosis one cell gives two cells with the same number of chromosomes, which is used for growth and repair. Meiosis takes place only in the gonads and halves the number, producing eggs and sperm. Some cells, such as most nerve cells, rarely divide once mature."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which organelle",
+    "problem": "A cell secretes large amounts of a protein hormone. Which organelles will be well developed?",
+    "steps": [
+     {
+      "calculation": "\\text{rough ER} \\rightarrow \\text{Golgi} \\rightarrow \\text{vesicles}",
+      "explanation": "Protein is made, processed and packed for release."
+     }
+    ],
+    "answer": "\\text{rough ER and Golgi apparatus}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Energy without mitochondria",
+    "text": "Red cells make ATP by glycolysis, so they do not use up the oxygen they carry."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which organelle produces most of a cell's ATP?",
+    "options": [
+     "Ribosome",
+     "Mitochondrion",
+     "Lysosome",
+     "Golgi apparatus"
+    ],
+    "correct_index": 1,
+    "explanation": "Aerobic respiration takes place there.",
+    "option_explanations": {
+     "0": "Ribosomes are where proteins are built.",
+     "1": "Aerobic respiration takes place there.",
+     "2": "Lysosomes digest worn-out material.",
+     "3": "The Golgi sorts and packages proteins."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each organelle has a job: nucleus for information, ribosomes and ER for making, Golgi for packing, mitochondria for energy."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Protein synthesis occurs on?",
+    "back": "Ribosomes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Job of the Golgi?",
+    "back": "Modify and pack proteins.",
+    "tag": "focus"
+   },
+   {
+    "front": "Digestive organelle?",
+    "back": "Lysosome.",
+    "tag": "focus"
+   },
+   {
+    "front": "ATP factory?",
+    "back": "Mitochondrion.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do mature red cells have a nucleus?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m2-l1-20261228",
+  "course_code": "PIO 201",
+  "module_position": 2,
+  "module_title": "Membranes and transport",
+  "lesson_position": 1,
+  "title": "Structure of the cell membrane",
+  "objective": "Describe the fluid mosaic model and the roles of its parts.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The bilayer"
+   },
+   {
+    "type": "paragraph",
+    "text": "The plasma membrane is a thin layer mostly of phospholipids and proteins. Each phospholipid has a head that mixes with water and two tails that do not. In water they form a double layer with the heads facing the watery fluid on both sides and the tails hidden in the middle."
+   },
+   {
+    "type": "paragraph",
+    "text": "The model is called fluid mosaic: the lipids can move sideways, and proteins are scattered through the layer like tiles. Cholesterol sits between the phospholipids and helps to keep the fluidity steady as temperature changes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Proteins and sugars"
+   },
+   {
+    "type": "paragraph",
+    "text": "Integral proteins are set into the bilayer, many spanning it; they act as channels, carriers, pumps and receptors. Peripheral proteins are attached to a surface and help with support and signalling."
+   },
+   {
+    "type": "paragraph",
+    "text": "Short carbohydrate chains on the outer face of proteins and lipids form the glycocalyx. They help cells to recognise one another; the ABO blood group antigens on red cells are of this kind. The membrane is selectively permeable: small non-polar molecules such as oxygen and carbon dioxide pass easily, while ions and large polar molecules need help."
+   },
+   {
+    "type": "paragraph",
+    "text": "Receptor proteins let a cell respond to signals that cannot cross the membrane. A water-soluble hormone binds outside, the receptor changes shape, and a second messenger such as cyclic AMP carries the message inside. Lipid-soluble hormones, such as steroids, can pass through and act on receptors within the cell."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which can cross",
+    "problem": "Which crosses a pure lipid bilayer most easily: sodium ion, glucose or oxygen?",
+    "steps": [
+     {
+      "calculation": "O_2",
+      "explanation": "It is small and non-polar, so it dissolves in the lipid layer."
+     }
+    ],
+    "answer": "\\text{oxygen}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Exam drawing",
+    "text": "Draw two rows of heads with tails inward, then add a channel protein spanning both layers and a sugar chain outside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In the fluid mosaic model the hydrophobic tails of phospholipids",
+    "options": [
+     "face the watery fluid",
+     "point inwards, away from water",
+     "are attached to the sugars",
+     "form channels for ions"
+    ],
+    "correct_index": 1,
+    "explanation": "This arrangement forms the bilayer.",
+    "option_explanations": {
+     "0": "It is the heads that face water.",
+     "1": "This arrangement forms the bilayer.",
+     "2": "Sugars project from the outer surface, not from the tails.",
+     "3": "Channels are made of proteins."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "A phospholipid bilayer with proteins, cholesterol and sugar chains, selective about what passes."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Model name?",
+    "back": "Fluid mosaic.",
+    "tag": "focus"
+   },
+   {
+    "front": "Where are the tails?",
+    "back": "Inside the bilayer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Job of cholesterol?",
+    "back": "Steadies fluidity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Integral proteins do?",
+    "back": "Transport and receive signals.",
+    "tag": "focus"
+   },
+   {
+    "front": "What passes easily?",
+    "back": "Small non-polar molecules.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m2-l2-20261228",
+  "course_code": "PIO 201",
+  "module_position": 2,
+  "module_title": "Membranes and transport",
+  "lesson_position": 2,
+  "title": "Diffusion and osmosis",
+  "objective": "Explain passive transport and predict what water does.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Diffusion"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diffusion is the net movement of particles from a region of higher concentration to one of lower concentration because of their random motion. It needs no energy from the cell. It is faster over short distances, across large areas and with steep concentration differences, which is why the lungs have thin walls and a huge surface."
+   },
+   {
+    "type": "paragraph",
+    "text": "Facilitated diffusion uses a channel or carrier protein for substances that cannot cross the lipid layer, such as glucose entering red cells. It is still passive, going down the gradient, but the number of proteins limits its speed."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Osmosis"
+   },
+   {
+    "type": "paragraph",
+    "text": "Osmosis is the movement of water across a selectively permeable membrane from a dilute solution to a more concentrated one. Osmotic pressure depends on the number of dissolved particles, not their size."
+   },
+   {
+    "type": "paragraph",
+    "text": "A solution is isotonic with cells if it causes no net change in their volume, as 0.9 per cent sodium chloride does with red cells. In a hypotonic solution water enters and red cells swell and may burst, which is called haemolysis. In a hypertonic solution water leaves and they shrink, or crenate."
+   },
+   {
+    "type": "paragraph",
+    "text": "Osmosis matters in the clinic. When someone loses much water, the blood becomes more concentrated, thirst is felt and antidiuretic hormone makes the kidneys keep water. Fluids given into a vein are usually chosen to be close to isotonic, so that red cells are not damaged."
+   },
+   {
+    "type": "worked_example",
+    "title": "Red cells in water",
+    "problem": "What happens to red blood cells placed in distilled water?",
+    "steps": [
+     {
+      "calculation": "\\text{water enters by osmosis}",
+      "explanation": "The inside of the cell has the higher solute concentration."
+     }
+    ],
+    "answer": "\\text{they swell and burst (haemolysis)}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Drips",
+    "text": "Pure water is never given into a vein because it would burst red cells."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A red cell in a hypertonic solution will",
+    "options": [
+     "swell",
+     "shrink",
+     "stay the same",
+     "burst"
+    ],
+    "correct_index": 1,
+    "explanation": "Water leaves the cell towards the more concentrated solution.",
+    "option_explanations": {
+     "0": "Swelling happens in a hypotonic solution.",
+     "1": "Water leaves the cell towards the more concentrated solution.",
+     "2": "That is what happens in an isotonic solution.",
+     "3": "Bursting follows heavy swelling in hypotonic solutions."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Solutes diffuse down gradients and water follows solute by osmosis; tonicity decides what cells do."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Define diffusion.",
+    "back": "Net movement from higher to lower concentration.",
+    "tag": "focus"
+   },
+   {
+    "front": "Define osmosis.",
+    "back": "Water moving to the more concentrated solution.",
+    "tag": "focus"
+   },
+   {
+    "front": "Isotonic saline?",
+    "back": "0.9 per cent sodium chloride.",
+    "tag": "focus"
+   },
+   {
+    "front": "Haemolysis?",
+    "back": "Bursting of red cells.",
+    "tag": "focus"
+   },
+   {
+    "front": "Facilitated diffusion needs energy?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m2-l3-20261228",
+  "course_code": "PIO 201",
+  "module_position": 2,
+  "module_title": "Membranes and transport",
+  "lesson_position": 3,
+  "title": "Active transport and vesicular transport",
+  "objective": "Describe the sodium-potassium pump and endocytosis.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Active transport"
+   },
+   {
+    "type": "paragraph",
+    "text": "Active transport moves a substance against its concentration gradient and needs energy. In primary active transport the carrier splits ATP itself. The best example is the sodium-potassium pump, which moves three sodium ions out of the cell and two potassium ions in for each ATP used."
+   },
+   {
+    "type": "paragraph",
+    "text": "The pump keeps sodium low and potassium high inside cells. This helps to control cell volume and lays the foundation for the electrical activity of nerve and muscle. In secondary active transport the energy stored in the sodium gradient drives another substance, as when glucose is absorbed with sodium in the gut and kidney."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bulk transport"
+   },
+   {
+    "type": "paragraph",
+    "text": "Large particles and molecules cross in vesicles. In endocytosis the membrane folds inwards around material. Phagocytosis takes in solid particles such as bacteria, and pinocytosis takes in droplets of fluid. Receptor-mediated endocytosis collects a particular substance, such as cholesterol-carrying lipoprotein."
+   },
+   {
+    "type": "paragraph",
+    "text": "In exocytosis a vesicle joins the membrane and releases its contents outside, as when nerve endings release transmitter or gland cells release hormones."
+   },
+   {
+    "type": "paragraph",
+    "text": "Active transport uses a large share of the body's energy at rest, especially in nerve, kidney and gut cells. If oxygen supply fails, ATP runs short, the pumps slow, sodium and water collect inside cells and the cells swell. This is one of the first signs of cell injury."
+   },
+   {
+    "type": "worked_example",
+    "title": "Counting ions",
+    "problem": "The pump uses 10 ATP. How many sodium and potassium ions move?",
+    "steps": [
+     {
+      "calculation": "10\\times 3=30",
+      "explanation": "Sodium ions out."
+     },
+     {
+      "calculation": "10\\times 2=20",
+      "explanation": "Potassium ions in."
+     }
+    ],
+    "answer": "30\\ \\text{sodium out},\\ 20\\ \\text{potassium in}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Oral rehydration",
+    "text": "Salt and sugar solution works because glucose and sodium are absorbed together and water follows."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For each ATP the sodium-potassium pump moves",
+    "options": [
+     "2 sodium out and 3 potassium in",
+     "3 sodium out and 2 potassium in",
+     "3 sodium in and 2 potassium out",
+     "1 sodium out and 1 potassium in"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the usual ratio.",
+    "option_explanations": {
+     "0": "The numbers are the other way round.",
+     "1": "This is the usual ratio.",
+     "2": "The directions are reversed.",
+     "3": "The pump does not move them one for one."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pumps use energy to build gradients; vesicles move bulk material in and out."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pump ratio?",
+    "back": "3 sodium out, 2 potassium in.",
+    "tag": "focus"
+   },
+   {
+    "front": "Energy source?",
+    "back": "ATP.",
+    "tag": "focus"
+   },
+   {
+    "front": "Phagocytosis?",
+    "back": "Taking in solids.",
+    "tag": "focus"
+   },
+   {
+    "front": "Exocytosis?",
+    "back": "Releasing vesicle contents.",
+    "tag": "focus"
+   },
+   {
+    "front": "Glucose in the gut is absorbed with?",
+    "back": "Sodium.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m3-l1-20261228",
+  "course_code": "PIO 201",
+  "module_position": 3,
+  "module_title": "Blood: plasma and red cells",
+  "lesson_position": 1,
+  "title": "Composition and functions of blood",
+  "objective": "List the parts of blood and its main jobs.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The parts"
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood is a connective tissue made of cells and cell fragments suspended in a fluid called plasma. An adult has about five litres, roughly 7 to 8 per cent of body weight. Plasma makes up about 55 per cent of the volume and the formed elements about 45 per cent."
+   },
+   {
+    "type": "paragraph",
+    "text": "The fraction of blood volume taken up by red cells is the haematocrit or packed cell volume. It is about 40 to 50 per cent in men and a little lower in women."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Plasma and functions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plasma is about 90 per cent water. It carries proteins, salts, nutrients, wastes, gases and hormones. The main proteins are albumin, which provides most of the colloid osmotic pressure; globulins, which include antibodies and carriers; and fibrinogen, which forms clots. The liver makes most of them. Serum is plasma without the clotting factors used up in a clot."
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood transports oxygen, carbon dioxide, nutrients, wastes and hormones. It helps regulate temperature, pH and water balance, and it protects against infection and blood loss."
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood is collected for tests in tubes that contain an anticoagulant when plasma or whole blood is needed, and in plain tubes when serum is wanted. A full blood count reports haemoglobin, haematocrit, and the numbers of red cells, white cells and platelets."
+   },
+   {
+    "type": "worked_example",
+    "title": "Haematocrit",
+    "problem": "A 10 mL sample has 4.5 mL of packed red cells. Find the haematocrit.",
+    "steps": [
+     {
+      "calculation": "\\frac{4.5}{10}\\times 100=45",
+      "explanation": "As a percentage."
+     }
+    ],
+    "answer": "45\\%"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Plasma or serum",
+    "text": "Plasma contains fibrinogen; serum is the liquid left after blood has clotted."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which plasma protein mainly provides colloid osmotic pressure?",
+    "options": [
+     "Fibrinogen",
+     "Albumin",
+     "Gamma globulin",
+     "Haemoglobin"
+    ],
+    "correct_index": 1,
+    "explanation": "It is the most abundant plasma protein.",
+    "option_explanations": {
+     "0": "Its main job is clot formation.",
+     "1": "It is the most abundant plasma protein.",
+     "2": "These proteins are mainly antibodies.",
+     "3": "It is inside red cells, not a plasma protein."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood is plasma plus cells, carrying, regulating and protecting."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Volume in an adult?",
+    "back": "About 5 litres.",
+    "tag": "focus"
+   },
+   {
+    "front": "Plasma share?",
+    "back": "About 55 per cent.",
+    "tag": "focus"
+   },
+   {
+    "front": "Haematocrit?",
+    "back": "Share of blood that is red cells.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main protein?",
+    "back": "Albumin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Serum is?",
+    "back": "Plasma without clotting factors.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m3-l2-20261228",
+  "course_code": "PIO 201",
+  "module_position": 3,
+  "module_title": "Blood: plasma and red cells",
+  "lesson_position": 2,
+  "title": "Red blood cells and haemoglobin",
+  "objective": "Relate the structure of red cells to oxygen carriage.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Structure"
+   },
+   {
+    "type": "paragraph",
+    "text": "Red blood cells, or erythrocytes, are biconcave discs about 7 to 8 micrometres across. The shape gives a large surface for gas exchange and lets the cell bend through narrow capillaries. Mature cells have no nucleus and no mitochondria, leaving more room for haemoglobin."
+   },
+   {
+    "type": "paragraph",
+    "text": "A normal count is about 4.5 to 6 million per microlitre in men and 4 to 5.5 million in women. They circulate for about 120 days and are then removed, mainly by the spleen."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Haemoglobin"
+   },
+   {
+    "type": "paragraph",
+    "text": "Each haemoglobin molecule has four globin chains, two alpha and two beta in adults, each holding a haem group with an iron atom. It can therefore carry four oxygen molecules. Binding one makes the next bind more easily, which gives an S-shaped dissociation curve."
+   },
+   {
+    "type": "paragraph",
+    "text": "Haemoglobin also carries some carbon dioxide and buffers hydrogen ions. The curve shifts to the right, releasing oxygen more readily, when carbon dioxide, acidity, temperature or 2,3-bisphosphoglycerate rise, as they do in working tissues. This is useful because it delivers oxygen where it is needed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Carbon dioxide travels in three ways: most as bicarbonate, some bound to haemoglobin and a little dissolved in plasma. Red cells contain the enzyme carbonic anhydrase, which speeds up the reaction of carbon dioxide with water to form carbonic acid, giving bicarbonate and hydrogen ions."
+   },
+   {
+    "type": "worked_example",
+    "title": "Oxygen carried",
+    "problem": "Each gram of haemoglobin carries about 1.34 mL of oxygen. How much can 15 g carry?",
+    "steps": [
+     {
+      "calculation": "15\\times 1.34=20.1",
+      "explanation": "In mL, for 100 mL of blood with 15 g of haemoglobin."
+     }
+    ],
+    "answer": "\\text{about}\\ 20\\ \\mathrm{mL}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Carbon monoxide",
+    "text": "Carbon monoxide binds haemoglobin far more strongly than oxygen and stops oxygen carriage, so generators must never run indoors."
+   },
+   {
+    "type": "checkpoint",
+    "question": "How many oxygen molecules can one haemoglobin molecule carry?",
+    "options": [
+     "1",
+     "4",
+     "8",
+     "12"
+    ],
+    "correct_index": 1,
+    "explanation": "One for each haem group.",
+    "option_explanations": {
+     "0": "There are four haem groups, not one.",
+     "1": "One for each haem group.",
+     "2": "Each haem binds a single oxygen molecule, not two.",
+     "3": "This is three times the number of haem groups."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Biconcave cells full of haemoglobin carry oxygen and live about four months."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Shape of a red cell?",
+    "back": "Biconcave disc.",
+    "tag": "focus"
+   },
+   {
+    "front": "Lifespan?",
+    "back": "About 120 days.",
+    "tag": "focus"
+   },
+   {
+    "front": "Iron is in?",
+    "back": "Haem.",
+    "tag": "focus"
+   },
+   {
+    "front": "Oxygen per haemoglobin?",
+    "back": "Four molecules.",
+    "tag": "focus"
+   },
+   {
+    "front": "Right shift means?",
+    "back": "Oxygen released more readily.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m3-l3-20261228",
+  "course_code": "PIO 201",
+  "module_position": 3,
+  "module_title": "Blood: plasma and red cells",
+  "lesson_position": 3,
+  "title": "Making and destroying red cells",
+  "objective": "Outline erythropoiesis, its needs and what happens to old cells.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Production"
+   },
+   {
+    "type": "paragraph",
+    "text": "Red cell formation, erythropoiesis, takes place in adults in the red bone marrow of flat bones such as the pelvis, sternum, ribs and vertebrae. In the foetus the liver and spleen also make them. A stem cell passes through several stages, losing its nucleus before leaving as a reticulocyte, which matures within a day or two."
+   },
+   {
+    "type": "paragraph",
+    "text": "The main stimulus is erythropoietin, a hormone made mostly by the kidneys when oxygen delivery falls, as at high altitude or after bleeding. Iron, vitamin B12, folic acid and protein are needed."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Destruction"
+   },
+   {
+    "type": "paragraph",
+    "text": "Old cells become stiff and are taken up by macrophages, mainly in the spleen, liver and marrow. Globin is broken down to amino acids, and iron is recycled, carried in the blood by transferrin and stored as ferritin."
+   },
+   {
+    "type": "paragraph",
+    "text": "The rest of the haem becomes biliverdin and then bilirubin, which travels on albumin to the liver, is made water soluble and passes into the bile. A build-up of bilirubin colours the skin and eyes yellow, which is jaundice."
+   },
+   {
+    "type": "paragraph",
+    "text": "Iron is absorbed mainly in the duodenum, and vitamin C helps the body take up iron from plant foods. Tea taken with meals reduces absorption. The body has no active way to get rid of excess iron, so the amount absorbed is controlled, partly by the liver hormone hepcidin."
+   },
+   {
+    "type": "worked_example",
+    "title": "High altitude",
+    "problem": "Why does the red cell count rise when a person moves to a high place?",
+    "steps": [
+     {
+      "calculation": "\\text{low oxygen} \\rightarrow \\text{more erythropoietin} \\rightarrow \\text{more red cells}",
+      "explanation": "The kidneys sense the fall in oxygen."
+     }
+    ],
+    "answer": "\\text{erythropoietin increases}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Reticulocytes",
+    "text": "A raised reticulocyte count shows that the marrow is producing red cells quickly, for example after blood loss."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Erythropoietin is made mainly in the",
+    "options": [
+     "spleen",
+     "kidneys",
+     "lungs",
+     "bone marrow"
+    ],
+    "correct_index": 1,
+    "explanation": "They sense low oxygen and release it.",
+    "option_explanations": {
+     "0": "The spleen mainly removes old red cells.",
+     "1": "They sense low oxygen and release it.",
+     "2": "The lungs load oxygen but are not the main source.",
+     "3": "The marrow responds to the hormone rather than making it."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Marrow makes red cells under erythropoietin; the spleen removes them and iron is reused."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Site in adults?",
+    "back": "Red bone marrow.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hormone?",
+    "back": "Erythropoietin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Needed for DNA synthesis?",
+    "back": "B12 and folate.",
+    "tag": "focus"
+   },
+   {
+    "front": "Iron transport protein?",
+    "back": "Transferrin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Pigment causing jaundice?",
+    "back": "Bilirubin.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m3-l4-20261228",
+  "course_code": "PIO 201",
+  "module_position": 3,
+  "module_title": "Blood: plasma and red cells",
+  "lesson_position": 4,
+  "title": "Anaemia",
+  "objective": "Classify anaemia and relate causes to findings.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Anaemia is a fall in haemoglobin concentration below the normal level for age and sex, which reduces the blood's ability to carry oxygen. People may feel tired, weak and breathless, with a fast heartbeat and pale lining of the eyelids."
+   },
+   {
+    "type": "paragraph",
+    "text": "It arises in three broad ways: too few red cells or too little haemoglobin are made, red cells are destroyed too quickly, or blood is lost."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Common types"
+   },
+   {
+    "type": "paragraph",
+    "text": "Iron deficiency is the commonest in the world. The red cells are small and pale. Causes include poor diet, blood loss such as heavy periods or hookworm, and extra demand in pregnancy. Lack of vitamin B12 or folate gives large red cells; pernicious anaemia is B12 deficiency from lack of intrinsic factor in the stomach."
+   },
+   {
+    "type": "paragraph",
+    "text": "Haemolytic anaemias include sickle cell disease and G6PD deficiency, and malaria destroys red cells too. Aplastic anaemia is failure of the marrow. Treatment depends on the cause, so finding the cause matters more than the label."
+   },
+   {
+    "type": "paragraph",
+    "text": "Tests start with haemoglobin and the size of the red cells, given as the mean cell volume. A blood film, iron studies, vitamin levels or haemoglobin electrophoresis may follow. In pregnancy, iron and folic acid supplements are commonly given to prevent anaemia in the mother and to protect the baby."
+   },
+   {
+    "type": "worked_example",
+    "title": "Reading a film",
+    "problem": "A patient has small, pale red cells and a low haemoglobin. What is the likely cause?",
+    "steps": [
+     {
+      "calculation": "\\text{small and pale}",
+      "explanation": "Haemoglobin cannot be made in full without iron."
+     }
+    ],
+    "answer": "\\text{iron deficiency}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sickle cell",
+    "text": "People with one sickle gene are usually well; two copies cause sickle cell disease. Know your genotype."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Large red cells with anaemia suggest a lack of",
+    "options": [
+     "iron",
+     "vitamin B12 or folate",
+     "vitamin C",
+     "sodium"
+    ],
+    "correct_index": 1,
+    "explanation": "Cell division is delayed, so cells grow large.",
+    "option_explanations": {
+     "0": "Iron lack gives small, pale cells.",
+     "1": "Cell division is delayed, so cells grow large.",
+     "2": "Lack of vitamin C does not typically give large cells.",
+     "3": "Sodium lack does not cause anaemia of this kind."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Anaemia is low haemoglobin from poor production, destruction or loss."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Commonest type?",
+    "back": "Iron deficiency.",
+    "tag": "focus"
+   },
+   {
+    "front": "Small pale cells?",
+    "back": "Iron deficiency.",
+    "tag": "focus"
+   },
+   {
+    "front": "Large cells?",
+    "back": "B12 or folate lack.",
+    "tag": "focus"
+   },
+   {
+    "front": "Intrinsic factor is needed for?",
+    "back": "B12 absorption.",
+    "tag": "focus"
+   },
+   {
+    "front": "Malaria causes anaemia by?",
+    "back": "Destroying red cells.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m4-l1-20261228",
+  "course_code": "PIO 201",
+  "module_position": 4,
+  "module_title": "White cells, platelets and clotting",
+  "lesson_position": 1,
+  "title": "White blood cells",
+  "objective": "Name the five types and their jobs.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Numbers and groups"
+   },
+   {
+    "type": "paragraph",
+    "text": "White blood cells, or leucocytes, defend the body. They have nuclei and are far fewer than red cells, normally about 4,000 to 11,000 per microlitre. A raised count is leucocytosis and a low count is leucopenia. Many leave the blood and work in the tissues."
+   },
+   {
+    "type": "paragraph",
+    "text": "Granulocytes have visible granules: neutrophils, eosinophils and basophils. Agranulocytes are lymphocytes and monocytes."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Jobs"
+   },
+   {
+    "type": "paragraph",
+    "text": "Neutrophils are the most numerous and arrive first at a bacterial infection, where they swallow and kill bacteria. Eosinophils rise in parasitic worm infections and in allergy. Basophils release histamine and heparin and take part in allergic reactions."
+   },
+   {
+    "type": "paragraph",
+    "text": "Monocytes leave the blood to become macrophages, which clear microbes and dead cells and show antigens to lymphocytes. Lymphocytes give specific immunity: B cells make antibodies and T cells help to direct the response or kill infected cells. A differential count, the share of each type, gives clues to the cause of illness."
+   },
+   {
+    "type": "paragraph",
+    "text": "White cells leave the blood by squeezing between the lining cells of small vessels, then move towards chemicals released at the site of injury, which is called chemotaxis. Pus is largely made of dead neutrophils and bacteria. Cancer of the white cell forming tissue is called leukaemia."
+   },
+   {
+    "type": "worked_example",
+    "title": "Reading a count",
+    "problem": "A child with worms has a raised count of one white cell. Which?",
+    "steps": [
+     {
+      "calculation": "\\text{parasitic infection}",
+      "explanation": "The cell that attacks large parasites rises."
+     }
+    ],
+    "answer": "\\text{eosinophils}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order of numbers",
+    "text": "Never Let Monkeys Eat Bananas: neutrophils, lymphocytes, monocytes, eosinophils, basophils, from most to fewest."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which white cell is normally the most numerous in an adult?",
+    "options": [
+     "Lymphocyte",
+     "Neutrophil",
+     "Monocyte",
+     "Basophil"
+    ],
+    "correct_index": 1,
+    "explanation": "They commonly make up more than half.",
+    "option_explanations": {
+     "0": "Lymphocytes are usually second.",
+     "1": "They commonly make up more than half.",
+     "2": "Monocytes are a small share.",
+     "3": "Basophils are the rarest."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Five types of white cell give quick and specific defence."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Most numerous?",
+    "back": "Neutrophils.",
+    "tag": "focus"
+   },
+   {
+    "front": "Rise in worm infection?",
+    "back": "Eosinophils.",
+    "tag": "focus"
+   },
+   {
+    "front": "Become macrophages?",
+    "back": "Monocytes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Make antibodies?",
+    "back": "B lymphocytes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Release histamine?",
+    "back": "Basophils and mast cells.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m4-l2-20261228",
+  "course_code": "PIO 201",
+  "module_position": 4,
+  "module_title": "White cells, platelets and clotting",
+  "lesson_position": 2,
+  "title": "Platelets and haemostasis",
+  "objective": "Describe the stages that stop bleeding.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Platelets"
+   },
+   {
+    "type": "paragraph",
+    "text": "Platelets are small fragments without nuclei, broken off from large marrow cells called megakaryocytes. The normal count is about 150,000 to 400,000 per microlitre and they live about ten days. A low count causes easy bruising and tiny bleeding spots in the skin."
+   },
+   {
+    "type": "paragraph",
+    "text": "Haemostasis, the stopping of bleeding, has three overlapping stages: narrowing of the vessel, formation of a platelet plug, and clotting of the blood."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The first two stages"
+   },
+   {
+    "type": "paragraph",
+    "text": "When a vessel is cut, its muscle contracts at once, helped by substances from platelets and damaged cells. This reduces blood flow and loss for a short time."
+   },
+   {
+    "type": "paragraph",
+    "text": "Exposed collagen under the lining then catches platelets, helped by von Willebrand factor. The platelets become sticky, change shape and release ADP and thromboxane A2, which call in more platelets. This is positive feedback. The plug seals small breaks, and fibrin from clotting then strengthens it. Aspirin blocks thromboxane formation, so it reduces platelet clumping."
+   },
+   {
+    "type": "paragraph",
+    "text": "Doctors distinguish two patterns of bleeding. Platelet problems tend to cause small spots in the skin, gum bleeding and prolonged bleeding from cuts. Lack of clotting factors tends to cause deep bleeding into joints and muscles, sometimes some time after an injury."
+   },
+   {
+    "type": "worked_example",
+    "title": "Why aspirin",
+    "problem": "Why does a low dose of aspirin reduce the risk of clots?",
+    "steps": [
+     {
+      "calculation": "\\text{less thromboxane } A_2",
+      "explanation": "Platelets then recruit one another less."
+     }
+    ],
+    "answer": "\\text{it reduces platelet aggregation}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Intact vessels",
+    "text": "The healthy lining of vessels releases prostacyclin and nitric oxide, which keep platelets from sticking where there is no injury."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Platelets are formed from",
+    "options": [
+     "lymphocytes",
+     "megakaryocytes",
+     "erythrocytes",
+     "monocytes"
+    ],
+    "correct_index": 1,
+    "explanation": "Platelets are fragments of these marrow cells.",
+    "option_explanations": {
+     "0": "Lymphocytes are white cells of immunity.",
+     "1": "Platelets are fragments of these marrow cells.",
+     "2": "Red cells do not divide or form platelets.",
+     "3": "Monocytes go on to become macrophages."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vessel spasm, platelet plug and clot stop bleeding together."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Parent cell of platelets?",
+    "back": "Megakaryocyte.",
+    "tag": "focus"
+   },
+   {
+    "front": "Platelet lifespan?",
+    "back": "About 10 days.",
+    "tag": "focus"
+   },
+   {
+    "front": "First stage of haemostasis?",
+    "back": "Vessel constriction.",
+    "tag": "focus"
+   },
+   {
+    "front": "What catches platelets?",
+    "back": "Exposed collagen.",
+    "tag": "focus"
+   },
+   {
+    "front": "Aspirin blocks?",
+    "back": "Thromboxane formation.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m4-l3-20261228",
+  "course_code": "PIO 201",
+  "module_position": 4,
+  "module_title": "White cells, platelets and clotting",
+  "lesson_position": 3,
+  "title": "Blood clotting and fibrinolysis",
+  "objective": "Outline the clotting cascade and how clots are removed.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The cascade"
+   },
+   {
+    "type": "paragraph",
+    "text": "Clotting factors are proteins in plasma, most of them made by the liver, that circulate in inactive form. Once started, each activated factor activates the next, so a small signal is greatly multiplied. Calcium ions and platelet surfaces are needed."
+   },
+   {
+    "type": "paragraph",
+    "text": "The extrinsic pathway begins with tissue factor from damaged tissue joining factor VII. The intrinsic pathway involves factors XII, XI, IX and VIII. Both lead to activation of factor X."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The final steps"
+   },
+   {
+    "type": "paragraph",
+    "text": "Activated factor X with factor V turns prothrombin into thrombin. Thrombin turns soluble fibrinogen into threads of fibrin, which trap cells and form the clot; factor XIII then cross-links them. Vitamin K is needed to make factors II, VII, IX and X."
+   },
+   {
+    "type": "paragraph",
+    "text": "Afterwards the clot shrinks and, as healing occurs, it is dissolved by plasmin, formed from plasminogen. Natural anticoagulants such as antithrombin, protein C and heparin stop clotting from spreading. Haemophilia A is an inherited lack of factor VIII and haemophilia B of factor IX."
+   },
+   {
+    "type": "paragraph",
+    "text": "A clot that forms inside an unbroken vessel is a thrombus, and a piece that travels is an embolus. Slow blood flow, damage to the lining and blood that clots too easily all raise the risk. Prothrombin time and activated partial thromboplastin time are tests of the clotting pathways."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stored blood",
+    "problem": "Why does citrate stop donated blood from clotting?",
+    "steps": [
+     {
+      "calculation": "\\text{citrate binds } Ca^{2+}",
+      "explanation": "Without free calcium the cascade cannot proceed."
+     }
+    ],
+    "answer": "\\text{it removes calcium ions}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Liver disease",
+    "text": "A damaged liver makes too few clotting factors, so bleeding can follow."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which enzyme converts fibrinogen to fibrin?",
+    "options": [
+     "Plasmin",
+     "Thrombin",
+     "Heparin",
+     "Renin"
+    ],
+    "correct_index": 1,
+    "explanation": "It is formed from prothrombin.",
+    "option_explanations": {
+     "0": "Plasmin breaks fibrin down.",
+     "1": "It is formed from prothrombin.",
+     "2": "Heparin is an anticoagulant.",
+     "3": "Renin belongs to blood pressure control."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "A cascade ends with thrombin making fibrin; plasmin later removes it."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Ion needed for clotting?",
+    "back": "Calcium.",
+    "tag": "focus"
+   },
+   {
+    "front": "Prothrombin becomes?",
+    "back": "Thrombin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vitamin K factors?",
+    "back": "II, VII, IX, X.",
+    "tag": "focus"
+   },
+   {
+    "front": "Clot dissolving enzyme?",
+    "back": "Plasmin.",
+    "tag": "focus"
+   },
+   {
+    "front": "Haemophilia A lacks?",
+    "back": "Factor VIII.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m5-l1-20261228",
+  "course_code": "PIO 201",
+  "module_position": 5,
+  "module_title": "Blood groups and immunity",
+  "lesson_position": 1,
+  "title": "ABO and Rhesus blood groups",
+  "objective": "Predict safe transfusions and explain Rhesus incompatibility.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "ABO"
+   },
+   {
+    "type": "paragraph",
+    "text": "Red cells carry antigens on their surface. In the ABO system group A has A antigen and anti-B antibody in plasma; group B has B antigen and anti-A; group AB has both antigens and neither antibody; group O has neither antigen and both antibodies."
+   },
+   {
+    "type": "paragraph",
+    "text": "If antibodies meet their antigen, the cells clump (agglutinate) and may burst, causing a dangerous transfusion reaction. For red cells, O negative is often used in emergencies, and AB positive people can receive red cells of any ABO and Rhesus group. Blood is still cross-matched before transfusion whenever possible."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rhesus"
+   },
+   {
+    "type": "paragraph",
+    "text": "The most important Rhesus antigen is D. People with it are Rhesus positive. Rhesus negative people do not normally have anti-D but can make it after exposure."
+   },
+   {
+    "type": "paragraph",
+    "text": "A Rhesus negative mother carrying a positive baby may be sensitised at delivery. In a later pregnancy her antibodies can cross the placenta and destroy the baby's red cells, causing haemolytic disease of the newborn. Giving anti-D immunoglobulin to the mother at the right times prevents sensitisation."
+   },
+   {
+    "type": "paragraph",
+    "text": "Blood groups are found by mixing a drop of blood with known antibodies and looking for clumping. If cells clump with anti-A only, the group is A; with anti-B only, B; with both, AB; and with neither, O. Anti-D shows whether the person is Rhesus positive."
+   },
+   {
+    "type": "worked_example",
+    "title": "Who can receive",
+    "problem": "Can a group A person receive group B red cells?",
+    "steps": [
+     {
+      "calculation": "\\text{plasma contains anti-B}",
+      "explanation": "The donor cells carry B antigen and would be attacked."
+     }
+    ],
+    "answer": "\\text{no}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Genes",
+    "text": "The A and B genes are codominant and O is recessive, so a group O person has two O genes."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A person of group O has",
+    "options": [
+     "A and B antigens",
+     "anti-A and anti-B antibodies",
+     "no antibodies",
+     "only anti-A"
+    ],
+    "correct_index": 1,
+    "explanation": "With no A or B antigen, both antibodies are present.",
+    "option_explanations": {
+     "0": "That is group AB.",
+     "1": "With no A or B antigen, both antibodies are present.",
+     "2": "That is group AB.",
+     "3": "That is group B."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Antigens on cells and antibodies in plasma decide compatibility; anti-D protects Rhesus negative mothers."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Group A has which antibody?",
+    "back": "Anti-B.",
+    "tag": "focus"
+   },
+   {
+    "front": "Universal red cell donor?",
+    "back": "O negative.",
+    "tag": "focus"
+   },
+   {
+    "front": "Universal recipient of red cells?",
+    "back": "AB positive.",
+    "tag": "focus"
+   },
+   {
+    "front": "Main Rhesus antigen?",
+    "back": "D.",
+    "tag": "focus"
+   },
+   {
+    "front": "Prevention of Rhesus disease?",
+    "back": "Anti-D immunoglobulin.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ },
+ {
+  "logical_key": "pio201-m5-l2-20261228",
+  "course_code": "PIO 201",
+  "module_position": 5,
+  "module_title": "Blood groups and immunity",
+  "lesson_position": 2,
+  "title": "Introduction to immunity",
+  "objective": "Compare innate and adaptive immunity and describe antibodies.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two lines"
+   },
+   {
+    "type": "paragraph",
+    "text": "Innate immunity is present from birth and acts quickly in the same way each time. It includes the skin and mucous membranes, stomach acid, tears with lysozyme, phagocytes, natural killer cells, complement proteins and the inflammation that brings cells to an injured area."
+   },
+   {
+    "type": "paragraph",
+    "text": "Adaptive immunity is slower the first time but is specific to each antigen and remembers it. B lymphocytes become plasma cells that secrete antibodies (humoral immunity); T lymphocytes provide cell-mediated immunity, with helper cells directing and cytotoxic cells killing infected cells."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Antibodies and memory"
+   },
+   {
+    "type": "paragraph",
+    "text": "Antibodies are immunoglobulins in five classes: IgG, IgA, IgM, IgD and IgE. IgG is the most plentiful in plasma and crosses the placenta. IgA is found in secretions such as breast milk, IgM is made first, and IgE is linked to allergy."
+   },
+   {
+    "type": "paragraph",
+    "text": "Active immunity follows infection or vaccination and lasts, because memory cells remain. Passive immunity is antibody received ready made, from the mother or an injection; it works at once but fades. HIV damages helper T cells and so weakens the whole response."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lymphocytes develop in the bone marrow; T cells then mature in the thymus. They meet antigens in lymph nodes, the spleen and other lymphoid tissue, where the matching cells multiply. Allergy is an overreaction to a harmless substance, and autoimmune disease is an attack on the body's own tissues."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which kind",
+    "problem": "A baby receives antibodies in breast milk. What kind of immunity is this?",
+    "steps": [
+     {
+      "calculation": "\\text{ready-made antibodies}",
+      "explanation": "The baby did not make them."
+     }
+    ],
+    "answer": "\\text{natural passive immunity}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Vaccines",
+    "text": "A vaccine gives the antigen without the disease, so memory is formed safely and the next response is fast and strong."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which antibody class crosses the placenta?",
+    "options": [
+     "IgA",
+     "IgG",
+     "IgM",
+     "IgE"
+    ],
+    "correct_index": 1,
+    "explanation": "It passes from mother to foetus.",
+    "option_explanations": {
+     "0": "IgA is mainly in secretions.",
+     "1": "It passes from mother to foetus.",
+     "2": "IgM is too large to cross.",
+     "3": "IgE is linked to allergy."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Quick general defence plus slower specific defence with memory."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Innate immunity?",
+    "back": "Present from birth, not specific.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cells that make antibodies?",
+    "back": "Plasma cells.",
+    "tag": "focus"
+   },
+   {
+    "front": "Antibody in secretions?",
+    "back": "IgA.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vaccination gives?",
+    "back": "Active immunity.",
+    "tag": "focus"
+   },
+   {
+    "front": "HIV mainly damages?",
+    "back": "Helper T cells.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for PIO 201"
+ }
+]
