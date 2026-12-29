@@ -1,0 +1,1424 @@
+{
+ "id": "mth-103-exam-questions",
+ "courseCode": "MTH 103",
+ "courseLabel": "Elementary Mathematics III",
+ "kind": "practice",
+ "title": "MTH 103 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for MTH 103",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "mth-103-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The magnitude of 2i + 2j + k is",
+   "options": [
+    "9",
+    "√5",
+    "3",
+    "5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Not rooted.",
+    "1": "Wrong.",
+    "2": "√(4+4+1).",
+    "3": "Added."
+   },
+   "solution": {
+    "text": "√(4+4+1).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The unit vector along 3i + 4j is",
+   "options": [
+    "(3i + 4j)/5",
+    "i + j",
+    "(3i + 4j)/7",
+    "3i + 4j"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Divide by 5.",
+    "1": "Wrong.",
+    "2": "7 is not the size.",
+    "3": "Not size 1."
+   },
+   "solution": {
+    "text": "Divide by 5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "If A(1, 0, 2) and B(3, 1, 0), then AB is",
+   "options": [
+    "4i + j + 2k",
+    "−2i − j + 2k",
+    "2i + j + 2k",
+    "2i + j − 2k"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Added.",
+    "1": "BA.",
+    "2": "Sign.",
+    "3": "b − a."
+   },
+   "solution": {
+    "text": "b − a.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "(i + 2j − k) · (2i − j + k) equals",
+   "options": [
+    "−1",
+    "1",
+    "5",
+    "0"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2 − 2 − 1.",
+    "1": "Sign.",
+    "2": "Signs.",
+    "3": "Not zero."
+   },
+   "solution": {
+    "text": "2 − 2 − 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Two non-zero vectors are perpendicular if their",
+   "options": [
+    "dot product is zero",
+    "cross product is zero",
+    "sum is zero",
+    "sizes are equal"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "cos 90° = 0.",
+    "1": "They are parallel.",
+    "2": "Opposite.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "cos 90° = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The angle between i and j is",
+   "options": [
+    "45°",
+    "0°",
+    "180°",
+    "90°"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Parallel.",
+    "2": "No.",
+    "3": "They are perpendicular."
+   },
+   "solution": {
+    "text": "They are perpendicular.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "i × k equals",
+   "options": [
+    "0",
+    "k",
+    "−j",
+    "j"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "k × i = j.",
+    "3": "Order."
+   },
+   "solution": {
+    "text": "k × i = j.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "j × k equals",
+   "options": [
+    "i",
+    "0",
+    "k",
+    "−i"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Right-hand rule.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Order."
+   },
+   "solution": {
+    "text": "Right-hand rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "If a × b = 0 and neither is zero, then a and b are",
+   "options": [
+    "perpendicular",
+    "equal in size",
+    "parallel",
+    "at 45°"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Then dot is zero.",
+    "1": "Not needed.",
+    "2": "sin θ = 0.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "sin θ = 0.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "The area of a parallelogram with sides 2i and 5j is",
+   "options": [
+    "5",
+    "7",
+    "29",
+    "10"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Half.",
+    "1": "Added.",
+    "2": "Wrong.",
+    "3": "|a × b|."
+   },
+   "solution": {
+    "text": "|a × b|.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The distance between (0, 0) and (5, 12) is",
+   "options": [
+    "17",
+    "7",
+    "13",
+    "169"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Added.",
+    "1": "Subtracted.",
+    "2": "5-12-13.",
+    "3": "Not rooted."
+   },
+   "solution": {
+    "text": "5-12-13.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "The midpoint of (−1, 3) and (5, 7) is",
+   "options": [
+    "(2, 5)",
+    "(4, 10)",
+    "(2, 4)",
+    "(3, 2)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Averages.",
+    "1": "Sum.",
+    "2": "Wrong.",
+    "3": "Difference."
+   },
+   "solution": {
+    "text": "Averages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The gradient of the line through (1, 1) and (3, 7) is",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1/3"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "6/2.",
+    "1": "Wrong.",
+    "2": "Not divided.",
+    "3": "Inverted."
+   },
+   "solution": {
+    "text": "6/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A point dividing A(0, 0) to B(9, 6) in ratio 1:2 is",
+   "options": [
+    "(6, 4)",
+    "(9, 6)",
+    "(4.5, 3)",
+    "(3, 2)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ratio 2:1.",
+    "1": "B.",
+    "2": "Midpoint.",
+    "3": "One third of the way."
+   },
+   "solution": {
+    "text": "One third of the way.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The line y = 4x − 7 has y-intercept",
+   "options": [
+    "7/4",
+    "−7",
+    "4",
+    "7"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "x-intercept.",
+    "1": "c.",
+    "2": "Gradient.",
+    "3": "Sign."
+   },
+   "solution": {
+    "text": "c.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Lines with gradients 2 and −1/2 are",
+   "options": [
+    "at 45°",
+    "the same line",
+    "perpendicular",
+    "parallel"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Product −1.",
+    "3": "Gradients differ."
+   },
+   "solution": {
+    "text": "Product −1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The line through (0, 2) with gradient 3 is",
+   "options": [
+    "y = 2x + 3",
+    "y = 3x − 2",
+    "x = 3y + 2",
+    "y = 3x + 2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Swapped.",
+    "1": "Sign.",
+    "2": "Wrong.",
+    "3": "c = 2."
+   },
+   "solution": {
+    "text": "c = 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The distance from (0, 0) to 3x + 4y − 15 = 0 is",
+   "options": [
+    "15",
+    "3",
+    "1",
+    "5"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Not divided.",
+    "1": "15/5.",
+    "2": "Wrong.",
+    "3": "Denominator."
+   },
+   "solution": {
+    "text": "15/5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The line 2x + 4y = 8 has gradient",
+   "options": [
+    "−1/2",
+    "1/2",
+    "−2",
+    "2"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "y = 2 − x/2.",
+    "1": "Sign.",
+    "2": "Inverted.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "y = 2 − x/2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "The line x = 4 is",
+   "options": [
+    "a circle",
+    "horizontal",
+    "slanted",
+    "vertical"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "y fixed.",
+    "2": "No.",
+    "3": "x is fixed."
+   },
+   "solution": {
+    "text": "x is fixed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The circle x² + y² = 49 has radius",
+   "options": [
+    "24.5",
+    "7",
+    "49",
+    "14"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "√49.",
+    "2": "Not rooted.",
+    "3": "Diameter."
+   },
+   "solution": {
+    "text": "√49.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The centre of (x − 3)² + (y + 2)² = 16 is",
+   "options": [
+    "(3, −2)",
+    "(3, 2)",
+    "(4, 4)",
+    "(−3, 2)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Opposite signs.",
+    "1": "Sign.",
+    "2": "Wrong.",
+    "3": "Signs."
+   },
+   "solution": {
+    "text": "Opposite signs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The radius of x² + y² − 6x − 8y = 0 is",
+   "options": [
+    "10",
+    "25",
+    "5",
+    "7"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Diameter.",
+    "1": "Not rooted.",
+    "2": "√(9 + 16 − 0).",
+    "3": "Added."
+   },
+   "solution": {
+    "text": "√(9 + 16 − 0).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The centre of x² + y² + 4x − 2y + 1 = 0 is",
+   "options": [
+    "(−2, 1)",
+    "(2, −1)",
+    "(4, −2)",
+    "(−4, 2)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "(−g, −f).",
+    "1": "Signs.",
+    "2": "Not halved.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "(−g, −f).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The tangent to a circle at a point is",
+   "options": [
+    "a chord",
+    "perpendicular to the radius there",
+    "through the centre",
+    "parallel to the radius"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It touches once.",
+    "1": "Geometry.",
+    "2": "That is the normal.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Geometry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The tangent to x² + y² = 25 at (0, 5) is",
+   "options": [
+    "y = −5",
+    "y = x",
+    "y = 5",
+    "x = 5"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong side.",
+    "1": "No.",
+    "2": "Horizontal at the top.",
+    "3": "Wrong point."
+   },
+   "solution": {
+    "text": "Horizontal at the top.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "The normal to x² + y² = 25 at (3, 4) is",
+   "options": [
+    "y = (4/3)x",
+    "y = x",
+    "3x + 4y = 25",
+    "y = −(3/4)x"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Through the origin.",
+    "1": "No.",
+    "2": "Tangent.",
+    "3": "Parallel to the tangent."
+   },
+   "solution": {
+    "text": "Through the origin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "The focus of y² = 16x is",
+   "options": [
+    "(16, 0)",
+    "(−4, 0)",
+    "(4, 0)",
+    "(0, 4)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "a is 4.",
+    "1": "On the directrix.",
+    "2": "4a = 16.",
+    "3": "Opens along x."
+   },
+   "solution": {
+    "text": "4a = 16.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "The directrix of y² = 4ax is",
+   "options": [
+    "x = −a",
+    "x = a",
+    "y = −a",
+    "y = a"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Definition.",
+    "1": "Through focus.",
+    "2": "Wrong axis.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "For any parabola, the eccentricity is",
+   "options": [
+    "1",
+    "less than 1",
+    "greater than 1",
+    "0"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Equal distances.",
+    "1": "Ellipse.",
+    "2": "Hyperbola.",
+    "3": "Circle."
+   },
+   "solution": {
+    "text": "Equal distances.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "x²/9 + y²/4 = 1 is",
+   "options": [
+    "a parabola",
+    "a straight line",
+    "an ellipse",
+    "a hyperbola"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One squared.",
+    "1": "No.",
+    "2": "Sum of squares.",
+    "3": "Needs minus."
+   },
+   "solution": {
+    "text": "Sum of squares.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The foci of x²/169 + y²/25 = 1 are",
+   "options": [
+    "(±5, 0)",
+    "(±12, 0)",
+    "(0, ±12)",
+    "(±13, 0)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Minor.",
+    "1": "169 − 25 = 144.",
+    "2": "Major is along x.",
+    "3": "Vertices."
+   },
+   "solution": {
+    "text": "169 − 25 = 144.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "The asymptotes of x²/4 − y²/9 = 1 are",
+   "options": [
+    "y = ±(2/3)x",
+    "y = ±x",
+    "y = ±(9/4)x",
+    "y = ±(3/2)x"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Inverted.",
+    "1": "No.",
+    "2": "Squared.",
+    "3": "b/a."
+   },
+   "solution": {
+    "text": "b/a.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "A circle has eccentricity",
+   "options": [
+    "0.5",
+    "2",
+    "0",
+    "1"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ellipse.",
+    "1": "Hyperbola.",
+    "2": "Foci coincide.",
+    "3": "Parabola."
+   },
+   "solution": {
+    "text": "Foci coincide.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The semi-major axis of x²/36 + y²/16 = 1 is",
+   "options": [
+    "6",
+    "16",
+    "36",
+    "4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "√36.",
+    "1": "Wrong.",
+    "2": "Not rooted.",
+    "3": "Minor."
+   },
+   "solution": {
+    "text": "√36.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Velocity is the derivative of",
+   "options": [
+    "force",
+    "acceleration",
+    "mass",
+    "position with respect to time"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Reverse.",
+    "2": "No.",
+    "3": "v = dr/dt."
+   },
+   "solution": {
+    "text": "v = dr/dt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "For a projectile without air resistance, horizontal velocity is",
+   "options": [
+    "constant",
+    "zero",
+    "increasing",
+    "decreasing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "No horizontal force.",
+    "1": "No.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "No horizontal force.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "The time of flight for u = 30 m/s at 30° (g = 10) is",
+   "options": [
+    "1.5 s",
+    "6 s",
+    "3 s",
+    "5.2 s"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Half.",
+    "1": "sin 90.",
+    "2": "2 × 30 × 0.5 / 10.",
+    "3": "cos used."
+   },
+   "solution": {
+    "text": "2 × 30 × 0.5 / 10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "The maximum height for u = 20 m/s straight up (g = 10) is",
+   "options": [
+    "20 m",
+    "2 m",
+    "10 m",
+    "40 m"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "u²/2g.",
+    "1": "Time.",
+    "2": "Wrong.",
+    "3": "No half."
+   },
+   "solution": {
+    "text": "u²/2g.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "The range of a projectile on level ground is greatest at",
+   "options": [
+    "30°",
+    "60°",
+    "90°",
+    "45°"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Less.",
+    "1": "Less.",
+    "2": "Zero.",
+    "3": "sin 2θ = 1."
+   },
+   "solution": {
+    "text": "sin 2θ = 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A force of 10 N on a 2 kg mass gives acceleration",
+   "options": [
+    "8 m/s²",
+    "5 m/s²",
+    "20 m/s²",
+    "0.2 m/s²"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Subtracted.",
+    "1": "F/m.",
+    "2": "Multiplied.",
+    "3": "Inverted."
+   },
+   "solution": {
+    "text": "F/m.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Momentum is",
+   "options": [
+    "force times distance",
+    "mass times velocity",
+    "energy per time",
+    "mass times acceleration"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Work.",
+    "1": "p = mv.",
+    "2": "Power.",
+    "3": "Force."
+   },
+   "solution": {
+    "text": "p = mv.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "An isolated system's total momentum is",
+   "options": [
+    "decreasing",
+    "constant",
+    "always zero",
+    "increasing"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Conservation.",
+    "2": "Not necessarily.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Conservation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The work done by a force at right angles to the motion is",
+   "options": [
+    "negative",
+    "infinite",
+    "Fs",
+    "zero"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Parallel.",
+    "3": "Dot product."
+   },
+   "solution": {
+    "text": "Dot product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Power equals",
+   "options": [
+    "F / v",
+    "F · s",
+    "F · v",
+    "m v"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Work.",
+    "2": "Rate of work.",
+    "3": "Momentum."
+   },
+   "solution": {
+    "text": "Rate of work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The impulse of 5 N acting for 3 s is",
+   "options": [
+    "2 N s",
+    "1.7 N s",
+    "8 N s",
+    "15 N s"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Subtracted.",
+    "1": "Divided.",
+    "2": "Added.",
+    "3": "Ft."
+   },
+   "solution": {
+    "text": "Ft.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "The vector from (2, 3) to the origin is",
+   "options": [
+    "i + j",
+    "2i + 3j",
+    "−2i − 3j",
+    "−3i − 2j"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Reverse.",
+    "2": "0 minus the point.",
+    "3": "Swapped."
+   },
+   "solution": {
+    "text": "0 minus the point.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The vector a = 6i − 8j has size",
+   "options": [
+    "2",
+    "100",
+    "10",
+    "14"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Subtracted.",
+    "1": "Not rooted.",
+    "2": "6-8-10.",
+    "3": "Added."
+   },
+   "solution": {
+    "text": "6-8-10.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "If k·a = 2a with a non-zero, then k equals",
+   "options": [
+    "a",
+    "0",
+    "−2",
+    "2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Sign.",
+    "3": "Scalar multiple."
+   },
+   "solution": {
+    "text": "Scalar multiple.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "The sum of (i + j) and (2i − 3j) is",
+   "options": [
+    "−i + 4j",
+    "3i − 2j",
+    "3i + 4j",
+    "i − 4j"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Reverse.",
+    "1": "Add components.",
+    "2": "Sign.",
+    "3": "Subtracted."
+   },
+   "solution": {
+    "text": "Add components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The line through (1, 2) parallel to the x-axis is",
+   "options": [
+    "x = 2",
+    "y = x + 1",
+    "x = 1",
+    "y = 2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Slanted.",
+    "2": "Parallel to y.",
+    "3": "Constant y."
+   },
+   "solution": {
+    "text": "Constant y.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "The point where y = 2x + 1 meets y = x + 3 is",
+   "options": [
+    "(1, 3)",
+    "(3, 7)",
+    "(2, 5)",
+    "(−2, 1)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Only first.",
+    "1": "Wrong.",
+    "2": "2x + 1 = x + 3.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "2x + 1 = x + 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "The area of the triangle with vertices (0,0), (4,0), (0,3) is",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "12"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Added.",
+    "1": "Half base times height.",
+    "2": "Hypotenuse.",
+    "3": "Full rectangle."
+   },
+   "solution": {
+    "text": "Half base times height.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The equation of a circle of centre (0, 0) and radius 3 is",
+   "options": [
+    "x + y = 3",
+    "x² + y² = 3",
+    "x² + y² = 9",
+    "x² − y² = 9"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Line.",
+    "1": "Not squared.",
+    "2": "r².",
+    "3": "Hyperbola."
+   },
+   "solution": {
+    "text": "r².",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A point is inside x² + y² = 25 when x² + y² is",
+   "options": [
+    "less than 25",
+    "equal to 25",
+    "greater than 25",
+    "negative"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Distance below radius.",
+    "1": "On it.",
+    "2": "Outside.",
+    "3": "Impossible."
+   },
+   "solution": {
+    "text": "Distance below radius.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "The latus rectum of y² = 4ax has length",
+   "options": [
+    "2a",
+    "4a",
+    "a",
+    "8a"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Half.",
+    "1": "Through the focus.",
+    "2": "Too short.",
+    "3": "Double."
+   },
+   "solution": {
+    "text": "Through the focus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which of these is a conic section?",
+   "options": [
+    "A straight stick",
+    "A parabola",
+    "A sine wave",
+    "A cubic curve"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Cut of a cone.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Cut of a cone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A body moves with r = t²i + 3tj. Its velocity is",
+   "options": [
+    "ti + 3j",
+    "2i",
+    "2ti + 3j",
+    "t³/3 i + 3t²/2 j"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Wrong.",
+    "1": "Acceleration.",
+    "2": "Differentiate.",
+    "3": "Integrated."
+   },
+   "solution": {
+    "text": "Differentiate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "For r = t²i + 3tj, the acceleration is",
+   "options": [
+    "2i",
+    "2ti",
+    "2ti + 3j",
+    "0"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Differentiate twice.",
+    "1": "Wrong.",
+    "2": "Velocity.",
+    "3": "Not zero."
+   },
+   "solution": {
+    "text": "Differentiate twice.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "The vector product of two vectors is",
+   "options": [
+    "always zero",
+    "a number",
+    "a vector along the first",
+    "a vector at right angles to both"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Only if parallel.",
+    "1": "That is the dot product.",
+    "2": "No.",
+    "3": "By definition."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The value of i · i + j · j + k · k is",
+   "options": [
+    "3",
+    "9",
+    "1",
+    "0"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each is 1.",
+    "1": "Wrong.",
+    "2": "Only one term.",
+    "3": "That is i · j."
+   },
+   "solution": {
+    "text": "Each is 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q62",
+   "type": "written",
+   "prompt": "Given a = 2i + j − 2k and b = i − 2j + 2k, find |a|, a · b and the angle between them.",
+   "marks": 10,
+   "rubric": "|a| = 3, |b| = 3, a·b = 2 − 2 − 4 = −4, cos θ = −4/9, so θ ≈ 116°.",
+   "solution": {
+    "text": "|a| = 3, |b| = 3, a·b = 2 − 2 − 4 = −4, cos θ = −4/9, so θ ≈ 116°.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q63",
+   "type": "written",
+   "prompt": "Find the equation of the line through (1, 2) perpendicular to 3x − 4y = 5, and the distance from the origin to 3x − 4y = 5.",
+   "marks": 10,
+   "rubric": "Gradient of given line 3/4, perpendicular −4/3: y − 2 = −(4/3)(x − 1), or 4x + 3y = 10. Distance 5/5 = 1.",
+   "solution": {
+    "text": "Gradient of given line 3/4, perpendicular −4/3: y − 2 = −(4/3)(x − 1), or 4x + 3y = 10. Distance 5/5 = 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q64",
+   "type": "written",
+   "prompt": "Find the centre and radius of x² + y² − 2x + 4y − 4 = 0 and the tangent at (4, −2).",
+   "marks": 12,
+   "rubric": "Centre (1, −2), radius 3. The point (4, −2) is on the circle. The radius is horizontal, so the tangent is x = 4.",
+   "solution": {
+    "text": "Centre (1, −2), radius 3. The point (4, −2) is on the circle. The radius is horizontal, so the tangent is x = 4.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q65",
+   "type": "written",
+   "prompt": "For y² = 20x, state the focus, directrix and the point(s) with x = 5.",
+   "marks": 8,
+   "rubric": "a = 5: focus (5, 0), directrix x = −5, points y² = 100 so (5, ±10).",
+   "solution": {
+    "text": "a = 5: focus (5, 0), directrix x = −5, points y² = 100 so (5, ±10).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q66",
+   "type": "written",
+   "prompt": "A ball is kicked at 25 m/s with sin θ = 0.6 and cos θ = 0.8 (g = 10). Find the time of flight, maximum height and range.",
+   "marks": 12,
+   "rubric": "Vertical speed 15, horizontal 20. T = 3 s. H = 15²/20 = 11.25 m. R = 20 × 3 = 60 m.",
+   "solution": {
+    "text": "Vertical speed 15, horizontal 20. T = 3 s. H = 15²/20 = 11.25 m. R = 20 × 3 = 60 m.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-103-exam-questions-q67",
+   "type": "written",
+   "prompt": "A 3 kg mass moving at (4i + 2j) m/s is acted on by (6i − 3j) N for 2 s. Find the new velocity and the kinetic energy.",
+   "marks": 12,
+   "rubric": "Acceleration (2i − j). v = (4 + 4)i + (2 − 2)j = 8i m/s. KE = ½ × 3 × 64 = 96 J.",
+   "solution": {
+    "text": "Acceleration (2i − j). v = (4 + 4)i + (2 − 2)j = 8i m/s. KE = ½ × 3 × 64 = 96 J.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
