@@ -1,0 +1,1424 @@
+{
+ "id": "ana-203-exam-questions",
+ "courseCode": "ANA 203",
+ "courseLabel": "General and Systemic Embryology",
+ "kind": "practice",
+ "title": "ANA 203 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for ANA 203",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "ana-203-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The number of chromosomes in a human gamete is",
+   "options": [
+    "44",
+    "92",
+    "46",
+    "23"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This counts only the autosomes of a body cell.",
+    "1": "This would be twice the diploid number.",
+    "2": "That is the diploid number of body cells.",
+    "3": "Gametes are haploid."
+   },
+   "solution": {
+    "text": "Gametes are haploid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "One primary spermatocyte gives rise to",
+   "options": [
+    "two ova",
+    "eight spermatids",
+    "four spermatids",
+    "one spermatid"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Spermatocytes never give rise to ova.",
+    "1": "That would need a third division.",
+    "2": "Two meiotic divisions give four cells.",
+    "3": "Only oogenesis gives a single gamete."
+   },
+   "solution": {
+    "text": "Two meiotic divisions give four cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Primary oocytes are arrested in",
+   "options": [
+    "metaphase of meiosis II",
+    "prophase of meiosis I",
+    "anaphase of meiosis II",
+    "telophase of mitosis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is where the secondary oocyte waits.",
+    "1": "From before birth.",
+    "2": "They have not yet reached the second division.",
+    "3": "They are in meiosis at this stage."
+   },
+   "solution": {
+    "text": "From before birth.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Spermatogenesis takes place in the",
+   "options": [
+    "prostate",
+    "seminal vesicles",
+    "seminiferous tubules",
+    "epididymis"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It adds fluid to semen.",
+    "1": "They secrete much of the seminal fluid.",
+    "2": "From puberty onwards.",
+    "3": "Sperm mature and are stored there."
+   },
+   "solution": {
+    "text": "From puberty onwards.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The hormone that mainly stimulates follicle growth early in the cycle is",
+   "options": [
+    "follicle stimulating hormone",
+    "oxytocin",
+    "insulin",
+    "thyroxine"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Released by the anterior pituitary.",
+    "1": "It acts in labour and milk ejection.",
+    "2": "It controls blood glucose levels.",
+    "3": "It regulates the metabolic rate."
+   },
+   "solution": {
+    "text": "Released by the anterior pituitary.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "After ovulation the empty follicle becomes the",
+   "options": [
+    "zona pellucida",
+    "corpus luteum",
+    "morula",
+    "decidua"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the coat around the oocyte.",
+    "1": "It secretes progesterone.",
+    "2": "That is an early stage of the embryo.",
+    "3": "That is the changed lining of the uterus."
+   },
+   "solution": {
+    "text": "It secretes progesterone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The secretory phase of the endometrium is driven mainly by",
+   "options": [
+    "progesterone",
+    "adrenaline",
+    "testosterone",
+    "FSH"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "From the corpus luteum.",
+    "1": "It has no role in this change.",
+    "2": "It does not drive this phase.",
+    "3": "It acts on the ovary, not mainly the lining."
+   },
+   "solution": {
+    "text": "From the corpus luteum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The hormone detected by pregnancy tests is",
+   "options": [
+    "follicle stimulating hormone",
+    "luteinising hormone",
+    "human chorionic gonadotrophin",
+    "prolactin"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It stimulates follicles, not a pregnancy marker.",
+    "1": "Ovulation kits detect this one.",
+    "2": "Made by the trophoblast.",
+    "3": "It relates to milk production."
+   },
+   "solution": {
+    "text": "Made by the trophoblast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Capacitation is",
+   "options": [
+    "the fusion of the two pronuclei",
+    "a change in sperm in the female tract that allows fertilisation",
+    "the release of an oocyte",
+    "the formation of sperm in the testis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That happens after entry.",
+    "1": "It takes several hours.",
+    "2": "That is called ovulation.",
+    "3": "Making sperm is called spermatogenesis."
+   },
+   "solution": {
+    "text": "It takes several hours.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Polyspermy is prevented mainly by",
+   "options": [
+    "the cortical reaction",
+    "capacitation",
+    "the acrosome reaction",
+    "cleavage"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It changes the zona pellucida.",
+    "1": "It prepares sperm rather than blocking them.",
+    "2": "That helps a sperm get through.",
+    "3": "It begins after fertilisation is over."
+   },
+   "solution": {
+    "text": "It changes the zona pellucida.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The morula is",
+   "options": [
+    "a hollow ball with an inner cell mass",
+    "the fertilised egg",
+    "the three-layered disc",
+    "a solid ball of blastomeres"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the blastocyst.",
+    "1": "That is the zygote.",
+    "2": "That forms in the third week.",
+    "3": "Formed by cleavage."
+   },
+   "solution": {
+    "text": "Formed by cleavage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Implantation normally begins about",
+   "options": [
+    "day 6 after fertilisation",
+    "week 8",
+    "day 1",
+    "week 4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "As a blastocyst.",
+    "1": "Organs are already forming by then.",
+    "2": "The zygote is still in the tube then.",
+    "3": "By then the embryo is well implanted."
+   },
+   "solution": {
+    "text": "As a blastocyst.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The outer invasive layer of the trophoblast is the",
+   "options": [
+    "ectoderm",
+    "hypoblast",
+    "epiblast",
+    "syncytiotrophoblast"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a germ layer of the embryo.",
+    "1": "It is the lower layer of the disc.",
+    "2": "It is part of the embryonic disc.",
+    "3": "It erodes the endometrium."
+   },
+   "solution": {
+    "text": "It erodes the endometrium.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "An ectopic pregnancy most often occurs in the",
+   "options": [
+    "cervix",
+    "uterine tube",
+    "ovary",
+    "vagina"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is a rare site.",
+    "1": "Rupture causes bleeding.",
+    "2": "This is also a rare site.",
+    "3": "Implantation does not normally occur there."
+   },
+   "solution": {
+    "text": "Rupture causes bleeding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The procedure in which one sperm is injected into an oocyte is",
+   "options": [
+    "embryo transfer",
+    "ICSI",
+    "amniocentesis",
+    "intrauterine insemination"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An embryo is placed in the uterus.",
+    "1": "Used for poor sperm counts.",
+    "2": "It samples amniotic fluid.",
+    "3": "Sperm are placed in the uterus."
+   },
+   "solution": {
+    "text": "Used for poor sperm counts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The two layers of the embryonic disc in week two are",
+   "options": [
+    "amnion and chorion",
+    "ectoderm and endoderm only",
+    "epiblast and hypoblast",
+    "cytotrophoblast and syncytiotrophoblast"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "These are fetal membranes.",
+    "1": "These names apply after gastrulation.",
+    "2": "The bilaminar disc.",
+    "3": "These are parts of the trophoblast."
+   },
+   "solution": {
+    "text": "The bilaminar disc.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The first sign of gastrulation is the",
+   "options": [
+    "heart loop",
+    "limb bud",
+    "primitive streak",
+    "neural tube"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Looping happens after folding starts.",
+    "1": "Limb buds appear in week four.",
+    "2": "It appears on the epiblast.",
+    "3": "It forms a little later."
+   },
+   "solution": {
+    "text": "It appears on the epiblast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The notochord mainly",
+   "options": [
+    "becomes the heart",
+    "produces hCG",
+    "forms the gut lining",
+    "signals the overlying ectoderm to form the neural plate"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The heart forms from lateral mesoderm.",
+    "1": "The trophoblast makes that hormone.",
+    "2": "The lining comes from endoderm.",
+    "3": "It defines the midline."
+   },
+   "solution": {
+    "text": "It defines the midline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Somites are blocks of",
+   "options": [
+    "neural crest",
+    "trophoblast",
+    "paraxial mesoderm",
+    "endoderm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "These cells migrate from the folds.",
+    "1": "It forms placental tissue.",
+    "2": "Beside the neural tube.",
+    "3": "It lines the gut and airways."
+   },
+   "solution": {
+    "text": "Beside the neural tube.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "The nervous system develops from",
+   "options": [
+    "yolk sac",
+    "endoderm",
+    "mesoderm",
+    "ectoderm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is an extraembryonic membrane.",
+    "1": "It gives linings of gut and airways.",
+    "2": "It gives muscle, bone and blood.",
+    "3": "Through neurulation."
+   },
+   "solution": {
+    "text": "Through neurulation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The caudal neuropore closes at about",
+   "options": [
+    "day 28",
+    "day 7",
+    "birth",
+    "week 12"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The cranial one closes earlier.",
+    "1": "Implantation is under way then.",
+    "2": "Closure happens in early pregnancy.",
+    "3": "The neural tube has long closed."
+   },
+   "solution": {
+    "text": "The cranial one closes earlier.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Which arises from neural crest cells?",
+   "options": [
+    "Adrenal medulla",
+    "Liver cells",
+    "Adrenal cortex",
+    "Skeletal muscle of limbs"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Also ganglia and pigment cells.",
+    "1": "These come from endoderm.",
+    "2": "It is derived from mesoderm.",
+    "3": "It comes from somites."
+   },
+   "solution": {
+    "text": "Also ganglia and pigment cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Spina bifida results from failure of",
+   "options": [
+    "the palate to fuse",
+    "closure in the lower part of the neural tube",
+    "the cranial neuropore to close",
+    "the gut to rotate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That gives cleft palate.",
+    "1": "With vertebral defects.",
+    "2": "An open cranial end causes anencephaly.",
+    "3": "Faulty gut turning gives malrotation."
+   },
+   "solution": {
+    "text": "With vertebral defects.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Folding of the embryo occurs mainly in the",
+   "options": [
+    "first week",
+    "last trimester",
+    "second week",
+    "fourth week"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Cleavage dominates that week.",
+    "1": "The body form is long established.",
+    "2": "The two-layered disc forms then.",
+    "3": "Disc becomes a cylinder."
+   },
+   "solution": {
+    "text": "Disc becomes a cylinder.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The body cavities come from the",
+   "options": [
+    "neural canal",
+    "chorionic cavity",
+    "intraembryonic coelom",
+    "amniotic cavity"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is inside the neural tube.",
+    "1": "It lies outside the embryo.",
+    "2": "Within lateral plate mesoderm.",
+    "3": "It surrounds the embryo."
+   },
+   "solution": {
+    "text": "Within lateral plate mesoderm.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A congenital diaphragmatic hernia mainly hampers growth of the",
+   "options": [
+    "lungs",
+    "eyes",
+    "kidneys",
+    "limbs"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Abdominal organs take up chest space.",
+    "1": "They are unaffected by the hernia.",
+    "2": "They are not crowded by it.",
+    "3": "Limb growth is not directly affected."
+   },
+   "solution": {
+    "text": "Abdominal organs take up chest space.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which fetal membrane holds the fluid around the fetus?",
+   "options": [
+    "Amnion",
+    "Yolk sac",
+    "Allantois",
+    "Chorion"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It cushions the fetus.",
+    "1": "It makes early blood cells.",
+    "2": "It is linked with the bladder.",
+    "3": "It is the outer membrane with villi."
+   },
+   "solution": {
+    "text": "It cushions the fetus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "A normal umbilical cord contains",
+   "options": [
+    "one artery and one vein",
+    "one artery and two veins",
+    "two arteries and one vein",
+    "two arteries and two veins"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One artery is missing in this.",
+    "1": "The numbers are reversed.",
+    "2": "The vein brings oxygen.",
+    "3": "There is only one vein."
+   },
+   "solution": {
+    "text": "The vein brings oxygen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Maternal and fetal blood in the placenta",
+   "options": [
+    "mix freely in the villi",
+    "never come near each other",
+    "travel in the same vessel",
+    "are normally kept apart by a thin barrier"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mixing does not normally happen.",
+    "1": "Exchange needs them close.",
+    "2": "The circulations are separate.",
+    "3": "Exchange is across it."
+   },
+   "solution": {
+    "text": "Exchange is across it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Which antibody crosses the placenta?",
+   "options": [
+    "IgE",
+    "IgM",
+    "IgG",
+    "IgA"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is linked to allergy.",
+    "1": "It is too large to cross.",
+    "2": "It protects the newborn.",
+    "3": "It reaches the baby mainly in milk."
+   },
+   "solution": {
+    "text": "It protects the newborn.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Too little amniotic fluid is called",
+   "options": [
+    "hydrocephalus",
+    "oligohydramnios",
+    "polyhydramnios",
+    "oedema"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is fluid in the brain.",
+    "1": "Kidney absence is one cause.",
+    "2": "That means too much fluid.",
+    "3": "That is swelling of tissues."
+   },
+   "solution": {
+    "text": "Kidney absence is one cause.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Muscle of the limbs comes mainly from",
+   "options": [
+    "somites",
+    "surface ectoderm",
+    "endoderm",
+    "neural crest"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Cells migrate into the bud.",
+    "1": "It covers the limb.",
+    "2": "It lines internal tubes.",
+    "3": "It gives pigment and ganglia."
+   },
+   "solution": {
+    "text": "Cells migrate into the bud.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Fingers separate from one another by",
+   "options": [
+    "gastrulation",
+    "ossification",
+    "apoptosis",
+    "cell fusion"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That forms the germ layers.",
+    "1": "That turns cartilage into bone.",
+    "2": "Programmed cell death.",
+    "3": "That would join them."
+   },
+   "solution": {
+    "text": "Programmed cell death.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Extra digits are called",
+   "options": [
+    "polydactyly",
+    "amelia",
+    "meromelia",
+    "syndactyly"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Poly means many.",
+    "1": "That means an absent limb.",
+    "2": "That means part of a limb missing.",
+    "3": "That means joined digits."
+   },
+   "solution": {
+    "text": "Poly means many.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The most sensitive period for major structural defects is",
+   "options": [
+    "weeks 20 to 30",
+    "week 1",
+    "the last week",
+    "weeks 3 to 8"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Mainly growth and function.",
+    "1": "Effects are usually all or nothing.",
+    "2": "Organs have already formed.",
+    "3": "Organs are forming."
+   },
+   "solution": {
+    "text": "Organs are forming.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Trisomy 21 causes",
+   "options": [
+    "Turner syndrome",
+    "rubella syndrome",
+    "sickle cell disease",
+    "Down syndrome"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is a missing X chromosome.",
+    "1": "That is caused by a virus.",
+    "2": "That is a single gene disorder.",
+    "3": "An extra chromosome 21."
+   },
+   "solution": {
+    "text": "An extra chromosome 21.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Which infection is a well-known teratogen?",
+   "options": [
+    "Rubella",
+    "Athlete's foot",
+    "Dental caries",
+    "Common cold"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It can harm eyes, ears and heart.",
+    "1": "A skin fungus that does not cross over.",
+    "2": "A local disease of the teeth.",
+    "3": "It is not a known teratogen."
+   },
+   "solution": {
+    "text": "It can harm eyes, ears and heart.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A limb damaged by amniotic bands is an example of",
+   "options": [
+    "a malformation",
+    "a deformation",
+    "a disruption",
+    "a trisomy"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That forms wrongly from the start.",
+    "1": "That is moulding by force.",
+    "2": "A normal part is destroyed.",
+    "3": "That is a chromosome error."
+   },
+   "solution": {
+    "text": "A normal part is destroyed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "The fetal period begins in the",
+   "options": [
+    "third week",
+    "ninth week",
+    "first week",
+    "thirtieth week"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Germ layers are forming then.",
+    "1": "It runs to birth.",
+    "2": "That is early embryonic life.",
+    "3": "It starts much earlier."
+   },
+   "solution": {
+    "text": "It runs to birth.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A baby born before 37 completed weeks is",
+   "options": [
+    "preterm",
+    "term",
+    "stillborn",
+    "post-term"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Defined by gestational age.",
+    "1": "Term begins at 37 weeks.",
+    "2": "That means born dead.",
+    "3": "That is well beyond term."
+   },
+   "solution": {
+    "text": "Defined by gestational age.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Amniocentesis samples",
+   "options": [
+    "umbilical cord after birth",
+    "maternal bone marrow",
+    "amniotic fluid",
+    "chorionic villi"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a test before birth.",
+    "1": "It is not used for this.",
+    "2": "It contains fetal cells.",
+    "3": "That is villus sampling."
+   },
+   "solution": {
+    "text": "It contains fetal cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Preterm babies often have breathing difficulty because of lack of",
+   "options": [
+    "surfactant",
+    "insulin",
+    "bile",
+    "haemoglobin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It lowers surface tension.",
+    "1": "It controls blood glucose.",
+    "2": "Bile helps fat digestion.",
+    "3": "That is not the usual reason."
+   },
+   "solution": {
+    "text": "It lowers surface tension.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The first organ system to function is the",
+   "options": [
+    "digestive system",
+    "cardiovascular system",
+    "respiratory system",
+    "genital system"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It takes food only after birth.",
+    "1": "The heart beats in week four.",
+    "2": "It works fully after birth.",
+    "3": "It functions much later."
+   },
+   "solution": {
+    "text": "The heart beats in week four.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "The heart tube normally loops to the",
+   "options": [
+    "left",
+    "back only, with no sideways turn",
+    "head end only",
+    "right"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That gives abnormal looping.",
+    "1": "The loop does turn to the right.",
+    "2": "The ventricle moves down and right.",
+    "3": "This positions the chambers."
+   },
+   "solution": {
+    "text": "This positions the chambers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "The ductus arteriosus connects the",
+   "options": [
+    "pulmonary trunk and aorta",
+    "two atria",
+    "umbilical vein and vena cava",
+    "two ventricles"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Bypassing the lungs.",
+    "1": "That is the foramen ovale.",
+    "2": "That is the ductus venosus.",
+    "3": "A gap there is a septal defect."
+   },
+   "solution": {
+    "text": "Bypassing the lungs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The foramen ovale closes after birth mainly because",
+   "options": [
+    "the heart stops briefly",
+    "the cord grows longer",
+    "left atrial pressure rises",
+    "right atrial pressure rises"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The heart keeps beating.",
+    "1": "The cord is clamped.",
+    "2": "Lungs open and placenta is removed.",
+    "3": "Right atrial pressure actually falls."
+   },
+   "solution": {
+    "text": "Lungs open and placenta is removed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Which is part of tetralogy of Fallot?",
+   "options": [
+    "Coarctation of the aorta",
+    "Atrial septal defect",
+    "Patent foramen ovale",
+    "Pulmonary stenosis"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a separate defect.",
+    "1": "It is not one of the four.",
+    "2": "It is not one of the four.",
+    "3": "With septal defect, overriding aorta and thick right ventricle."
+   },
+   "solution": {
+    "text": "With septal defect, overriding aorta and thick right ventricle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The lung bud arises from the",
+   "options": [
+    "mesonephros",
+    "foregut",
+    "neural tube",
+    "hindgut"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is an early kidney.",
+    "1": "In week four.",
+    "2": "It gives the nervous system.",
+    "3": "It gives the lower bowel."
+   },
+   "solution": {
+    "text": "In week four.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Tracheo-oesophageal fistula results from incomplete",
+   "options": [
+    "closure of the neural tube",
+    "fusion of the palate",
+    "rotation of the midgut",
+    "separation of the trachea from the oesophagus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That gives spina bifida.",
+    "1": "That gives cleft palate.",
+    "2": "Faulty gut turning gives malrotation.",
+    "3": "A faulty septum."
+   },
+   "solution": {
+    "text": "A faulty septum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "The midgut is supplied by the",
+   "options": [
+    "renal artery",
+    "inferior mesenteric artery",
+    "superior mesenteric artery",
+    "coeliac trunk"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It supplies the kidneys.",
+    "1": "It supplies the hindgut.",
+    "2": "Each region has its artery.",
+    "3": "It supplies the foregut."
+   },
+   "solution": {
+    "text": "Each region has its artery.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "The midgut rotates in total",
+   "options": [
+    "180 degrees clockwise",
+    "270 degrees anticlockwise",
+    "90 degrees clockwise",
+    "360 degrees clockwise"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It turns anticlockwise instead.",
+    "1": "Around the superior mesenteric artery.",
+    "2": "The amount and direction are wrong.",
+    "3": "It does not make a full clockwise turn."
+   },
+   "solution": {
+    "text": "Around the superior mesenteric artery.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "The permanent kidney is the",
+   "options": [
+    "metanephros",
+    "allantois",
+    "mesonephros",
+    "pronephros"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It begins in week five.",
+    "1": "It is a fetal membrane.",
+    "2": "It works only briefly.",
+    "3": "It is rudimentary and disappears."
+   },
+   "solution": {
+    "text": "It begins in week five.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "The gene that starts testis development is",
+   "options": [
+    "SOX on the X only",
+    "haemoglobin beta",
+    "SRY",
+    "insulin"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The testis switch is on the Y.",
+    "1": "It codes for a blood protein.",
+    "2": "On the Y chromosome.",
+    "3": "It codes for a hormone."
+   },
+   "solution": {
+    "text": "On the Y chromosome.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The uterus develops from the",
+   "options": [
+    "paramesonephric ducts",
+    "mesonephric ducts",
+    "ureteric buds",
+    "yolk sac"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Also the uterine tubes.",
+    "1": "These serve the male.",
+    "2": "They form the ureters.",
+    "3": "It is a membrane."
+   },
+   "solution": {
+    "text": "Also the uterine tubes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Anti-Mullerian hormone is secreted by",
+   "options": [
+    "Leydig cells",
+    "granulosa cells of the embryo's ovary",
+    "Sertoli cells",
+    "adrenal medulla"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Leydig cells secrete testosterone instead.",
+    "1": "They do not act in the male embryo.",
+    "2": "It removes the female ducts.",
+    "3": "The adrenal medulla secretes adrenaline."
+   },
+   "solution": {
+    "text": "It removes the female ducts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Undescended testis is called",
+   "options": [
+    "hypospadias",
+    "cryptorchidism",
+    "hydrocele",
+    "phimosis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a urethral opening defect.",
+    "1": "It affects fertility.",
+    "2": "That is fluid around the testis.",
+    "3": "That is a tight foreskin."
+   },
+   "solution": {
+    "text": "It affects fertility.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "The dermis comes mainly from",
+   "options": [
+    "surface ectoderm",
+    "mesoderm",
+    "trophoblast",
+    "endoderm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That forms the epidermis.",
+    "1": "The epidermis is ectodermal.",
+    "2": "It forms placental tissue.",
+    "3": "It does not form skin layers."
+   },
+   "solution": {
+    "text": "The epidermis is ectodermal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The thyroid gland begins as a downgrowth from the",
+   "options": [
+    "neural tube",
+    "roof of the mouth",
+    "floor of the pharynx",
+    "hindgut"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That gives the posterior pituitary.",
+    "1": "That gives the anterior pituitary.",
+    "2": "It descends to the neck.",
+    "3": "It gives the lower bowel."
+   },
+   "solution": {
+    "text": "It descends to the neck.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The thymus develops mainly from the",
+   "options": [
+    "third pharyngeal pouch",
+    "neural plate",
+    "first pharyngeal pouch",
+    "spleen bud"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "T cells mature there.",
+    "1": "It forms the nervous system.",
+    "2": "It forms the ear cavity.",
+    "3": "The spleen is separate."
+   },
+   "solution": {
+    "text": "T cells mature there.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Hirschsprung disease is due to missing",
+   "options": [
+    "villi in the stomach",
+    "lining cells of the oesophagus",
+    "nerve cells in part of the bowel wall",
+    "bile ducts"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The stomach has no villi.",
+    "1": "It is not the cause.",
+    "2": "From neural crest.",
+    "3": "That is biliary atresia."
+   },
+   "solution": {
+    "text": "From neural crest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "The first blood cells of the embryo are made in the",
+   "options": [
+    "brain",
+    "yolk sac",
+    "thymus",
+    "bone marrow"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It does not make blood.",
+    "1": "Later the liver and marrow.",
+    "2": "It matures T cells.",
+    "3": "It takes over later."
+   },
+   "solution": {
+    "text": "Later the liver and marrow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q62",
+   "type": "written",
+   "prompt": "Compare spermatogenesis and oogenesis.",
+   "marks": 10,
+   "rubric": "Timing (puberty onwards versus before birth with arrests), number of gametes (four versus one plus polar bodies), site (testis versus ovary), continuity through life.",
+   "solution": {
+    "text": "Timing (puberty onwards versus before birth with arrests), number of gametes (four versus one plus polar bodies), site (testis versus ovary), continuity through life.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe fertilisation and state its results.",
+   "marks": 12,
+   "rubric": "Capacitation, passing corona radiata, acrosome reaction through zona, membrane fusion, cortical block, completion of meiosis II, pronuclei. Results: diploid number, variation, sex determination, start of cleavage.",
+   "solution": {
+    "text": "Capacitation, passing corona radiata, acrosome reaction through zona, membrane fusion, cortical block, completion of meiosis II, pronuclei. Results: diploid number, variation, sex determination, start of cleavage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q64",
+   "type": "written",
+   "prompt": "Describe gastrulation and name two derivatives of each germ layer.",
+   "marks": 12,
+   "rubric": "Primitive streak, migration of epiblast cells, three layers. Ectoderm: nervous system, epidermis. Mesoderm: muscle, bone. Endoderm: gut lining, liver.",
+   "solution": {
+    "text": "Primitive streak, migration of epiblast cells, three layers. Ectoderm: nervous system, epidermis. Mesoderm: muscle, bone. Endoderm: gut lining, liver.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q65",
+   "type": "written",
+   "prompt": "Outline the structure and functions of the placenta.",
+   "marks": 10,
+   "rubric": "Fetal chorion and villi, maternal decidua basalis, barrier; exchange of gases, nutrients and wastes; antibodies; hormones.",
+   "solution": {
+    "text": "Fetal chorion and villi, maternal decidua basalis, barrier; exchange of gases, nutrients and wastes; antibodies; hormones.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain critical periods and give three teratogens.",
+   "marks": 10,
+   "rubric": "Effect depends on timing; weeks three to eight most sensitive. Examples: rubella, alcohol, isotretinoin, thalidomide, radiation.",
+   "solution": {
+    "text": "Effect depends on timing; weeks three to eight most sensitive. Examples: rubella, alcohol, isotretinoin, thalidomide, radiation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ana-203-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe the fetal circulation and the changes at birth.",
+   "marks": 12,
+   "rubric": "Umbilical vein, ductus venosus, foramen ovale, ductus arteriosus, umbilical arteries; lungs expand, pressures change, shunts close.",
+   "solution": {
+    "text": "Umbilical vein, ductus venosus, foramen ovale, ductus arteriosus, umbilical arteries; lungs expand, pressures change, shunts close.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
