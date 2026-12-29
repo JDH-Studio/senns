@@ -1,0 +1,1796 @@
+[
+ {
+  "logical_key": "mth102-m3-l1-20261228",
+  "course_code": "MTH 102",
+  "module_position": 3,
+  "module_title": "Functions, limits and continuity",
+  "lesson_position": 1,
+  "title": "Domain, range and composite functions",
+  "objective": "Find where a function is defined and combine functions.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Domain and range"
+   },
+   {
+    "type": "paragraph",
+    "text": "The domain is the set of allowed inputs. The range is the set of outputs. We cannot divide by zero, or take the square root of a negative number when working with real numbers."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Composite functions"
+   },
+   {
+    "type": "paragraph",
+    "text": "(f∘g)(x) means f(g(x)): do g first, then f."
+   },
+   {
+    "type": "worked_example",
+    "title": "Domain",
+    "problem": "Find the domain of f(x) = √(x − 3).",
+    "steps": [
+     {
+      "calculation": "x-3\\ge 0",
+      "explanation": "The inside must not be negative."
+     },
+     {
+      "calculation": "x\\ge 3",
+      "explanation": "So this is the domain."
+     }
+    ],
+    "answer": "x\\ge 3"
+   },
+   {
+    "type": "worked_example",
+    "title": "Composite",
+    "problem": "If f(x) = x² and g(x) = 2x + 1, find f(g(x)).",
+    "steps": [
+     {
+      "calculation": "(2x+1)^{2}=4x^{2}+4x+1",
+      "explanation": "Put g into f."
+     }
+    ],
+    "answer": "4x^{2}+4x+1"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order matters",
+    "text": "g(f(x)) would be 2x² + 1, which is different."
+   },
+   {
+    "type": "checkpoint",
+    "question": "What is the domain of f(x) = 1/(x − 5)?",
+    "options": [
+     "x > 5",
+     "all real x except 5",
+     "x ≥ 0",
+     "only x = 5"
+    ],
+    "correct_index": 1,
+    "explanation": "Only x = 5 makes the bottom zero.",
+    "option_explanations": {
+     "0": "Values below 5 are allowed.",
+     "1": "Only x = 5 makes the bottom zero.",
+     "2": "Negative x is fine.",
+     "3": "That is the one value excluded."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Check what is not allowed, and apply composites from the inside out."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the domain?",
+    "back": "The set of inputs.",
+    "tag": "focus"
+   },
+   {
+    "front": "What is the range?",
+    "back": "The set of outputs.",
+    "tag": "focus"
+   },
+   {
+    "front": "f(g(x)) means?",
+    "back": "g first, then f.",
+    "tag": "focus"
+   },
+   {
+    "front": "Domain of √x?",
+    "back": "x ≥ 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Domain of 1/x?",
+    "back": "All x except 0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m3-l2-20261228",
+  "course_code": "MTH 102",
+  "module_position": 3,
+  "module_title": "Functions, limits and continuity",
+  "lesson_position": 2,
+  "title": "Limits and one-sided limits",
+  "objective": "Evaluate limits by factorising and decide when a limit exists.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Idea"
+   },
+   {
+    "type": "paragraph",
+    "text": "The limit of f(x) as x approaches a is the value f(x) gets close to, even if f(a) is not defined."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Existence"
+   },
+   {
+    "type": "paragraph",
+    "text": "The limit exists only if the left-hand and right-hand limits are equal."
+   },
+   {
+    "type": "worked_example",
+    "title": "Factorise first",
+    "problem": "Find the limit of (x² − 4)/(x − 2) as x → 2.",
+    "steps": [
+     {
+      "calculation": "\\frac{(x-2)(x+2)}{x-2}=x+2",
+      "explanation": "Cancel, for x ≠ 2."
+     },
+     {
+      "calculation": "2+2=4",
+      "explanation": "Substitute."
+     }
+    ],
+    "answer": "4"
+   },
+   {
+    "type": "worked_example",
+    "title": "Large x",
+    "problem": "Find the limit of (3x² + 1)/(x² + 5) as x → ∞.",
+    "steps": [
+     {
+      "calculation": "\\frac{3+1/x^{2}}{1+5/x^{2}}\\to 3",
+      "explanation": "Divide by the highest power."
+     }
+    ],
+    "answer": "3"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "A standard limit",
+    "text": "As x → 0, (sin x)/x → 1 when x is in radians."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The limit of |x|/x as x → 0",
+    "options": [
+     "is 1",
+     "does not exist",
+     "is 0",
+     "is −1"
+    ],
+    "correct_index": 1,
+    "explanation": "Left gives −1 and right gives 1.",
+    "option_explanations": {
+     "0": "Only from the right.",
+     "1": "Left gives −1 and right gives 1.",
+     "2": "Neither side gives 0.",
+     "3": "Only from the left."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Try substituting; if you get 0/0, simplify first."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "When does a limit exist?",
+    "back": "When both sides agree.",
+    "tag": "focus"
+   },
+   {
+    "front": "0/0 means?",
+    "back": "Simplify first.",
+    "tag": "focus"
+   },
+   {
+    "front": "Limit of sin x/x at 0?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Limit of 1/x as x → ∞?",
+    "back": "0.",
+    "tag": "focus"
+   },
+   {
+    "front": "Must f(a) exist for a limit?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m3-l3-20261228",
+  "course_code": "MTH 102",
+  "module_position": 3,
+  "module_title": "Functions, limits and continuity",
+  "lesson_position": 3,
+  "title": "Continuity",
+  "objective": "Test whether a function is continuous at a point.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three conditions"
+   },
+   {
+    "type": "list",
+    "items": [
+     "f(a) is defined.",
+     "The limit of f(x) as x → a exists.",
+     "The limit equals f(a)."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "A function is continuous if you can draw its graph there without lifting your pen. Polynomials are continuous everywhere."
+   },
+   {
+    "type": "worked_example",
+    "title": "Fill the gap",
+    "problem": "f(x) = (x² − 9)/(x − 3) for x ≠ 3 and f(3) = k. Find k for continuity.",
+    "steps": [
+     {
+      "calculation": "\\lim_{x\\to 3}(x+3)=6",
+      "explanation": "Simplify and take the limit."
+     }
+    ],
+    "answer": "k=6"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "A jump",
+    "text": "A parking fee that jumps at each hour is not continuous at those hours."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which function is not continuous at x = 0?",
+    "options": [
+     "x²",
+     "1/x",
+     "x + 5",
+     "cos x"
+    ],
+    "correct_index": 1,
+    "explanation": "It is not defined at 0.",
+    "option_explanations": {
+     "0": "A polynomial.",
+     "1": "It is not defined at 0.",
+     "2": "A polynomial.",
+     "3": "Continuous everywhere."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Value, limit, and equality of the two."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three conditions?",
+    "back": "f(a) defined, limit exists, equal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Are polynomials continuous?",
+    "back": "Yes.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is 1/x continuous at 0?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "A jump means?",
+    "back": "Discontinuity.",
+    "tag": "focus"
+   },
+   {
+    "front": "What does removable discontinuity need?",
+    "back": "Redefine f(a) as the limit.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m4-l1-20261228",
+  "course_code": "MTH 102",
+  "module_position": 4,
+  "module_title": "Techniques of differentiation",
+  "lesson_position": 1,
+  "title": "Differentiation from first principles",
+  "objective": "Define the derivative as a limit and use it.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definition"
+   },
+   {
+    "type": "equation",
+    "expression": "f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}",
+    "reading": "The slope of the tangent, or the rate of change."
+   },
+   {
+    "type": "worked_example",
+    "title": "Square",
+    "problem": "Differentiate x² from first principles.",
+    "steps": [
+     {
+      "calculation": "\\frac{(x+h)^{2}-x^{2}}{h}=2x+h",
+      "explanation": "Expand and cancel."
+     },
+     {
+      "calculation": "\\lim_{h\\to 0}(2x+h)=2x",
+      "explanation": "Take the limit."
+     }
+    ],
+    "answer": "2x"
+   },
+   {
+    "type": "paragraph",
+    "text": "If s is displacement, ds/dt is velocity and dv/dt is acceleration."
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Not always possible",
+    "text": "|x| is continuous at 0 but has no derivative there, because the slopes from the two sides differ."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The derivative of a function at a point gives",
+    "options": [
+     "the area under the graph",
+     "the slope of the tangent",
+     "the y-intercept",
+     "the maximum value"
+    ],
+    "correct_index": 1,
+    "explanation": "By definition.",
+    "option_explanations": {
+     "0": "That is integration.",
+     "1": "By definition.",
+     "2": "No.",
+     "3": "No."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The derivative is the limit of the average rate of change."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Definition of f'(x)?",
+    "back": "Limit of (f(x+h) − f(x))/h.",
+    "tag": "focus"
+   },
+   {
+    "front": "Geometric meaning?",
+    "back": "Slope of the tangent.",
+    "tag": "focus"
+   },
+   {
+    "front": "ds/dt is?",
+    "back": "Velocity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is |x| differentiable at 0?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Derivative of x² ?",
+    "back": "2x.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m4-l2-20261228",
+  "course_code": "MTH 102",
+  "module_position": 4,
+  "module_title": "Techniques of differentiation",
+  "lesson_position": 2,
+  "title": "Product and quotient rules",
+  "objective": "Differentiate products and quotients of functions.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rules"
+   },
+   {
+    "type": "equation",
+    "expression": "(uv)'=u'v+uv'",
+    "reading": "Product rule."
+   },
+   {
+    "type": "equation",
+    "expression": "\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^{2}}",
+    "reading": "Quotient rule."
+   },
+   {
+    "type": "worked_example",
+    "title": "Product",
+    "problem": "Differentiate x² sin x.",
+    "steps": [
+     {
+      "calculation": "u=x^{2},\\ v=\\sin x",
+      "explanation": "Choose the parts."
+     }
+    ],
+    "answer": "2x\\sin x+x^{2}\\cos x"
+   },
+   {
+    "type": "worked_example",
+    "title": "Quotient",
+    "problem": "Differentiate x/(x + 1).",
+    "steps": [
+     {
+      "calculation": "\\frac{1\\times(x+1)-x\\times 1}{(x+1)^{2}}=\\frac{1}{(x+1)^{2}}",
+      "explanation": "Apply the rule."
+     }
+    ],
+    "answer": "\\frac{1}{(x+1)^{2}}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order",
+    "text": "In the quotient rule, start with the derivative of the top."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The derivative of x·eˣ is",
+    "options": [
+     "eˣ",
+     "eˣ + x eˣ",
+     "x eˣ",
+     "1·eˣ·x²"
+    ],
+    "correct_index": 1,
+    "explanation": "u'v + uv'.",
+    "option_explanations": {
+     "0": "Product rule needed.",
+     "1": "u'v + uv'.",
+     "2": "One term missing.",
+     "3": "Wrong."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Product: u'v + uv'. Quotient: (u'v − uv')/v²."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Product rule?",
+    "back": "u'v + uv'.",
+    "tag": "focus"
+   },
+   {
+    "front": "Quotient rule?",
+    "back": "(u'v − uv')/v².",
+    "tag": "focus"
+   },
+   {
+    "front": "Derivative of x sin x?",
+    "back": "sin x + x cos x.",
+    "tag": "focus"
+   },
+   {
+    "front": "Derivative of x/(x+1)?",
+    "back": "1/(x+1)².",
+    "tag": "focus"
+   },
+   {
+    "front": "Which part first in quotient rule?",
+    "back": "Derivative of the top.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m4-l3-20261228",
+  "course_code": "MTH 102",
+  "module_position": 4,
+  "module_title": "Techniques of differentiation",
+  "lesson_position": 3,
+  "title": "The chain rule",
+  "objective": "Differentiate functions inside functions.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Rule"
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{dy}{dx}=\\frac{dy}{du}\\times\\frac{du}{dx}",
+    "reading": "u is the inside function."
+   },
+   {
+    "type": "worked_example",
+    "title": "Power of a bracket",
+    "problem": "Differentiate (3x + 1)⁵.",
+    "steps": [
+     {
+      "calculation": "5(3x+1)^{4}\\times 3",
+      "explanation": "Outside then inside."
+     },
+     {
+      "calculation": "15(3x+1)^{4}",
+      "explanation": "Multiply."
+     }
+    ],
+    "answer": "15(3x+1)^{4}"
+   },
+   {
+    "type": "worked_example",
+    "title": "Sine",
+    "problem": "Differentiate sin(x²).",
+    "steps": [
+     {
+      "calculation": "\\cos(x^{2})\\times 2x",
+      "explanation": "Derivative of the outside times derivative of x²."
+     }
+    ],
+    "answer": "2x\\cos(x^{2})"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Say it aloud",
+    "text": "Differentiate the outside, keep the inside, then multiply by the derivative of the inside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The derivative of e^(2x) is",
+    "options": [
+     "e^(2x)",
+     "2e^(2x)",
+     "2x e^(2x)",
+     "e^(2x)/2"
+    ],
+    "correct_index": 1,
+    "explanation": "Chain rule.",
+    "option_explanations": {
+     "0": "The inside has derivative 2.",
+     "1": "Chain rule.",
+     "2": "Wrong.",
+     "3": "That is the integral."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Multiply the outside derivative by the inside derivative."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Chain rule?",
+    "back": "dy/du × du/dx.",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx of (2x+1)³?",
+    "back": "6(2x+1)².",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx of sin 3x?",
+    "back": "3 cos 3x.",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx of e^(5x)?",
+    "back": "5e^(5x).",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx of ln(x²)?",
+    "back": "2/x.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m4-l4-20261228",
+  "course_code": "MTH 102",
+  "module_position": 4,
+  "module_title": "Techniques of differentiation",
+  "lesson_position": 4,
+  "title": "Trigonometric, exponential and logarithmic derivatives",
+  "objective": "Use standard derivatives, including implicit differentiation.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Standard results"
+   },
+   {
+    "type": "list",
+    "items": [
+     "d(sin x)/dx = cos x.",
+     "d(cos x)/dx = −sin x.",
+     "d(tan x)/dx = sec² x.",
+     "d(eˣ)/dx = eˣ.",
+     "d(ln x)/dx = 1/x, for x > 0."
+    ]
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Implicit differentiation"
+   },
+   {
+    "type": "paragraph",
+    "text": "When y is not given alone, differentiate both sides with respect to x, remembering that y depends on x."
+   },
+   {
+    "type": "worked_example",
+    "title": "Circle",
+    "problem": "Find dy/dx for x² + y² = 25.",
+    "steps": [
+     {
+      "calculation": "2x+2y\\frac{dy}{dx}=0",
+      "explanation": "Differentiate term by term."
+     }
+    ],
+    "answer": "\\frac{dy}{dx}=-\\frac{x}{y}"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Radians",
+    "text": "These trigonometric results hold only when x is in radians."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The derivative of cos x is",
+    "options": [
+     "sin x",
+     "−sin x",
+     "−cos x",
+     "sec² x"
+    ],
+    "correct_index": 1,
+    "explanation": "Standard result.",
+    "option_explanations": {
+     "0": "Sign missing.",
+     "1": "Standard result.",
+     "2": "Wrong.",
+     "3": "That is tan."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Learn the five results and use the chain rule with them."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "d/dx sin x?",
+    "back": "cos x.",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx tan x?",
+    "back": "sec² x.",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx ln x?",
+    "back": "1/x.",
+    "tag": "focus"
+   },
+   {
+    "front": "d/dx eˣ?",
+    "back": "eˣ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Implicit: d(y²)/dx?",
+    "back": "2y dy/dx.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m5-l1-20261228",
+  "course_code": "MTH 102",
+  "module_position": 5,
+  "module_title": "Using derivatives",
+  "lesson_position": 1,
+  "title": "Tangents, normals and rates of change",
+  "objective": "Find equations of tangents and normals and solve rate problems.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tangent and normal"
+   },
+   {
+    "type": "paragraph",
+    "text": "The gradient of the tangent at x = a is f'(a). The normal is at right angles, so its gradient is −1/f'(a)."
+   },
+   {
+    "type": "equation",
+    "expression": "y-y_1=m(x-x_1)",
+    "reading": "Line through (x₁, y₁) with gradient m."
+   },
+   {
+    "type": "worked_example",
+    "title": "Tangent",
+    "problem": "Find the tangent to y = x² at x = 3.",
+    "steps": [
+     {
+      "calculation": "y'=2x=6",
+      "explanation": "Gradient."
+     },
+     {
+      "calculation": "y-9=6(x-3)",
+      "explanation": "Use the point (3, 9)."
+     }
+    ],
+    "answer": "y=6x-9"
+   },
+   {
+    "type": "worked_example",
+    "title": "Rate",
+    "problem": "A circle's radius grows at 2 cm/s. Find the rate of change of area when r = 5 cm.",
+    "steps": [
+     {
+      "calculation": "\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}",
+      "explanation": "Chain rule."
+     },
+     {
+      "calculation": "2\\pi\\times 5\\times 2=20\\pi",
+      "explanation": "In cm²/s."
+     }
+    ],
+    "answer": "20\\pi\\ \\mathrm{cm^{2}\\,s^{-1}}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check the normal",
+    "text": "The product of the two gradients is −1 when neither line is vertical."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If the tangent's gradient is 4, the normal's gradient is",
+    "options": [
+     "4",
+     "−1/4",
+     "1/4",
+     "−4"
+    ],
+    "correct_index": 1,
+    "explanation": "Negative reciprocal.",
+    "option_explanations": {
+     "0": "Same line direction.",
+     "1": "Negative reciprocal.",
+     "2": "Sign wrong.",
+     "3": "Not the reciprocal."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tangent gradient f'(a), normal −1/f'(a)."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Tangent gradient?",
+    "back": "f'(a).",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal gradient?",
+    "back": "−1/f'(a).",
+    "tag": "focus"
+   },
+   {
+    "front": "Line formula?",
+    "back": "y − y1 = m(x − x1).",
+    "tag": "focus"
+   },
+   {
+    "front": "Rate of area of a circle?",
+    "back": "2πr dr/dt.",
+    "tag": "focus"
+   },
+   {
+    "front": "Tangent to y = x² at 0?",
+    "back": "y = 0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m5-l2-20261228",
+  "course_code": "MTH 102",
+  "module_position": 5,
+  "module_title": "Using derivatives",
+  "lesson_position": 2,
+  "title": "Maxima, minima and curve sketching",
+  "objective": "Use derivatives to find turning points and sketch curves.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stationary points"
+   },
+   {
+    "type": "paragraph",
+    "text": "A stationary point has f'(x) = 0. Then f''(x) > 0 means a minimum, f''(x) < 0 means a maximum. If f''(x) = 0, check the sign of f' on both sides."
+   },
+   {
+    "type": "paragraph",
+    "text": "A point of inflection is where the curve changes from bending one way to the other."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sketching"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Find where it meets the axes.",
+     "Find stationary points and their nature.",
+     "Look at large positive and negative x."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Cubic",
+    "problem": "Find the turning points of y = x³ − 3x.",
+    "steps": [
+     {
+      "calculation": "y'=3x^{2}-3=0",
+      "explanation": "So x = ±1."
+     },
+     {
+      "calculation": "y''=6x",
+      "explanation": "Positive at 1, negative at −1."
+     }
+    ],
+    "answer": "\\text{min}\\ (1,-2),\\ \\text{max}\\ (-1,2)"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Best size",
+    "text": "A trader can use a turning point to find the output that gives the most profit."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At x = 2, f'(2) = 0 and f''(2) = 5. The point is",
+    "options": [
+     "a maximum",
+     "a minimum",
+     "an inflection",
+     "not stationary"
+    ],
+    "correct_index": 1,
+    "explanation": "The curve bends upward.",
+    "option_explanations": {
+     "0": "f'' positive.",
+     "1": "The curve bends upward.",
+     "2": "f'' is not zero.",
+     "3": "f' = 0."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Set f' = 0, then use f''."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Stationary point?",
+    "back": "f'(x) = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "f'' > 0 means?",
+    "back": "Minimum.",
+    "tag": "focus"
+   },
+   {
+    "front": "f'' < 0 means?",
+    "back": "Maximum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Point of inflection?",
+    "back": "Change of bending.",
+    "tag": "focus"
+   },
+   {
+    "front": "First step in sketching?",
+    "back": "Find intercepts.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m6-l1-20261228",
+  "course_code": "MTH 102",
+  "module_position": 6,
+  "module_title": "Integration",
+  "lesson_position": 1,
+  "title": "The integral as anti-derivative",
+  "objective": "Find indefinite integrals using standard rules.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reverse of differentiation"
+   },
+   {
+    "type": "paragraph",
+    "text": "If F'(x) = f(x), then the integral of f is F(x) + C, where C is any constant."
+   },
+   {
+    "type": "equation",
+    "expression": "\\int x^{n}\\,dx=\\frac{x^{n+1}}{n+1}+C,\\ n\\neq -1;\\quad \\int\\frac{1}{x}dx=\\ln|x|+C",
+    "reading": "The power rule, and the special case of one over x."
+   },
+   {
+    "type": "list",
+    "items": [
+     "∫cos x dx = sin x + C.",
+     "∫sin x dx = −cos x + C.",
+     "∫eˣ dx = eˣ + C."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Polynomial",
+    "problem": "Integrate 3x² + 4x.",
+    "steps": [
+     {
+      "calculation": "x^{3}+2x^{2}+C",
+      "explanation": "Raise each power by one and divide."
+     }
+    ],
+    "answer": "x^{3}+2x^{2}+C"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check",
+    "text": "Differentiate your answer; you should get the original function."
+   },
+   {
+    "type": "checkpoint",
+    "question": "∫x⁴ dx equals",
+    "options": [
+     "4x³ + C",
+     "x⁵/5 + C",
+     "x⁵ + C",
+     "x³/3 + C"
+    ],
+    "correct_index": 1,
+    "explanation": "Power up, then divide.",
+    "option_explanations": {
+     "0": "That differentiates.",
+     "1": "Power up, then divide.",
+     "2": "Divide by 5.",
+     "3": "Power goes up."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Integration reverses differentiation, with a constant added."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "∫x dx?",
+    "back": "x²/2 + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫1/x dx?",
+    "back": "ln|x| + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫cos x dx?",
+    "back": "sin x + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫sin x dx?",
+    "back": "−cos x + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why +C?",
+    "back": "Constants differentiate to zero.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m6-l2-20261228",
+  "course_code": "MTH 102",
+  "module_position": 6,
+  "module_title": "Integration",
+  "lesson_position": 2,
+  "title": "Definite integrals",
+  "objective": "Evaluate definite integrals and use their properties.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fundamental theorem"
+   },
+   {
+    "type": "equation",
+    "expression": "\\int_{a}^{b}f(x)\\,dx=F(b)-F(a)",
+    "reading": "F is any anti-derivative."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Swapping limits changes the sign.",
+     "If a = b the integral is zero.",
+     "∫ from a to b plus ∫ from b to c equals ∫ from a to c."
+    ]
+   },
+   {
+    "type": "worked_example",
+    "title": "Evaluate",
+    "problem": "Evaluate ∫ from 1 to 3 of 2x dx.",
+    "steps": [
+     {
+      "calculation": "\\left[x^{2}\\right]_{1}^{3}=9-1",
+      "explanation": "Upper minus lower."
+     }
+    ],
+    "answer": "8"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Below the axis",
+    "text": "Area below the x-axis gives a negative integral. For total area, take each part's size."
+   },
+   {
+    "type": "checkpoint",
+    "question": "∫ from 0 to 2 of 3x² dx equals",
+    "options": [
+     "12",
+     "8",
+     "6",
+     "4"
+    ],
+    "correct_index": 1,
+    "explanation": "x³ from 0 to 2.",
+    "option_explanations": {
+     "0": "Wrong.",
+     "1": "x³ from 0 to 2.",
+     "2": "Wrong.",
+     "3": "Wrong."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Find F, then F(b) − F(a)."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Fundamental theorem?",
+    "back": "F(b) − F(a).",
+    "tag": "focus"
+   },
+   {
+    "front": "Swapping limits?",
+    "back": "Changes sign.",
+    "tag": "focus"
+   },
+   {
+    "front": "Equal limits?",
+    "back": "Zero.",
+    "tag": "focus"
+   },
+   {
+    "front": "Do we add C?",
+    "back": "It cancels.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫₀¹ x dx?",
+    "back": "1/2.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m6-l3-20261228",
+  "course_code": "MTH 102",
+  "module_position": 6,
+  "module_title": "Integration",
+  "lesson_position": 3,
+  "title": "Substitution and integration by parts",
+  "objective": "Use two standard methods of integration.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Substitution"
+   },
+   {
+    "type": "paragraph",
+    "text": "Set u equal to an inside function and change dx as well."
+   },
+   {
+    "type": "worked_example",
+    "title": "Substitution",
+    "problem": "Find ∫2x(x² + 1)³ dx.",
+    "steps": [
+     {
+      "calculation": "u=x^{2}+1,\\ du=2x\\,dx",
+      "explanation": "Choose u."
+     },
+     {
+      "calculation": "\\int u^{3}\\,du=\\frac{u^{4}}{4}+C",
+      "explanation": "Integrate."
+     }
+    ],
+    "answer": "\\frac{(x^{2}+1)^{4}}{4}+C"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "By parts"
+   },
+   {
+    "type": "equation",
+    "expression": "\\int u\\,dv=uv-\\int v\\,du",
+    "reading": "Choose u and dv, then find du and v."
+   },
+   {
+    "type": "worked_example",
+    "title": "Parts",
+    "problem": "Find ∫x eˣ dx.",
+    "steps": [
+     {
+      "calculation": "u=x,\\ dv=e^{x}dx",
+      "explanation": "Choose parts."
+     },
+     {
+      "calculation": "xe^{x}-\\int e^{x}dx",
+      "explanation": "Apply the formula."
+     }
+    ],
+    "answer": "xe^{x}-e^{x}+C"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Choosing u",
+    "text": "Pick u that becomes simpler when differentiated."
+   },
+   {
+    "type": "checkpoint",
+    "question": "To integrate x cos x, a good choice is",
+    "options": [
+     "u = cos x",
+     "u = x, dv = cos x dx",
+     "u = x cos x",
+     "no method works"
+    ],
+    "correct_index": 1,
+    "explanation": "x differentiates to 1.",
+    "option_explanations": {
+     "0": "The x would grow.",
+     "1": "x differentiates to 1.",
+     "2": "It does not split.",
+     "3": "Parts works."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Substitution undoes the chain rule; parts undoes the product rule."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Substitution reverses?",
+    "back": "Chain rule.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parts formula?",
+    "back": "uv − ∫v du.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫x eˣ dx?",
+    "back": "x eˣ − eˣ + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "Good u?",
+    "back": "Simpler on differentiation.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫2x(x²+1) dx?",
+    "back": "(x²+1)²/2 + C.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m6-l4-20261228",
+  "course_code": "MTH 102",
+  "module_position": 6,
+  "module_title": "Integration",
+  "lesson_position": 4,
+  "title": "Reduction formulae and partial fractions",
+  "objective": "Integrate with partial fractions and use a reduction formula.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Partial fractions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Split a fraction into simpler ones before integrating."
+   },
+   {
+    "type": "worked_example",
+    "title": "Partial fractions",
+    "problem": "Find ∫1/((x − 1)(x + 1)) dx.",
+    "steps": [
+     {
+      "calculation": "\\frac{1}{(x-1)(x+1)}=\\frac{1/2}{x-1}-\\frac{1/2}{x+1}",
+      "explanation": "Split."
+     },
+     {
+      "calculation": "\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C",
+      "explanation": "Integrate each."
+     }
+    ],
+    "answer": "\\tfrac12\\ln\\left|\\frac{x-1}{x+1}\\right|+C"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reduction formulae"
+   },
+   {
+    "type": "paragraph",
+    "text": "A reduction formula writes an integral with power n in terms of a lower power. For Iₙ = ∫xⁿeˣ dx, parts gives Iₙ = xⁿeˣ − n Iₙ₋₁."
+   },
+   {
+    "type": "worked_example",
+    "title": "Using it",
+    "problem": "Find I₂ = ∫x² eˣ dx.",
+    "steps": [
+     {
+      "calculation": "I_1=xe^{x}-e^{x}",
+      "explanation": "From parts."
+     },
+     {
+      "calculation": "I_2=x^{2}e^{x}-2I_1",
+      "explanation": "Apply the formula."
+     }
+    ],
+    "answer": "e^{x}(x^{2}-2x+2)+C"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Why it helps",
+    "text": "Each step lowers the power until a simple integral remains."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For Iₙ = ∫xⁿeˣ dx, Iₙ equals",
+    "options": [
+     "xⁿeˣ + nIₙ₋₁",
+     "xⁿeˣ − nIₙ₋₁",
+     "nxⁿ⁻¹eˣ",
+     "Iₙ₋₁/n"
+    ],
+    "correct_index": 1,
+    "explanation": "From parts.",
+    "option_explanations": {
+     "0": "Sign wrong.",
+     "1": "From parts.",
+     "2": "That is a derivative.",
+     "3": "Wrong."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Partial fractions for rational functions; reduction for high powers."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Purpose of partial fractions?",
+    "back": "Simpler integrals.",
+    "tag": "focus"
+   },
+   {
+    "front": "∫1/(x−1) dx?",
+    "back": "ln|x−1| + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reduction formula idea?",
+    "back": "Lower the power.",
+    "tag": "focus"
+   },
+   {
+    "front": "I0 for eˣ?",
+    "back": "eˣ + C.",
+    "tag": "focus"
+   },
+   {
+    "front": "Formula for x^n e^x?",
+    "back": "In = x^n e^x − n In−1.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m7-l1-20261228",
+  "course_code": "MTH 102",
+  "module_position": 7,
+  "module_title": "Applications of integration",
+  "lesson_position": 1,
+  "title": "Areas between curves",
+  "objective": "Find areas under and between curves.",
+  "estimated_minutes": 8,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Under a curve"
+   },
+   {
+    "type": "paragraph",
+    "text": "For f(x) ≥ 0, the area between the curve and the x-axis from a to b is the integral of f."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Between two curves"
+   },
+   {
+    "type": "equation",
+    "expression": "A=\\int_{a}^{b}\\left(\\text{top}-\\text{bottom}\\right)dx",
+    "reading": "a and b are where the curves meet."
+   },
+   {
+    "type": "worked_example",
+    "title": "Area",
+    "problem": "Find the area between y = x and y = x².",
+    "steps": [
+     {
+      "calculation": "x=x^{2}\\Rightarrow x=0,1",
+      "explanation": "Meeting points."
+     },
+     {
+      "calculation": "\\int_0^1 (x-x^{2})dx=\\frac12-\\frac13=\\frac16",
+      "explanation": "Top minus bottom."
+     }
+    ],
+    "answer": "\\frac16"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sketch first",
+    "text": "A quick sketch shows which curve is on top."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The area under y = 2x from 0 to 3 is",
+    "options": [
+     "6",
+     "9",
+     "3",
+     "18"
+    ],
+    "correct_index": 1,
+    "explanation": "x² from 0 to 3.",
+    "option_explanations": {
+     "0": "That is y at 3.",
+     "1": "x² from 0 to 3.",
+     "2": "Wrong.",
+     "3": "Wrong."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Area = ∫(top − bottom)."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Area under f ≥ 0?",
+    "back": "∫f dx.",
+    "tag": "focus"
+   },
+   {
+    "front": "Between curves?",
+    "back": "∫(top − bottom).",
+    "tag": "focus"
+   },
+   {
+    "front": "Limits?",
+    "back": "Where they meet.",
+    "tag": "focus"
+   },
+   {
+    "front": "Area below axis?",
+    "back": "Take its size.",
+    "tag": "focus"
+   },
+   {
+    "front": "Area between y = x and x², 0 to 1?",
+    "back": "1/6.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m7-l2-20261228",
+  "course_code": "MTH 102",
+  "module_position": 7,
+  "module_title": "Applications of integration",
+  "lesson_position": 2,
+  "title": "Volumes of revolution",
+  "objective": "Find the volume formed by rotating a curve.",
+  "estimated_minutes": 7,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Disc method"
+   },
+   {
+    "type": "paragraph",
+    "text": "Turning the area under y = f(x) about the x-axis forms a solid made of thin discs."
+   },
+   {
+    "type": "equation",
+    "expression": "V=\\pi\\int_{a}^{b}y^{2}\\,dx",
+    "reading": "V is the volume between x equals a and x equals b."
+   },
+   {
+    "type": "worked_example",
+    "title": "Cone-like solid",
+    "problem": "Rotate y = x from 0 to 3 about the x-axis.",
+    "steps": [
+     {
+      "calculation": "\\pi\\int_0^3 x^{2}dx=\\pi\\times 9",
+      "explanation": "Since ∫x² = x³/3."
+     }
+    ],
+    "answer": "9\\pi"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Shapes",
+    "text": "A vase or a bottle shape can be modelled by rotating a curve."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The volume formula about the x-axis uses",
+    "options": [
+     "∫y dx",
+     "π∫y² dx",
+     "2π∫y dx",
+     "π∫y dx"
+    ],
+    "correct_index": 1,
+    "explanation": "Discs of area πy².",
+    "option_explanations": {
+     "0": "That is area.",
+     "1": "Discs of area πy².",
+     "2": "Wrong.",
+     "3": "y must be squared."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "V = π∫y² dx."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Volume formula?",
+    "back": "π∫y² dx.",
+    "tag": "focus"
+   },
+   {
+    "front": "Disc area?",
+    "back": "πy².",
+    "tag": "focus"
+   },
+   {
+    "front": "Rotate y = 2, 0 to 3?",
+    "back": "12π.",
+    "tag": "focus"
+   },
+   {
+    "front": "Axis used here?",
+    "back": "x-axis.",
+    "tag": "focus"
+   },
+   {
+    "front": "Volume of y = x, 0 to 3?",
+    "back": "9π.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ },
+ {
+  "logical_key": "mth102-m7-l3-20261228",
+  "course_code": "MTH 102",
+  "module_position": 7,
+  "module_title": "Applications of integration",
+  "lesson_position": 3,
+  "title": "Approximate integration: trapezium and Simpson's rules",
+  "objective": "Estimate integrals numerically.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Trapezium rule"
+   },
+   {
+    "type": "equation",
+    "expression": "\\int_a^b y\\,dx\\approx\\frac{h}{2}\\left[y_0+y_n+2(y_1+\\dots+y_{n-1})\\right]",
+    "reading": "h = (b − a)/n."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Simpson's rule"
+   },
+   {
+    "type": "equation",
+    "expression": "\\int_a^b y\\,dx\\approx\\frac{h}{3}\\left[y_0+y_n+4(\\text{odd})+2(\\text{even})\\right]",
+    "reading": "n must be even."
+   },
+   {
+    "type": "worked_example",
+    "title": "Trapezium",
+    "problem": "Estimate ∫ from 0 to 2 of x² dx with n = 2.",
+    "steps": [
+     {
+      "calculation": "h=1,\\ y=0,1,4",
+      "explanation": "Values."
+     },
+     {
+      "calculation": "\\frac{1}{2}(0+4+2\\times 1)=3",
+      "explanation": "Apply."
+     }
+    ],
+    "answer": "3\\ \\text{(exact value}\\ \\tfrac83)"
+   },
+   {
+    "type": "worked_example",
+    "title": "Simpson",
+    "problem": "The same integral with Simpson's rule.",
+    "steps": [
+     {
+      "calculation": "\\frac13(0+4\\times 1+4)=\\frac83",
+      "explanation": "Apply."
+     }
+    ],
+    "answer": "\\frac83\\ \\text{(exact)}"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Accuracy",
+    "text": "More strips give a better estimate. Simpson's rule is exact for polynomials up to degree 3."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Simpson's rule needs the number of strips to be",
+    "options": [
+     "odd",
+     "even",
+     "prime",
+     "one"
+    ],
+    "correct_index": 1,
+    "explanation": "Each parabola covers two strips.",
+    "option_explanations": {
+     "0": "It works in pairs.",
+     "1": "Each parabola covers two strips.",
+     "2": "Not required.",
+     "3": "Too few."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Use equal strips; Simpson is usually more accurate."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Trapezium formula?",
+    "back": "h/2 [ends + 2 middles].",
+    "tag": "focus"
+   },
+   {
+    "front": "Simpson formula?",
+    "back": "h/3 [ends + 4 odd + 2 even].",
+    "tag": "focus"
+   },
+   {
+    "front": "h equals?",
+    "back": "(b−a)/n.",
+    "tag": "focus"
+   },
+   {
+    "front": "Simpson strips?",
+    "back": "Even.",
+    "tag": "focus"
+   },
+   {
+    "front": "How to improve?",
+    "back": "More strips.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 102"
+ }
+]
