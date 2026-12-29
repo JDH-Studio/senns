@@ -110,3 +110,14 @@ export function MathText({ text }: { text: string }) {
     return <span key={i} className="whitespace-pre-line"><PlainText text={part} /></span>;
   })}</>;
 }
+
+/** Draws only marked formulas and `code`; everything else stays exactly as typed, as in scanned past papers. */
+export function ExplicitMathText({ text }: { text: string }) {
+  const parts = text.split(/(\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|`[^`\n]+`)/g);
+  return <>{parts.map((part, i) => {
+    if (part.startsWith("\\[")) return <Equation key={i} expression={part.slice(2, -2)} display />;
+    if (part.startsWith("\\(")) return <Equation key={i} expression={part.slice(2, -2)} />;
+    if (part.length > 2 && part.startsWith("`") && part.endsWith("`")) return <code key={i}>{part.slice(1, -1)}</code>;
+    return <span key={i}>{part}</span>;
+  })}</>;
+}

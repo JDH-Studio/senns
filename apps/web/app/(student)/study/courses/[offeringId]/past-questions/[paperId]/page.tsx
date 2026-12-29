@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { PracticeCorrection } from "@/components/attempt/practice-correction";
+import { ExplicitMathText } from "@/components/math/math-text";
 import { indexedCorrectionOptions } from "@semms/core";
 import { useParams } from "next/navigation";
 import { Check, X } from "lucide-react";
@@ -152,7 +153,7 @@ function Exam({ paper: opened, offeringId }: { paper: Paper; offeringId: string 
     {timeExpired ? <p className={styles.timeUp} role="status">Time is up. End the exam to review your answers.</p> : null}
     <section className={styles.questionCard} aria-labelledby="question-prompt">
       <p className="question-count">{unit} {index + 1} of {paper.questions.length}</p>
-      <h2 id="question-prompt" className="question-prompt">{question.prompt}</h2>
+      <h2 id="question-prompt" className="question-prompt"><ExplicitMathText text={question.prompt} /></h2>
       {question.marks ? <p className="text-sm text-ink-muted">{question.marks} marks{question.type === "written" ? ", mark this one yourself" : ""}</p> : null}
       {question.type === "written" || question.type === "fill_in_gap" ? <div className={styles.writtenAnswer}>
         <label htmlFor="paper-response">{question.type === "written" ? (paper.responseUnit === "part" ? "Your answers for this part" : "Your answer") : "Complete the blank"}</label>
@@ -165,7 +166,7 @@ function Exam({ paper: opened, offeringId }: { paper: Paper; offeringId: string 
           const correct = showResult && question.correct === optionIndex;
           const wrong = showResult && selected && question.correct != null && !correct;
           return <button key={`${index}-${optionIndex}`} type="button" className="answer" data-state={correct ? "right" : wrong ? "wrong" : selected ? "picked" : undefined} aria-pressed={selected} disabled={timeExpired || showResult} onClick={() => setAnswers(previous => ({ ...previous, [index]: optionIndex }))}>
-            <span className="answer-letter" aria-hidden>{correct ? <Check size={17} strokeWidth={3} /> : wrong ? <X size={17} strokeWidth={3} /> : String.fromCharCode(65 + optionIndex)}</span><span className="answer-text">{option}</span>
+            <span className="answer-letter" aria-hidden>{correct ? <Check size={17} strokeWidth={3} /> : wrong ? <X size={17} strokeWidth={3} /> : String.fromCharCode(65 + optionIndex)}</span><span className="answer-text"><ExplicitMathText text={option} /></span>
           </button>;
         })}
       </div>}
@@ -173,8 +174,8 @@ function Exam({ paper: opened, offeringId }: { paper: Paper; offeringId: string 
       {showResult && question.type !== "written" && question.type !== "fill_in_gap" && question.correct == null ? <p className="text-ink-muted">The answer to this question has not been confirmed yet, so it is not marked.</p> : null}
       {showResult && ((question.solution && !teachesSolution) || (question.type === "written" && question.rubric)) ? <div className={styles.solution}>
         <h3>{question.solution?.provenance === "official" ? "Solution / marking guide" : "Study explanation"}</h3>
-        <p>{question.solution?.text}</p>
-        {question.type === "written" ? <><p>{question.rubric}</p><p>Compare your response with this guide. Written answers are not automatically graded.</p></> : null}
+        <p><ExplicitMathText text={question.solution?.text ?? ""} /></p>
+        {question.type === "written" ? <><p><ExplicitMathText text={question.rubric ?? ""} /></p><p>Compare your response with this guide. Written answers are not automatically graded.</p></> : null}
       </div> : showResult && question.type === "written" ? <p>No verified solution is available. This written answer is not automatically graded.</p> : null}
       {showResult && question.type !== "written" && question.type !== "fill_in_gap" && question.correct != null ? <PracticeCorrection correction={{ explanation: teachesSolution ? question.solution?.text : null, option_explanations: question.option_explanations, note_references: question.note_references }} options={indexedCorrectionOptions(question.options)} correctOptionId={String(question.correct)} selectedOptionId={typeof answers[index] === "number" ? String(answers[index]) : null} showUnanswered showMissing={!question.solution} report={{ targetType: "technical", reference: `past paper “${paper.title}”, question ${index + 1}` }} /> : null}
       {showResult && (question.type === "written" || question.type === "fill_in_gap") ? <PracticeCorrection correction={{ note_references: question.note_references }} /> : null}
