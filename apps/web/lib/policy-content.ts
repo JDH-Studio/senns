@@ -36,7 +36,8 @@ export const privacySections: PolicySection[] = [
   ] },
   { id: "cookies", title: "6. Cookies and browser storage", paragraphs: [
     "We use cookies and browser storage to keep you signed in, remember preferences and support the installed app and caching. You can manage site data in your browser, but blocking essential storage may stop some features from working. Sign out when using a shared device.",
-    "While you are signed in, we count which parts of Senns your account opens each day, so that we can decide what to improve. The counts stay in our own database, hold no answers or messages, and are removed with your account. No external product analytics or session replay is currently configured. Service records and hosting or security logs are still used. We will explain any future optional analytics and ask for consent where required."
+    "While you are signed in, we count which parts of Senns your account opens each day, so that we can decide what to improve. The counts stay in our own database, hold no answers or messages, and are removed with your account. No external product analytics or session replay is currently configured. Service records and hosting or security logs are still used. We will explain any future optional analytics and ask for consent where required.",
+    "Advertising. Senns shows no ads today. If we add Google AdSense ads to our website, Google and its partners will use cookies to show and measure ads, including ads based on your earlier visits to this and other websites. You can turn off personalised ads in Google’s Ads Settings at adssettings.google.com. We will ask for consent where the law requires it."
   ] },
   { id: "children", title: "7. Students under 18", paragraphs: [
     "Registration for students under 18 is currently closed. Before opening it, we will require verified parent or guardian consent and an age-appropriate review. Selecting under 18 does not create a learning account.",
