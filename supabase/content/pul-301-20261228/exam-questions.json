@@ -1,0 +1,1424 @@
+{
+ "id": "pul-301-exam-questions",
+ "courseCode": "PUL 301",
+ "courseLabel": "Criminal Law I",
+ "kind": "practice",
+ "title": "PUL 301 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for PUL 301",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "pul-301-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The primary body that brings a criminal prosecution is",
+   "options": [
+    "the accused",
+    "a private claimant seeking damages only",
+    "the State",
+    "the trial judge"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The accused defends the charge and does not bring it.",
+    "1": "That describes a civil action.",
+    "2": "Crimes are public wrongs.",
+    "3": "A judge decides the case and does not prosecute it."
+   },
+   "solution": {
+    "text": "Crimes are public wrongs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The standard of proof for the prosecution is",
+   "options": [
+    "beyond reasonable doubt",
+    "balance of probabilities",
+    "reasonable suspicion",
+    "absolute certainty"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The high criminal standard.",
+    "1": "That is the usual civil standard.",
+    "2": "Suspicion may justify inquiry but not conviction.",
+    "3": "The law does not demand certainty beyond all doubt."
+   },
+   "solution": {
+    "text": "The high criminal standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which is a purpose of criminal law?",
+   "options": [
+    "To deter harmful conduct",
+    "To punish all immoral thoughts",
+    "To replace civil remedies",
+    "To enforce every private promise"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "And protect society.",
+    "1": "Thoughts alone are not punished.",
+    "2": "Civil claims still exist.",
+    "3": "Contract law deals with promises."
+   },
+   "solution": {
+    "text": "And protect society.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "The Penal Code applies mainly in",
+   "options": [
+    "Lagos State only",
+    "the south-eastern states only",
+    "England",
+    "the northern states"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Lagos has its own Criminal Law.",
+    "1": "The Criminal Code applies in the south.",
+    "2": "It is a Nigerian code.",
+    "3": "Enacted 1959."
+   },
+   "solution": {
+    "text": "Enacted 1959.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The Criminal Code of 1916 was based mainly on the code of",
+   "options": [
+    "France",
+    "Sudan",
+    "Ghana",
+    "Queensland"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The French codes were not the model.",
+    "1": "The Sudan Code shaped the Penal Code.",
+    "2": "Ghana's code was not the source.",
+    "3": "An Australian state."
+   },
+   "solution": {
+    "text": "An Australian state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Section 36(12) of the Constitution requires an offence and its penalty to be",
+   "options": [
+    "found in newspapers",
+    "declared by a traditional ruler",
+    "in a written law",
+    "approved by the victim"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Publication in the press creates no offence.",
+    "1": "A ruler's declaration is not written law.",
+    "2": "So unwritten offences cannot be enforced.",
+    "3": "Victims do not create offences."
+   },
+   "solution": {
+    "text": "So unwritten offences cannot be enforced.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "In Aoko v Fagbemi the conviction was set aside because",
+   "options": [
+    "the accused was a child",
+    "there were no witnesses",
+    "the accused was insane",
+    "the offence was unwritten"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Age was not the ground.",
+    "1": "The case turned on the law.",
+    "2": "Insanity was not the issue.",
+    "3": "Adultery under customary law."
+   },
+   "solution": {
+    "text": "Adultery under customary law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which subsection protects against retroactive criminal law?",
+   "options": [
+    "36(5)",
+    "36(8)",
+    "36(9)",
+    "36(11)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns presumption of innocence.",
+    "1": "No punishment for acts not then offences.",
+    "2": "That concerns double jeopardy.",
+    "3": "That concerns not compelling the accused to testify."
+   },
+   "solution": {
+    "text": "No punishment for acts not then offences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The presumption of innocence is in section",
+   "options": [
+    "36(12)",
+    "39",
+    "33",
+    "36(5)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That requires a written law.",
+    "1": "Section 39 concerns freedom of expression.",
+    "2": "Section 33 concerns the right to life.",
+    "3": "Until proved guilty."
+   },
+   "solution": {
+    "text": "Until proved guilty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Protection against being tried twice for the same offence is called",
+   "options": [
+    "double jeopardy",
+    "duress",
+    "bail",
+    "estoppel by conduct"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 36(9).",
+    "1": "Duress is a defence of threats.",
+    "2": "Bail is release pending trial.",
+    "3": "That is a doctrine of evidence and contract."
+   },
+   "solution": {
+    "text": "Section 36(9).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The golden thread case on the burden of proof is",
+   "options": [
+    "R v Prince",
+    "Woolmington v DPP",
+    "Salomon v Salomon",
+    "R v White"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That concerns mistake about age.",
+    "1": "1935.",
+    "2": "That concerns company personality.",
+    "3": "R v White is a case about factual causation."
+   },
+   "solution": {
+    "text": "1935.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Under the Criminal Code a felony includes an offence punishable with",
+   "options": [
+    "six months to under three years",
+    "one month",
+    "imprisonment for three years or more",
+    "a fine only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is a misdemeanour.",
+    "1": "This is too low for a felony.",
+    "2": "Or death.",
+    "3": "A fine alone does not reach the threshold."
+   },
+   "solution": {
+    "text": "Or death.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "An offence punishable with one year, not otherwise classed, is a",
+   "options": [
+    "felony",
+    "simple offence",
+    "civil wrong",
+    "misdemeanour"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Felony needs three years or death.",
+    "1": "Simple offences fall below six months.",
+    "2": "It carries criminal punishment.",
+    "3": "At least six months, under three years."
+   },
+   "solution": {
+    "text": "At least six months, under three years.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Attempt and conspiracy are examples of",
+   "options": [
+    "inchoate offences",
+    "civil torts",
+    "strict liability offences",
+    "defences"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The planned crime need not happen.",
+    "1": "These are criminal offences and not civil wrongs.",
+    "2": "They require a guilty mind.",
+    "3": "They are offences, not defences."
+   },
+   "solution": {
+    "text": "The planned crime need not happen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The physical elements of an offence are called",
+   "options": [
+    "locus standi",
+    "ratio decidendi",
+    "mens rea",
+    "actus reus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the right to sue.",
+    "1": "That is the reason for a decision.",
+    "2": "That is the mental element.",
+    "3": "Conduct, circumstances, result."
+   },
+   "solution": {
+    "text": "Conduct, circumstances, result.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "An omission is criminal only where there is",
+   "options": [
+    "a bystander present",
+    "a moral feeling alone",
+    "a legal duty to act",
+    "public opinion against it"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Presence creates no duty.",
+    "1": "Moral duty is not enough.",
+    "2": "From statute, relationship or contract.",
+    "3": "Opinion does not create duties."
+   },
+   "solution": {
+    "text": "From statute, relationship or contract.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "In R v Pittwood the duty arose from",
+   "options": [
+    "a family tie",
+    "a court order",
+    "a religious rule",
+    "a contract of employment"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The accused and victim were not relatives.",
+    "1": "No order was involved.",
+    "2": "Religion was not the source.",
+    "3": "The gatekeeper."
+   },
+   "solution": {
+    "text": "The gatekeeper.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The first test of factual causation asks",
+   "options": [
+    "whether the victim complained",
+    "but for the conduct, would the result occur?",
+    "whether the act was immoral",
+    "whether the accused is wealthy"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Complaint is not causation.",
+    "1": "Sine qua non.",
+    "2": "Morality does not show cause.",
+    "3": "Wealth has nothing to do with causation."
+   },
+   "solution": {
+    "text": "Sine qua non.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "In R v Smith poor medical treatment did not break the chain because",
+   "options": [
+    "the victim had consented",
+    "the wound was still an operating cause",
+    "the accused was not present",
+    "the doctors were not negligent at all"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "There was no consent.",
+    "1": "A substantial cause.",
+    "2": "Presence at treatment is irrelevant.",
+    "3": "Treatment was in fact poor."
+   },
+   "solution": {
+    "text": "A substantial cause.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Mens rea refers to",
+   "options": [
+    "the court's jurisdiction",
+    "the mental element",
+    "the penalty",
+    "the physical act"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is its power to hear.",
+    "1": "Guilty mind.",
+    "2": "That is the sentence.",
+    "3": "That is actus reus."
+   },
+   "solution": {
+    "text": "Guilty mind.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Motive under section 24 of the Criminal Code is generally",
+   "options": [
+    "an element of every offence",
+    "a complete defence",
+    "immaterial to responsibility",
+    "the same as intention"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Offences do not generally require motive.",
+    "1": "A good motive does not excuse.",
+    "2": "It may affect sentence.",
+    "3": "Motive is the reason behind intention."
+   },
+   "solution": {
+    "text": "It may affect sentence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Consciously taking an unjustified risk is",
+   "options": [
+    "duress",
+    "accident",
+    "mistake",
+    "recklessness"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Duress is about acting under threats from another.",
+    "1": "An accident is unforeseen.",
+    "2": "That concerns a wrong belief.",
+    "3": "A form of fault."
+   },
+   "solution": {
+    "text": "A form of fault.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The car on a policeman's foot case is",
+   "options": [
+    "Fagan v MPC",
+    "R v Gibbins",
+    "Thabo Meli v R",
+    "Sherras v De Rutzen"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Continuing act.",
+    "1": "That concerned starving a child.",
+    "2": "That concerned a planned killing in stages.",
+    "3": "That concerned liquor and a constable."
+   },
+   "solution": {
+    "text": "Continuing act.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "A strict liability offence",
+   "options": [
+    "can only be tried civilly",
+    "needs no conduct at all",
+    "always carries death",
+    "needs no guilty mind for at least one element"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is a criminal offence.",
+    "1": "The actus reus is still required.",
+    "2": "Penalties are often fines.",
+    "3": "Common in safety laws."
+   },
+   "solution": {
+    "text": "Common in safety laws.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "In Sherras v De Rutzen the publican was",
+   "options": [
+    "not guilty because of a reasonable belief",
+    "liable only in tort",
+    "guilty despite any belief",
+    "guilty of murder"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The constable seemed off duty.",
+    "1": "It was a criminal prosecution.",
+    "2": "The court required a guilty mind.",
+    "3": "Nobody died, so murder could not arise."
+   },
+   "solution": {
+    "text": "The constable seemed off duty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A defence of taking all reasonable care is called",
+   "options": [
+    "alibi",
+    "necessity",
+    "estoppel",
+    "due diligence"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That says the accused was elsewhere.",
+    "1": "That concerns choosing a lesser harm.",
+    "2": "That is a rule about going back on statements.",
+    "3": "Some statutes give it."
+   },
+   "solution": {
+    "text": "Some statutes give it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Section 22 of the Criminal Code states that ignorance of law",
+   "options": [
+    "always excuses",
+    "is generally no excuse",
+    "applies only to children",
+    "excuses foreigners only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The opposite is true.",
+    "1": "Unless knowledge is an element.",
+    "2": "The rule applies to adults and children alike.",
+    "3": "No such exception is stated there."
+   },
+   "solution": {
+    "text": "Unless knowledge is an element.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "An event that occurs by accident is covered by section",
+   "options": [
+    "28",
+    "7",
+    "24",
+    "30"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Section 28 deals with insanity and not this.",
+    "1": "That is parties to offences.",
+    "2": "Independent of will or accidental.",
+    "3": "That is immature age."
+   },
+   "solution": {
+    "text": "Independent of will or accidental.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Honest and reasonable mistake of fact is under section",
+   "options": [
+    "29",
+    "25",
+    "22",
+    "32"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Section 29 deals with intoxication, a different matter.",
+    "1": "Judged as believed.",
+    "2": "That concerns ignorance of law.",
+    "3": "Section 32 deals with compulsion and lawful orders."
+   },
+   "solution": {
+    "text": "Judged as believed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The emergency defence is measured by",
+   "options": [
+    "the victim's wishes",
+    "an ordinary person with ordinary self-control",
+    "the accused's opinion alone",
+    "a police officer's training"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The victim does not set the standard.",
+    "1": "Section 26.",
+    "2": "The test is objective.",
+    "3": "The test is the ordinary person."
+   },
+   "solution": {
+    "text": "Section 26.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A child under seven is",
+   "options": [
+    "not criminally responsible",
+    "responsible for felonies only",
+    "responsible if the parents agree",
+    "tried as an adult"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 30.",
+    "1": "No responsibility exists at all.",
+    "2": "Parental consent is irrelevant.",
+    "3": "Very young children cannot be convicted."
+   },
+   "solution": {
+    "text": "Section 30.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "The presumption of sanity means the accused",
+   "options": [
+    "must disprove sanity beyond reasonable doubt",
+    "is always acquitted",
+    "need not raise it",
+    "must prove insanity on the balance of probabilities"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The lower standard applies to the accused.",
+    "1": "The presumption favours sanity.",
+    "2": "It must be shown by evidence.",
+    "3": "Section 27."
+   },
+   "solution": {
+    "text": "Section 27.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Intoxication is a defence only",
+   "options": [
+    "for traffic offences",
+    "if the victim also drank",
+    "whenever the accused drank",
+    "in the limited cases in section 29"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No such rule exists.",
+    "1": "The victim's state is irrelevant.",
+    "2": "Voluntary drinking is generally no excuse.",
+    "3": "Such as involuntary or causing insanity."
+   },
+   "solution": {
+    "text": "Such as involuntary or causing insanity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Section 32 threats do not protect a person charged with",
+   "options": [
+    "an offence punishable with death",
+    "any misdemeanour",
+    "a simple offence",
+    "a minor traffic matter"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Express exception.",
+    "1": "Many may be excused.",
+    "2": "Simple offences are not the exception.",
+    "3": "The exception concerns grave offences."
+   },
+   "solution": {
+    "text": "Express exception.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Self-defence under section 286 requires force that is",
+   "options": [
+    "as great as the accused wishes",
+    "used after the danger ends",
+    "only verbal",
+    "reasonably necessary"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The force is limited.",
+    "1": "That would be retaliation.",
+    "2": "Physical force can be lawful.",
+    "3": "Not revenge."
+   },
+   "solution": {
+    "text": "Not revenge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Successful provocation on a murder charge usually leads to",
+   "options": [
+    "acquittal",
+    "a heavier sentence",
+    "a civil award",
+    "a manslaughter conviction"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not a complete defence.",
+    "1": "Provocation lowers liability and does not increase it.",
+    "2": "It does not turn a crime into a tort.",
+    "3": "Section 318."
+   },
+   "solution": {
+    "text": "Section 318.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Principal offenders are defined in section",
+   "options": [
+    "7",
+    "10",
+    "30",
+    "24"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Doers, aiders, counsellors.",
+    "1": "That is accessories after the fact.",
+    "2": "That concerns immature age.",
+    "3": "That concerns will and accident."
+   },
+   "solution": {
+    "text": "Doers, aiders, counsellors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Common intention to pursue an unlawful purpose is covered by section",
+   "options": [
+    "357",
+    "9",
+    "8",
+    "28"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Section 357 is the definition of rape.",
+    "1": "That concerns counselling a different offence.",
+    "2": "Probable consequences.",
+    "3": "Section 28 deals with insanity and not this."
+   },
+   "solution": {
+    "text": "Probable consequences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "An accessory after the fact",
+   "options": [
+    "helps an offender escape punishment",
+    "commits the act itself",
+    "plans the offence beforehand",
+    "merely witnesses it"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Knowing the guilt.",
+    "1": "That is a principal.",
+    "2": "Planning or urging the offence beforehand is counselling.",
+    "3": "Watching is not assisting."
+   },
+   "solution": {
+    "text": "Knowing the guilt.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A person who counsels another to commit an offence is",
+   "options": [
+    "a principal offender",
+    "never liable",
+    "an accessory after the fact",
+    "only a witness"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 7.",
+    "1": "Counselling is a form of participation.",
+    "2": "That role arises after the offence.",
+    "3": "Encouraging is more than watching."
+   },
+   "solution": {
+    "text": "Section 7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "The case establishing separate company personality is",
+   "options": [
+    "Fagan v MPC",
+    "Salomon v Salomon",
+    "Tesco v Nattrass",
+    "R v Woollin"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Fagan is a case about assault by a continuing act.",
+    "1": "1897.",
+    "2": "That concerns the directing mind.",
+    "3": "Woollin is a case about finding intention."
+   },
+   "solution": {
+    "text": "1897.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "The doctrine that treats the acts of the directing mind as the company's is",
+   "options": [
+    "double jeopardy",
+    "precedent",
+    "identification",
+    "autrefois"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is protection from retrial.",
+    "1": "That is following earlier decisions.",
+    "2": "Lennard's case.",
+    "3": "That is a plea of earlier acquittal or conviction."
+   },
+   "solution": {
+    "text": "Lennard's case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "A company convicted of an offence is usually",
+   "options": [
+    "sentenced to death",
+    "fined",
+    "imprisoned",
+    "caned"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No such sentence applies.",
+    "1": "It cannot be jailed.",
+    "2": "A company has no body to imprison.",
+    "3": "Corporal punishment cannot apply to a company."
+   },
+   "solution": {
+    "text": "It cannot be jailed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "In Tesco v Nattrass the branch manager was",
+   "options": [
+    "the managing director",
+    "the sole owner",
+    "a police officer",
+    "not part of the directing mind"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The manager ran only a branch.",
+    "1": "The manager did not own the company.",
+    "2": "The manager was a company employee.",
+    "3": "So the company was not identified with the manager."
+   },
+   "solution": {
+    "text": "So the company was not identified with the manager.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Causing another's death by any means is called",
+   "options": [
+    "abduction",
+    "killing",
+    "maiming",
+    "assault"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is taking a person away.",
+    "1": "Section 308.",
+    "2": "That is serious injury without death.",
+    "3": "That need not cause death."
+   },
+   "solution": {
+    "text": "Section 308.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "An unlawful killing under section 315 is",
+   "options": [
+    "a misdemeanour",
+    "always lawful",
+    "always murder",
+    "murder or manslaughter"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Murder and manslaughter are both serious felonies.",
+    "1": "It is by definition unlawful.",
+    "2": "An unlawful killing may be only manslaughter.",
+    "3": "According to circumstances."
+   },
+   "solution": {
+    "text": "According to circumstances.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Which state of mind makes a killing murder under section 316?",
+   "options": [
+    "Ordinary carelessness",
+    "Honest mistake",
+    "Intention to do grievous harm",
+    "Pure accident"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Negligence may support manslaughter at most.",
+    "1": "A reasonable mistake may excuse.",
+    "2": "Among others.",
+    "3": "Accident excuses under section 24."
+   },
+   "solution": {
+    "text": "Among others.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "The punishment for murder under section 319 is",
+   "options": [
+    "a fine",
+    "three years",
+    "one year",
+    "death"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Murder is far graver.",
+    "1": "That is for wounding or actual harm.",
+    "2": "That is common assault.",
+    "3": "Subject to exceptions."
+   },
+   "solution": {
+    "text": "Subject to exceptions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Manslaughter is punishable under section 325 with up to",
+   "options": [
+    "imprisonment for life",
+    "six months",
+    "a warning",
+    "death"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Its maximum.",
+    "1": "It is far more serious.",
+    "2": "A felony of this kind is not warned.",
+    "3": "That is for murder."
+   },
+   "solution": {
+    "text": "Its maximum.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "The Penal Code calls unlawful killing",
+   "options": [
+    "sedition",
+    "petty theft",
+    "culpable homicide",
+    "affray"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That concerns speech against government.",
+    "1": "This is an offence against property.",
+    "2": "Punishable with death or not.",
+    "3": "That is fighting in public."
+   },
+   "solution": {
+    "text": "Punishable with death or not.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Common assault under section 351 carries",
+   "options": [
+    "life",
+    "one year",
+    "seven years",
+    "three years"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is for graver offences.",
+    "1": "A misdemeanour.",
+    "2": "That is grievous harm.",
+    "3": "That is actual harm or wounding."
+   },
+   "solution": {
+    "text": "A misdemeanour.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Assault occasioning actual harm is under section",
+   "options": [
+    "252",
+    "358",
+    "355",
+    "335"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Section 252 is the definition of assault.",
+    "1": "Section 358 sets the punishment for rape.",
+    "2": "A felony.",
+    "3": "That is grievous harm."
+   },
+   "solution": {
+    "text": "A felony.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Doing grievous harm under section 335 carries",
+   "options": [
+    "seven years",
+    "six months",
+    "death",
+    "one year"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A felony.",
+    "1": "Too light for grievous harm.",
+    "2": "Grievous harm is not capital.",
+    "3": "That is common assault."
+   },
+   "solution": {
+    "text": "A felony.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "An assault by threat requires",
+   "options": [
+    "actual or apparent present ability to carry it out",
+    "physical contact",
+    "a witness",
+    "a written warning"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Section 252.",
+    "1": "Contact is not required for the threat form.",
+    "2": "No witness is needed.",
+    "3": "Writing is not required."
+   },
+   "solution": {
+    "text": "Section 252.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A wound ordinarily means",
+   "options": [
+    "fright",
+    "a broken promise",
+    "a break of the whole skin",
+    "a bruise under unbroken skin"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Fear is not a wound.",
+    "1": "That is a contract matter.",
+    "2": "Superficial reddening is not enough.",
+    "3": "The skin must be broken."
+   },
+   "solution": {
+    "text": "Superficial reddening is not enough.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Rape under section 357 requires carnal knowledge",
+   "options": [
+    "only by a stranger",
+    "without consent or with vitiated consent",
+    "only at night",
+    "only with a weapon"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The identity need not be a stranger.",
+    "1": "Force, threats, fraud.",
+    "2": "The time of day makes no difference to the offence.",
+    "3": "No weapon is required."
+   },
+   "solution": {
+    "text": "Force, threats, fraud.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "The VAPP Act 2015",
+   "options": [
+    "abolishes the offence of rape",
+    "replaces the Constitution",
+    "defines rape more widely",
+    "applies only to theft"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It keeps and widens it.",
+    "1": "An Act cannot replace it.",
+    "2": "Including other forms of penetration.",
+    "3": "It concerns violence against persons."
+   },
+   "solution": {
+    "text": "Including other forms of penetration.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "For rape, penetration must be",
+   "options": [
+    "proved as complete",
+    "irrelevant",
+    "presumed from a complaint",
+    "proved, though the slightest suffices"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Full penetration is not required.",
+    "1": "It is a central element.",
+    "2": "It must be proved.",
+    "3": "An essential element."
+   },
+   "solution": {
+    "text": "An essential element.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The Criminal Law of Lagos State was enacted as a consolidation in",
+   "options": [
+    "2011",
+    "1959",
+    "1999",
+    "1916"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It consolidates the state's criminal law.",
+    "1": "That is when the Penal Code was enacted.",
+    "2": "That is the year of the Constitution.",
+    "3": "That is when the Criminal Code was extended nationally."
+   },
+   "solution": {
+    "text": "It consolidates the state's criminal law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Words with a threatening gesture and apparent present ability to strike may amount to",
+   "options": [
+    "manslaughter",
+    "assault",
+    "theft",
+    "defamation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Nobody has been killed.",
+    "1": "Section 252.",
+    "2": "No property is taken.",
+    "3": "That injures reputation, not bodily security."
+   },
+   "solution": {
+    "text": "Section 252.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Section 365 of the Criminal Code concerns",
+   "options": [
+    "common assault",
+    "murder",
+    "insanity",
+    "unlawful deprivation of liberty"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is section 351.",
+    "1": "That is under section 316.",
+    "2": "That is section 28.",
+    "3": "Confinement or detention."
+   },
+   "solution": {
+    "text": "Confinement or detention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the sources of Nigerian criminal law and the effect of section 36(12) of the Constitution.",
+   "marks": 10,
+   "rubric": "Codes, state laws, Acts, Constitution, precedent; written offences and penalties; Aoko v Fagbemi.",
+   "solution": {
+    "text": "Codes, state laws, Acts, Constitution, precedent; written offences and penalties; Aoko v Fagbemi.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q63",
+   "type": "written",
+   "prompt": "Distinguish actus reus and mens rea and explain the need for coincidence.",
+   "marks": 12,
+   "rubric": "Definitions, omissions, causation, forms of fault, Fagan and Thabo Meli.",
+   "solution": {
+    "text": "Definitions, omissions, causation, forms of fault, Fagan and Thabo Meli.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q64",
+   "type": "written",
+   "prompt": "Discuss the defences of insanity and intoxication under the Criminal Code.",
+   "marks": 12,
+   "rubric": "Sections 27 to 29, three incapacities, burden of proof, conditions for intoxication.",
+   "solution": {
+    "text": "Sections 27 to 29, three incapacities, burden of proof, conditions for intoxication.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain who is a party to an offence under sections 7 to 10.",
+   "marks": 10,
+   "rubric": "Doers, enablers, aiders, counsellors, common intention, accessory after the fact.",
+   "solution": {
+    "text": "Doers, enablers, aiders, counsellors, common intention, accessory after the fact.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q66",
+   "type": "written",
+   "prompt": "Distinguish murder from manslaughter under the Criminal Code.",
+   "marks": 12,
+   "rubric": "Sections 315 to 319 and 325, states of mind, provocation and negligence.",
+   "solution": {
+    "text": "Sections 315 to 319 and 325, states of mind, provocation and negligence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "pul-301-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain how criminal liability is attributed to a company.",
+   "marks": 10,
+   "rubric": "Separate personality, identification doctrine, Lennard's and Tesco, statutory liability, penalties.",
+   "solution": {
+    "text": "Separate personality, identification doctrine, Lennard's and Tesco, statutory liability, penalties.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
