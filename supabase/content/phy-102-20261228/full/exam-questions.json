@@ -90,9 +90,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "This comes from the wrong numbers; 0.6 over 3 µC differs.",
+    "0": "0.6 divided by 3 is 0.2, so the answer must begin with 2.",
     "1": "This multiplies force by charge instead of dividing them.",
-    "2": "This divides charge by force, the wrong way round.",
+    "2": "The power of ten is wrong: dividing by 10⁻⁶ makes the answer large.",
     "3": "0.6 ÷ (3 × 10⁻⁶)."
    },
    "solution": {
@@ -200,9 +200,9 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This divides by distance squared wrongly, using the wrong rule.",
+    "0": "This multiplies by the 2 m distance instead of dividing.",
     "1": "9 × 10⁹ × 4 × 10⁻⁹ ÷ 2.",
-    "2": "This is half the right value of 18 volts.",
+    "2": "This divides by distance squared, which is the rule for field strength.",
     "3": "This forgets to divide by the distance of 2 m."
    },
    "solution": {
@@ -288,7 +288,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This divides minutes into the charge in the wrong way.",
+    "0": "This divides the 5 minutes by the current.",
     "1": "2 × 300 s.",
     "2": "This uses a wrong time; five minutes is 300 seconds.",
     "3": "This multiplies by 5 minutes without changing to seconds."
@@ -464,7 +464,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This forgets that both resistances add to three ohms.",
+    "0": "The resistances add to 3 Ω, and 6 ÷ 3 is 2, not 1.",
     "1": "6 ÷ 3.",
     "2": "This divides by the external resistance alone, ignoring r.",
     "3": "This divides by the internal resistance only."
@@ -531,7 +531,7 @@
    "correct": 0,
    "option_explanations": {
     "0": "I²R.",
-    "1": "This multiplies 2 by 3 and 2 wrongly; use I²R.",
+    "1": "This squares the resistance instead of the current.",
     "2": "This divides current by resistance, which is not power.",
     "3": "This is voltage, I times R, rather than power."
    },
@@ -574,7 +574,7 @@
    ],
    "correct": 1,
    "option_explanations": {
-    "0": "This divides by one thousand twice instead of once.",
+    "0": "This is one hundred times too small: 0.1 kW × 10 h is 1 kWh.",
     "1": "0.1 kW × 10 h.",
     "2": "This gives watt-hours, then calls them kilowatt-hours.",
     "3": "This is ten times too large: 1000 Wh is one."
@@ -640,9 +640,9 @@
    ],
    "correct": 3,
    "option_explanations": {
-    "0": "This misplaces powers of ten in the multiplication.",
+    "0": "The digits 4 × 5 × 2 give 40, so the answer must begin with 4.",
     "1": "This is one hundred times too large for these values.",
-    "2": "This forgets the microcoulomb factor of one millionth.",
+    "2": "This is one thousand times too large, so a power of ten is wrong.",
     "3": "qvB."
    },
    "solution": {
@@ -684,8 +684,8 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "This forgets the half metre length of the wire.",
-    "1": "This divides current by field instead of multiplying all.",
+    "0": "This is ten times too large: the decimal point is misplaced.",
+    "1": "This divides by the length instead of multiplying by it.",
     "2": "BIL.",
     "3": "This is half the correct product of B, I and L."
    },
@@ -860,10 +860,10 @@
    ],
    "correct": 2,
    "option_explanations": {
-    "0": "This forgets to multiply by the hundred turns.",
+    "0": "This forgets to divide by the time of 0.1 s.",
     "1": "This is ten times too large for these figures.",
     "2": "100 × 0.02 ÷ 0.1.",
-    "3": "This is far too small because turns were divided."
+    "3": "This forgets to multiply by the hundred turns."
    },
    "solution": {
     "text": "100 × 0.02 ÷ 0.1.",
@@ -907,7 +907,7 @@
     "0": "This steps down, but the secondary has more turns.",
     "1": "50 × 4.",
     "2": "This is the number of secondary turns, not volts.",
-    "3": "This subtracts turns from voltage, which is meaningless."
+    "3": "This adds the difference in turns to the voltage, which is meaningless."
    },
    "solution": {
     "text": "50 × 4.",

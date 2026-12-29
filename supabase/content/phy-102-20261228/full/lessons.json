@@ -1129,7 +1129,7 @@
    },
    {
     "type": "paragraph",
-    "text": "Oersted found that a current deflects a nearby compass needle, showing that electric currents make magnetic fields. Round a long straight wire the field lines are circles centred on the wire. The right-hand grip rule gives their direction: point the thumb along the current and the curled fingers show the field. The strength is B = μ₀I/(2πr), so it grows with current and falls in proportion to distance."
+    "text": "Oersted found that a current deflects a nearby compass needle, showing that electric currents make magnetic fields. Round a long straight wire the field lines are circles centred on the wire. The right-hand grip rule gives their direction: point the thumb along the current and the curled fingers show the field. The strength is B = μ₀I/(2πr), so it grows with current and is inversely proportional to distance."
    },
    {
     "type": "paragraph",
