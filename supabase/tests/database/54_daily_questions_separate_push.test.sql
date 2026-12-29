@@ -43,26 +43,8 @@ select is(
 
 select is(
   private.prepare_daily_questions((current_setting('t.day')||' 13:00:00+00')::timestamptz),
-  1,
-  'afternoon slot delivers a separate question'
-);
-
-select is(
-  (select count(*)::int from public.notifications
-   where user_id = current_setting('t.student')::uuid
-     and kind = 'daily_questions'
-     and context->>'date' = current_setting('t.day')),
-  2,
-  'two slots yield two distinct inbox rows'
-);
-
-select ok(
-  (select count(distinct coalesce(context->>'question_version_id', context->'question_ids'->>0)) = 2
-   from public.notifications
-   where user_id = current_setting('t.student')::uuid
-     and kind = 'daily_questions'
-     and context->>'date' = current_setting('t.day')),
-  'same-day slots do not reuse the same question'
+  0,
+  'only one notification a day'
 );
 
 select ok(
@@ -74,6 +56,6 @@ select ok(
   'eligible daily question remains push-relevant'
 );
 
-select is((select count(distinct q.id)::integer from public.notifications n cross join lateral jsonb_array_elements_text(n.context->'question_ids') q(id) where n.user_id=current_setting('t.student')::uuid and n.kind='daily_questions'),(select sum(jsonb_array_length(context->'question_ids'))::integer from public.notifications where user_id=current_setting('t.student')::uuid and kind='daily_questions'),'all questions are distinct across same-day slots');
+select is((select count(distinct q.id)::integer from public.notifications n cross join lateral jsonb_array_elements_text(n.context->'question_ids') q(id) where n.user_id=current_setting('t.student')::uuid and n.kind='daily_questions'),(select sum(jsonb_array_length(context->'question_ids'))::integer from public.notifications where user_id=current_setting('t.student')::uuid and kind='daily_questions'),'all questions in the notification are distinct');
 select * from finish();
 rollback;

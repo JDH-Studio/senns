@@ -44,9 +44,6 @@ function greeting(name: string) {
 
 const socials = [
   { name: "WhatsApp", icon: "whatsapp", url: "https://whatsapp.com/channel/0029VbEB5EcEgGfMmwZ8QR3B" },
-  { name: "Instagram", icon: "instagram", url: "https://www.instagram.com/_scholau?cplk=MWNleGcyZ3E4cTBwYQ==" },
-  { name: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@_scholau" },
-  { name: "X", icon: "x", url: "https://x.com/_scholau" },
 ];
 const socialFooter = `<table role="presentation" cellspacing="0" cellpadding="0" style="margin:24px auto 0"><tr>${socials.map(social => `<td style="padding:0 10px"><a href="${escapeHtml(social.url)}"><img src="${app}/email/${social.icon}.png" alt="${social.name}" width="20" height="20" style="display:block;border:0"></a></td>`).join("")}</tr></table>`;
 
