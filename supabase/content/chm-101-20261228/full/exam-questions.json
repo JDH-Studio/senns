@@ -1,0 +1,1424 @@
+{
+ "id": "chm-101-exam-questions",
+ "courseCode": "CHM 101",
+ "courseLabel": "General Chemistry I",
+ "kind": "practice",
+ "title": "CHM 101 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for CHM 101",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "chm-101-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Which of these is an element?",
+   "options": [
+    "Air",
+    "Sulfur",
+    "Water",
+    "Salt"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a mixture.",
+    "1": "It has one kind of atom.",
+    "2": "It is a compound.",
+    "3": "Sodium chloride is a compound."
+   },
+   "solution": {
+    "text": "It has one kind of atom.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "The reaction Zn + CuSO₄ → ZnSO₄ + Cu is a",
+   "options": [
+    "combination",
+    "combustion",
+    "decomposition",
+    "displacement"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Two products form, so substances are not simply joining.",
+    "1": "Nothing is burning in oxygen here.",
+    "2": "Two reactants are used.",
+    "3": "Zinc takes copper's place."
+   },
+   "solution": {
+    "text": "Zinc takes copper's place.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which is a property of a compound?",
+   "options": [
+    "It has only one element",
+    "It can be separated by filtering",
+    "Its elements are in fixed proportions",
+    "Its proportions can vary"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is an element.",
+    "1": "Not by physical means.",
+    "2": "They are chemically joined.",
+    "3": "That is a mixture."
+   },
+   "solution": {
+    "text": "They are chemically joined.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "One mole of a substance contains",
+   "options": [
+    "12 particles",
+    "6.02 × 10⁻²³ particles",
+    "1000 particles",
+    "6.02 × 10²³ particles"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Twelve is a dozen, not a mole.",
+    "1": "The sign is wrong.",
+    "2": "A mole is far larger than a thousand.",
+    "3": "Avogadro's constant."
+   },
+   "solution": {
+    "text": "Avogadro's constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "The number of moles in 54 g of water (M = 18) is",
+   "options": [
+    "36",
+    "972",
+    "3",
+    "0.33"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This subtracts 18 from 54.",
+    "1": "This multiplies mass by molar mass.",
+    "2": "54 ÷ 18.",
+    "3": "This divides the wrong way round."
+   },
+   "solution": {
+    "text": "54 ÷ 18.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "The mass of 2 mol of NaOH (M = 40) is",
+   "options": [
+    "20 g",
+    "80 g",
+    "40 g",
+    "42 g"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides molar mass by moles.",
+    "1": "2 × 40.",
+    "2": "That is 1 mol.",
+    "3": "This adds moles to molar mass."
+   },
+   "solution": {
+    "text": "2 × 40.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The percentage by mass of carbon in CO₂ (C = 12, O = 16) is about",
+   "options": [
+    "27.3%",
+    "12%",
+    "72.7%",
+    "33.3%"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "12 ÷ 44.",
+    "1": "The molar mass of CO₂ was ignored.",
+    "2": "That is the percentage of oxygen.",
+    "3": "This counts atoms instead of using masses."
+   },
+   "solution": {
+    "text": "12 ÷ 44.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "In the balanced equation for burning methane, the coefficient of O₂ is",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Four O₂ would leave oxygen unbalanced.",
+    "1": "Three O₂ gives too many oxygen atoms.",
+    "2": "CH₄ + 2O₂ → CO₂ + 2H₂O.",
+    "3": "Oxygen would not balance."
+   },
+   "solution": {
+    "text": "CH₄ + 2O₂ → CO₂ + 2H₂O.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "When balancing an equation, you may change",
+   "options": [
+    "the elements present",
+    "the small numbers inside formulas",
+    "the numbers in front of formulas",
+    "the states only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Atoms cannot be created or changed in reactions.",
+    "1": "That changes the substance.",
+    "2": "Not the formulas.",
+    "3": "That does not balance."
+   },
+   "solution": {
+    "text": "Not the formulas.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "In 2H₂ + O₂ → 2H₂O, 6 mol of H₂ need",
+   "options": [
+    "12 mol of O₂",
+    "3 mol of O₂",
+    "6 mol of O₂",
+    "2 mol of O₂"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This doubles instead of halving.",
+    "1": "Ratio 2:1.",
+    "2": "The ratio is 2:1.",
+    "3": "This is too little for 6 mol."
+   },
+   "solution": {
+    "text": "Ratio 2:1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "The mass of CO₂ from burning 12 g of carbon (C = 12, CO₂ = 44) is",
+   "options": [
+    "22 g",
+    "12 g",
+    "56 g",
+    "44 g"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is half a mole.",
+    "1": "The added oxygen increases the mass.",
+    "2": "This adds 12 and 44.",
+    "3": "1 mol gives 1 mol."
+   },
+   "solution": {
+    "text": "1 mol gives 1 mol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "The limiting reactant is the one that",
+   "options": [
+    "is left over",
+    "is used up first",
+    "has the larger mass",
+    "is a gas"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the excess.",
+    "1": "It caps the product.",
+    "2": "Mass alone does not decide.",
+    "3": "State does not decide."
+   },
+   "solution": {
+    "text": "It caps the product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A theoretical yield of 40 g gives 30 g in practice. The percentage yield is",
+   "options": [
+    "70%",
+    "10%",
+    "133%",
+    "75%"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "30 divided by 40 is not 70%.",
+    "1": "This subtracts the two masses.",
+    "2": "This divides theoretical by actual yield.",
+    "3": "30 ÷ 40."
+   },
+   "solution": {
+    "text": "30 ÷ 40.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "The concentration of 0.5 mol in 2 dm³ of solution is",
+   "options": [
+    "4 mol/dm³",
+    "0.25 mol/dm³",
+    "1 mol/dm³",
+    "2.5 mol/dm³"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This divides volume by moles.",
+    "1": "0.5 ÷ 2.",
+    "2": "This multiplies moles by volume.",
+    "3": "This adds the two numbers."
+   },
+   "solution": {
+    "text": "0.5 ÷ 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "100 cm³ of 1 mol/dm³ solution is diluted to 500 cm³. The new concentration is",
+   "options": [
+    "0.2 mol/dm³",
+    "0.02 mol/dm³",
+    "5 mol/dm³",
+    "0.5 mol/dm³"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "c₁V₁ = c₂V₂.",
+    "1": "The decimal is wrong.",
+    "2": "Adding water lowers the concentration.",
+    "3": "A fivefold dilution gives one fifth."
+   },
+   "solution": {
+    "text": "c₁V₁ = c₂V₂.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "Across a period from left to right, atomic radius generally",
+   "options": [
+    "first doubles",
+    "decreases",
+    "stays the same",
+    "increases"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The radius does not double at any point.",
+    "1": "Nuclear charge rises.",
+    "2": "The radius changes as nuclear charge rises.",
+    "3": "Stronger pull makes the atom smaller."
+   },
+   "solution": {
+    "text": "Nuclear charge rises.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Down a group, first ionisation energy generally",
+   "options": [
+    "increases",
+    "decreases",
+    "is constant",
+    "becomes zero"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Outer electrons are farther out and easier to remove.",
+    "1": "The outer electron is further out.",
+    "2": "It changes as more shells are added.",
+    "3": "Energy is always needed to remove an electron."
+   },
+   "solution": {
+    "text": "The outer electron is further out.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "First ionisation energy is the energy needed to",
+   "options": [
+    "add an electron to an atom",
+    "melt an element",
+    "break a molecule",
+    "remove one electron from a gaseous atom"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is electron affinity.",
+    "1": "Melting is called fusion.",
+    "2": "That is bond energy.",
+    "3": "By definition."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "The most electronegative element is",
+   "options": [
+    "sodium",
+    "fluorine",
+    "oxygen",
+    "chlorine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Sodium gives electrons away readily.",
+    "1": "It pulls bonding pairs hardest.",
+    "2": "Oxygen comes second after fluorine.",
+    "3": "Chlorine is less electronegative than fluorine."
+   },
+   "solution": {
+    "text": "It pulls bonding pairs hardest.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Which has the largest atom?",
+   "options": [
+    "Lithium",
+    "Potassium",
+    "Sodium",
+    "Fluorine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Higher in the group.",
+    "1": "It is furthest down and left of these.",
+    "2": "One period above K.",
+    "3": "Fluorine is one of the smallest atoms."
+   },
+   "solution": {
+    "text": "It is furthest down and left of these.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "The shape of methane is",
+   "options": [
+    "tetrahedral",
+    "linear",
+    "bent",
+    "trigonal planar"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Four bond pairs.",
+    "1": "That is two regions.",
+    "2": "Bent is the shape of water.",
+    "3": "That shape has only three electron regions."
+   },
+   "solution": {
+    "text": "Four bond pairs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "The bond angle in water is about",
+   "options": [
+    "90°",
+    "180°",
+    "120°",
+    "104.5°"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Water's angle is wider than a right angle.",
+    "1": "That angle belongs to linear molecules.",
+    "2": "That angle belongs to trigonal planar molecules.",
+    "3": "Two lone pairs squeeze it."
+   },
+   "solution": {
+    "text": "Two lone pairs squeeze it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The hybridisation of carbon in ethene is",
+   "options": [
+    "sp",
+    "s²p²",
+    "sp³",
+    "sp²"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ethyne carbon is sp hybridised.",
+    "1": "This is not a hybrid orbital.",
+    "2": "Methane carbon is sp³ hybridised.",
+    "3": "Three regions."
+   },
+   "solution": {
+    "text": "Three regions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The molecule CO₂ is",
+   "options": [
+    "linear and polar",
+    "linear and non-polar",
+    "bent and polar",
+    "tetrahedral"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The two bond dipoles cancel out.",
+    "1": "The bond dipoles cancel.",
+    "2": "Carbon dioxide is straight, not bent.",
+    "3": "Carbon has only two electron regions."
+   },
+   "solution": {
+    "text": "The bond dipoles cancel.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The shape of NH₃ is",
+   "options": [
+    "trigonal pyramidal",
+    "trigonal planar",
+    "linear",
+    "tetrahedral"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Three bonds and a lone pair.",
+    "1": "The lone pair pushes.",
+    "2": "A lone pair pushes the bonds into a pyramid.",
+    "3": "Atoms only form a pyramid."
+   },
+   "solution": {
+    "text": "Three bonds and a lone pair.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Which molecule forms hydrogen bonds with others of its kind?",
+   "options": [
+    "CH₄",
+    "CO₂",
+    "H₂",
+    "NH₃"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "C is not electronegative enough.",
+    "1": "It has no hydrogen atom to donate.",
+    "2": "It has no lone pairs to accept.",
+    "3": "H bonded to N."
+   },
+   "solution": {
+    "text": "H bonded to N.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which forces act between all molecules?",
+   "options": [
+    "Hydrogen bonds",
+    "London forces",
+    "Covalent bonds",
+    "Ionic bonds"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Only some molecules can form these.",
+    "1": "Temporary dipoles.",
+    "2": "These act within molecules, not between.",
+    "3": "These act between ions, not molecules."
+   },
+   "solution": {
+    "text": "Temporary dipoles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Among F₂, Cl₂, Br₂ and I₂, the highest boiling point belongs to",
+   "options": [
+    "Br₂",
+    "Cl₂",
+    "F₂",
+    "I₂"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It has fewer electrons than I₂.",
+    "1": "Its London forces are weaker than iodine's.",
+    "2": "It is the smallest.",
+    "3": "More electrons, stronger London forces."
+   },
+   "solution": {
+    "text": "More electrons, stronger London forces.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Which statement about particles in a liquid is correct?",
+   "options": [
+    "They are fixed in place",
+    "They are close but can move past each other",
+    "They do not move",
+    "They are very far apart"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Fixed positions describe a solid.",
+    "1": "That is why liquids flow.",
+    "2": "Particles are always moving.",
+    "3": "Wide spacing describes a gas."
+   },
+   "solution": {
+    "text": "That is why liquids flow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "The pressure of a gas is caused by",
+   "options": [
+    "attraction between particles",
+    "the mass of the container",
+    "particles at rest",
+    "collisions of particles with the walls"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ideal gases have none.",
+    "1": "Container mass has no effect on pressure.",
+    "2": "Gas particles are never at rest.",
+    "3": "Each gives a push."
+   },
+   "solution": {
+    "text": "Each gives a push.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "The average kinetic energy of gas particles depends on",
+   "options": [
+    "volume only",
+    "absolute temperature",
+    "pressure only",
+    "the colour of the gas"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Volume does not set the average energy.",
+    "1": "It is proportional to T in kelvin.",
+    "2": "Temperature, not pressure, sets it.",
+    "3": "Colour has nothing to do with it."
+   },
+   "solution": {
+    "text": "It is proportional to T in kelvin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Real gases behave most like ideal gases at",
+   "options": [
+    "high temperature and high pressure",
+    "low temperature and low pressure",
+    "high temperature and low pressure",
+    "low temperature and high pressure"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "High pressure squeezes molecules close together.",
+    "1": "Cold slows molecules so attractions matter.",
+    "2": "Forces and volume matter least.",
+    "3": "Here real gases deviate the most."
+   },
+   "solution": {
+    "text": "Forces and volume matter least.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "A mixture has 2 mol of A and 3 mol of B at 50 kPa total. The partial pressure of A is",
+   "options": [
+    "10 kPa",
+    "25 kPa",
+    "30 kPa",
+    "20 kPa"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This does not use the mole fraction.",
+    "1": "The gases are not in equal amounts.",
+    "2": "That is the partial pressure of B.",
+    "3": "0.4 × 50."
+   },
+   "solution": {
+    "text": "0.4 × 50.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "The total pressure of non-reacting gases equals",
+   "options": [
+    "the average",
+    "the largest partial pressure",
+    "the sum of their partial pressures",
+    "the product of partial pressures"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Partial pressures are added, not averaged.",
+    "1": "Every gas contributes to the total.",
+    "2": "Dalton's law.",
+    "3": "Partial pressures are added, not multiplied."
+   },
+   "solution": {
+    "text": "Dalton's law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A gas of molar mass 4 compared with one of molar mass 16 diffuses",
+   "options": [
+    "at the same rate",
+    "twice as fast",
+    "four times as fast",
+    "half as fast"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Molar mass affects the speed of diffusion.",
+    "1": "√(16/4) = 2.",
+    "2": "Use the square root.",
+    "3": "The lighter gas moves faster, not slower."
+   },
+   "solution": {
+    "text": "√(16/4) = 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Hess's law states that the enthalpy change of a reaction",
+   "options": [
+    "depends on the catalyst",
+    "is always negative",
+    "depends on the time taken",
+    "does not depend on the route taken"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A catalyst leaves ΔH unchanged.",
+    "1": "Some reactions take in heat.",
+    "2": "Speed does not change the enthalpy.",
+    "3": "Only start and end matter."
+   },
+   "solution": {
+    "text": "Only start and end matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Breaking a chemical bond is",
+   "options": [
+    "always spontaneous",
+    "exothermic",
+    "endothermic",
+    "free of energy"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Breaking bonds needs energy to be supplied.",
+    "1": "That is making bonds.",
+    "2": "Energy goes in.",
+    "3": "Energy must be put in."
+   },
+   "solution": {
+    "text": "Energy goes in.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "If bonds broken total 600 kJ and bonds made total 800 kJ, ΔH is",
+   "options": [
+    "+200 kJ",
+    "−200 kJ",
+    "+1400 kJ",
+    "−1400 kJ"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The sign is wrong.",
+    "1": "600 − 800.",
+    "2": "Bond energies are subtracted, not added.",
+    "3": "Adding the two values is not the method."
+   },
+   "solution": {
+    "text": "600 − 800.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Increasing the temperature speeds a reaction mainly because",
+   "options": [
+    "the activation energy falls",
+    "ΔH changes",
+    "more particles have at least the activation energy",
+    "the particles grow"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is a catalyst.",
+    "1": "The enthalpy change is not the reason.",
+    "2": "More collisions succeed.",
+    "3": "Particles do not change size."
+   },
+   "solution": {
+    "text": "More collisions succeed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A catalyst",
+   "options": [
+    "is consumed",
+    "shifts the equilibrium to products",
+    "increases ΔH",
+    "lowers the activation energy and is not used up"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is recovered unchanged at the end.",
+    "1": "It speeds both ways.",
+    "2": "It leaves ΔH exactly the same.",
+    "3": "It offers another path."
+   },
+   "solution": {
+    "text": "It offers another path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Powdered marble reacts faster than lumps because it has",
+   "options": [
+    "a higher mass",
+    "a larger surface area",
+    "a different formula",
+    "a lower activation energy"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Mass is the same.",
+    "1": "More collisions with acid.",
+    "2": "Powder and lumps are the same substance.",
+    "3": "Grinding does not change the activation energy."
+   },
+   "solution": {
+    "text": "More collisions with acid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "A concentration drops from 1.0 to 0.4 mol/dm³ in 20 s. The average rate is",
+   "options": [
+    "12",
+    "0.02",
+    "0.05",
+    "0.03 mol dm⁻³ s⁻¹"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This multiplies the change by time.",
+    "1": "This divides only the final value.",
+    "2": "This divides only the starting value.",
+    "3": "0.6 ÷ 20."
+   },
+   "solution": {
+    "text": "0.6 ÷ 20.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "For 2SO₂ + O₂ ⇌ 2SO₃, Kc is",
+   "options": [
+    "[SO₃]/([SO₂][O₂])",
+    "[SO₃]²/([SO₂]²[O₂])",
+    "[SO₃]²+[SO₂]²",
+    "[SO₂]²[O₂]/[SO₃]²"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The powers from the equation are missing.",
+    "1": "Products over reactants with powers.",
+    "2": "Kc is a ratio, not a sum.",
+    "3": "This is the expression upside down."
+   },
+   "solution": {
+    "text": "Products over reactants with powers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Which change alters the value of Kc?",
+   "options": [
+    "Changing concentration",
+    "Adding a catalyst",
+    "Changing pressure",
+    "A change of temperature"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The position shifts but Kc stays.",
+    "1": "A catalyst only speeds both directions.",
+    "2": "Pressure may shift position, not Kc.",
+    "3": "Only temperature."
+   },
+   "solution": {
+    "text": "Only temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "For an exothermic reaction at equilibrium, raising the temperature",
+   "options": [
+    "shifts it towards products",
+    "shifts it towards reactants",
+    "stops the reaction",
+    "has no effect"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Heat favours the endothermic reverse direction.",
+    "1": "The endothermic side is favoured.",
+    "2": "Both reactions carry on.",
+    "3": "Temperature does move an equilibrium."
+   },
+   "solution": {
+    "text": "The endothermic side is favoured.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "For H₂ + I₂ ⇌ 2HI, increasing the pressure",
+   "options": [
+    "shifts right",
+    "shifts left",
+    "does not shift the position",
+    "changes Kc"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Both sides have two moles of gas.",
+    "1": "Equal gas moles mean no shift.",
+    "2": "Two gas molecules on each side.",
+    "3": "Only temperature changes Kc."
+   },
+   "solution": {
+    "text": "Two gas molecules on each side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Acid reacting with a metal carbonate gives",
+   "options": [
+    "salt, water and carbon dioxide",
+    "a base",
+    "salt and hydrogen",
+    "salt and water only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Standard reaction.",
+    "1": "An acid reacting gives a salt instead.",
+    "2": "That is with a metal.",
+    "3": "Carbon dioxide gas is also formed."
+   },
+   "solution": {
+    "text": "Standard reaction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Which is an acid salt?",
+   "options": [
+    "Na₂CO₃",
+    "NaCl",
+    "NaHCO₃",
+    "K₂SO₄"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "All its acid hydrogen has been replaced.",
+    "1": "It has no replaceable hydrogen left.",
+    "2": "It still has a replaceable hydrogen.",
+    "3": "Both hydrogens of the acid are replaced."
+   },
+   "solution": {
+    "text": "It still has a replaceable hydrogen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The solution of sodium ethanoate (CH₃COONa) is",
+   "options": [
+    "neutral",
+    "a buffer by itself",
+    "acidic",
+    "basic"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is from a weak acid, not strong.",
+    "1": "It needs the acid too.",
+    "2": "The acid is weak.",
+    "3": "Weak acid and strong base."
+   },
+   "solution": {
+    "text": "Weak acid and strong base.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "25 cm³ of 0.2 mol/dm³ NaOH needs what volume of 0.1 mol/dm³ HCl to neutralise?",
+   "options": [
+    "50 cm³",
+    "25 cm³",
+    "12.5 cm³",
+    "100 cm³"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Moles 0.005; V = 0.05 dm³.",
+    "1": "The acid is half as concentrated.",
+    "2": "The ratio is inverted.",
+    "3": "This is twice the volume needed."
+   },
+   "solution": {
+    "text": "Moles 0.005; V = 0.05 dm³.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "An alpha particle is",
+   "options": [
+    "an electron",
+    "a helium-4 nucleus",
+    "a proton",
+    "electromagnetic radiation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A fast electron is a beta particle.",
+    "1": "2 protons and 2 neutrons.",
+    "2": "An alpha particle has two protons and neutrons.",
+    "3": "That describes gamma rays."
+   },
+   "solution": {
+    "text": "2 protons and 2 neutrons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "In alpha decay the mass number",
+   "options": [
+    "rises by 1",
+    "falls by 2",
+    "is unchanged",
+    "falls by 4"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Losing a helium nucleus lowers the mass.",
+    "1": "That is the atomic number.",
+    "2": "That is beta or gamma.",
+    "3": "Two protons and two neutrons leave."
+   },
+   "solution": {
+    "text": "Two protons and two neutrons leave.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Which radiation is stopped by a sheet of paper?",
+   "options": [
+    "Beta",
+    "All of them",
+    "Alpha",
+    "Gamma"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Beta needs a few millimetres of aluminium.",
+    "1": "Gamma and beta pass through paper.",
+    "2": "It interacts strongly.",
+    "3": "Gamma needs thick lead or concrete."
+   },
+   "solution": {
+    "text": "It interacts strongly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Gamma emission changes",
+   "options": [
+    "neither mass number nor atomic number",
+    "both",
+    "the atomic number by 1",
+    "the mass number by 4"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is energy.",
+    "1": "Gamma is energy only, with no particles.",
+    "2": "That change happens in beta decay.",
+    "3": "That change happens in alpha decay."
+   },
+   "solution": {
+    "text": "It is energy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Radium-226 (atomic number 88) emits an alpha particle. The product is",
+   "options": [
+    "thorium-230",
+    "radon-222",
+    "radium-222",
+    "actinium-226"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This adds the alpha particle instead.",
+    "1": "226 − 4 and 88 − 2 = 86.",
+    "2": "Losing two protons changes the element.",
+    "3": "That product would come from beta decay."
+   },
+   "solution": {
+    "text": "226 − 4 and 88 − 2 = 86.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "The half-life of an isotope is",
+   "options": [
+    "the time for all to decay",
+    "half the time to decay completely",
+    "the time for half its nuclei to decay",
+    "fixed by temperature"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Decay never finishes at a set time.",
+    "1": "There is no fixed time for complete decay.",
+    "2": "By definition.",
+    "3": "Temperature does not affect decay."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A 64 g sample has a half-life of 2 h. What remains after 8 h?",
+   "options": [
+    "4 g",
+    "8 g",
+    "32 g",
+    "16 g"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "4 half-lives: 64/16.",
+    "1": "That is 3 half-lives.",
+    "2": "That remains after only one half-life.",
+    "3": "That remains after two half-lives."
+   },
+   "solution": {
+    "text": "4 half-lives: 64/16.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "Which is a use of radioactive isotopes in medicine?",
+   "options": [
+    "Colouring cloth",
+    "Tracing how substances move in the body",
+    "Softening hard water",
+    "Making water boil faster at home"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Dyes do this, not radioactivity.",
+    "1": "Detectors follow them.",
+    "2": "This uses chemical methods.",
+    "3": "Isotopes are not used for this."
+   },
+   "solution": {
+    "text": "Detectors follow them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "To reduce your exposure to radiation you should",
+   "options": [
+    "keep your distance, keep the time short and use shielding",
+    "touch it quickly",
+    "hold the source closely",
+    "warm the source"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Three rules.",
+    "1": "Sources should be handled with tongs.",
+    "2": "Being close increases the dose.",
+    "3": "Heating does not change decay."
+   },
+   "solution": {
+    "text": "Three rules.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Carbon-14 decays by beta emission to",
+   "options": [
+    "boron-14",
+    "nitrogen-14",
+    "carbon-12",
+    "oxygen-16"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Atomic number would fall.",
+    "1": "Atomic number 6 becomes 7.",
+    "2": "Beta decay keeps the mass number.",
+    "3": "The mass number must stay at 14."
+   },
+   "solution": {
+    "text": "Atomic number 6 becomes 7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "Which mixture can be separated by filtering?",
+   "options": [
+    "Air",
+    "Sand and water",
+    "Ethanol and water",
+    "Salt solution"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Air is a mixture of gases.",
+    "1": "Sand does not dissolve.",
+    "2": "These liquids need distillation.",
+    "3": "The salt is dissolved and passes through."
+   },
+   "solution": {
+    "text": "Sand does not dissolve.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the mole concept. 10 g of CaCO₃ (M = 100) decomposes: CaCO₃ → CaO + CO₂. Find the mass of CaO (M = 56) and the moles of CO₂.",
+   "marks": 12,
+   "rubric": "A mole is 6.02 × 10²³ particles; its mass in grams is the molar mass. Moles of CaCO₃ = 10 ÷ 100 = 0.1. Ratio 1:1:1, so CaO = 0.1 × 56 = 5.6 g and CO₂ = 0.1 mol. Four marks for the concept, four for CaO and four for CO₂.",
+   "solution": {
+    "text": "A mole is 6.02 × 10²³ particles; its mass in grams is the molar mass. Moles of CaCO₃ = 10 ÷ 100 = 0.1. Ratio 1:1:1, so CaO = 0.1 × 56 = 5.6 g and CO₂ = 0.1 mol. Four marks for the concept, four for CaO and four for CO₂.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe the trends in atomic radius, ionisation energy and electronegativity across a period and down a group, and explain them.",
+   "marks": 12,
+   "rubric": "Across a period radius falls, ionisation energy and electronegativity rise, because nuclear charge increases within the same shell. Down a group radius rises and the other two fall, because more shells shield the outer electrons and put them further from the nucleus.",
+   "solution": {
+    "text": "Across a period radius falls, ionisation energy and electronegativity rise, because nuclear charge increases within the same shell. Down a group radius rises and the other two fall, because more shells shield the outer electrons and put them further from the nucleus.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q64",
+   "type": "written",
+   "prompt": "Use electron-pair repulsion to give the shapes and approximate bond angles of CH₄, NH₃ and H₂O.",
+   "marks": 10,
+   "rubric": "CH₄: four bond pairs, tetrahedral, 109.5°. NH₃: three bond pairs and one lone pair, trigonal pyramidal, about 107°. H₂O: two bond pairs and two lone pairs, bent, about 104.5°. Lone pairs repel more than bond pairs, so angles shrink.",
+   "solution": {
+    "text": "CH₄: four bond pairs, tetrahedral, 109.5°. NH₃: three bond pairs and one lone pair, trigonal pyramidal, about 107°. H₂O: two bond pairs and two lone pairs, bent, about 104.5°. Lone pairs repel more than bond pairs, so angles shrink.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q65",
+   "type": "written",
+   "prompt": "State Le Chatelier's principle and apply it to N₂ + 3H₂ ⇌ 2NH₃ (exothermic) for changes in pressure, temperature and addition of a catalyst.",
+   "marks": 12,
+   "rubric": "A system at equilibrium shifts to oppose a change. Higher pressure favours ammonia (fewer gas molecules). Higher temperature favours reactants because the forward reaction is exothermic. A catalyst speeds both directions equally and does not shift the position.",
+   "solution": {
+    "text": "A system at equilibrium shifts to oppose a change. Higher pressure favours ammonia (fewer gas molecules). Higher temperature favours reactants because the forward reaction is exothermic. A catalyst speeds both directions equally and does not shift the position.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q66",
+   "type": "written",
+   "prompt": "Explain four factors that affect the rate of a reaction, using collision theory.",
+   "marks": 10,
+   "rubric": "Concentration or pressure: more collisions per second. Surface area: more exposed particles. Temperature: faster particles and more with activation energy. Catalyst: lower activation energy. Particles must collide with enough energy and a suitable orientation.",
+   "solution": {
+    "text": "Concentration or pressure: more collisions per second. Surface area: more exposed particles. Temperature: faster particles and more with activation energy. Catalyst: lower activation energy. Particles must collide with enough energy and a suitable orientation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "chm-101-exam-questions-q67",
+   "type": "written",
+   "prompt": "Compare alpha, beta and gamma radiation, and calculate the mass left of 40 g of an isotope (half-life 3 days) after 9 days.",
+   "marks": 12,
+   "rubric": "Alpha: helium nucleus, stopped by paper. Beta: electron, stopped by aluminium. Gamma: electromagnetic wave, reduced by thick lead. 9 days is 3 half-lives, so 40 × 1/8 = 5 g. Two marks for each radiation type, two for its stopping, and four for the calculation.",
+   "solution": {
+    "text": "Alpha: helium nucleus, stopped by paper. Beta: electron, stopped by aluminium. Gamma: electromagnetic wave, reduced by thick lead. 9 days is 3 half-lives, so 40 × 1/8 = 5 g. Two marks for each radiation type, two for its stopping, and four for the calculation.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
