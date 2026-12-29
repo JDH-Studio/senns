@@ -1,0 +1,1424 @@
+{
+ "id": "nsc-203-exam-questions",
+ "courseCode": "NSC 203",
+ "courseLabel": "Developmental Psychology",
+ "kind": "practice",
+ "title": "NSC 203 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for NSC 203",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "nsc-203-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "Developmental psychology studies",
+   "options": [
+    "only the behaviour of animals",
+    "the structure of society",
+    "only mental illness",
+    "change across the whole of life"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It centres on human change over the lifespan.",
+    "1": "That is mainly the work of sociology.",
+    "2": "It covers normal development as well as problems.",
+    "3": "From conception to death."
+   },
+   "solution": {
+    "text": "From conception to death.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Following the same people for many years is a",
+   "options": [
+    "longitudinal study",
+    "survey on one day",
+    "case report of one visit",
+    "cross-sectional study"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It tracks change within individuals.",
+    "1": "One day gives only a snapshot.",
+    "2": "A single visit cannot show change.",
+    "3": "That compares different ages at one time."
+   },
+   "solution": {
+    "text": "It tracks change within individuals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "Which domain includes thinking and language?",
+   "options": [
+    "Physical",
+    "Psychosocial",
+    "Economic",
+    "Cognitive"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This domain concerns body growth and movement.",
+    "1": "This concerns feelings and relationships.",
+    "2": "This is not one of the three domains.",
+    "3": "It covers mental processes."
+   },
+   "solution": {
+    "text": "It covers mental processes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Growth differs from development because growth is",
+   "options": [
+    "a gain in new skills",
+    "a measurable increase in size",
+    "something that ends at birth",
+    "change only in feelings"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Gaining new skills describes development instead.",
+    "1": "Such as weight or height.",
+    "2": "Growth continues long after birth.",
+    "3": "Feelings are part of development."
+   },
+   "solution": {
+    "text": "Such as weight or height.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Cephalocaudal development proceeds",
+   "options": [
+    "from head to foot",
+    "from fingers to shoulders",
+    "from left to right",
+    "from foot to head"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Head control comes first.",
+    "1": "Control moves from the centre outwards.",
+    "2": "The term does not describe sides.",
+    "3": "The order is the reverse of this."
+   },
+   "solution": {
+    "text": "Head control comes first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Proximodistal development proceeds",
+   "options": [
+    "from the hands inwards",
+    "from head to foot",
+    "from the centre of the body outwards",
+    "from the legs to the arms"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Fine finger control comes last.",
+    "1": "That is the cephalocaudal pattern.",
+    "2": "Shoulders before fingers.",
+    "3": "This is not the pattern described."
+   },
+   "solution": {
+    "text": "Shoulders before fingers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Change that unfolds from inherited timing is called",
+   "options": [
+    "maturation",
+    "socialisation",
+    "imitation",
+    "conditioning"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It sets readiness for skills.",
+    "1": "That is learning the ways of a group.",
+    "2": "That is learning by copying others.",
+    "3": "That is learning by association or consequence."
+   },
+   "solution": {
+    "text": "It sets readiness for skills.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "The embryonic stage lasts until the end of week",
+   "options": [
+    "2",
+    "8",
+    "40",
+    "20"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the germinal stage.",
+    "1": "Organs form in this stage.",
+    "2": "That is about the time of birth.",
+    "3": "By then the fetus is growing well."
+   },
+   "solution": {
+    "text": "Organs form in this stage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which reflex makes a newborn turn towards a touch on the cheek?",
+   "options": [
+    "Rooting",
+    "Grasp",
+    "Moro",
+    "Knee jerk"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It helps with feeding.",
+    "1": "That closes the fingers around an object.",
+    "2": "That is the startle response.",
+    "3": "That is a tendon reflex of the leg."
+   },
+   "solution": {
+    "text": "It helps with feeding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Birth weight is usually about tripled by",
+   "options": [
+    "one year",
+    "three months",
+    "five years",
+    "one month"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A common guide.",
+    "1": "The baby has not yet doubled by then.",
+    "2": "Weight has far more than tripled by then.",
+    "3": "Far too short a time for tripling."
+   },
+   "solution": {
+    "text": "A common guide.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "A social smile usually appears at about",
+   "options": [
+    "1 year",
+    "6 weeks",
+    "birth",
+    "6 months"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is far later than usual.",
+    "1": "An early social milestone.",
+    "2": "Early newborn grimaces are not social smiles.",
+    "3": "By then babies smile freely already."
+   },
+   "solution": {
+    "text": "An early social milestone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "WHO advises exclusive breastfeeding for the first",
+   "options": [
+    "twelve months",
+    "two weeks",
+    "two years",
+    "six months"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Other foods are needed before this.",
+    "1": "This is much too short.",
+    "2": "Breastfeeding may continue, but not exclusively.",
+    "3": "Then add other foods."
+   },
+   "solution": {
+    "text": "Then add other foods.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The close emotional bond between infant and caregiver is",
+   "options": [
+    "attachment",
+    "maturation",
+    "conservation",
+    "regression"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It grows from reliable care.",
+    "1": "That is growth from inherited timing.",
+    "2": "That is an idea in Piaget's theory.",
+    "3": "That is a return to earlier behaviour."
+   },
+   "solution": {
+    "text": "It grows from reliable care.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "Playing beside another child without joining in is",
+   "options": [
+    "competitive sport",
+    "solitary play",
+    "cooperative play",
+    "parallel play"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That has rules and opponents.",
+    "1": "The child is alone, not beside others.",
+    "2": "That involves shared aims and roles.",
+    "3": "Common in toddlers."
+   },
+   "solution": {
+    "text": "Common in toddlers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A child of seven who compares work with classmates is at the age of",
+   "options": [
+    "late adulthood",
+    "toddlerhood",
+    "middle childhood",
+    "infancy"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This refers to old age.",
+    "1": "Toddlers are not yet at school.",
+    "2": "School becomes central.",
+    "3": "Infants do not compare school work."
+   },
+   "solution": {
+    "text": "School becomes central.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The WHO age range for adolescence is",
+   "options": [
+    "10 to 19 years",
+    "20 to 40 years",
+    "2 to 6 years",
+    "6 to 9 years"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A working definition.",
+    "1": "That is young adulthood.",
+    "2": "That is early childhood.",
+    "3": "That is still childhood."
+   },
+   "solution": {
+    "text": "A working definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The first menstrual period is called",
+   "options": [
+    "puberty",
+    "menarche",
+    "menopause",
+    "ovulation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the whole process of maturing.",
+    "1": "A sign of puberty.",
+    "2": "That is the end of periods.",
+    "3": "That is release of an egg each cycle."
+   },
+   "solution": {
+    "text": "A sign of puberty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "The main psychosocial task of adolescence is",
+   "options": [
+    "learning to walk",
+    "forming an identity",
+    "developing trust",
+    "retiring from work"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That belongs to infancy.",
+    "1": "Who am I?",
+    "2": "That is the task of infancy.",
+    "3": "That belongs to later life."
+   },
+   "solution": {
+    "text": "Who am I?",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Difficulty focusing on near objects in middle age is",
+   "options": [
+    "menopause",
+    "regression",
+    "dementia",
+    "presbyopia"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the end of menstruation.",
+    "1": "That is a behaviour under stress.",
+    "2": "That is a disease affecting the brain.",
+    "3": "The lens stiffens."
+   },
+   "solution": {
+    "text": "The lens stiffens.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Which ability tends to stay strong in old age?",
+   "options": [
+    "Muscle strength",
+    "Crystallised intelligence",
+    "Reaction speed",
+    "Fluid reasoning"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Strength usually falls with age.",
+    "1": "Built from knowledge.",
+    "2": "Speed usually slows with age.",
+    "3": "It tends to decline with age."
+   },
+   "solution": {
+    "text": "Built from knowledge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Sudden confusion in an older person should be",
+   "options": [
+    "treated only with rest",
+    "ignored until next year",
+    "accepted as normal ageing",
+    "assessed promptly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The cause must be found first.",
+    "1": "Delay could be dangerous.",
+    "2": "Sudden confusion is not normal ageing.",
+    "3": "It may signal illness."
+   },
+   "solution": {
+    "text": "It may signal illness.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "How many stages did Erikson describe?",
+   "options": [
+    "Four",
+    "Three",
+    "Eight",
+    "Five"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Piaget described four cognitive stages.",
+    "1": "Kohlberg described three moral levels.",
+    "2": "Across the whole of life.",
+    "3": "Kübler-Ross described five reactions."
+   },
+   "solution": {
+    "text": "Across the whole of life.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The conflict of infancy according to Erikson is",
+   "options": [
+    "intimacy against isolation",
+    "trust against mistrust",
+    "autonomy against shame",
+    "industry against inferiority"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is young adulthood.",
+    "1": "Reliable care builds trust.",
+    "2": "This belongs to toddlers.",
+    "3": "This is school age."
+   },
+   "solution": {
+    "text": "Reliable care builds trust.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Preschool children work through",
+   "options": [
+    "identity against confusion",
+    "trust against mistrust",
+    "initiative against guilt",
+    "integrity against despair"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That conflict belongs to adolescence.",
+    "1": "Trust against mistrust belongs to infancy.",
+    "2": "They plan and try things.",
+    "3": "That is old age."
+   },
+   "solution": {
+    "text": "They plan and try things.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "The school-age conflict is",
+   "options": [
+    "industry against inferiority",
+    "generativity against stagnation",
+    "intimacy against isolation",
+    "autonomy against doubt"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Competence grows.",
+    "1": "This is middle adulthood.",
+    "2": "This is young adulthood.",
+    "3": "This is the toddler stage."
+   },
+   "solution": {
+    "text": "Competence grows.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "Caring for the next generation is part of",
+   "options": [
+    "identity",
+    "integrity",
+    "autonomy",
+    "generativity"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the adolescent task.",
+    "1": "That is looking back in old age.",
+    "2": "That is the toddler task.",
+    "3": "The task of middle age."
+   },
+   "solution": {
+    "text": "The task of middle age.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "An older adult who looks back with regret may experience",
+   "options": [
+    "isolation of youth",
+    "role confusion",
+    "despair",
+    "guilt of initiative"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Intimacy issues belong to young adults.",
+    "1": "That is an adolescent issue.",
+    "2": "The opposite of integrity.",
+    "3": "That belongs to preschool years."
+   },
+   "solution": {
+    "text": "The opposite of integrity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Changing an idea to fit new experience is",
+   "options": [
+    "assimilation",
+    "accommodation",
+    "conservation",
+    "extinction"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That fits experience into existing ideas.",
+    "1": "One of Piaget's processes.",
+    "2": "That is knowing amount stays the same.",
+    "3": "That is the fading of a learned response."
+   },
+   "solution": {
+    "text": "One of Piaget's processes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Object permanence means knowing that",
+   "options": [
+    "hidden objects still exist",
+    "ideas can be abstract",
+    "others think differently",
+    "water keeps its amount"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Gained in infancy.",
+    "1": "That is formal reasoning.",
+    "2": "That is taking another viewpoint.",
+    "3": "Knowing amounts stay equal is conservation."
+   },
+   "solution": {
+    "text": "Gained in infancy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A four year old is usually in Piaget's",
+   "options": [
+    "sensorimotor stage",
+    "formal operational stage",
+    "concrete operational stage",
+    "preoperational stage"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This ends at about two years.",
+    "1": "This starts at about eleven.",
+    "2": "This starts at about seven.",
+    "3": "Pretend play and words."
+   },
+   "solution": {
+    "text": "Pretend play and words.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Conservation is usually grasped in the",
+   "options": [
+    "germinal stage",
+    "concrete operational stage",
+    "sensorimotor stage",
+    "preoperational stage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a prenatal stage.",
+    "1": "Logic about real things.",
+    "2": "Infants learn object permanence then.",
+    "3": "Children often fail such tasks then."
+   },
+   "solution": {
+    "text": "Logic about real things.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Kohlberg's preconventional level bases right and wrong on",
+   "options": [
+    "punishment and reward",
+    "universal principles",
+    "law and approval",
+    "scientific proof"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Self-interest rules.",
+    "1": "Universal principles mark the postconventional level.",
+    "2": "Law and approval mark the conventional level.",
+    "3": "This is not part of the theory."
+   },
+   "solution": {
+    "text": "Self-interest rules.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Who stressed care and relationships in moral judgement?",
+   "options": [
+    "Carol Gilligan",
+    "B. F. Skinner",
+    "Alfred Binet",
+    "Ivan Pavlov"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A response to Kohlberg.",
+    "1": "Skinner studied operant conditioning.",
+    "2": "Binet made ability tests.",
+    "3": "Pavlov studied classical conditioning."
+   },
+   "solution": {
+    "text": "A response to Kohlberg.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Learning is best defined as",
+   "options": [
+    "a change caused only by growth",
+    "an inherited reflex",
+    "a lasting change from experience",
+    "a short change from tiredness"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Change from growth alone is maturation.",
+    "1": "Reflexes need no experience.",
+    "2": "In behaviour or knowledge.",
+    "3": "That is temporary, not learning."
+   },
+   "solution": {
+    "text": "In behaviour or knowledge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Pavlov's dogs salivating to a sound shows",
+   "options": [
+    "classical conditioning",
+    "insight learning",
+    "operant conditioning",
+    "modelling"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Association of signals.",
+    "1": "That is a sudden grasp.",
+    "2": "That depends on consequences.",
+    "3": "That is learning by watching."
+   },
+   "solution": {
+    "text": "Association of signals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Behaviour shaped by its consequences is",
+   "options": [
+    "classical conditioning",
+    "operant conditioning",
+    "habituation only",
+    "maturation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That links two signals.",
+    "1": "Skinner's work.",
+    "2": "That is getting used to a signal.",
+    "3": "That is inherited timing."
+   },
+   "solution": {
+    "text": "Skinner's work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "Negative reinforcement",
+   "options": [
+    "strengthens behaviour by removing something unpleasant",
+    "weakens behaviour by adding pain",
+    "has no effect on behaviour",
+    "adds praise"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It is not punishment.",
+    "1": "Adding pain to reduce behaviour is punishment.",
+    "2": "It does increase the behaviour.",
+    "3": "That is positive reinforcement."
+   },
+   "solution": {
+    "text": "It is not punishment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A behaviour fading when no longer rewarded is",
+   "options": [
+    "accommodation",
+    "attachment",
+    "extinction",
+    "projection"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is changing an idea.",
+    "1": "That is an emotional bond.",
+    "2": "Without reinforcement.",
+    "3": "That is a defence mechanism."
+   },
+   "solution": {
+    "text": "Without reinforcement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Self-efficacy is",
+   "options": [
+    "automatic reflex action",
+    "belief in one's ability to do something",
+    "the size of one's family",
+    "the fear of failure"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Reflexes need no belief.",
+    "1": "Bandura's idea.",
+    "2": "Family size has nothing to do with it.",
+    "3": "That is a feeling, not this term."
+   },
+   "solution": {
+    "text": "Bandura's idea.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A nurse checks learning best by asking the patient to",
+   "options": [
+    "sign a form",
+    "nod politely",
+    "listen again",
+    "show the skill back"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A signature does not show skill.",
+    "1": "A nod does not prove understanding.",
+    "2": "Listening alone does not test ability.",
+    "3": "Return demonstration."
+   },
+   "solution": {
+    "text": "Return demonstration.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Spearman proposed",
+   "options": [
+    "three abilities",
+    "a general factor of intelligence",
+    "four stages of thought",
+    "eight separate intelligences"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is Sternberg's theory.",
+    "1": "Often called g.",
+    "2": "That is Piaget's theory.",
+    "3": "That is Gardner's view."
+   },
+   "solution": {
+    "text": "Often called g.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Analytical, creative and practical abilities come from",
+   "options": [
+    "Gardner",
+    "Erikson",
+    "Binet",
+    "Sternberg"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "He listed multiple intelligences.",
+    "1": "He studied psychosocial stages.",
+    "2": "He made early tests.",
+    "3": "His triarchic theory."
+   },
+   "solution": {
+    "text": "His triarchic theory.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "The average score on modern IQ tests is",
+   "options": [
+    "10",
+    "150",
+    "100",
+    "50"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This is far below the scale.",
+    "1": "This is well above average.",
+    "2": "By design of the scale.",
+    "3": "This is not the average."
+   },
+   "solution": {
+    "text": "By design of the scale.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A child aged 10 with mental age 8 has a ratio IQ of",
+   "options": [
+    "18",
+    "2",
+    "125",
+    "80"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This adds the two ages.",
+    "1": "This subtracts the ages.",
+    "2": "This divides the ages the wrong way round.",
+    "3": "8 divided by 10, times 100."
+   },
+   "solution": {
+    "text": "8 divided by 10, times 100.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Which can affect intelligence test results?",
+   "options": [
+    "Only eye colour",
+    "Unfamiliar language or culture",
+    "Nothing at all",
+    "Only height"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Eye colour has no effect.",
+    "1": "So scores need care.",
+    "2": "Many factors affect performance.",
+    "3": "Height does not decide the score."
+   },
+   "solution": {
+    "text": "So scores need care.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The feeling part of an attitude is",
+   "options": [
+    "cognitive",
+    "physical",
+    "affective",
+    "behavioural"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the belief part.",
+    "1": "This is not one of the three parts.",
+    "2": "Emotions about something.",
+    "3": "That is readiness to act."
+   },
+   "solution": {
+    "text": "Emotions about something.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "In the health belief model, feeling at risk is",
+   "options": [
+    "cue to action",
+    "self-efficacy",
+    "perceived benefit",
+    "perceived susceptibility"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is a prompt.",
+    "1": "That is confidence in acting.",
+    "2": "That is belief the action helps.",
+    "3": "A reason to act."
+   },
+   "solution": {
+    "text": "A reason to act.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A clinic reminder message is an example of",
+   "options": [
+    "a cue to action",
+    "a barrier",
+    "a reflex",
+    "a defence mechanism"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It prompts behaviour.",
+    "1": "A barrier stands in the way.",
+    "2": "Reflexes are automatic bodily acts.",
+    "3": "That protects from distress."
+   },
+   "solution": {
+    "text": "It prompts behaviour.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The theory of planned behaviour includes",
+   "options": [
+    "the Moro reflex",
+    "conservation",
+    "object permanence",
+    "subjective norm"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is a newborn reflex.",
+    "1": "That is an idea about amounts.",
+    "2": "That is from Piaget.",
+    "3": "What others expect."
+   },
+   "solution": {
+    "text": "What others expect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Which shows that knowledge alone may not change behaviour?",
+   "options": [
+    "A person who reads a map",
+    "A smoker who knows the risk but continues",
+    "A baby who grasps a finger",
+    "A child who grows taller"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This shows a skill.",
+    "1": "Other factors matter.",
+    "2": "This is a reflex.",
+    "3": "This is physical growth."
+   },
+   "solution": {
+    "text": "Other factors matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Going back to earlier behaviour under stress is",
+   "options": [
+    "bargaining",
+    "projection",
+    "rationalisation",
+    "regression"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is offering deals to avoid loss.",
+    "1": "That attributes one's feelings to others.",
+    "2": "That gives acceptable reasons.",
+    "3": "Common in sick children."
+   },
+   "solution": {
+    "text": "Common in sick children.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "Refusing to accept a diagnosis is",
+   "options": [
+    "acceptance",
+    "denial",
+    "extinction",
+    "accommodation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is coming to terms with it.",
+    "1": "It may delay care.",
+    "2": "That is fading of a response.",
+    "3": "That is changing a mental idea."
+   },
+   "solution": {
+    "text": "It may delay care.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Praying or talking to a friend to calm down is mainly",
+   "options": [
+    "emotion-focused coping",
+    "conditioning",
+    "problem-focused coping",
+    "regression"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "It manages feelings.",
+    "1": "That is a form of learning.",
+    "2": "That tackles the cause itself.",
+    "3": "That is a return to younger behaviour."
+   },
+   "solution": {
+    "text": "It manages feelings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "The five reactions to loss were described by",
+   "options": [
+    "Kübler-Ross",
+    "Bandura",
+    "Gardner",
+    "Kohlberg"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Not a fixed sequence.",
+    "1": "Bandura studied social learning.",
+    "2": "Gardner is known for studying intelligences.",
+    "3": "Kohlberg studied moral reasoning."
+   },
+   "solution": {
+    "text": "Not a fixed sequence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A preschool child in hospital may think illness is",
+   "options": [
+    "a genetic disorder",
+    "a normal part of school",
+    "an economic cost",
+    "a punishment"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "They cannot reason this way yet.",
+    "1": "This is not a typical belief.",
+    "2": "Young children do not think this way.",
+    "3": "Reassure that it is not."
+   },
+   "solution": {
+    "text": "Reassure that it is not.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "Which best helps a hospitalised toddler?",
+   "options": [
+    "Keeping parents away",
+    "Changing routines often",
+    "Letting a parent stay",
+    "Avoiding any explanation"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Separation from parents increases the child's distress.",
+    "1": "Familiar routines comfort the child.",
+    "2": "It reduces separation distress.",
+    "3": "Simple words still help."
+   },
+   "solution": {
+    "text": "It reduces separation distress.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "When a child asks if an injection will hurt, the nurse should",
+   "options": [
+    "laugh it off",
+    "refuse to answer",
+    "say it will not hurt",
+    "answer honestly and simply"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The child's worry deserves respect.",
+    "1": "Saying nothing usually increases the child's fear.",
+    "2": "A false promise destroys trust.",
+    "3": "This keeps trust."
+   },
+   "solution": {
+    "text": "This keeps trust.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "An adolescent's strongest new need in care is often",
+   "options": [
+    "nap schedules",
+    "privacy",
+    "a rattle",
+    "constant parental presence"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "These suit young children.",
+    "1": "Respect encourages openness.",
+    "2": "That suits an infant.",
+    "3": "Teenagers often want some independence."
+   },
+   "solution": {
+    "text": "Respect encourages openness.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Thoughts of self-harm in a patient require",
+   "options": [
+    "ignoring the remark",
+    "waiting a few weeks",
+    "urgent referral",
+    "only a leaflet"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Every such remark matters.",
+    "1": "Delay could put the patient's life at risk.",
+    "2": "Safety comes first.",
+    "3": "A leaflet is not enough."
+   },
+   "solution": {
+    "text": "Safety comes first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Heredity and environment",
+   "options": [
+    "matter only before birth",
+    "act together in development",
+    "never affect each other",
+    "only affect height"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Both act throughout life.",
+    "1": "Neither works alone.",
+    "2": "They interact all the time.",
+    "3": "They shape many aspects."
+   },
+   "solution": {
+    "text": "Neither works alone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "A falling weight curve on a growth chart",
+   "options": [
+    "shows mental development",
+    "is always normal",
+    "needs attention",
+    "means the chart is useless"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It records physical growth.",
+    "1": "A fall can signal illness or poor feeding.",
+    "2": "The trend matters.",
+    "3": "Charts are designed to show this."
+   },
+   "solution": {
+    "text": "The trend matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q62",
+   "type": "written",
+   "prompt": "Distinguish growth from development and state three principles of development.",
+   "marks": 10,
+   "rubric": "Growth: measurable size; development: skills and complexity. Principles: orderly sequence, head to foot, centre outwards, general to specific, individual rates, heredity and environment.",
+   "solution": {
+    "text": "Growth: measurable size; development: skills and complexity. Principles: orderly sequence, head to foot, centre outwards, general to specific, individual rates, heredity and environment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe Erikson's eight stages with one nursing action for any three.",
+   "marks": 12,
+   "rubric": "Trust, autonomy, initiative, industry, identity, intimacy, generativity, integrity; actions such as keeping parents near infants, offering toddlers choices, protecting adolescent privacy.",
+   "solution": {
+    "text": "Trust, autonomy, initiative, industry, identity, intimacy, generativity, integrity; actions such as keeping parents near infants, offering toddlers choices, protecting adolescent privacy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q64",
+   "type": "written",
+   "prompt": "Compare classical and operant conditioning with a health example of each.",
+   "marks": 10,
+   "rubric": "Classical links signals (fear of white coat). Operant uses consequences (praise for taking medicine).",
+   "solution": {
+    "text": "Classical links signals (fear of white coat). Operant uses consequences (praise for taking medicine).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q65",
+   "type": "written",
+   "prompt": "Explain Piaget's four stages with ages.",
+   "marks": 12,
+   "rubric": "Sensorimotor 0 to 2, preoperational 2 to 7, concrete 7 to 11, formal from about 11; object permanence, egocentrism, conservation, abstract thought.",
+   "solution": {
+    "text": "Sensorimotor 0 to 2, preoperational 2 to 7, concrete 7 to 11, formal from about 11; object permanence, egocentrism, conservation, abstract thought.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q66",
+   "type": "written",
+   "prompt": "Use the health belief model to explain why a person may delay screening.",
+   "marks": 10,
+   "rubric": "Low perceived susceptibility or severity, doubts about benefit, barriers such as cost or fear, few cues, low self-efficacy.",
+   "solution": {
+    "text": "Low perceived susceptibility or severity, doubts about benefit, barriers such as cost or fear, few cues, low self-efficacy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "nsc-203-exam-questions-q67",
+   "type": "written",
+   "prompt": "Discuss how a child, an adolescent and an older adult may react to illness and how a nurse helps.",
+   "marks": 12,
+   "rubric": "Child: separation, regression; adolescent: privacy and appearance; older adult: fear of dependence. Honest information, family, choices, pain relief, listening, referral.",
+   "solution": {
+    "text": "Child: separation, regression; adolescent: privacy and appearance; older adult: fear of dependence. Honest information, family, choices, pain relief, listening, referral.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1302 @@
+[
+ {
+  "logical_key": "nsc203-m1-l1-20261228",
+  "course_code": "NSC 203",
+  "module_position": 1,
+  "module_title": "Growth and development",
+  "lesson_position": 1,
+  "title": "What developmental psychology studies",
+  "objective": "Say what the subject covers and why nurses need it.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "A lifelong view"
+   },
+   {
+    "type": "paragraph",
+    "text": "Psychology is the scientific study of behaviour and mental processes. Developmental psychology is the branch that studies how people change and stay the same from conception to death. It looks at the body, at thinking and language, and at feelings and relationships, often called the physical, cognitive and psychosocial domains. The three affect each other: a child who cannot hear well may also speak late and find friendships harder."
+   },
+   {
+    "type": "paragraph",
+    "text": "The subject asks what is typical at each age, why people differ and what helps or harms development. Its methods include observation, interviews, questionnaires, tests and experiments."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Designs and uses"
+   },
+   {
+    "type": "paragraph",
+    "text": "A cross-sectional study compares different age groups at one time; it is quick, but the groups grew up in different conditions. A longitudinal study follows the same people for years; it shows change within individuals but is slow and people drop out."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nurses use this knowledge every day. It helps them judge whether a child is developing as expected, explain a procedure in words that suit the patient's age, prepare parents for the next stage and notice when an adult's behaviour has changed. It also guards against expecting a three-year-old to reason like an adult, or assuming that every old person is confused. Care is better when it fits the person's stage and experience. Ethical research with children needs the consent of a parent and, where possible, the child's own agreement."
+   },
+   {
+    "type": "worked_example",
+    "title": "Choosing a design",
+    "problem": "A researcher measures the same 50 children every year for ten years. What design is this?",
+    "steps": [
+     {
+      "calculation": "\\text{same people followed over time}",
+      "explanation": "Change is tracked within the same individuals."
+     }
+    ],
+    "answer": "\\text{longitudinal}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Three domains",
+    "text": "Physical, cognitive and psychosocial: check all three when you assess a patient."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A study that compares 5, 10 and 15 year olds on the same day is",
+    "options": [
+     "longitudinal",
+     "cross-sectional",
+     "a case study",
+     "an experiment"
+    ],
+    "correct_index": 1,
+    "explanation": "Different ages are compared at one point in time.",
+    "option_explanations": {
+     "0": "That design follows one group over years.",
+     "1": "Different ages are compared at one point in time.",
+     "2": "A case study looks deeply at one individual.",
+     "3": "Nothing is changed by the researcher here."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The subject follows change across life in body, mind and relationships."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Developmental psychology studies?",
+    "back": "Change from conception to death.",
+    "tag": "focus"
+   },
+   {
+    "front": "Three domains?",
+    "back": "Physical, cognitive, psychosocial.",
+    "tag": "focus"
+   },
+   {
+    "front": "Same people over years?",
+    "back": "Longitudinal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ages compared at once?",
+    "back": "Cross-sectional.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why nurses need it?",
+    "back": "To fit care to the stage.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m1-l2-20261228",
+  "course_code": "NSC 203",
+  "module_position": 1,
+  "module_title": "Growth and development",
+  "lesson_position": 2,
+  "title": "Principles of growth and development",
+  "objective": "Distinguish growth from development and state their patterns.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two ideas"
+   },
+   {
+    "type": "paragraph",
+    "text": "Growth is an increase in size that can be measured, such as height, weight and head circumference; it is quantitative. Development is the gain in skill and complexity, such as learning to walk, talk or solve problems; it is mainly qualitative. Maturation is change that unfolds from inherited instructions, while learning is change that comes from experience. Most skills need both: a baby cannot be trained to walk before the muscles and nerves are ready, but still needs space to practise."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Patterns"
+   },
+   {
+    "type": "paragraph",
+    "text": "Development is orderly and follows a broadly similar sequence in all children, though each goes at his or her own speed. It proceeds cephalocaudally, from head to foot, so head control comes before sitting and walking. It also proceeds proximodistally, from the centre outwards, so a child controls the shoulders before the fingers. It moves from general responses to specific ones, and it is continuous through life."
+   },
+   {
+    "type": "paragraph",
+    "text": "Heredity and environment act together. Nutrition, illness, stimulation, affection, schooling, family income and culture all shape the result. Some periods are especially sensitive, such as early childhood for language. On a growth chart, a child's own trend over several visits tells more than a single point; a weight curve that flattens or falls needs attention."
+   },
+   {
+    "type": "worked_example",
+    "title": "Head to foot",
+    "problem": "Which comes first: sitting with support or walking?",
+    "steps": [
+     {
+      "calculation": "\\text{control moves from head downwards}",
+      "explanation": "Trunk control develops before leg control."
+     }
+    ],
+    "answer": "\\text{sitting with support}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Words to keep apart",
+    "text": "Growth is measured with a scale or tape; development is seen in what a person can do."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is an example of growth rather than development?",
+    "options": [
+     "Learning to say two words",
+     "Gaining two kilograms",
+     "Learning to share toys",
+     "Solving a simple puzzle"
+    ],
+    "correct_index": 1,
+    "explanation": "It is a measurable increase in size.",
+    "option_explanations": {
+     "0": "This is a new skill, so it is development.",
+     "1": "It is a measurable increase in size.",
+     "2": "This is social development.",
+     "3": "This shows thinking skill, not size."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Growth is size, development is skill, and both follow orderly patterns."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Growth is?",
+    "back": "Measurable increase in size.",
+    "tag": "focus"
+   },
+   {
+    "front": "Head to foot pattern?",
+    "back": "Cephalocaudal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Centre outwards?",
+    "back": "Proximodistal.",
+    "tag": "focus"
+   },
+   {
+    "front": "Change from inherited timing?",
+    "back": "Maturation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Better than one weight?",
+    "back": "The trend on a growth chart.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m2-l1-20261228",
+  "course_code": "NSC 203",
+  "module_position": 2,
+  "module_title": "Stages of life",
+  "lesson_position": 1,
+  "title": "Before birth and infancy",
+  "objective": "Outline prenatal development and the first year.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Before birth"
+   },
+   {
+    "type": "paragraph",
+    "text": "Prenatal development has three stages: the germinal stage, from fertilisation to implantation at about two weeks; the embryonic stage, to the end of the eighth week, when organs form; and the fetal stage, from the ninth week to birth, mainly growth and maturation. The mother's nutrition and health matter. Alcohol, tobacco, some drugs and infections such as rubella can harm the child, especially while organs are forming."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The first year"
+   },
+   {
+    "type": "paragraph",
+    "text": "A newborn has reflexes such as rooting, sucking, grasping and the startle or Moro reflex; most early reflexes fade as voluntary control grows. Average birth weight is about 3 kg. It roughly doubles by about five months and triples by one year, while length grows by about half."
+   },
+   {
+    "type": "paragraph",
+    "text": "Typical milestones are a social smile at about six weeks, head control at three to four months, sitting without support at six to eight months and first steps at around twelve months, with a wide normal range. First meaningful words come at about one year. The World Health Organization advises exclusive breastfeeding for six months, then other foods with continued breastfeeding. Attachment, the close bond with a caregiver, grows when needs are met warmly and reliably. Immunisation and regular growth checks protect this period."
+   },
+   {
+    "type": "worked_example",
+    "title": "Expected weight",
+    "problem": "A baby weighed 3 kg at birth. About what weight is expected at one year?",
+    "steps": [
+     {
+      "calculation": "3\\times 3=9",
+      "explanation": "Birth weight roughly triples in the first year."
+     }
+    ],
+    "answer": "\\text{about 9 kg}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Ranges",
+    "text": "Milestones are averages; a child slightly late in one may be quite healthy."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Organs mainly form during the",
+    "options": [
+     "germinal stage",
+     "embryonic stage",
+     "fetal stage",
+     "first year"
+    ],
+    "correct_index": 1,
+    "explanation": "Weeks three to eight are when organs take shape.",
+    "option_explanations": {
+     "0": "This ends with implantation, before organs begin.",
+     "1": "Weeks three to eight are when organs take shape.",
+     "2": "This is mainly growth and maturing of organs.",
+     "3": "The organs are already formed at birth."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Organs form early in pregnancy; the first year brings rapid growth and attachment."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Fetal stage begins?",
+    "back": "Week 9.",
+    "tag": "focus"
+   },
+   {
+    "front": "Weight triples by?",
+    "back": "About one year.",
+    "tag": "focus"
+   },
+   {
+    "front": "Social smile?",
+    "back": "About six weeks.",
+    "tag": "focus"
+   },
+   {
+    "front": "Exclusive breastfeeding?",
+    "back": "Six months.",
+    "tag": "focus"
+   },
+   {
+    "front": "Close bond with caregiver?",
+    "back": "Attachment.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m2-l2-20261228",
+  "course_code": "NSC 203",
+  "module_position": 2,
+  "module_title": "Stages of life",
+  "lesson_position": 2,
+  "title": "Childhood",
+  "objective": "Describe development from one to about twelve years.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Early childhood"
+   },
+   {
+    "type": "paragraph",
+    "text": "From about one to six years, growth is slower and steadier than in infancy. Children move from unsteady walking to running, hopping and catching, and fine control improves so that they can feed themselves, draw and fasten buttons. Language expands quickly: two-word phrases appear around two years and full sentences soon after."
+   },
+   {
+    "type": "paragraph",
+    "text": "They learn through play. Play develops from playing alone, to playing beside others (parallel play), to cooperative play with shared rules. Toddlers want to do things themselves and often say no, which is a normal sign of growing independence."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Middle childhood"
+   },
+   {
+    "type": "paragraph",
+    "text": "From about six to twelve years, school becomes central. Children think more logically about real things, read and calculate, and compare themselves with others. Friendships, teams and rules matter, and praise for effort builds a sense of competence. Permanent teeth begin to replace milk teeth at around six."
+   },
+   {
+    "type": "paragraph",
+    "text": "Health needs include good food, sleep, activity, safety on roads and near water and fire, and protection from abuse. Common problems are infections, malnutrition, injuries and difficulties with sight or hearing that may show up as poor school work. When caring for a child, explain simply and honestly, let them handle safe equipment, offer real but limited choices and involve parents. Never say that a painful procedure will not hurt."
+   },
+   {
+    "type": "worked_example",
+    "title": "Type of play",
+    "problem": "Two toddlers build towers side by side without joining in. What kind of play is this?",
+    "steps": [
+     {
+      "calculation": "\\text{near each other, not together}",
+      "explanation": "Each child follows his or her own activity beside another."
+     }
+    ],
+    "answer": "\\text{parallel play}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Honesty",
+    "text": "Tell a child truthfully what will happen; trust lost is hard to regain."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which play involves shared rules and goals?",
+    "options": [
+     "Solitary play",
+     "Cooperative play",
+     "Parallel play",
+     "Onlooker play"
+    ],
+    "correct_index": 1,
+    "explanation": "Children organise roles and work to a common aim.",
+    "option_explanations": {
+     "0": "The child plays alone without others.",
+     "1": "Children organise roles and work to a common aim.",
+     "2": "Children play beside each other but not together.",
+     "3": "The child only watches others playing."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Childhood builds movement, language, logic and social skill, much of it through play."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Two-word phrases?",
+    "back": "About two years.",
+    "tag": "focus"
+   },
+   {
+    "front": "Playing side by side?",
+    "back": "Parallel play.",
+    "tag": "focus"
+   },
+   {
+    "front": "Permanent teeth start?",
+    "back": "About six years.",
+    "tag": "focus"
+   },
+   {
+    "front": "School age builds a sense of?",
+    "back": "Competence.",
+    "tag": "focus"
+   },
+   {
+    "front": "Say it will not hurt when it will?",
+    "back": "Never.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m2-l3-20261228",
+  "course_code": "NSC 203",
+  "module_position": 2,
+  "module_title": "Stages of life",
+  "lesson_position": 3,
+  "title": "Adolescence",
+  "objective": "Describe puberty and the tasks of adolescence.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Body changes"
+   },
+   {
+    "type": "paragraph",
+    "text": "Adolescence is the passage from childhood to adulthood, roughly from 10 to 19 years in the World Health Organization's definition. It begins with puberty, when hormones bring a growth spurt and the sex organs mature. Girls usually start earlier than boys: breast development and then menarche, the first period. In boys the testes and penis enlarge, the voice deepens and facial hair appears. Timing varies widely, and being early or late can cause worry."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Mind and relationships"
+   },
+   {
+    "type": "paragraph",
+    "text": "Thinking becomes more abstract: adolescents can consider what is possible, argue from principles and plan ahead. The parts of the brain that control impulses are still maturing, so strong feelings and the wish for reward can lead to risk taking. Many feel that everyone is watching them."
+   },
+   {
+    "type": "paragraph",
+    "text": "The central task is forming an identity: who am I, what do I believe and what will I do. Friends become very important and there is a wish for more independence, though parents still matter. Health risks include road injuries, unsafe sex, unintended pregnancy, drug and alcohol use, depression and self-harm. A nurse should offer privacy, respect, confidentiality with its limits explained, accurate information and no judgement, and should act when a young person is in danger."
+   },
+   {
+    "type": "worked_example",
+    "title": "Spot the task",
+    "problem": "A 16 year old tries different styles and asks what career suits them. What task is this?",
+    "steps": [
+     {
+      "calculation": "\\text{questions about who I am}",
+      "explanation": "Exploring roles is how identity is formed."
+     }
+    ],
+    "answer": "\\text{forming an identity}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Privacy",
+    "text": "Ask to speak with an adolescent alone for part of the visit, and explain what you may have to share."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Menarche is",
+    "options": [
+     "the start of breast growth",
+     "the first menstrual period",
+     "the end of the growth spurt",
+     "the deepening of the voice"
+    ],
+    "correct_index": 1,
+    "explanation": "It is one of the later events of puberty in girls.",
+    "option_explanations": {
+     "0": "Breast budding usually comes before menarche.",
+     "1": "It is one of the later events of puberty in girls.",
+     "2": "It follows the fastest growth but is not its end.",
+     "3": "That is a change mainly seen in boys."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Puberty changes the body; thinking grows more abstract; identity is the main task."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "WHO age range?",
+    "back": "10 to 19.",
+    "tag": "focus"
+   },
+   {
+    "front": "First period?",
+    "back": "Menarche.",
+    "tag": "focus"
+   },
+   {
+    "front": "Central task?",
+    "back": "Identity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why more risk taking?",
+    "back": "Impulse control still maturing.",
+    "tag": "focus"
+   },
+   {
+    "front": "Nurse should offer?",
+    "back": "Privacy and no judgement.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m2-l4-20261228",
+  "course_code": "NSC 203",
+  "module_position": 2,
+  "module_title": "Stages of life",
+  "lesson_position": 4,
+  "title": "Adulthood and old age",
+  "objective": "Outline the tasks and changes of adult life.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Young and middle adults"
+   },
+   {
+    "type": "paragraph",
+    "text": "Young adulthood, from about the late teens to forty, is usually a time of peak physical strength, further training or work, close partnerships and perhaps children. Middle adulthood, about forty to sixty-five, brings responsibility at work and at home, often caring for both children and parents. Changes include reading glasses for near vision (presbyopia), the menopause in women and a rising risk of high blood pressure and diabetes, so screening and healthy habits matter."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Later life"
+   },
+   {
+    "type": "paragraph",
+    "text": "In old age, strength, balance, sight and hearing tend to decline and long-term illnesses become common, but people differ greatly. Fluid intelligence, the speed of solving new problems, tends to fall, while crystallised intelligence, built from knowledge and experience, holds well. Dementia is a disease, not a normal part of ageing, and sudden confusion may signal infection, dehydration or a drug effect and needs prompt attention."
+   },
+   {
+    "type": "paragraph",
+    "text": "Many older people face retirement, loss of a spouse and changes in role. Family and community support, purpose, activity and respect protect health. Nurses should speak to the person, not only to relatives, allow more time, prevent falls and pressure injuries, review medicines and watch for neglect or abuse."
+   },
+   {
+    "type": "worked_example",
+    "title": "Sudden change",
+    "problem": "An 80 year old who was alert yesterday is confused today. What should the nurse think?",
+    "steps": [
+     {
+      "calculation": "\\text{sudden confusion is not normal ageing}",
+      "explanation": "A new illness, dehydration or a medicine may be the cause."
+     }
+    ],
+    "answer": "\\text{assess urgently for a cause}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Crystallised ability",
+    "text": "Knowledge and vocabulary often remain strong into late life."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which statement about dementia is correct?",
+    "options": [
+     "It is a normal part of ageing",
+     "It is a disease of the brain",
+     "It begins suddenly overnight",
+     "It only affects men"
+    ],
+    "correct_index": 1,
+    "explanation": "It needs assessment and is not simply old age.",
+    "option_explanations": {
+     "0": "Many very old people never develop it.",
+     "1": "It needs assessment and is not simply old age.",
+     "2": "It usually develops slowly over months or years.",
+     "3": "It affects both women and men."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Adults take on work and family; later life brings loss and strengths, and ageing is not disease."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Presbyopia?",
+    "back": "Difficulty with near vision with age.",
+    "tag": "focus"
+   },
+   {
+    "front": "Knowledge based ability?",
+    "back": "Crystallised intelligence.",
+    "tag": "focus"
+   },
+   {
+    "front": "Is dementia normal ageing?",
+    "back": "No.",
+    "tag": "focus"
+   },
+   {
+    "front": "Sudden confusion needs?",
+    "back": "Prompt assessment.",
+    "tag": "focus"
+   },
+   {
+    "front": "Speak to whom?",
+    "back": "The older person.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m3-l1-20261228",
+  "course_code": "NSC 203",
+  "module_position": 3,
+  "module_title": "Theories of development and learning",
+  "lesson_position": 1,
+  "title": "Erikson's psychosocial stages",
+  "objective": "List the eight stages and apply them to patients.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The idea"
+   },
+   {
+    "type": "paragraph",
+    "text": "Erik Erikson proposed that people pass through eight stages across life, each with a central conflict. How well it is resolved shapes later development, though it can be revisited. A balance leaning to the positive side builds a strength such as hope or wisdom."
+   },
+   {
+    "type": "paragraph",
+    "text": "In infancy the conflict is trust against mistrust: reliable care teaches that the world is safe. In the toddler years it is autonomy against shame and doubt: the child needs chances to do things for himself or herself. In the preschool years it is initiative against guilt: children plan and try, and need encouragement."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Later stages"
+   },
+   {
+    "type": "paragraph",
+    "text": "At school age the conflict is industry against inferiority: success at tasks builds competence. In adolescence it is identity against role confusion. In young adulthood it is intimacy against isolation: forming close, committed relationships. In middle adulthood it is generativity against stagnation: caring for the next generation and contributing to society. In old age it is integrity against despair: looking back with acceptance or with regret."
+   },
+   {
+    "type": "paragraph",
+    "text": "In nursing the stages suggest what matters to a patient. Keep a parent near a hospitalised infant; let a toddler choose which arm; allow a school child to help and praise the effort; protect a teenager's privacy; and give an older person time to tell their story and take part in decisions."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which stage",
+    "problem": "A six to twelve year old proudly finishes a school project. Which conflict is being worked through?",
+    "steps": [
+     {
+      "calculation": "\\text{school age tasks and competence}",
+      "explanation": "Success at tasks builds the sense of being capable."
+     }
+    ],
+    "answer": "\\text{industry against inferiority}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Pairs",
+    "text": "Learn each stage as a pair, the positive side first, with its age."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The toddler stage is",
+    "options": [
+     "trust against mistrust",
+     "autonomy against shame and doubt",
+     "initiative against guilt",
+     "identity against role confusion"
+    ],
+    "correct_index": 1,
+    "explanation": "Toddlers are learning to act for themselves.",
+    "option_explanations": {
+     "0": "That belongs to infancy.",
+     "1": "Toddlers are learning to act for themselves.",
+     "2": "That is the preschool stage.",
+     "3": "That conflict belongs to adolescence."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eight conflicts run from trust in infancy to integrity in old age."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Infancy?",
+    "back": "Trust against mistrust.",
+    "tag": "focus"
+   },
+   {
+    "front": "School age?",
+    "back": "Industry against inferiority.",
+    "tag": "focus"
+   },
+   {
+    "front": "Adolescence?",
+    "back": "Identity against role confusion.",
+    "tag": "focus"
+   },
+   {
+    "front": "Middle adulthood?",
+    "back": "Generativity against stagnation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Old age?",
+    "back": "Integrity against despair.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m3-l2-20261228",
+  "course_code": "NSC 203",
+  "module_position": 3,
+  "module_title": "Theories of development and learning",
+  "lesson_position": 2,
+  "title": "Cognitive and moral development",
+  "objective": "Describe Piaget's stages and Kohlberg's levels.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Piaget"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jean Piaget held that children build understanding by acting on the world. They fit new experience into existing ideas (assimilation) or change the ideas to fit it (accommodation). In the sensorimotor stage, birth to about two years, they learn through senses and movement and come to know that hidden objects still exist, which is object permanence. In the preoperational stage, about two to seven, they use words and pretend play but find it hard to see another's viewpoint."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Later stages and morals"
+   },
+   {
+    "type": "paragraph",
+    "text": "In the concrete operational stage, about seven to eleven, they reason logically about real things and grasp conservation: water poured into a taller glass is the same amount. In the formal operational stage, from about eleven or twelve, they can reason about abstract ideas and test possibilities."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lawrence Kohlberg described moral reasoning at three levels. At the preconventional level, right and wrong depend on punishment and reward. At the conventional level, they depend on approval and on rules and law. At the postconventional level, they rest on principles such as justice and human rights, which not everyone reaches. Carol Gilligan argued that care and relationships also guide moral judgement. For nurses, these ideas show how to explain illness: dolls and pictures for young children, simple cause and effect for older ones."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which idea",
+    "problem": "A child says a tall glass holds more juice than a wide one with the same amount. What is not yet grasped?",
+    "steps": [
+     {
+      "calculation": "\\text{amount unchanged when shape changes}",
+      "explanation": "Understanding this belongs to the concrete operational stage."
+     }
+    ],
+    "answer": "\\text{conservation}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order",
+    "text": "Sensorimotor, preoperational, concrete, formal."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Object permanence develops in the",
+    "options": [
+     "formal operational stage",
+     "sensorimotor stage",
+     "concrete operational stage",
+     "preoperational stage"
+    ],
+    "correct_index": 1,
+    "explanation": "Infants learn that hidden things still exist.",
+    "option_explanations": {
+     "0": "That stage concerns abstract reasoning.",
+     "1": "Infants learn that hidden things still exist.",
+     "2": "That stage brings conservation and logic.",
+     "3": "Object permanence is already present by then."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Thinking moves from senses to abstract logic, and moral reasoning from punishment to principle."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Two processes of Piaget?",
+    "back": "Assimilation and accommodation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hidden objects still exist?",
+    "back": "Object permanence.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stage at 4 years?",
+    "back": "Preoperational.",
+    "tag": "focus"
+   },
+   {
+    "front": "Conservation appears?",
+    "back": "Concrete operational.",
+    "tag": "focus"
+   },
+   {
+    "front": "Kohlberg's highest level?",
+    "back": "Postconventional.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m3-l3-20261228",
+  "course_code": "NSC 203",
+  "module_position": 3,
+  "module_title": "Theories of development and learning",
+  "lesson_position": 3,
+  "title": "Theories of learning",
+  "objective": "Compare conditioning, observational and insight learning.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conditioning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Learning is a relatively lasting change in behaviour or knowledge that comes from experience. In classical conditioning, described by Ivan Pavlov, a neutral signal is paired with something that naturally causes a response until the signal alone produces it. Dogs salivated at a sound that had come before food. A child who has had painful injections may cry at the sight of a white coat."
+   },
+   {
+    "type": "paragraph",
+    "text": "In operant conditioning, studied by B. F. Skinner, behaviour changes because of its consequences. Reinforcement makes a behaviour more likely; punishment makes it less likely."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Other views"
+   },
+   {
+    "type": "paragraph",
+    "text": "Positive reinforcement adds something pleasant, such as praise. Negative reinforcement removes something unpleasant, as when taking a painkiller ends a headache and so is repeated; it is not punishment. A behaviour that is no longer reinforced tends to die out, which is called extinction."
+   },
+   {
+    "type": "paragraph",
+    "text": "Albert Bandura showed that people learn by watching models, especially admired ones, and that belief in one's ability, self-efficacy, affects whether they try. Cognitive theorists stress understanding, memory and insight, the sudden grasp of a solution. Adults usually learn best when the material is relevant, builds on experience and involves practice. In health teaching, a nurse can demonstrate a skill such as injecting insulin, let the patient practise, give feedback and praise, and check understanding by asking for it to be shown back."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which kind",
+    "problem": "A child is praised for washing hands and does it more often. What is this?",
+    "steps": [
+     {
+      "calculation": "\\text{pleasant consequence added}",
+      "explanation": "Behaviour increased after something welcome followed it."
+     }
+    ],
+    "answer": "\\text{positive reinforcement}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Negative is not punishment",
+    "text": "Negative reinforcement strengthens behaviour by removing something unpleasant."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Learning by watching a model is linked mainly with",
+    "options": [
+     "Pavlov",
+     "Bandura",
+     "Skinner",
+     "Piaget"
+    ],
+    "correct_index": 1,
+    "explanation": "He studied observational or social learning.",
+    "option_explanations": {
+     "0": "His work was on classical conditioning.",
+     "1": "He studied observational or social learning.",
+     "2": "He studied consequences of behaviour.",
+     "3": "He described stages of thinking."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "We learn by association, consequences, watching others and understanding."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pavlov?",
+    "back": "Classical conditioning.",
+    "tag": "focus"
+   },
+   {
+    "front": "Skinner?",
+    "back": "Operant conditioning.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reinforcement does what?",
+    "back": "Increases behaviour.",
+    "tag": "focus"
+   },
+   {
+    "front": "Bandura?",
+    "back": "Observational learning.",
+    "tag": "focus"
+   },
+   {
+    "front": "Belief in one's ability?",
+    "back": "Self-efficacy.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m3-l4-20261228",
+  "course_code": "NSC 203",
+  "module_position": 3,
+  "module_title": "Theories of development and learning",
+  "lesson_position": 4,
+  "title": "Intelligence and individual differences",
+  "objective": "Describe views of intelligence and why people differ.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What it is"
+   },
+   {
+    "type": "paragraph",
+    "text": "Intelligence is the ability to learn from experience, reason, solve problems and adapt. Charles Spearman proposed a general factor behind many abilities. Howard Gardner argued for several intelligences, such as linguistic, logical, musical, spatial, bodily and interpersonal. Robert Sternberg described analytical, creative and practical abilities. Emotional intelligence, made popular by Daniel Goleman, is skill in understanding and managing feelings."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Testing and difference"
+   },
+   {
+    "type": "paragraph",
+    "text": "Alfred Binet made early tests to find children who needed extra help in school. The older intelligence quotient was mental age divided by chronological age, times 100. Modern tests compare a person with others of the same age, with an average of 100 and most people between 85 and 115."
+   },
+   {
+    "type": "paragraph",
+    "text": "Differences come from both heredity and environment: genes, nutrition, illness, stimulation and schooling all play a part. Tests can be unfair when language or culture is unfamiliar, so one score should never decide a person's worth or future. People also differ in personality, temperament, learning speed, interests and values. A nurse adapts teaching to each patient: simple language, pictures, the preferred language, repetition and time, without talking down to anyone."
+   },
+   {
+    "type": "worked_example",
+    "title": "Old formula",
+    "problem": "A child of chronological age 8 performs like a 10 year old. What is the ratio IQ?",
+    "steps": [
+     {
+      "calculation": "\\frac{10}{8}\\times 100=125",
+      "explanation": "Mental age is divided by chronological age."
+     }
+    ],
+    "answer": "\\text{125}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "One score",
+    "text": "A test score is a sample of performance, not the whole person."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Who proposed multiple intelligences?",
+    "options": [
+     "Spearman",
+     "Gardner",
+     "Binet",
+     "Pavlov"
+    ],
+    "correct_index": 1,
+    "explanation": "His theory lists several separate intelligences.",
+    "option_explanations": {
+     "0": "He proposed a single general factor.",
+     "1": "His theory lists several separate intelligences.",
+     "2": "He made early school tests of ability.",
+     "3": "He studied conditioning, not intelligence."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Intelligence is seen in several ways, shaped by genes and environment, and measured imperfectly."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "General factor?",
+    "back": "Spearman.",
+    "tag": "focus"
+   },
+   {
+    "front": "Multiple intelligences?",
+    "back": "Gardner.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ratio IQ formula?",
+    "back": "Mental age over chronological age times 100.",
+    "tag": "focus"
+   },
+   {
+    "front": "Average IQ?",
+    "back": "100.",
+    "tag": "focus"
+   },
+   {
+    "front": "Tests may be unfair when?",
+    "back": "Language or culture is unfamiliar.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m4-l1-20261228",
+  "course_code": "NSC 203",
+  "module_position": 4,
+  "module_title": "Behaviour, health and illness",
+  "lesson_position": 1,
+  "title": "Environment, attitudes and health behaviour",
+  "objective": "Explain what shapes health behaviour.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Surroundings and attitudes"
+   },
+   {
+    "type": "paragraph",
+    "text": "Behaviour is shaped by the physical and social environment: housing, water, work, income, family, friends, religion, culture, media and laws. A person may know that handwashing matters but have no running water. An attitude is a settled way of thinking and feeling about something. It has a cognitive part (beliefs), an affective part (feelings) and a behavioural part (readiness to act). Attitudes are learned and can change, but behaviour does not always follow them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Two models"
+   },
+   {
+    "type": "paragraph",
+    "text": "The health belief model says that people are more likely to act when they believe they are at risk, that the condition is serious, that the action helps and that the barriers are manageable. A cue, such as a reminder or a relative's illness, and confidence in one's ability also matter."
+   },
+   {
+    "type": "paragraph",
+    "text": "The theory of planned behaviour says that intention depends on the person's attitude, on what important others expect (subjective norm) and on how much control the person feels. So telling people facts is often not enough. A nurse can ask what the patient believes, correct misunderstandings respectfully, reduce barriers such as cost and distance, involve the family and set small, clear goals. Stigma and fear often delay care, and a calm, non-judging manner encourages people to return."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which part",
+    "problem": "A mother feels afraid of vaccines. Which part of attitude is this?",
+    "steps": [
+     {
+      "calculation": "\\text{a feeling about the object}",
+      "explanation": "Emotions form the affective part of an attitude."
+     }
+    ],
+    "answer": "\\text{affective}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Ask first",
+    "text": "Find out the patient's own beliefs before giving advice."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In the health belief model, cost and distance are",
+    "options": [
+     "perceived severity",
+     "perceived barriers",
+     "cues to action",
+     "perceived susceptibility"
+    ],
+    "correct_index": 1,
+    "explanation": "They stand in the way of taking action.",
+    "option_explanations": {
+     "0": "That is how serious the illness seems.",
+     "1": "They stand in the way of taking action.",
+     "2": "Those are prompts such as reminders.",
+     "3": "That is how likely one feels to be affected."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Environment, attitudes, beliefs and confidence together shape what people do about health."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three parts of attitude?",
+    "back": "Cognitive, affective, behavioural.",
+    "tag": "focus"
+   },
+   {
+    "front": "Model with susceptibility and barriers?",
+    "back": "Health belief model.",
+    "tag": "focus"
+   },
+   {
+    "front": "Expectation of others?",
+    "back": "Subjective norm.",
+    "tag": "focus"
+   },
+   {
+    "front": "A reminder is a?",
+    "back": "Cue to action.",
+    "tag": "focus"
+   },
+   {
+    "front": "Are facts always enough?",
+    "back": "No.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ },
+ {
+  "logical_key": "nsc203-m4-l2-20261228",
+  "course_code": "NSC 203",
+  "module_position": 4,
+  "module_title": "Behaviour, health and illness",
+  "lesson_position": 2,
+  "title": "Illness and coping across ages",
+  "objective": "Describe reactions to illness and how nurses help.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reactions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Illness brings pain, fear, loss of control and separation. Reactions depend on age. Infants are upset by separation and unfamiliar handling. Toddlers may protest, then become quiet and withdrawn, or go back to earlier behaviour such as bedwetting, called regression. Preschool children may think illness is a punishment. School children fear injury and missing friends. Adolescents worry about appearance and privacy. Older adults may fear dependence and loss."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Coping"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lazarus and Folkman distinguished problem-focused coping, which tackles the cause, from emotion-focused coping, which manages the feelings. Both can help. Defence mechanisms, such as denial, projection or rationalisation, protect people from distress for a time but can delay care. Kübler-Ross described denial, anger, bargaining, depression and acceptance in people facing serious loss; people do not all pass through them, or in one order."
+   },
+   {
+    "type": "paragraph",
+    "text": "Nurses can help by giving honest information suited to age, allowing parents to stay, keeping familiar routines and objects, offering choices, relieving pain, listening without arguing with feelings and linking patients with family, faith or community support. Signs of severe depression or thoughts of self-harm need urgent referral."
+   },
+   {
+    "type": "worked_example",
+    "title": "Name it",
+    "problem": "A toilet-trained three year old starts wetting the bed in hospital. What is this?",
+    "steps": [
+     {
+      "calculation": "\\text{return to earlier behaviour}",
+      "explanation": "Stress often brings back behaviour from a younger age."
+     }
+    ],
+    "answer": "\\text{regression}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Stages are not steps",
+    "text": "Do not expect every patient to move neatly through the five reactions."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Finding out about a disease and planning treatment is",
+    "options": [
+     "emotion-focused coping",
+     "problem-focused coping",
+     "denial",
+     "regression"
+    ],
+    "correct_index": 1,
+    "explanation": "It deals directly with the source of stress.",
+    "option_explanations": {
+     "0": "That manages feelings rather than the cause.",
+     "1": "It deals directly with the source of stress.",
+     "2": "Denial refuses to accept the problem.",
+     "3": "That is a return to earlier behaviour."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Age shapes reactions to illness, and honest, supportive care helps people cope."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Return to younger behaviour?",
+    "back": "Regression.",
+    "tag": "focus"
+   },
+   {
+    "front": "Coping that tackles the cause?",
+    "back": "Problem-focused.",
+    "tag": "focus"
+   },
+   {
+    "front": "Five reactions described by?",
+    "back": "Kübler-Ross.",
+    "tag": "focus"
+   },
+   {
+    "front": "Preschool child may see illness as?",
+    "back": "Punishment.",
+    "tag": "focus"
+   },
+   {
+    "front": "Thoughts of self-harm need?",
+    "back": "Urgent referral.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for NSC 203"
+ }
+]
