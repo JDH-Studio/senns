@@ -1,0 +1,1424 @@
+{
+ "id": "bch-201-exam-questions",
+ "courseCode": "BCH 201",
+ "courseLabel": "General Biochemistry I",
+ "kind": "practice",
+ "title": "BCH 201 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for BCH 201",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "bch-201-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The side chain of glycine is",
+   "options": [
+    "a hydroxymethyl group",
+    "a hydrogen atom",
+    "a benzene ring",
+    "a methyl group"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is serine.",
+    "1": "The smallest amino acid.",
+    "2": "Phenylalanine.",
+    "3": "That is alanine."
+   },
+   "solution": {
+    "text": "The smallest amino acid.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Amino acids found in proteins are mostly of the",
+   "options": [
+    "meso form",
+    "D configuration",
+    "L configuration",
+    "cis form"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Rare in proteins.",
+    "2": "Nature uses L.",
+    "3": "Not applicable."
+   },
+   "solution": {
+    "text": "Nature uses L.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A zwitterion has",
+   "options": [
+    "only a negative charge",
+    "no charged groups",
+    "only a positive charge",
+    "both positive and negative charges with no net charge"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "It has two.",
+    "2": "No.",
+    "3": "Dipolar ion."
+   },
+   "solution": {
+    "text": "Dipolar ion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Which amino acid has a side chain that loops back to the nitrogen?",
+   "options": [
+    "Cysteine",
+    "Proline",
+    "Tyrosine",
+    "Leucine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Sulfur.",
+    "1": "It forms a ring.",
+    "2": "Aromatic ring, not to N.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "It forms a ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Which is a non-polar amino acid?",
+   "options": [
+    "Lysine",
+    "Serine",
+    "Aspartic acid",
+    "Valine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Basic.",
+    "1": "Polar.",
+    "2": "Acidic.",
+    "3": "Hydrocarbon side chain."
+   },
+   "solution": {
+    "text": "Hydrocarbon side chain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Which is a basic amino acid?",
+   "options": [
+    "Arginine",
+    "Glutamic acid",
+    "Alanine",
+    "Threonine"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Positive at pH 7.",
+    "1": "Acidic.",
+    "2": "Non-polar.",
+    "3": "Polar uncharged."
+   },
+   "solution": {
+    "text": "Positive at pH 7.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Which amino acid can form disulfide bonds?",
+   "options": [
+    "Serine",
+    "Methionine",
+    "Glycine",
+    "Cysteine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "OH.",
+    "1": "Its sulfur is in a thioether.",
+    "2": "H only.",
+    "3": "It has an SH group."
+   },
+   "solution": {
+    "text": "It has an SH group.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Which is aromatic?",
+   "options": [
+    "Valine",
+    "Tryptophan",
+    "Glutamine",
+    "Lysine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Branched chain.",
+    "1": "It has an indole ring.",
+    "2": "Amide.",
+    "3": "Basic."
+   },
+   "solution": {
+    "text": "It has an indole ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "Which is an essential amino acid for adults?",
+   "options": [
+    "Lysine",
+    "Alanine",
+    "Aspartic acid",
+    "Glutamic acid"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Must come from diet.",
+    "1": "Body makes it.",
+    "2": "Body makes it.",
+    "3": "Body makes it."
+   },
+   "solution": {
+    "text": "Must come from diet.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "At its isoelectric point an amino acid",
+   "options": [
+    "has no carboxyl group",
+    "has zero net charge",
+    "is most negative",
+    "is most positive"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It still has one.",
+    "1": "Definition of pI.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Definition of pI.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "For glycine with pK₁ = 2.34 and pK₂ = 9.60, pI is about",
+   "options": [
+    "11.94",
+    "2.34",
+    "7.26",
+    "5.97"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Not divided.",
+    "1": "Only pK₁.",
+    "2": "Difference.",
+    "3": "Average."
+   },
+   "solution": {
+    "text": "Average.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "At pH 12 alanine carries mainly",
+   "options": [
+    "two positive charges",
+    "a negative charge",
+    "no charge at all",
+    "a positive charge"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Above pI.",
+    "2": "Not near pI.",
+    "3": "Below pI."
+   },
+   "solution": {
+    "text": "Above pI.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "The bond between amino acids in a protein is a",
+   "options": [
+    "peptide bond",
+    "ester bond",
+    "glycosidic bond",
+    "phosphodiester bond"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Amide link.",
+    "1": "Fats.",
+    "2": "Sugars.",
+    "3": "Nucleic acids."
+   },
+   "solution": {
+    "text": "Amide link.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "A tripeptide contains how many peptide bonds?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Dipeptide.",
+    "1": "n − 1.",
+    "2": "One too many.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "n − 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "The primary structure of a protein is",
+   "options": [
+    "the whole folded shape",
+    "the subunit arrangement",
+    "its alpha helices",
+    "the sequence of amino acids"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Tertiary.",
+    "1": "Quaternary.",
+    "2": "Secondary.",
+    "3": "Order in the chain."
+   },
+   "solution": {
+    "text": "Order in the chain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The alpha helix is held mainly by",
+   "options": [
+    "hydrogen bonds in the backbone",
+    "ester bonds",
+    "peptide bonds between chains",
+    "disulfide bonds"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Between C=O and N–H.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Tertiary."
+   },
+   "solution": {
+    "text": "Between C=O and N–H.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "Which level involves more than one polypeptide chain?",
+   "options": [
+    "Secondary",
+    "Tertiary",
+    "Primary",
+    "Quaternary"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Local.",
+    "1": "One chain.",
+    "2": "One sequence.",
+    "3": "Subunits."
+   },
+   "solution": {
+    "text": "Subunits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "Denaturation mainly",
+   "options": [
+    "breaks all peptide bonds",
+    "destroys the higher levels of structure",
+    "creates new genes",
+    "changes the amino acid sequence"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Usually not.",
+    "1": "Shape is lost.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Shape is lost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Sickle cell disease comes from replacing glutamic acid with",
+   "options": [
+    "glycine",
+    "lysine",
+    "proline",
+    "valine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "That is haemoglobin C.",
+    "2": "No.",
+    "3": "Position 6 of beta chain."
+   },
+   "solution": {
+    "text": "Position 6 of beta chain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "Collagen is mainly a",
+   "options": [
+    "enzyme",
+    "structural protein",
+    "hormone",
+    "antibody"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Connective tissue.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Connective tissue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Which protein stores iron?",
+   "options": [
+    "Actin",
+    "Myosin",
+    "Ferritin",
+    "Albumin"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Movement.",
+    "1": "Movement.",
+    "2": "Iron storage.",
+    "3": "Transport in blood."
+   },
+   "solution": {
+    "text": "Iron storage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "Antibodies are proteins used for",
+   "options": [
+    "digestion",
+    "defence",
+    "contraction",
+    "structure"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Enzymes.",
+    "1": "They bind foreign substances.",
+    "2": "Muscle proteins.",
+    "3": "Collagen."
+   },
+   "solution": {
+    "text": "They bind foreign substances.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "The biuret test is positive for",
+   "options": [
+    "single amino acids only",
+    "free glucose",
+    "substances with two or more peptide bonds",
+    "fatty acids"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "They lack peptide bonds.",
+    "1": "Benedict's.",
+    "2": "Violet complex.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Violet complex.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "Ninhydrin with most amino acids gives",
+   "options": [
+    "a purple colour",
+    "no reaction",
+    "a red precipitate",
+    "a blue-black colour"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Ruhemann's purple.",
+    "1": "It reacts.",
+    "2": "Benedict's.",
+    "3": "Iodine with starch."
+   },
+   "solution": {
+    "text": "Ruhemann's purple.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "Hopkins–Cole test detects",
+   "options": [
+    "tyrosine",
+    "tryptophan",
+    "glycine",
+    "cysteine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Millon.",
+    "1": "Violet ring.",
+    "2": "No.",
+    "3": "Not this."
+   },
+   "solution": {
+    "text": "Violet ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "The xanthoproteic test detects",
+   "options": [
+    "lipids",
+    "nucleic acids",
+    "aromatic amino acid residues",
+    "sugars"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Nitration.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Nitration.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Salting out precipitates protein using",
+   "options": [
+    "enzymes",
+    "high concentrations of ammonium sulfate",
+    "pure water",
+    "oxygen"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Lowers solubility.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Lowers solubility.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Dialysis is used to",
+   "options": [
+    "remove small molecules from a protein solution",
+    "break peptide bonds",
+    "measure absorbance",
+    "separate by charge"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Membrane.",
+    "1": "Hydrolysis.",
+    "2": "Spectrometer.",
+    "3": "Ion exchange."
+   },
+   "solution": {
+    "text": "Membrane.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "Ion exchange chromatography separates by",
+   "options": [
+    "melting point",
+    "colour",
+    "size",
+    "net charge"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Gel filtration.",
+    "3": "Binding to charged beads."
+   },
+   "solution": {
+    "text": "Binding to charged beads.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "Affinity chromatography relies on",
+   "options": [
+    "specific binding between the protein and a ligand",
+    "boiling",
+    "size only",
+    "density"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Selective.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Centrifugation."
+   },
+   "solution": {
+    "text": "Selective.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "Protein absorbance at 280 nm is mainly due to",
+   "options": [
+    "glycine and alanine",
+    "tryptophan and tyrosine",
+    "peptide bonds only",
+    "lipids"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No ring.",
+    "1": "Aromatic rings.",
+    "2": "They absorb lower.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Aromatic rings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "In the Beer–Lambert law, absorbance is proportional to",
+   "options": [
+    "concentration",
+    "1/concentration",
+    "the square of concentration",
+    "temperature"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A = εcl.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Not stated."
+   },
+   "solution": {
+    "text": "A = εcl.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "If A = 0.9, ε = 1.5 and l = 1 cm, c is",
+   "options": [
+    "0.06",
+    "1.35",
+    "1.67",
+    "0.6"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Decimal.",
+    "1": "Multiplied.",
+    "2": "Inverted.",
+    "3": "0.9/1.5."
+   },
+   "solution": {
+    "text": "0.9/1.5.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "SDS in gel electrophoresis",
+   "options": [
+    "breaks peptide bonds",
+    "adds positive charge",
+    "gives proteins a negative charge and unfolds them",
+    "neutralises all charge"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "So size decides.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "So size decides.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "Which is a monosaccharide?",
+   "options": [
+    "Fructose",
+    "Starch",
+    "Maltose",
+    "Sucrose"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Single unit.",
+    "1": "Polysaccharide.",
+    "2": "Disaccharide.",
+    "3": "Disaccharide."
+   },
+   "solution": {
+    "text": "Single unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "Lactose consists of",
+   "options": [
+    "glucose and galactose",
+    "two glucose units",
+    "fructose and galactose",
+    "glucose and fructose"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Milk sugar.",
+    "1": "Maltose.",
+    "2": "No.",
+    "3": "Sucrose."
+   },
+   "solution": {
+    "text": "Milk sugar.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "The animal storage polysaccharide is",
+   "options": [
+    "starch",
+    "chitin",
+    "cellulose",
+    "glycogen"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Plant store.",
+    "1": "Exoskeletons.",
+    "2": "Plant walls.",
+    "3": "Liver and muscle."
+   },
+   "solution": {
+    "text": "Liver and muscle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "Benedict's test with a reducing sugar gives on heating",
+   "options": [
+    "a violet solution",
+    "a brick-red precipitate",
+    "a white precipitate",
+    "a blue-black colour"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Biuret.",
+    "1": "Copper(I) oxide.",
+    "2": "No.",
+    "3": "Iodine."
+   },
+   "solution": {
+    "text": "Copper(I) oxide.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "Cellulose differs from starch mainly in having",
+   "options": [
+    "beta glycosidic links",
+    "no glucose",
+    "phosphate groups",
+    "peptide bonds"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Different geometry.",
+    "1": "It is glucose.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Different geometry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "A triglyceride is made of",
+   "options": [
+    "a base and a sugar",
+    "three amino acids",
+    "glycerol and two sugars",
+    "glycerol and three fatty acids"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Nucleoside.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Ester bonds."
+   },
+   "solution": {
+    "text": "Ester bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Unsaturated fatty acids contain",
+   "options": [
+    "nitrogen",
+    "at least one carbon–carbon double bond",
+    "no double bond",
+    "a phosphate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Not typical.",
+    "1": "Definition.",
+    "2": "Saturated.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "Saponification is",
+   "options": [
+    "oxidation of sugar",
+    "protein folding",
+    "alkaline hydrolysis of a fat",
+    "DNA copying"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "Gives soap and glycerol.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Gives soap and glycerol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Phospholipids form bilayers because they are",
+   "options": [
+    "fully water insoluble",
+    "fully water soluble",
+    "amphipathic",
+    "proteins"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Head is polar.",
+    "1": "Tails are not.",
+    "2": "Head and tails.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Head and tails.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "Cholesterol is a",
+   "options": [
+    "triglyceride",
+    "nucleotide",
+    "disaccharide",
+    "steroid"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Fused rings."
+   },
+   "solution": {
+    "text": "Fused rings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "A nucleoside is",
+   "options": [
+    "a base, sugar and phosphate",
+    "a base joined to a sugar",
+    "two bases",
+    "a sugar and a phosphate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Nucleotide.",
+    "1": "No phosphate.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "No phosphate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "Which is a purine?",
+   "options": [
+    "Cytosine",
+    "Thymine",
+    "Uracil",
+    "Guanine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Pyrimidine.",
+    "1": "Pyrimidine.",
+    "2": "Pyrimidine.",
+    "3": "Two rings."
+   },
+   "solution": {
+    "text": "Two rings.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Which is a pyrimidine?",
+   "options": [
+    "Adenine",
+    "Guanine",
+    "Cytosine",
+    "Ribose"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Purine.",
+    "1": "Purine.",
+    "2": "One ring.",
+    "3": "A sugar."
+   },
+   "solution": {
+    "text": "One ring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "In DNA, guanine pairs with",
+   "options": [
+    "cytosine",
+    "adenine",
+    "uracil",
+    "thymine"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Three hydrogen bonds.",
+    "1": "Not normal.",
+    "2": "RNA.",
+    "3": "Pairs with A."
+   },
+   "solution": {
+    "text": "Three hydrogen bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "The nucleoside formed from uracil and ribose is",
+   "options": [
+    "uracilate",
+    "cytidine",
+    "adenosine",
+    "uridine"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "Cytosine.",
+    "2": "Adenine.",
+    "3": "Naming."
+   },
+   "solution": {
+    "text": "Naming.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Nucleotides in a chain are joined by",
+   "options": [
+    "disulfide bonds",
+    "peptide bonds",
+    "phosphodiester bonds",
+    "glycosidic bonds between sugars"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Proteins.",
+    "1": "Proteins.",
+    "2": "3′–5′.",
+    "3": "Polysaccharides."
+   },
+   "solution": {
+    "text": "3′–5′.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "A DNA sample has 20% cytosine. Its adenine is",
+   "options": [
+    "20%",
+    "30%",
+    "60%",
+    "40%"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is G.",
+    "1": "G 20, A + T 60.",
+    "2": "A and T together.",
+    "3": "Wrong."
+   },
+   "solution": {
+    "text": "G 20, A + T 60.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "RNA is easily hydrolysed by alkali because it has",
+   "options": [
+    "thymine",
+    "no phosphate",
+    "two strands",
+    "a 2′ hydroxyl group"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It has uracil.",
+    "1": "It has.",
+    "2": "Usually one.",
+    "3": "It attacks the phosphate."
+   },
+   "solution": {
+    "text": "It attacks the phosphate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Mild acid treatment of DNA mainly",
+   "options": [
+    "removes purine bases",
+    "forms peptide bonds",
+    "adds bases",
+    "joins the strands"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Depurination.",
+    "1": "No.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "Depurination.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "Nucleic acids absorb UV light most at about",
+   "options": [
+    "280 nm",
+    "260 nm",
+    "1000 nm",
+    "500 nm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Proteins.",
+    "1": "Bases.",
+    "2": "Infrared.",
+    "3": "Visible."
+   },
+   "solution": {
+    "text": "Bases.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Which DNA needs the most heat to separate?",
+   "options": [
+    "One rich in G–C pairs",
+    "Any DNA equally",
+    "A single strand",
+    "One rich in A–T"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Three hydrogen bonds.",
+    "1": "Content matters.",
+    "2": "Nothing to separate.",
+    "3": "Two bonds."
+   },
+   "solution": {
+    "text": "Three hydrogen bonds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "A peptide's N-terminus has",
+   "options": [
+    "a sugar",
+    "a free amino group",
+    "a phosphate",
+    "a free carboxyl group"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "By definition.",
+    "2": "No.",
+    "3": "C-terminus."
+   },
+   "solution": {
+    "text": "By definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "Which amino acids carry a negative charge at pH 7?",
+   "options": [
+    "Serine and threonine",
+    "Aspartic and glutamic acid",
+    "Valine and leucine",
+    "Lysine and arginine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Uncharged.",
+    "1": "Carboxylate side chains.",
+    "2": "Neutral.",
+    "3": "Positive."
+   },
+   "solution": {
+    "text": "Carboxylate side chains.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "The most common structure in the backbone of silk is the",
+   "options": [
+    "triple helix",
+    "random coil",
+    "beta sheet",
+    "alpha helix"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Collagen.",
+    "1": "No.",
+    "2": "Fibroin.",
+    "3": "Keratin."
+   },
+   "solution": {
+    "text": "Fibroin.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Collagen's typical structure is",
+   "options": [
+    "a single beta sheet",
+    "a double helix of DNA",
+    "a ring",
+    "a triple helix"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No.",
+    "1": "No.",
+    "2": "No.",
+    "3": "Three chains."
+   },
+   "solution": {
+    "text": "Three chains.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Which of these is a globular protein?",
+   "options": [
+    "Haemoglobin",
+    "Keratin",
+    "Collagen",
+    "Elastin"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Compact, soluble.",
+    "1": "Fibrous.",
+    "2": "Fibrous.",
+    "3": "Fibrous."
+   },
+   "solution": {
+    "text": "Compact, soluble.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "An enzyme is a biological",
+   "options": [
+    "solvent",
+    "catalyst",
+    "fuel",
+    "hormone only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No.",
+    "1": "It speeds reactions.",
+    "2": "No.",
+    "3": "No."
+   },
+   "solution": {
+    "text": "It speeds reactions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q62",
+   "type": "written",
+   "prompt": "Draw or describe the general structure of an amino acid and classify amino acids by their side chains, with one example of each class.",
+   "marks": 12,
+   "rubric": "Alpha carbon with NH₃⁺, COO⁻, H and R. Non-polar (valine), polar uncharged (serine), acidic (aspartic acid), basic (lysine).",
+   "solution": {
+    "text": "Alpha carbon with NH₃⁺, COO⁻, H and R. Non-polar (valine), polar uncharged (serine), acidic (aspartic acid), basic (lysine).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q63",
+   "type": "written",
+   "prompt": "Describe the four levels of protein structure and the bonds that hold each.",
+   "marks": 12,
+   "rubric": "Primary: sequence, peptide bonds. Secondary: helix and sheet, backbone hydrogen bonds. Tertiary: folding by hydrophobic, hydrogen, ionic and disulfide bonds. Quaternary: subunits held by similar interactions.",
+   "solution": {
+    "text": "Primary: sequence, peptide bonds. Secondary: helix and sheet, backbone hydrogen bonds. Tertiary: folding by hydrophobic, hydrogen, ionic and disulfide bonds. Quaternary: subunits held by similar interactions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q64",
+   "type": "written",
+   "prompt": "Outline a way to purify a protein from a cell extract and how you would check its purity.",
+   "marks": 12,
+   "rubric": "Centrifuge, salt out with ammonium sulfate, dialyse, use ion exchange, gel filtration or affinity chromatography, then check with SDS-PAGE: one band suggests purity.",
+   "solution": {
+    "text": "Centrifuge, salt out with ammonium sulfate, dialyse, use ion exchange, gel filtration or affinity chromatography, then check with SDS-PAGE: one band suggests purity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q65",
+   "type": "written",
+   "prompt": "Distinguish DNA from RNA and explain the effects of alkali and acid on them.",
+   "marks": 10,
+   "rubric": "DNA: deoxyribose, thymine, double stranded. RNA: ribose, uracil, usually single. Alkali hydrolyses RNA via the 2′-OH; DNA resists. Mild acid removes purines from DNA.",
+   "solution": {
+    "text": "DNA: deoxyribose, thymine, double stranded. RNA: ribose, uracil, usually single. Alkali hydrolyses RNA via the 2′-OH; DNA resists. Mild acid removes purines from DNA.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q66",
+   "type": "written",
+   "prompt": "Compare starch, glycogen and cellulose.",
+   "marks": 8,
+   "rubric": "All are glucose polymers. Starch: plant store, alpha links. Glycogen: animal store, alpha links, more branched. Cellulose: plant wall, beta links.",
+   "solution": {
+    "text": "All are glucose polymers. Starch: plant store, alpha links. Glycogen: animal store, alpha links, more branched. Cellulose: plant wall, beta links.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bch-201-exam-questions-q67",
+   "type": "written",
+   "prompt": "Explain how phospholipids form a membrane.",
+   "marks": 8,
+   "rubric": "Amphipathic molecules with a polar head and two non-polar tails arrange as a bilayer, heads facing water and tails inside, driven by the hydrophobic effect.",
+   "solution": {
+    "text": "Amphipathic molecules with a polar head and two non-polar tails arrange as a bilayer, heads facing water and tails inside, driven by the hydrophobic effect.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
