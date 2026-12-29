@@ -1,0 +1,1424 @@
+{
+ "id": "get-211-exam-questions",
+ "courseCode": "GET 211",
+ "courseLabel": "Computing and Software Engineering",
+ "kind": "practice",
+ "title": "GET 211 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for GET 211",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "get-211-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "The part of the CPU that carries out arithmetic is the",
+   "options": [
+    "cache",
+    "address bus",
+    "ALU",
+    "control unit"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It stores recently used data.",
+    "1": "The address bus only carries memory locations.",
+    "2": "Arithmetic and logic unit.",
+    "3": "It directs the parts and does not calculate."
+   },
+   "solution": {
+    "text": "Arithmetic and logic unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "Which memory loses its contents when power is off?",
+   "options": [
+    "RAM",
+    "solid state disk",
+    "optical disc",
+    "ROM"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Volatile.",
+    "1": "It stores data permanently.",
+    "2": "It holds data without power.",
+    "3": "It keeps firmware without power."
+   },
+   "solution": {
+    "text": "Volatile.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "The order of the basic instruction cycle is",
+   "options": [
+    "execute, fetch, decode",
+    "decode, execute, fetch",
+    "store, fetch, stop",
+    "fetch, decode, execute"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The instruction must be fetched first.",
+    "1": "Decoding needs a fetched instruction.",
+    "2": "That is not the cycle.",
+    "3": "Repeated."
+   },
+   "solution": {
+    "text": "Repeated.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "Binary 10110 equals decimal",
+   "options": [
+    "26",
+    "22",
+    "20",
+    "11"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is binary 11010.",
+    "1": "16+4+2.",
+    "2": "The 2 place also holds a one.",
+    "3": "That is the value of 1011."
+   },
+   "solution": {
+    "text": "16+4+2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "Decimal 10 in binary is",
+   "options": [
+    "1100",
+    "1001",
+    "1110",
+    "1010"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That binary number is worth twelve.",
+    "1": "That binary number is worth nine.",
+    "2": "That binary number is worth fourteen.",
+    "3": "8 + 2."
+   },
+   "solution": {
+    "text": "8 + 2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "Hexadecimal F equals decimal",
+   "options": [
+    "16",
+    "15",
+    "14",
+    "5"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Sixteen is written 10 in hex.",
+    "1": "Highest digit.",
+    "2": "The hexadecimal digit E is fourteen.",
+    "3": "The letter F stands for fifteen."
+   },
+   "solution": {
+    "text": "Highest digit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "The hexadecimal form of binary 11010110 is",
+   "options": [
+    "214",
+    "B6",
+    "6D",
+    "D6"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the decimal value.",
+    "1": "1011 0110 would be B6.",
+    "2": "The nibbles are swapped.",
+    "3": "1101 and 0110."
+   },
+   "solution": {
+    "text": "1101 and 0110.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "AND gives output 1 when",
+   "options": [
+    "both inputs are 1",
+    "inputs differ",
+    "both inputs are 0",
+    "either input is 1"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Definition.",
+    "1": "That describes the XOR operation instead.",
+    "2": "AND gives 0 then.",
+    "3": "That describes the OR operation instead."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "By De Morgan, not (A or B) equals",
+   "options": [
+    "(not A) or (not B)",
+    "not A or B",
+    "A and B",
+    "(not A) and (not B)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That equals not (A and B).",
+    "1": "Both must be inverted and combined with and.",
+    "2": "The inputs must be inverted.",
+    "3": "Law."
+   },
+   "solution": {
+    "text": "Law.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "A.(not A) equals",
+   "options": [
+    "1",
+    "0",
+    "A",
+    "not A"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is A or not A.",
+    "1": "Complement.",
+    "2": "A variable cannot be true and false.",
+    "3": "The product is never true."
+   },
+   "solution": {
+    "text": "Complement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "An 8-bit two's complement range is",
+   "options": [
+    "0 to 255",
+    "-127 to 128",
+    "-256 to 255",
+    "-128 to 127"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the range of an unsigned byte.",
+    "1": "The negative side has one more.",
+    "2": "That needs nine bits.",
+    "3": "Signed byte."
+   },
+   "solution": {
+    "text": "Signed byte.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "The IEEE 754 double precision format uses",
+   "options": [
+    "32 bits",
+    "8 bits",
+    "64 bits",
+    "16 bits"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is single precision.",
+    "1": "That is one byte.",
+    "2": "1, 11 and 52.",
+    "3": "That is half precision."
+   },
+   "solution": {
+    "text": "1, 11 and 52.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A finite, unambiguous set of steps to solve a problem is",
+   "options": [
+    "a register",
+    "an algorithm",
+    "a variable",
+    "a compiler"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It is a small store in the CPU.",
+    "1": "Definition.",
+    "2": "It holds a value.",
+    "3": "A compiler is a program that translates code."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "In a flowchart a decision is shown by a",
+   "options": [
+    "parallelogram",
+    "diamond",
+    "oval",
+    "rectangle"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is input or output.",
+    "1": "Yes or no.",
+    "2": "That is start or stop.",
+    "3": "That is a process."
+   },
+   "solution": {
+    "text": "Yes or no.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A loop that may run zero times is the",
+   "options": [
+    "while loop",
+    "sequence",
+    "selection",
+    "repeat until loop"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Test first.",
+    "1": "It has no repetition.",
+    "2": "It chooses, not repeats.",
+    "3": "It tests at the end and runs at least once."
+   },
+   "solution": {
+    "text": "Test first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "The value of x after x = 1; repeat three times x = x * 3, is",
+   "options": [
+    "10",
+    "27",
+    "81",
+    "9"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This adds instead of multiplying.",
+    "1": "3, 9, 27.",
+    "2": "That is after four repeats.",
+    "3": "That is after two repeats."
+   },
+   "solution": {
+    "text": "3, 9, 27.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "A structure with last in, first out order is a",
+   "options": [
+    "array",
+    "tree",
+    "stack",
+    "queue"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It allows any index.",
+    "1": "A tree is arranged in levels, not by arrival.",
+    "2": "Push and pop.",
+    "3": "It is first in, first out."
+   },
+   "solution": {
+    "text": "Push and pop.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "A print queue normally uses",
+   "options": [
+    "last in, first out",
+    "first in, first out",
+    "random order",
+    "largest job first"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That would starve early jobs.",
+    "1": "Fairness.",
+    "2": "A queue keeps jobs in order of arrival.",
+    "3": "Size is not the usual rule."
+   },
+   "solution": {
+    "text": "Fairness.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "Array element access by index is",
+   "options": [
+    "direct",
+    "impossible",
+    "only for the first item",
+    "by searching from the start"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Constant time.",
+    "1": "Indexing is the main feature.",
+    "2": "Every position can be reached directly by index.",
+    "3": "That is a linked list."
+   },
+   "solution": {
+    "text": "Constant time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A binary search tree stores smaller values",
+   "options": [
+    "at the root only",
+    "in random places",
+    "to the right",
+    "to the left"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The root is one node.",
+    "1": "The tree keeps its values in a set order.",
+    "2": "Larger values go right.",
+    "3": "Ordering rule."
+   },
+   "solution": {
+    "text": "Ordering rule.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Binary search requires the list to be",
+   "options": [
+    "of even length",
+    "sorted",
+    "stored on a disk",
+    "unsorted"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The method works for any list length.",
+    "1": "It discards halves.",
+    "2": "Where the list is stored does not matter.",
+    "3": "Halves cannot then be discarded."
+   },
+   "solution": {
+    "text": "It discards halves.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "For 1000 sorted items, binary search needs at most about",
+   "options": [
+    "10 comparisons",
+    "1000 comparisons",
+    "500 comparisons",
+    "1 comparison"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "2^10 = 1024.",
+    "1": "That is linear search.",
+    "2": "That is average linear search.",
+    "3": "One comparison happens only in the best case."
+   },
+   "solution": {
+    "text": "2^10 = 1024.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "Merge sort's worst case is",
+   "options": [
+    "n^2",
+    "2^n",
+    "n",
+    "n log n"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is bubble sort.",
+    "1": "It is far less.",
+    "2": "It must compare more than that.",
+    "3": "Divide and merge."
+   },
+   "solution": {
+    "text": "Divide and merge.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "The core of an operating system is the",
+   "options": [
+    "kernel",
+    "shell only",
+    "browser",
+    "compiler"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Full control.",
+    "1": "The shell is the interface.",
+    "2": "It is an application.",
+    "3": "Translating code is the work of a compiler."
+   },
+   "solution": {
+    "text": "Full control.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "A program that is running is called",
+   "options": [
+    "a driver",
+    "a register",
+    "a process",
+    "a file"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It controls a device.",
+    "1": "It holds values in the CPU.",
+    "2": "Definition.",
+    "3": "A file is stored data."
+   },
+   "solution": {
+    "text": "Definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A device driver",
+   "options": [
+    "compiles programs",
+    "steers a car",
+    "lets the OS control a specific device",
+    "stores passwords"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is a compiler.",
+    "1": "The term refers to software.",
+    "2": "Translator of commands.",
+    "3": "That is not its task."
+   },
+   "solution": {
+    "text": "Translator of commands.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "Which system must meet strict time limits?",
+   "options": [
+    "Batch system",
+    "Single user office system",
+    "Time sharing system",
+    "Real time operating system"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Jobs can wait in line.",
+    "1": "Such a system can tolerate some delay.",
+    "2": "Response need not be guaranteed.",
+    "3": "Deadlines matter."
+   },
+   "solution": {
+    "text": "Deadlines matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "A compiler",
+   "options": [
+    "edits text",
+    "manages files",
+    "executes line by line",
+    "translates a whole program before execution"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is an editor.",
+    "1": "The OS does that.",
+    "2": "That is an interpreter.",
+    "3": "Contrast with interpreter."
+   },
+   "solution": {
+    "text": "Contrast with interpreter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "In OOP, hiding data behind methods is",
+   "options": [
+    "encapsulation",
+    "iteration",
+    "polymorphism",
+    "inheritance"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Protects data.",
+    "1": "That term describes repeating steps in loops.",
+    "2": "That is many forms.",
+    "3": "Reusing features from a class is inheritance."
+   },
+   "solution": {
+    "text": "Protects data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "A class is",
+   "options": [
+    "a database row",
+    "a single variable",
+    "a template for creating objects",
+    "a loop"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is a programming type.",
+    "1": "It groups data and methods.",
+    "2": "Blueprint.",
+    "3": "It is not repetition."
+   },
+   "solution": {
+    "text": "Blueprint.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A class taking features from another class shows",
+   "options": [
+    "encapsulation",
+    "inheritance",
+    "compilation",
+    "recursion"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Hiding data behind methods is encapsulation.",
+    "1": "Reuse.",
+    "2": "Translating source code is compilation.",
+    "3": "That is a function calling itself."
+   },
+   "solution": {
+    "text": "Reuse.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "In MATLAB, 1:3:10 creates",
+   "options": [
+    "[1 4 7 10]",
+    "[1 2 3]",
+    "[3 6 9]",
+    "[1 3 10]"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Step 3.",
+    "1": "The step is three.",
+    "2": "It starts at one.",
+    "3": "The middle number is the step."
+   },
+   "solution": {
+    "text": "Step 3.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "In MATLAB, if A = [1 2;3 4], then A(2,1) is",
+   "options": [
+    "1",
+    "4",
+    "3",
+    "2"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is row 1 column 1.",
+    "1": "That is row 2 column 2.",
+    "2": "Row 2 column 1.",
+    "3": "That is row 1 column 2."
+   },
+   "solution": {
+    "text": "Row 2 column 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "To square each element of vector v in MATLAB use",
+   "options": [
+    "v*2",
+    "v^2",
+    "sqrt(v)",
+    "v.^2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That doubles each element.",
+    "1": "That is matrix power.",
+    "2": "That function takes square roots instead.",
+    "3": "Element-wise."
+   },
+   "solution": {
+    "text": "Element-wise.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "The command to plot y against x in MATLAB is",
+   "options": [
+    "graph y x",
+    "plot(x,y)",
+    "print(x,y)",
+    "draw(x,y)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This is not MATLAB syntax.",
+    "1": "Standard.",
+    "2": "That command prints text and draws no graph.",
+    "3": "No such basic command."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "In MATLAB a comment starts with",
+   "options": [
+    "//",
+    "#",
+    "--",
+    "%"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is C style.",
+    "1": "That is used in other languages.",
+    "2": "That is used in SQL.",
+    "3": "Percent sign."
+   },
+   "solution": {
+    "text": "Percent sign.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A network covering a building is a",
+   "options": [
+    "WAN",
+    "LAN",
+    "internet",
+    "PAN"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "It covers large areas.",
+    "1": "Local area.",
+    "2": "The internet spans the whole world.",
+    "3": "It is for a person's devices."
+   },
+   "solution": {
+    "text": "Local area.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "A protocol that guarantees ordered delivery is",
+   "options": [
+    "TCP",
+    "DNS",
+    "UDP",
+    "IP"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Reliable.",
+    "1": "Its task is turning names into addresses.",
+    "2": "It does not guarantee delivery.",
+    "3": "It routes and does not guarantee."
+   },
+   "solution": {
+    "text": "Reliable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "HTTPS differs from HTTP by",
+   "options": [
+    "encrypting the traffic",
+    "removing addresses",
+    "being slower only with no benefit",
+    "working without a network"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Security.",
+    "1": "Addresses are still used.",
+    "2": "Encryption is a real benefit that protects data.",
+    "3": "It needs a network."
+   },
+   "solution": {
+    "text": "Security.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "DNS translates",
+   "options": [
+    "names to IP addresses",
+    "bits to sound",
+    "programs to machine code",
+    "IP addresses to passwords"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Lookup.",
+    "1": "That is a converter.",
+    "2": "That is a compiler.",
+    "3": "It holds no passwords."
+   },
+   "solution": {
+    "text": "Lookup.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "Phishing is",
+   "options": [
+    "tricking people into revealing information",
+    "a network cable fault",
+    "a type of compiler",
+    "encrypting a disk for safety"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Fake messages.",
+    "1": "It is a social attack.",
+    "2": "That has nothing to do with this idea.",
+    "3": "Encrypting a disk is a way of protecting data."
+   },
+   "solution": {
+    "text": "Fake messages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "In IoT, a device that acts on the physical world is an",
+   "options": [
+    "router",
+    "sensor",
+    "broker",
+    "actuator"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A router only forwards packets between networks.",
+    "1": "A sensor only measures a physical quantity.",
+    "2": "A broker only passes messages between devices.",
+    "3": "It moves or switches."
+   },
+   "solution": {
+    "text": "It moves or switches.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "Processing data near the sensor is",
+   "options": [
+    "edge computing",
+    "cloud computing",
+    "batch printing",
+    "phishing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Less delay.",
+    "1": "That is remote servers.",
+    "2": "That has nothing to do with this idea.",
+    "3": "That is an attack."
+   },
+   "solution": {
+    "text": "Less delay.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "MQTT uses",
+   "options": [
+    "direct cable links only",
+    "emails for each reading",
+    "publish and subscribe through a broker",
+    "manual file copies"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It runs over networks.",
+    "1": "It is a messaging protocol.",
+    "2": "Lightweight.",
+    "3": "MQTT sends readings without manual copying."
+   },
+   "solution": {
+    "text": "Lightweight.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "The first stage in the software life cycle is normally",
+   "options": [
+    "testing",
+    "maintenance",
+    "deployment",
+    "requirements analysis"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Code must exist first.",
+    "1": "Maintenance happens after the software is delivered.",
+    "2": "The product is not yet built.",
+    "3": "What is needed."
+   },
+   "solution": {
+    "text": "What is needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "The waterfall model",
+   "options": [
+    "works only in short sprints",
+    "never tests",
+    "completes stages in sequence",
+    "has no requirements"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Working in short sprints describes Scrum instead.",
+    "1": "Testing is a stage.",
+    "2": "Linear.",
+    "3": "The waterfall model starts with requirements."
+   },
+   "solution": {
+    "text": "Linear.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "Testing individual functions is",
+   "options": [
+    "integration testing",
+    "unit testing",
+    "system testing",
+    "acceptance testing"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That checks parts together.",
+    "1": "Smallest level.",
+    "2": "That covers the whole system.",
+    "3": "The user checks the whole."
+   },
+   "solution": {
+    "text": "Smallest level.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "Validation asks",
+   "options": [
+    "are we building the product right",
+    "how much it costs",
+    "are we building the right product",
+    "is the code commented"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That is the question verification asks.",
+    "1": "Cost questions belong to budgeting and planning.",
+    "2": "User needs.",
+    "3": "It is a style question."
+   },
+   "solution": {
+    "text": "User needs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "Git is used for",
+   "options": [
+    "drawing flowcharts",
+    "version control",
+    "compiling code",
+    "sorting data"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Git records versions and draws no diagrams.",
+    "1": "Tracks changes.",
+    "2": "It is not a compiler.",
+    "3": "That is an algorithm."
+   },
+   "solution": {
+    "text": "Tracks changes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "Good modular design has",
+   "options": [
+    "no interfaces",
+    "only one huge module",
+    "high cohesion and low coupling",
+    "low cohesion and high coupling"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Modules need clear interfaces to work together.",
+    "1": "It is hard to maintain.",
+    "2": "Clear parts.",
+    "3": "That makes changes hard."
+   },
+   "solution": {
+    "text": "Clear parts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "Which is an input device?",
+   "options": [
+    "Keyboard",
+    "Speaker",
+    "Monitor",
+    "Printer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Brings data in.",
+    "1": "It only presents output to the user.",
+    "2": "It only presents output to the user.",
+    "3": "It only presents output to the user."
+   },
+   "solution": {
+    "text": "Brings data in.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "A byte contains",
+   "options": [
+    "16 bits",
+    "1 bit",
+    "4 bits",
+    "8 bits"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is two bytes.",
+    "1": "That is the smallest unit.",
+    "2": "That is a nibble.",
+    "3": "Standard."
+   },
+   "solution": {
+    "text": "Standard.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "Cache memory is used to",
+   "options": [
+    "connect to the internet",
+    "hold frequently used data close to the CPU",
+    "store files permanently",
+    "print documents"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is a network card.",
+    "1": "Speed.",
+    "2": "Permanent storage is the job of disks.",
+    "3": "That is a printer."
+   },
+   "solution": {
+    "text": "Speed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "A foreign key is used to",
+   "options": [
+    "identify a row uniquely in its own table",
+    "link one table to another",
+    "sort rows",
+    "encrypt data"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That is the primary key.",
+    "1": "Relationship.",
+    "2": "That is an operation.",
+    "3": "Protecting data with a key is encryption."
+   },
+   "solution": {
+    "text": "Relationship.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "Deadlock occurs when",
+   "options": [
+    "processes wait for each other's resources",
+    "a key is pressed",
+    "the screen dims",
+    "a disk is full"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Circular wait.",
+    "1": "That is an interrupt.",
+    "2": "That is power saving.",
+    "3": "That is a storage problem."
+   },
+   "solution": {
+    "text": "Circular wait.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "The big O of checking each item once is",
+   "options": [
+    "O(log n)",
+    "O(n)",
+    "O(n^2)",
+    "O(1)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That halves each step.",
+    "1": "Linear.",
+    "2": "That is nested loops.",
+    "3": "That is constant time."
+   },
+   "solution": {
+    "text": "Linear.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A version of a program translated to run directly on hardware is",
+   "options": [
+    "pseudocode",
+    "a flowchart",
+    "source code",
+    "machine code"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is not executable.",
+    "1": "It is a diagram.",
+    "2": "That is written by people.",
+    "3": "Binary instructions."
+   },
+   "solution": {
+    "text": "Binary instructions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A semicolon at the end of a MATLAB command",
+   "options": [
+    "starts a comment",
+    "ends the program",
+    "hides the output",
+    "deletes the variable"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A percent sign does that.",
+    "1": "It only hides output.",
+    "2": "Suppresses display.",
+    "3": "The variable stays in the workspace afterwards."
+   },
+   "solution": {
+    "text": "Suppresses display.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "The protocol mainly used to move web pages is",
+   "options": [
+    "FTP",
+    "HTTP",
+    "SMTP",
+    "DHCP"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "That protocol is used to transfer files.",
+    "1": "Web protocol.",
+    "2": "That protocol is used to send email.",
+    "3": "That protocol hands out network addresses."
+   },
+   "solution": {
+    "text": "Web protocol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "Recursion means",
+   "options": [
+    "copying a file",
+    "a loop over an array",
+    "a function calling itself",
+    "a variable changing type"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "That has nothing to do with this idea.",
+    "1": "Looping over items is called iteration.",
+    "2": "With a base case.",
+    "3": "That is not recursion."
+   },
+   "solution": {
+    "text": "With a base case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "A base case in recursion",
+   "options": [
+    "prints the result only",
+    "starts the loop",
+    "changes the variable type",
+    "stops the calls"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "It is the stopping condition.",
+    "1": "It ends the calls.",
+    "2": "It is a condition.",
+    "3": "Prevents endless recursion."
+   },
+   "solution": {
+    "text": "Prevents endless recursion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the fetch, decode, execute cycle and the role of registers and buses.",
+   "marks": 10,
+   "rubric": "Program counter, instruction register, ALU, control unit, address and data buses.",
+   "solution": {
+    "text": "Program counter, instruction register, ALU, control unit, address and data buses.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q63",
+   "type": "written",
+   "prompt": "Write pseudocode or a flowchart to find the largest of n numbers, and trace it.",
+   "marks": 10,
+   "rubric": "Initialise, loop, compare, update, output, trace table.",
+   "solution": {
+    "text": "Initialise, loop, compare, update, output, trace table.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q64",
+   "type": "written",
+   "prompt": "Compare arrays, linked lists, stacks and queues.",
+   "marks": 10,
+   "rubric": "Access, insertion, order rules and an example use of each.",
+   "solution": {
+    "text": "Access, insertion, order rules and an example use of each.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q65",
+   "type": "written",
+   "prompt": "Describe the functions of an operating system.",
+   "marks": 10,
+   "rubric": "Process, memory, file, device, security and interface.",
+   "solution": {
+    "text": "Process, memory, file, device, security and interface.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q66",
+   "type": "written",
+   "prompt": "Write a MATLAB script to plot a function and compute its values at several points.",
+   "marks": 12,
+   "rubric": "Vector creation, element-wise operators, plot, labels.",
+   "solution": {
+    "text": "Vector creation, element-wise operators, plot, labels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "get-211-exam-questions-q67",
+   "type": "written",
+   "prompt": "Describe the software life cycle and compare waterfall with agile.",
+   "marks": 12,
+   "rubric": "Stages, testing levels, iteration and feedback.",
+   "solution": {
+    "text": "Stages, testing levels, iteration and feedback.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

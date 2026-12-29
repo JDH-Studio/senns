@@ -1,0 +1,1505 @@
+[
+ {
+  "logical_key": "get211-m1-l1-20261228",
+  "course_code": "GET 211",
+  "module_position": 1,
+  "module_title": "Computer systems and data",
+  "lesson_position": 1,
+  "title": "Computer organisation",
+  "objective": "Name the parts of a computer and the fetch-execute cycle.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main parts"
+   },
+   {
+    "type": "paragraph",
+    "text": "A computer processes data under a stored program. The central processing unit (CPU) has the arithmetic and logic unit, which calculates and compares; the control unit, which directs the other parts; and registers, very fast small stores. Main memory (RAM) holds programs and data in use and loses them without power. Secondary storage such as solid state and hard disks keeps them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Buses and the cycle"
+   },
+   {
+    "type": "paragraph",
+    "text": "Parts communicate over buses: the address bus says where, the data bus carries the values and the control bus carries signals such as read and write. Input devices such as keyboards and sensors bring data in; output devices such as screens and actuators send results out."
+   },
+   {
+    "type": "paragraph",
+    "text": "The CPU repeats the fetch, decode, execute cycle. It fetches the next instruction from memory using the program counter, the control unit decodes it, and the required operation is executed and the result stored."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cache is small fast memory between the CPU and RAM holding recently used data. A faster clock, more cores and more cache can raise performance, but a program only benefits from more cores if its work can be divided. ROM holds firmware that starts the machine. Embedded computers are built into devices such as washing machines and engine controllers."
+   },
+   {
+    "type": "worked_example",
+    "title": "Which part",
+    "problem": "Which part of the CPU performs additions and comparisons?",
+    "steps": [
+     {
+      "calculation": "\\text{arithmetic and logic}",
+      "explanation": "The unit name says what it does."
+     }
+    ],
+    "answer": "\\text{the ALU}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Performance also depends on how quickly data moves between parts. A fast processor waiting on slow storage does little work, which is why systems use a memory hierarchy: registers, cache, RAM and then disk, each larger, cheaper per byte and slower than the one before it."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Volatile",
+    "text": "RAM loses its contents when power is removed."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The program counter holds",
+    "options": [
+     "the result of the last sum",
+     "the address of the next instruction",
+     "the size of the disk",
+     "the clock speed"
+    ],
+    "correct_index": 1,
+    "explanation": "It guides the fetch step.",
+    "option_explanations": {
+     "0": "Results go to registers or memory.",
+     "1": "It guides the fetch step.",
+     "2": "That is not its role.",
+     "3": "The clock is a separate signal."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The CPU fetches, decodes and executes instructions using memory and buses."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Calculating unit?",
+    "back": "ALU.",
+    "tag": "focus"
+   },
+   {
+    "front": "Directs operations?",
+    "back": "Control unit.",
+    "tag": "focus"
+   },
+   {
+    "front": "Volatile memory?",
+    "back": "RAM.",
+    "tag": "focus"
+   },
+   {
+    "front": "Cycle?",
+    "back": "Fetch, decode, execute.",
+    "tag": "focus"
+   },
+   {
+    "front": "Bus for locations?",
+    "back": "Address bus.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m1-l2-20261228",
+  "course_code": "GET 211",
+  "module_position": 1,
+  "module_title": "Computer systems and data",
+  "lesson_position": 2,
+  "title": "Number systems and Boolean algebra",
+  "objective": "Convert bases and simplify logic.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Number bases"
+   },
+   {
+    "type": "paragraph",
+    "text": "Computers use binary, base 2, with digits 0 and 1. Octal uses base 8 and hexadecimal base 16 with digits 0 to 9 and A to F. To convert binary to decimal, add the powers of two where there is a 1: 1011 is 8 + 2 + 1 = 11. Decimal to binary uses repeated division by 2, reading remainders from last to first. Four binary digits make one hexadecimal digit, so 11010110 is D6."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Boolean algebra"
+   },
+   {
+    "type": "paragraph",
+    "text": "Boolean variables are true (1) or false (0). The basic operations are AND, OR and NOT. AND is 1 only if both inputs are 1; OR is 1 if at least one is 1; NOT inverts. NAND and NOR are the inverted forms, and XOR is 1 when inputs differ."
+   },
+   {
+    "type": "paragraph",
+    "text": "Useful laws: A + 0 = A, A + 1 = 1, A.0 = 0, A.1 = A, A + A = A, A + not A = 1, A.not A = 0, absorption A + A.B = A, and De Morgan: not (A.B) = not A + not B and not (A + B) = not A . not B."
+   },
+   {
+    "type": "paragraph",
+    "text": "Simplifying expressions reduces the number of logic gates, which saves cost and power. Truth tables list every input combination and verify that two expressions are equal. NAND gates alone can build any logic function, so they are called universal. Karnaugh maps give a visual way to simplify."
+   },
+   {
+    "type": "worked_example",
+    "title": "Convert",
+    "problem": "What is binary 1101 in decimal?",
+    "steps": [
+     {
+      "calculation": "8+4+0+1=13",
+      "explanation": "Add the place values where there is a 1."
+     }
+    ],
+    "answer": "\\text{13}"
+   },
+   {
+    "type": "paragraph",
+    "text": "In circuit design each Boolean operation is built as a logic gate. A half adder, for example, uses an XOR gate to give the sum of two bits and an AND gate to give the carry, and full adders chained together add whole binary numbers inside the processor."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "De Morgan",
+    "text": "Break the bar, change the sign."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A + A.B simplifies to",
+    "options": [
+     "A.B",
+     "A",
+     "B",
+     "1"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the absorption law.",
+    "option_explanations": {
+     "0": "The A term alone already covers this.",
+     "1": "This is the absorption law.",
+     "2": "It depends on A, not only B.",
+     "3": "It is not always true."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Binary, octal and hex represent numbers; Boolean laws simplify logic."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Base of hex?",
+    "back": "16.",
+    "tag": "focus"
+   },
+   {
+    "front": "1011 in decimal?",
+    "back": "11.",
+    "tag": "focus"
+   },
+   {
+    "front": "AND is 1 when?",
+    "back": "Both are 1.",
+    "tag": "focus"
+   },
+   {
+    "front": "XOR is 1 when?",
+    "back": "Inputs differ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Universal gate?",
+    "back": "NAND.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m1-l3-20261228",
+  "course_code": "GET 211",
+  "module_position": 1,
+  "module_title": "Computer systems and data",
+  "lesson_position": 3,
+  "title": "Data representation and floating point",
+  "objective": "Represent integers, reals and text.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Integers and text"
+   },
+   {
+    "type": "paragraph",
+    "text": "A byte is 8 bits and can hold 256 patterns, 0 to 255 if unsigned. Signed integers usually use two's complement: to negate, invert all bits and add 1. An 8-bit two's complement range is -128 to 127. Going past the range causes overflow."
+   },
+   {
+    "type": "paragraph",
+    "text": "Text is encoded by numbers: ASCII uses 7 bits for English characters, and Unicode, often stored as UTF-8, covers the world's scripts."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Floating point"
+   },
+   {
+    "type": "paragraph",
+    "text": "Real numbers are stored as floating point: a sign, a significand and an exponent, like scientific notation in base 2. The IEEE 754 standard defines single precision with 32 bits (1 sign, 8 exponent, 23 fraction) and double precision with 64 bits (1, 11, 52)."
+   },
+   {
+    "type": "paragraph",
+    "text": "Because the significand has limited bits, many decimal fractions such as 0.1 cannot be stored exactly, so 0.1 + 0.2 may not equal 0.3 exactly. Programs should compare real numbers with a small tolerance, not for exact equality. Rounding errors can build up in long calculations; subtracting two nearly equal numbers loses significant digits, which is called cancellation."
+   },
+   {
+    "type": "paragraph",
+    "text": "Special values include infinity and NaN (not a number). Engineers should know the precision of the data type they use: single precision gives about 7 significant decimal digits and double about 15 or 16. Images, sound and video are also stored as numbers, often compressed."
+   },
+   {
+    "type": "worked_example",
+    "title": "Negate",
+    "problem": "What is the 8-bit two's complement of 00000101?",
+    "steps": [
+     {
+      "calculation": "11111010+1=11111011",
+      "explanation": "Invert then add one."
+     }
+    ],
+    "answer": "\\text{11111011}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Size units build on the byte: a kilobyte is about a thousand bytes, a megabyte about a million and a gigabyte about a billion, while binary units such as the kibibyte mean exactly 1024. Compression can be lossless, restoring every bit, or lossy, discarding detail people barely notice."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Compare",
+    "text": "Use a tolerance with real numbers."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An unsigned 8-bit integer can range from",
+    "options": [
+     "-128 to 127",
+     "0 to 255",
+     "0 to 100",
+     "1 to 256"
+    ],
+    "correct_index": 1,
+    "explanation": "256 patterns starting at zero.",
+    "option_explanations": {
+     "0": "That is the signed two's complement range.",
+     "1": "256 patterns starting at zero.",
+     "2": "All 256 patterns are used.",
+     "3": "The smallest unsigned value is zero, not one."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Numbers and text are stored as bits, with limits on range and precision."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Byte?",
+    "back": "8 bits.",
+    "tag": "focus"
+   },
+   {
+    "front": "Signed method?",
+    "back": "Two's complement.",
+    "tag": "focus"
+   },
+   {
+    "front": "Standard for floats?",
+    "back": "IEEE 754.",
+    "tag": "focus"
+   },
+   {
+    "front": "Single precision bits?",
+    "back": "32.",
+    "tag": "focus"
+   },
+   {
+    "front": "Why tolerance?",
+    "back": "Rounding errors.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m2-l1-20261228",
+  "course_code": "GET 211",
+  "module_position": 2,
+  "module_title": "Algorithms and data structures",
+  "lesson_position": 1,
+  "title": "Algorithms: flowcharts and pseudocode",
+  "objective": "Design and describe algorithms.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "An algorithm is a finite set of clear steps that solves a problem. It should have defined inputs and outputs, finish after a finite number of steps and be unambiguous."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Representations and structures"
+   },
+   {
+    "type": "paragraph",
+    "text": "A flowchart uses shapes joined by arrows: an oval for start or stop, a parallelogram for input or output, a rectangle for processing and a diamond for decisions. Pseudocode writes the steps in plain structured English, not tied to a programming language."
+   },
+   {
+    "type": "paragraph",
+    "text": "Three control structures are enough to express any algorithm: sequence (one step after another), selection (if ... then ... else) and iteration (loops). A for loop repeats a known number of times, a while loop repeats while a condition holds and a repeat loop checks at the end so runs at least once."
+   },
+   {
+    "type": "paragraph",
+    "text": "To design one, understand the problem, identify inputs and outputs, work an example by hand, write the steps, trace them with test data and refine. For finding the largest of a list: set largest to the first item; for each other item, if it is greater than largest, replace largest; finally output largest. Test the edge cases, such as an empty list or all values equal. Efficiency is described by how the number of steps grows with the input size n, written in big O notation."
+   },
+   {
+    "type": "worked_example",
+    "title": "Trace",
+    "problem": "x = 0; for i from 1 to 4: x = x + i. What is x at the end?",
+    "steps": [
+     {
+      "calculation": "0+1+2+3+4=10",
+      "explanation": "Add each i in turn."
+     }
+    ],
+    "answer": "\\text{10}"
+   },
+   {
+    "type": "paragraph",
+    "text": "A trace table is a simple way to check a design: give one column to each variable and write a new row every time a value changes. Errors such as a loop that runs one time too many, often called an off-by-one error, show up quickly this way."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Shapes",
+    "text": "Diamond means decision."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A linear search of n items takes in the worst case",
+    "options": [
+     "1 step",
+     "n comparisons",
+     "log n comparisons",
+     "n squared comparisons"
+    ],
+    "correct_index": 1,
+    "explanation": "It checks items one by one.",
+    "option_explanations": {
+     "0": "It may need to check every item.",
+     "1": "It checks items one by one.",
+     "2": "That is binary search on sorted data.",
+     "3": "That is typical of simple sorting."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Algorithms use sequence, selection and iteration and are tested by tracing."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Decision symbol?",
+    "back": "Diamond.",
+    "tag": "focus"
+   },
+   {
+    "front": "Three structures?",
+    "back": "Sequence, selection, iteration.",
+    "tag": "focus"
+   },
+   {
+    "front": "Finite steps?",
+    "back": "Required of an algorithm.",
+    "tag": "focus"
+   },
+   {
+    "front": "Loop that runs at least once?",
+    "back": "Repeat until.",
+    "tag": "focus"
+   },
+   {
+    "front": "Linear search worst case?",
+    "back": "n.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m2-l2-20261228",
+  "course_code": "GET 211",
+  "module_position": 2,
+  "module_title": "Algorithms and data structures",
+  "lesson_position": 2,
+  "title": "Data models and data structures",
+  "objective": "Choose suitable structures.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Arrays and linked lists"
+   },
+   {
+    "type": "paragraph",
+    "text": "A data structure organises data so operations are efficient. An array stores items of one type in consecutive places, with any item reached directly by its index, but inserting in the middle means shifting items. A linked list stores items in nodes that point to the next, so insertion is easy but finding an item means walking the list."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stacks, queues, trees and models"
+   },
+   {
+    "type": "paragraph",
+    "text": "A stack is last in, first out: push adds and pop removes from the top. It supports function calls and undo. A queue is first in, first out: enqueue at the back and dequeue at the front, used for printing jobs and task scheduling."
+   },
+   {
+    "type": "paragraph",
+    "text": "A tree has a root and branches; a binary search tree keeps smaller values to the left and larger to the right, giving fast search when balanced. A graph is a set of nodes joined by edges, used for maps and networks. A hash table maps keys to positions using a hash function for very fast average lookup."
+   },
+   {
+    "type": "paragraph",
+    "text": "Data models describe how data is organised. In the relational model data sits in tables with rows and columns, where a primary key identifies each row and a foreign key links tables. Entity relationship diagrams show entities, attributes and relationships. Choosing the structure depends on which operations happen most: search, insert, delete or order."
+   },
+   {
+    "type": "worked_example",
+    "title": "Stack",
+    "problem": "Push 3, push 7, pop, push 2. What is on top?",
+    "steps": [
+     {
+      "calculation": "\\text{the last one pushed}",
+      "explanation": "Pop removed 7, then 2 was added."
+     }
+    ],
+    "answer": "\\text{2}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Real programs often combine structures. An undo feature keeps a stack of past actions, a web server keeps a queue of requests, and a phone contact list may use a hash table so that a name leads to a number almost at once, however many contacts there are."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "LIFO",
+    "text": "Stack: last in, first out. Queue: first in, first out."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a relational table, the column that uniquely identifies each row is the",
+    "options": [
+     "foreign key",
+     "primary key",
+     "data type",
+     "index card"
+    ],
+    "correct_index": 1,
+    "explanation": "Its values are unique for each row.",
+    "option_explanations": {
+     "0": "It links to another table.",
+     "1": "Its values are unique for each row.",
+     "2": "That describes the kind of value.",
+     "3": "No such element exists."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Arrays, lists, stacks, queues, trees and tables suit different operations."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Access by index?",
+    "back": "Array.",
+    "tag": "focus"
+   },
+   {
+    "front": "LIFO?",
+    "back": "Stack.",
+    "tag": "focus"
+   },
+   {
+    "front": "FIFO?",
+    "back": "Queue.",
+    "tag": "focus"
+   },
+   {
+    "front": "Smaller values left?",
+    "back": "Binary search tree.",
+    "tag": "focus"
+   },
+   {
+    "front": "Links tables?",
+    "back": "Foreign key.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m2-l3-20261228",
+  "course_code": "GET 211",
+  "module_position": 2,
+  "module_title": "Algorithms and data structures",
+  "lesson_position": 3,
+  "title": "Searching and sorting",
+  "objective": "Compare common algorithms.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Searching"
+   },
+   {
+    "type": "paragraph",
+    "text": "Linear search checks items one at a time and works on any list. Binary search works on a sorted list: compare the middle item, then discard half, repeating. Its worst case needs about log base 2 of n comparisons, so a list of a million items needs about 20."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sorting"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bubble sort repeatedly swaps adjacent items that are out of order; large values move to the end. Selection sort repeatedly picks the smallest remaining item and puts it in place. Insertion sort builds a sorted part by inserting each new item where it belongs and works well for nearly sorted data. These are simple but take about n squared steps in the worst case."
+   },
+   {
+    "type": "paragraph",
+    "text": "Merge sort splits the list in half, sorts each half and merges them, taking about n log n steps in all cases. Quicksort picks a pivot, splits items into smaller and larger, and sorts each part; it is fast on average but can take n squared steps with poor pivots."
+   },
+   {
+    "type": "paragraph",
+    "text": "A stable sort keeps items with equal keys in their original order, which matters when sorting records on more than one field. For large data, the difference between n squared and n log n is large: for n = 100 000 it is the difference between ten billion and under two million basic steps. Choose by data size, order and memory."
+   },
+   {
+    "type": "worked_example",
+    "title": "Binary",
+    "problem": "About how many comparisons does binary search need for 1024 sorted items?",
+    "steps": [
+     {
+      "calculation": "\\log_{2}1024=10",
+      "explanation": "Each step halves the list; 1024 is 2 to the tenth."
+     }
+    ],
+    "answer": "\\text{about 10}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sorting once can pay off when the same list is searched many times, because every later search can then use the faster method. If the list changes constantly or is searched only once, a simple linear search may be the better choice overall."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Sorted only",
+    "text": "Binary search needs sorted data."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which sort takes about n log n steps in the worst case?",
+    "options": [
+     "Bubble sort",
+     "Merge sort",
+     "Insertion sort",
+     "Selection sort"
+    ],
+    "correct_index": 1,
+    "explanation": "Splitting and merging gives this.",
+    "option_explanations": {
+     "0": "It takes about n squared steps.",
+     "1": "Splitting and merging gives this.",
+     "2": "It is n squared in the worst case.",
+     "3": "It is n squared in all cases."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Binary search needs sorted data; efficient sorts use divide and conquer."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Sorted list search?",
+    "back": "Binary search.",
+    "tag": "focus"
+   },
+   {
+    "front": "Worst case of bubble sort?",
+    "back": "n^2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Merge sort?",
+    "back": "n log n.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stable means?",
+    "back": "Equal items keep order.",
+    "tag": "focus"
+   },
+   {
+    "front": "Quicksort uses?",
+    "back": "A pivot.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m3-l1-20261228",
+  "course_code": "GET 211",
+  "module_position": 3,
+  "module_title": "Operating systems and programming",
+  "lesson_position": 1,
+  "title": "Operating systems",
+  "objective": "Describe the functions of an operating system.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "What it does"
+   },
+   {
+    "type": "paragraph",
+    "text": "An operating system is software that manages the hardware and provides services for programs and users. Examples include Windows, Linux, macOS, Android and iOS. The kernel is the core that runs with full control of the machine."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Main functions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Process management: a process is a running program, and the scheduler shares the processor between processes so many appear to run together. Memory management: it gives each process its own space, and virtual memory uses disk space when RAM is full. File management: files and folders, permissions and storage. Device management: drivers translate general requests into commands for each device. Security: user accounts, passwords and access rights. It also provides a user interface, either graphical or command line."
+   },
+   {
+    "type": "paragraph",
+    "text": "Types include single user and multi-user, batch, time sharing, distributed and real time. A real time operating system must respond within a set time limit, as in a car braking system or an industrial controller."
+   },
+   {
+    "type": "paragraph",
+    "text": "Deadlock occurs when processes each wait for a resource held by another, so none can proceed. Interrupts let devices signal the processor that they need attention instead of the processor checking repeatedly. Keeping the system updated closes security weaknesses."
+   },
+   {
+    "type": "worked_example",
+    "title": "Type",
+    "problem": "A controller must respond within 5 milliseconds or the machine is damaged. What kind of system is needed?",
+    "steps": [
+     {
+      "calculation": "\\text{strict time limits}",
+      "explanation": "Predictable timing matters most."
+     }
+    ],
+    "answer": "\\text{a real time operating system}"
+   },
+   {
+    "type": "paragraph",
+    "text": "When the computer starts, firmware checks the hardware and loads the kernel into memory, a process called booting. Programs then ask the operating system for services through system calls, so an application can save a file without knowing how the particular disk works."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Kernel",
+    "text": "The kernel is the core of the OS."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Virtual memory lets the system",
+    "options": [
+     "run faster than RAM",
+     "use disk space to extend memory",
+     "delete programs",
+     "avoid using a processor"
+    ],
+    "correct_index": 1,
+    "explanation": "Pages move between RAM and disk.",
+    "option_explanations": {
+     "0": "Disk is much slower than RAM.",
+     "1": "Pages move between RAM and disk.",
+     "2": "It has no such purpose.",
+     "3": "A processor is still needed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "The OS manages processes, memory, files, devices and security."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Core of OS?",
+    "back": "Kernel.",
+    "tag": "focus"
+   },
+   {
+    "front": "Running program?",
+    "back": "Process.",
+    "tag": "focus"
+   },
+   {
+    "front": "Disk as memory?",
+    "back": "Virtual memory.",
+    "tag": "focus"
+   },
+   {
+    "front": "Strict timing?",
+    "back": "Real time OS.",
+    "tag": "focus"
+   },
+   {
+    "front": "Waiting circle?",
+    "back": "Deadlock.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m3-l2-20261228",
+  "course_code": "GET 211",
+  "module_position": 3,
+  "module_title": "Operating systems and programming",
+  "lesson_position": 2,
+  "title": "Programming paradigms",
+  "objective": "Compare structured, object-oriented and visual programming.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Languages"
+   },
+   {
+    "type": "paragraph",
+    "text": "A high level language is closer to human language and is translated into machine code by a compiler, which translates the whole program before running, or an interpreter, which executes it line by line. Low level languages such as assembly are close to the hardware."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Three styles"
+   },
+   {
+    "type": "paragraph",
+    "text": "Structured programming builds a program from sequence, selection and loops, divided into functions or procedures, and avoids uncontrolled jumps. It makes code easier to read and test."
+   },
+   {
+    "type": "paragraph",
+    "text": "Object-oriented programming organises code into objects that combine data and behaviour. A class is a template and an object is an instance of it. Encapsulation hides internal data behind methods; inheritance lets a class take features from another; polymorphism lets the same operation behave differently for different classes; abstraction shows only essential features."
+   },
+   {
+    "type": "paragraph",
+    "text": "Visual programming lets users build programs by placing and connecting graphical blocks, and visual tools also design windows, buttons and forms that respond to events. Event-driven programs wait for actions such as a click and run the matching code. Choose a style and language by the problem, the team and the platform. Good practice includes meaningful names, small functions, comments that explain why, consistent layout and testing each part."
+   },
+   {
+    "type": "worked_example",
+    "title": "Term",
+    "problem": "A class Car has data speed and a method accelerate. What is a particular car made from this class?",
+    "steps": [
+     {
+      "calculation": "\\text{an instance of the template}",
+      "explanation": "Each car has its own data."
+     }
+    ],
+    "answer": "\\text{an object}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Errors in programs are of three broad kinds. A syntax error breaks the rules of the language and stops translation, a runtime error such as division by zero occurs while running, and a logic error gives wrong results without any message, so testing is needed to find it."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Four ideas",
+    "text": "Encapsulation, inheritance, polymorphism, abstraction."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A compiler",
+    "options": [
+     "runs the program one line at a time",
+     "translates the whole program before it runs",
+     "is a text editor",
+     "is a kind of database"
+    ],
+    "correct_index": 1,
+    "explanation": "It produces machine or intermediate code.",
+    "option_explanations": {
+     "0": "That describes an interpreter.",
+     "1": "It produces machine or intermediate code.",
+     "2": "Translating code is the work of a compiler.",
+     "3": "It does not store data."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Structured and object-oriented styles organise code; compilers and interpreters translate it."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Whole-program translator?",
+    "back": "Compiler.",
+    "tag": "focus"
+   },
+   {
+    "front": "Class vs object?",
+    "back": "Template vs instance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hiding data?",
+    "back": "Encapsulation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reusing features?",
+    "back": "Inheritance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Waits for clicks?",
+    "back": "Event-driven.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m4-l1-20261228",
+  "course_code": "GET 211",
+  "module_position": 4,
+  "module_title": "MATLAB for engineering",
+  "lesson_position": 1,
+  "title": "MATLAB basics",
+  "objective": "Work with variables, matrices and operators.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The environment"
+   },
+   {
+    "type": "paragraph",
+    "text": "MATLAB is a numerical computing environment used widely in engineering. You type commands in the command window, see variables in the workspace and save scripts in .m files. Everything is a matrix: a single number is a 1 by 1 matrix."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Creating and using data"
+   },
+   {
+    "type": "paragraph",
+    "text": "A row vector is written [1 2 3] and a column vector [1; 2; 3]. A range is written start:step:end, so 0:2:10 gives 0 2 4 6 8 10. A matrix such as A = [1 2; 3 4] uses semicolons between rows. Indexing starts at 1: A(2,1) is 3, and A(:,1) is the whole first column."
+   },
+   {
+    "type": "paragraph",
+    "text": "The operators * and ^ mean matrix multiplication and power. Element by element operations use a dot: .* ./ .^. So [1 2 3].^2 gives [1 4 9]. The transpose is A'. The command A\\b solves the system Ax = b, which is preferred over inv(A)*b."
+   },
+   {
+    "type": "paragraph",
+    "text": "Useful functions include size, length, sum, mean, max, min, zeros, ones, eye and linspace. A semicolon at the end of a line hides the output. Comments start with %. The help and doc commands describe any function."
+   },
+   {
+    "type": "worked_example",
+    "title": "Element",
+    "problem": "What does [2 3 4].*[1 2 3] give?",
+    "steps": [
+     {
+      "calculation": "[2\\ 6\\ 12]",
+      "explanation": "Multiply matching entries."
+     }
+    ],
+    "answer": "\\text{[2 6 12]}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Before a calculation, check the dimensions. Matrix multiplication A*B needs the number of columns of A to equal the number of rows of B, and an error about inner dimensions usually means a dot was forgotten or a vector needs to be transposed with the apostrophe."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Dot",
+    "text": "Use .* for element by element products."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In MATLAB, indexing of a vector v starts at",
+    "options": [
+     "0",
+     "1",
+     "-1",
+     "any number chosen by the user"
+    ],
+    "correct_index": 1,
+    "explanation": "v(1) is the first element.",
+    "option_explanations": {
+     "0": "Unlike C, MATLAB starts at one.",
+     "1": "v(1) is the first element.",
+     "2": "Negative indices are not allowed.",
+     "3": "The start is fixed."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "MATLAB works with matrices, with dot operators for element-wise work."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Row separator?",
+    "back": "Semicolon.",
+    "tag": "focus"
+   },
+   {
+    "front": "Range form?",
+    "back": "start:step:end.",
+    "tag": "focus"
+   },
+   {
+    "front": "First index?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Solve Ax=b?",
+    "back": "A\\b.",
+    "tag": "focus"
+   },
+   {
+    "front": "Comment symbol?",
+    "back": "%.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m4-l2-20261228",
+  "course_code": "GET 211",
+  "module_position": 4,
+  "module_title": "MATLAB for engineering",
+  "lesson_position": 2,
+  "title": "MATLAB scripts, functions and plots",
+  "objective": "Write programs and draw graphs.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Scripts and functions"
+   },
+   {
+    "type": "paragraph",
+    "text": "A script is a file of commands run in order, sharing the workspace. A function has its own workspace and takes inputs and returns outputs: function y = square(x) followed by y = x.^2; and end. Save a function file with the same name as the function."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Control and plotting"
+   },
+   {
+    "type": "paragraph",
+    "text": "Control statements are if, elseif, else, end; for, end; while, end; and switch. Logical comparisons use ==, ~=, >, <, >= and <=, and and/or are & and |. Vectorised code, working on whole arrays, is usually clearer and faster than loops."
+   },
+   {
+    "type": "paragraph",
+    "text": "To plot: x = 0:0.01:2*pi; y = sin(x); plot(x,y); then add xlabel, ylabel, title and legend. Use hold on to draw several curves on one set of axes, and grid on for grid lines. Other plot types include bar, histogram, scatter and surf for surfaces."
+   },
+   {
+    "type": "paragraph",
+    "text": "Disp and fprintf print results, and input reads a value from the user. Errors are found by reading the message and line number, using breakpoints and testing small cases. Engineers use MATLAB for signal processing, control, simulation with Simulink, data fitting and matrix calculations. Always label axes with quantities and units, or the plot cannot be interpreted."
+   },
+   {
+    "type": "worked_example",
+    "title": "Loop",
+    "problem": "s = 0; for k = 1:3, s = s + k^2; end. What is s?",
+    "steps": [
+     {
+      "calculation": "1+4+9=14",
+      "explanation": "Add the squares of 1 to 3."
+     }
+    ],
+    "answer": "\\text{14}"
+   },
+   {
+    "type": "paragraph",
+    "text": "It is good practice to begin a script with comments stating its purpose, the inputs and their units, and to clear old variables so that results do not depend on values left over from earlier work. Preallocating an array with zeros also makes large loops faster."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Hold",
+    "text": "hold on keeps earlier curves."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A MATLAB function differs from a script because a function",
+    "options": [
+     "cannot take inputs",
+     "has its own workspace",
+     "cannot be saved",
+     "runs only once ever"
+    ],
+    "correct_index": 1,
+    "explanation": "Its variables are local.",
+    "option_explanations": {
+     "0": "It can take inputs and return outputs.",
+     "1": "Its variables are local.",
+     "2": "It is saved in a file.",
+     "3": "It can be called many times."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Scripts and functions automate work, and plot commands show results."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Function file name?",
+    "back": "Same as function.",
+    "tag": "focus"
+   },
+   {
+    "front": "Not equal?",
+    "back": "~=.",
+    "tag": "focus"
+   },
+   {
+    "front": "Overlay plots?",
+    "back": "hold on.",
+    "tag": "focus"
+   },
+   {
+    "front": "Label axis?",
+    "back": "xlabel.",
+    "tag": "focus"
+   },
+   {
+    "front": "Local variables in?",
+    "back": "Functions.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m5-l1-20261228",
+  "course_code": "GET 211",
+  "module_position": 5,
+  "module_title": "ICT, the Internet of Things and software engineering",
+  "lesson_position": 1,
+  "title": "ICT fundamentals and networks",
+  "objective": "Describe networks and the internet.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "ICT"
+   },
+   {
+    "type": "paragraph",
+    "text": "Information and communication technology is the use of computers and telecommunications to collect, store, process and share information. A network links devices so they can exchange data and share resources."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Networks and protocols"
+   },
+   {
+    "type": "paragraph",
+    "text": "Networks are classed by size: a local area network covers a room or building, and a wide area network covers large areas, such as the internet, a network of networks. Devices include switches, which connect devices in a LAN, routers, which forward packets between networks, and access points for wireless."
+   },
+   {
+    "type": "paragraph",
+    "text": "Data travels in packets following protocols, agreed rules. IP addresses and routes packets; TCP ensures they arrive complete and in order; UDP is faster but does not guarantee delivery. HTTP and HTTPS carry web pages, with HTTPS encrypted. DNS turns names into IP addresses. Bandwidth is the data rate in bits per second, and latency is the delay."
+   },
+   {
+    "type": "paragraph",
+    "text": "Cloud computing provides computing resources over the internet on demand. Security basics include strong unique passwords, two step verification, updates, backups and care with links, since phishing tricks people into giving away details. Encryption protects data in transit and at rest. A firewall controls which traffic is allowed."
+   },
+   {
+    "type": "worked_example",
+    "title": "Name",
+    "problem": "Which system turns a website name into an IP address?",
+    "steps": [
+     {
+      "calculation": "\\text{name lookup}",
+      "explanation": "A directory of names and addresses."
+     }
+    ],
+    "answer": "\\text{DNS}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Network layouts are called topologies. In a star each device connects to a central switch, so one broken cable affects only that device, while a failed switch stops them all. Mesh layouts give several routes between devices, at the price of more links and more cost."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Protocol",
+    "text": "TCP is reliable; UDP is quick."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A device that forwards packets between different networks is a",
+    "options": [
+     "switch",
+     "router",
+     "monitor",
+     "compiler"
+    ],
+    "correct_index": 1,
+    "explanation": "It chooses paths between networks.",
+    "option_explanations": {
+     "0": "It connects devices within a local network.",
+     "1": "It chooses paths between networks.",
+     "2": "It is an output device.",
+     "3": "It is software that translates code."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Networks move packets using protocols; security protects data."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "LAN?",
+    "back": "Local area network.",
+    "tag": "focus"
+   },
+   {
+    "front": "Routes between networks?",
+    "back": "Router.",
+    "tag": "focus"
+   },
+   {
+    "front": "Reliable delivery?",
+    "back": "TCP.",
+    "tag": "focus"
+   },
+   {
+    "front": "Names to addresses?",
+    "back": "DNS.",
+    "tag": "focus"
+   },
+   {
+    "front": "Fake messages for details?",
+    "back": "Phishing.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m5-l2-20261228",
+  "course_code": "GET 211",
+  "module_position": 5,
+  "module_title": "ICT, the Internet of Things and software engineering",
+  "lesson_position": 2,
+  "title": "The Internet of Things",
+  "objective": "Describe IoT systems and their issues.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "The Internet of Things is the connection of everyday physical objects, fitted with sensors, software and network links, so that they can collect and exchange data and act on it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Parts, uses and concerns"
+   },
+   {
+    "type": "paragraph",
+    "text": "A typical system has sensors that measure something, a microcontroller that processes the readings, a network such as Wi-Fi, Bluetooth, cellular or low power wide area radio, a platform or cloud service that stores and analyses data, and actuators or an app that respond."
+   },
+   {
+    "type": "paragraph",
+    "text": "Examples are smart meters, irrigation that waters when soil is dry, machine monitoring that predicts faults before failure, health wearables and vehicle tracking. Edge computing processes data close to the sensor to cut delay and bandwidth."
+   },
+   {
+    "type": "paragraph",
+    "text": "Lightweight protocols such as MQTT, which uses publish and subscribe through a broker, suit devices with little power. Challenges include security, since many devices are poorly protected; privacy of collected data; power supply, especially on batteries; reliability of networks; interoperability between makers; and cost. In places with unreliable electricity or coverage, design must cope with outages by storing data locally and sending it later. Good design begins with the problem, not the gadget, and states what data is needed and who may see it."
+   },
+   {
+    "type": "worked_example",
+    "title": "Part",
+    "problem": "A soil moisture probe in a farm system is an example of which component?",
+    "steps": [
+     {
+      "calculation": "\\text{it measures a physical quantity}",
+      "explanation": "It provides the input to the system."
+     }
+    ],
+    "answer": "\\text{a sensor}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Battery life often decides a design. A sensor that sleeps most of the time, wakes to take one reading, sends a small message and sleeps again may run for years, while the same device transmitting continuously would drain its battery within days."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Act",
+    "text": "Sensors measure; actuators act."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A main security concern with many IoT devices is",
+    "options": [
+     "they never connect to networks",
+     "weak default passwords and few updates",
+     "they use no electricity",
+     "they cannot collect data"
+    ],
+    "correct_index": 1,
+    "explanation": "They are easy targets.",
+    "option_explanations": {
+     "0": "Connection is the point of IoT.",
+     "1": "They are easy targets.",
+     "2": "All devices need power.",
+     "3": "Data collection is their purpose."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "IoT links sensing, processing, communication and action, with security and power as key concerns."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Measures?",
+    "back": "Sensor.",
+    "tag": "focus"
+   },
+   {
+    "front": "Acts?",
+    "back": "Actuator.",
+    "tag": "focus"
+   },
+   {
+    "front": "Processing near source?",
+    "back": "Edge computing.",
+    "tag": "focus"
+   },
+   {
+    "front": "Publish/subscribe protocol?",
+    "back": "MQTT.",
+    "tag": "focus"
+   },
+   {
+    "front": "Key concern?",
+    "back": "Security.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ },
+ {
+  "logical_key": "get211-m5-l3-20261228",
+  "course_code": "GET 211",
+  "module_position": 5,
+  "module_title": "ICT, the Internet of Things and software engineering",
+  "lesson_position": 3,
+  "title": "Elements of software engineering",
+  "objective": "Outline the software life cycle.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Why engineering"
+   },
+   {
+    "type": "paragraph",
+    "text": "Software engineering applies systematic, disciplined methods to developing and maintaining software, so that it is reliable, on time and fit for purpose."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Life cycle and quality"
+   },
+   {
+    "type": "paragraph",
+    "text": "The usual activities are requirements analysis (what is needed), design (how it will be built), implementation (coding), testing, deployment and maintenance. Maintenance, fixing faults and adding features, often takes the largest share of the total cost."
+   },
+   {
+    "type": "paragraph",
+    "text": "The waterfall model does these stages in order and suits well understood requirements. Iterative and agile methods deliver in small increments, get feedback early and adapt to change; Scrum organises work into short sprints. Prototypes help clarify requirements."
+   },
+   {
+    "type": "paragraph",
+    "text": "Testing levels include unit tests of single parts, integration tests of parts together, system tests of the whole and acceptance tests by the user. Verification asks whether we are building the product right; validation asks whether we are building the right product."
+   },
+   {
+    "type": "paragraph",
+    "text": "Version control systems such as Git record changes and let teams work together. Good design has modules with a single clear job (high cohesion) that depend little on each other (low coupling). Documentation and code review improve quality, and ethical duties include protecting users' data and being honest about limits."
+   },
+   {
+    "type": "worked_example",
+    "title": "Level",
+    "problem": "Testing one function on its own is which level of testing?",
+    "steps": [
+     {
+      "calculation": "\\text{a single part in isolation}",
+      "explanation": "It is the smallest level."
+     }
+    ],
+    "answer": "\\text{unit testing}"
+   },
+   {
+    "type": "paragraph",
+    "text": "Requirements are usually divided into functional ones, which state what the system must do, and non-functional ones such as speed, security and ease of use. Writing them so that they can be tested avoids arguments later about whether the software is finished."
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Two questions",
+    "text": "Verify: built right. Validate: right thing."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which model delivers working software in short increments with regular feedback?",
+    "options": [
+     "Waterfall",
+     "Agile",
+     "Big bang with no plan",
+     "Maintenance only"
+    ],
+    "correct_index": 1,
+    "explanation": "Small increments and feedback are central.",
+    "option_explanations": {
+     "0": "It finishes each stage before the next.",
+     "1": "Small increments and feedback are central.",
+     "2": "That has no structure.",
+     "3": "That is a stage, not a model."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Software engineering manages requirements, design, code, testing and maintenance."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Largest share of cost often?",
+    "back": "Maintenance.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stages in order model?",
+    "back": "Waterfall.",
+    "tag": "focus"
+   },
+   {
+    "front": "Short sprints?",
+    "back": "Scrum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Version tool?",
+    "back": "Git.",
+    "tag": "focus"
+   },
+   {
+    "front": "Low coupling means?",
+    "back": "Little dependence.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 211"
+ }
+]
