@@ -1105,7 +1105,7 @@
     "0": "No need to stop goods.",
     "1": "Address change alone is not enough.",
     "2": "Goods still in transit.",
-    "3": "Sending goods back amounts to rejecting them."
+    "3": "A complaint about quality gives the seller no right to stop the goods."
    },
    "solution": {
     "text": "Goods still in transit.",
