@@ -1,0 +1,1302 @@
+[
+ {
+  "logical_key": "mth103-m1-l1-20261228",
+  "course_code": "MTH 103",
+  "module_position": 1,
+  "module_title": "Vectors",
+  "lesson_position": 1,
+  "title": "Vectors in three dimensions",
+  "objective": "Find magnitudes, unit vectors and position vectors.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Position vectors"
+   },
+   {
+    "type": "paragraph",
+    "text": "A point (x, y, z) has position vector r = xi + yj + zk. The vector from A to B is AB = b − a, where a and b are the position vectors of A and B."
+   },
+   {
+    "type": "equation",
+    "expression": "|r|=\\sqrt{x^{2}+y^{2}+z^{2}},\\qquad \\hat r=\\frac{r}{|r|}",
+    "reading": "The unit vector has size 1 and the same direction."
+   },
+   {
+    "type": "worked_example",
+    "title": "Magnitude",
+    "problem": "Find the size of 2i − 3j + 6k and its unit vector.",
+    "steps": [
+     {
+      "calculation": "\\sqrt{4+9+36}=7",
+      "explanation": "Magnitude."
+     },
+     {
+      "calculation": "\\tfrac17(2i-3j+6k)",
+      "explanation": "Divide by the size."
+     }
+    ],
+    "answer": "7,\\ \\ \\tfrac17(2i-3j+6k)"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Order",
+    "text": "AB is B minus A, not A minus B."
+   },
+   {
+    "type": "paragraph",
+    "text": "A vector has both size and direction. In three dimensions it is written using the unit vectors i, j and k along the x, y and z axes. A point has a position vector from the origin, and the vector from A to B is found by subtracting: AB equals the position vector of B minus that of A. Reversing the order gives the same size in the opposite direction."
+   },
+   {
+    "type": "paragraph",
+    "text": "Add and subtract vectors component by component, and multiply by a scalar by multiplying every component. The magnitude is the square root of the sum of the squares of the three components. A unit vector in a given direction is the vector divided by its own magnitude. Two vectors are parallel when one is a scalar multiple of the other, which also shows whether three points lie on one straight line. For example, 2i + 4j and 3i + 6j are parallel, since the second is one and a half times the first."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, the distance between the points (1, 2, 3) and (3, 5, 9) is the size of 2i + 3j + 6k, which is the square root of 49, namely 7."
+   },
+   {
+    "type": "checkpoint",
+    "question": "If a = i + j and b = 4i + 5j, then AB is",
+    "options": [
+     "−3i − 4j",
+     "3i + 4j",
+     "5i + 6j",
+     "4i + 5j"
+    ],
+    "correct_index": 1,
+    "explanation": "b − a.",
+    "option_explanations": {
+     "0": "This subtracts B from A, giving the reverse vector.",
+     "1": "b − a.",
+     "2": "This adds the two position vectors instead of subtracting.",
+     "3": "That is the position vector of B, not AB."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Subtract position vectors and use Pythagoras in three dimensions."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Vector AB?",
+    "back": "b − a.",
+    "tag": "focus"
+   },
+   {
+    "front": "Size of xi+yj+zk?",
+    "back": "√(x²+y²+z²).",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit vector?",
+    "back": "r/|r|.",
+    "tag": "focus"
+   },
+   {
+    "front": "Size of 3i+4j?",
+    "back": "5.",
+    "tag": "focus"
+   },
+   {
+    "front": "Position vector of (1,2,3)?",
+    "back": "i+2j+3k.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m1-l2-20261228",
+  "course_code": "MTH 103",
+  "module_position": 1,
+  "module_title": "Vectors",
+  "lesson_position": 2,
+  "title": "Scalar product and angle between vectors",
+  "objective": "Use the dot product to find angles and test for right angles.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Dot product"
+   },
+   {
+    "type": "paragraph",
+    "text": "The scalar product multiplies two vectors to give a single number, which tells us how much the two vectors point the same way."
+   },
+   {
+    "type": "equation",
+    "expression": "a\\cdot b=a_1b_1+a_2b_2+a_3b_3=|a||b|\\cos\\theta",
+    "reading": "Multiply matching components and add."
+   },
+   {
+    "type": "paragraph",
+    "text": "Two non-zero vectors are perpendicular when a · b = 0."
+   },
+   {
+    "type": "worked_example",
+    "title": "Angle",
+    "problem": "Find the angle between i + j and i.",
+    "steps": [
+     {
+      "calculation": "(1)(1)+(1)(0)=1",
+      "explanation": "Dot product."
+     },
+     {
+      "calculation": "\\cos\\theta=\\frac{1}{\\sqrt2\\times 1}",
+      "explanation": "So θ = 45°."
+     }
+    ],
+    "answer": "45^{\\circ}"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Work",
+    "text": "Work done is the dot product of force and displacement."
+   },
+   {
+    "type": "paragraph",
+    "text": "The scalar or dot product of two vectors is a number. It equals the product of their sizes and the cosine of the angle between them, and it can also be found by multiplying matching components and adding. For unit vectors, i · i is 1 while i · j is 0."
+   },
+   {
+    "type": "paragraph",
+    "text": "Putting the two forms together gives the angle: cos θ equals a · b divided by the product of the magnitudes. A positive result means an acute angle, a negative result an obtuse angle, and zero means the vectors are perpendicular, provided neither is the zero vector. The projection of a onto b is a · b divided by the size of b. In physics the work done by a constant force is the dot product of the force and the displacement. For example, (2i + 3j) · (4i − j) is 8 − 3, which is 5."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, between i + j and i the dot product is 1 and the magnitudes are root 2 and 1, so the cosine is 1 over root 2 and the angle is 45 degrees."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which vector is perpendicular to 2i + 3j?",
+    "options": [
+     "2i + 3j",
+     "3i − 2j",
+     "3i + 2j",
+     "i + j"
+    ],
+    "correct_index": 1,
+    "explanation": "6 − 6 = 0.",
+    "option_explanations": {
+     "0": "A vector dotted with itself is not zero.",
+     "1": "6 − 6 = 0.",
+     "2": "Its dot product with 2i + 3j is 12, not zero.",
+     "3": "Its dot product with 2i + 3j is 5, not zero."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Zero dot product means a right angle."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Dot product formula?",
+    "back": "a1b1+a2b2+a3b3.",
+    "tag": "focus"
+   },
+   {
+    "front": "cos θ?",
+    "back": "a·b/(|a||b|).",
+    "tag": "focus"
+   },
+   {
+    "front": "Perpendicular test?",
+    "back": "a·b = 0.",
+    "tag": "focus"
+   },
+   {
+    "front": "i·j?",
+    "back": "0.",
+    "tag": "focus"
+   },
+   {
+    "front": "i·i?",
+    "back": "1.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m1-l3-20261228",
+  "course_code": "MTH 103",
+  "module_position": 1,
+  "module_title": "Vectors",
+  "lesson_position": 3,
+  "title": "Vector product",
+  "objective": "Calculate a cross product and use it for area.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Cross product"
+   },
+   {
+    "type": "paragraph",
+    "text": "a × b is perpendicular to both a and b, with size |a||b| sin θ."
+   },
+   {
+    "type": "equation",
+    "expression": "a\\times b=(a_2b_3-a_3b_2)i+(a_3b_1-a_1b_3)j+(a_1b_2-a_2b_1)k",
+    "reading": "The three components of the cross product."
+   },
+   {
+    "type": "paragraph",
+    "text": "Its size is the area of the parallelogram with sides a and b. Half of it is the area of the triangle."
+   },
+   {
+    "type": "worked_example",
+    "title": "Area",
+    "problem": "Find the area of the triangle with sides 3i and 4j.",
+    "steps": [
+     {
+      "calculation": "3i\\times 4j=12k",
+      "explanation": "Cross product."
+     },
+     {
+      "calculation": "\\tfrac12\\times 12=6",
+      "explanation": "Half."
+     }
+    ],
+    "answer": "6"
+   },
+   {
+    "type": "callout",
+    "tone": "warning",
+    "title": "Order",
+    "text": "b × a = −(a × b)."
+   },
+   {
+    "type": "paragraph",
+    "text": "The vector or cross product of a and b is a vector at right angles to both, with size equal to the product of their magnitudes and the sine of the angle between them. Its direction follows the right-hand rule. Swapping the order reverses the direction, so a × b is the negative of b × a."
+   },
+   {
+    "type": "paragraph",
+    "text": "For the unit vectors, i × j = k, j × k = i and k × i = j, and going the other way round gives the negative; any vector crossed with itself is zero. For general vectors, set out a determinant with i, j and k in the top row and the components beneath, taking care with the sign of the middle term. The size of the product is the area of the parallelogram formed by the two vectors, and half of it is the area of the triangle. Torque is the cross product of position and force."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, (2i) × (3j) is 6k, so the parallelogram with those sides has area 6. A quick check of any cross product is that its dot product with each of the two original vectors is zero."
+   },
+   {
+    "type": "checkpoint",
+    "question": "i × j equals",
+    "options": [
+     "−k",
+     "k",
+     "0",
+     "1"
+    ],
+    "correct_index": 1,
+    "explanation": "Right-hand rule.",
+    "option_explanations": {
+     "0": "That is j × i, which has the opposite order.",
+     "1": "Right-hand rule.",
+     "2": "Zero results only when the vectors are parallel.",
+     "3": "The cross product is a vector, not a number."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Cross product gives a perpendicular vector and an area."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "i × j?",
+    "back": "k.",
+    "tag": "focus"
+   },
+   {
+    "front": "j × i?",
+    "back": "−k.",
+    "tag": "focus"
+   },
+   {
+    "front": "Size of a×b?",
+    "back": "|a||b| sin θ.",
+    "tag": "focus"
+   },
+   {
+    "front": "Area of parallelogram?",
+    "back": "|a×b|.",
+    "tag": "focus"
+   },
+   {
+    "front": "a × a?",
+    "back": "0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m2-l1-20261228",
+  "course_code": "MTH 103",
+  "module_position": 2,
+  "module_title": "The straight line",
+  "lesson_position": 1,
+  "title": "Distance, midpoint and gradient",
+  "objective": "Find the distance between points and the gradient of a line.",
+  "estimated_minutes": 9,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Formulas"
+   },
+   {
+    "type": "equation",
+    "expression": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}},\\quad M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right),\\quad m=\\frac{y_2-y_1}{x_2-x_1}",
+    "reading": "Distance d, midpoint M and gradient m."
+   },
+   {
+    "type": "paragraph",
+    "text": "A point dividing AB internally in the ratio p : q is ((qx₁ + px₂)/(p+q), (qy₁ + py₂)/(p+q))."
+   },
+   {
+    "type": "worked_example",
+    "title": "Points",
+    "problem": "For A(1, 2) and B(4, 6) find distance, midpoint and gradient.",
+    "steps": [
+     {
+      "calculation": "\\sqrt{9+16}=5",
+      "explanation": "Distance."
+     },
+     {
+      "calculation": "\\left(\\tfrac52,4\\right)",
+      "explanation": "Midpoint."
+     },
+     {
+      "calculation": "\\tfrac{6-2}{4-1}=\\tfrac43",
+      "explanation": "Gradient."
+     }
+    ],
+    "answer": "5,\\ \\left(\\tfrac52,4\\right),\\ \\tfrac43"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Vertical lines",
+    "text": "A vertical line has no gradient."
+   },
+   {
+    "type": "paragraph",
+    "text": "Coordinate geometry describes shapes with numbers. The distance between two points comes from Pythagoras: the square root of the sum of the squares of the differences in x and in y. The midpoint is the average of the x values and the average of the y values. A point that divides a line in the ratio m to n has coordinates (n times the first plus m times the second) divided by m plus n."
+   },
+   {
+    "type": "paragraph",
+    "text": "The gradient is the change in y divided by the change in x, keeping the points in the same order in both. It is positive for a line rising to the right, negative for a falling line, zero for a horizontal line and undefined for a vertical one. It also equals the tangent of the angle the line makes with the positive x-axis. Three points are collinear if the gradients between pairs of them are equal."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, from (1, 2) to (4, 6) the differences are 3 and 4, so the distance is 5, the gradient is four thirds and the midpoint is (2.5, 4)."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The midpoint of (2, 8) and (6, 2) is",
+    "options": [
+     "(8, 10)",
+     "(4, 5)",
+     "(4, 3)",
+     "(2, −3)"
+    ],
+    "correct_index": 1,
+    "explanation": "Average each.",
+    "option_explanations": {
+     "0": "This adds the coordinates but forgets to halve them.",
+     "1": "Average each.",
+     "2": "This averages x correctly but not the y values.",
+     "3": "This halves the differences instead of the sums."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Distance, midpoint and gradient use the coordinate differences."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Distance formula?",
+    "back": "Pythagoras.",
+    "tag": "focus"
+   },
+   {
+    "front": "Midpoint?",
+    "back": "Average the coordinates.",
+    "tag": "focus"
+   },
+   {
+    "front": "Gradient?",
+    "back": "Rise over run.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vertical line gradient?",
+    "back": "Undefined.",
+    "tag": "focus"
+   },
+   {
+    "front": "Horizontal line gradient?",
+    "back": "0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m2-l2-20261228",
+  "course_code": "MTH 103",
+  "module_position": 2,
+  "module_title": "The straight line",
+  "lesson_position": 2,
+  "title": "Equations of a straight line",
+  "objective": "Write lines in different forms and test parallel and perpendicular.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Forms"
+   },
+   {
+    "type": "list",
+    "items": [
+     "y = mx + c, with gradient m and intercept c.",
+     "y − y₁ = m(x − x₁), through a point.",
+     "ax + by + c = 0, the general form."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "Parallel lines have equal gradients. Perpendicular lines have gradients with product −1."
+   },
+   {
+    "type": "equation",
+    "expression": "d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^{2}+b^{2}}}",
+    "reading": "Distance from (x₀, y₀) to ax + by + c = 0."
+   },
+   {
+    "type": "worked_example",
+    "title": "Perpendicular",
+    "problem": "Find the line through (2, 1) perpendicular to y = 2x + 3.",
+    "steps": [
+     {
+      "calculation": "m=-\\tfrac12",
+      "explanation": "Negative reciprocal."
+     },
+     {
+      "calculation": "y-1=-\\tfrac12(x-2)",
+      "explanation": "Point form."
+     }
+    ],
+    "answer": "y=-\\tfrac12x+2"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Taxi fare",
+    "text": "A fare of ₦300 plus ₦100 per km is a straight line with gradient 100."
+   },
+   {
+    "type": "paragraph",
+    "text": "Every straight line can be written as ax + by + c = 0. The slope-intercept form y = mx + c shows the gradient m and the y-intercept c at once. The point-gradient form y − y₁ = m(x − x₁) is used when one point and the gradient are known, and with two points you find the gradient first. The intercept form x/a + y/b = 1 shows where the line crosses both axes."
+   },
+   {
+    "type": "paragraph",
+    "text": "Parallel lines have equal gradients, and perpendicular lines have gradients whose product is −1. To find where two lines meet, solve their equations together. The perpendicular distance from a point (x₁, y₁) to the line ax + by + c = 0 is the size of ax₁ + by₁ + c divided by the square root of a² + b². Always check an equation by substituting a point that should lie on it."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, the line through (2, 1) perpendicular to y = 2x + 3 has gradient −1/2, so its equation is y − 1 = −(x − 2)/2, which simplifies to x + 2y = 4."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which line is parallel to y = 3x − 1?",
+    "options": [
+     "y = −3x",
+     "y = 3x + 7",
+     "y = x/3",
+     "y = −x/3"
+    ],
+    "correct_index": 1,
+    "explanation": "Same gradient.",
+    "option_explanations": {
+     "0": "Its gradient is −3, so it is not parallel.",
+     "1": "Same gradient.",
+     "2": "Its gradient is one third, not three.",
+     "3": "That is the perpendicular direction, with gradient −1/3."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose the form that suits the data."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "y = mx + c, m is?",
+    "back": "Gradient.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parallel lines?",
+    "back": "Equal gradients.",
+    "tag": "focus"
+   },
+   {
+    "front": "Perpendicular lines?",
+    "back": "m1 m2 = −1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Distance from origin to 3x+4y−10=0?",
+    "back": "2.",
+    "tag": "focus"
+   },
+   {
+    "front": "y-intercept of y = 2x + 5?",
+    "back": "5.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m3-l1-20261228",
+  "course_code": "MTH 103",
+  "module_position": 3,
+  "module_title": "The circle",
+  "lesson_position": 1,
+  "title": "The equation of a circle",
+  "objective": "Find centre and radius and write circle equations.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Forms"
+   },
+   {
+    "type": "paragraph",
+    "text": "A circle is the set of all points at a fixed distance, the radius, from a fixed point called the centre. Its equation comes from Pythagoras."
+   },
+   {
+    "type": "equation",
+    "expression": "(x-h)^{2}+(y-k)^{2}=r^{2}",
+    "reading": "Centre (h, k), radius r."
+   },
+   {
+    "type": "equation",
+    "expression": "x^{2}+y^{2}+2gx+2fy+c=0",
+    "reading": "Centre (−g, −f), radius √(g² + f² − c)."
+   },
+   {
+    "type": "worked_example",
+    "title": "General form",
+    "problem": "Find centre and radius of x² + y² − 4x + 6y − 3 = 0.",
+    "steps": [
+     {
+      "calculation": "g=-2,\\ f=3,\\ c=-3",
+      "explanation": "Compare."
+     },
+     {
+      "calculation": "\\sqrt{4+9+3}=4",
+      "explanation": "Radius."
+     }
+    ],
+    "answer": "\\text{centre}\\ (2,-3),\\ r=4"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Complete the square",
+    "text": "You can also rewrite it as squares to read the centre."
+   },
+   {
+    "type": "paragraph",
+    "text": "A circle is the set of points at a fixed distance, the radius, from a fixed point, the centre. With centre (h, k) and radius r the equation is (x − h)² + (y − k)² = r². Notice the signs: (x + 3)² means that the x-coordinate of the centre is −3."
+   },
+   {
+    "type": "paragraph",
+    "text": "The general form is x² + y² + 2gx + 2fy + c = 0, with centre (−g, −f) and radius the square root of g² + f² − c. To get from the general form to the centre and radius, complete the square in x and in y separately and collect the constants on the right. If the quantity under the root is zero the circle is just a point, and if it is negative there is no real circle. A circle through three given points can be found by substituting each into the general form and solving for g, f and c."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, x² + y² − 4x + 6y − 12 = 0 becomes (x − 2)² + (y + 3)² = 25, so the centre is (2, −3) and the radius is 5."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The centre of (x + 1)² + (y − 5)² = 9 is",
+    "options": [
+     "(1, −5)",
+     "(−1, 5)",
+     "(−1, −5)",
+     "(9, 0)"
+    ],
+    "correct_index": 1,
+    "explanation": "Read with opposite signs.",
+    "option_explanations": {
+     "0": "Both signs are the reverse of what is needed.",
+     "1": "Read with opposite signs.",
+     "2": "The y sign is wrong: y − 5 gives plus 5.",
+     "3": "Nine is the radius squared, not a coordinate."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Centre from the signs; radius from the square root."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Standard form?",
+    "back": "(x−h)²+(y−k)²=r².",
+    "tag": "focus"
+   },
+   {
+    "front": "Centre in general form?",
+    "back": "(−g, −f).",
+    "tag": "focus"
+   },
+   {
+    "front": "Radius?",
+    "back": "√(g²+f²−c).",
+    "tag": "focus"
+   },
+   {
+    "front": "Circle x²+y²=25 radius?",
+    "back": "5.",
+    "tag": "focus"
+   },
+   {
+    "front": "Centre of x²+y²=25?",
+    "back": "(0, 0).",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m3-l2-20261228",
+  "course_code": "MTH 103",
+  "module_position": 3,
+  "module_title": "The circle",
+  "lesson_position": 2,
+  "title": "Tangents and normals to a circle",
+  "objective": "Find tangent and normal lines at a point.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Geometry"
+   },
+   {
+    "type": "paragraph",
+    "text": "A tangent touches the circle at one point and is perpendicular to the radius there. The normal at that point passes through the centre."
+   },
+   {
+    "type": "worked_example",
+    "title": "Tangent",
+    "problem": "Find the tangent to x² + y² = 25 at (3, 4).",
+    "steps": [
+     {
+      "calculation": "m_{radius}=\\tfrac43",
+      "explanation": "Gradient from centre."
+     },
+     {
+      "calculation": "m=-\\tfrac34",
+      "explanation": "Perpendicular."
+     },
+     {
+      "calculation": "y-4=-\\tfrac34(x-3)",
+      "explanation": "Point form."
+     }
+    ],
+    "answer": "3x+4y=25"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Short rule",
+    "text": "For x² + y² = r², the tangent at (x₁, y₁) is x x₁ + y y₁ = r²."
+   },
+   {
+    "type": "paragraph",
+    "text": "A tangent touches the circle at exactly one point and is at right angles to the radius drawn to that point. The normal at the point is the line along the radius, so every normal to a circle passes through the centre."
+   },
+   {
+    "type": "paragraph",
+    "text": "To find a tangent, first check that the point lies on the circle. Find the gradient of the radius from the centre to the point, take the negative reciprocal for the tangent, and use the point-gradient form. If the radius is vertical the tangent is horizontal, and the other way round. For a circle centred at the origin, the tangent at (x₁, y₁) is simply xx₁ + yy₁ = r². From a point outside the circle two tangents of equal length can be drawn, and that length is found by Pythagoras from the distance to the centre and the radius."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, at (3, 4) on x² + y² = 25 the tangent is 3x + 4y = 25, and substituting the point gives 9 + 16 = 25, which confirms it."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The normal to a circle always passes through",
+    "options": [
+     "the origin",
+     "the centre",
+     "the point of tangency only",
+     "the x-axis"
+    ],
+    "correct_index": 1,
+    "explanation": "It lies along the radius.",
+    "option_explanations": {
+     "0": "Only if it is the centre.",
+     "1": "It lies along the radius.",
+     "2": "It passes through that point but not only there.",
+     "3": "Only special normals happen to meet the x-axis there."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tangent ⊥ radius; normal along radius."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Tangent is ⊥ to?",
+    "back": "The radius.",
+    "tag": "focus"
+   },
+   {
+    "front": "Normal passes through?",
+    "back": "The centre.",
+    "tag": "focus"
+   },
+   {
+    "front": "Tangent at (3,4) to r=5?",
+    "back": "3x+4y=25.",
+    "tag": "focus"
+   },
+   {
+    "front": "Short rule?",
+    "back": "xx1+yy1=r².",
+    "tag": "focus"
+   },
+   {
+    "front": "How many points does a tangent touch?",
+    "back": "One.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m4-l1-20261228",
+  "course_code": "MTH 103",
+  "module_position": 4,
+  "module_title": "Conic sections",
+  "lesson_position": 1,
+  "title": "The parabola",
+  "objective": "Use the standard parabola, its focus and directrix.",
+  "estimated_minutes": 10,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Definition"
+   },
+   {
+    "type": "paragraph",
+    "text": "A parabola is the set of points equally far from a fixed point (the focus) and a fixed line (the directrix)."
+   },
+   {
+    "type": "equation",
+    "expression": "y^{2}=4ax",
+    "reading": "Vertex at the origin, focus (a, 0), directrix x = −a."
+   },
+   {
+    "type": "worked_example",
+    "title": "Focus",
+    "problem": "Find the focus and directrix of y² = 12x.",
+    "steps": [
+     {
+      "calculation": "4a=12\\Rightarrow a=3",
+      "explanation": "Compare."
+     }
+    ],
+    "answer": "(3,0),\\ x=-3"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Dishes",
+    "text": "Satellite dishes use a parabolic shape to send signals to the focus."
+   },
+   {
+    "type": "paragraph",
+    "text": "A parabola is the set of points equally distant from a fixed point, the focus, and a fixed line, the directrix; its eccentricity is therefore exactly 1. For y² = 4ax the vertex is at the origin, the focus at (a, 0), the directrix is x = −a and the x-axis is the axis of symmetry. The curve opens to the right when a is positive."
+   },
+   {
+    "type": "paragraph",
+    "text": "The form x² = 4ay opens upwards, with focus (0, a) and directrix y = −a. The chord through the focus at right angles to the axis is the latus rectum, of length 4a. To use these results, compare the given equation with the standard form and read off a; for y² = 12x, a is 3. The points of y² = 4ax may be written as (at², 2at). Satellite dishes and torch reflectors use the property that rays parallel to the axis reflect through the focus."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, x² = 8y has a equal to 2, so its focus is (0, 2), its directrix is y = −2 and its latus rectum has length 8."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For y² = 8x, the focus is",
+    "options": [
+     "(8, 0)",
+     "(2, 0)",
+     "(0, 2)",
+     "(−2, 0)"
+    ],
+    "correct_index": 1,
+    "explanation": "4a = 8.",
+    "option_explanations": {
+     "0": "Here 4a is 8, so a is 2.",
+     "1": "4a = 8.",
+     "2": "The focus lies on the x-axis for this form.",
+     "3": "A positive coefficient puts the focus to the right."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "y² = 4ax has focus (a, 0)."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Parabola definition?",
+    "back": "Equal distance to focus and directrix.",
+    "tag": "focus"
+   },
+   {
+    "front": "Standard form?",
+    "back": "y² = 4ax.",
+    "tag": "focus"
+   },
+   {
+    "front": "Directrix?",
+    "back": "x = −a.",
+    "tag": "focus"
+   },
+   {
+    "front": "Vertex?",
+    "back": "(0, 0).",
+    "tag": "focus"
+   },
+   {
+    "front": "Focus of y²=4x?",
+    "back": "(1, 0).",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m4-l2-20261228",
+  "course_code": "MTH 103",
+  "module_position": 4,
+  "module_title": "Conic sections",
+  "lesson_position": 2,
+  "title": "The ellipse and hyperbola",
+  "objective": "Recognise the standard forms and find foci and asymptotes.",
+  "estimated_minutes": 12,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ellipse"
+   },
+   {
+    "type": "paragraph",
+    "text": "These curves come from slicing a cone, and each is described by a short equation that shows its size and its shape."
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1,\\quad b^{2}=a^{2}(1-e^{2})",
+    "reading": "For a > b the foci are (±ae, 0), and 0 < e < 1."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hyperbola"
+   },
+   {
+    "type": "equation",
+    "expression": "\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1",
+    "reading": "e > 1, asymptotes y = ±(b/a)x."
+   },
+   {
+    "type": "worked_example",
+    "title": "Ellipse",
+    "problem": "For x²/25 + y²/9 = 1 find the foci.",
+    "steps": [
+     {
+      "calculation": "c^{2}=25-9=16",
+      "explanation": "c = ae."
+     },
+     {
+      "calculation": "c=4",
+      "explanation": "So foci are at ±4."
+     }
+    ],
+    "answer": "(\\pm 4,0)"
+   },
+   {
+    "type": "callout",
+    "tone": "info",
+    "title": "Eccentricity",
+    "text": "Circle e = 0, ellipse 0 < e < 1, parabola e = 1, hyperbola e > 1."
+   },
+   {
+    "type": "paragraph",
+    "text": "An ellipse is the set of points whose distances from two foci have a constant sum, and its eccentricity lies between 0 and 1. For x²/a² + y²/b² = 1 with a greater than b, the major axis lies along x with length 2a, the minor axis has length 2b and the foci are at (±c, 0), where c² = a² − b². A circle is the special case with a equal to b and eccentricity 0. Planets move in ellipses with the Sun at one focus."
+   },
+   {
+    "type": "paragraph",
+    "text": "A hyperbola has two branches; here the difference of the distances from the foci is constant, and the eccentricity is greater than 1. For x²/a² − y²/b² = 1, c² = a² + b² and the asymptotes are y = ±(b/a)x, lines the curve approaches but never meets. A minus sign between the squared terms is the quickest way to tell the two apart."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, x²/25 + y²/9 = 1 has a = 5 and b = 3, so c is 4, the foci are (±4, 0) and the eccentricity is 0.8."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The curve x²/16 − y²/9 = 1 is",
+    "options": [
+     "an ellipse",
+     "a hyperbola",
+     "a parabola",
+     "a circle"
+    ],
+    "correct_index": 1,
+    "explanation": "Difference of squares.",
+    "option_explanations": {
+     "0": "An ellipse has a plus sign between the squares.",
+     "1": "Difference of squares.",
+     "2": "A parabola has only one variable squared.",
+     "3": "A circle needs equal coefficients with the same sign."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plus gives an ellipse, minus gives a hyperbola."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Ellipse form?",
+    "back": "x²/a²+y²/b²=1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hyperbola form?",
+    "back": "x²/a²−y²/b²=1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Parabola e?",
+    "back": "1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ellipse e?",
+    "back": "Between 0 and 1.",
+    "tag": "focus"
+   },
+   {
+    "front": "Asymptotes?",
+    "back": "y = ±(b/a)x.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m5-l1-20261228",
+  "course_code": "MTH 103",
+  "module_position": 5,
+  "module_title": "Dynamics",
+  "lesson_position": 1,
+  "title": "Kinematics and projectiles",
+  "objective": "Use vectors to describe motion and solve projectile problems.",
+  "estimated_minutes": 12,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Velocity and acceleration"
+   },
+   {
+    "type": "paragraph",
+    "text": "Velocity is the rate of change of position, v = dr/dt. Acceleration is a = dv/dt."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Projectiles"
+   },
+   {
+    "type": "paragraph",
+    "text": "Horizontal motion has constant velocity. Vertical motion has acceleration g downwards."
+   },
+   {
+    "type": "equation",
+    "expression": "R=\\frac{u^{2}\\sin 2\\theta}{g},\\quad H=\\frac{u^{2}\\sin^{2}\\theta}{2g},\\quad T=\\frac{2u\\sin\\theta}{g}",
+    "reading": "Level ground, no air resistance."
+   },
+   {
+    "type": "worked_example",
+    "title": "Range",
+    "problem": "A ball is thrown at 20 m/s at 45°. Find the range. (g = 10)",
+    "steps": [
+     {
+      "calculation": "\\frac{20^{2}\\times \\sin 90^{\\circ}}{10}=40",
+      "explanation": "In metres."
+     }
+    ],
+    "answer": "40\\ \\mathrm{m}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Maximum range",
+    "text": "With a level landing, the range is greatest at 45°."
+   },
+   {
+    "type": "paragraph",
+    "text": "Kinematics describes motion without asking about its causes. If the position vector is r, velocity is the derivative of r with respect to time and acceleration is the derivative of velocity; integrating reverses the process, with constants fixed by the starting values. For constant acceleration use v = u + at, s = ut + half at², and v² = u² + 2as."
+   },
+   {
+    "type": "paragraph",
+    "text": "A projectile moves freely under gravity. With no air resistance, the horizontal velocity u cos θ stays constant, while the vertical velocity starts at u sin θ and changes by g every second, so the two directions are treated separately with a common time. On level ground the time of flight is 2u sin θ divided by g, the greatest height is u² sin² θ over 2g and the range is u² sin 2θ over g, largest at 45 degrees. The path is a parabola."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a ball thrown at 20 m/s at 30 degrees, with g as 10, is in the air for 2 seconds, rises 5 metres and lands about 34.6 metres away."
+   },
+   {
+    "type": "checkpoint",
+    "question": "At the highest point of a projectile's path the vertical velocity is",
+    "options": [
+     "g",
+     "zero",
+     "u",
+     "maximum"
+    ],
+    "correct_index": 1,
+    "explanation": "It changes from up to down.",
+    "option_explanations": {
+     "0": "g is the acceleration, not the vertical velocity.",
+     "1": "It changes from up to down.",
+     "2": "u is the launch speed, at the start only.",
+     "3": "The vertical speed is least, not greatest, there."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Treat the two directions separately."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Range formula?",
+    "back": "u² sin 2θ/g.",
+    "tag": "focus"
+   },
+   {
+    "front": "Max height?",
+    "back": "u² sin²θ/2g.",
+    "tag": "focus"
+   },
+   {
+    "front": "Time of flight?",
+    "back": "2u sin θ/g.",
+    "tag": "focus"
+   },
+   {
+    "front": "Best angle for range?",
+    "back": "45°.",
+    "tag": "focus"
+   },
+   {
+    "front": "Horizontal acceleration?",
+    "back": "0.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ },
+ {
+  "logical_key": "mth103-m5-l2-20261228",
+  "course_code": "MTH 103",
+  "module_position": 5,
+  "module_title": "Dynamics",
+  "lesson_position": 2,
+  "title": "Force, momentum and energy",
+  "objective": "Apply Newton's laws with vectors and conservation laws.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Newton"
+   },
+   {
+    "type": "equation",
+    "expression": "F=ma,\\quad p=mv,\\quad I=\\Delta p,\\quad W=F\\cdot s",
+    "reading": "Vectors in all of these except energy and work."
+   },
+   {
+    "type": "paragraph",
+    "text": "The total momentum of an isolated system is conserved. Power is the rate of doing work, P = F · v."
+   },
+   {
+    "type": "worked_example",
+    "title": "Acceleration",
+    "problem": "A 2 kg body has force (6i + 8j) N. Find the acceleration and its size.",
+    "steps": [
+     {
+      "calculation": "(3i+4j)",
+      "explanation": "F/m."
+     },
+     {
+      "calculation": "\\sqrt{9+16}=5",
+      "explanation": "Size."
+     }
+    ],
+    "answer": "(3i+4j)\\ \\mathrm{m\\,s^{-2}},\\ 5"
+   },
+   {
+    "type": "callout",
+    "tone": "example",
+    "title": "Recoil",
+    "text": "A gun recoils because the momentum of the bullet must be balanced."
+   },
+   {
+    "type": "paragraph",
+    "text": "Newton's second law in vector form says that the resultant force equals mass times acceleration, or more generally the rate of change of momentum, where momentum is mass times velocity. So forces in several directions can be added component by component. Impulse, force times time, equals the change in momentum."
+   },
+   {
+    "type": "paragraph",
+    "text": "In an isolated system, with no outside resultant force, total momentum is conserved, as in collisions and explosions. Work is the dot product of force and displacement, and only the part of the force along the motion does work. Kinetic energy is half mv², and the net work done on a body equals its change in kinetic energy. Gravitational potential energy changes by mgh. Power is the rate of doing work, equal to the dot product of force and velocity. Energy is conserved overall, though friction turns some into heat."
+   },
+   {
+    "type": "paragraph",
+    "text": "For example, a 3 kg trolley moving at 4 m/s that sticks to a stationary 1 kg trolley moves on at 3 m/s, because the momentum of 12 kg m/s is shared by 4 kg."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A force (2i + 0j) N moves a body through (3i + 4j) m. The work done is",
+    "options": [
+     "14 J",
+     "6 J",
+     "10 J",
+     "0 J"
+    ],
+    "correct_index": 1,
+    "explanation": "2×3 + 0×4.",
+    "option_explanations": {
+     "0": "This applies the force to the j part as well.",
+     "1": "2×3 + 0×4.",
+     "2": "This multiplies the sizes and ignores the angle.",
+     "3": "The force has a part along the displacement."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vector laws apply component by component."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "F = ?",
+    "back": "ma.",
+    "tag": "focus"
+   },
+   {
+    "front": "Momentum?",
+    "back": "mv.",
+    "tag": "focus"
+   },
+   {
+    "front": "Impulse?",
+    "back": "Change in momentum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Work?",
+    "back": "F·s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Power?",
+    "back": "F·v.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for MTH 103"
+ }
+]
