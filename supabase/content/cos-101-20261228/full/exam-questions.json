@@ -355,7 +355,7 @@
    "correct": 2,
    "option_explanations": {
     "0": "The unit change was too small.",
-    "1": "This divides too little: 2,000 MB would need 50,000 MB.",
+    "1": "This multiplies 2,000 by 5 instead of dividing.",
     "2": "2000 ÷ 5 = 400.",
     "3": "This is ten times too many for 2,000 MB of space."
    },
@@ -1147,7 +1147,7 @@
    "correct": 0,
    "option_explanations": {
     "0": "It reduces the need to send everything far.",
-    "1": "Data processed near its source can still also reach a centre.",
+    "1": "That is central processing, the opposite of working near the source.",
     "2": "Data must exist to be processed.",
     "3": "Edge computing is digital work and has nothing to do with paper."
    },

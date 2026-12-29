@@ -1207,7 +1207,7 @@
     "explanation": "This is correct.",
     "option_explanations": {
      "0": "The Web is a service that uses the Internet.",
-     "1": "This is correct.",
+     "1": "Its pages are joined by hyperlinks and reached through the Internet.",
      "2": "The web is a service of pages, not a kind of machine.",
      "3": "A search engine is one tool used on the web."
     }
@@ -1673,7 +1673,7 @@
     "explanation": "This is correct.",
     "option_explanations": {
      "0": "It is not about one cable.",
-     "1": "This is correct.",
+     "1": "People without devices, data or electricity are left behind.",
      "2": "It is about access between people, not about splitting files.",
      "3": "It is a social gap, not a kind of computer network."
     }
