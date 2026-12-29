@@ -1,0 +1,1659 @@
+[
+ {
+  "logical_key": "get205-m1-l1-20261228",
+  "course_code": "GET 205",
+  "module_position": 1,
+  "module_title": "Properties of fluids",
+  "lesson_position": 1,
+  "title": "What a fluid is and its density",
+  "objective": "Define a fluid and use density relations.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Fluids"
+   },
+   {
+    "type": "paragraph",
+    "text": "A fluid is a substance that deforms continuously when a shear stress is applied, however small. A solid resists shear up to a limit and keeps its shape. Liquids and gases are both fluids. A liquid has a definite volume and forms a free surface; a gas expands to fill its container and is easily compressed."
+   },
+   {
+    "type": "paragraph",
+    "text": "Engineers usually treat a fluid as a continuum, ignoring individual molecules."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Density and related terms"
+   },
+   {
+    "type": "paragraph",
+    "text": "Density is mass per unit volume, rho = m/V, in kilograms per cubic metre. Water is about 1000 kg/m^3 and air near sea level about 1.2 kg/m^3. Specific weight is weight per unit volume, gamma = rho g, in newtons per cubic metre; for water it is about 9810 N/m^3."
+   },
+   {
+    "type": "paragraph",
+    "text": "Relative density, also called specific gravity, is the density of a substance divided by that of water, so it has no unit. Mercury has a relative density of about 13.6 and many oils are below 1, which is why oil floats on water. Specific volume is the reciprocal of density."
+   },
+   {
+    "type": "paragraph",
+    "text": "Compressibility is described by the bulk modulus, the pressure change divided by the fractional change in volume. Water has a very large bulk modulus, so liquids are usually treated as incompressible. Gases follow the ideal gas law, p = rho R T, using absolute pressure and temperature in kelvin, and their density changes readily."
+   },
+   {
+    "type": "worked_example",
+    "title": "Weight",
+    "problem": "An oil has relative density 0.8. What is its density?",
+    "steps": [
+     {
+      "calculation": "\\rho=0.8\\times 1000=800\\ \\text{kg/m}^3",
+      "explanation": "Multiply by the density of water."
+     }
+    ],
+    "answer": "\\text{800 kg per cubic metre}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Units",
+    "text": "Relative density is a pure number; specific weight has units."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Which is a property of a fluid?",
+    "options": [
+     "It resists any shear stress without moving",
+     "It deforms continuously under shear stress",
+     "It always has a fixed shape",
+     "It cannot be compressed at all"
+    ],
+    "correct_index": 1,
+    "explanation": "This is the defining property.",
+    "option_explanations": {
+     "0": "That describes a solid up to its limit.",
+     "1": "This is the defining property.",
+     "2": "Fluids take the shape of containers.",
+     "3": "Gases are fluids and can be compressed easily."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "A fluid flows under shear; density, specific weight and relative density describe it."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Density formula?",
+    "back": "m over V.",
+    "tag": "focus"
+   },
+   {
+    "front": "Specific weight?",
+    "back": "rho g.",
+    "tag": "focus"
+   },
+   {
+    "front": "Water density?",
+    "back": "About 1000 kg/m^3.",
+    "tag": "focus"
+   },
+   {
+    "front": "Relative density of mercury?",
+    "back": "About 13.6.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ideal gas law?",
+    "back": "p = rho R T.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m1-l2-20261228",
+  "course_code": "GET 205",
+  "module_position": 1,
+  "module_title": "Properties of fluids",
+  "lesson_position": 2,
+  "title": "Viscosity",
+  "objective": "Apply Newton's law of viscosity.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Meaning"
+   },
+   {
+    "type": "paragraph",
+    "text": "Viscosity is a fluid's resistance to shear deformation, a kind of internal friction. For many fluids the shear stress is proportional to the rate of shear: tau = mu du/dy, where du/dy is the velocity gradient and mu is the dynamic viscosity in pascal seconds. Such fluids are Newtonian; water, air and light oils are examples."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Types and effects"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kinematic viscosity nu is dynamic viscosity divided by density, in square metres per second. It appears in the Reynolds number."
+   },
+   {
+    "type": "paragraph",
+    "text": "In liquids viscosity falls as temperature rises, because the molecules move apart and cohesion weakens. In gases it rises with temperature, because faster molecules exchange momentum more often."
+   },
+   {
+    "type": "paragraph",
+    "text": "Non-Newtonian fluids do not follow the simple law. Some, such as paint, become thinner when sheared; others, such as a thick starch paste, become thicker. Toothpaste behaves like a solid until a certain yield stress is passed. A fluid with zero viscosity is called ideal; it does not exist but is a useful model. At a solid wall a real fluid sticks to the surface, the no-slip condition, so velocity varies from zero at the wall, creating the boundary layer. When oil between two plates is sheared and the gap is small, the velocity gradient may be taken as V divided by the gap width."
+   },
+   {
+    "type": "worked_example",
+    "title": "Shear",
+    "problem": "A plate moves at 0.5 m/s over a 2 mm oil film with viscosity 0.1 Pa s. What is the shear stress?",
+    "steps": [
+     {
+      "calculation": "\\tau=\\mu\\frac{V}{h}=0.1\\times\\frac{0.5}{0.002}=25\\ \\text{Pa}",
+      "explanation": "Use the gradient V over the gap in metres."
+     }
+    ],
+    "answer": "\\text{25 Pa}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Trend",
+    "text": "Warm liquids thin; warm gases thicken."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Kinematic viscosity is",
+    "options": [
+     "viscosity multiplied by density",
+     "dynamic viscosity divided by density",
+     "shear stress times velocity",
+     "density over viscosity"
+    ],
+    "correct_index": 1,
+    "explanation": "Its unit is square metres per second.",
+    "option_explanations": {
+     "0": "It is divided by density.",
+     "1": "Its unit is square metres per second.",
+     "2": "That gives power per area.",
+     "3": "This is the reciprocal of the definition."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Viscosity relates shear stress to velocity gradient and depends on temperature."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Newton's law of viscosity?",
+    "back": "tau = mu du/dy.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of dynamic viscosity?",
+    "back": "Pa s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Kinematic viscosity?",
+    "back": "mu over rho.",
+    "tag": "focus"
+   },
+   {
+    "front": "Liquid viscosity on heating?",
+    "back": "Falls.",
+    "tag": "focus"
+   },
+   {
+    "front": "Velocity at a wall?",
+    "back": "Zero relative to wall.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m1-l3-20261228",
+  "course_code": "GET 205",
+  "module_position": 1,
+  "module_title": "Properties of fluids",
+  "lesson_position": 3,
+  "title": "Surface tension, capillarity and vapour pressure",
+  "objective": "Explain effects at interfaces.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Surface tension"
+   },
+   {
+    "type": "paragraph",
+    "text": "Molecules at a liquid surface are pulled inward, so the surface behaves like a stretched skin. Surface tension, sigma, is force per unit length, in newtons per metre. It makes small drops nearly spherical. Inside a spherical drop the pressure exceeds that outside by 2 sigma / r. A soap bubble has two surfaces, so its excess pressure is 4 sigma / r."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Capillarity and vapour pressure"
+   },
+   {
+    "type": "paragraph",
+    "text": "Whether a liquid rises or falls in a narrow tube depends on adhesion to the wall compared with cohesion within the liquid. Water wets glass and rises; mercury does not wet glass and is depressed. The height is h = 2 sigma cos theta / (rho g r), where theta is the contact angle. The height is greater in narrower tubes."
+   },
+   {
+    "type": "paragraph",
+    "text": "Vapour pressure is the pressure of the vapour in equilibrium with a liquid at a given temperature. It rises with temperature, and a liquid boils when its vapour pressure equals the surrounding pressure."
+   },
+   {
+    "type": "paragraph",
+    "text": "In a flowing system, if the local pressure falls to the vapour pressure, bubbles form and then collapse where the pressure recovers. This is cavitation. It causes noise, vibration and pitting of pump impellers and turbine blades, so designers keep pressures above the vapour pressure, especially on the suction side of pumps."
+   },
+   {
+    "type": "worked_example",
+    "title": "Capillary",
+    "problem": "Water with sigma = 0.072 N/m and contact angle 0 is in a tube of radius 1 mm. What is the rise?",
+    "steps": [
+     {
+      "calculation": "h=\\frac{2\\sigma}{\\rho g r}=\\frac{2\\times 0.072}{1000\\times 9.81\\times 0.001}=0.0147\\ \\text{m}",
+      "explanation": "Cosine of zero is 1."
+     }
+    ],
+    "answer": "\\text{about 14.7 mm}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Narrow",
+    "text": "Halving the radius doubles the capillary rise."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Cavitation occurs when local pressure",
+    "options": [
+     "rises far above atmospheric",
+     "falls to the vapour pressure",
+     "stays constant along a pipe",
+     "equals the surface tension"
+    ],
+    "correct_index": 1,
+    "explanation": "Bubbles form and later collapse.",
+    "option_explanations": {
+     "0": "High pressure does not boil a liquid.",
+     "1": "Bubbles form and later collapse.",
+     "2": "Constant pressure gives no bubbles.",
+     "3": "The two quantities have different units."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surface tension shapes surfaces and drives capillarity; low pressure can cause cavitation."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Unit of surface tension?",
+    "back": "N/m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Excess pressure in a drop?",
+    "back": "2 sigma over r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mercury in glass?",
+    "back": "Depressed.",
+    "tag": "focus"
+   },
+   {
+    "front": "Boiling when?",
+    "back": "Vapour pressure equals ambient pressure.",
+    "tag": "focus"
+   },
+   {
+    "front": "Harm of cavitation?",
+    "back": "Pitting and noise.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m2-l1-20261228",
+  "course_code": "GET 205",
+  "module_position": 2,
+  "module_title": "Fluid statics",
+  "lesson_position": 1,
+  "title": "Pressure and its variation with depth",
+  "objective": "Use hydrostatic pressure relations.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pressure"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pressure is force per unit area, in pascals, and at a point in a fluid at rest it acts equally in all directions, which is Pascal's law. In a static liquid the pressure increases with depth: p = p0 + rho g h, where h is the depth below the surface where the pressure is p0. It does not depend on the shape of the container."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Absolute, gauge and transmission"
+   },
+   {
+    "type": "paragraph",
+    "text": "Absolute pressure is measured from a perfect vacuum. Gauge pressure is measured from atmospheric pressure, about 101.3 kPa at sea level, so absolute = gauge + atmospheric. A vacuum gauge reading shows how far below atmospheric a pressure is."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pressure head is the height of liquid that would produce a given pressure, h = p / (rho g). One atmosphere supports about 10.3 m of water or 760 mm of mercury."
+   },
+   {
+    "type": "paragraph",
+    "text": "Pascal's principle says that a pressure change applied to an enclosed fluid is transmitted undiminished throughout. A hydraulic press uses it: a small force on a small piston produces a large force on a large piston, F2 = F1 A2 / A1. The small piston moves farther, so no extra energy is created. Points at the same level in one continuous fluid at rest have equal pressure, which is the basis of manometry. Across a different fluid the rule must be applied step by step."
+   },
+   {
+    "type": "worked_example",
+    "title": "Depth",
+    "problem": "What is the gauge pressure 5 m below the surface of water?",
+    "steps": [
+     {
+      "calculation": "p=\\rho gh=1000\\times 9.81\\times 5=49050\\ \\text{Pa}",
+      "explanation": "Use density, g and depth."
+     }
+    ],
+    "answer": "\\text{about 49 kPa}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Level rule",
+    "text": "Same level, same continuous fluid, same pressure."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The pressure at a given depth in a liquid depends on",
+    "options": [
+     "the shape of the vessel",
+     "the depth and density of the liquid",
+     "the total weight of liquid in the vessel",
+     "the surface area only"
+    ],
+    "correct_index": 1,
+    "explanation": "It is rho g h above the surface value.",
+    "option_explanations": {
+     "0": "Shape does not matter at a given depth.",
+     "1": "It is rho g h above the surface value.",
+     "2": "Weight as such does not set it.",
+     "3": "Area does not appear in rho g h."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Static pressure grows with depth and is transmitted through an enclosed fluid."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Pascal's law?",
+    "back": "Equal in all directions.",
+    "tag": "focus"
+   },
+   {
+    "front": "p at depth?",
+    "back": "p0 + rho g h.",
+    "tag": "focus"
+   },
+   {
+    "front": "Gauge plus atmospheric?",
+    "back": "Absolute.",
+    "tag": "focus"
+   },
+   {
+    "front": "One atmosphere in water?",
+    "back": "About 10.3 m.",
+    "tag": "focus"
+   },
+   {
+    "front": "Hydraulic press relation?",
+    "back": "F2 = F1 A2 / A1.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m2-l2-20261228",
+  "course_code": "GET 205",
+  "module_position": 2,
+  "module_title": "Fluid statics",
+  "lesson_position": 2,
+  "title": "Manometers and pressure measurement",
+  "objective": "Read pressures with manometers and gauges.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Simple devices"
+   },
+   {
+    "type": "paragraph",
+    "text": "A piezometer is an open tube connected to a pipe; the liquid rises to a height equal to the pressure head. It suits only modest positive pressures in liquids. A barometer measures atmospheric pressure with a column of mercury under a near vacuum."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "U-tube and differential manometers"
+   },
+   {
+    "type": "paragraph",
+    "text": "A U-tube manometer contains a heavier liquid such as mercury and measures larger pressures, or gas pressures. To solve it, start at one end and move through the fluids, adding rho g h when going down and subtracting it when going up, until you reach the other end. Points on the same level in the same continuous liquid have the same pressure."
+   },
+   {
+    "type": "paragraph",
+    "text": "A differential manometer measures the pressure difference between two points, for example across a venturi meter. An inverted U-tube with a light fluid suits small differences between liquids. Inclining the tube spreads a small vertical height over a longer length, improving sensitivity."
+   },
+   {
+    "type": "paragraph",
+    "text": "A Bourdon gauge uses a curved flat tube that tends to straighten under pressure, moving a pointer through gears. It is rugged and common on industrial equipment, and reads gauge pressure. Electronic pressure transducers use a diaphragm and give a signal for data recording. Choose a device by range, fluid, accuracy and response speed, and zero it before use."
+   },
+   {
+    "type": "worked_example",
+    "title": "Barometer",
+    "problem": "A barometer column of mercury (density 13600) stands 0.75 m high. What is the pressure?",
+    "steps": [
+     {
+      "calculation": "p=\\rho gh=13600\\times 9.81\\times 0.75\\approx 100062\\ \\text{Pa}",
+      "explanation": "Use mercury density, g and height."
+     }
+    ],
+    "answer": "\\text{about 100 kPa}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Down adds pressure, up subtracts."
+   },
+   {
+    "type": "checkpoint",
+    "question": "An inclined manometer is used to",
+    "options": [
+     "measure very high pressures",
+     "increase sensitivity to small pressures",
+     "remove the need for a liquid",
+     "measure temperature"
+    ],
+    "correct_index": 1,
+    "explanation": "The liquid moves a longer distance.",
+    "option_explanations": {
+     "0": "High pressures need heavier liquids or gauges.",
+     "1": "The liquid moves a longer distance.",
+     "2": "It still uses a liquid.",
+     "3": "A manometer of any slope measures pressure."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Manometers balance liquid columns; gauges and transducers give direct readings."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Open tube pressure device?",
+    "back": "Piezometer.",
+    "tag": "focus"
+   },
+   {
+    "front": "Heavy U-tube liquid?",
+    "back": "Mercury.",
+    "tag": "focus"
+   },
+   {
+    "front": "Going down in a manometer?",
+    "back": "Add rho g h.",
+    "tag": "focus"
+   },
+   {
+    "front": "Curved tube gauge?",
+    "back": "Bourdon.",
+    "tag": "focus"
+   },
+   {
+    "front": "Inclined tube gives?",
+    "back": "Greater sensitivity.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m2-l3-20261228",
+  "course_code": "GET 205",
+  "module_position": 2,
+  "module_title": "Fluid statics",
+  "lesson_position": 3,
+  "title": "Forces on submerged surfaces and buoyancy",
+  "objective": "Find hydrostatic force and apply Archimedes' principle.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Force on a plane surface"
+   },
+   {
+    "type": "paragraph",
+    "text": "The total force on a plane surface submerged in a liquid is F = rho g hc A, where hc is the depth of the centroid of the area and A its area. It acts through the centre of pressure, which lies below the centroid for an inclined or vertical surface because pressure increases with depth. For a vertical rectangle with its top edge at the surface, the centre of pressure is two thirds of the depth down."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Buoyancy and stability"
+   },
+   {
+    "type": "paragraph",
+    "text": "Archimedes' principle says that a body wholly or partly immersed in a fluid experiences an upward force equal to the weight of the fluid displaced: Fb = rho g V displaced. It acts through the centre of buoyancy, the centroid of the displaced volume."
+   },
+   {
+    "type": "paragraph",
+    "text": "A body floats when the buoyant force can equal its weight. A floating body displaces its own weight of fluid, so the fraction submerged equals the ratio of its density to the fluid's density. Ice with density about 917 floats in sea water of about 1025 with roughly 89 per cent submerged."
+   },
+   {
+    "type": "paragraph",
+    "text": "Stability of a floating body depends on the metacentre, the point where the line of the buoyant force crosses the body's axis when tilted slightly. If the metacentre lies above the centre of gravity, the body returns upright and is stable; if below, it tips further. Ships are designed with a positive metacentric height, and heavy cargo is placed low."
+   },
+   {
+    "type": "worked_example",
+    "title": "Submerged",
+    "problem": "A block of density 600 floats in water. What fraction is submerged?",
+    "steps": [
+     {
+      "calculation": "\\frac{600}{1000}=0.6",
+      "explanation": "Density ratio gives the fraction."
+     }
+    ],
+    "answer": "\\text{60 per cent}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Displace",
+    "text": "Upthrust equals the weight of fluid pushed aside."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A floating body is stable when the metacentre is",
+    "options": [
+     "below the centre of gravity",
+     "above the centre of gravity",
+     "at the water surface always",
+     "at the base of the body"
+    ],
+    "correct_index": 1,
+    "explanation": "A restoring moment returns it upright.",
+    "option_explanations": {
+     "0": "The body then tips further.",
+     "1": "A restoring moment returns it upright.",
+     "2": "Its position is not fixed there.",
+     "3": "That is not the condition."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hydrostatic force acts at the centre of pressure; buoyancy equals weight of fluid displaced."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Force on a surface?",
+    "back": "rho g hc A.",
+    "tag": "focus"
+   },
+   {
+    "front": "Centre of pressure lies?",
+    "back": "Below the centroid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Buoyant force equals?",
+    "back": "Weight of displaced fluid.",
+    "tag": "focus"
+   },
+   {
+    "front": "Floating fraction submerged?",
+    "back": "Density ratio.",
+    "tag": "focus"
+   },
+   {
+    "front": "Stable if metacentre is?",
+    "back": "Above centre of gravity.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m3-l1-20261228",
+  "course_code": "GET 205",
+  "module_position": 3,
+  "module_title": "Fluid dynamics",
+  "lesson_position": 1,
+  "title": "Describing flow and the continuity equation",
+  "objective": "Classify flows and conserve mass.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kinds of flow"
+   },
+   {
+    "type": "paragraph",
+    "text": "Flow is steady if conditions at a point do not change with time, and uniform if velocity does not change along the flow at an instant. Laminar flow moves in smooth layers; turbulent flow is irregular with mixing. A streamline is a line everywhere tangent to the velocity, so no flow crosses it."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Conservation of mass"
+   },
+   {
+    "type": "paragraph",
+    "text": "The mass entering a control volume equals the mass leaving plus any accumulation. In steady flow the mass flow rate is constant: rho1 A1 V1 = rho2 A2 V2. For an incompressible fluid this becomes A1 V1 = A2 V2 = Q, the volume flow rate in cubic metres per second."
+   },
+   {
+    "type": "paragraph",
+    "text": "So where a pipe narrows, the average velocity rises, in inverse proportion to the area. Since the area of a circular pipe is proportional to diameter squared, halving the diameter multiplies the velocity by four."
+   },
+   {
+    "type": "paragraph",
+    "text": "At a junction the flows add: Q in equals the sum of Q out. The average velocity V = Q/A is used in engineering calculations even though the velocity is lower near the wall. The mass flow rate is rho Q, in kilograms per second."
+   },
+   {
+    "type": "worked_example",
+    "title": "Narrowing",
+    "problem": "Water moves at 2 m/s in a 100 mm pipe that reduces to 50 mm. What is the new velocity?",
+    "steps": [
+     {
+      "calculation": "V_{2}=2\\times\\left(\\tfrac{100}{50}\\right)^{2}=8\\ \\text{m/s}",
+      "explanation": "Velocity scales with the inverse of area."
+     }
+    ],
+    "answer": "\\text{8 m/s}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Area",
+    "text": "Halve diameter, four times velocity."
+   },
+   {
+    "type": "checkpoint",
+    "question": "For steady incompressible flow, reducing the pipe area",
+    "options": [
+     "reduces the velocity",
+     "raises the average velocity",
+     "reduces the volume flow rate",
+     "changes the density"
+    ],
+    "correct_index": 1,
+    "explanation": "A V stays constant.",
+    "option_explanations": {
+     "0": "The same volume must pass a smaller section.",
+     "1": "A V stays constant.",
+     "2": "Flow rate is unchanged in steady flow.",
+     "3": "The fluid is taken as incompressible."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mass is conserved: A V is constant for an incompressible fluid."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Steady flow means?",
+    "back": "No change with time at a point.",
+    "tag": "focus"
+   },
+   {
+    "front": "Continuity incompressible?",
+    "back": "A1V1 = A2V2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Unit of Q?",
+    "back": "m^3/s.",
+    "tag": "focus"
+   },
+   {
+    "front": "Halve diameter velocity?",
+    "back": "Four times.",
+    "tag": "focus"
+   },
+   {
+    "front": "Mass flow rate?",
+    "back": "rho Q.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m3-l2-20261228",
+  "course_code": "GET 205",
+  "module_position": 3,
+  "module_title": "Fluid dynamics",
+  "lesson_position": 2,
+  "title": "Bernoulli's equation",
+  "objective": "Apply conservation of energy along a streamline.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The equation"
+   },
+   {
+    "type": "paragraph",
+    "text": "For steady, incompressible flow without friction, along a streamline: p/(rho g) + V^2/(2g) + z = constant. The three terms are the pressure head, velocity head and elevation head, and their sum is the total head. It states conservation of mechanical energy for the fluid."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Using and limiting it"
+   },
+   {
+    "type": "paragraph",
+    "text": "Where the velocity rises in a horizontal pipe, the pressure falls. This explains the lift on a wing, the working of a venturi and why a fast jet of air draws liquid up a spray tube."
+   },
+   {
+    "type": "paragraph",
+    "text": "For a liquid flowing from a large tank through a small hole a depth h below the surface, the ideal exit velocity is V = square root of (2gh), known as Torricelli's result."
+   },
+   {
+    "type": "paragraph",
+    "text": "Real flows lose energy to friction and fittings, so the energy equation adds a head loss term: total head at 1 plus any pump head equals total head at 2 plus turbine head plus losses. Bernoulli should not be used across a pump or turbine without these terms, or for compressible gas at high speed. It applies along a streamline between points where the flow is steady. A pitot tube uses it: it brings the fluid to rest, turning velocity head into pressure head, so the velocity is V = square root of (2 (p stagnation minus p static) / rho)."
+   },
+   {
+    "type": "worked_example",
+    "title": "Torricelli",
+    "problem": "Water drains from a hole 5 m below the surface of a large open tank. What is the ideal exit velocity?",
+    "steps": [
+     {
+      "calculation": "V=\\sqrt{2\\times 9.81\\times 5}=9.9\\ \\text{m/s}",
+      "explanation": "Use root of two g h."
+     }
+    ],
+    "answer": "\\text{about 9.9 m/s}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Heads",
+    "text": "Pressure, velocity and height heads add to total head."
+   },
+   {
+    "type": "checkpoint",
+    "question": "In a horizontal frictionless pipe, where velocity rises, pressure",
+    "options": [
+     "rises",
+     "falls",
+     "stays the same",
+     "becomes zero"
+    ],
+    "correct_index": 1,
+    "explanation": "The velocity head grows at the expense of pressure head.",
+    "option_explanations": {
+     "0": "Energy would not be conserved.",
+     "1": "The velocity head grows at the expense of pressure head.",
+     "2": "The heads must add to a constant.",
+     "3": "It only falls by a definite amount."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bernoulli links pressure, velocity and height in ideal flow; real flows add losses."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three heads?",
+    "back": "Pressure, velocity, elevation.",
+    "tag": "focus"
+   },
+   {
+    "front": "Applies along?",
+    "back": "A streamline.",
+    "tag": "focus"
+   },
+   {
+    "front": "Exit velocity from tank?",
+    "back": "Root 2gh.",
+    "tag": "focus"
+   },
+   {
+    "front": "Pitot measures?",
+    "back": "Velocity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Real flows need?",
+    "back": "Head loss term.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m3-l3-20261228",
+  "course_code": "GET 205",
+  "module_position": 3,
+  "module_title": "Fluid dynamics",
+  "lesson_position": 3,
+  "title": "The momentum equation",
+  "objective": "Find forces caused by flowing fluids.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Principle"
+   },
+   {
+    "type": "paragraph",
+    "text": "Newton's second law for a control volume in steady flow says that the sum of the external forces on the fluid equals the rate of change of momentum: F = rho Q (V2 - V1), applied separately in each direction. Forces include pressure forces at the inlet and outlet, the weight of the fluid and the force from the walls."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Applications"
+   },
+   {
+    "type": "paragraph",
+    "text": "A jet hitting a flat plate at right angles loses all its forward momentum, so the force on a stationary plate is rho Q V, or rho A V^2. If a vane turns the jet through 180 degrees without friction, the force is twice as large, 2 rho Q V, which is why turbine buckets are curved back."
+   },
+   {
+    "type": "paragraph",
+    "text": "At a pipe bend or nozzle, both pressure and momentum changes produce a force on the fitting, and thrust blocks or bolts must resist it. In a jet engine or rocket, the fluid is thrown backwards and the reaction drives the vehicle forward."
+   },
+   {
+    "type": "paragraph",
+    "text": "Take care with signs: choose positive directions, write velocity components, and remember that the force on the body is equal and opposite to the force on the fluid. The momentum equation can be used even when energy is lost inside the control volume, because internal friction forces cancel, which makes it useful for sudden expansions and hydraulic jumps."
+   },
+   {
+    "type": "worked_example",
+    "title": "Jet",
+    "problem": "A water jet of area 0.01 m^2 and speed 10 m/s strikes a flat plate at right angles. What is the force?",
+    "steps": [
+     {
+      "calculation": "F=\\rho A V^{2}=1000\\times 0.01\\times 10^{2}=1000\\ \\text{N}",
+      "explanation": "All forward momentum is stopped."
+     }
+    ],
+    "answer": "\\text{1000 N}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Signs",
+    "text": "Force on the vane is opposite the force on the water."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A frictionless vane that reverses a jet by 180 degrees gives a force compared with a flat plate that is",
+    "options": [
+     "the same",
+     "twice as large",
+     "half as large",
+     "zero"
+    ],
+    "correct_index": 1,
+    "explanation": "The velocity reverses, not just stops.",
+    "option_explanations": {
+     "0": "The momentum change is larger.",
+     "1": "The velocity reverses, not just stops.",
+     "2": "Reversal increases the change.",
+     "3": "There is a large momentum change."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Momentum changes of a fluid produce forces on plates, bends, vanes and engines."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Momentum equation?",
+    "back": "F = rho Q (V2 - V1).",
+    "tag": "focus"
+   },
+   {
+    "front": "Flat plate force?",
+    "back": "rho A V squared.",
+    "tag": "focus"
+   },
+   {
+    "front": "180 degree vane?",
+    "back": "Twice the plate force.",
+    "tag": "focus"
+   },
+   {
+    "front": "Bend forces need?",
+    "back": "Pressure and momentum.",
+    "tag": "focus"
+   },
+   {
+    "front": "Useful with energy loss?",
+    "back": "Yes.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m4-l1-20261228",
+  "course_code": "GET 205",
+  "module_position": 4,
+  "module_title": "Pipes and measurement",
+  "lesson_position": 1,
+  "title": "Laminar and turbulent flow in pipes",
+  "objective": "Use the Reynolds number.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Reynolds number"
+   },
+   {
+    "type": "paragraph",
+    "text": "Re = rho V D / mu = V D / nu compares inertial forces with viscous forces. It has no unit. In a circular pipe, flow is usually laminar for Re below about 2000, turbulent above about 4000, and transitional between, although the exact limits depend on disturbances."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Profiles and losses"
+   },
+   {
+    "type": "paragraph",
+    "text": "In fully developed laminar pipe flow the velocity profile is a parabola, with the maximum at the centre equal to twice the average velocity. The pressure drop follows the Hagen-Poiseuille law: it is proportional to viscosity, length and flow rate, and inversely proportional to the fourth power of diameter."
+   },
+   {
+    "type": "paragraph",
+    "text": "Turbulent flow has a flatter profile because mixing spreads momentum, with a thin viscous layer at the wall. The head loss along a pipe is given by the Darcy-Weisbach equation, hf = f (L/D) (V^2 / 2g). For laminar flow the Darcy friction factor is f = 64 / Re. For turbulent flow f depends on Re and relative roughness, and is read from the Moody chart. Minor losses at bends, valves, entrances and exits are written K V^2 / 2g and can matter in short pipes. Doubling the velocity roughly quadruples the loss in fully turbulent flow."
+   },
+   {
+    "type": "worked_example",
+    "title": "Regime",
+    "problem": "Water with nu = 1e-6 m^2/s flows at 0.5 m/s in a 20 mm pipe. What is Re?",
+    "steps": [
+     {
+      "calculation": "Re=\\frac{VD}{\\nu}=\\frac{0.5\\times 0.02}{10^{-6}}=10000",
+      "explanation": "Use velocity, diameter and kinematic viscosity."
+     }
+    ],
+    "answer": "\\text{10000, turbulent}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Limits",
+    "text": "Below about 2000 laminar; above about 4000 turbulent."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The Darcy friction factor for laminar flow is",
+    "options": [
+     "64 times Re",
+     "64 over Re",
+     "read only from roughness",
+     "always 0.02"
+    ],
+    "correct_index": 1,
+    "explanation": "This follows from Hagen-Poiseuille.",
+    "option_explanations": {
+     "0": "It falls as Re rises.",
+     "1": "This follows from Hagen-Poiseuille.",
+     "2": "Roughness does not matter in laminar flow.",
+     "3": "It depends on Re."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reynolds number sets the regime; Darcy-Weisbach gives friction loss."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Re formula?",
+    "back": "VD over nu.",
+    "tag": "focus"
+   },
+   {
+    "front": "Laminar below?",
+    "back": "About 2000.",
+    "tag": "focus"
+   },
+   {
+    "front": "Laminar friction factor?",
+    "back": "64 over Re.",
+    "tag": "focus"
+   },
+   {
+    "front": "Head loss equation?",
+    "back": "Darcy-Weisbach.",
+    "tag": "focus"
+   },
+   {
+    "front": "Laminar max to mean velocity?",
+    "back": "Two.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m4-l2-20261228",
+  "course_code": "GET 205",
+  "module_position": 4,
+  "module_title": "Pipes and measurement",
+  "lesson_position": 2,
+  "title": "Flow measurement in pipes",
+  "objective": "Compare venturi, orifice and other meters.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Obstruction meters"
+   },
+   {
+    "type": "paragraph",
+    "text": "A venturi meter narrows smoothly to a throat and widens gently. The fluid speeds up at the throat and the pressure falls. Combining continuity and Bernoulli gives the theoretical flow Q = A2 square root of (2 delta p / (rho (1 - (A2/A1)^2))). The actual flow is a discharge coefficient times this, close to 0.95 to 0.99 for a venturi."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Orifice, nozzle and others"
+   },
+   {
+    "type": "paragraph",
+    "text": "An orifice plate is a thin plate with a sharp-edged hole. It is cheap and compact but has a discharge coefficient of about 0.6 and a large permanent pressure loss, because the jet contracts and eddies form. A flow nozzle lies between the two in cost and loss."
+   },
+   {
+    "type": "paragraph",
+    "text": "A pitot-static tube measures the local velocity at a point. A rotameter has a float in a tapered vertical tube that rises with flow and is read directly on a scale. Turbine meters spin at a speed related to flow. Electromagnetic meters need a conducting liquid and have no obstruction. Ultrasonic meters time sound pulses through the flow. Positive displacement meters trap fixed volumes, as in household water meters of some types."
+   },
+   {
+    "type": "paragraph",
+    "text": "Choose by accuracy, pressure loss, cost, fluid cleanliness and range, and install with enough straight pipe upstream so that the flow profile is steady. Calibration by timed collection checks a meter."
+   },
+   {
+    "type": "worked_example",
+    "title": "Coefficient",
+    "problem": "A venturi's theoretical flow is 0.05 m^3/s with discharge coefficient 0.98. What is the actual flow?",
+    "steps": [
+     {
+      "calculation": "Q=0.98\\times 0.05=0.049\\ \\text{m}^3/\\text{s}",
+      "explanation": "Multiply by the coefficient."
+     }
+    ],
+    "answer": "\\text{0.049 cubic metres per second}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Trade off",
+    "text": "Venturi: low loss, costly. Orifice: cheap, lossy."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Compared with a venturi, an orifice plate",
+    "options": [
+     "has lower pressure loss",
+     "is cheaper but causes more permanent loss",
+     "needs no calibration",
+     "measures temperature"
+    ],
+    "correct_index": 1,
+    "explanation": "Its sharp edge causes eddies.",
+    "option_explanations": {
+     "0": "It loses more energy.",
+     "1": "Its sharp edge causes eddies.",
+     "2": "All meters benefit from calibration.",
+     "3": "An orifice plate is a device for measuring flow."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Meters use pressure changes, floats, rotation or sound to measure flow."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Venturi coefficient?",
+    "back": "About 0.95 to 0.99.",
+    "tag": "focus"
+   },
+   {
+    "front": "Orifice coefficient?",
+    "back": "About 0.6.",
+    "tag": "focus"
+   },
+   {
+    "front": "Point velocity device?",
+    "back": "Pitot-static tube.",
+    "tag": "focus"
+   },
+   {
+    "front": "Float meter?",
+    "back": "Rotameter.",
+    "tag": "focus"
+   },
+   {
+    "front": "Magnetic meter needs?",
+    "back": "Conducting liquid.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m5-l1-20261228",
+  "course_code": "GET 205",
+  "module_position": 5,
+  "module_title": "Similitude, flows and hydropower",
+  "lesson_position": 1,
+  "title": "Dimensional analysis",
+  "objective": "Form dimensionless groups.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Dimensions"
+   },
+   {
+    "type": "paragraph",
+    "text": "Every physical quantity can be written in terms of basic dimensions, commonly mass M, length L and time T. For example velocity is L T^-1, force M L T^-2, pressure M L^-1 T^-2 and dynamic viscosity M L^-1 T^-1. An equation must be dimensionally homogeneous: every term has the same dimensions, which is a quick check for errors."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Buckingham pi theorem"
+   },
+   {
+    "type": "paragraph",
+    "text": "The theorem says that a problem with n variables and r independent dimensions can be written in terms of n - r independent dimensionless groups. To apply it, list the variables that affect the result, write their dimensions, choose r repeating variables that together contain all the dimensions and cannot form a group by themselves, and combine them with each remaining variable to form a group."
+   },
+   {
+    "type": "paragraph",
+    "text": "For the drag on a sphere with variables force, diameter, velocity, density and viscosity there are five variables and three dimensions, so two groups: the drag coefficient, F / (rho V^2 D^2), and the Reynolds number. Experiments then need only relate these two groups, instead of testing every variable separately. Dimensional analysis does not give numerical constants or tell which variables matter; that comes from physical insight and experiment. Leaving out an important variable gives wrong results."
+   },
+   {
+    "type": "worked_example",
+    "title": "Count",
+    "problem": "A problem has 6 variables and 3 basic dimensions. How many pi groups are there?",
+    "steps": [
+     {
+      "calculation": "6-3=3",
+      "explanation": "Subtract the dimensions from the variables."
+     }
+    ],
+    "answer": "\\text{3 groups}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Check",
+    "text": "Each term in an equation must have the same dimensions."
+   },
+   {
+    "type": "checkpoint",
+    "question": "The dimensions of dynamic viscosity are",
+    "options": [
+     "M L T^-2",
+     "M L^-1 T^-1",
+     "L^2 T^-1",
+     "M L^-3"
+    ],
+    "correct_index": 1,
+    "explanation": "Pascal seconds reduce to this.",
+    "option_explanations": {
+     "0": "Those are the dimensions of force.",
+     "1": "Pascal seconds reduce to this.",
+     "2": "That is kinematic viscosity.",
+     "3": "Those are the dimensions of density."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dimensional analysis groups variables into dimensionless numbers that guide experiments."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Basic mechanical dimensions?",
+    "back": "M, L, T.",
+    "tag": "focus"
+   },
+   {
+    "front": "Pi groups count?",
+    "back": "n minus r.",
+    "tag": "focus"
+   },
+   {
+    "front": "Dimensions of pressure?",
+    "back": "M L^-1 T^-2.",
+    "tag": "focus"
+   },
+   {
+    "front": "Groups for sphere drag?",
+    "back": "Drag coefficient and Re.",
+    "tag": "focus"
+   },
+   {
+    "front": "Homogeneity means?",
+    "back": "Terms match dimensions.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m5-l2-20261228",
+  "course_code": "GET 205",
+  "module_position": 5,
+  "module_title": "Similitude, flows and hydropower",
+  "lesson_position": 2,
+  "title": "Similitude and model testing",
+  "objective": "Scale model results to prototypes.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Similarity"
+   },
+   {
+    "type": "paragraph",
+    "text": "A model test predicts the behaviour of a full-size prototype. Geometric similarity means the same shape with all lengths in one ratio. Kinematic similarity means velocities at matching points are in a constant ratio and in the same direction. Dynamic similarity means forces at matching points are in a constant ratio, which requires the key dimensionless numbers to be equal."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Which number to match"
+   },
+   {
+    "type": "paragraph",
+    "text": "Flow in pipes or around submerged bodies where viscosity matters is matched by the Reynolds number. Flows with a free surface and gravity waves, such as ships, spillways and channels, are matched by the Froude number, Fr = V / square root of (gL). High speed gas flow is matched by the Mach number, V divided by the speed of sound, and surface tension effects by the Weber number."
+   },
+   {
+    "type": "paragraph",
+    "text": "Under Froude similarity with length ratio model over prototype equal to Lr, velocity scales as square root of Lr, discharge as Lr to the power 2.5 and time as square root of Lr. So a model at 1/25 scale has a speed one fifth of the prototype."
+   },
+   {
+    "type": "paragraph",
+    "text": "It is often impossible to match both Reynolds and Froude numbers with the same fluid, so the dominant force is matched and corrections are made for the other. Models must be large enough that surface tension and viscosity do not distort the result."
+   },
+   {
+    "type": "worked_example",
+    "title": "Froude",
+    "problem": "A spillway model is built at 1/25 scale. If the prototype velocity is 10 m/s, what is the model velocity?",
+    "steps": [
+     {
+      "calculation": "V_{m}=10\\times\\sqrt{\\tfrac{1}{25}}=2\\ \\text{m/s}",
+      "explanation": "Velocity scales with the square root of the length ratio."
+     }
+    ],
+    "answer": "\\text{2 m/s}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Choose",
+    "text": "Free surface: Froude. Enclosed viscous: Reynolds."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Ship model tests in water are mainly scaled using the",
+    "options": [
+     "Mach number",
+     "Froude number",
+     "Weber number",
+     "pressure coefficient only"
+    ],
+    "correct_index": 1,
+    "explanation": "Gravity waves at the free surface control resistance.",
+    "option_explanations": {
+     "0": "That matters for high speed gas flow.",
+     "1": "Gravity waves at the free surface control resistance.",
+     "2": "Surface tension matters mainly in very small models.",
+     "3": "It is a result, not the scaling law."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dynamic similarity means the governing dimensionless number is the same in model and prototype."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Three similarities?",
+    "back": "Geometric, kinematic, dynamic.",
+    "tag": "focus"
+   },
+   {
+    "front": "Viscous flows match?",
+    "back": "Reynolds.",
+    "tag": "focus"
+   },
+   {
+    "front": "Free surface flows match?",
+    "back": "Froude.",
+    "tag": "focus"
+   },
+   {
+    "front": "Froude velocity ratio?",
+    "back": "Root of length ratio.",
+    "tag": "focus"
+   },
+   {
+    "front": "High speed gases?",
+    "back": "Mach.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m5-l3-20261228",
+  "course_code": "GET 205",
+  "module_position": 5,
+  "module_title": "Similitude, flows and hydropower",
+  "lesson_position": 3,
+  "title": "Two-dimensional flow: stream function and potential",
+  "objective": "Describe ideal two-dimensional flows.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stream function"
+   },
+   {
+    "type": "paragraph",
+    "text": "For two-dimensional incompressible flow, a stream function psi can be defined so that u = d psi / dy and v = -d psi / dx. These satisfy continuity, du/dx + dv/dy = 0, automatically. Lines of constant psi are streamlines, and the difference in psi between two streamlines equals the flow rate per unit width between them."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Vorticity and potential"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vorticity measures local rotation: for two dimensions it is dv/dx - du/dy. Flow with zero vorticity is irrotational. For irrotational flow a velocity potential phi exists with u = d phi / dx and v = d phi / dy. Lines of constant phi cross streamlines at right angles, giving a flow net, which is used to estimate seepage under dams and pressure around shapes."
+   },
+   {
+    "type": "paragraph",
+    "text": "Ideal flows, inviscid and irrotational, obey Laplace's equation, which is linear, so simple solutions can be added. Uniform flow, a source, a sink and a vortex are basic building blocks; a uniform flow plus a doublet gives flow round a circular cylinder. The ideal solution predicts no drag, called d'Alembert's paradox, because it ignores viscosity and the boundary layer that separates in real flows."
+   },
+   {
+    "type": "worked_example",
+    "title": "Check",
+    "problem": "A flow has u = 2x and v = -2y. Does it satisfy continuity for incompressible flow?",
+    "steps": [
+     {
+      "calculation": "\\frac{\\partial u}{\\partial x}+\\frac{\\partial v}{\\partial y}=2-2=0",
+      "explanation": "The sum of the two derivatives is zero."
+     }
+    ],
+    "answer": "\\text{Yes}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Net",
+    "text": "Streamlines and potential lines cross at right angles."
+   },
+   {
+    "type": "checkpoint",
+    "question": "Lines of constant stream function are",
+    "options": [
+     "lines of equal pressure",
+     "streamlines",
+     "equipotential lines",
+     "boundaries with zero speed"
+    ],
+    "correct_index": 1,
+    "explanation": "No flow crosses them.",
+    "option_explanations": {
+     "0": "Pressure can vary along them.",
+     "1": "No flow crosses them.",
+     "2": "Those are of constant phi.",
+     "3": "Speed along them need not be zero."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Stream function and potential describe ideal two-dimensional flows."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "u in terms of psi?",
+    "back": "d psi / dy.",
+    "tag": "focus"
+   },
+   {
+    "front": "Constant psi lines?",
+    "back": "Streamlines.",
+    "tag": "focus"
+   },
+   {
+    "front": "Irrotational means?",
+    "back": "Zero vorticity.",
+    "tag": "focus"
+   },
+   {
+    "front": "Potential lines cross streamlines?",
+    "back": "At right angles.",
+    "tag": "focus"
+   },
+   {
+    "front": "Ideal flow drag on a cylinder?",
+    "back": "Zero.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ },
+ {
+  "logical_key": "get205-m5-l4-20261228",
+  "course_code": "GET 205",
+  "module_position": 5,
+  "module_title": "Similitude, flows and hydropower",
+  "lesson_position": 4,
+  "title": "Hydropower systems",
+  "objective": "Relate head and flow to power.",
+  "estimated_minutes": 11,
+  "blocks": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "The system"
+   },
+   {
+    "type": "paragraph",
+    "text": "A hydropower scheme stores water behind a dam or diverts it from a river, carries it through a penstock to a turbine and discharges it to the tailrace. The turbine drives a generator. Nigeria's large stations on the Niger and Kaduna rivers, such as Kainji, Jebba and Shiroro, are examples."
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Power and turbines"
+   },
+   {
+    "type": "paragraph",
+    "text": "The hydraulic power available is P = rho g Q H, where Q is the flow rate and H the net head, the gross head minus pipe losses. The output is this times the overall efficiency, which in modern plants can be high."
+   },
+   {
+    "type": "paragraph",
+    "text": "Turbines are chosen by head and flow. A Pelton wheel is an impulse turbine for high head and small flow, using jets striking buckets. A Francis turbine is a reaction turbine for medium head. A Kaplan turbine, a propeller type with adjustable blades, suits low head and large flow."
+   },
+   {
+    "type": "paragraph",
+    "text": "Reaction turbines run full of water and use both pressure and velocity changes, while impulse turbines use a free jet at atmospheric pressure. A draft tube after a reaction turbine recovers some energy. Surge tanks protect long penstocks from water hammer when valves close quickly. Small hydro can power rural communities, but dams affect fish, sediment and people living nearby, so planning must consider these effects."
+   },
+   {
+    "type": "worked_example",
+    "title": "Power",
+    "problem": "Water flows at 20 m^3/s with a net head of 30 m and efficiency 0.9. What is the output?",
+    "steps": [
+     {
+      "calculation": "P=\\eta\\rho gQH=0.9\\times 1000\\times 9.81\\times 20\\times 30\\approx 5.3\\times 10^{6}\\ \\text{W}",
+      "explanation": "Multiply hydraulic power by efficiency."
+     }
+    ],
+    "answer": "\\text{about 5.3 MW}"
+   },
+   {
+    "type": "callout",
+    "tone": "tip",
+    "title": "Match",
+    "text": "High head: Pelton. Medium: Francis. Low: Kaplan."
+   },
+   {
+    "type": "checkpoint",
+    "question": "A Pelton wheel is best suited to",
+    "options": [
+     "low head and very large flow",
+     "high head and relatively small flow",
+     "pumping oil",
+     "measuring flow"
+    ],
+    "correct_index": 1,
+    "explanation": "A jet strikes the buckets.",
+    "option_explanations": {
+     "0": "That suits a Kaplan turbine.",
+     "1": "A jet strikes the buckets.",
+     "2": "It is a turbine, not a pump.",
+     "3": "It is used to generate power."
+    }
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Recap"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hydropower converts head and flow into electricity through turbines matched to the site."
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Hydraulic power?",
+    "back": "rho g Q H.",
+    "tag": "focus"
+   },
+   {
+    "front": "Impulse turbine?",
+    "back": "Pelton.",
+    "tag": "focus"
+   },
+   {
+    "front": "Medium head turbine?",
+    "back": "Francis.",
+    "tag": "focus"
+   },
+   {
+    "front": "Low head turbine?",
+    "back": "Kaplan.",
+    "tag": "focus"
+   },
+   {
+    "front": "Protects against water hammer?",
+    "back": "Surge tank.",
+    "tag": "focus"
+   }
+  ],
+  "source_reference": "Written by Senns from the NUC CCMAS outline for GET 205"
+ }
+]
