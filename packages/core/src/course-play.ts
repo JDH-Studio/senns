@@ -1,11 +1,12 @@
 import type { LessonBlock } from "./domain";
+import { buildBugHunt, buildCodeOrder, buildCrossword, buildSortIt } from "./arcade-play";
 import { COURSE_HUNT, type PuzzleLevel } from "./play";
 import { sentencesOf, shuffler, stem, VAGUE, type HuntLesson } from "./word-hunt";
 
 /** A quick question for a hint, a life or the end of a level. It is one of the lesson's own checkpoints. */
 export interface CourseQuestion { prompt: string; options: string[]; correct: number; explanation: string; lesson: string }
 export interface SwipeStatement { text: string; answer: boolean; explanation: string; lesson: string }
-export interface CoursePlay { pairs: PuzzleLevel[]; questions: CourseQuestion[]; swipe: SwipeStatement[] }
+export interface CoursePlay { pairs: PuzzleLevel[]; questions: CourseQuestion[]; swipe: SwipeStatement[]; codeOrder: import("./arcade-play").OrderedPuzzle[]; sortIt: import("./arcade-play").SortPuzzle[]; bugHunt: import("./arcade-play").BugPuzzle[]; crossword: import("./arcade-play").CrosswordPuzzle | null }
 export interface PairTerm { term: string; meaning: string; lesson: string }
 
 const PAIRS_EACH = 6;
@@ -114,7 +115,12 @@ export function makePairs(courseId: string, lessons: HuntLesson[]): PuzzleLevel[
   return levels;
 }
 
-export const makeCoursePlay = (courseId: string, lessons: HuntLesson[]): CoursePlay => ({ pairs: makePairs(courseId, lessons), questions: courseQuestions(lessons), swipe: swipeStatements(lessons) });
+export const makeCoursePlay = (courseId: string, lessons: HuntLesson[]): CoursePlay => ({ ...importArcade(lessons), pairs: makePairs(courseId, lessons), questions: courseQuestions(lessons), swipe: swipeStatements(lessons) });
+
+function importArcade(lessons: HuntLesson[]) {
+  // Kept as a function so course builders remain deterministic and request-local.
+  return { codeOrder: buildCodeOrder(lessons), sortIt: buildSortIt(lessons), bugHunt: buildBugHunt(lessons), crossword: buildCrossword(pairTerms(lessons)) };
+}
 
 /** Reviewed General cards. Each false card names an unambiguous everyday or computing fact. */
 export const GENERAL_SWIPE: SwipeStatement[] = [

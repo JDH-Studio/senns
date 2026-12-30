@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { useQueries } from "@tanstack/react-query";
 import { useSemmsApi, useWordHuntCourses } from "@semms/api/react";
 import type { SwipeStatement } from "@semms/core";
@@ -19,11 +19,15 @@ const roundKey = (user: string, course: string) => `scholau:swipe:round:${user}:
 const NO_SWIPES: SwipeStatement[] = [];
 const mix = (items: SwipeStatement[]) => items.map((item, i) => ({ item, sort: Math.random() + i / 10000 })).sort((a, b) => a.sort - b.sort).map(({ item }) => item);
 const dealGeneral = () => mix(GENERAL_SWIPE).slice(0, 12);
+const subscribeRound = (notify: () => void) => { window.addEventListener("swipe-round-change", notify); return () => window.removeEventListener("swipe-round-change", notify); };
+const readRound = (user: string, course: string) => { try { return Math.max(1, Number(localStorage.getItem(roundKey(user, course))) || 1); } catch { return 1; } };
 
 export function SwipeGame({ userId, preview = false }: { userId: string; preview?: boolean }) {
   const courses = useWordHuntCourses(userId);
+  const mounted = useSyncExternalStore(() => () => undefined, () => true, () => false);
+  const initialDeal = useMemo(() => mounted ? dealGeneral() : NO_SWIPES, [mounted]);
   const [courseId, setCourseId] = useState(GENERAL);
-  const [round, setRound] = useState(1);
+  const round = useSyncExternalStore(subscribeRound, () => readRound(userId, courseId), () => 1);
   const [statements, setStatements] = useState<SwipeStatement[]>([]);
   const [at, setAt] = useState(0);
   const [choice, setChoice] = useState<boolean | null>(null);
@@ -40,17 +44,12 @@ export function SwipeGame({ userId, preview = false }: { userId: string; preview
   const play = useCoursePlay(userId, course?.id);
   const courseStatements = play.data?.swipe ?? NO_SWIPES;
   useEffect(() => { loadGameSounds("switch", "found"); }, []);
-  // Deal and read the saved round after mounting, so the server and the phone render the same first screen.
-  useEffect(() => {
-    setStatements(dealGeneral());
-    try { setRound(Math.max(1, Number(localStorage.getItem(roundKey(userId, GENERAL))) || 1)); } catch { /* Round 1. */ }
-  }, [userId]);
-  const cards = course ? courseStatements : statements;
+  // General is dealt only after hydration; course requests never block this deck.
+  const cards = course ? courseStatements : statements.length ? statements : initialDeal;
   const active = cards[at];
 
   function pickCourse(next: string) {
     setCourseId(next);
-    try { setRound(Math.max(1, Number(localStorage.getItem(roundKey(userId, next))) || 1)); } catch { setRound(1); }
     setChoice(null); setDone(false); setAt(0); setScore(0);
     if (next === GENERAL) setStatements(dealGeneral());
   }
@@ -100,7 +99,8 @@ export function SwipeGame({ userId, preview = false }: { userId: string; preview
   function restart() {
     if (!course) setStatements(dealGeneral());
     setAt(0); setChoice(null); setScore(0); setDone(false); setDrag(0);
-    setRound(n => { const next = n >= 40 ? 1 : n + 1; try { localStorage.setItem(roundKey(userId, course?.id ?? GENERAL), String(next)); } catch { /* XP still saves on the server. */ } return next; });
+    const next = round >= 40 ? 1 : round + 1;
+    try { localStorage.setItem(roundKey(userId, course?.id ?? GENERAL), String(next)); window.dispatchEvent(new Event("swipe-round-change")); } catch { /* XP still saves on the server. */ }
   }
   function pointerDown(event: React.PointerEvent<HTMLElement>) { if (choice === active?.answer) return; start.current = event.clientX; event.currentTarget.setPointerCapture(event.pointerId); }
   function pointerMove(event: React.PointerEvent<HTMLElement>) { if (start.current === null) return; setDrag(Math.max(-1, Math.min(1, (event.clientX - start.current) / 130))); }

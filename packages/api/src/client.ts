@@ -105,6 +105,8 @@ export function createSemmsApi(supabase: AnySupabaseClient, options: SemmsApiOpt
       rpc<{ cleared: number[] }>("finish_course_pairs_v1", { p_id: a.id, p_course_id: a.courseId, p_level: a.round }),
     finishSwipe: (a: { id: string; courseId?: string; round: number }) =>
       rpc<{ saved: boolean }>("finish_swipe_v1", { p_id: a.id, p_course_id: a.courseId ?? null, p_level: a.round }),
+    finishArcade: (a: { id: string; game: "code-order" | "sort-it" | "bug-hunt" | "mini-crossword"; courseId?: string; round: number; score: number; total: number }) =>
+      rpc<{ saved: boolean }>("finish_arcade_v1", { p_id: a.id, p_game: a.game, p_course_id: a.courseId ?? null, p_level: a.round, p_score: a.score, p_total: a.total }),
     getPuzzleLibrary: () => rpc<import("@semms/core").PuzzleLibrary>("get_puzzle_library_v1"),
     savePuzzleRun: (a: { id: string; levelId: string; moves: number[] }) =>
       rpc<import("@semms/core").PuzzleRun>("save_puzzle_run_v1", { p_id: a.id, p_level_id: a.levelId, p_moves: a.moves }),

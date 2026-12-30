@@ -7,7 +7,12 @@ const seeds = (x: number, y: number, count: number) => [[0, 0], [-4, 2.5], [4, 2
 ));
 
 /** Each picture is a close-up of that game's own board, in flat colours. */
-const pictures: Record<PuzzleGame | "battle" | "swipe", ReactNode> = {
+type ArcadeIcon = "swipe" | "code-order" | "sort-it" | "bug-hunt" | "mini-crossword";
+const pictures: Record<PuzzleGame | "battle" | ArcadeIcon, ReactNode> = {
+  "code-order": <><path d="M0 0h64v64H0z" fill="#5263a9" /><path d="M12 17h35M18 30h34M10 43h35" stroke="var(--game-paper)" strokeWidth="7" strokeLinecap="round" /></>,
+  "sort-it": <><path d="M0 0h64v64H0z" fill="#e58c36" /><g fill="var(--game-paper)"><rect x="24" y="9" width="16" height="10" rx="2" /><rect x="8" y="43" width="16" height="10" rx="2" /><rect x="40" y="43" width="16" height="10" rx="2" /></g><path d="M32 19v12H16v12m16-12h16v12" fill="none" stroke="var(--game-paper)" strokeWidth="3" /></>,
+  "bug-hunt": <><path d="M0 0h64v64H0z" fill="#ca5362" /><g fill="none" stroke="var(--game-paper)" strokeWidth="3" strokeLinecap="round"><ellipse cx="32" cy="34" rx="11" ry="14" /><path d="M32 20v28M21 27l-8-5m8 15H9m12 5-8 6m30-21 8-5m-8 15h12m-12 5 8 6M25 20l-5-7m19 7 5-7" /></g></>,
+  "mini-crossword": <><path d="M0 0h64v64H0z" fill="#e9dfc8" />{[[9,9],[25,9],[41,9],[9,25],[25,25],[41,25],[9,41],[25,41],[41,41]].map(([x,y],i)=><rect key={i} x={x} y={y} width="14" height="14" fill={i===4||i===8?"#302e2a":"#fffaf0"} stroke="#302e2a" strokeWidth="2" />)}</>,
   swipe: <>
     <path d="M0 0h64v64H0z" fill="#7654b8" />
     <path d="M9 19h11m-5-5 5 5-5 5M55 45H44m5-5-5 5 5 5" fill="none" stroke="var(--game-paper)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
@@ -72,6 +77,6 @@ const pictures: Record<PuzzleGame | "battle" | "swipe", ReactNode> = {
   </>,
 };
 
-export function GameIcon({ game, size = "md" }: { game: PuzzleGame | "battle" | "swipe"; size?: "sm" | "md" | "lg" }) {
+export function GameIcon({ game, size = "md" }: { game: PuzzleGame | "battle" | ArcadeIcon; size?: "sm" | "md" | "lg" }) {
   return <span className="game-icon" data-size={size} aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false">{pictures[game]}</svg></span>;
 }

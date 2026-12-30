@@ -13,7 +13,8 @@ import type { PuzzleGame } from "@semms/core";
 import { GameIcon } from "./game-icon";
 import "./play.css";
 
-const games: { game: PuzzleGame | "swipe"; name: string; copy: string; isNew?: boolean }[] = [
+type NewGame = "code-order" | "sort-it" | "bug-hunt" | "mini-crossword";
+const games: { game: PuzzleGame | "swipe" | NewGame; name: string; copy: string; isNew?: boolean }[] = [
   { game: "ayo", name: "Ayo", copy: "Sow the seeds and beat the computer" },
   { game: "lights", name: "Lights on", copy: "Light up every window in the hostel" },
   { game: "words", name: "Word hunt", copy: "Find words from your courses" },
@@ -22,6 +23,10 @@ const games: { game: PuzzleGame | "swipe"; name: string; copy: string; isNew?: b
   { game: "arrows", name: "Arrow maze", copy: "Clear the way, one arrow at a time" },
   { game: "pairs", name: "Pairs", copy: "Match course terms with their meanings" },
   { game: "swipe", name: "Swipe true or false", copy: "Quick-fire facts from your courses", isNew: true },
+  { game: "code-order", name: "Code order", copy: "Put steps in the right order", isNew: true },
+  { game: "sort-it", name: "Sort it", copy: "Drop each item into its bucket", isNew: true },
+  { game: "bug-hunt", name: "Bug hunt", copy: "Find the wrong word", isNew: true },
+  { game: "mini-crossword", name: "Mini crossword", copy: "Fill a grid from course clues", isNew: true },
 ];
 
 export function PlayCatalog() {
@@ -41,7 +46,7 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
 
   const open = games.flatMap(item => {
     // Word hunt is made from the student's own courses, so it has no fixed list of levels.
-    if (item.game === "words" || item.game === "swipe") return [{ ...item, total: 0, cleared: 0, current: undefined }];
+    if (item.game === "words" || item.game === "swipe" || item.game === "code-order" || item.game === "sort-it" || item.game === "bug-hunt" || item.game === "mini-crossword") return [{ ...item, total: 0, cleared: 0, current: undefined }];
     const levels = library.data?.levels.filter(l => l.game === item.game) ?? [];
     if (library.isSuccess && !levels.length) return [];
     const cleared = levels.filter(l => library.data?.progress.some(r => r.level_id === l.id)).length;
@@ -73,7 +78,7 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
             {open.length > 1 ? <div className="games-grid">
               {open.filter(item => item !== featured).map(item => <Link key={item.game} className="games-tile" href={`/play/${item.game}`} prefetch={false}>
                 <GameIcon game={item.game} />
-                <span><strong>{item.name}{item.isNew ? <em className="game-new">New</em> : null}</strong><small>{item.game === "words" || item.game === "pairs" || item.game === "swipe" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
+                <span><strong>{item.name}{item.isNew ? <em className="game-new">New</em> : null}</strong><small>{item.game === "words" || item.game === "pairs" || item.game === "swipe" || item.game === "code-order" || item.game === "sort-it" || item.game === "bug-hunt" || item.game === "mini-crossword" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
               </Link>)}
             </div> : null}
             {library.isError ? <p className="group-note">The games are not loading right now. <button type="button" className="text-action" onClick={() => void library.refetch()}>Try again</button></p> : null}
