@@ -16,6 +16,13 @@ try {
         $nodeArgs = @('scripts/content/run.mjs')
         if ($Once) { $nodeArgs += '--once' }
         & node @nodeArgs
+        # Wait out a ChatGPT usage limit and carry on, unless a STOP file exists.
+        $work = Join-Path $repoRoot "..\Senns-codex-work"
+        while (-not $Once -and -not (Test-Path (Join-Path $work "STOP")) -and ((Get-Content (Join-Path $work "STATUS.md") -Tail 4) -match "usage limit")) {
+            Start-Sleep -Seconds 3600
+            if (Test-Path (Join-Path $work "STOP")) { break }
+            & node @nodeArgs
+        }
         $runnerExitCode = $LASTEXITCODE
     }
     finally {
