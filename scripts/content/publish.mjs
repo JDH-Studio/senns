@@ -177,7 +177,7 @@ export async function publishReady() {
       const kind = fs.existsSync(path.join(folder, "release.sql")) ? "new" : "topup";
       let prior = { mcq: 0, written: 0 };
       if (kind === "topup") {
-        const info = rowsOf(query(`select b.id,v.document from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision join public.courses c on c.id=v.course_id where upper(c.code)=upper(${quote(row.code)}) and b.deleted_at is null order by v.published_at desc limit 1`))[0];
+        const info = rowsOf(query(`select b.id,v.document from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision join public.courses c on c.id=b.course_id where upper(c.code)=upper(${quote(row.code)}) and b.deleted_at is null order by b.published_revision desc limit 1`))[0];
         const live = info?.document ? (typeof info.document === "string" ? JSON.parse(info.document) : info.document) : { questions: [] };
         prior = { mcq: live.questions.filter(q => q.type === "mcq").length, written: live.questions.filter(q => q.type === "written").length, paperId: info?.id };
       }

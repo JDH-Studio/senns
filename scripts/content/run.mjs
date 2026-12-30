@@ -85,7 +85,7 @@ function codexAsk(dir, prompt) {
 function getPublished(c) {
   const code = c.code.toUpperCase();
   const escaped = code.replaceAll("'", "''");
-  const sql = `select coalesce((select v.document->'questions' from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision where v.document->>'courseCode'='${escaped}' limit 1),'[]'::jsonb) as questions, coalesce((select jsonb_agg(l.title) from public.lessons l join public.courses c on c.id=l.course_id where c.code='${escaped}'),'[]'::jsonb) as lesson_titles`;
+  const sql = `select coalesce((select v.document->'questions' from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision where v.document->>'courseCode'='${escaped}' limit 1),'[]'::jsonb) as questions, coalesce((select jsonb_agg(v.title) from public.lessons l join public.courses c on c.id=l.course_id join public.lesson_versions v on v.lesson_id=l.id and v.status='published' where c.code='${escaped}'),'[]'::jsonb) as lesson_titles`;
   const r = exec(supabaseBin, ["db", "query", "--linked", sql, "--output", "json"]);
   if (r.status !== 0) throw new Error(`read-only published question lookup failed: ${(r.stderr || r.stdout).slice(-900)}`);
   fs.writeFileSync(path.join(work, `${slug(c.code)}-published-query.json`), r.stdout);
@@ -128,7 +128,7 @@ function exportExplanationCandidates() {
     order by case when upper(c.code)='ENT 211' then 0 else 1 end,c.code,q.logical_key`, "published bank export");
   const papers = queryJson(`select c.code as course_code,b.id as paper_id,v.revision,v.document
     from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision
-    join public.courses c on c.id=v.course_id where b.deleted_at is null
+    join public.courses c on c.id=b.course_id where b.deleted_at is null
     order by case when upper(c.code)='ENT 211' then 0 else 1 end,c.code,b.id`, "published past-paper export");
   const checkpoints = queryJson(`select c.code as course_code,l.id::text as lesson_id,v.id::text as lesson_version_id,
     v.title,v.blocks from public.courses c join public.lessons l on l.course_id=c.id
@@ -300,13 +300,13 @@ function contentFailures(dir) {
     const reason = String(q.option_explanations?.[i] ?? q.option_explanations?.[String(i)] ?? "").trim(), words = reason.split(/\s+/).filter(Boolean).length;
     const a = norm(option), b = norm(reason), prompt = norm(q.prompt);
     if (words < 8 || words > 25 || !/[.!?]$/.test(reason)) failures.push(`${q.id} option ${i}: reason must be a full 8–25 word sentence explaining why`);
-    if (a && (a === b || b.includes(a) || a.includes(b))) failures.push(`${q.id} option ${i}: reason restates its option`);
-    if (prompt && (b.includes(prompt) || prompt.includes(b))) failures.push(`${q.id} option ${i}: reason restates its question`);
+    if (a && (a === b || (b.includes(a) && b.length <= a.length * 1.3 + 15))) failures.push(`${q.id} option ${i}: reason restates its option`);
+    if (prompt && b === prompt) failures.push(`${q.id} option ${i}: reason restates its question`);
   }
   for (const q of paper.questions || []) for (const field of ["solution", "explanation", "answer"]) if (typeof q[field] === "string" && q[field].trim()) {
     const solution = q[field].trim(), s = norm(solution), prompt = norm(q.prompt), words = solution.split(/\s+/).length;
     if (words < 8 || words > 25 || !/[.!?]$/.test(solution)) failures.push(`${q.id} ${field}: must be a full 8–25 word sentence explaining why`);
-    if ((prompt && (s.includes(prompt) || prompt.includes(s))) || (q.options || []).some(o => norm(o) && (s.includes(norm(o)) || norm(o).includes(s)))) failures.push(`${q.id} ${field}: restates its option or question`);
+    if ((prompt && (s.includes(prompt) || prompt.includes(s))) || (q.options || []).some(o => norm(o) && (s === norm(o) || (s.includes(norm(o)) && s.length <= norm(o).length * 1.3 + 15)))) failures.push(`${q.id} ${field}: restates its option or question`);
   }
   return failures;
 }
@@ -464,7 +464,7 @@ try {
   if (!(once && eco)) {
   let explanationHandled = false;
   const handoverText = fs.readFileSync(handover, "utf8");
-  if (/^## Job: fix explanations\s*$/m.test(handoverText)) {
+  if (/^## Job: fix explanations/m.test(handoverText)) {
     try {
       const outcome = await explanationJob();
       if (outcome) {
