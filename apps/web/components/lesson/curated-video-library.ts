@@ -3528,6 +3528,60 @@ const SOURCES: Record<string, { youtube_id: string; title: string; start_seconds
   "CASE tools: a UML case study": [
     { youtube_id: "Pej1BR3DXg8", title: "Introduction to StarUML" },
   ],
+  "Microeconomics and the economic problem": [
+    { youtube_id: "1UxA6JzoT-4", title: "Microeconomics: Everything You Need to Know" },
+  ],
+  "Demand, supply and market equilibrium": [
+    { youtube_id: "18FzvxpTdKg", title: "Supply, Demand, and Market Equilibrium |  Microeconomics with Michael" },
+  ],
+  "Shifts, curve shapes and partial equilibrium": [
+    { youtube_id: "g9aDizJpd_s", title: "Supply and Demand" },
+  ],
+  "Price elasticity of demand": [
+    { youtube_id: "slP8XZ6Nq40", title: "Elasticity of Demand" },
+  ],
+  "Arc, point, income and cross elasticity": [
+    { youtube_id: "K5CHS-ga0Xc", title: "How to Calculate Point Price Elasticity of Demand" },
+  ],
+  "Cobweb analysis and price control": [
+    { youtube_id: "YbLAASzzo6A", title: "Price Ceilings: Deadweight Loss" },
+  ],
+  "Cardinal utility and marginal choice": [
+    { youtube_id: "deOzG8ss3CI", title: "Indifference Curve and Marginal Rate of Substitution" },
+  ],
+  "Ordinal choice, budgets and indifference curves": [
+    { youtube_id: "Uq5Wzs96tiw", title: "Budget Line" },
+  ],
+  "Consumer equilibrium and partial derivatives": [
+    { youtube_id: "nhSSu0Nzs30", title: "Optimal Point on a Budget Line" },
+  ],
+  "Consumer surplus and price effects": [
+    { youtube_id: "1UtJGRojmIg", title: "Supply and Demand & Consumer/Producer Surplus" },
+  ],
+  "Production decisions in a Nigerian firm": [
+    { youtube_id: "Q7-mCKOzNUI", title: "Lec 5: Production Theory" },
+  ],
+  "Production functions and time horizons": [
+    { youtube_id: "ftmvsahQ6Wo", title: "Production Theory" },
+  ],
+  "Variable proportions and diminishing returns": [
+    { youtube_id: "wSPlqoemzvM", title: "Law of Variable Proportions | Easy Explanation with Examples" },
+  ],
+  "Isoquants and marginal technical substitution": [
+    { youtube_id: "LY5fXomMZIk", title: "Marginal rate of technical substitution | Production - Microeconomics" },
+  ],
+  "Putting production and cost together": [
+    { youtube_id: "BltyXk4B-4c", title: "Cost Minimization with Isoquants and Isocosts | Zach's Math Zone" },
+  ],
+  "Isocosts and least-cost production": [
+    { youtube_id: "n7BKuVVmPGU", title: "Microeconomics: Introduction to Isocosts" },
+  ],
+  "Returns to scale and expansion path": [
+    { youtube_id: "w2Cl_dcQXQw", title: "Returns to scale (production in the long run)" },
+  ],
+  "Short-run and long-run cost reasoning": [
+    { youtube_id: "qYKJdooEnwU", title: "Short-Run Cost Curves (Part 2)" },
+  ],
 };
 export function curatedVideosForLesson(title: string): LessonVideo[] {
   return (SOURCES[title.trim()] ?? []).map((v) => ({

@@ -1,0 +1,19 @@
+ECO 201: Introductions to Microeconomics l
+(2 Units C: LH 30)
+
+Learning Outcomes
+At the end of the course, the students should be able to:
+
+discuss the division of economics into microeconomics and macroeconomics;
+
+define the laws of individual and market demand and supply and their elasticities; and
+
+explain the basic elements in microeconomics in terms of foundation subject matter of household consumer behaviour using indifference curves, elementary production and costs with isoquant and Isocost, treated in graphical form and simple mathematical capsules.
+
+Course Contents
+Introduction to microeconomics. The partial equilibrium analysis with respect to basic microeconomic variables like individual and market demand, individual and market supply. Shapes of the demand and supply curves. Price elasticity of demand. Arc and point elasticity of demand. Income and cross elasticities. Consumer behaviour: Cardinalist, Ordinalist using indifference curves, their graphical and mathematical presentation and Partial derivative. Consumer surplus. Income and substitution effects in consumption. Cobweb analysis. Government price control. The production functions. Introductory theories of production and cost: Short- and Long-run production with laws of diminishing returns or variable proportion, marginal rate of technical substitution, Isocost, returns to scale, expansion path and factor substitution. Graphical and mathematical treatments of these.
+
+Title note: The PDF text extraction renders the final Roman numeral I as lowercase “l”; the course title is ECO 201, Introductions to Microeconomics I, which matches the requested title.
+
+Source URL (NUC Social Sciences CCMAS PDF, page 102): https://www.nuc.edu.ng/wp-content/uploads/2026/03/Social-Sciences-CCMAS-FINAL-2023-A.pdf#page=102
+Starting BRIDGE course search page: https://diaspora-bridge.education.gov.ng/bridge-p/ccmas-courses

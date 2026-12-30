@@ -1,0 +1,1868 @@
+[
+  {
+    "logical_key": "eco201-m1-l1-20261230",
+    "course_code": "ECO 201",
+    "module_position": 1,
+    "module_title": "Foundations and market analysis",
+    "lesson_position": 1,
+    "title": "Microeconomics and the economic problem",
+    "objective": "Distinguish microeconomics from macroeconomics and apply scarcity, choice and opportunity cost to Nigerian decisions.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Scarcity creates choice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Microeconomics studies the decisions of particular households, firms and markets. Macroeconomics examines totals for an economy, such as Nigeria’s national output, general price level or unemployment. The distinction concerns the question being asked, not the size of the example: a study of one Kano tomato market is microeconomic, while a study of food inflation across Nigeria is macroeconomic."
+      },
+      {
+        "type": "paragraph",
+        "text": "Scarcity means available resources cannot satisfy every want at once. A student with ₦8,000 for a week might spend ₦3,000 on transport and ₦5,000 on meals, or choose a cheaper commute to buy a textbook. The chosen plan is feasible only within the budget and time available. Opportunity cost is the value of the best alternative given up."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How economists frame a problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful analysis names the decision maker, the objective, the constraint and the alternatives. A small sachet-water producer may want higher profit but face limited machine hours, packaging and working capital. Economics does not assume that every person has identical preferences; it asks how choices respond when constraints or incentives change. Holding other relevant factors constant lets us isolate one relationship, such as how quantity demanded changes when price changes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Models simplify reality so that a question can be answered clearly. Their assumptions must be stated, and their conclusions apply only as far as those assumptions are reasonable. A household’s response to a fare increase may differ by location, income and access to buses. Microeconomic reasoning therefore combines a general principle with local evidence rather than treating one observation as a universal rule."
+      },
+      {
+        "type": "checkpoint",
+        "question": "A student uses ₦6,000 set aside for a textbook to pay for a weekend trip, the next-best alternative. What is the opportunity cost of the trip?",
+        "options": [
+          "The value of the textbook opportunity forgone",
+          "The student’s total income for the month",
+          "The sum of every activity the student considered",
+          "The amount of transport spending by all students"
+        ],
+        "correct_index": 0,
+        "explanation": "Opportunity cost is the value of the best forgone alternative, here the textbook use of the ₦6,000.",
+        "option_explanations": {
+          "0": "The textbook was the next-best feasible use of the money, so its value is the relevant forgone benefit.",
+          "1": "Monthly income is a budget fact, not the value of the best alternative sacrificed for this trip.",
+          "2": "Opportunity cost counts the best rejected option, not all rejected options added together.",
+          "3": "That is an aggregate market statistic and does not measure this student’s forgone choice."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Microeconomics explains individual and market choices under constraints. Scarcity requires selection, and opportunity cost identifies the best benefit sacrificed. Keep the decision maker and the scale of the question clear."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What does microeconomics study?",
+        "back": "Choices of households, firms and particular markets",
+        "tag": "focus"
+      },
+      {
+        "front": "Define opportunity cost.",
+        "back": "The value of the best alternative forgone",
+        "tag": "focus"
+      },
+      {
+        "front": "What does scarcity mean?",
+        "back": "Resources are insufficient to satisfy every want simultaneously",
+        "tag": "focus"
+      },
+      {
+        "front": "What does ceteris paribus hold fixed?",
+        "back": "Other relevant influences while one relationship is examined",
+        "tag": "focus"
+      },
+      {
+        "front": "Give a macroeconomic question.",
+        "back": "How Nigeria’s general price level changes",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m1-l2-20261230",
+    "course_code": "ECO 201",
+    "module_position": 1,
+    "module_title": "Foundations and market analysis",
+    "lesson_position": 2,
+    "title": "Demand, supply and market equilibrium",
+    "objective": "Derive market equilibrium from individual demand and supply and calculate a simple equilibrium.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Buyers and sellers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Demand is the quantity buyers are willing and able to purchase at each price during a stated period, other influences held constant. A desire without purchasing power is not effective demand. The law of demand says that, other things equal, a higher price usually brings a lower quantity demanded."
+      },
+      {
+        "type": "paragraph",
+        "text": "Supply records quantities sellers are willing and able to offer at different prices over the same period. The law of supply says quantity supplied generally rises with price because higher returns make additional production worthwhile. A baker who receives ₦1,200 rather than ₦900 per loaf may extend a shift, provided flour, power and labour are available. A supply schedule and its curve must use consistent units and time periods."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Finding the market-clearing outcome"
+      },
+      {
+        "type": "paragraph",
+        "text": "Market demand is the horizontal addition of individual buyers’ quantities at each price. If at ₦500 Amina wants two cups of yoghurt and Chidi wants three, their combined market demand is five cups, not five buyers. Market supply is aggregated in the same way across sellers. Equilibrium occurs where quantity demanded equals quantity supplied. Neither side has a reason, within the model, to change the transaction price at that point."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose weekly market demand for a crop is Qd = 100 − 2P and supply is Qs = 20 + 2P, with Q measured in baskets and P in hundreds of naira. Setting the quantities equal gives 100 − 2P = 20 + 2P, so 80 = 4P and P = 20, or ₦2,000 per basket. Substitution gives Q = 60 baskets."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Set Qd = Qs: 100 − 2P = 20 + 2P."
+          },
+          {
+            "text": "Solve 80 = 4P to get P = 20; substitution gives Q = 60 baskets."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "For Qd = 90 − 3P and Qs = 18 + 3P, where P is measured in hundreds of naira, what are equilibrium price and quantity?",
+        "options": [
+          "P = 9, Q = 63",
+          "P = 18, Q = 36",
+          "P = 12, Q = 54",
+          "P = 24, Q = 18"
+        ],
+        "correct_index": 2,
+        "explanation": "Equating gives 72 = 6P, so P = 12 and either equation gives Q = 54.",
+        "option_explanations": {
+          "0": "At P = 9 demand is 63 but supply is 45, so the market is not clearing.",
+          "1": "P = 18 results from dividing 72 by 4 instead of the correct coefficient sum, 6.",
+          "2": "90 − 3P = 18 + 3P gives P = 12; substituting yields 54 units.",
+          "3": "At P = 24 supply is 90 and demand is 18; the two quantities differ substantially."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Demand describes buyers’ planned purchases and supply describes sellers’ planned sales. Their market totals intersect at equilibrium. A shortage puts upward pressure on price; a surplus puts downward pressure on it."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is effective demand?",
+        "back": "Willingness and ability to buy at a stated price",
+        "tag": "focus"
+      },
+      {
+        "front": "How is market demand aggregated?",
+        "back": "Add buyers’ quantities at each price",
+        "tag": "focus"
+      },
+      {
+        "front": "What defines equilibrium?",
+        "back": "Quantity demanded equals quantity supplied",
+        "tag": "focus"
+      },
+      {
+        "front": "What does a surplus tend to do to price?",
+        "back": "Put downward pressure on price",
+        "tag": "focus"
+      },
+      {
+        "front": "What is a shortage?",
+        "back": "Quantity demanded exceeds quantity supplied",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m1-l3-20261230",
+    "course_code": "ECO 201",
+    "module_position": 1,
+    "module_title": "Foundations and market analysis",
+    "lesson_position": 3,
+    "title": "Shifts, curve shapes and partial equilibrium",
+    "objective": "Distinguish movement along a curve from a shift and interpret partial equilibrium in context.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A price change or a new condition?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A change in a good’s own price changes quantity demanded and produces movement along a demand curve. A change in income, tastes, population, expectations or the price of a related good changes demand itself and shifts the curve. If the price of garri rises, a household moves to a smaller quantity along its existing demand curve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Supply shifts when production conditions change, including input prices, technology, taxes, weather, seller numbers or expectations. A fall in diesel costs can shift the supply curve for transported vegetables right. The resulting equilibrium usually has a lower price and greater quantity, if demand stays fixed. A flood that damages farms shifts supply left; the new price tends to rise while market quantity falls. These conclusions describe changes in equilibrium, not the direction of every individual seller’s sales."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Shapes and the scope of analysis"
+      },
+      {
+        "type": "paragraph",
+        "text": "Demand curves are commonly drawn downward sloping and supply curves upward sloping. These shapes summarize a usual response, not an unbreakable law for every good and circumstance. A perfectly vertical curve represents a quantity that does not respond to price over the range considered; a horizontal curve represents willingness to trade at one price. The flatter a curve, the larger the quantity response to a given price change, all else equal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Partial equilibrium studies one market while treating influences outside it as fixed. An analyst may examine onions in Bodija market while holding household income and other food prices constant. This is useful for tracing a specific shock, but it does not claim that linked markets are irrelevant forever. If onion prices rise, buyers may switch to tomatoes, so a later analysis could include both markets."
+      },
+      {
+        "type": "checkpoint",
+        "question": "A new cold-storage facility reduces spoilage for fish sellers in Makurdi. With demand unchanged, which diagram change and equilibrium result are most likely?",
+        "options": [
+          "Demand shifts right; price and quantity both rise",
+          "Supply shifts right; equilibrium price falls and quantity rises",
+          "Movement upward along supply; price falls and quantity contracts",
+          "Supply shifts left; price falls while quantity rises"
+        ],
+        "correct_index": 1,
+        "explanation": "Lower spoilage reduces per-unit production costs, increasing supply at each price.",
+        "option_explanations": {
+          "0": "Storage changes sellers’ production conditions, not buyers’ demand; a demand increase would raise both outcomes.",
+          "1": "The facility makes more fish saleable at every price; a rightward supply shift lowers price and raises equilibrium quantity.",
+          "2": "A movement along supply requires a price change; the stated cost improvement shifts the curve instead.",
+          "3": "A leftward supply shift would normally raise price and reduce quantity, opposite to this cost reduction."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Own-price changes move a point along a curve; other determinants shift the curve. Partial equilibrium isolates one market for analysis and requires explicit assumptions about conditions held fixed."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What creates movement along demand?",
+        "back": "A change in the good’s own price",
+        "tag": "focus"
+      },
+      {
+        "front": "What can shift supply right?",
+        "back": "Lower input cost or better production technology",
+        "tag": "focus"
+      },
+      {
+        "front": "What is partial equilibrium?",
+        "back": "Analysis of one market with other influences held fixed",
+        "tag": "focus"
+      },
+      {
+        "front": "What does a vertical curve indicate?",
+        "back": "Quantity is unresponsive to price over the range",
+        "tag": "focus"
+      },
+      {
+        "front": "What is a demand shifter?",
+        "back": "Income, tastes, population, expectations or related-good prices",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m2-l1-20261230",
+    "course_code": "ECO 201",
+    "module_position": 2,
+    "module_title": "Elasticity and market adjustment",
+    "lesson_position": 1,
+    "title": "Price elasticity of demand",
+    "objective": "Calculate and interpret price elasticity of demand and connect it to total revenue.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Measuring responsiveness"
+      },
+      {
+        "type": "paragraph",
+        "text": "Price elasticity of demand measures how strongly quantity demanded responds proportionally to a change in the good’s own price. It is calculated as percentage change in quantity demanded divided by percentage change in price. Because price and quantity usually move in opposite directions, the signed elasticity is often negative. Economists commonly classify demand using its absolute value so that the comparison is easier to read."
+      },
+      {
+        "type": "paragraph",
+        "text": "If a bus fare rises by 10 percent and rides fall by 5 percent, elasticity is −5/10 = −0.5, or 0.5 in absolute value. Demand is inelastic over that range: quantity changes by a smaller percentage than price. If rides instead fell by 15 percent, the absolute elasticity would be 1.5 and demand would be elastic. A value of exactly one is unit elastic."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Revenue and practical use"
+      },
+      {
+        "type": "paragraph",
+        "text": "Total revenue equals price multiplied by quantity sold. With inelastic demand, a price increase tends to raise total revenue because the percentage loss of sales is smaller than the percentage gain in price. For example, a 10 percent fare increase with a 5 percent decline in rides usually raises revenue. With elastic demand, the sales loss is proportionately larger, so a price rise tends to reduce revenue."
+      },
+      {
+        "type": "paragraph",
+        "text": "Elasticity depends on available substitutes, the share of income spent, time to adjust and whether the item is a necessity. A household may have few immediate alternatives when the price of cooking gas rises this week, but may switch fuel or equipment over a longer period."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "A fare rises 10% and rides fall 5%; calculate Ed = %ΔQ/%ΔP = −5/10."
+          },
+          {
+            "text": "The signed result is −0.5, so absolute elasticity is 0.5 and demand is inelastic over this interval."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "The price of a snack increases by 8 percent and weekly quantity sold falls by 12 percent. What is the absolute price elasticity and classification?",
+        "options": [
+          "1.0, unit elastic",
+          "0.67, inelastic",
+          "0.5, inelastic",
+          "1.5, elastic"
+        ],
+        "correct_index": 3,
+        "explanation": "The absolute ratio is 12 percent divided by 8 percent, which equals 1.5.",
+        "option_explanations": {
+          "0": "Unit elasticity requires equal percentage changes; 12 percent and 8 percent are not equal.",
+          "1": "This reverses the percentage ratio, calculating 8/12 instead of quantity change over price change.",
+          "2": "Dividing the 8 percent price change by a mistaken 16 percent quantity figure produces this unrelated value.",
+          "3": "The quantity response is 12/8 = 1.5, greater than one, so demand is elastic."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Divide the percentage quantity response by the percentage price response. Use the absolute value for elastic, inelastic or unit classifications, then connect that classification to the likely direction of total revenue."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Define price elasticity of demand.",
+        "back": "Percentage change in quantity demanded divided by percentage change in price",
+        "tag": "focus"
+      },
+      {
+        "front": "What does absolute elasticity above one mean?",
+        "back": "Demand is elastic",
+        "tag": "focus"
+      },
+      {
+        "front": "When does a price rise tend to raise revenue?",
+        "back": "When demand is inelastic",
+        "tag": "focus"
+      },
+      {
+        "front": "Why can demand be more elastic over time?",
+        "back": "Buyers have longer to find substitutes",
+        "tag": "focus"
+      },
+      {
+        "front": "What is unit elasticity?",
+        "back": "Equal percentage changes in price and quantity",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m2-l2-20261230",
+    "course_code": "ECO 201",
+    "module_position": 2,
+    "module_title": "Elasticity and market adjustment",
+    "lesson_position": 2,
+    "title": "Arc, point, income and cross elasticity",
+    "objective": "Use midpoint arc elasticity and interpret point, income and cross elasticities.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Choosing the calculation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Point elasticity measures responsiveness at a particular point on a demand function. For Q = 120 − 4P, the derivative dQ/dP is −4. At P = 15, quantity is 60, so point elasticity is (dQ/dP)(P/Q) = −4(15/60) = −1. The result is unit elastic at that point. The derivative captures a small change around the specified price, so report the point used."
+      },
+      {
+        "type": "paragraph",
+        "text": "Arc elasticity measures a finite movement between two observations. The midpoint formula divides the change in quantity by average quantity, then divides by the change in price over average price. For a price change from ₦100 to ₦120 and quantity from 50 to 40, percentage quantity change is −10/45 and percentage price change is 20/110; their ratio is about −1.22."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Income and related goods"
+      },
+      {
+        "type": "paragraph",
+        "text": "Income elasticity is percentage change in quantity demanded divided by percentage change in income. A positive value identifies a normal good; a negative value identifies an inferior good over the range studied. A value above one suggests a luxury response in the conventional classification, while a value between zero and one suggests a necessity response."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cross elasticity compares the percentage change in demand for good X with the percentage change in the price of good Y. A positive result is evidence that X and Y are substitutes: a rise in the price of tea may increase demand for coffee. A negative result indicates complements, such as printers and ink. A result near zero suggests little relationship in that setting."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "For Q = 120 − 4P at P = 15, Q = 60 and dQ/dP = −4."
+          },
+          {
+            "text": "Point elasticity is −4(15/60) = −1, which is unit elastic at that price."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "When income rises 4 percent, quantity demanded of a good falls 2 percent. Which interpretation follows?",
+        "options": [
+          "Income elasticity is 0.5; the good is normal",
+          "Income elasticity is 2; the good is a luxury",
+          "Income elasticity is −0.5; the good is inferior over this range",
+          "Income elasticity is −2; the good is a complement"
+        ],
+        "correct_index": 2,
+        "explanation": "The ratio is −2/4 = −0.5, and a negative income elasticity indicates an inferior good.",
+        "option_explanations": {
+          "0": "The magnitude is 0.5, but the negative sign matters and rules out a normal-good interpretation.",
+          "1": "The ratio was inverted and its sign ignored; luxury classification is not supported by these data.",
+          "2": "Quantity falls while income rises, giving −0.5; this negative sign identifies an inferior good in the observed range.",
+          "3": "The ratio is −0.5 rather than −2, and complementarity is assessed with cross elasticity, not income elasticity."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use point elasticity for a local derivative and midpoint arc elasticity for a finite price interval. Income elasticity classifies demand responses to income; cross elasticity reveals whether two goods tend to substitute or complement one another."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is point elasticity?",
+        "back": "Responsiveness at a specified point on a demand function",
+        "tag": "focus"
+      },
+      {
+        "front": "Why use the midpoint formula?",
+        "back": "It gives the same arc magnitude in either direction",
+        "tag": "focus"
+      },
+      {
+        "front": "What sign indicates an inferior good?",
+        "back": "Negative income elasticity",
+        "tag": "focus"
+      },
+      {
+        "front": "What does positive cross elasticity suggest?",
+        "back": "The goods are substitutes",
+        "tag": "focus"
+      },
+      {
+        "front": "What sign is expected for complements?",
+        "back": "Negative cross elasticity",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m2-l3-20261230",
+    "course_code": "ECO 201",
+    "module_position": 2,
+    "module_title": "Elasticity and market adjustment",
+    "lesson_position": 3,
+    "title": "Cobweb analysis and price control",
+    "objective": "Explain lagged supply adjustment in a cobweb model and assess price ceilings and floors.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Production with a time lag"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cobweb analysis describes markets where producers choose output using a price observed earlier, while demand responds to the current price. This lag can occur in farming: a rice grower in Kebbi decides how much to plant after seeing last season’s price, but the crop reaches the market months later."
+      },
+      {
+        "type": "paragraph",
+        "text": "The pattern depends on the relative slopes of supply and demand, alongside expectations and the length of the production delay. A convergent cobweb has successively smaller price swings; a divergent one has larger swings; an equal-amplitude pattern repeats the same range. The diagram’s slope comparison determines the pattern, so do not claim that every seasonal crop market must converge."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Legal price limits"
+      },
+      {
+        "type": "paragraph",
+        "text": "A binding price ceiling is a legal maximum set below the market-clearing price. It makes the posted price affordable for some buyers but creates excess demand when quantity demanded exceeds quantity supplied. A rent cap below equilibrium can lead to queues, informal payments, reduced maintenance or fewer rental units offered."
+      },
+      {
+        "type": "paragraph",
+        "text": "A binding price floor sits above equilibrium. It creates excess supply because sellers want to offer more than buyers want to purchase at that price. A guaranteed farm-gate price can support producers, but authorities may need to buy, store or dispose of the surplus. A subsidy or targeted transfer can protect vulnerable households without fixing every market price, though each instrument has budget and implementation costs."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "At a controlled rent, suppose households demand 90 rooms while landlords offer 65."
+          },
+          {
+            "text": "Shortage = Qd − Qs = 90 − 65 = 25 rooms; queues or other rationing may follow."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A binding ceiling holds a staple’s market price below equilibrium. If no rationing policy is added, what immediate imbalance does the basic model predict?",
+        "options": [
+          "Quantity demanded exceeds quantity supplied",
+          "Quantity supplied exceeds quantity demanded",
+          "Both quantities become zero",
+          "The supply curve shifts right automatically"
+        ],
+        "correct_index": 0,
+        "explanation": "At the lower controlled price, buyers plan to purchase more than sellers plan to provide.",
+        "option_explanations": {
+          "0": "A price below the clearing level raises quantity demanded and lowers quantity supplied, producing a shortage.",
+          "1": "That is the usual effect of a binding floor above equilibrium, not a ceiling below it.",
+          "2": "A ceiling changes the allowed price; it does not eliminate all willingness to buy and sell.",
+          "3": "A legal maximum does not itself lower production costs or shift the supply curve."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cobweb cycles arise when production decisions respond to earlier prices. A binding ceiling creates shortage, while a binding floor creates surplus. Policy analysis should trace both intended affordability or income effects and the resulting adjustment."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Why can farming create a cobweb?",
+        "back": "Output is chosen before the future selling price is known",
+        "tag": "focus"
+      },
+      {
+        "front": "What makes a ceiling binding?",
+        "back": "It is below the equilibrium price",
+        "tag": "focus"
+      },
+      {
+        "front": "What does a binding ceiling create?",
+        "back": "Excess demand or shortage",
+        "tag": "focus"
+      },
+      {
+        "front": "Where is a binding floor set?",
+        "back": "Above equilibrium",
+        "tag": "focus"
+      },
+      {
+        "front": "What determines cobweb stability?",
+        "back": "Relative supply and demand responsiveness",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m3-l1-20261230",
+    "course_code": "ECO 201",
+    "module_position": 3,
+    "module_title": "Consumer behaviour",
+    "lesson_position": 1,
+    "title": "Cardinal utility and marginal choice",
+    "objective": "Apply total and marginal utility to a consumer’s allocation of a limited budget.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Utility as a decision aid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cardinal utility treats satisfaction as if it can be assigned numerical units. These units are not physical measurements; they help illustrate how a consumer compares alternatives. Total utility is satisfaction from all units consumed, while marginal utility is the extra satisfaction from one additional unit. If a student’s first meat pie adds 20 utility units and the second adds 12, total utility rises from 20 to 32 while marginal utility falls from 20 to 12."
+      },
+      {
+        "type": "paragraph",
+        "text": "The law of diminishing marginal utility says that, with other conditions fixed, additional units of a good eventually provide smaller extra satisfaction. A person returning from class may value the first cold sachet of water greatly, while a fourth adds little. This does not say total utility must fall immediately: as long as marginal utility remains positive, total utility still increases, only at a slower rate."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spending the last naira well"
+      },
+      {
+        "type": "paragraph",
+        "text": "A consumer with limited income allocates spending so that the marginal utility per naira is balanced across goods, subject to available choices. If a snack provides 18 utility units at ₦300, its marginal utility per naira is 0.06 units. A drink giving 12 extra units at ₦200 also yields 0.06."
+      },
+      {
+        "type": "paragraph",
+        "text": "For two goods X and Y, the interior rule is MUx/Px = MUy/Py. It is equivalent to MUx/MUy = Px/Py when marginal utilities are positive. The rule does not mean the consumer buys equal quantities or spends the same amount on each item. Prices, tastes and diminishing marginal utility together determine the chosen bundle."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Utility from three meals is 32 units and from four is 39."
+          },
+          {
+            "text": "Marginal utility of the fourth meal is ΔTU = 39 − 32 = 7 units."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A bun adds 15 utility units and costs ₦300; a drink adds 12 units and costs ₦200. Which gives greater marginal utility per naira?",
+        "options": [
+          "The bun, because its total marginal utility is larger",
+          "The bun, at 0.06 units per naira",
+          "They are equal because both yield positive utility",
+          "The drink, at 0.06 units per naira"
+        ],
+        "correct_index": 3,
+        "explanation": "The bun ratio is 15/300 = 0.05; the drink ratio is 12/200 = 0.06.",
+        "option_explanations": {
+          "0": "The bun gives more utility per unit, but it also costs more; divide by price to compare value.",
+          "1": "Fifteen divided by 300 equals 0.05, not 0.06; the price must be included.",
+          "2": "Positive utility does not imply equal utility per naira; their ratios differ.",
+          "3": "Twelve divided by 200 is 0.06, above the bun’s 0.05 units per naira."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Total utility sums satisfaction; marginal utility is the change from one more unit. Diminishing marginal utility helps explain why consumers spread limited spending until marginal benefit per naira is balanced."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is marginal utility?",
+        "back": "The extra satisfaction from one additional unit",
+        "tag": "focus"
+      },
+      {
+        "front": "When does total utility rise?",
+        "back": "When marginal utility is positive",
+        "tag": "focus"
+      },
+      {
+        "front": "State the two-good spending rule.",
+        "back": "MUx/Px = MUy/Py at an interior choice",
+        "tag": "focus"
+      },
+      {
+        "front": "What happens at satiation?",
+        "back": "Marginal utility reaches zero",
+        "tag": "focus"
+      },
+      {
+        "front": "Why compare utility per naira?",
+        "back": "It accounts for the different prices of goods",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m3-l2-20261230",
+    "course_code": "ECO 201",
+    "module_position": 3,
+    "module_title": "Consumer behaviour",
+    "lesson_position": 2,
+    "title": "Ordinal choice, budgets and indifference curves",
+    "objective": "Interpret budget lines and indifference curves using ordinal preference assumptions.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ranking bundles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ordinal utility ranks bundles without claiming that satisfaction can be measured in exact units. A consumer may prefer bundle A to B, or regard them as equally preferred, without saying how many units of happiness separate them. Indifference curves join combinations of two goods that provide the same ranked satisfaction. A curve farther from the origin represents a preferred bundle when both goods are desirable and preferences are well behaved."
+      },
+      {
+        "type": "paragraph",
+        "text": "A standard indifference curve slopes downward: if the consumer receives more of one good while remaining equally satisfied, some amount of the other must be surrendered. Curves do not cross under consistent preferences, because crossing would imply contradictory rankings. They are usually convex to the origin, reflecting a diminishing marginal rate of substitution."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The affordable set"
+      },
+      {
+        "type": "paragraph",
+        "text": "A budget line shows bundles that exhaust income at given prices. With income M, prices Px and Py, the equation is PxX + PyY = M. For M = ₦6,000, rice at ₦1,000 per bag and beans at ₦500 per measure, the intercepts are six bags of rice or twelve measures of beans. The slope is −Px/Py = −2 measures of beans for each additional rice bag, expressing the market trade-off."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bundles below the line are affordable but leave some income unspent; bundles above it cannot be purchased with the stated budget. An increase in income shifts the line outward without changing its slope if prices remain fixed. A rise in the price of rice pivots the rice intercept inward while leaving the beans intercept unchanged."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Income is ₦12,000, Px = ₦2,000, and Py = ₦1,000."
+          },
+          {
+            "text": "The intercepts are 6 units of X and 12 of Y; with X horizontal, slope is −Px/Py = −2."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "Income is ₦4,000, rice costs ₦800 per bag and beans cost ₦400 per measure. What is the rice intercept of the budget line?",
+        "options": [
+          "Ten bags",
+          "Five bags",
+          "Four bags",
+          "Eight bags"
+        ],
+        "correct_index": 1,
+        "explanation": "If all income goes to rice, ₦4,000 divided by ₦800 buys five bags.",
+        "option_explanations": {
+          "0": "Ten is the beans intercept, found by dividing income by ₦400 per measure.",
+          "1": "The intercept is M/Px = 4,000/800 = 5 bags.",
+          "2": "Four would result from incorrectly treating the rice price as ₦1,000.",
+          "3": "Eight comes from dividing by ₦500, a price not given for rice."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Indifference curves rank bundles and the budget line marks affordability. Their slope and curvature describe willingness to trade, while prices set the feasible market trade-off."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What does an indifference curve show?",
+        "back": "Bundles ranked equally by the consumer",
+        "tag": "focus"
+      },
+      {
+        "front": "What is the budget equation?",
+        "back": "PxX + PyY = M",
+        "tag": "focus"
+      },
+      {
+        "front": "What does higher income do to the budget line?",
+        "back": "Shifts it outward if prices are unchanged",
+        "tag": "focus"
+      },
+      {
+        "front": "What is the budget-line slope?",
+        "back": "−Px/Py",
+        "tag": "focus"
+      },
+      {
+        "front": "Why are standard curves convex?",
+        "back": "Marginal willingness to substitute diminishes",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m3-l3-20261230",
+    "course_code": "ECO 201",
+    "module_position": 3,
+    "module_title": "Consumer behaviour",
+    "lesson_position": 3,
+    "title": "Consumer equilibrium and partial derivatives",
+    "objective": "Use marginal conditions and partial derivatives to identify consumer equilibrium.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Tangency and the price ratio"
+      },
+      {
+        "type": "paragraph",
+        "text": "At an interior consumer optimum, the indifference curve is tangent to the budget line. The marginal rate of substitution equals the relative price ratio: MRSxy = Px/Py when MRS is defined as the amount of Y the consumer is willing to surrender for one more X. This equality means the consumer’s own willingness to trade matches the terms offered by the market."
+      },
+      {
+        "type": "paragraph",
+        "text": "With a differentiable utility function U(X,Y), marginal utilities are partial derivatives: MUx = ∂U/∂X and MUy = ∂U/∂Y. For U = XY, MUx = Y and MUy = X. The MRS is MUx/MUy = Y/X."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Checking the candidate"
+      },
+      {
+        "type": "paragraph",
+        "text": "A tangency candidate must also satisfy the budget and represent a maximum rather than a minimum. Convex preferences usually provide the needed shape condition. The marginal utility per naira rule, MUx/Px = MUy/Py, expresses the same interior balance. At a corner solution, the consumer buys only one good or reaches a boundary, so equality need not hold; compare attainable alternatives instead."
+      },
+      {
+        "type": "paragraph",
+        "text": "Partial derivatives isolate the effect of changing one quantity while holding the other fixed. In U = X²Y, ∂U/∂X = 2XY and ∂U/∂Y = X². At X = 2 and Y = 3, these are 12 and 4. The numbers describe local marginal utility at that bundle, not total utility or a market price. A careful calculation labels each derivative and then applies the appropriate budget condition."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "For U = XY, MUx = Y and MUy = X. At X = 3, Y = 6, these are 6 and 3."
+          },
+          {
+            "text": "With Px = ₦2,000 and Py = ₦1,000, MUx/Px = MUy/Py = 0.003 utility units per naira."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "For U = XY, what is ∂U/∂X at X = 4 and Y = 5?",
+        "options": [
+          "4",
+          "5",
+          "20",
+          "9"
+        ],
+        "correct_index": 1,
+        "explanation": "Holding Y constant, the partial derivative is MUx = Y = 5.",
+        "option_explanations": {
+          "0": "Four is the value of X; it is not the marginal utility with respect to X.",
+          "1": "Differentiating XY with respect to X while holding Y fixed leaves Y, which equals 5.",
+          "2": "Twenty is total utility XY, not the partial derivative.",
+          "3": "Nine adds X and Y, an operation with no role in this derivative."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use partial derivatives to obtain marginal utilities, then compare their ratio with the price ratio. Confirm the budget constraint and examine corner choices when a tangency is unavailable."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is MUx in calculus notation?",
+        "back": "∂U/∂X",
+        "tag": "focus"
+      },
+      {
+        "front": "What equality holds at an interior optimum?",
+        "back": "MRSxy = Px/Py",
+        "tag": "focus"
+      },
+      {
+        "front": "What does a partial derivative hold fixed?",
+        "back": "The other choice variable",
+        "tag": "focus"
+      },
+      {
+        "front": "When can tangency fail?",
+        "back": "At a corner solution",
+        "tag": "focus"
+      },
+      {
+        "front": "For U = XY, what is MUy?",
+        "back": "X",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m3-l4-20261230",
+    "course_code": "ECO 201",
+    "module_position": 3,
+    "module_title": "Consumer behaviour",
+    "lesson_position": 4,
+    "title": "Consumer surplus and price effects",
+    "objective": "Calculate consumer surplus and separate income and substitution effects of a price change.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Benefit above the payment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consumer surplus is the difference between what buyers are willing to pay and what they actually pay, summed across units purchased. On a demand graph it is the area below the demand curve and above the market price, up to quantity traded. Suppose a straight-line demand curve intercepts the price axis at ₦2,000 and market price is ₦1,200."
+      },
+      {
+        "type": "paragraph",
+        "text": "The calculation assumes the curve represents willingness to pay and that price is the same for all units. A market transaction price does not mean every consumer values the good equally. Some buyers would have paid more, and the gap forms their surplus. A policy that lowers a price can increase consumer surplus for buyers who continue purchasing, although shortages or quality changes may alter the final benefit."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why a price change alters a bundle"
+      },
+      {
+        "type": "paragraph",
+        "text": "When the price of one good falls, the consumer responds through a substitution effect and an income effect. The substitution effect reflects the changed relative price: the now cheaper good is chosen in place of alternatives. The income effect reflects the increase in real purchasing power, because the same money can buy more."
+      },
+      {
+        "type": "paragraph",
+        "text": "For an inferior good, the income effect works against the substitution effect, though the total response ordinarily still follows the law of demand. A sufficiently strong adverse income effect could theoretically create a Giffen case, but it is rare and requires stringent conditions. In a Nigerian household budget, a drop in the price of a staple can free funds for other foods; observed purchases combine both channels."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "A linear demand curve has choke price ₦3,000; market price is ₦2,000 and Q = 120."
+          },
+          {
+            "text": "Consumer surplus = ½ × 120 × (3,000 − 2,000) = ₦60,000."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A straight demand curve has a choke price of ₦1,500. At a market price of ₦1,000, 80 units sell. What is consumer surplus?",
+        "options": [
+          "₦80,000",
+          "₦40,000",
+          "₦60,000",
+          "₦20,000"
+        ],
+        "correct_index": 3,
+        "explanation": "The triangle area is ½ × 80 × (₦1,500 − ₦1,000) = ₦20,000.",
+        "option_explanations": {
+          "0": "This doubles the rectangle-based amount and has no geometric basis.",
+          "1": "Multiplying the full rectangle 80 × ₦500 gives ₦40,000, but surplus is triangular, so this overstates it.",
+          "2": "This does not follow the triangle formula and overstates the area by using the wrong height.",
+          "3": "Half of 80 multiplied by the ₦500 height is ₦20,000; this is the correct triangle area."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consumer surplus measures willingness to pay above the transaction price. A price change also changes relative prices and real purchasing power, producing substitution and income effects."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "How is triangular consumer surplus found?",
+        "back": "One half times quantity times the vertical price gap",
+        "tag": "focus"
+      },
+      {
+        "front": "What does substitution effect capture?",
+        "back": "Response to a changed relative price",
+        "tag": "focus"
+      },
+      {
+        "front": "What does income effect capture?",
+        "back": "Response to changed real purchasing power",
+        "tag": "focus"
+      },
+      {
+        "front": "Which way does the normal-good income effect go after a price fall?",
+        "back": "It raises quantity demanded",
+        "tag": "focus"
+      },
+      {
+        "front": "Where is surplus on a demand graph?",
+        "back": "Below demand and above market price",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m4-l1-20261230",
+    "course_code": "ECO 201",
+    "module_position": 4,
+    "module_title": "Production and technology",
+    "lesson_position": 1,
+    "title": "Production decisions in a Nigerian firm",
+    "objective": "Describe how firms combine inputs to produce output and distinguish technical from economic efficiency.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Inputs become output"
+      },
+      {
+        "type": "paragraph",
+        "text": "Production is the transformation of inputs into goods or services. A firm combines labour, land, capital and entrepreneurship using a particular technology. A small cassava processor in Oyo may use workers to peel roots, a grater, water and electricity to produce gari. Its production function records the maximum output possible from specified quantities of inputs under the current technology and management."
+      },
+      {
+        "type": "paragraph",
+        "text": "A production function is often written Q = f(L,K), where Q is output, L is labour and K is capital. The notation does not say that labour alone causes output; it summarizes their joint relationship while other factors are held fixed. If four workers and one grater produce 80 bags a week, that observation identifies one input combination, not the whole function."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Efficiency and decisions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Technical efficiency means producing the greatest feasible output from a given input bundle, or using the least inputs for a target output. Economic efficiency adds input prices: among technically feasible methods, the firm seeks the least-cost combination. A machine that saves labour may be technically attractive but uneconomic if its purchase and fuel costs exceed the wage savings."
+      },
+      {
+        "type": "paragraph",
+        "text": "Managers can use a production function to estimate how output changes when an input changes, plan staffing, and assess whether equipment is underused. A rise from 80 to 104 bags after adding a fifth worker means the marginal product of that worker is 24 bags, provided other inputs stayed fixed."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "A workshop produces 240 desks with 8 workers and 282 with 9, holding machines fixed."
+          },
+          {
+            "text": "The ninth worker’s marginal product is ΔQ/ΔL = (282 − 240)/(9 − 8) = 42 desks."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A processor keeps equipment and weekly hours fixed, then adds a worker and output rises from 80 to 104 bags. What is the worker’s marginal product in this comparison?",
+        "options": [
+          "24 bags",
+          "80 bags",
+          "104 bags",
+          "184 bags"
+        ],
+        "correct_index": 0,
+        "explanation": "The extra output is 104 − 80 = 24 bags.",
+        "option_explanations": {
+          "0": "Marginal product is the change in output, 24 bags, when labour rises by one worker with other inputs fixed.",
+          "1": "Eighty bags is the original total output, not the increase caused by the additional worker.",
+          "2": "One hundred four is the new total output; subtract the initial 80 to find the marginal product.",
+          "3": "Adding the two output totals counts the initial production twice rather than measuring change."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "A production function links input combinations to feasible output. Distinguish technical feasibility from least-cost choice, and attribute output changes only to inputs that actually changed."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What does Q = f(L,K) represent?",
+        "back": "Output as a function of labour and capital",
+        "tag": "focus"
+      },
+      {
+        "front": "Define technical efficiency.",
+        "back": "Maximum output from given inputs or minimum inputs for a target",
+        "tag": "focus"
+      },
+      {
+        "front": "What is marginal product?",
+        "back": "Change in output from an additional input unit",
+        "tag": "focus"
+      },
+      {
+        "front": "What else matters for economic efficiency?",
+        "back": "Input prices and production cost",
+        "tag": "focus"
+      },
+      {
+        "front": "Why record the technology?",
+        "back": "It affects what output an input bundle can produce",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m4-l2-20261230",
+    "course_code": "ECO 201",
+    "module_position": 4,
+    "module_title": "Production and technology",
+    "lesson_position": 2,
+    "title": "Production functions and time horizons",
+    "objective": "Explain fixed and variable inputs in the short run and long run.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The time horizon changes the choice"
+      },
+      {
+        "type": "paragraph",
+        "text": "The short run is a period in which at least one input is fixed; it is defined by the firm’s ability to adjust, not by a universal number of months. A poultry farm may vary feed and workers this week but cannot quickly enlarge its housing. In the long run all inputs can be changed, including buildings and major equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "With capital fixed, adding labour moves the firm along a short-run production schedule. Total product is total output, average product is output per worker, and marginal product is the extra output from one more worker. If a bakery produces 300 loaves with six workers, average product is 50 loaves per worker. If a seventh worker raises production to 342 loaves, that worker’s marginal product is 42 loaves."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use the right comparison"
+      },
+      {
+        "type": "paragraph",
+        "text": "A long-run production function compares choices where labour and capital can both vary. It supports planning questions such as whether to install a larger mill or retain a smaller one. A short-run decision asks whether to add a shift to existing equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "The terms should be tied to a production process. For a mobile food vendor, a cart might be fixed over a day but replaceable over a year. For an airline, aircraft are fixed in a short scheduling period and variable over a fleet-planning horizon. Separating horizons prevents the mistaken claim that a factor is permanently fixed."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Output rises from 90 to 130 units when labour rises from 4 to 6 workers and capital stays fixed."
+          },
+          {
+            "text": "Average marginal product over this interval is ΔQ/ΔL = 40/2 = 20 units per added worker."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A bakery can hire workers today but cannot enlarge its oven until next year. Which statement describes its current production period?",
+        "options": [
+          "The long run, because output is measured weekly",
+          "The long run, because labour can change",
+          "The short run, because at least one input is fixed",
+          "The short run only if every input is fixed"
+        ],
+        "correct_index": 2,
+        "explanation": "A fixed oven makes this a short-run decision even though labour can vary.",
+        "option_explanations": {
+          "0": "The unit of output measurement does not determine the economic time horizon.",
+          "1": "The ability to vary labour alone does not make all inputs adjustable.",
+          "2": "The oven is fixed in the stated period, meeting the definition of the short run.",
+          "3": "Short run requires at least one fixed input, not that all inputs are fixed."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Short run means at least one input cannot adjust; long run allows every input to vary. Identify the firm’s actual adjustment possibilities before labelling a decision."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "How is short run defined?",
+        "back": "At least one input is fixed",
+        "tag": "focus"
+      },
+      {
+        "front": "How is long run defined?",
+        "back": "All inputs can be varied",
+        "tag": "focus"
+      },
+      {
+        "front": "How is average product calculated?",
+        "back": "Total output divided by units of the input",
+        "tag": "focus"
+      },
+      {
+        "front": "How is marginal product calculated?",
+        "back": "Change in output divided by change in input",
+        "tag": "focus"
+      },
+      {
+        "front": "Does short run mean a fixed number of months?",
+        "back": "No; it depends on adjustment possibilities",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m4-l3-20261230",
+    "course_code": "ECO 201",
+    "module_position": 4,
+    "module_title": "Production and technology",
+    "lesson_position": 3,
+    "title": "Variable proportions and diminishing returns",
+    "objective": "Calculate product measures and explain diminishing marginal returns with a fixed input.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Adding a variable factor"
+      },
+      {
+        "type": "paragraph",
+        "text": "The law of variable proportions examines what happens when a firm varies one input while at least one other input remains fixed. At first, extra workers may improve specialization and raise marginal product. Later, a crowded workshop or limited machine capacity can make each additional worker add less output. The law concerns a short-run input adjustment and does not claim that total output must immediately decline."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose a maize mill with one fixed machine produces 100 sacks with two operators, 155 with three, and 195 with four. The marginal products are 55 sacks for the third operator and 40 for the fourth. Total product continues to rise, but marginal product has diminished. If a fifth operator raises production only to 220, marginal product falls to 25."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Reading the product curves"
+      },
+      {
+        "type": "paragraph",
+        "text": "Average product is total product divided by the number of variable-input units. With four operators producing 195 sacks, average product is 48.75 sacks per operator. Marginal product crosses average product at average product’s maximum: when the marginal addition exceeds the current average, the average rises; when it falls below, the average declines."
+      },
+      {
+        "type": "paragraph",
+        "text": "Diminishing marginal returns begin when marginal product starts falling, not necessarily when total product reaches a maximum. Negative marginal product means adding an input reduces total output, perhaps because workers obstruct one another. A firm normally avoids that range. Better equipment or work organization can shift the production schedule and delay diminishing returns, but merely adding labour to a fixed machine cannot remove the capacity constraint indefinitely."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "With land fixed, harvest increases from 420 to 455 tonnes when workers rise from 14 to 15."
+          },
+          {
+            "text": "Marginal product of the fifteenth worker is 455 − 420 = 35 tonnes."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "Total product rises from 195 sacks with four operators to 220 with five. What is the fifth operator’s marginal product?",
+        "options": [
+          "25 sacks",
+          "44 sacks",
+          "195 sacks",
+          "415 sacks"
+        ],
+        "correct_index": 0,
+        "explanation": "Marginal product is 220 − 195 = 25 sacks.",
+        "option_explanations": {
+          "0": "The fifth operator adds 25 sacks to total output, so this is the marginal product.",
+          "1": "Forty-four is the new average product, 220/5, not the extra output from worker five.",
+          "2": "One hundred ninety-five sacks is the previous total, not the increment.",
+          "3": "Adding totals 195 and 220 is not how a change in output is calculated."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "With a fixed factor, marginal product may eventually diminish as a variable input expands. Total output can still rise, and averages must be calculated separately from marginal changes."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is variable proportions analysis?",
+        "back": "Vary one input while another remains fixed",
+        "tag": "focus"
+      },
+      {
+        "front": "When do diminishing returns begin?",
+        "back": "When marginal product begins to fall",
+        "tag": "focus"
+      },
+      {
+        "front": "What is average product?",
+        "back": "Total product per unit of input",
+        "tag": "focus"
+      },
+      {
+        "front": "What happens when MP exceeds AP?",
+        "back": "Average product rises",
+        "tag": "focus"
+      },
+      {
+        "front": "Can total product rise while MP falls?",
+        "back": "Yes, while marginal product remains positive",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m4-l4-20261230",
+    "course_code": "ECO 201",
+    "module_position": 4,
+    "module_title": "Production and technology",
+    "lesson_position": 4,
+    "title": "Isoquants and marginal technical substitution",
+    "objective": "Interpret isoquants, their slope and diminishing marginal rate of technical substitution.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Equal-output combinations"
+      },
+      {
+        "type": "paragraph",
+        "text": "An isoquant joins combinations of two inputs that produce the same output. A furniture workshop might make 40 desks using three carpenters and two powered saws, or four carpenters and one saw if workers can partly replace machine services. A higher isoquant represents more output under the same technology. Isoquants normally slope downward because using less of one productive input requires more of the other to keep production constant."
+      },
+      {
+        "type": "paragraph",
+        "text": "The marginal rate of technical substitution of labour for capital (MRTS L,K) is the amount of capital a firm can give up when it adds one unit of labour while output remains unchanged. In absolute terms MRTS equals MPL/MPK for a smooth production function. A diminishing MRTS means the firm gives up progressively less capital for each extra worker as it moves along a convex isoquant."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A local slope calculation"
+      },
+      {
+        "type": "paragraph",
+        "text": "If a firm moves from (L=2,K=8) to (L=3,K=5) on one isoquant, one extra worker replaces three units of capital over that segment. The average MRTS is three capital units per worker. It is a technological trade-off, not a price ratio; input prices enter the least-cost decision through the isocost line. Do not confuse MRTS with the marginal product of labour, which measures extra output from more labour holding capital fixed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two isoquants cannot cross if the production map is consistent: the same input bundle cannot represent two different output levels simultaneously. Their labels matter, just as axes and units do. In practice, some inputs may be hard to substitute, while others are close alternatives."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "On one isoquant, labour rises from 2 to 3 while capital falls from 8 to 5."
+          },
+          {
+            "text": "Average MRTS of labour for capital is −ΔK/ΔL = −(−3)/1 = 3 units of capital per worker."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "Along an isoquant, labour rises from 2 to 3 units while capital falls from 8 to 5. What is the average MRTS of labour for capital?",
+        "options": [
+          "5 units of capital per worker",
+          "1 unit of capital per worker",
+          "3 units of capital per worker",
+          "3 units of output per worker"
+        ],
+        "correct_index": 2,
+        "explanation": "Three units of capital are surrendered for one additional labour unit.",
+        "option_explanations": {
+          "0": "Five is the ending capital level, not the amount surrendered.",
+          "1": "This divides the labour change by the capital change and reverses the requested ratio.",
+          "2": "Capital falls by 3 while labour rises by 1, giving an average substitution rate of 3.",
+          "3": "Output stays constant along an isoquant; the calculation concerns capital per labour unit."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Isoquants show input combinations at equal output. Their slope measures technical substitution, while the curvature describes how that trade-off changes across combinations."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What does an isoquant connect?",
+        "back": "Input combinations yielding the same output",
+        "tag": "focus"
+      },
+      {
+        "front": "What is MRTS?",
+        "back": "Capital surrendered for an added unit of labour at fixed output",
+        "tag": "focus"
+      },
+      {
+        "front": "What is MRTS equal to locally?",
+        "back": "MPL/MPK in absolute value",
+        "tag": "focus"
+      },
+      {
+        "front": "Why are standard isoquants convex?",
+        "back": "MRTS diminishes along the curve",
+        "tag": "focus"
+      },
+      {
+        "front": "Can isoquants cross?",
+        "back": "Not for a consistent production function",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m5-l1-20261230",
+    "course_code": "ECO 201",
+    "module_position": 5,
+    "module_title": "Costs, scale and factor choice",
+    "lesson_position": 1,
+    "title": "Putting production and cost together",
+    "objective": "Distinguish cost concepts and relate input choices to short-run cost curves.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "From inputs to money cost"
+      },
+      {
+        "type": "paragraph",
+        "text": "A firm’s cost depends on the quantities of inputs it uses and their prices. Total cost (TC) is fixed cost plus variable cost. Fixed cost does not change with output over the relevant short run, while variable cost does. A small Abuja print shop may pay monthly rent even on a quiet day, but paper and ink costs rise as it prints more course packs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Average total cost is TC divided by output; average variable cost is variable cost per unit. Marginal cost is the additional total cost of producing one more unit. If producing 100 exercise books costs ₦80,000 and 101 cost ₦80,650, marginal cost of the extra book is ₦650."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How curves relate"
+      },
+      {
+        "type": "paragraph",
+        "text": "Average fixed cost falls as output spreads the same fixed sum across more units. Average variable cost and marginal cost can first fall and later rise as productivity changes. When marginal cost is below average total cost, it pulls the average down; when it is above, it pushes the average up. Therefore marginal cost crosses average total cost at its minimum, provided the curves are smooth and the usual cost conditions hold."
+      },
+      {
+        "type": "paragraph",
+        "text": "Production theory explains these patterns. If a fixed machine becomes crowded by additional workers, diminishing marginal product means each extra unit of output may require more labour and raise marginal cost. Better technology can alter the input requirement and lower costs. A firm should label whether it is considering short-run cost with fixed capacity or long-run cost after equipment and premises can also be changed."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Total cost rises from ₦84,000 at 120 units to ₦90,000 at 130 units."
+          },
+          {
+            "text": "Marginal cost over the interval is ΔTC/ΔQ = ₦6,000/10 = ₦600 per unit."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A shop’s total cost rises from ₦120,000 at 200 units to ₦123,000 at 204 units. What is marginal cost per extra unit over this interval?",
+        "options": [
+          "₦3,000",
+          "₦750",
+          "₦600",
+          "₦30,000"
+        ],
+        "correct_index": 1,
+        "explanation": "The ₦3,000 cost increase divided by four units equals ₦750 per unit.",
+        "option_explanations": {
+          "0": "₦3,000 is the total change in cost, not the cost per additional unit.",
+          "1": "Change in cost is ₦3,000 and output rises by four, so the interval marginal cost is ₦750 each.",
+          "2": "This divides the cost change by five rather than the four extra units.",
+          "3": "This multiplies the cost change by ten instead of dividing by the quantity change."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cost measures translate input use into monetary terms. Average and marginal costs respond to productivity, and their comparisons explain whether an additional unit pulls an average up or down."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "State the total cost identity.",
+        "back": "TC = fixed cost + variable cost",
+        "tag": "focus"
+      },
+      {
+        "front": "How is marginal cost found?",
+        "back": "Change in total cost divided by change in output",
+        "tag": "focus"
+      },
+      {
+        "front": "Why does average fixed cost fall?",
+        "back": "The fixed amount is spread over more units",
+        "tag": "focus"
+      },
+      {
+        "front": "What if MC is below ATC?",
+        "back": "ATC is falling",
+        "tag": "focus"
+      },
+      {
+        "front": "How can diminishing returns affect MC?",
+        "back": "Lower marginal product can make each extra output unit costlier",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m5-l2-20261230",
+    "course_code": "ECO 201",
+    "module_position": 5,
+    "module_title": "Costs, scale and factor choice",
+    "lesson_position": 2,
+    "title": "Isocosts and least-cost production",
+    "objective": "Use an isocost equation and tangency condition to choose a least-cost input mix.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A budget for production inputs"
+      },
+      {
+        "type": "paragraph",
+        "text": "An isocost line shows labour and capital combinations that have the same total expenditure. If wage w is ₦5,000 per worker-day and machine rental r is ₦10,000 per unit-day, a budget of ₦100,000 gives 5,000L + 10,000K = 100,000. The intercepts are 20 worker-days if all funds go to labour, or 10 machine-days if all go to capital. Its slope is −w/r = −0.5, the market trade-off between inputs."
+      },
+      {
+        "type": "paragraph",
+        "text": "A higher input budget shifts the isocost outward. A wage increase makes labour relatively dearer and rotates the line inward on the labour axis if rental price and total spending stay fixed. The firm compares these expenditure lines with isoquants. For a chosen output target, the lowest isocost touching its isoquant identifies the least-cost input combination, assuming a smooth interior solution."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Equalizing marginal product per naira"
+      },
+      {
+        "type": "paragraph",
+        "text": "At an interior least-cost point, MRTS L,K = w/r. Equivalently MPL/w = MPK/r: the last naira spent on either input yields the same additional output. If labour’s marginal product per naira is higher, the firm can reduce cost for the target output by using more labour and less capital, subject to the production technology. This adjustment continues until the ratios match or a boundary is reached."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose an extra worker adds 20 units of output and costs ₦5,000, while a machine-day adds 30 units and costs ₦10,000. Labour provides 0.004 output units per naira and capital 0.003. The current combination is not cost-minimizing at the margin: a suitable shift toward labour could lower cost for the same output."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "A wage is ₦4,000 and machine rental is ₦8,000; labour is horizontal and capital vertical."
+          },
+          {
+            "text": "The isocost slope is −w/r = −4,000/8,000 = −0.5 units of capital per labour unit."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "Labour costs ₦4,000 and adds 16 output units; capital costs ₦8,000 and adds 24 units. Which input has the higher marginal product per naira?",
+        "options": [
+          "Labour: 4 units per naira",
+          "Capital: 0.004 versus labour’s 0.003",
+          "They are equal at 0.002 each",
+          "Labour: 0.004 versus capital’s 0.003"
+        ],
+        "correct_index": 3,
+        "explanation": "16/4,000 = 0.004; 24/8,000 = 0.003 output units per naira.",
+        "option_explanations": {
+          "0": "Sixteen divided by ₦4,000 is 0.004, not four output units per naira.",
+          "1": "The values are assigned to the wrong inputs; capital’s calculation is 24/8,000 = 0.003.",
+          "2": "Neither ratio is 0.002, and the two returns per naira are not equal.",
+          "3": "Labour yields 0.004 output per naira, exceeding capital’s 0.003, so its ratio is higher."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "An isocost records equal expenditure. Compare its slope with an isoquant’s technical trade-off, or compare marginal product per naira, to locate a least-cost input mix."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What does an isocost show?",
+        "back": "Input bundles with equal total expenditure",
+        "tag": "focus"
+      },
+      {
+        "front": "What is the isocost slope?",
+        "back": "−w/r",
+        "tag": "focus"
+      },
+      {
+        "front": "State the interior least-cost condition.",
+        "back": "MPL/w = MPK/r",
+        "tag": "focus"
+      },
+      {
+        "front": "What if labour MP per naira is higher?",
+        "back": "A shift toward labour can reduce cost for the output target",
+        "tag": "focus"
+      },
+      {
+        "front": "What happens after a wage rise?",
+        "back": "Labour becomes relatively more expensive",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m5-l3-20261230",
+    "course_code": "ECO 201",
+    "module_position": 5,
+    "module_title": "Costs, scale and factor choice",
+    "lesson_position": 3,
+    "title": "Returns to scale and expansion path",
+    "objective": "Classify returns to scale and explain how the expansion path traces least-cost growth.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Scaling all inputs"
+      },
+      {
+        "type": "paragraph",
+        "text": "Returns to scale describe what happens to output when all inputs change proportionally in the long run. If doubling labour and capital more than doubles output, the technology has increasing returns to scale. If output exactly doubles, returns are constant. If output rises by less than twofold, returns are decreasing."
+      },
+      {
+        "type": "paragraph",
+        "text": "For Q = L^0.5K^0.5, doubling both inputs multiplies output by 2^0.5 × 2^0.5 = 2, so the function has constant returns to scale. For Q = L^0.7K^0.6, doubling each multiplies output by 2^1.3, more than two; returns are increasing. The exponents’ sum gives the scale classification for this Cobb-Douglas form. Always calculate the output multiplier rather than confusing one input’s exponent with the overall result."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Tracing an efficient expansion"
+      },
+      {
+        "type": "paragraph",
+        "text": "An expansion path joins the least-cost input combinations chosen for different output targets, with input prices held constant. On a diagram, it connects tangencies between successive isoquants and isocost lines. If a firm expands a cassava plant and the least-cost mix consistently uses labour and capital in a fixed ratio, its expansion path is a ray from the origin. Changing wages, rental rates or technology can alter the path."
+      },
+      {
+        "type": "paragraph",
+        "text": "The expansion path helps managers forecast the input requirements and funding needed for growth. It does not simply plot output against time, nor does it show every technically possible bundle. Each point represents a cost-minimizing choice for an output level under the stated prices and technology. When input prices change, the firm may substitute between factors, so projected hiring and equipment needs should be recalculated rather than scaled mechanically."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "For Q = L^0.4K^0.5, doubling both inputs multiplies output by 2^(0.4+0.5)."
+          },
+          {
+            "text": "The multiplier is 2^0.9, less than 2, so this function has decreasing returns to scale."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A production function has Q = L^0.4K^0.5. If both inputs double, what happens to output?",
+        "options": [
+          "It rises by 2^1.4, more than double",
+          "It doubles exactly; returns are constant",
+          "It rises by 2^0.9, less than double; returns decrease",
+          "It falls by 10 percent"
+        ],
+        "correct_index": 2,
+        "explanation": "The exponents sum to 0.9, so proportional input scaling multiplies output by 2^0.9, below two.",
+        "option_explanations": {
+          "0": "The exponent 1.4 is not the sum of the two given powers.",
+          "1": "Constant returns require the exponent sum to equal one; here it is 0.9.",
+          "2": "The scale exponent is 0.4 + 0.5 = 0.9; 2^0.9 is below two, indicating decreasing returns.",
+          "3": "Output still rises when both productive inputs double; this is not a ten percent decline."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Returns to scale test proportional changes in every input. The expansion path links cost-minimizing input bundles across output levels under a given technology and set of prices."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is increasing returns to scale?",
+        "back": "Output rises more than proportionally with all inputs",
+        "tag": "focus"
+      },
+      {
+        "front": "What exponent sum gives constant Cobb-Douglas returns?",
+        "back": "One",
+        "tag": "focus"
+      },
+      {
+        "front": "What does an expansion path connect?",
+        "back": "Least-cost input bundles for different output targets",
+        "tag": "focus"
+      },
+      {
+        "front": "How do diminishing returns differ?",
+        "back": "They vary one input with another held fixed",
+        "tag": "focus"
+      },
+      {
+        "front": "What can shift an expansion path?",
+        "back": "Input prices or technology",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  },
+  {
+    "logical_key": "eco201-m5-l4-20261230",
+    "course_code": "ECO 201",
+    "module_position": 5,
+    "module_title": "Costs, scale and factor choice",
+    "lesson_position": 4,
+    "title": "Short-run and long-run cost reasoning",
+    "objective": "Compare short-run and long-run cost choices and explain the role of capacity.",
+    "estimated_minutes": 8,
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Capacity and cost"
+      },
+      {
+        "type": "paragraph",
+        "text": "Short-run cost curves reflect at least one fixed input, such as a factory floor or milling machine. A firm can vary materials and shifts but may pay rent and face a capacity limit. When output approaches that limit, overtime, congestion or equipment wear can increase marginal cost."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the long run, the firm can choose plant size and every other input. The long-run average cost curve traces the lowest average cost attainable at each output after selecting the appropriate scale. It is often drawn as an envelope of short-run average cost curves. A larger plant may lower unit cost through specialization and bulk purchasing at first, while coordination difficulties or scarce local inputs can eventually raise cost."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Choosing a scale"
+      },
+      {
+        "type": "paragraph",
+        "text": "A growing sachet-water producer might first add shifts to its existing line. If demand remains strong, a larger production hall and treatment system become feasible in the long run. The least-cost plant size depends on projected demand, input prices and technology. Building capacity for a temporary sales spike can leave expensive equipment idle; waiting too long can cause lost orders. Cost reasoning therefore supports planning but does not remove uncertainty."
+      },
+      {
+        "type": "paragraph",
+        "text": "Economies of scale occur when long-run average cost falls as output expands; diseconomies occur when it rises. Constant long-run average cost describes a range where unit cost does not change with scale. These ideas are about average cost, whereas returns to scale describe physical output from proportional input changes. They are related through input prices and production technology but are not identical definitions."
+      },
+      {
+        "type": "worked_example",
+        "title": "Worked example",
+        "steps": [
+          {
+            "text": "Long-run average cost falls from ₦900 to ₦760 while output expands from 1,000 to 1,500 units."
+          },
+          {
+            "text": "Because unit cost falls as scale expands, the range shows economies of scale."
+          }
+        ]
+      },
+      {
+        "type": "checkpoint",
+        "question": "A plant’s long-run average cost falls from ₦900 to ₦760 per unit as output expands from 1,000 to 1,500 units. What does this indicate over that range?",
+        "options": [
+          "Economies of scale",
+          "Diseconomies of scale",
+          "Constant average cost",
+          "Diminishing marginal utility"
+        ],
+        "correct_index": 0,
+        "explanation": "Long-run average cost decreases as scale expands, which is economies of scale.",
+        "option_explanations": {
+          "0": "The unit cost falls as planned output scale grows, meeting the definition of economies of scale.",
+          "1": "Diseconomies require long-run average cost to rise with expansion, the opposite movement.",
+          "2": "The average cost changes by ₦140, so it is not constant.",
+          "3": "Marginal utility concerns consumer satisfaction, not a firm’s cost per unit."
+        }
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Recap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Short-run costs reflect fixed capacity; long-run choices allow plant size to change. Track average cost as scale expands and keep cost concepts distinct from physical returns to scale."
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What constrains short-run output?",
+        "back": "At least one fixed input or capacity limit",
+        "tag": "focus"
+      },
+      {
+        "front": "What does long-run average cost trace?",
+        "back": "Lowest average cost for each output after scale choice",
+        "tag": "focus"
+      },
+      {
+        "front": "Define economies of scale.",
+        "back": "Long-run average cost falls as output expands",
+        "tag": "focus"
+      },
+      {
+        "front": "What does constant returns to scale measure?",
+        "back": "Output response to proportional changes in all inputs",
+        "tag": "focus"
+      },
+      {
+        "front": "Why can a large plant become costly?",
+        "back": "Coordination and input constraints can raise unit cost",
+        "tag": "focus"
+      }
+    ],
+    "source_reference": "Written by Senns from the NUC CCMAS outline for ECO 201"
+  }
+]
