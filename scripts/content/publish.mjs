@@ -179,7 +179,7 @@ export async function publishReady() {
       if (kind === "topup") {
         const info = rowsOf(query(`select b.id,v.document from private.past_paper_bank b join private.past_paper_versions v on v.paper_id=b.id and v.revision=b.published_revision join public.courses c on c.id=b.course_id where upper(c.code)=upper(${quote(row.code)}) and b.deleted_at is null order by b.published_revision desc limit 1`))[0];
         const live = info?.document ? (typeof info.document === "string" ? JSON.parse(info.document) : info.document) : { questions: [] };
-        prior = { mcq: live.questions.filter(q => q.type === "mcq").length, written: live.questions.filter(q => q.type === "written").length, paperId: info?.id };
+        prior = { mcq: live.questions.filter(q => (q.type || (Array.isArray(q.options) && q.options.length ? "mcq" : "written")) === "mcq").length, written: live.questions.filter(q => (q.type || (Array.isArray(q.options) && q.options.length ? "mcq" : "written")) === "written").length, paperId: info?.id };
       }
       const paper = await verifyCourse(folder, kind, prior.mcq, prior.written);
       if (kind === "new") publishNew(folder, row.code, paper); else publishTopup(folder, row.code, paper, prior.paperId);

@@ -255,7 +255,7 @@ function normalizeReason(reason, option) {
   const r = norm(reason), o = norm(option);
   return Boolean(r && o && (r.includes(o) || o.includes(r)));
 }
-const countTypes = qs => ({ mcq: qs.filter(q => q.type === "mcq").length, written: qs.filter(q => q.type === "written").length });
+const countTypes = qs => ({ mcq: qs.filter(q => (q.type || (Array.isArray(q.options) && q.options.length ? "mcq" : "written")) === "mcq").length, written: qs.filter(q => (q.type || (Array.isArray(q.options) && q.options.length ? "mcq" : "written")) === "written").length });
 function shuffleAnswers(dir) {
   const orderFor = index => { const base = [2, 0, 3, 1]; const shift = index % 4; return base.map((_, i) => base[(i + shift) % 4]); };
   const shuffle = (item, key, index) => {
@@ -397,13 +397,17 @@ async function processCourse(row) {
     codexAsk(blindDir, "Read only prompts.json. Independently solve every question from its prompt and options. Write answers.json as an object mapping id to zero-based option index. Recompute every numerical sum. Do not read parent folder.");
     return JSON.parse(fs.readFileSync(path.join(blindDir, "answers.json"), "utf8"));
   };
+  // The published course code is fixed here, not left to the model.
+  if (type === "topup" && paper.courseCode !== row.code) { paper.courseCode = row.code; fs.writeFileSync(path.join(dir, "exam-questions.json"), JSON.stringify(paper, null, 2) + "\n"); }
   let blind = solveBlind();
   let mismatches = paper.questions.filter(q => q.type === "mcq" && blind[q.id] !== q.correct);
-  if (mismatches.length) {
-    codexAsk(dir, `Resolve these blind-solve disagreements from scratch: ${mismatches.map(q => q.id).join(", ")}. Fix ambiguous/wrong items, preserving unaffected items.`);
+  for (let round = 0; mismatches.length && round < 3; round++) {
+    codexAsk(dir, round === 0 ? `Resolve these blind-solve disagreements from scratch: ${mismatches.map(q => q.id).join(", ")}. Fix ambiguous/wrong items, preserving unaffected items.` : `Drop these doubtful questions from exam-questions.json and write a different, unambiguous replacement for each, keeping the same id and the same rules: ${mismatches.map(q => q.id).join(", ")}. Change nothing else.`);
     paper = JSON.parse(fs.readFileSync(path.join(dir, "exam-questions.json"), "utf8"));
     blind = solveBlind();
     mismatches = paper.questions.filter(q => q.type === "mcq" && blind[q.id] !== q.correct);
+  }
+  {
     if (mismatches.length) return { skipped: `unsettled blind-solve mismatches: ${mismatches.map(q => q.id).join(", ")}`, retryable: true };
   }
   const finalCheck = check(dir, c, prior); if (!finalCheck.ok) return { skipped: `checks failed after blind solve: ${finalCheck.output}`, retryable: true };
@@ -464,7 +468,7 @@ try {
   if (!(once && eco)) {
   let explanationHandled = false;
   const handoverText = fs.readFileSync(handover, "utf8");
-  if (/^## Job: fix explanations/m.test(handoverText)) {
+  if (/^## (Job: fix explanations|Explanation batches)/m.test(handoverText)) {
     try {
       const outcome = await explanationJob();
       if (outcome) {
