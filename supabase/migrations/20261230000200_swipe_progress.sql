@@ -22,7 +22,7 @@ begin
   on conflict do nothing;
   get diagnostics inserted = row_count;
   if inserted=1 then
-    perform private.award_points(u,'puzzle_complete','swipe',p_id,'swipe:'||coalesce(p_course_id::text,'general')||':'||p_level::text,10);
+    perform private.award_points(u,'puzzle_complete','puzzle',p_id,'swipe:'||coalesce(p_course_id::text,'general')||':'||p_level::text,10);
   end if;
   return jsonb_build_object('saved',true);
 end $$;

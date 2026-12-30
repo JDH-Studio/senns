@@ -21,7 +21,7 @@ begin
   if p_course_id is not null and not authz.is_enrolled_in_course(p_course_id) then perform private.raise_error('NOT_ENROLLED'); end if;
   insert into private.arcade_completions(user_id,game,course_id,level) values(u,p_game,p_course_id,p_level) on conflict do nothing;
   get diagnostics inserted = row_count;
-  if inserted=1 then perform private.award_points(u,'puzzle_complete',p_game,p_id,p_game||':'||coalesce(p_course_id::text,'general')||':'||p_level::text,10); end if;
+  if inserted=1 then perform private.award_points(u,'puzzle_complete','puzzle',p_id,p_game||':'||coalesce(p_course_id::text,'general')||':'||p_level::text,10); end if;
   return jsonb_build_object('saved',true);
 end $$;
 revoke all on function public.finish_arcade_v1(uuid,text,uuid,integer,integer,integer) from public,anon;
