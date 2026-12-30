@@ -4,7 +4,8 @@ import { sentencesOf, shuffler, stem, VAGUE, type HuntLesson } from "./word-hunt
 
 /** A quick question for a hint, a life or the end of a level. It is one of the lesson's own checkpoints. */
 export interface CourseQuestion { prompt: string; options: string[]; correct: number; explanation: string; lesson: string }
-export interface CoursePlay { pairs: PuzzleLevel[]; questions: CourseQuestion[] }
+export interface SwipeStatement { text: string; answer: boolean; explanation: string; lesson: string }
+export interface CoursePlay { pairs: PuzzleLevel[]; questions: CourseQuestion[]; swipe: SwipeStatement[] }
 export interface PairTerm { term: string; meaning: string; lesson: string }
 
 const PAIRS_EACH = 6;
@@ -37,6 +38,23 @@ export function courseQuestions(lessons: HuntLesson[]): CourseQuestion[] {
     questions.push({ prompt: `Which term means this? ${item.meaning}`, options, correct: 0, explanation: `${item.term}: ${item.meaning}.`, lesson: item.lesson });
   });
   return questions.slice(0, MAX_QUESTIONS);
+}
+
+/** Safe course-derived Swipe cards: only confirmed checkpoint answers are marked true. */
+export function swipeStatements(lessons: HuntLesson[]): SwipeStatement[] {
+  const unsafe = /\b(?:all|none|both) of the above\b|\b(?:all|none) of these\b|\b[A-E](?:\s*(?:,|and|or)\s*[A-E])+\b|\boption\s+[A-E]\b|\b(?:first|second|third|fourth|last) option\b/i;
+  return checkpoints(lessons).flatMap(({ block, lesson }) => {
+    const options = block.options.map(option => option.trim().replace(/[.!?]+$/, ""));
+    const correct = options[block.correct_index];
+    if (!correct || block.question.length > 160 || unsafe.test(block.question) || unsafe.test(correct)) return [];
+    const safeWrong = options.filter((option, index) => index !== block.correct_index && option && !unsafe.test(option));
+    if (!safeWrong.length) return [];
+    const explanation = `Correct answer: ${correct}. ${block.explanation?.trim() || ""}`.trim();
+    return [
+      { text: `${block.question.replace(/[?]+$/, "?")}\n${correct}.`, answer: true, explanation, lesson: lesson.title },
+      { text: `${block.question.replace(/[?]+$/, "?")}\n${safeWrong[0]}.`, answer: false, explanation, lesson: lesson.title },
+    ];
+  }).slice(0, MAX_QUESTIONS);
 }
 
 const tidy = (text: string) => { const clean = text.replace(/\s+/g, " ").trim().replace(/[.;:,]$/, ""); return clean.charAt(0).toUpperCase() + clean.slice(1); };
@@ -96,4 +114,38 @@ export function makePairs(courseId: string, lessons: HuntLesson[]): PuzzleLevel[
   return levels;
 }
 
-export const makeCoursePlay = (courseId: string, lessons: HuntLesson[]): CoursePlay => ({ pairs: makePairs(courseId, lessons), questions: courseQuestions(lessons) });
+export const makeCoursePlay = (courseId: string, lessons: HuntLesson[]): CoursePlay => ({ pairs: makePairs(courseId, lessons), questions: courseQuestions(lessons), swipe: swipeStatements(lessons) });
+
+/** Reviewed General cards. Each false card names an unambiguous everyday or computing fact. */
+export const GENERAL_SWIPE: SwipeStatement[] = [
+  { text: "HTML is a markup language used to structure web pages.", answer: true, explanation: "HTML provides the structure and meaning of web page content.", lesson: "Computing" },
+  { text: "A computer's CPU stores files permanently when it is switched off.", answer: false, explanation: "Long term files are stored on persistent storage such as an SSD; the CPU processes instructions.", lesson: "Computing" },
+  { text: "A router can forward data between different networks.", answer: true, explanation: "Routers move packets between networks using network addresses.", lesson: "Computing" },
+  { text: "Binary uses the digits 0 through 9.", answer: false, explanation: "Binary uses only 0 and 1.", lesson: "Computing" },
+  { text: "A monitor is an output device.", answer: true, explanation: "A monitor presents visual output from a computer.", lesson: "Computing" },
+  { text: "A web browser is the same thing as a search engine.", answer: false, explanation: "A browser opens web pages; a search engine is a service used to find pages.", lesson: "Computing" },
+  { text: "Sound travels through air as vibrations.", answer: true, explanation: "Sound is a mechanical wave caused by vibrations moving through a medium.", lesson: "Science" },
+  { text: "Plants get most of their dry mass from soil.", answer: false, explanation: "Most plant dry mass comes from carbon dioxide fixed during photosynthesis.", lesson: "Science" },
+  { text: "The heart pumps blood around the body.", answer: true, explanation: "The heart's contractions move blood through the circulatory system.", lesson: "Science" },
+  { text: "Electrons have a positive electric charge.", answer: false, explanation: "Electrons have a negative electric charge; protons are positive.", lesson: "Science" },
+  { text: "The Earth completes one orbit around the Sun in about one year.", answer: true, explanation: "One Earth orbit takes about 365.24 days.", lesson: "Science" },
+  { text: "Humans normally have three lungs.", answer: false, explanation: "Humans normally have two lungs.", lesson: "Science" },
+  { text: "The angles inside a triangle add up to 180 degrees in Euclidean geometry.", answer: true, explanation: "A triangle's interior angles sum to 180 degrees on a flat plane.", lesson: "Mathematics" },
+  { text: "A prime number has exactly three positive factors.", answer: false, explanation: "A prime number greater than 1 has exactly two positive factors: 1 and itself.", lesson: "Mathematics" },
+  { text: "The product of any number and zero is zero.", answer: true, explanation: "Zero times any number equals zero.", lesson: "Mathematics" },
+  { text: "The square root of 81 is 8.", answer: false, explanation: "The principal square root of 81 is 9 because 9 × 9 = 81.", lesson: "Mathematics" },
+  { text: "A right angle measures 90 degrees.", answer: true, explanation: "A right angle is one quarter turn, or 90 degrees.", lesson: "Mathematics" },
+  { text: "Every rectangle has four sides of equal length.", answer: false, explanation: "A rectangle has four right angles; only a square requires all four sides to be equal.", lesson: "Mathematics" },
+  { text: "A noun can name a person, place, thing, or idea.", answer: true, explanation: "Nouns name people, places, things, and ideas.", lesson: "English" },
+  { text: "The word 'quickly' is usually an adjective.", answer: false, explanation: "'Quickly' is an adverb; 'quick' is the adjective.", lesson: "English" },
+  { text: "A sentence usually begins with a capital letter in standard English.", answer: true, explanation: "Standard written English capitalises the first word of a sentence.", lesson: "English" },
+  { text: "The plural of 'child' is 'childs'.", answer: false, explanation: "The standard plural of 'child' is 'children'.", lesson: "English" },
+  { text: "A synonym is a word with a similar meaning to another word.", answer: true, explanation: "Synonyms have the same or similar meanings.", lesson: "English" },
+  { text: "A direct question normally ends with a full stop.", answer: false, explanation: "A direct question normally ends with a question mark.", lesson: "English" },
+  { text: "Abuja is the capital of Nigeria.", answer: true, explanation: "Abuja is Nigeria's capital city.", lesson: "Nigeria" },
+  { text: "Nigeria is in East Africa.", answer: false, explanation: "Nigeria is in West Africa.", lesson: "Nigeria" },
+  { text: "The naira is the currency of Nigeria.", answer: true, explanation: "Nigeria's currency is the naira.", lesson: "Nigeria" },
+  { text: "The Niger River flows only through Nigeria.", answer: false, explanation: "The Niger River flows through several West African countries, including Nigeria.", lesson: "Nigeria" },
+  { text: "Nigeria has a coastline on the Gulf of Guinea.", answer: true, explanation: "Nigeria's southern coast borders the Gulf of Guinea.", lesson: "Nigeria" },
+  { text: "Lagos is the current capital of Nigeria.", answer: false, explanation: "Abuja is the current capital; Lagos was the former capital.", lesson: "Nigeria" },
+];

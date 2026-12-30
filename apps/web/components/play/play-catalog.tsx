@@ -13,7 +13,7 @@ import type { PuzzleGame } from "@semms/core";
 import { GameIcon } from "./game-icon";
 import "./play.css";
 
-const games: { game: PuzzleGame; name: string; copy: string }[] = [
+const games: { game: PuzzleGame | "swipe"; name: string; copy: string; isNew?: boolean }[] = [
   { game: "ayo", name: "Ayo", copy: "Sow the seeds and beat the computer" },
   { game: "lights", name: "Lights on", copy: "Light up every window in the hostel" },
   { game: "words", name: "Word hunt", copy: "Find words from your courses" },
@@ -21,6 +21,7 @@ const games: { game: PuzzleGame; name: string; copy: string }[] = [
   { game: "target", name: "Target", copy: "Use every number to make the target" },
   { game: "arrows", name: "Arrow maze", copy: "Clear the way, one arrow at a time" },
   { game: "pairs", name: "Pairs", copy: "Match course terms with their meanings" },
+  { game: "swipe", name: "Swipe true or false", copy: "Quick-fire facts from your courses", isNew: true },
 ];
 
 export function PlayCatalog() {
@@ -40,7 +41,7 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
 
   const open = games.flatMap(item => {
     // Word hunt is made from the student's own courses, so it has no fixed list of levels.
-    if (item.game === "words") return [{ ...item, total: 0, cleared: 0, current: undefined }];
+    if (item.game === "words" || item.game === "swipe") return [{ ...item, total: 0, cleared: 0, current: undefined }];
     const levels = library.data?.levels.filter(l => l.game === item.game) ?? [];
     if (library.isSuccess && !levels.length) return [];
     const cleared = levels.filter(l => library.data?.progress.some(r => r.level_id === l.id)).length;
@@ -66,13 +67,13 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
           {featured || library.isError ? <Group title="Games">
             {featured ? <Link className="games-first" href={featured.current ? `/play/${featured.game}?level=${featured.current.id}` : `/play/${featured.game}`} prefetch={false}>
               <GameIcon game={featured.game} size="lg" />
-              <span className="games-first-text"><strong>{featured.name}</strong><span>{featured.copy}</span></span>
+              <span className="games-first-text"><strong>{featured.name}{featured.isNew ? <em className="game-new">New</em> : null}</strong><span>{featured.copy}</span></span>
               <Button asChild><span>{featured.current ? `Continue level ${featured.current.ordinal}` : "Play"}</span></Button>
             </Link> : null}
             {open.length > 1 ? <div className="games-grid">
               {open.filter(item => item !== featured).map(item => <Link key={item.game} className="games-tile" href={`/play/${item.game}`} prefetch={false}>
                 <GameIcon game={item.game} />
-                <span><strong>{item.name}</strong><small>{item.game === "words" || item.game === "pairs" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
+                <span><strong>{item.name}{item.isNew ? <em className="game-new">New</em> : null}</strong><small>{item.game === "words" || item.game === "pairs" || item.game === "swipe" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
               </Link>)}
             </div> : null}
             {library.isError ? <p className="group-note">The games are not loading right now. <button type="button" className="text-action" onClick={() => void library.refetch()}>Try again</button></p> : null}

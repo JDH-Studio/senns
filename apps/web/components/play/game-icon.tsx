@@ -7,7 +7,12 @@ const seeds = (x: number, y: number, count: number) => [[0, 0], [-4, 2.5], [4, 2
 ));
 
 /** Each picture is a close-up of that game's own board, in flat colours. */
-const pictures: Record<PuzzleGame | "battle", ReactNode> = {
+const pictures: Record<PuzzleGame | "battle" | "swipe", ReactNode> = {
+  swipe: <>
+    <path d="M0 0h64v64H0z" fill="#7654b8" />
+    <path d="M9 19h11m-5-5 5 5-5 5M55 45H44m5-5-5 5 5 5" fill="none" stroke="var(--game-paper)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+    <g transform="rotate(-7 32 32)"><rect x="21" y="11" width="23" height="42" rx="4" fill="var(--game-paper)" /><path d="m26 32 5 5 9-11" fill="none" stroke="#7654b8" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /></g>
+  </>,
   battle: <>
     <path d="M0 0h64v64H0z" fill="var(--game-blue)" />
     <path d="M44 0h20v64H20z" fill="var(--game-orange)" />
@@ -67,6 +72,6 @@ const pictures: Record<PuzzleGame | "battle", ReactNode> = {
   </>,
 };
 
-export function GameIcon({ game, size = "md" }: { game: PuzzleGame | "battle"; size?: "sm" | "md" | "lg" }) {
+export function GameIcon({ game, size = "md" }: { game: PuzzleGame | "battle" | "swipe"; size?: "sm" | "md" | "lg" }) {
   return <span className="game-icon" data-size={size} aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false">{pictures[game]}</svg></span>;
 }
