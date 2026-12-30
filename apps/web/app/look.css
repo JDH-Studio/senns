@@ -750,7 +750,8 @@ input[type="file"] { padding-block: 0.6875rem; }
 .home-header .header-streak { min-height: 2.25rem; padding: 0 0.875rem; border-radius: 999px; background: var(--color-tone-amber); color: var(--color-tone-amber-ink); }
 .home-header .notification-button { border-radius: 50%; background: var(--color-surface-page); }
 .screen.home-screen { gap: 1.25rem; padding-bottom: 1rem; }
-.home-column { display: grid; gap: 1rem; }
+.home-column { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
+@media (min-width: 1024px) { .screen.home-screen:not(.screen-narrow) { column-gap: 2rem; } }
 .home-section-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .home-section-head a { display: inline-flex; min-height: var(--tap); align-items: center; padding: 0 var(--edge); color: var(--color-brand-primary); font-weight: 600; }
 .home-screen .course-chips { margin-top: 0.25rem; }
@@ -787,3 +788,11 @@ input[type="file"] { padding-block: 0.6875rem; }
 .home-course-icon { background: color-mix(in srgb, var(--color-brand-fill) 15%, var(--color-surface-card)); }
 .home-course-icon b { font-size: 0.9375rem; }
 .home-screen #plan-your-day :is(.group-head, .row, .group-note, .plan-item) { padding-inline: var(--edge); }
+@media (max-width: 359.98px) { .home-screen .home-actions svg { display: none; } }
+/* The day is a bordered card, so its rows keep their own side space at every width. */
+.home-screen #plan-your-day .planner-row { padding-left: var(--edge); }
+.home-screen #plan-your-day .planner-row > .row { padding-inline: 0.875rem var(--edge); }
+.home-screen #plan-your-day .planner-row > .icon-lead { flex: none; }
+@media (min-width: 1024px) { .screen.home-screen #plan-your-day { padding-top: 0.875rem; } .screen.home-screen:not(.screen-narrow) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+/* On a phone a task's date goes under its name, so a long name keeps the width. */
+@media (max-width: 479.98px) { .home-screen .planner-row > .row { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; } .home-screen .planner-row > .row > .row-copy { flex: none; width: 100%; } }

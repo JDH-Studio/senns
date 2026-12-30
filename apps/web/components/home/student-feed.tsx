@@ -34,8 +34,8 @@ export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: 
       {feedOpen ? <Link href="/home?tab=feed" scroll={false} aria-current={showFeed ? "page" : undefined}>Feed</Link> : null}
     </nav>
     {showFeed ? <FeedPage /> : showNews ? <AnnouncementsFeed /> : <>
-      <GroupReminders />
       <div className="home-column">
+        <GroupReminders />
         <ContinueCard summary={summary} />
         <BattleCard />
       </div>
