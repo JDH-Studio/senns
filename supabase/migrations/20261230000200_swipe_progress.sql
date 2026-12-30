@@ -1,4 +1,4 @@
--- Swipe true or false completion awards. This migration is intentionally not applied here.
+-- Swipe true or false completion awards.
 create table private.swipe_completions (
   user_id uuid not null references auth.users(id) on delete cascade,
   course_id uuid,

@@ -1,4 +1,4 @@
--- Completion XP for the four course arcade games. This migration is intentionally not applied here.
+-- Completion XP for the four course arcade games.
 create table private.arcade_completions (
   user_id uuid not null references auth.users(id) on delete cascade,
   game text not null check(game in ('code-order','sort-it','bug-hunt','mini-crossword')),
