@@ -18,7 +18,7 @@ test("course swipe builder makes balanced true and false cards from each safe ch
   assert.equal(cards.length, 6);
   assert.equal(cards.filter(card => card.answer).length, 3);
   assert.equal(cards.filter(card => !card.answer).length, 3);
-  assert.equal(cards[0]!.text, "Which device forwards packets?\nA router.");
+  assert.equal(cards[0]!.text, "Which device forwards packets?\nAnswer: A router.");
   assert.match(cards[1]!.explanation, /Correct answer: A router/);
   assert.ok(cards.every(card => card.lesson === "Networks"));
   assert.ok(cards.every(card => !/all of the above|A and C/i.test(card.text)));

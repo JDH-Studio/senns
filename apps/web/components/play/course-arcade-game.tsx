@@ -40,6 +40,7 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
   const [saveFailed, setSaveFailed] = useState(false);
   const [order, setOrder] = useState<string[]>([]);
   const [dragging, setDragging] = useState<number | null>(null);
+  const [dragOffset, setDragOffset] = useState(0);
   const [placed, setPlaced] = useState<Record<string, string[]>>({});
   const [selected, setSelected] = useState<string | null>(null);
   const [wrongItems, setWrongItems] = useState<string[]>([]);
@@ -52,11 +53,12 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
   const round = useSyncExternalStore(subscribeRound, () => readRound(userId, game, courseId), () => 1);
   const dragStart = useRef<{ index: number; y: number } | null>(null);
   const chipStart = useRef<{ item: string; x: number; y: number } | null>(null);
+  const activeRef = useRef(0);
   const inputRefs = useRef<Record<string, HTMLInputElement | null>>({});
   const general = useMemo(() => mounted ? getGeneral() : emptyDeck, [mounted]);
   const available = courses.data?.filter(course => course.lessons > 0) ?? [];
   const courseChecks = useQueries({ queries: available.map(course => ({
-    queryKey: ["course-play", userId, course.id], enabled: !preview, staleTime: 300_000,
+    queryKey: ["course-play", userId, course.id], staleTime: 300_000,
     queryFn: async () => { const result = await fetch(`/api/course-play?course=${course.id}`); if (!result.ok) throw new Error("Course puzzles unavailable"); return await result.json() as Deck; },
   })) });
   const ready = available.filter((_, index) => {
@@ -65,7 +67,7 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
     return game === "code-order" ? data.codeOrder.length > 0 : game === "sort-it" ? data.sortIt.length > 0 : game === "bug-hunt" ? data.bugHunt.length > 0 : Boolean(data.crossword);
   });
   const courseQuery = useQuery({
-    queryKey: ["course-play", userId, courseId], enabled: courseId !== GENERAL && !preview, staleTime: 300_000,
+    queryKey: ["course-play", userId, courseId], enabled: courseId !== GENERAL, staleTime: 300_000,
     queryFn: async () => { const result = await fetch(`/api/course-play?course=${courseId}`); if (!result.ok) throw new Error("Course puzzles unavailable"); return await result.json() as Deck; },
   });
   const source = courseId === GENERAL ? general : courseQuery.data ?? emptyDeck;
@@ -87,7 +89,7 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
         : source.crossword.entries.map(entry => ({ term: entry.answer, meaning: entry.clue, lesson: entry.lesson }));
       const candidates = Array.from({ length: 8 }, () => {
         const shuffled = [...terms].sort(() => Math.random() - 0.5);
-        return courseArcade([{ ...GENERAL_ARCADE_LESSON, flashcards: shuffled.map(term => ({ front: term.term, back: term.meaning })) }]).crossword;
+        return courseArcade([{ title: "Crossword", blocks: [], flashcards: shuffled.map(term => ({ front: term.term, back: term.meaning })) }]).crossword;
       }).filter((puzzle): puzzle is CrosswordPuzzle => Boolean(puzzle));
       dealt.crossword = candidates.length ? randomItem(candidates, dealNonce)! : source.crossword;
     }
@@ -99,14 +101,14 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
 
   useEffect(() => { loadGameSounds("switch", "found"); }, []);
   useEffect(() => {
-    if (game !== "sort-it" || response || finished || loading) return;
+    if (game !== "sort-it" || response || finished || loading || !selectedPuzzle) return;
     const tick = () => setSeconds(value => {
       if (value <= 1) { setResponse({ correct: false, message: "Time is up. Check the buckets, then tap Next." }); playGameSound("switch", { volume: .3 }); return 0; }
       return value - 1;
     });
     const timer = window.setInterval(() => { if (document.visibilityState === "visible") tick(); }, 1000);
     return () => window.clearInterval(timer);
-  }, [game, response, finished, loading, puzzleIndex]);
+  }, [game, response, finished, loading, puzzleIndex, selectedPuzzle]);
 
   async function saveResult(resultScore = score) {
     if (preview || resultScore * 2 < total) return;
@@ -138,6 +140,34 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
     if (to < 0 || to >= (order.length || fallback.length)) return;
     setOrder(current => { const copy = [...(current.length ? current : fallback)]; [copy[from], copy[to]] = [copy[to]!, copy[from]!]; return copy; });
   }
+  function startRowDrag(index: number, y: number) {
+    dragStart.current = { index, y };
+    setDragging(index);
+    setDragOffset(0);
+    const move = (event: PointerEvent) => {
+      const start = dragStart.current;
+      if (!start) return;
+      setDragOffset(event.clientY - start.y);
+      const target = document.elementsFromPoint(event.clientX, event.clientY).map(node => node.closest<HTMLElement>("[data-order-index]")).find(row => row && Number(row.dataset.orderIndex) !== dragStart.current?.index);
+      if (!target) return;
+      const to = Number(target.dataset.orderIndex);
+      moveOrder(start.index, to);
+      dragStart.current = { index: to, y: event.clientY };
+      setDragging(to);
+      setDragOffset(0);
+    };
+    const end = () => {
+      dragStart.current = null;
+      setDragging(null);
+      setDragOffset(0);
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", end);
+      window.removeEventListener("pointercancel", end);
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", end);
+    window.addEventListener("pointercancel", end);
+  }
   function placeItem(item: string, bucket: string | null) {
     setPlaced(current => {
       const nextMap: Record<string, string[]> = {};
@@ -164,6 +194,7 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
     return [...entry.answer].map((_, offset) => ({ row: entry.row + (entry.direction === "down" ? offset : 0), col: entry.col + (entry.direction === "across" ? offset : 0), offset }));
   }
   function focusEntry(index: number, offset = 0) {
+    activeRef.current = index;
     setActiveEntry(index);
     const puzzle = activeDeck.crossword;
     if (!puzzle) return;
@@ -207,7 +238,7 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
         <option value={GENERAL}>General</option>
         {ready.map(course => <option key={course.id} value={course.id}>{course.code} {course.title}</option>)}
       </NativeSelect>
-      <span>Round {round} · 1 / 1</span>
+      <span>Round {round}</span>
     </div>
     {loading ? <p className="arcade-status">Preparing your puzzle…</p> : null}
     {!loading && courseId !== GENERAL && courseQuery.isError ? <p className="arcade-status" role="status">Could not load this course. <button className="text-action" onClick={() => void courseQuery.refetch()}>Try again</button></p> : null}
@@ -219,37 +250,52 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
       <Button onClick={() => {
         if (!preview) { try { localStorage.setItem(roundKey(userId, game, courseId), String(round >= 40 ? 1 : round + 1)); window.dispatchEvent(new Event("arcade-round-change")); } catch { /* Continue locally if storage is unavailable. */ } }
         setDealNonce(value => value + 1);
-        setPuzzleIndex(0); setResponse(null); setFinished(false); setScore(0); setOrder([]); setPlaced({});
+        setPuzzleIndex(0); setResponse(null); setFinished(false); setScore(0); setOrder([]); setPlaced({}); setWrongItems([]); setSelected(null);
         setLetters({}); setShowAnswers(false); setCheckedCells([]); setSeconds(40); setSaveFailed(false);
       }}>Play again</Button>
     </section> : null}
     {!loading && !finished && selectedPuzzle && game === "code-order" && "steps" in selectedPuzzle ? <section className="arcade-panel">
       <p className="arcade-kicker">Arrange the steps</p><h2>{selectedPuzzle.title}</h2>
-      <div className={`arcade-list ${dragging !== null ? "is-dragging" : ""}`} onPointerMove={event => {
-        if (dragStart.current === null) return;
-        const target = document.elementFromPoint(event.clientX, event.clientY)?.closest("[data-order-index]") as HTMLElement | null;
-        if (target) {
-          const destination = Number(target.dataset.orderIndex);
-          moveOrder(dragStart.current.index, destination);
-          dragStart.current.index = destination;
-        }
-      }}>
-        {(order.length ? order : selectedPuzzle.shuffled).map((step, index) => <div className="arcade-order-row" key={`${step}-${index}`} data-order-index={index} data-dragging={dragging === index}>
-          <button className="arcade-drag-handle" aria-label={`Drag row ${index + 1}`} onPointerDown={event => { dragStart.current = { index, y: event.clientY }; setDragging(index); event.currentTarget.setPointerCapture(event.pointerId); }} onPointerUp={() => { dragStart.current = null; setDragging(null); }} onPointerCancel={() => { dragStart.current = null; setDragging(null); }}>⋮⋮</button>
+      <div className={`arcade-list ${dragging !== null ? "is-dragging" : ""}`}>
+        {(order.length ? order : selectedPuzzle.shuffled).map((step, index) => <div className="arcade-order-row" key={step} data-order-index={index} data-dragging={dragging === index} style={{ transform: dragging === index ? `translateY(${dragOffset}px)` : undefined }}>
+          <button
+            className="arcade-drag-handle"
+            aria-label={`Drag row ${index + 1}`}
+            onPointerDown={event => startRowDrag(index, event.clientY)}
+          >
+            ⋮⋮
+          </button>
           <span>{step}</span>
           <button aria-label={`Move ${step} up`} onClick={() => moveOrder(index, index - 1)}>↑</button><button aria-label={`Move ${step} down`} onClick={() => moveOrder(index, index + 1)}>↓</button>
         </div>)}
       </div>
-      {response ? <><p className={`arcade-feedback ${response.correct ? "is-correct" : "is-wrong"}`} role="status">{response.message}</p><Button onClick={next}>Next</Button></> : <Button onClick={() => checkOrder(selectedPuzzle)}>Check order</Button>}
+      {response ? (
+        <>
+          <p className={`arcade-feedback ${response.correct ? "is-correct" : "is-wrong"}`} role="status">
+            {response.message}
+          </p>
+          <Button onClick={next}>Next</Button>
+        </>
+      ) : (
+        <Button onClick={() => checkOrder(selectedPuzzle)}>Check order</Button>
+      )}
     </section> : null}
     {!loading && !finished && selectedPuzzle && game === "sort-it" && "buckets" in selectedPuzzle ? <section className="arcade-panel">
       <p className="arcade-kicker">Place each item <strong className="arcade-clock">{seconds}s</strong></p>
       <div className="arcade-chips">{selectedPuzzle.buckets.flatMap(bucket => bucket.items).filter(item => !Object.values(placed).some(items => items.includes(item))).map(item => {
         const bucket = Object.entries(placed).find(([, items]) => items.includes(item))?.[0];
-        return <button key={item} className={`arcade-chip ${wrongItems.includes(item) ? "is-wrong" : ""}`} aria-pressed={selected === item} onClick={() => bucket ? placeItem(item, null) : selected ? placeItem(selected, bucket ?? selectedPuzzle.buckets[0]!.name) : setSelected(item)}
+        return <button key={item} className={`arcade-chip ${wrongItems.includes(item) ? "is-wrong" : ""}`} aria-pressed={selected === item} onClick={() => setSelected(current => current === item ? null : item)}
           onPointerDown={event => { chipStart.current = { item, x: event.clientX, y: event.clientY }; event.currentTarget.setPointerCapture(event.pointerId); }}
           onPointerMove={event => { if (chipStart.current?.item === item) event.currentTarget.style.transform = `translate(${event.clientX - chipStart.current.x}px, ${event.clientY - chipStart.current.y}px)`; }}
-          onPointerUp={event => { const start = chipStart.current; chipStart.current = null; event.currentTarget.style.transform = ""; if (!start) return; const target = document.elementFromPoint(event.clientX, event.clientY)?.closest("[data-bucket]") as HTMLElement | null; if (target) placeItem(item, target.dataset.bucket ?? null); }}>
+          onPointerUp={event => {
+            const start = chipStart.current;
+            chipStart.current = null;
+            event.currentTarget.style.transform = "";
+            if (!start) return;
+            const target = document.elementsFromPoint(event.clientX, event.clientY).map(node => node.closest<HTMLElement>("[data-bucket]")).find(Boolean);
+            if (target) placeItem(item, target.dataset.bucket ?? null);
+          }}
+        >
           {item}{bucket ? <small> · {bucket} · tap to return</small> : null}
         </button>;
       })}</div>
@@ -262,30 +308,85 @@ export function CourseArcadeGame({ game, userId, preview = false }: { game: Arca
       <p className="arcade-kicker">Tap the wrong {selectedPuzzle.kind === "code" ? "line" : "term"}</p>
       {selectedPuzzle.kind === "code" ? <div className="arcade-bug-code">{(selectedPuzzle.lines ?? []).map((line, index) => <button key={`${line}-${index}`} onClick={() => chooseBug(selectedPuzzle, line)}>{line}</button>)}</div> : <div className="arcade-bug-text">{(() => {
         const start = selectedPuzzle.text.indexOf(selectedPuzzle.wrong);
-        if (start < 0) return <span>{selectedPuzzle.text}</span>;
-        return <><span>{selectedPuzzle.text.slice(0, start)}</span><button onClick={() => chooseBug(selectedPuzzle, selectedPuzzle.wrong)}>{selectedPuzzle.wrong}</button><span>{selectedPuzzle.text.slice(start + selectedPuzzle.wrong.length)}</span></>;
+        const before = start < 0 ? selectedPuzzle.text : selectedPuzzle.text.slice(0, start);
+        const after = start < 0 ? "" : selectedPuzzle.text.slice(start + selectedPuzzle.wrong.length);
+        const tokens = [...before.split(/\s+/), ...(start < 0 ? [] : [selectedPuzzle.wrong]), ...after.split(/\s+/)].filter(Boolean);
+        return tokens.map((token, index) => <button key={`${token}-${index}`} disabled={Boolean(response)} data-wrong={response && token === selectedPuzzle.wrong ? true : undefined} onClick={() => chooseBug(selectedPuzzle, token)}>{token}</button>);
       })()}</div>}
       {response ? <><p className={`arcade-feedback ${response.correct ? "is-correct" : "is-wrong"}`} role="status">{response.message}</p><Button onClick={next}>Next</Button></> : <p className="arcade-hint">Tap the part that makes the statement false.</p>}
     </section> : null}
     {!loading && !finished && selectedPuzzle && game === "mini-crossword" && "entries" in selectedPuzzle ? <section className="arcade-panel">
-      <p className="arcade-kicker">Course definitions · {selectedPuzzle.entries.length} words</p>
+      <p className="arcade-kicker">{courseId === GENERAL ? "Definitions" : "Course definitions"} · {selectedPuzzle.entries.length} words</p>
       <div className="arcade-crossword-wrap"><div className="arcade-crossword" style={{ "--cols": selectedPuzzle.width, "--rows": selectedPuzzle.height } as React.CSSProperties}>
         {Array.from({ length: selectedPuzzle.height * selectedPuzzle.width }, (_, cell) => {
           const row = Math.floor(cell / selectedPuzzle.width), col = cell % selectedPuzzle.width;
-          const hits = selectedPuzzle.entries.flatMap((entry, entryIndex) => [...entry.answer].map((letter, offset) => ({ entry, entryIndex, letter, offset, row: entry.row + (entry.direction === "down" ? offset : 0), col: entry.col + (entry.direction === "across" ? offset : 0) })).filter(part => part.row === row && part.col === col));
+          const hits = selectedPuzzle.entries.flatMap((entry, entryIndex) =>
+            [...entry.answer].map((letter, offset) => ({
+              entry,
+              entryIndex,
+              letter,
+              offset,
+              row: entry.row + (entry.direction === "down" ? offset : 0),
+              col: entry.col + (entry.direction === "across" ? offset : 0),
+            })).filter(part => part.row === row && part.col === col),
+          );
           if (!hits.length) return <i key={cell} />;
           const key = cellKey(row, col);
           const number = crosswordNumbers.starts.get(key);
           return <label className={checkedCells.includes(key) ? "is-wrong" : ""} key={cell}>
             {number !== undefined ? <small>{number}</small> : null}
             <input ref={node => { inputRefs.current[key] = node; }} aria-label={`Crossword row ${row + 1}, column ${col + 1}`} maxLength={1} value={showAnswers ? hits[0]!.letter : letters[key] ?? ""}
-              onFocus={() => setActiveEntry(hits[0]!.entryIndex)} onChange={event => setCrosswordLetter(hits[0]!.entryIndex, hits[0]!.offset, event.target.value)}
-              onKeyDown={event => { if (event.key === "Backspace" && !letters[key]) { const previous = entryCells(selectedPuzzle, activeEntry)[Math.max(0, hits[0]!.offset - 1)]; if (previous) inputRefs.current[cellKey(previous.row, previous.col)]?.focus(); } }} />
+              onFocus={event => { event.target.select(); if (!hits.some(hit => hit.entryIndex === activeRef.current)) { activeRef.current = hits[0]!.entryIndex; setActiveEntry(hits[0]!.entryIndex); } }} onChange={event => { const hit = hits.find(part => part.entryIndex === activeRef.current) ?? hits[0]!; setCrosswordLetter(hit.entryIndex, hit.offset, event.target.value); }}
+              onKeyDown={event => {
+                const hit = hits.find(part => part.entryIndex === activeRef.current) ?? hits[0]!;
+                if (/^[a-z]$/i.test(event.key) && !event.ctrlKey && !event.metaKey) { event.preventDefault(); setCrosswordLetter(hit.entryIndex, hit.offset, event.key); return; }
+                if (event.key !== "Backspace") return;
+                event.preventDefault();
+                setLetters(previous => ({ ...previous, [key]: "" }));
+                const cells = entryCells(selectedPuzzle, hit.entryIndex);
+                const previous = cells[Math.max(0, hit.offset - 1)];
+                if (previous) inputRefs.current[cellKey(previous.row, previous.col)]?.focus();
+              }} />
           </label>;
         })}
       </div></div>
-      <div className="arcade-clue-columns">{(["across", "down"] as const).map(direction => <div key={direction}><h3>{direction}</h3><ol>{selectedPuzzle.entries.map((entry, index) => ({ entry, index })).filter(({ entry }) => entry.direction === direction).map(({ entry, index }) => <li key={`${entry.answer}-${index}`}><button aria-pressed={activeEntry === index} onClick={() => focusEntry(index)}><strong>{crosswordNumbers.entry.get(index)}.</strong> {entry.clue} <small>({entry.answer.length})</small></button></li>)}</ol></div>)}</div>
-      {response ? <><p className={`arcade-feedback ${response.correct ? "is-correct" : "is-wrong"}`} role="status">{response.message}</p><Button onClick={next}>Next</Button></> : <div className="arcade-actions"><Button onClick={() => crosswordCheck(selectedPuzzle)}>Check</Button><Button variant="outline" onClick={() => setShowAnswers(true)}>Show answers</Button></div>}
+      <div className="arcade-clue-columns">
+        {["across", "down"].map(direction => (
+          <div key={direction}>
+            <h3>{direction}</h3>
+            <ol>
+              {selectedPuzzle.entries
+                .map((entry, index) => ({ entry, index }))
+                .filter(({ entry }) => entry.direction === direction)
+                .sort((left, right) => crosswordNumbers.entry.get(left.index)! - crosswordNumbers.entry.get(right.index)!)
+                .map(({ entry, index }) => (
+                  <li key={`${entry.answer}-${index}`}>
+                    <button aria-pressed={activeEntry === index} onClick={() => focusEntry(index)}>
+                      <strong>{crosswordNumbers.entry.get(index)}.</strong> {entry.clue} <small>({entry.answer.length})</small>
+                    </button>
+                  </li>
+                ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+      {response ? (
+        <>
+          <p className={`arcade-feedback ${response.correct ? "is-correct" : "is-wrong"}`} role="status">
+            {response.message}
+          </p>
+          <Button onClick={next}>Next</Button>
+        </>
+      ) : (
+        <div className="arcade-actions">
+          <Button onClick={() => crosswordCheck(selectedPuzzle)}>Check</Button>
+          {showAnswers ? (
+            <span className="arcade-hint" role="status">Answers are shown.</span>
+          ) : (
+            <Button variant="outline" onClick={() => setShowAnswers(true)}>Show answers</Button>
+          )}
+        </div>
+      )}
     </section> : null}
   </main>;
 }

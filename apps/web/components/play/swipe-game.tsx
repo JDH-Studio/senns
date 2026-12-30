@@ -38,13 +38,27 @@ export function SwipeGame({ userId, preview = false }: { userId: string; preview
   const start = useRef<number | null>(null);
   const api = useSemmsApi();
   const available = courses.data?.filter(course => course.lessons > 0) ?? [];
-  const checks = useQueries({ queries: available.map(item => ({ queryKey: ["course-play", userId, item.id], staleTime: 300_000, queryFn: async () => { const response = await fetch(`/api/course-play?course=${item.id}`); if (!response.ok) throw new Error("The course did not load."); return await response.json() as { swipe: SwipeStatement[] }; } })) });
+  const checks = useQueries({
+    queries: available.map(item => ({
+      queryKey: ["course-play", userId, item.id],
+      staleTime: 300_000,
+      queryFn: async () => {
+        const response = await fetch(`/api/course-play?course=${item.id}`);
+        if (!response.ok) throw new Error("The course did not load.");
+        return await response.json() as { swipe: SwipeStatement[] };
+      },
+    })),
+  });
   const ready = available.filter((_, index) => (checks[index]?.data?.swipe.length ?? 0) >= 6);
   const course = ready.find(item => item.id === courseId);
   const play = useCoursePlay(userId, course?.id);
   const courseStatements = play.data?.swipe ?? NO_SWIPES;
   useEffect(() => { loadGameSounds("switch", "found"); }, []);
   // General is dealt only after hydration; course requests never block this deck.
+  const loadingCourse = courseId !== GENERAL
+    && (courses.isPending || checks.some(check => check.isPending) || (course && play.isPending));
+  const courseError = courseId !== GENERAL && courses.isError;
+  const playError = Boolean(course && play.isError);
   const cards = course ? courseStatements : statements.length ? statements : initialDeal;
   const active = cards[at];
 
@@ -113,21 +127,77 @@ export function SwipeGame({ userId, preview = false }: { userId: string; preview
 
   return <div className="screen swipe-screen">
     <ScreenBar title="Swipe true or false" back="/battles" />
-    <div className="swipe-toolbar"><NativeSelect aria-label="Course" value={courseId} onChange={event => pickCourse(event.target.value)}><option value={GENERAL}>General</option>{ready.map(item => <option key={item.id} value={item.id}>{item.code} {item.title}</option>)}</NativeSelect><span>{done ? cards.length : Math.min(at + 1, cards.length)} / {cards.length}</span></div>
-    {(courseId !== GENERAL && (courses.isPending || checks.some(check => check.isPending) || (course && play.isPending))) ? <LoadingState label="Getting your cards…" /> : courseId !== GENERAL && courses.isError ? <ErrorState error={courses.error} title="Swipe is unavailable right now" onRetry={() => void courses.refetch()} /> : course && play.isError ? <ErrorState error={play.error} title="These cards did not load" onRetry={() => void play.refetch()} /> : !cards.length ? <LoadingState label="Getting your cards…" /> : !active || done ? <section className="swipe-result">{score >= Math.ceil(cards.length * .8) ? <div className="swipe-confetti" aria-hidden="true">{Array.from({ length: 14 }, (_, i) => <i key={i} style={{ "--i": i } as React.CSSProperties} />)}</div> : null}<p className="swipe-score">{score} <span>of {cards.length}</span></p><h2>{score === cards.length ? "Perfect run" : "Nice work"}</h2><p>Every swipe helps the facts stick.</p>{saveFailed && !preview ? <p role="status">Not saved yet</p> : null}{saveFailed && !preview ? <Button variant="outline" onClick={() => void retrySave()}>Retry save</Button> : null}<Button onClick={restart}>Play again</Button></section> : <>
+    <div className="swipe-toolbar">
+      <NativeSelect aria-label="Course" value={courseId} onChange={event => pickCourse(event.target.value)}>
+        <option value={GENERAL}>General</option>
+        {ready.map(item => (
+          <option key={item.id} value={item.id}>
+            {item.code} {item.title}
+          </option>
+        ))}
+      </NativeSelect>
+      <span>{done ? cards.length : Math.min(at + 1, cards.length)} / {cards.length}</span>
+    </div>
+    {loadingCourse ? (
+      <LoadingState label="Getting your cards…" />
+    ) : courseError ? (
+      <ErrorState
+        error={courses.error}
+        title="Swipe is unavailable right now"
+        onRetry={() => void courses.refetch()}
+      />
+    ) : playError ? (
+      <ErrorState
+        error={play.error}
+        title="These cards did not load"
+        onRetry={() => void play.refetch()}
+      />
+    ) : !cards.length ? (
+      <LoadingState label="Getting your cards…" />
+    ) : !active || done ? (
+      <section className="swipe-result">
+        {score >= Math.ceil(cards.length * .8) ? (
+          <div className="swipe-confetti" aria-hidden="true">
+            {Array.from({ length: 14 }, (_, i) => (
+              <i key={i} style={{ "--i": i } as React.CSSProperties} />
+            ))}
+          </div>
+        ) : null}
+        <p className="swipe-score">{score} <span>of {cards.length}</span></p>
+        <h2>{score === cards.length ? "Perfect run" : "Nice work"}</h2>
+        <p>Every swipe helps the facts stick.</p>
+        {saveFailed && !preview ? <p role="status">Not saved yet</p> : null}
+        {saveFailed && !preview ? (
+          <Button variant="outline" onClick={() => void retrySave()}>Retry save</Button>
+        ) : null}
+        <Button onClick={restart}>Play again</Button>
+      </section>
+    ) : (
+      <>
       <section className="swipe-play">
         <div className="swipe-arrows" aria-hidden="true"><span><X /> False</span><span>True <Check /></span></div>
         <div className="swipe-deck">
         <div className="swipe-card-stack" aria-hidden="true" />
-        <article key={at} className="swipe-card" data-choice={choice === null ? undefined : choice === active.answer ? "right" : "wrong"} data-flying={choice === active.answer || undefined} style={{ transform: `translateX(${drag * 150}px) rotate(${drag * 14}deg)` }} onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerUp} onPointerCancel={() => { start.current = null; setDrag(0); }}>
+        <article
+          key={at}
+          className="swipe-card"
+          data-choice={choice === null ? undefined : choice === active.answer ? "right" : "wrong"}
+          data-flying={choice === active.answer || undefined}
+          style={{ transform: `translateX(${drag * 150}px) rotate(${drag * 14}deg)` }}
+          onPointerDown={pointerDown}
+          onPointerMove={pointerMove}
+          onPointerUp={pointerUp}
+          onPointerCancel={() => { start.current = null; setDrag(0); }}
+        >
           <span className="swipe-drag-label" data-side={drag > 0 ? "true" : "false"} data-visible={Math.abs(drag) > .12 || undefined}>{drag > 0 ? "TRUE" : "FALSE"}</span>
           <p>{active.text}</p>
           {choice === null ? <small>Swipe or choose below</small> : <div className="swipe-feedback"><strong>{choice === active.answer ? "That’s right" : "Not quite"}</strong><span>{active.explanation}</span><small>From {active.lesson}</small></div>}
         </article>
         </div>
-        <div className="swipe-actions"><Button variant="outline" onClick={() => choice !== null && choice !== active.answer ? advance() : void answer(false)} disabled={choice !== null && choice === active.answer}>{choice !== null && choice !== active.answer ? "Next" : <><X /> False</>}</Button><Button onClick={() => choice !== null && choice !== active.answer ? advance() : void answer(true)} disabled={choice !== null && choice === active.answer}>{choice !== null && choice !== active.answer ? "Next" : <><Check /> True</>}</Button></div>
+        <div className="swipe-actions">{choice !== null && choice !== active.answer ? <Button style={{ gridColumn: "1 / -1" }} onClick={() => advance()}>Next</Button> : <><Button variant="outline" onClick={() => void answer(false)} disabled={choice !== null}><X /> False</Button><Button onClick={() => void answer(true)} disabled={choice !== null}><Check /> True</Button></>}</div>
       </section>
       <p className="swipe-scoreline">{score} right so far</p>
-    </>}
+      </>
+    )}
   </div>;
 }

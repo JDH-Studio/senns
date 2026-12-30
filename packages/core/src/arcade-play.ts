@@ -36,7 +36,7 @@ const orderedGeneral = [
   ["Wash the hands", "Rinse with clean water", "Dry with a clean towel"],
   ["Read the instructions", "Complete each step", "Check the finished work"],
   ["Choose a destination", "Plan the route", "Check the travel time"],
-].map((items, i) => ({ type: "list" as const, ordered: true, items, title: `General sequence ${i + 1}` }));
+].map((items, i) => ({ type: "list" as const, ordered: true, items, title: ["Send a form", "Answer a quiz question", "Take a measurement", "Write a paragraph", "Open a document", "Solve a sum", "Grow a seedling", "Wash your hands", "Finish a task", "Plan a trip"][i] }));
 
 const sortGeneral: Array<[string, string[], string, string[]]> = [
   ["Input devices", ["Keyboard", "Mouse", "Microphone"], "Output devices", ["Monitor", "Speaker", "Printer"]],
@@ -44,7 +44,7 @@ const sortGeneral: Array<[string, string[], string, string[]]> = [
   ["Even numbers", ["12", "28", "64"], "Odd numbers", ["15", "31", "79"]],
   ["Nouns", ["river", "teacher", "market"], "Verbs", ["write", "climb", "think"]],
   ["Renewable sources", ["sunlight", "wind", "flowing water"], "Fossil fuels", ["coal", "petroleum", "natural gas"]],
-  ["Nigerian states", ["Lagos", "Kano", "Enugu"], "Nigerian rivers", ["Niger", "Benue", "Osun"]],
+  ["Nigerian states", ["Lagos", "Kano", "Enugu"], "African countries", ["Ghana", "Kenya", "Egypt"]],
   ["Solids", ["ice", "iron", "salt"], "Liquids", ["water", "oil", "milk"]],
   ["Punctuation", ["comma", "full stop", "question mark"], "Parts of speech", ["adjective", "pronoun", "conjunction"]],
 ];
@@ -97,7 +97,8 @@ const explicitGeneralBugs: BugPuzzle[] = [
     ["Lagos", "Kano"], ["Abuja", "Lagos"], ["Niger", "Benue"], ["Naira", "Cedi"],
   ] as Array<[string, string]>).map(([answer, wrong]) => {
     const fact = generalPairs.find(pair => pair[0] === answer)!;
-    return { text: `${wrong} means ${fact[1].replace(/[.]$/, "")}.`, wrong, correctText: `${answer} means ${fact[1]}`, explanation: `${answer}: ${fact[1]}`, lesson: fact[2], kind: "definition" as const };
+    const meaning = fact[1].replace(/^(A|An|The) /, article => article.toLowerCase());
+    return { text: `${wrong} means ${meaning.replace(/[.]$/, "")}.`, wrong, correctText: `${answer} means ${meaning}`, explanation: `${answer}: ${fact[1]}`, lesson: fact[2], kind: "definition" as const };
   }),
   ...([
     { lines: ["let score = 10;", "console.log(score);"], wrong: "console.log(scroe);", correctLines: ["let score = 10;", "console.log(score);"], lesson: "Computing" },
@@ -130,7 +131,7 @@ export function buildCodeOrder(lessons: HuntLesson[]): OrderedPuzzle[] {
   for (const lesson of lessons) for (const block of lesson.blocks ?? []) {
     let steps: string[] | undefined;
     let title = lesson.title;
-    if (block.type === "list" && block.ordered) { steps = block.items; title = "Ordered lesson steps"; }
+    if (block.type === "list" && block.ordered) { steps = block.items; title = "title" in block && typeof block.title === "string" ? block.title : "Ordered lesson steps"; }
     if (block.type === "worked_example") { title = block.title; steps = [...block.steps.map(s => s.calculation), block.answer]; }
     if (!steps || steps.length < 3 || steps.length > 8 || steps.some(s => !clean(s) || clean(s).length > 110)) continue;
     if (new Set(steps.map(s => s.toLowerCase())).size !== steps.length) continue;
@@ -164,30 +165,27 @@ export function buildSortIt(lessons: HuntLesson[]): SortPuzzle[] {
 }
 
 export function buildBugHunt(lessons: HuntLesson[]): BugPuzzle[] {
+  // The swapped-in term comes from the same lesson. A pair is skipped when either meaning names the
+  // other term, or when the two meanings read alike, so the false sentence cannot also be true.
+  const words = (text: string) => new Set(text.toLowerCase().match(/[a-z]{4,}/g) ?? []);
+  const alike = (a: string, b: string) => {
+    const left = words(a), right = words(b);
+    return [...left].filter(word => right.has(word)).length * 2 >= Math.min(left.size, right.size);
+  };
   const out = lessons.filter(lesson => lesson.title !== "General").flatMap(lesson => {
     const terms = pairTerms([lesson]);
-    let heading = "";
-    const categorized = (lesson.blocks ?? []).flatMap(block => {
-      if (block.type === "heading") { heading = clean(block.text); return []; }
-      if (block.type !== "list" || block.ordered || !heading || /synonym|antonym|similar|opposite/i.test(heading)) return [];
-      const category = heading;
-      heading = "";
-      return [{ category, terms: block.items.map(clean) }];
-    });
-    return categorized.flatMap(category => {
-      const members = terms.filter(term => category.terms.some(item => item.toLowerCase() === term.term.toLowerCase()));
-      return members.flatMap(item => {
-        const distractor = members.find(other => other.term !== item.term
-          && other.term.split(/\s+/).length === item.term.split(/\s+/).length
-          && !item.meaning.toLowerCase().includes(other.term.toLowerCase())
-          && !other.meaning.toLowerCase().includes(item.term.toLowerCase()));
-        if (!distractor) return [];
-        const correctText = `${item.term} means ${item.meaning.replace(/[.]$/, "")}.`;
-        return [{ text: `${distractor.term} means ${item.meaning.replace(/[.]$/, "")}.`, wrong: distractor.term, correctText, explanation: `${item.term}: ${item.meaning}`, lesson: item.lesson, kind: "definition" as const }];
-      });
+    return terms.flatMap((item, index) => {
+      const others = [...terms.slice(index + 1), ...terms.slice(0, index)];
+      const distractor = others.find(other => other.term !== item.term && !alike(item.meaning, other.meaning)
+        && !item.meaning.toLowerCase().includes(other.term.toLowerCase())
+        && !other.meaning.toLowerCase().includes(item.term.toLowerCase()));
+      if (!distractor) return [];
+      const meaning = item.meaning.replace(/^(A|An|The) /, article => article.toLowerCase()).replace(/[.]$/, "");
+      return [{ text: `${distractor.term} means ${meaning}.`, wrong: distractor.term, correctText: `${item.term} means ${meaning}.`, explanation: `${item.term}: ${item.meaning}`, lesson: item.lesson, kind: "definition" as const }];
     });
   });
-  return [...out, ...explicitGeneralBugs];
+  // General items never appear in a course deck.
+  return lessons.every(lesson => lesson.title === "General") ? explicitGeneralBugs : out;
 }
 
 type Cell = { r: number; c: number; ch: string };
@@ -210,6 +208,7 @@ export function buildCrossword(terms: PairTerm[], minimum = 5): CrosswordPuzzle 
     for (const cell of placement(first.answer, 0, 0, "across")) cells.set(`${cell.r},${cell.c}`, cell.ch);
     for (const term of chosen.slice(1)) {
       let found: CrosswordEntry | undefined;
+      let best = Infinity;
       for (const existing of placed) for (const anchor of placement(existing.answer, existing.row, existing.col, existing.direction)) {
         for (let i = 0; i < term.answer.length; i++) {
           if (term.answer[i] !== anchor.ch) continue;
@@ -219,9 +218,17 @@ export function buildCrossword(terms: PairTerm[], minimum = 5): CrosswordPuzzle 
           const crossing = cellsHere.some(cell => cells.get(`${cell.r},${cell.c}`) === cell.ch);
           const clear = cellsHere.every(cell => !cells.has(`${cell.r},${cell.c}`) || cells.get(`${cell.r},${cell.c}`) === cell.ch);
           const sidesClear = cellsHere.every(cell => cells.has(`${cell.r},${cell.c}`) || (direction === "across" ? !cells.has(`${cell.r - 1},${cell.c}`) && !cells.has(`${cell.r + 1},${cell.c}`) : !cells.has(`${cell.r},${cell.c - 1}`) && !cells.has(`${cell.r},${cell.c + 1}`)));
-          if (crossing && clear && sidesClear) { found = { answer: term.answer, clue: term.meaning, lesson: term.lesson, row, col, direction }; break; }
+          // The squares just before and after a word must be empty, or two words run together.
+          const last = cellsHere.at(-1)!;
+          const endsClear = !cells.has(direction === "across" ? `${row},${col - 1}` : `${row - 1},${col}`) && !cells.has(direction === "across" ? `${last.r},${last.c + 1}` : `${last.r + 1},${last.c}`);
+          if (!crossing || !clear || !sidesClear || !endsClear) continue;
+          // Keep the grid as small and square as it can be, so it fits a phone.
+          const all = [...cellsHere, ...[...cells.keys()].map(key => { const [r, c] = key.split(",").map(Number); return { r: r!, c: c! }; })];
+          const height = Math.max(...all.map(x => x.r)) - Math.min(...all.map(x => x.r)) + 1;
+          const width = Math.max(...all.map(x => x.c)) - Math.min(...all.map(x => x.c)) + 1;
+          const size = Math.max(width, height) * 100 + width + height;
+          if (width <= 12 && height <= 14 && size < best) { best = size; found = { answer: term.answer, clue: term.meaning, lesson: term.lesson, row, col, direction }; }
         }
-        if (found) break;
       }
       if (!found) continue;
       placed.push(found);

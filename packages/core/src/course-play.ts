@@ -52,8 +52,8 @@ export function swipeStatements(lessons: HuntLesson[]): SwipeStatement[] {
     if (!safeWrong.length) return [];
     const explanation = `Correct answer: ${correct}. ${block.explanation?.trim() || ""}`.trim();
     return [
-      { text: `${block.question.replace(/[?]+$/, "?")}\n${correct}.`, answer: true, explanation, lesson: lesson.title },
-      { text: `${block.question.replace(/[?]+$/, "?")}\n${safeWrong[0]}.`, answer: false, explanation, lesson: lesson.title },
+      { text: `${block.question.replace(/[?]+$/, "?")}\nAnswer: ${correct}.`, answer: true, explanation, lesson: lesson.title },
+      { text: `${block.question.replace(/[?]+$/, "?")}\nAnswer: ${safeWrong[0]}.`, answer: false, explanation, lesson: lesson.title },
     ];
   }).slice(0, MAX_QUESTIONS);
 }

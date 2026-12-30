@@ -47,6 +47,7 @@
 }
 
 .arcade-list.is-dragging { overflow: hidden; }
+.arcade-list.is-dragging .arcade-order-row:not([data-dragging="true"]) { opacity: .62; }
 
 .arcade-order-row {
   display: grid;
@@ -78,13 +79,16 @@
 .arcade-bucket > div { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .arcade-bug-text { font-size: clamp(21px, 5vw, 29px); line-height: 1.65; }
-.arcade-bug-text button { display: inline; border: 0; border-radius: 4px; background: transparent; color: inherit; font: inherit; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; }
+.arcade-bug-text { display: flex; flex-wrap: wrap; gap: 2px; }
+.arcade-bug-text button { border: 0; border-radius: 6px; padding: 0 4px; background: transparent; color: var(--color-ink); font: inherit; }
+.arcade-bug-text button:active { background: var(--color-surface-tint); }
+.arcade-bug-text button[data-wrong] { background: var(--color-surface-tint); text-decoration: line-through; color: var(--color-danger); }
 .arcade-bug-code { display: grid; gap: 8px; }
 .arcade-bug-code button { padding: 12px; border: 1px solid var(--color-line); border-radius: 8px; background: var(--color-surface-tint); color: var(--color-ink); text-align: left; font-family: ui-monospace, monospace; }
 
 .arcade-crossword-wrap { width: 100%; overflow: auto; }
-.arcade-crossword { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-template-rows: repeat(var(--rows), minmax(0, 1fr)); width: min(100%, 420px); aspect-ratio: calc(var(--cols) / var(--rows)); gap: 2px; margin-inline: auto; padding: 5px; border: 1px solid var(--color-line); border-radius: 8px; }
-.arcade-crossword i { min-width: 0; background: var(--color-surface); }
+.arcade-crossword { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-template-rows: repeat(var(--rows), minmax(0, 1fr)); width: min(100%, calc(var(--cols) * 34px)); aspect-ratio: calc(var(--cols) / var(--rows)); gap: 0; margin-inline: auto; padding: 0; border: 0; border-radius: 0; }
+.arcade-crossword i { min-width: 0; }
 .arcade-crossword label { position: relative; display: block; min-width: 0; min-height: 0; }
 .arcade-crossword label small { position: absolute; z-index: 1; top: 1px; left: 2px; color: #272621; font-size: clamp(6px, 1.5vw, 9px); line-height: 1; }
 .arcade-crossword label.is-wrong input { border-color: #b33d3d; background: #ffe2dc; }
