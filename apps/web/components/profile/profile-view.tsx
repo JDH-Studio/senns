@@ -42,7 +42,9 @@ export function ProfileView({ registration = null, email = null }: { registratio
   };
   const p = profile.data;
   const progress = xpProgress(p.xp_total);
-  const university = p.academic?.university.name ?? NIGERIAN_UNIVERSITIES.find(item => item.value === registration?.universitySlug)?.label;
+  const registered = NIGERIAN_UNIVERSITIES.find(item => item.value === registration?.universitySlug)?.label;
+  // National-curriculum students keep seeing the university they chose.
+  const university = p.academic?.university.name === "Other Nigerian university" ? registered ?? p.academic.university.name : p.academic?.university.name ?? registered;
   const academicLine = [p.academic?.department.name ?? registration?.department, p.academic?.level.label].filter(Boolean).join(", ");
   const accepted = friends.data?.people.filter(person => person.state === "accepted").length ?? 0;
   const requests = friends.data?.people.filter(person => person.state === "pending" && person.incoming).length ?? 0;

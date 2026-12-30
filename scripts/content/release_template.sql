@@ -9,7 +9,7 @@ begin
   if exists(@GUARD@) then raise exception '@CODE@ already has these lessons. Nothing was changed.'; end if;
   if exists(select 1 from private.past_paper_bank where id='@PID@') then raise exception 'The exam questions are already there. Nothing was changed.'; end if;
   select user_id into v_admin from public.user_roles where role='admin' order by user_id limit 1;
-  select university_id into v_uni from public.course_offerings where course_id=v_course limit 1;
+  select o.university_id into v_uni from public.course_offerings o join public.universities u on u.id=o.university_id where o.course_id=v_course order by (u.slug='adeleke-university-ede-osun-state') desc limit 1;
   perform set_config('request.jwt.claim.sub',v_admin::text,true);
   perform set_config('request.jwt.claim.role','authenticated',true);
   perform set_config('request.jwt.claims',json_build_object('sub',v_admin::text,'role','authenticated','aal','aal1')::text,true);
