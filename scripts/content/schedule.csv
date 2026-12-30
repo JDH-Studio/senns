@@ -1,0 +1,301 @@
+code,title,students,lessons,questions,state
+AUE-GST 201,Philosophy of Education,98,40,0,todo
+ENT 211,Entrepreneurship and Innovation,98,13,0,todo
+AUE-GST 101,Use of Library,74,8,0,todo
+MTH 101,Elementary Mathematics I,64,26,0,todo
+BIO 101,General Biology I,61,21,0,todo
+STA 111,Descriptive Statistics,33,27,0,todo
+AUE-CSC 204,Web Technologies,3,5,42,todo
+AUE-CSC 301,Formal Theory of Computation and Automata,3,4,4,todo
+AUE-CSC 303,E-Commerce,3,2,2,todo
+COS 202,Computer Programming II,3,5,43,todo
+CSC 301,Data Structures,3,4,5,todo
+CSC 309,Artificial Intelligence,3,3,3,todo
+GST 212,"Philosophy, Logic and Human Existence",3,5,39,todo
+AUE-CSC 104,Computer Hardware,2,5,0,todo
+AUE-CSC 202,System Analysis and Design,2,7,2,todo
+AUE-GST 102,God in Modern Society,2,6,0,todo
+IFT 212,Computer Architecture and Organization,2,7,52,todo
+INS 204,Systems Analysis and Design,2,3,2,todo
+STA 112,Probability I,2,45,0,todo
+AUE-CSC 403,Modelling and Simulation,1,1,40,todo
+ICT 305,Data Communication System & Network,1,3,3,todo
+CSC 308,Operating Systems,0,3,3,todo
+CSC 322,Computer Science Innovation and New Technologies,0,2,2,todo
+CYB 305,Digital Forensics and Investigation Methods,0,3,3,todo
+DTS 304,Data Management I,0,2,2,todo
+IFT 203,Introduction to Web Technology,2,0,0,todo
+IFT 205,Introduction to Information Technology,2,0,0,todo
+ACC 101,Principles of Accounting I,1,0,0,todo
+AMS 101,Principles of Management,1,0,0,todo
+BUA 101,Introduction to Business I,1,0,0,todo
+CLE 401,Clinical and Moot Court Practice I,1,0,0,todo
+CMS 101,Introduction to Human Communication,1,0,0,todo
+COS 409,Research Methodology and Technical Report Writing,1,0,0,todo
+CPE 301,Computer Organization and Architecture,1,0,0,todo
+CPE 401,Microprocessor and Embedded Systems,1,0,0,todo
+CPE 403,Control System,1,0,0,todo
+CPE 405,Fundamental of Software Engineering,1,0,0,todo
+CPE 411,Hardware Design Techniques and Verification,1,0,0,todo
+CPE 413,Research Methods,1,0,0,todo
+CSC 299,SIWES I,1,0,0,todo
+CSC 401,Algorithms and Complexity Analysis,1,0,0,todo
+CSC 497,Final Year Project I,1,0,0,todo
+CYB 299,SIWES I,1,0,0,todo
+ECO 101,Principles of Economics I,1,0,0,todo
+ECO 103,Introductory Mathematics I,1,0,0,todo
+ECO 203,Introduction to Macroeconomics I,1,0,0,"skipped: validator did not report 0 problems: 10 problems
+Circular flow and national income accounting formula outside \( \): worked_example
+GDP components and the expenditure approach formula outside \( \): worked_example
+GDP, GNP and national income derivatives formula outside \( \): worked_example
+Nominal GDP, real GDP and the GDP deflator formula outside \( \): worked_example
+Consumer price index and cost of living formula outside \( \): worked_example
+Consumption theories and household decisions formula outside \( \): worked_example
+Saving, APC, APS, MPC and MPS formula outside \( \): worked_example
+The spending multiplier and adjustment process formula outside \( \): worked_example
+Government in a three-sector macroeconomic model "
+ECO 205,Structure of the Nigerian Economy,1,0,0,todo
+ECO 207,Mathematics for Economists,1,0,0,todo
+EEE 321,Analogue Electronic Circuits I,1,0,0,todo
+GET 301,Engineering Mathematics III,1,0,0,todo
+GET 305,Engineering Statistics and data Analytics,1,0,0,todo
+GET 307,"Introduction to Artificial Intelligence, Machine Learning and Convergent Technologies",1,0,0,todo
+GET 355,Engineering Economics,1,0,0,todo
+INS 401,Project Management,1,0,0,todo
+MCB 231,Basic Techniques in Microbiology,1,0,0,todo
+MCM 101,Foundations of Broadcasting and Film,1,0,0,todo
+MCM 103,Introduction to Advertising,1,0,0,todo
+MCM 105,Introduction to Book Publishing,1,0,0,todo
+MCM 107,Introduction to Photojournalism,1,0,0,todo
+MEE 101,Introduction to Mechanical Engineering,1,0,0,todo
+PPL 403,Equity and Trust I,1,0,0,todo
+PPL 405,Property Law I,1,0,0,todo
+PUL 321,Law and Medicine I,1,0,0,todo
+PUL 401,Law of Evidence I,1,0,0,todo
+SEN 299,SIWES I,1,0,0,todo
+AGE 521,Cost Engineering and Evaluation,0,0,0,todo
+AGE 594,Waste Management and Control Engineering,0,0,0,todo
+ANA 204,"Anatomy of Thorax, Abdomen, Pelvis and Perineum",0,0,0,todo
+BCH 202,General and Medical Biochemistry II,0,0,0,todo
+BIO 208,Biostatistics,0,0,0,todo
+BUA 102,Introduction to Business II,0,0,0,todo
+CIL 201,Law of Contract I,0,0,0,todo
+CMS 102,Writing for the Media,0,0,0,todo
+CMS 201,History of Nigerian Media,0,0,0,todo
+CMS 301,Theories of Communication,0,0,0,todo
+CMS 302,Data Analysis in Communication Research,0,0,0,todo
+CMS 303,Foundations of Communication Research,0,0,0,todo
+CMS 401,International Communication,0,0,0,todo
+CMS 402,Communication and Society,0,0,0,todo
+CPE 102,Introduction to Computer Engineering,0,0,0,todo
+CPE 302,Measurement and Instrumentation,0,0,0,todo
+CPE 501,Digital System Design and VHDL Programming,0,0,0,todo
+CPE 502,Assigned Project II,0,0,0,todo
+CPE 511,Embedded System Design,0,0,0,todo
+CPE 512,Computer Graphics and Animations,0,0,0,todo
+CPE 513,Human Computer Interaction,0,0,0,todo
+CPE 521,Cyberpreneurship and Cyber laws,0,0,0,todo
+CPE 522,Artificial Neural Network,0,0,0,todo
+CPE 523,High-Performance Computing,0,0,0,todo
+CPE 531,Computer Security Techniques,0,0,0,todo
+CPE 532,Cloud and Grid Computing,0,0,0,todo
+CPE 541,Network Analysis and Management,0,0,0,todo
+CPE 542,Nano Computing,0,0,0,todo
+CPE 551,Fuzzy Logic and Programming,0,0,0,todo
+CPE 552,Machine Learning,0,0,0,todo
+CPE 561,Cryptography Principles and Applications,0,0,0,todo
+CPE 562,Ad hoc and Sensor Networks,0,0,0,todo
+CPE 571,Robotics and Automation I,0,0,0,todo
+CPE 572,Internet and Multimedia Software Development,0,0,0,todo
+CPE 581,Computer Security Techniques II,0,0,0,todo
+CPE 582,Digital Computer Network systems,0,0,0,todo
+CPE 591,Modelling and Simulation,0,0,0,todo
+CPE 592,Computer Forensics,0,0,0,todo
+CPE 594,Robotics and Automation II,0,0,0,todo
+CSC 399,SIWES II,0,0,0,todo
+CSC 402,Ethics and Legal Issues in Computer Science,0,0,0,todo
+CSC 498,Final Year Project II,0,0,0,todo
+CVE 532,Engineering Policy and Law,0,0,0,todo
+CVE 594,Elements of Civil Engineering Practice,0,0,0,todo
+CYB 301,"Cryptography Techniques, Algorithms and Applications",0,0,0,todo
+CYB 302,Biometrics Security,0,0,0,todo
+CYB 303,"Cybersecurity Risks Analysis, Challenges and Mitigation",0,0,0,todo
+CYB 304,Information and Big Data Security,0,0,0,todo
+CYB 322,Cybersecurity Innovation and Entrepreneurship,0,0,0,todo
+CYB 399,SIWES II,0,0,0,todo
+CYB 401,Systems Vulnerability Assessment and Testing,0,0,0,todo
+CYB 402,Steganography: Access Methods and Data Hiding,0,0,0,todo
+CYB 403,Cyber Threat Intelligence and Cyber Conflict,0,0,0,todo
+CYB 404,Cloud Computing Security,0,0,0,todo
+CYB 405,Ethical Hacking and Reverse Engineering,0,0,0,todo
+CYB 406,Deep and Dark Web Security,0,0,0,todo
+CYB 497,Final Year Project I,0,0,0,todo
+CYB 498,Final Year Project II,0,0,0,todo
+DTS 404,Data Management II,0,0,0,todo
+EEE 202,Applied Electricity II,0,0,0,todo
+EEE 322,Digital Electronics Systems and Technology,0,0,0,todo
+EEE 500,Reliability Engineering,0,0,0,todo
+EEE 511,Digital Signal Processing,0,0,0,todo
+EEE 564,Electrical Installation,0,0,0,todo
+ENT 312,Venture Creation,0,0,0,todo
+FST 325,Brewing Science and Technology,0,0,0,todo
+GET 102,Engineering Graphics and Solid Modelling I,0,0,0,todo
+GET 202,Engineering Materials,0,0,0,todo
+GET 204,Students Workshop Practice,0,0,0,todo
+GET 206,Fundamentals of Thermodynamics,0,0,0,todo
+GET 208,Strength of Materials,0,0,0,todo
+GET 210,Engineering Mathematics II,0,0,0,todo
+GET 299,SIWES I: Students Work Experience Scheme,0,0,0,todo
+GET 302,Engineering Mathematics IV,0,0,0,todo
+GET 304,Technical Writing & Communication,0,0,0,todo
+GET 306,Renewable Energy Systems and Technology,0,0,0,todo
+GET 399,SIWES II: Students Work Experience Scheme,0,0,0,todo
+GET 402,Engineering Project I,0,0,0,todo
+GET 404,Engineering Valuation and Costing,0,0,0,todo
+GET 499,SIWES III: Students Work Experience Scheme,0,0,0,todo
+GST 312,Peace and Conflict Resolution,0,0,0,todo
+IFT 299,SIWES I,0,0,0,todo
+IFT 302,Web Application Development,0,0,0,todo
+IFT 304,Web Development using Content Management Systems,0,0,0,todo
+IFT 308,Ethics and Legal Issues in IT,0,0,0,todo
+IFT 310,Mobile Application Development,0,0,0,todo
+IFT 322,IT Innovation and Entrepreneurship,0,0,0,todo
+IFT 342,Network Servers and Infrastructure,0,0,0,todo
+IFT 399,SIWES II,0,0,0,todo
+IFT 403,Mobile and Pervasive Computing,0,0,0,todo
+IFT 410,System Integration and Architecture,0,0,0,todo
+IFT 442,Wireless Communication and Networking,0,0,0,todo
+IFT 497,Final Year Project I,0,0,0,todo
+INS 202,Human-Computer Interaction,0,0,0,todo
+INS 207,Introduction to Information Systems,0,0,0,todo
+INS 299,SIWES I,0,0,0,todo
+INS 301,Business Process Management,0,0,0,todo
+INS 305,Management Theory,0,0,0,todo
+INS 311,Business Process Management,0,0,0,todo
+INS 322,Information Systems Innovation and New Technologies,0,0,0,todo
+INS 399,SIWES II,0,0,0,todo
+INS 403,Business Process Re-engineering,0,0,0,todo
+INS 497,Final Year Project I,0,0,0,todo
+INS 498,Final Year Project II,0,0,0,todo
+LAW 101,English for Legal Writing,0,0,0,todo
+LIT 105,Introduction to Prose,0,0,0,todo
+MCB 299,Industrial Attachment II,0,0,0,todo
+MCB 305,"Fungi of Medical, Food and Industrial Importance",0,0,0,todo
+MCB 307,Immunology,0,0,0,todo
+MCB 309,Food Microbiology,0,0,0,todo
+MCB 322,Bacterial Diversity,0,0,0,todo
+MCB 324,Microbial Ecology,0,0,0,todo
+MCB 398,Entrepreneurship and Microbiology,0,0,0,todo
+MCB 399,Industrial Attachment II,0,0,0,todo
+MCB 405,Principle of Epidemiology and Public Health,0,0,0,todo
+MCB 407,Pathogenic Microbiology,0,0,0,todo
+MCB 412,Microbial Genetics,0,0,0,todo
+MCB 423,Industrial Microbiology,0,0,0,todo
+MCB 424,Microbial Physiology & Metabolism,0,0,0,todo
+MCB 425,Environmental Microbiology,0,0,0,todo
+MCB 431,Petroleum Microbiology,0,0,0,todo
+MCB 482,Virology & Tissue Culture,0,0,0,todo
+MCB 499,Research Project,0,0,0,todo
+MCM 102,Principles of Public Relation,0,0,0,todo
+MCM 104,Introduction to News Writing,0,0,0,todo
+MCM 106,African Communication Systems,0,0,0,todo
+MCM 201,Critical and Reviewing Writing,0,0,0,todo
+MCM 202,Editing and Graphics of Communication,0,0,0,todo
+MCM 203,Feature Writing,0,0,0,todo
+MCM 204,Advanced and Specialized Reporting,0,0,0,todo
+MCM 205,Techniques in Book Publishing,0,0,0,todo
+MCM 206,"Manuscript Editing, Layout and Design in Book Publishing",0,0,0,todo
+MCM 207,Radio/TV News Reporting and Production,0,0,0,todo
+MCM 208,"Radio, TV Programme Writing",0,0,0,todo
+MCM 209,"Drama, Film and Documentary Production",0,0,0,todo
+MCM 210,Presentation and Performance,0,0,0,todo
+MCM 211,Basics of Screenwriting and Film Animation,0,0,0,todo
+MCM 212,Marketing Foundations for PRAD,0,0,0,todo
+MCM 213,Writing for Public Relations,0,0,0,todo
+MCM 214,Advert Copywriting,0,0,0,todo
+MCM 215,Advertising Media Planning,0,0,0,todo
+MCM 301,Mass Communication and Politics,0,0,0,todo
+MCM 302,Online Journalism,0,0,0,todo
+MCM 303,Gender and Communication,0,0,0,todo
+MCM 304,Foreign Correspondence,0,0,0,todo
+MCM 305,Newspaper and Magazine Management and Production,0,0,0,todo
+MCM 306,Investigative Journalism,0,0,0,todo
+MCM 307,Photo Journalism Research Management,0,0,0,todo
+MCM 308,"Broadcast Programming, Management and Operation",0,0,0,todo
+MCM 309,"Commentary, Critical Writing and Public Affairs Broadcasting",0,0,0,todo
+MCM 310,International and Foreign Broadcasting,0,0,0,todo
+MCM 311,Filming Production and Screen Directing,0,0,0,todo
+MCM 312,Organization and Management of Advertising and PR Agencies,0,0,0,todo
+MCM 313,Advertising and PR Research,0,0,0,todo
+MCM 314,International Public Relations and Advertising,0,0,0,todo
+MCM 315,Consumer Affairs,0,0,0,todo
+MCM 401,Original Research Project,0,0,0,todo
+MCM 402,Original Research Project,0,0,0,todo
+MCM 403,Media Attachment,0,0,0,todo
+MCM 404,Mass Media Ethics,0,0,0,todo
+MCM 405,Mass Media Law,0,0,0,todo
+MCM 406,Communication for Development,0,0,0,todo
+MCM 407,Message Design for Development,0,0,0,todo
+MCM 408,Community Media and Relations,0,0,0,todo
+MEE 551,Engineering Management and Economics,0,0,0,todo
+MEE 552,Engineering Risk-Benefit Analysis,0,0,0,todo
+MTH 203,"Sets, Logic and Algebra I",0,0,0,todo
+NSC 202,Foundation of Professional Nursing Practice II (including Introduction to Health/Nursing Informatics),0,0,0,todo
+NSC 206,General and Cellular Pathology,0,0,0,todo
+NSC 301,Epidemiology,0,0,0,todo
+NSC 302,Community/Public Health Nursing II,0,0,0,todo
+NSC 303,Community/Public Health Nursing I,0,0,0,todo
+NSC 306,Medical-Surgical Nursing II,0,0,0,todo
+NSC 307,Human Nutrition,0,0,0,todo
+NSC 308,Medical-Surgical Nursing III,0,0,0,todo
+NSC 309,Nursing Ethics and Jurisprudence,0,0,0,todo
+NSC 312,Medical Surgical Nursing Practicum II (SIWES),0,0,0,todo
+NSC 313,Medical-Surgical Nursing I,0,0,0,todo
+NSC 314,Mental Health Nursing I,0,0,0,todo
+NSC 401,Medical and Surgical Nursing Practicum III,0,0,0,todo
+NSC 402,Maternal and Child Health Nursing III,0,0,0,todo
+NSC 403,Maternal and Child Health II,0,0,0,todo
+NSC 404,Maternal and Child Health Nursing Practicum I,0,0,0,todo
+NSC 405,Mental Health Nursing II,0,0,0,todo
+NSC 406,Curriculum Development and Teaching Methodology,0,0,0,todo
+NSC 409,Research Methodology,0,0,0,todo
+NSC 410,Community/Public Health Nursing III,0,0,0,todo
+NSC 411,Management of Nursing Services,0,0,0,todo
+NSC 501,Community/Public Health Nursing II Practicum,0,0,0,todo
+NSC 502,Maternal and Child Health Nursing Practicum IV,0,0,0,todo
+NSC 503,Maternal and Child Health Practicum II,0,0,0,todo
+NSC 504,Community/Public Health Nursing IV,0,0,0,todo
+NSC 505,Maternal and Child Health Nursing III (Complications in Midwifery),0,0,0,todo
+NSC 506,Community/Public Health Nursing Practicum III,0,0,0,todo
+NSC 508,Entrepreneurship in Nursing,0,0,0,todo
+NSC 509,Health and Nursing Informatics,0,0,0,todo
+NSC 510,Research Project,0,0,0,todo
+NSC 511,Nursing Seminars,0,0,0,todo
+NSC 513,Health Economics,0,0,0,todo
+PHA 301,Pharmacodynamics and Chemotherapy I (Clinical Pharmacology & Therapeutics I),0,0,0,todo
+PHA 302,Pharmacodynamics and Chemotherapy II (Clinical Pharmacology & Therapeutics II),0,0,0,todo
+PHE 403,Biostatistics (including Introduction to Health/Nursing Informatics I),0,0,0,todo
+PHL 105,Introduction to Social and Political Philosophy,0,0,0,todo
+PHY 104,"General Physics IV (Vibration, Waves and Optics)",0,0,0,todo
+PIO 212,Renal and Body Fluids Physiology,0,0,0,todo
+POL 101,Introduction to Political Science,0,0,0,todo
+PPL 441,Taxation Law I,0,0,0,todo
+PPL 501,Company Law I,0,0,0,todo
+PPL 521,Industrial Law I,0,0,0,todo
+PSY 101,Introduction to Psychology,0,0,0,todo
+PUL 101,Legal Methods I,0,0,0,todo
+PUL 201,Constitutional Law I,0,0,0,todo
+PUL 203,Nigerian Legal System I,0,0,0,todo
+PUL 231,Administrative Law I,0,0,0,todo
+PUL 421,Environmental Law I,0,0,0,todo
+PUL 501,Jurisprudence and Legal Theory I,0,0,0,todo
+PUL 521,Law of ADR I,0,0,0,todo
+PUL 541,Human Rights and Civil Liberties Law I,0,0,0,todo
+SEN 304,Software Testing and Quality Assurance,0,0,0,todo
+SEN 306,Software Construction,0,0,0,todo
+SEN 322,Software Engineering Innovation and New Technology,0,0,0,todo
+SEN 399,SIWES II,0,0,0,todo
+SEN 401,Software Configuration Management and Maintenance,0,0,0,todo
+SEN 410,Software Architecture and Design,0,0,0,todo
+SEN 497,Final Year Project I,0,0,0,todo
+SEN 498,Final Year Project II,0,0,0,todo

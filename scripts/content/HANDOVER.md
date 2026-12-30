@@ -38,3 +38,13 @@ If a course still fails after two fix rounds, mark it skipped with the reason an
 
 ## Running unattended
 Write run.ps1 here: it takes the next todo row, runs one fresh `codex exec` for it (small context, model given with -m), runs the checks, commits, pushes and repeats. It stops cleanly on a usage limit or repeated errors, and can be started again to resume. Use the best model the ChatGPT sign-in allows that is not wasteful; gpt-6-luna needed high effort to pass.
+
+## Job: fix explanations (next job after the current course, before any further new course)
+Fix published bank questions that lack a real reason for every option, or whose explanation only repeats the answer.
+- Order: ENT 211 first, then other courses by most repeats and most students (repeats before missing reasons), then lesson checkpoints, then published past questions.
+- A real reason for every option, the right one included: 8 to 25 plain words, saying why it is right or wrong. Base it on the course's published lessons.
+- If a keyed answer looks wrong or doubtful, set "skip" with the reason and list it. Never guess or change a key.
+- Standard for all content, new courses too: no reason or solution text may equal or merely restate its option.
+- Work from a read-only export kept outside this repository. Question versions are immutable: write only reason rows in private.question_option_explanations, the way supabase/migrations/20261225001000_answer_review.sql does. Confirm that reviews of already saved attempts will show the new reasons; report it if they will not.
+- Check each batch: `node scripts/content/check-explanations.mjs <batch.json>` (format in the script). It must pass.
+- Per batch, prepare one SQL file and one undo file outside this repository. Do not load either into the live database until John says publish.
