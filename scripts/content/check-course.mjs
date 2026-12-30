@@ -58,4 +58,4 @@ if (kind === "new") {
   }
 }
 console.log(`${errors.length} course-check problems`);
-if (errors.length) { console.log(errors.slice(0, 60).join("\n")); process.exitCode = 1; }
+if (errors.length) { console.log(errors.join("\n")); process.exitCode = 1; }

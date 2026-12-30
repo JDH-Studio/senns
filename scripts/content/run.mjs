@@ -54,6 +54,7 @@ function parseCsv(text) {
 }
 function csvCell(s) { return /[,"\r\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s; }
 function saveSchedule(rows) {
+  rows.forEach(r => { r.state = String(r.state || "").replace(/\s*[\r\n]+\s*/g, " "); });
   const headers = ["code", "title", "students", "lessons", "questions", "state"];
   fs.writeFileSync(path.join(here, "schedule.csv"), [headers.join(","), ...rows.map(r => headers.map(h => csvCell(String(r[h] ?? ""))).join(","))].join("\n") + "\n");
 }
@@ -136,7 +137,7 @@ function exportExplanationCandidates() {
     order by case when upper(c.code)='ENT 211' then 0 else 1 end,c.code,l.position`, "published checkpoint export");
   return { bank, papers, checkpoints };
 }
-function explanationJob() {
+async function explanationJob() {
   const dir = path.join(work, "explanations"); fs.mkdirSync(dir, { recursive: true });
   const manifestPath = path.join(dir, "progress.json");
   let progress = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : null;
@@ -228,7 +229,19 @@ function explanationJob() {
     : `delete from private.question_option_explanations where question_version_id=${sqlLiteral(u.version)}::uuid and option_id=${sqlLiteral(u.option)}::uuid;`).join("\n")}\n`;
   fs.writeFileSync(path.join(dir, `${base}-apply.sql`), applySql);
   fs.writeFileSync(path.join(dir, `${base}-undo.sql`), undoSql);
+  const publishRows = new Map();
+  for (const u of updates) {
+    if (!publishRows.has(u.version)) {
+      const source = batch.rows.find(r => r.version_id === u.version);
+      publishRows.set(u.version, { id: u.version, prompt: source?.prompt || "", options: [], reasons: {}, skip: "" });
+    }
+    const q = publishRows.get(u.version);
+    q.options.push({ id: u.option, text: batch.rows.find(r => r.version_id === u.version)?.options.find(o => o.id === u.option)?.text || "" });
+    q.reasons[u.option] = u.reason;
+  }
+  fs.writeFileSync(path.join(dir, `batch-${String(batch.index).padStart(4, "0")}-publish.json`), JSON.stringify([...publishRows.values()], null, 2) + "\n");
   progress.done.push(batch.index); fs.writeFileSync(manifestPath, JSON.stringify(progress, null, 2) + "\n");
+  await (await import("./publish.mjs")).publishReady();
   const countLine = `${new Date().toISOString()} explanations batch ${batch.index}: ${batch.rows.length} questions; ${updates.length} option reasons; ${generated.filter(q => q.skip).length} skipped; prepared`;
   fs.appendFileSync(path.join(here, "LOG.md"), countLine + "\n");
   log(countLine);
@@ -264,7 +277,7 @@ function shuffleAnswers(dir) {
     fs.writeFileSync(lessonsFile, JSON.stringify(lessons, null, 2) + "\n");
   }
 }
-const rules = `Write original, accurate Senns course content from the official NUC CCMAS outline. Never invent an outline. Save outline text and URL in outline.txt. Use the keys and structure in sample files. Every formula in strings must be inside \\( \\) as LaTeX; naira inside maths is \\text{N}. No filler or duplicate prompts. Every MCQ has four distinct options, a correct index, and a meaningful 4+ word reason for every option. Never use “textbook”, “notes”, “chapter”, or “the passage” in questions/options/reasons. Videos must be real IDs found through search and each must be confirmed using YouTube oEmbed. Do not claim lecturer review.`;
+const rules = `Write original, accurate Senns course content from the official NUC CCMAS outline. Never invent an outline. Save outline text and URL in outline.txt. Use the keys and structure in sample files. Every formula in strings must be inside \\( \\) as LaTeX; naira inside maths is \\text{N}. No filler or duplicate prompts. Every reason and solution is a full sentence of 8 to 25 words that explains why; it must not equal or restate its option or question. Every MCQ has four distinct options, a correct index, and a reason for every option. Never use “textbook”, “notes”, “chapter”, or “the passage” in questions/options/reasons. Videos must be real IDs found through search and each must be confirmed using YouTube oEmbed. Do not claim lecturer review.`;
 function brief(c, dir) {
   const s = slug(c.code), newCourse = Number(c.lessons) === 0;
   const resume = fs.existsSync(path.join(dir, "lessons.json")) || fs.existsSync(path.join(dir, "exam-questions.json")) ? "Resume from the files already in this work folder. Inspect and preserve valid work; repair or complete it instead of starting over." : "Start the course files in this work folder.";
@@ -275,6 +288,27 @@ function brief(c, dir) {
 function check(dir, c, baseline) {
   const r = exec(process.execPath, [checks, dir, c.type, String(baseline.mcq), String(baseline.written)]);
   return { ok: r.status === 0, output: `${r.stdout || ""}${r.stderr || ""}`.trim() };
+}
+function syncSchedule(rows) {
+  const latest = new Map(parseCsv(fs.readFileSync(path.join(here, "schedule.csv"), "utf8")).map(r => [r.code.toUpperCase(), r]));
+  for (const row of rows) if (latest.has(row.code.toUpperCase())) Object.assign(row, latest.get(row.code.toUpperCase()));
+}
+function contentFailures(dir) {
+  const paper = JSON.parse(fs.readFileSync(path.join(dir, "exam-questions.json"), "utf8")), failures = [];
+  const norm = s => String(s || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+  for (const q of paper.questions || []) if (q.type === "mcq") for (const [i, option] of (q.options || []).entries()) {
+    const reason = String(q.option_explanations?.[i] ?? q.option_explanations?.[String(i)] ?? "").trim(), words = reason.split(/\s+/).filter(Boolean).length;
+    const a = norm(option), b = norm(reason), prompt = norm(q.prompt);
+    if (words < 8 || words > 25 || !/[.!?]$/.test(reason)) failures.push(`${q.id} option ${i}: reason must be a full 8–25 word sentence explaining why`);
+    if (a && (a === b || b.includes(a) || a.includes(b))) failures.push(`${q.id} option ${i}: reason restates its option`);
+    if (prompt && (b.includes(prompt) || prompt.includes(b))) failures.push(`${q.id} option ${i}: reason restates its question`);
+  }
+  for (const q of paper.questions || []) for (const field of ["solution", "explanation", "answer"]) if (typeof q[field] === "string" && q[field].trim()) {
+    const solution = q[field].trim(), s = norm(solution), prompt = norm(q.prompt), words = solution.split(/\s+/).length;
+    if (words < 8 || words > 25 || !/[.!?]$/.test(solution)) failures.push(`${q.id} ${field}: must be a full 8–25 word sentence explaining why`);
+    if ((prompt && (s.includes(prompt) || prompt.includes(s))) || (q.options || []).some(o => norm(o) && (s.includes(norm(o)) || norm(o).includes(s)))) failures.push(`${q.id} ${field}: restates its option or question`);
+  }
+  return failures;
 }
 function git(...args) { return exec(gitBin, args); }
 function commitAndPush(paths, code) {
@@ -297,12 +331,13 @@ async function addVideos(dir) {
     titles.add(v.lesson_title);
     const res = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${v.youtube_id}`).catch(() => null);
     if (!res?.ok) continue;
-    const info = await res.json();
+    const info = await res.json(); v.oembed_verified = true;
     const at = source.indexOf("\n};\nexport function curatedVideosForLesson");
     if (at < 0) throw new Error("could not locate video library insertion point");
     source = source.slice(0, at) + `\n  ${JSON.stringify(v.lesson_title)}: [{ youtube_id: ${JSON.stringify(v.youtube_id)}, title: ${JSON.stringify(`${info.title} | ${info.author_name}`)} }],` + source.slice(at);
     added++;
   }
+  fs.writeFileSync(vf, JSON.stringify(rows, null, 2) + "\n");
   const original = fs.readFileSync(library);
   const eol = original.includes(Buffer.from("\r\n")) ? "\r\n" : "\n";
   fs.writeFileSync(library, source.replace(/\r?\n/g, eol));
@@ -332,19 +367,28 @@ async function processCourse(row) {
   const target = { mcq: Math.max(0, 61 - prior.mcq), written: Math.max(0, 6 - prior.written) };
   let errors = 0, result = "", validatorOk = false;
   let shuffled = false;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt <= 4; attempt++) {
     const instruction = `Follow sample/schemas.ts. Type all text yourself; never generate it by script or template (drafts made that way are rejected). videos.json must be [{"lesson_title","youtube_id","title"}]. Run exactly: node ${JSON.stringify(tsx)} ${JSON.stringify(validator)} . and fix until output starts with "0 problems".`;
-    codexAsk(dir, attempt === 0 ? `${brief(c, dir)} ${instruction}` : `Fix only these check failures; preserve all previously valid material and existing published questions: ${result}\n${instruction}\n${rules}`);
+    if (attempt === 0) codexAsk(dir, `${brief(c, dir)} ${instruction}`);
+    else {
+      const lines = result.split(/\r?\n/), chunks = []; let chunk = "";
+      for (const line of lines) {
+        if (chunk.length + line.length > 7000 && chunk) { chunks.push(chunk); chunk = ""; }
+        chunk += `${chunk ? "\n" : ""}${line}`;
+      }
+      if (chunk) chunks.push(chunk);
+      for (const failures of chunks) codexAsk(dir, `Fix only this complete chunk of check failures; preserve all valid material and published questions:\n${failures}\n${instruction}\n${rules}`);
+    }
     if (fs.existsSync(path.join(dir, "outline.txt")) && fs.readFileSync(path.join(dir, "outline.txt"), "utf8").startsWith("NO OUTLINE")) return { skipped: "no matching NUC CCMAS outline" };
     if (!shuffled) { shuffleAnswers(dir); shuffled = true; }
     const v = exec(process.execPath, [tsx, validator, dir]);
-    const q = check(dir, c, prior); result = `${v.stdout || ""}${v.stderr || ""}\n${q.output}`;
+    const q = check(dir, c, prior), content = contentFailures(dir); result = `${v.stdout || ""}${v.stderr || ""}\n${q.output}${content.length ? `\n${content.join("\n")}` : ""}`;
     validatorOk = (v.stdout || "").startsWith("0 problems");
-    if (validatorOk && q.ok) break;
+    if (validatorOk && q.ok && !content.length) break;
     errors++;
   }
-  if (!validatorOk) return { skipped: `validator did not report 0 problems: ${result.slice(0, 700)}` };
-  if (errors >= 3 || result) { const v = check(dir, c, prior); if (!v.ok) return { skipped: `checks failed after two fix rounds: ${v.output.slice(0, 700)}` }; }
+  if (!validatorOk) return { skipped: `validator did not report 0 problems after four fix rounds: ${result}`, retryable: true };
+  if (errors >= 4 || result) { const v = check(dir, c, prior), content = contentFailures(dir); if (!v.ok || content.length) return { skipped: `checks failed after four fix rounds: ${v.output}${content.length ? `\n${content.join("\n")}` : ""}`, retryable: true }; }
   // Blind review sees only prompts/options and records its independent keys.
   let paper = JSON.parse(fs.readFileSync(path.join(dir, "exam-questions.json"), "utf8"));
   const blindDir = path.join(dir, "blind"); fs.mkdirSync(blindDir, { recursive: true });
@@ -360,25 +404,28 @@ async function processCourse(row) {
     paper = JSON.parse(fs.readFileSync(path.join(dir, "exam-questions.json"), "utf8"));
     blind = solveBlind();
     mismatches = paper.questions.filter(q => q.type === "mcq" && blind[q.id] !== q.correct);
-    if (mismatches.length) return { skipped: `unsettled blind-solve mismatches: ${mismatches.map(q => q.id).join(", ")}` };
+    if (mismatches.length) return { skipped: `unsettled blind-solve mismatches: ${mismatches.map(q => q.id).join(", ")}`, retryable: true };
   }
-  const finalCheck = check(dir, c, prior); if (!finalCheck.ok) return { skipped: `checks failed after blind solve: ${finalCheck.output.slice(0, 700)}` };
+  const finalCheck = check(dir, c, prior); if (!finalCheck.ok) return { skipped: `checks failed after blind solve: ${finalCheck.output}`, retryable: true };
+  const examBytes = fs.readFileSync(path.join(dir, "exam-questions.json"));
+  fs.writeFileSync(path.join(dir, "blind-result.json"), JSON.stringify({ sha256: (await import("node:crypto")).createHash("sha256").update(examBytes).digest("hex"), mismatches: 0, answers: blind }, null, 2) + "\n");
   if (type === "new") {
     const out = path.join(content, `${s}-${date}`); fs.mkdirSync(out, { recursive: true });
     activeOutput = out;
-    for (const f of ["lessons.json", "exam-questions.json", "outline.txt", "videos.json"]) if (fs.existsSync(path.join(dir, f))) fs.copyFileSync(path.join(dir, f), path.join(out, f));
+    for (const f of ["lessons.json", "exam-questions.json", "outline.txt", "videos.json", "blind-result.json"]) if (fs.existsSync(path.join(dir, f))) fs.copyFileSync(path.join(dir, f), path.join(out, f));
     const release = exec(pythonBin, [path.join(here, "release.py"), path.relative(repo, out)]);
     if (release.status !== 0) throw new Error(`release.py failed: ${release.stderr || release.stdout}`);
   } else {
     const out = path.join(content, `${s}-topup-${date}`); fs.mkdirSync(out, { recursive: true });
     activeOutput = out;
-    fs.copyFileSync(path.join(dir, "exam-questions.json"), path.join(out, "exam-questions.json"));
+    for (const f of ["exam-questions.json", "blind-result.json"]) fs.copyFileSync(path.join(dir, f), path.join(out, f));
   }
   if (type === "new") {
     activeLibraryBackup = path.join(dir, "curated-video-library.backup");
     fs.copyFileSync(library, activeLibraryBackup);
   }
   const videos = type === "new" ? await addVideos(dir) : 0;
+  if (type === "new") fs.copyFileSync(path.join(dir, "videos.json"), path.join(activeOutput, "videos.json"));
   const stage = type === "new" ? path.relative(repo, path.join(content, `${s}-${date}`)) : path.relative(repo, path.join(content, `${s}-topup-${date}`));
   return { ready: true, stage, counts: type === "topup" ? { mcq: prior.mcq + target.mcq, written: prior.written + target.written } : countTypes(paper.questions), mismatches: mismatches.length, videos };
 }
@@ -401,10 +448,10 @@ try {
     try {
       const outcome = await processCourse(eco);
       if (outcome?.ready || outcome?.skipped) {
-        if (outcome.skipped) { eco.state = `skipped: ${outcome.skipped}`; courseLog(`${eco.code}: skipped; ${outcome.skipped}; counts unavailable; mismatches unavailable`); }
-        else { eco.state = "ready"; courseLog(`${eco.code}: ${outcome.counts.mcq} MCQ, ${outcome.counts.written} written; ${outcome.mismatches} blind mismatches; ready and pushed`); }
+        if (outcome.skipped) { eco.state = outcome.retryable ? "todo" : `skipped: ${outcome.skipped}`; courseLog(`${eco.code}: ${outcome.retryable ? "check failure remains retryable" : "skipped"}; ${outcome.skipped}; counts unavailable; mismatches unavailable`); }
+        else { eco.state = "ready"; courseLog(`${eco.code}: ${outcome.counts.mcq} MCQ, ${outcome.counts.written} written; ${outcome.mismatches} blind mismatches; passed gates`); }
         saveSchedule(rows);
-        if (outcome.ready) commitAndPush([outcome.stage, "apps/web/components/lesson/curated-video-library.ts", "scripts/content/schedule.csv", "scripts/content/LOG.md", "scripts/content/run.mjs", "scripts/content/HANDOVER.md", "scripts/content/check-explanations.mjs"], eco.code);
+        if (outcome.ready) { await (await import("./publish.mjs")).publishReady(); syncSchedule(rows); commitAndPush([outcome.stage, "apps/web/components/lesson/curated-video-library.ts", "scripts/content/schedule.csv", "scripts/content/LOG.md", "scripts/content/run.mjs", "scripts/content/HANDOVER.md", "scripts/content/check-explanations.mjs", "scripts/content/publish.mjs"], eco.code); }
         else commitAndPush(["scripts/content/schedule.csv", "scripts/content/LOG.md", "scripts/content/run.mjs", "scripts/content/HANDOVER.md", "scripts/content/check-explanations.mjs"], eco.code);
       }
     } catch (e) {
@@ -419,10 +466,10 @@ try {
   const handoverText = fs.readFileSync(handover, "utf8");
   if (/^## Job: fix explanations\s*$/m.test(handoverText)) {
     try {
-      const outcome = explanationJob();
+      const outcome = await explanationJob();
       if (outcome) {
         if (once) { log("runner finished after one explanations batch"); explanationHandled = true; }
-        if (!once) while (explanationJob()) if (fs.existsSync(path.join(work, "STOP"))) break;
+        if (!once) while (await explanationJob()) if (fs.existsSync(path.join(work, "STOP"))) break;
       }
     } catch (e) {
       if (e.usage) { log("STOP: ChatGPT usage limit reached during explanations; restart to resume"); explanationHandled = true; }
@@ -442,16 +489,18 @@ try {
       const outcome = await processCourse(row);
       if (outcome === "stopped") break;
       if (outcome?.skipped) {
-        row.state = `skipped: ${outcome.skipped}`; failures++;
-        courseLog(`${row.code}: skipped; ${outcome.skipped}; counts unavailable; mismatches unavailable`);
+        row.state = outcome.retryable ? "todo" : `skipped: ${outcome.skipped}`; failures++;
+        courseLog(`${row.code}: ${outcome.retryable ? "check failure remains retryable" : "skipped"}; ${outcome.skipped}; counts unavailable; mismatches unavailable`);
         saveSchedule(rows);
         commitAndPush(["scripts/content/schedule.csv", "scripts/content/LOG.md", "scripts/content/run.mjs", "scripts/content/HANDOVER.md", "scripts/content/check-explanations.mjs"], row.code);
       }
       else if (outcome?.ready) {
         row.state = "ready"; failures = 0;
-        courseLog(`${row.code}: ${outcome.counts.mcq} MCQ, ${outcome.counts.written} written; ${outcome.mismatches} blind mismatches; ready and pushed`);
+        courseLog(`${row.code}: ${outcome.counts.mcq} MCQ, ${outcome.counts.written} written; ${outcome.mismatches} blind mismatches; passed gates`);
         saveSchedule(rows);
+        await (await import("./publish.mjs")).publishReady(); syncSchedule(rows);
         const paths = [outcome.stage, "apps/web/components/lesson/curated-video-library.ts", "scripts/content/schedule.csv", "scripts/content/LOG.md", "scripts/content/run.mjs", "scripts/content/HANDOVER.md", "scripts/content/check-explanations.mjs"];
+        paths.push("scripts/content/publish.mjs");
         commitAndPush(paths, row.code);
       }
       activeOutput = null;
@@ -464,9 +513,9 @@ try {
       if (row.state === "ready") { row.state = "todo"; saveSchedule(rows); }
       if (e.usage) { log("STOP: ChatGPT usage limit reached; restart to resume from work folder"); break; }
       failures++; log(`${row.code}: failed (${String(e.message).slice(0, 700)}); consecutive failures ${failures}`);
-      if (failures >= 3) { log("STOP: three course failures in a row; restart to resume from work folder"); break; }
+      if (failures >= 2) { log("STOP: two publish or course failures in a row; restart to resume from work folder"); break; }
     }
-    if (failures >= 3) { log("STOP: three courses in a row did not complete; restart to resume from work folder"); break; }
+    if (failures >= 2) { log("STOP: two failures in a row; restart to resume from work folder"); break; }
     if (once) break;
   }
   }

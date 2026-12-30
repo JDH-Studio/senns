@@ -14,7 +14,9 @@ for (const q of items) {
     const words = r.split(/\s+/).length;
     if (words < 4) fail("under 4 words");
     if (words > 25) fail("over 25 words");
-    if (e === a || (a && e.includes(a) && e.length <= a.length * 1.3 + 15)) fail("repeats the option");
+    if (e === a || (a && (e.includes(a) && e.length <= a.length * 1.3 + 15 || a.includes(e)))) fail("repeats the option");
+    const prompt = norm(q.prompt);
+    if (prompt && (e.includes(prompt) || prompt.includes(e))) fail("repeats the question");
     if (seen.has(e)) fail("same reason as another option");
     seen.add(e);
   }
