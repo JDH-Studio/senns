@@ -469,7 +469,7 @@ try {
       const outcome = await explanationJob();
       if (outcome) {
         if (once) { log("runner finished after one explanations batch"); explanationHandled = true; }
-        if (!once) while (await explanationJob()) if (fs.existsSync(path.join(work, "STOP"))) break;
+        if (!once) for (let o; (o = await explanationJob()) && !o.skipped;) if (fs.existsSync(path.join(work, "STOP"))) break;
       }
     } catch (e) {
       if (e.usage) { log("STOP: ChatGPT usage limit reached during explanations; restart to resume"); explanationHandled = true; }
