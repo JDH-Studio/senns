@@ -1,1424 +1,1424 @@
 {
-  "id": "eco-201-exam-questions",
-  "courseCode": "ECO 201",
-  "courseLabel": "Introduction to Microeconomics I",
-  "kind": "practice",
-  "title": "ECO 201 · Exam questions",
-  "year": "",
-  "source": "Senns",
-  "sourceReference": "Written by Senns from the NUC CCMAS outline for ECO 201",
-  "answerKeyAvailable": true,
-  "durationMinutes": null,
-  "yearUnknownConfirmed": true,
-  "classificationConfirmed": true,
-  "questions": [
-    {
-      "id": "eco-201-exam-questions-q1",
-      "type": "mcq",
-      "prompt": "A household chooses between a ₦7,000 cooking pot and a ₦7,000 excursion; the excursion is selected and the pot was the next-best option. What is the opportunity cost?",
-      "options": [
-        "Both options added together",
-        "The household’s entire monthly income",
-        "The benefit of having the cooking pot",
-        "The price of every pot in the market"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Opportunity cost counts the best forgone use, not every alternative combined.",
-        "1": "Monthly income constrains the decision but does not identify its best rejected alternative.",
-        "2": "The pot is the best forgone alternative, so its benefit is the opportunity cost.",
-        "3": "The question concerns one household’s choice, not market-wide pot expenditure."
-      },
-      "solution": {
-        "text": "The benefit of the cooking pot is the best alternative forgone.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q2",
-      "type": "mcq",
-      "prompt": "At P = ₦400, Bisi buys 2 bowls of rice and Musa buys 5. What is market quantity demanded at that price?",
-      "options": [
-        "7 bowls",
-        "3 bowls",
-        "10 bowls",
-        "₦7"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Market demand adds individual quantities at a common price: 2 + 5 = 7 bowls.",
-        "1": "Subtracting quantities has no market aggregation meaning; purchases by both buyers are added.",
-        "2": "Multiplying buyer quantities invents a relationship and does not total their purchases.",
-        "3": "The units are bowls, so adding the quantities does not produce a naira value."
-      },
-      "solution": {
-        "text": "Add the two buyers’ quantities: 2 + 5 = 7 bowls.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q3",
-      "type": "mcq",
-      "prompt": "A weekly market has Qd = 80 − 2P and Qs = 20 + P. What equilibrium price and quantity satisfy both equations?",
-      "options": [
-        "P = 10, Q = 60",
-        "P = 15, Q = 50",
-        "P = 30, Q = 20",
-        "P = 20, Q = 40"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "At P = 10, Qd = 60 while Qs = 30, so the market is short by 30 units.",
-        "1": "At P = 15, Qd = 50 and Qs = 35, so demand and supply do not match.",
-        "2": "At P = 30, Qd = 20 and Qs = 50; these quantities are unequal.",
-        "3": "Set 80 − 2P = 20 + P. Then 60 = 3P, P = 20, and both equations give Q = 40."
-      },
-      "solution": {
-        "text": "Solve 80 − 2P = 20 + P: 60 = 3P, so P = 20. Substitution gives Qd = Qs = 40.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q4",
-      "type": "mcq",
-      "prompt": "A fall in the price of diesel lowers the cost of transporting tomatoes to market. With buyer conditions unchanged, which adjustment is expected?",
-      "options": [
-        "Demand shifts right, raising both equilibrium price and quantity",
-        "Supply shifts right, lowering equilibrium price and raising quantity",
-        "Movement up the existing supply curve reduces quantity supplied",
-        "Supply shifts left and equilibrium price falls"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "The shock affects seller costs rather than consumers’ willingness to buy.",
-        "1": "Lower transport cost lets sellers offer more at every price, shifting supply right.",
-        "2": "The price has not changed first; a production-cost change shifts the curve.",
-        "3": "A leftward supply shift normally raises price and lowers quantity, not the stated effects."
-      },
-      "solution": {
-        "text": "Lower costs shift supply right; equilibrium price falls and quantity rises.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q5",
-      "type": "mcq",
-      "prompt": "A fare rises 6 percent and bus journeys fall 3 percent. What is the absolute price elasticity of demand?",
-      "options": [
-        "2.0",
-        "0.5",
-        "0.03",
-        "9"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "This reverses the elasticity ratio, using price change over quantity change.",
-        "1": "Divide the 3 percent quantity change by the 6 percent price change: 0.5.",
-        "2": "Multiplying 0.06 by 0.03 is not the elasticity calculation.",
-        "3": "Adding the two percentage changes does not measure proportional responsiveness."
-      },
-      "solution": {
-        "text": "Absolute elasticity is 3/6 = 0.5, so demand is inelastic over this interval.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q6",
-      "type": "mcq",
-      "prompt": "A demand curve is Q = 150 − 5P. At P = 20, calculate point price elasticity using E = (dQ/dP)(P/Q).",
-      "options": [
-        "−1",
-        "−0.5",
-        "−5",
-        "−2"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "This would require P/Q = 0.2, but here it is 0.4.",
-        "1": "This uses Q/P instead of P/Q in the elasticity expression.",
-        "2": "The derivative alone is −5; point elasticity also multiplies by P/Q.",
-        "3": "At P 20, Q is 50; −5 × 20/50 equals −2."
-      },
-      "solution": {
-        "text": "Q = 50 and dQ/dP = −5; E = −5(20/50) = −2.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q7",
-      "type": "mcq",
-      "prompt": "Using midpoint arc elasticity, price rises from ₦50 to ₦70 while quantity falls from 60 to 40. What is the absolute elasticity?",
-      "options": [
-        "1.2",
-        "0.5",
-        "2.0",
-        "20"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Quantity change is 20/50 = 40%; price change is 20/60 = 33⅓%; their ratio is 1.2.",
-        "1": "This reverses or miscomputes the midpoint percentage ratio; the correct magnitude is 1.2.",
-        "2": "This doubles the correct midpoint ratio by using an incorrect average quantity.",
-        "3": "Twenty is the raw unit change, not a percentage elasticity."
-      },
-      "solution": {
-        "text": "ΔQ/Qavg = 20/50 = 0.4 and ΔP/Pavg = 20/60 = 1/3; absolute arc elasticity is 1.2.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q8",
-      "type": "mcq",
-      "prompt": "Household income rises 10 percent and demand for a restaurant meal rises 15 percent. What is income elasticity?",
-      "options": [
-        "−1.5",
-        "0.67",
-        "1.5",
-        "25"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Both income and demand rose, so the sign is positive, not negative.",
-        "1": "This reverses the ratio and would be price elasticity’s common calculation slip.",
-        "2": "The quantity response divided by income change is 15/10 = 1.5.",
-        "3": "Adding percentage changes does not give income elasticity."
-      },
-      "solution": {
-        "text": "Income elasticity equals 15/10 = 1.5, indicating a more-than-proportional normal-good response.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q9",
-      "type": "mcq",
-      "prompt": "The price of tea increases 8 percent and demand for coffee rises 4 percent. What does the cross elasticity indicate?",
-      "options": [
-        "−2; the goods are substitutes",
-        "−0.5; tea and coffee are complements",
-        "2; coffee is inferior",
-        "0.5; tea and coffee are substitutes"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "This reverses the ratio and assigns a sign contrary to the observed movements.",
-        "1": "A negative sign would mean coffee demand fell as tea became dearer.",
-        "2": "The calculation is 4/8, and cross elasticity does not classify income status.",
-        "3": "Coffee demand rises when tea’s price rises, giving positive 4/8 and evidence of substitution."
-      },
-      "solution": {
-        "text": "Cross elasticity is 4/8 = 0.5; the positive sign suggests substitution.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q10",
-      "type": "mcq",
-      "prompt": "Farmers plant more onions after a high harvest price, but the resulting crop reaches the market after the season. What feature can produce a cobweb cycle?",
-      "options": [
-        "A binding ceiling removes all seasonal variation",
-        "Buyers set output before choosing a current price",
-        "Supply responds to an earlier price with a production lag",
-        "Demand is perfectly vertical by definition"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "A ceiling is a separate intervention and does not define cobweb dynamics.",
-        "1": "The cobweb mechanism centers on producers’ delayed supply response, not buyers choosing output.",
-        "2": "Planting decisions use an observed past price while output arrives later, creating lagged adjustment.",
-        "3": "Vertical demand is not required; the pattern depends on relative supply and demand slopes."
-      },
-      "solution": {
-        "text": "A lag between the price used for planting and the harvest price can generate oscillation.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q11",
-      "type": "mcq",
-      "prompt": "A legal maximum price for cooking oil is set below the market-clearing price. In the standard model, what imbalance follows?",
-      "options": [
-        "Surplus because sellers offer more than buyers want",
-        "Shortage because buyers want more than sellers offer",
-        "No effect because every ceiling is nonbinding",
-        "Higher supply because the legal price guarantees profit"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Excess supply is the standard effect of a binding floor above equilibrium.",
-        "1": "Below equilibrium, buyers demand more while sellers supply less, creating excess demand.",
-        "2": "A ceiling below equilibrium is binding and changes the market outcome.",
-        "3": "A lower controlled price does not guarantee seller profit or shift supply outward."
-      },
-      "solution": {
-        "text": "A binding ceiling below equilibrium produces excess demand, or a shortage.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q12",
-      "type": "mcq",
-      "prompt": "Total utility rises from 48 to 59 units when a consumer eats one more bowl of soup. What is marginal utility of that bowl?",
-      "options": [
-        "11 units",
-        "48 units",
-        "59 units",
-        "107 units"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Marginal utility is the change in total utility: 59 − 48 = 11.",
-        "1": "Forty-eight is the earlier total, not the additional satisfaction.",
-        "2": "Fifty-nine is the new total, not the increment from one more bowl.",
-        "3": "Adding the totals counts satisfaction twice instead of finding the difference."
-      },
-      "solution": {
-        "text": "Marginal utility is 11 utility units.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q13",
-      "type": "mcq",
-      "prompt": "A student has ₦9,000, with notebooks at ₦1,500 each and data bundles at ₦750 each. How many data bundles lie at the all-data budget intercept?",
-      "options": [
-        "9",
-        "6",
-        "12",
-        "18"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "The notebook intercept is 9,000/1,500 = 6; it is not the data-bundle intercept.",
-        "1": "Six is the number of notebooks affordable if the whole budget is spent on notebooks.",
-        "2": "At the all-data intercept, X = 0 and Y = 9,000/750 = 12 bundles.",
-        "3": "Eighteen would require a bundle price of 500, below the stated 750."
-      },
-      "solution": {
-        "text": "Set notebook spending to zero and divide the full budget by the data price: 9,000/750 = 12 bundles.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q14",
-      "type": "mcq",
-      "prompt": "For utility U = X²Y, find marginal utility of X at X = 3 and Y = 2.",
-      "options": [
-        "12",
-        "18",
-        "6",
-        "36"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Differentiate U = X²Y with respect to X while holding Y fixed: MUx = 2XY = 2(3)(2) = 12.",
-        "1": "18 is the utility level 3² × 2, not marginal utility with respect to X.",
-        "2": "Differentiating X² gives 2X, so omitting the factor 2 is incorrect.",
-        "3": "The derivative is 2XY; multiplying by X once more has no basis in the derivative."
-      },
-      "solution": {
-        "text": "Holding Y fixed, ∂U/∂X = 2XY. At X = 3 and Y = 2, MUx = 12.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q15",
-      "type": "mcq",
-      "prompt": "A demand curve has a choke price of ₦2,400; market price is ₦1,600 and 50 units sell. Find triangular consumer surplus.",
-      "options": [
-        "₦120,000",
-        "₦40,000",
-        "₦80,000",
-        "₦20,000"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "This uses the choke price as the entire vertical height instead of the ₦800 difference.",
-        "1": "This is the full rectangle; surplus is half that area for a linear demand curve.",
-        "2": "This doubles the rectangle and ignores the triangle’s one-half factor.",
-        "3": "The surplus triangle is ½ × 50 × ₦800 = ₦20,000."
-      },
-      "solution": {
-        "text": "Consumer surplus = 0.5 × 50 × (2,400 − 1,600) = ₦20,000.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q16",
-      "type": "mcq",
-      "prompt": "A producer can sell a unit for ₦900. If demand is inelastic, what is the likely revenue effect of a small price increase, other factors fixed?",
-      "options": [
-        "Revenue falls because quantity always falls",
-        "Revenue tends to rise because quantity falls proportionately less",
-        "Revenue cannot change when demand is inelastic",
-        "Revenue rises only if the good is inferior"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Quantity usually falls, but inelasticity means its percentage fall is smaller than the price rise.",
-        "1": "The proportionate gain in price exceeds the proportionate loss in sales, tending to raise revenue.",
-        "2": "Price and quantity both change, so total revenue can change.",
-        "3": "Inferiority concerns income response and is irrelevant to the price-elasticity revenue result."
-      },
-      "solution": {
-        "text": "With inelastic demand, a price rise tends to increase total revenue.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q17",
-      "type": "mcq",
-      "prompt": "The cross elasticity of demand for yams with respect to the price of cassava is −0.7. What relationship is consistent with this sign?",
-      "options": [
-        "The goods are substitutes",
-        "The goods are complements",
-        "Both goods are inferior",
-        "Yam supply is perfectly elastic"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Substitutes usually have positive cross elasticity because a dearer cassava raises yam demand.",
-        "1": "A negative value means yam demand falls when cassava price rises, consistent with complementarity.",
-        "2": "Income elasticity, not cross elasticity, indicates normal or inferior status.",
-        "3": "The measure concerns related demands, not yam producers’ supply responsiveness."
-      },
-      "solution": {
-        "text": "The negative cross elasticity indicates complementary demand in this context.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q18",
-      "type": "mcq",
-      "prompt": "A binding minimum price for maize is placed above equilibrium. Which quantity gap does the basic model predict?",
-      "options": [
-        "Demand exceeds supply",
-        "Supply equals demand by law",
-        "Both supply and demand disappear",
-        "Supply exceeds demand"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "That is the shortage predicted by a binding ceiling below equilibrium.",
-        "1": "A legal floor above equilibrium prevents the market-clearing price from being reached freely.",
-        "2": "The price floor does not erase sellers’ willingness to sell or buyers’ willingness to buy.",
-        "3": "At the higher price sellers offer more while buyers purchase less, creating surplus."
-      },
-      "solution": {
-        "text": "A binding floor creates excess supply because quantity supplied exceeds quantity demanded.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q19",
-      "type": "mcq",
-      "prompt": "A new seed variety raises expected harvest per hectare at every farm-gate price. Which curve change represents this production improvement?",
-      "options": [
-        "A right shift of supply",
-        "A left shift of demand",
-        "Movement up along demand",
-        "A movement down along supply"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Higher productivity lets farmers offer more at each price, shifting supply right.",
-        "1": "Nothing in the scenario changes household demand for the crop.",
-        "2": "A seed technology change affects production capacity, not buyers’ movement along demand.",
-        "3": "No price change is stated; a technology improvement shifts supply rather than moving along it."
-      },
-      "solution": {
-        "text": "Improved productivity shifts the supply curve to the right.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q20",
-      "type": "mcq",
-      "prompt": "A consumer’s total utility from four oranges is 36; utility from five is 41. What is marginal utility of the fifth orange?",
-      "options": [
-        "41",
-        "36",
-        "5",
-        "77"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Forty-one is total utility after the fifth orange, not the extra utility it adds.",
-        "1": "Thirty-six is the earlier total from four oranges.",
-        "2": "Marginal utility is the increase in total utility, 41 − 36 = 5.",
-        "3": "Adding the old and new totals double-counts rather than measuring the change."
-      },
-      "solution": {
-        "text": "The fifth orange adds 5 utility units.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q21",
-      "type": "mcq",
-      "prompt": "Rice costs ₦1,200 per bag and beans ₦600 per measure. What is the slope of the rice-horizontal, beans-vertical budget line?",
-      "options": [
-        "−2",
-        "−1,800",
-        "2",
-        "−0.5"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "With rice horizontal and beans vertical, slope = −(price of rice)/(price of beans) = −1,200/600 = −2.",
-        "1": "Adding the prices gives a monetary amount, not the vertical change in beans per horizontal change in rice.",
-        "2": "The budget line slopes downward, but its magnitude must be computed from the axis price ratio.",
-        "3": "This reverses the price ratio. The slope is −(price of rice)/(price of beans) = −1,200/600 = −2, not −0.5."
-      },
-      "solution": {
-        "text": "The budget equation is 1,200R + 600B = M. Solving for vertical-axis beans gives B = M/600 − 2R, so the slope is −2.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q22",
-      "type": "mcq",
-      "prompt": "For U = XY, what is MUy at X = 7 and Y = 3?",
-      "options": [
-        "21",
-        "3",
-        "7",
-        "10"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Twenty-one is total utility XY, not the marginal utility of Y.",
-        "1": "Three is Y itself; differentiating with respect to Y leaves X.",
-        "2": "∂U/∂Y = X, so MUy equals 7 at this bundle.",
-        "3": "Adding the quantities is not a partial derivative."
-      },
-      "solution": {
-        "text": "Differentiating XY with respect to Y gives X = 7.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q23",
-      "type": "mcq",
-      "prompt": "At a consumer’s interior optimum, MUx/Px is below MUy/Py. Which adjustment can raise utility under the usual assumptions?",
-      "options": [
-        "Buy more X and less Y",
-        "Shift spending toward Y and away from X",
-        "Spend the same on both goods regardless of prices",
-        "Raise both prices until the ratios match"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "This moves funds toward the lower-return good and away from the higher-return one.",
-        "1": "Y yields more marginal utility per naira, so reallocating expenditure toward Y can improve utility.",
-        "2": "Equal expenditure is not the equilibrium rule; compare marginal utility per naira.",
-        "3": "The consumer chooses quantities given market prices rather than setting prices to force equality."
-      },
-      "solution": {
-        "text": "Move expenditure toward Y until marginal utilities per naira are equal or a boundary is reached.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q24",
-      "type": "mcq",
-      "prompt": "A straight demand curve has price intercept ₦3,000. Market price is ₦2,000 and quantity is 120. What is consumer surplus?",
-      "options": [
-        "₦60,000",
-        "₦120,000",
-        "₦180,000",
-        "₦240,000"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Triangle area is one-half times 120 times the ₦1,000 willingness-to-pay gap: ₦60,000.",
-        "1": "This halves quantity incorrectly and gives only half the correct triangle area.",
-        "2": "This uses a ₦3,000 height rather than the gap between intercept and market price.",
-        "3": "This is the rectangle 120 × ₦2,000, not surplus above the price."
-      },
-      "solution": {
-        "text": "Area = ½ × 120 × (₦3,000 − ₦2,000) = ₦60,000.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q25",
-      "type": "mcq",
-      "prompt": "A price fall makes a good cheaper relative to alternatives. Which consumer response is called the substitution effect?",
-      "options": [
-        "Buying less because nominal income has not changed",
-        "Buying more because real income has increased",
-        "Purchasing more of the cheaper good because its relative price fell",
-        "Replacing preferences with market prices"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "A lower price expands what nominal income can buy, not contracts it automatically.",
-        "1": "That describes the purchasing-power or income effect of the price fall.",
-        "2": "The substitution effect isolates the response to a change in relative price.",
-        "3": "Preferences remain part of choice; prices alter the trade-off rather than replace tastes."
-      },
-      "solution": {
-        "text": "Choosing the relatively cheaper good is the substitution effect.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q26",
-      "type": "mcq",
-      "prompt": "A factory’s output rises from 240 to 282 units when labour increases from 8 to 9 workers and capital stays fixed. Find the ninth worker’s marginal product.",
-      "options": [
-        "42 units",
-        "31.3 units",
-        "282 units",
-        "522 units"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Output changes by 282 − 240 = 42 units for one additional worker.",
-        "1": "This is approximately new average product, 282/9, not marginal product.",
-        "2": "Two hundred eighty-two is total output after hiring the worker.",
-        "3": "Adding output totals does not measure the worker’s contribution."
-      },
-      "solution": {
-        "text": "Marginal product equals the 42-unit increase in output.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q27",
-      "type": "mcq",
-      "prompt": "A bakery’s total product is 360 loaves with 8 workers. What is average product of labour?",
-      "options": [
-        "2,880 loaves per worker",
-        "352 loaves per worker",
-        "360 loaves per worker",
-        "45 loaves per worker"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "Multiplying output by labour reverses the required division.",
-        "1": "Subtracting workers from loaves has no meaning for average product.",
-        "2": "This reports total output without dividing by the number of workers.",
-        "3": "Average product is total output divided by labour: 360/8 = 45."
-      },
-      "solution": {
-        "text": "Average product is 45 loaves per worker.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q28",
-      "type": "mcq",
-      "prompt": "Two workers added to a fixed machine raise output from 90 to 130 units. What is marginal product per added worker over the interval?",
-      "options": [
-        "40 units",
-        "20 units",
-        "65 units",
-        "110 units"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Forty is the total output increase; two workers produced that increase together.",
-        "1": "The interval average is (130 − 90)/2 = 20 units per worker.",
-        "2": "Sixty-five is new total output divided by two, not the output change per worker.",
-        "3": "Adding the output totals ignores the original baseline."
-      },
-      "solution": {
-        "text": "The 40-unit increase divided by two added workers equals 20 each on average.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q29",
-      "type": "mcq",
-      "prompt": "One operator can be replaced by two units of capital along a fixed-output isoquant. What does this trade-off measure locally?",
-      "options": [
-        "Marginal product of labour",
-        "Marginal rate of technical substitution",
-        "Price elasticity of demand",
-        "Average fixed cost"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Marginal product measures extra output with capital held fixed, unlike this constant-output trade-off.",
-        "1": "MRTS records how much capital can be surrendered for an additional labour unit at unchanged output.",
-        "2": "Elasticity concerns demand response to price, not production input substitution.",
-        "3": "Average fixed cost divides a fixed payment by output and is unrelated to the isoquant slope."
-      },
-      "solution": {
-        "text": "The input trade-off along an isoquant is the MRTS.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q30",
-      "type": "mcq",
-      "prompt": "If MPL = 18 and MPK = 6 at a production point, what is the absolute MRTS of labour for capital?",
-      "options": [
-        "108",
-        "0.33",
-        "12",
-        "3"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "Multiplying marginal products does not measure capital replaced per labour unit.",
-        "1": "This reverses the ratio, calculating MPK/MPL.",
-        "2": "Subtracting marginal products is not the technical substitution ratio.",
-        "3": "For the usual definition, MRTS L,K = MPL/MPK = 18/6 = 3."
-      },
-      "solution": {
-        "text": "Absolute MRTS equals MPL/MPK = 3.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q31",
-      "type": "mcq",
-      "prompt": "A firm pays ₦60,000 rent and ₦140,000 for variable inputs while producing 200 units. What is average total cost?",
-      "options": [
-        "₦1,000",
-        "₦700",
-        "₦300",
-        "₦200"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Total cost is ₦200,000, and dividing by 200 units gives ₦1,000 each.",
-        "1": "₦700 is variable cost per unit only; fixed rent must also be included in total cost.",
-        "2": "₦300,000 incorrectly adds rent and variable cost rather than the stated amounts.",
-        "3": "This divides rent alone by output and omits variable costs."
-      },
-      "solution": {
-        "text": "ATC = (₦60,000 + ₦140,000)/200 = ₦1,000.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q32",
-      "type": "mcq",
-      "prompt": "Total cost is ₦84,000 at 120 units and ₦90,000 at 130 units. Find marginal cost per unit over this interval.",
-      "options": [
-        "₦690",
-        "₦6,000",
-        "₦600",
-        "₦900"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "₦690 is the new average total cost, not marginal cost.",
-        "1": "₦6,000 is the total interval cost increase, not per-unit marginal cost.",
-        "2": "Cost rises ₦6,000 over 10 units, giving ₦600 per added unit.",
-        "3": "₦900 is total cost at the endpoint divided by 100, not the interval change."
-      },
-      "solution": {
-        "text": "MC = (₦90,000 − ₦84,000)/(130 − 120) = ₦600.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q33",
-      "type": "mcq",
-      "prompt": "Monthly rent remains ₦75,000 while a firm’s output grows from 300 to 500 units. What happens to average fixed cost?",
-      "options": [
-        "It rises from ₦150 to ₦250",
-        "It becomes zero",
-        "It stays at ₦75,000 per unit",
-        "It falls from ₦250 to ₦150"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "These values reverse the divisions; spreading fixed rent across more units lowers AFC.",
-        "1": "A positive fixed payment divided across output remains positive.",
-        "2": "₦75,000 is total fixed cost, not fixed cost per unit.",
-        "3": "AFC is 75,000/300 = ₦250, then 75,000/500 = ₦150."
-      },
-      "solution": {
-        "text": "Average fixed cost falls from ₦250 to ₦150 per unit.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q34",
-      "type": "mcq",
-      "prompt": "Marginal cost is ₦420 while average total cost is ₦500. If the next output unit is produced, which direction does ATC move?",
-      "options": [
-        "It stays fixed because the firm has fixed cost",
-        "It rises because every added unit increases total cost",
-        "It falls because the added unit costs less than the current average",
-        "It becomes equal to marginal cost immediately"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Fixed cost does not freeze average total cost when output changes.",
-        "1": "Total cost rising does not ensure average cost rises; compare MC with ATC.",
-        "2": "A marginal value below the current average pulls the average downward.",
-        "3": "One unit does not generally make ATC equal MC; MC crosses at the minimum under usual curves."
-      },
-      "solution": {
-        "text": "ATC falls when marginal cost lies below it.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q35",
-      "type": "mcq",
-      "prompt": "A firm’s wage is ₦6,000 per worker-day and machine rental is ₦12,000 per day. What is the isocost slope when labour is horizontal and capital vertical?",
-      "options": [
-        "−2",
-        "−0.5",
-        "0.5",
-        "−18,000"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "This uses −r/w, reversing the input-price ratio.",
-        "1": "Slope is −w/r = −6,000/12,000 = −0.5.",
-        "2": "The slope must be negative because more labour requires less capital at fixed cost.",
-        "3": "Adding prices gives a monetary amount, not a dimensionless input trade-off."
-      },
-      "solution": {
-        "text": "The isocost slope is −w/r = −0.5.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q36",
-      "type": "mcq",
-      "prompt": "A worker adds 24 units of output and costs ₦6,000; a machine-day adds 36 units and costs ₦12,000. Which input has higher marginal product per naira?",
-      "options": [
-        "Labour, at 0.004 versus 0.003",
-        "Capital, at 0.004 versus 0.003",
-        "Both yield 0.006",
-        "Capital, because 36 is greater than 24"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "24/6,000 = 0.004 while 36/12,000 = 0.003 output units per naira.",
-        "1": "The ratios are assigned backward; the machine’s higher output is paired with twice the cost.",
-        "2": "Neither division yields 0.006; use extra output divided by input cost.",
-        "3": "Compare output per naira, not marginal output without considering price."
-      },
-      "solution": {
-        "text": "Labour has the greater marginal product per naira, so a suitable adjustment toward labour can lower cost.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q37",
-      "type": "mcq",
-      "prompt": "A bakery can vary workers and flour this month but cannot enlarge its oven until next year. Which horizon applies now?",
-      "options": [
-        "A period with no production",
-        "The long run",
-        "The short run",
-        "A period in which all costs are fixed"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "The bakery can produce despite its fixed capacity.",
-        "1": "Long run requires that all inputs can be adjusted, which is not yet possible.",
-        "2": "At least one input, the oven capacity, is fixed during the stated period.",
-        "3": "Some inputs such as flour and labour can vary, so not all costs are fixed."
-      },
-      "solution": {
-        "text": "The fixed oven makes the current period short run.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q38",
-      "type": "mcq",
-      "prompt": "With land fixed, total harvest rises from 420 to 455 tonnes after labour increases from 14 to 15 workers. What is the fifteenth worker’s marginal product?",
-      "options": [
-        "35 tonnes",
-        "30.3 tonnes",
-        "455 tonnes",
-        "875 tonnes"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "The added worker increases harvest by 455 − 420 = 35 tonnes.",
-        "1": "This is approximately average product at the new total, not marginal product.",
-        "2": "Four hundred fifty-five tonnes is total output after the change.",
-        "3": "Adding totals has no interpretation as an input’s marginal product."
-      },
-      "solution": {
-        "text": "Marginal product is 35 tonnes.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q39",
-      "type": "mcq",
-      "prompt": "A mill’s marginal product drops from 32 to 23 bags as successive operators are hired around fixed equipment. Which principle is illustrated?",
-      "options": [
-        "Constant marginal utility",
-        "Increasing returns to scale",
-        "A falling market demand curve",
-        "Diminishing marginal returns"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "Marginal utility is a consumer concept rather than an input productivity measure.",
-        "1": "Returns to scale require all inputs to change proportionally in the long run.",
-        "2": "The example concerns production output, not a change in buyers’ demand.",
-        "3": "More variable labour with fixed equipment yields smaller successive output additions."
-      },
-      "solution": {
-        "text": "The falling marginal product illustrates diminishing marginal returns.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q40",
-      "type": "mcq",
-      "prompt": "An isoquant links combinations of workers and machines that produce 75 identical desks. What does a point farther from the origin normally represent?",
-      "options": [
-        "The same 75 desks by definition",
-        "A greater output level",
-        "A lower input cost for every price",
-        "A higher wage rate"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "The same isoquant contains bundles producing 75 desks; a farther isoquant represents a different output level.",
-        "1": "With productive inputs, an isoquant farther from the origin normally represents a larger output target.",
-        "2": "Input prices determine expenditure; distance from the origin alone cannot establish lower cost.",
-        "3": "The wage is an input price and is not shown by an isoquant’s position."
-      },
-      "solution": {
-        "text": "The given isoquant represents 75 desks. A higher isoquant, farther from the origin under standard assumptions, represents greater output.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q41",
-      "type": "mcq",
-      "prompt": "A producer moves along an isoquant and gives up 4 capital units for each additional worker while output stays fixed. What does this indicate?",
-      "options": [
-        "Marginal product of labour is 4 output units",
-        "MRTS is 4 capital units per worker",
-        "The wage is four naira",
-        "Average product is 4 units"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Output is held fixed, so the number describes input substitution, not added output.",
-        "1": "The isoquant’s local trade-off is four units of capital per added worker.",
-        "2": "No input prices were provided to determine a wage.",
-        "3": "Average product needs output and labour quantities, neither of which is supplied."
-      },
-      "solution": {
-        "text": "The stated constant-output input trade-off is an MRTS of four.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q42",
-      "type": "mcq",
-      "prompt": "For Q = L^0.6K^0.4, if both inputs double, by what factor does output change?",
-      "options": [
-        "0.2",
-        "1.6",
-        "4",
-        "2"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "A proportional expansion of productive inputs does not reduce output here.",
-        "1": "Adding exponents gives one; the output multiplier is 2, not 1.6.",
-        "2": "Four would mean output quadruples, which requires a scale exponent of two.",
-        "3": "The exponent sum is one, so doubling both inputs doubles output."
-      },
-      "solution": {
-        "text": "Since 0.6 + 0.4 = 1, the function has constant returns to scale and output doubles.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q43",
-      "type": "mcq",
-      "prompt": "If Q = L^0.8K^0.5, what scale classification applies when all inputs are doubled?",
-      "options": [
-        "Increasing returns to scale",
-        "Constant returns to scale",
-        "Decreasing returns to scale",
-        "Diminishing marginal utility"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "The powers sum to 1.3, so doubling inputs multiplies output by 2^1.3, more than two.",
-        "1": "Constant returns require the exponent sum to equal one.",
-        "2": "Decreasing returns require a sum below one, whereas this sum exceeds one.",
-        "3": "Utility concerns household satisfaction, not output scaling in a production function."
-      },
-      "solution": {
-        "text": "The exponent sum 1.3 exceeds one, so returns to scale increase.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q44",
-      "type": "mcq",
-      "prompt": "A firm’s least-cost bundles for progressively larger output targets are joined on a graph. What is this locus called?",
-      "options": [
-        "Production possibility frontier",
-        "Demand curve",
-        "Expansion path",
-        "Average cost schedule"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "A frontier shows maximum combinations of outputs, not one firm’s least-cost input mixes.",
-        "1": "A demand curve relates a good’s price to quantity buyers demand.",
-        "2": "The expansion path links cost-minimizing input combinations as output targets rise.",
-        "3": "An average cost schedule relates output to unit cost rather than labour-capital bundles."
-      },
-      "solution": {
-        "text": "The locus is the firm’s expansion path.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q45",
-      "type": "mcq",
-      "prompt": "Long-run average cost falls from ₦1,100 to ₦920 as output scale expands. Which pattern is present over this interval?",
-      "options": [
-        "A binding price ceiling",
-        "Diseconomies of scale",
-        "Constant returns to scale by definition",
-        "Economies of scale"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "The scenario describes the firm’s costs, not a government price limit.",
-        "1": "Diseconomies require long-run average cost to rise with expansion.",
-        "2": "Returns to scale concern physical output from proportionate input changes, not this cost definition.",
-        "3": "Falling long-run average cost as scale grows defines economies of scale."
-      },
-      "solution": {
-        "text": "The firm experiences economies of scale over the stated range.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q46",
-      "type": "mcq",
-      "prompt": "A firm’s total cost is ₦96,000 at 160 units and ₦102,000 at 170. What is marginal cost over these additional units?",
-      "options": [
-        "₦1,020",
-        "₦6,000",
-        "₦600",
-        "₦10"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "₦1,020 is endpoint total cost divided by 100, a mismatched calculation.",
-        "1": "This is the total change in cost, not the change per additional unit.",
-        "2": "The ₦6,000 cost increase spread over 10 units is ₦600 per unit.",
-        "3": "Dividing by 600 instead of the 10-unit output increase gives this erroneous scale."
-      },
-      "solution": {
-        "text": "Marginal cost is ₦6,000/10 = ₦600.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q47",
-      "type": "mcq",
-      "prompt": "If marginal product of labour falls while the wage stays constant and capital is fixed, what pressure is placed on short-run marginal cost?",
-      "options": [
-        "It must fall",
-        "It tends to rise",
-        "It remains zero",
-        "It becomes fixed cost"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "This reverses the usual inverse relation between marginal product and marginal cost at a fixed wage.",
-        "1": "Lower output per extra worker means more labour is needed for another unit, tending to raise marginal cost.",
-        "2": "A positive wage and production costs do not imply zero marginal cost.",
-        "3": "Marginal cost is an added-output cost, not a fixed payment."
-      },
-      "solution": {
-        "text": "With wage fixed, diminishing marginal product tends to increase marginal cost.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q48",
-      "type": "mcq",
-      "prompt": "A firm’s wage rises while machine rental and its total input budget stay fixed. How does the isocost line change?",
-      "options": [
-        "It pivots inward on the labour axis",
-        "It shifts outward parallel to itself",
-        "It becomes an isoquant",
-        "It pivots outward on the capital axis only"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Costlier labour buys fewer worker units from the fixed budget, while the capital intercept stays put.",
-        "1": "A parallel outward shift requires a larger budget with unchanged input prices.",
-        "2": "Isocosts record equal expenditure; isoquants record equal output.",
-        "3": "With fixed rental price the capital intercept does not change, and costlier labour reduces its intercept."
-      },
-      "solution": {
-        "text": "The labour intercept contracts, so the line pivots inward at that axis.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q49",
-      "type": "mcq",
-      "prompt": "An interior least-cost input choice has MPL/w greater than MPK/r. Which direction of substitution can lower cost for the output target?",
-      "options": [
-        "Keep input mix fixed because the ratios differ",
-        "Use relatively more capital and less labour",
-        "Use relatively more labour and less capital",
-        "Raise the wage until the firm reaches equilibrium"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Unequal ratios signal that the current interior combination is not cost minimizing.",
-        "1": "This shifts toward the input with the lower marginal product per naira.",
-        "2": "Labour yields more output per naira, so shifting toward it can maintain output at lower cost.",
-        "3": "The firm takes input prices as given and adjusts its choices rather than setting wages."
-      },
-      "solution": {
-        "text": "Increase labour’s share of the input mix until marginal products per naira balance or a boundary is reached.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q50",
-      "type": "mcq",
-      "prompt": "A 10 percent increase in all inputs raises output by only 6 percent. What returns-to-scale pattern does this observation indicate?",
-      "options": [
-        "Decreasing returns to scale",
-        "Constant returns to scale",
-        "Increasing returns to scale",
-        "Diminishing marginal utility"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Output increased less proportionally than the full input bundle, indicating decreasing returns.",
-        "1": "Constant returns would require output to rise by the same 10 percent.",
-        "2": "Increasing returns would require output growth greater than 10 percent.",
-        "3": "Marginal utility applies to consumer choices rather than proportional production scaling."
-      },
-      "solution": {
-        "text": "Because output rises less than inputs, returns to scale are decreasing over this change.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q51",
-      "type": "mcq",
-      "prompt": "A long-run average-cost curve is horizontal as a plant expands from 2,000 to 3,000 units. What scale-cost description fits this range?",
-      "options": [
-        "Diminishing returns to one input",
-        "Economies of scale",
-        "Diseconomies of scale",
-        "Constant long-run average cost"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "The statement concerns long-run scale cost, not a fixed-input marginal product pattern.",
-        "1": "Economies require unit cost to fall with expansion.",
-        "2": "Diseconomies require unit cost to rise.",
-        "3": "Unit cost is unchanged as scale rises, which is constant long-run average cost."
-      },
-      "solution": {
-        "text": "Long-run average cost remains constant over the specified range.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q52",
-      "type": "mcq",
-      "prompt": "A low legal maximum price is imposed on rented rooms. Which outcome may appear alongside the model’s shortage?",
-      "options": [
-        "Guaranteed larger housing supply",
-        "Queues or non-price rationing",
-        "A surplus of vacant rooms",
-        "Automatic improvement in room quality"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "A low ceiling can reduce returns and does not guarantee more construction.",
-        "1": "When demand exceeds offered rooms, landlords or authorities may allocate scarce units through queues or other rules.",
-        "2": "Vacant-room surplus is inconsistent with excess demand at a binding low ceiling.",
-        "3": "The price limit alone does not provide funds or incentives to improve units."
-      },
-      "solution": {
-        "text": "A binding rent ceiling can create shortages and non-price allocation mechanisms.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q53",
-      "type": "mcq",
-      "prompt": "After a price decrease, a normal good’s substitution and income effects both increase its consumption. What happens to quantity demanded overall?",
-      "options": [
-        "It falls because the price is lower",
-        "It rises through both channels",
-        "It is unchanged because nominal income is fixed",
-        "Its direction cannot be inferred even under the stated normal-good assumption"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Both identified effects point toward more consumption, not less.",
-        "1": "The cheaper relative price encourages substitution, and higher real purchasing power raises demand for a normal good.",
-        "2": "Real income changes when price falls even if nominal income stays fixed.",
-        "3": "The stated sign of both effects determines the overall direction in this case."
-      },
-      "solution": {
-        "text": "Quantity demanded rises because both effects reinforce one another.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q54",
-      "type": "mcq",
-      "prompt": "At a point on a convex isoquant, what does diminishing MRTS mean as more labour replaces capital?",
-      "options": [
-        "The wage falls with every worker",
-        "Each extra worker replaces progressively more capital",
-        "Output increases along the isoquant",
-        "Each extra worker replaces progressively less capital"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "Wage is an input price and is not determined by the isoquant’s shape.",
-        "1": "That is an increasing MRTS, contrary to the stated convexity pattern.",
-        "2": "Output is held constant along an isoquant.",
-        "3": "A diminishing technical substitution rate means the capital surrendered per additional labour unit gets smaller."
-      },
-      "solution": {
-        "text": "MRTS falls as labour becomes more abundant relative to capital along a convex isoquant.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q55",
-      "type": "mcq",
-      "prompt": "A producer’s rent is fixed within the month, but it adds shifts and packaging as output changes. Which cost is variable in this setting?",
-      "options": [
-        "Packaging expenditure",
-        "Monthly rent",
-        "The fixed rental obligation",
-        "Past building construction cost"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Packaging use changes with production volume in the stated short run.",
-        "1": "Rent is explicitly unchanged within the month, so it is fixed for this horizon.",
-        "2": "The rental obligation is the same fixed payment described in the question.",
-        "3": "Past construction is a sunk historical expenditure, not a current variable cost."
-      },
-      "solution": {
-        "text": "Packaging expenditure varies with output, while monthly rent is fixed in the stated period.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q56",
-      "type": "mcq",
-      "prompt": "A firm doubles labour and capital and its output rises from 500 to 1,000 units. Which conclusion is justified?",
-      "options": [
-        "Increasing returns because output is larger",
-        "Decreasing returns because inputs cost more",
-        "Constant returns to scale over this comparison",
-        "Diminishing marginal returns to labour"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Output is larger, but the relevant test is proportionality; it doubled exactly.",
-        "1": "Input expenditure does not classify physical returns to scale.",
-        "2": "Doubling every input exactly doubles output, the definition of constant returns to scale.",
-        "3": "Diminishing marginal returns vary one input while another is fixed, unlike this proportional change."
-      },
-      "solution": {
-        "text": "All inputs and output doubled, so the observed scale response is constant.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q57",
-      "type": "mcq",
-      "prompt": "A firm’s cost-minimizing bundle for a target output is where its isocost touches the lowest reachable isoquant. What is being identified?",
-      "options": [
-        "The household’s utility-maximizing bundle",
-        "The maximum possible market price",
-        "The highest output from any conceivable input bundle",
-        "The least-cost input combination for that output"
-      ],
-      "correct": 3,
-      "option_explanations": {
-        "0": "Consumer utility is represented by indifference curves and budgets, not isoquants and isocosts.",
-        "1": "The diagram contains input prices and technology, not a product-market selling price.",
-        "2": "A tangency selects a cost minimum for a target, not the maximum across all bundles.",
-        "3": "The lowest expenditure line that can produce the target gives the cost-minimizing bundle."
-      },
-      "solution": {
-        "text": "The tangency identifies the firm’s least-cost way to produce the specified output.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q58",
-      "type": "mcq",
-      "prompt": "A market clears at ₦1,800 per crate. At ₦1,500, buyers plan 90 crates while sellers offer 65. What is the shortage at ₦1,500?",
-      "options": [
-        "65 crates",
-        "155 crates",
-        "25 crates",
-        "90 crates"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "Sixty-five is the quantity sellers offer, not the shortage gap.",
-        "1": "Adding demand and supply counts both sides rather than the unmet amount.",
-        "2": "Excess demand is quantity demanded minus quantity supplied: 90 − 65 = 25.",
-        "3": "Ninety is buyers’ desired quantity, not the difference between plans."
-      },
-      "solution": {
-        "text": "The shortage is 25 crates.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q59",
-      "type": "mcq",
-      "prompt": "Demand for a good is described by a vertical line over the price range. What does this shape imply in the model?",
-      "options": [
-        "Demand is perfectly elastic at one price",
-        "Quantity demanded is unresponsive to price over that range",
-        "Buyers have no income constraint",
-        "Supply is fixed at every price"
-      ],
-      "correct": 1,
-      "option_explanations": {
-        "0": "Perfectly elastic demand is horizontal, not vertical.",
-        "1": "A vertical demand curve represents zero quantity response to price over the stated range.",
-        "2": "The curve shape says nothing about whether budgets constrain buyers.",
-        "3": "The demand curve does not specify sellers’ supply response."
-      },
-      "solution": {
-        "text": "The vertical curve represents perfectly inelastic demand in the modeled range.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q60",
-      "type": "mcq",
-      "prompt": "A rise in household income shifts demand for a good left, with other determinants unchanged. What classification fits the good over this range?",
-      "options": [
-        "Inferior good",
-        "Normal good",
-        "Complementary good",
-        "Public good"
-      ],
-      "correct": 0,
-      "option_explanations": {
-        "0": "Demand falls when income rises, which is the defining income-response pattern of an inferior good.",
-        "1": "For a normal good, higher income shifts demand right.",
-        "2": "Complementarity describes a relationship with another good’s price, not income response.",
-        "3": "Public-good status concerns consumption characteristics, not this demand shift."
-      },
-      "solution": {
-        "text": "A negative income-demand relationship indicates an inferior good over the observed range.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q61",
-      "type": "mcq",
-      "prompt": "At a tangency, MUx = 12, MUy = 6, and Py = ₦500. What Px is consistent with consumer equilibrium?",
-      "options": [
-        "₦250",
-        "₦500",
-        "₦1,000",
-        "₦2,000"
-      ],
-      "correct": 2,
-      "option_explanations": {
-        "0": "This uses the inverse marginal-utility ratio, 0.5, for the price ratio.",
-        "1": "Equal prices would require equal marginal utilities at this tangency.",
-        "2": "MUx/MUy = Px/Py gives 2 = Px/500, hence Px = ₦1,000.",
-        "3": "This doubles the correct result by reversing a price-ratio step."
-      },
-      "solution": {
-        "text": "At equilibrium Px/Py = 12/6 = 2, so Px = ₦1,000.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q62",
-      "type": "written",
-      "prompt": "Explain the distinction between a movement along a demand curve and a shift of demand. Use one Nigerian market example for each and state how each change can affect equilibrium price and quantity.",
-      "marks": 8,
-      "rubric": "Defines movement as response to own-price change; defines shift as change in a demand determinant; gives relevant separate examples; traces equilibrium effects with supply fixed.",
-      "solution": {
-        "text": "A complete answer should distinguish own-price movement from a determinant-driven shift and reason through the market equilibrium consequences.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q63",
-      "type": "written",
-      "prompt": "For Qd = 120 − 2P and Qs = 24 + 2P, calculate equilibrium price and quantity. Then find the shortage if price is held at P = 20.",
-      "marks": 8,
-      "rubric": "Equates equations; obtains P = 24; obtains Q = 72; at P=20 calculates Qd=80, Qs=64 and shortage 16.",
-      "solution": {
-        "text": "Equilibrium is 120 − 2P = 24 + 2P, so P = 24 and Q = 72. At P = 20, demand is 80 and supply 64, giving a shortage of 16.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q64",
-      "type": "written",
-      "prompt": "A price rises from ₦200 to ₦240 and quantity demanded falls from 100 to 80. Use the midpoint method to calculate arc price elasticity and interpret the result.",
-      "marks": 8,
-      "rubric": "Uses average quantity 90 and average price 220; computes quantity percentage change 20/90 and price percentage change 40/220; magnitude about 1.22; identifies elastic demand.",
-      "solution": {
-        "text": "The quantity change is −20/90 and price change is 40/220. Their ratio is about −1.22, so absolute arc elasticity is 1.22 and demand is elastic over the interval.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q65",
-      "type": "written",
-      "prompt": "A binding ceiling is introduced below the equilibrium rent in a Nigerian city. Explain the intended benefit, the predicted shortage, and two ways the shortage may be allocated or affect housing quality.",
-      "marks": 8,
-      "rubric": "Identifies affordability aim; explains excess demand; gives two plausible consequences such as queues, informal payments, screening, reduced maintenance or fewer units; notes outcomes depend on implementation.",
-      "solution": {
-        "text": "A below-equilibrium rent ceiling can lower the posted rent for accommodated tenants but creates excess demand. Queues, informal payments, stricter tenant selection or weaker maintenance may follow, depending on enforcement and supply response.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q66",
-      "type": "written",
-      "prompt": "For a consumer with U = XY, Px = ₦2,000, Py = ₦1,000 and income ₦12,000, use the tangency and budget conditions to find the utility-maximizing quantities.",
-      "marks": 10,
-      "rubric": "Find MUx=Y and MUy=X; sets MRS=Y/X=Px/Py=2; uses 2X+Y=12 (in thousand-naira units); solves X=3 and Y=6; verifies budget.",
-      "solution": {
-        "text": "MUx = Y and MUy = X, so MRS = Y/X. Tangency requires Y/X = 2. With 2X + Y = 12, substitution gives 4X = 12, hence X = 3 and Y = 6. The bundle uses the full budget.",
-        "provenance": "authored"
-      }
-    },
-    {
-      "id": "eco-201-exam-questions-q67",
-      "type": "written",
-      "prompt": "A firm uses production data to compare short-run variable proportions with long-run returns to scale. Define both ideas, distinguish them, and illustrate each with a numerical example.",
-      "marks": 10,
-      "rubric": "Defines one variable input with at least one fixed factor for variable proportions; defines proportional change in all inputs for returns to scale; gives a correct numerical example for both; distinguishes time horizon and inference.",
-      "solution": {
-        "text": "Variable proportions change one input while another remains fixed, such as adding labour to fixed equipment and observing smaller successive output increments. Returns to scale multiply all inputs, such as doubling labour and capital and checking whether output rises less than, equal to or more than twofold.",
-        "provenance": "authored"
-      }
-    }
-  ]
+ "id": "eco-201-exam-questions",
+ "courseCode": "ECO 201",
+ "courseLabel": "Introduction to Microeconomics I",
+ "kind": "practice",
+ "title": "ECO 201 · Exam questions",
+ "year": "",
+ "source": "Senns",
+ "sourceReference": "Written by Senns from the NUC CCMAS outline for ECO 201",
+ "answerKeyAvailable": true,
+ "durationMinutes": null,
+ "yearUnknownConfirmed": true,
+ "classificationConfirmed": true,
+ "questions": [
+  {
+   "id": "eco-201-exam-questions-q1",
+   "type": "mcq",
+   "prompt": "A household chooses between a ₦7,000 cooking pot and a ₦7,000 excursion; the excursion is selected and the pot was the next-best option. What is the opportunity cost?",
+   "options": [
+    "Both options added together",
+    "The household’s entire monthly income",
+    "The benefit of having the cooking pot",
+    "The price of every pot in the market"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Opportunity cost counts the best forgone use, not every alternative combined.",
+    "1": "Monthly income constrains the decision but does not identify its best rejected alternative.",
+    "2": "The pot is the best forgone alternative, so its benefit is the opportunity cost.",
+    "3": "The question concerns one household’s choice, not market-wide pot expenditure."
+   },
+   "solution": {
+    "text": "The benefit of the cooking pot is the best alternative forgone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q2",
+   "type": "mcq",
+   "prompt": "At \\(P = \\text{N}400\\), Bisi buys 2 bowls of rice and Musa buys 5. What is market quantity demanded at that price?",
+   "options": [
+    "7 bowls",
+    "3 bowls",
+    "10 bowls",
+    "₦7"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Market demand adds individual quantities at a common price: \\(2 + 5 = 7\\) bowls.",
+    "1": "Subtracting quantities has no market aggregation meaning; purchases by both buyers are added.",
+    "2": "Multiplying buyer quantities invents a relationship and does not total their purchases.",
+    "3": "The units are bowls, so adding the quantities does not produce a naira value."
+   },
+   "solution": {
+    "text": "Add the two buyers’ quantities: \\(2 + 5 = 7\\) bowls.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q3",
+   "type": "mcq",
+   "prompt": "A weekly market has \\(Q_d = 80 - 2P\\) and \\(Q_s = 20 + P\\). What equilibrium price and quantity satisfy both equations?",
+   "options": [
+    "\\(P = 10\\), \\(Q = 60\\)",
+    "\\(P = 15\\), \\(Q = 50\\)",
+    "\\(P = 30\\), \\(Q = 20\\)",
+    "\\(P = 20\\), \\(Q = 40\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "At \\(P = 10\\), \\(Q_d = 60\\) while \\(Q_s = 30\\), so the market is short by 30 units.",
+    "1": "At \\(P = 15\\), \\(Q_d = 50\\) and \\(Q_s = 35\\), so demand and supply do not match.",
+    "2": "At \\(P = 30\\), \\(Q_d = 20\\) and \\(Q_s = 50\\); these quantities are unequal.",
+    "3": "Set \\(80 - 2P = 20 + P\\). Then \\(60 = 3P\\), \\(P = 20\\), and both equations give \\(Q = 40\\)."
+   },
+   "solution": {
+    "text": "Solve \\(80 - 2P = 20 + P\\): \\(60 = 3P\\), so \\(P = 20\\). Substitution gives \\(Q_d = Q_s = 40\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q4",
+   "type": "mcq",
+   "prompt": "A fall in the price of diesel lowers the cost of transporting tomatoes to market. With buyer conditions unchanged, which adjustment is expected?",
+   "options": [
+    "Demand shifts right, raising both equilibrium price and quantity",
+    "Supply shifts right, lowering equilibrium price and raising quantity",
+    "Movement up the existing supply curve reduces quantity supplied",
+    "Supply shifts left and equilibrium price falls"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The shock affects seller costs rather than consumers’ willingness to buy.",
+    "1": "Lower transport cost lets sellers offer more at every price, shifting supply right.",
+    "2": "The price has not changed first; a production-cost change shifts the curve.",
+    "3": "A leftward supply shift normally raises price and lowers quantity, not the stated effects."
+   },
+   "solution": {
+    "text": "Lower costs shift supply right; equilibrium price falls and quantity rises.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q5",
+   "type": "mcq",
+   "prompt": "A fare rises 6 percent and bus journeys fall 3 percent. What is the absolute price elasticity of demand?",
+   "options": [
+    "2.0",
+    "0.5",
+    "0.03",
+    "9"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This reverses the elasticity ratio, using price change over quantity change.",
+    "1": "Divide the 3 percent quantity change by the 6 percent price change: 0.5.",
+    "2": "Multiplying 0.06 by 0.03 is not the elasticity calculation.",
+    "3": "Adding the two percentage changes does not measure proportional responsiveness."
+   },
+   "solution": {
+    "text": "Absolute elasticity is \\(3/6 = 0.5\\), so demand is inelastic over this interval.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q6",
+   "type": "mcq",
+   "prompt": "A demand curve is \\(Q = 150 - 5P\\). At \\(P = 20\\), calculate point price elasticity using \\(E = (dQ/dP)(P/Q)\\).",
+   "options": [
+    "−1",
+    "−0.5",
+    "−5",
+    "−2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This would require \\(P/Q = 0.2\\), but here it is 0.4.",
+    "1": "This uses Q/P instead of P/Q in the elasticity expression.",
+    "2": "The derivative alone is −5; point elasticity also multiplies by P/Q.",
+    "3": "At P 20, Q is 50; −5 × 20/50 equals −2."
+   },
+   "solution": {
+    "text": "\\(Q = 50\\) and \\(dQ/dP = -5\\); \\(E = -5(20/50) = -2\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q7",
+   "type": "mcq",
+   "prompt": "Using midpoint arc elasticity, price rises from ₦50 to ₦70 while quantity falls from 60 to 40. What is the absolute elasticity?",
+   "options": [
+    "1.2",
+    "0.5",
+    "2.0",
+    "20"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Quantity change is \\(20/50 = 40\\%\\); price change is \\(20/60 = 33\\)⅓%; their ratio is 1.2.",
+    "1": "This reverses or miscomputes the midpoint percentage ratio; the correct magnitude is 1.2.",
+    "2": "This doubles the correct midpoint ratio by using an incorrect average quantity.",
+    "3": "Twenty is the raw unit change, not a percentage elasticity."
+   },
+   "solution": {
+    "text": "\\(\\Delta Q/Q_{\\text{avg}} = 20/50 = 0.4\\) and \\(\\Delta P/P_{\\text{avg}} = 20/60 = 1/3\\); absolute arc elasticity is 1.2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q8",
+   "type": "mcq",
+   "prompt": "Household income rises 10 percent and demand for a restaurant meal rises 15 percent. What is income elasticity?",
+   "options": [
+    "−1.5",
+    "0.67",
+    "1.5",
+    "25"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Both income and demand rose, so the sign is positive, not negative.",
+    "1": "This reverses the ratio and would be price elasticity’s common calculation slip.",
+    "2": "The quantity response divided by income change is \\(15/10 = 1.5\\).",
+    "3": "Adding percentage changes does not give income elasticity."
+   },
+   "solution": {
+    "text": "Income elasticity equals \\(15/10 = 1.5\\), indicating a more-than-proportional normal-good response.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q9",
+   "type": "mcq",
+   "prompt": "The price of tea increases 8 percent and demand for coffee rises 4 percent. What does the cross elasticity indicate?",
+   "options": [
+    "−2; the goods are substitutes",
+    "−0.5; tea and coffee are complements",
+    "2; coffee is inferior",
+    "0.5; tea and coffee are substitutes"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This reverses the ratio and assigns a sign contrary to the observed movements.",
+    "1": "A negative sign would mean coffee demand fell as tea became dearer.",
+    "2": "The calculation is 4/8, and cross elasticity does not classify income status.",
+    "3": "Coffee demand rises when tea’s price rises, giving positive 4/8 and evidence of substitution."
+   },
+   "solution": {
+    "text": "Cross elasticity is \\(4/8 = 0.5\\); the positive sign suggests substitution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q10",
+   "type": "mcq",
+   "prompt": "Farmers plant more onions after a high harvest price, but the resulting crop reaches the market after the season. What feature can produce a cobweb cycle?",
+   "options": [
+    "A binding ceiling removes all seasonal variation",
+    "Buyers set output before choosing a current price",
+    "Supply responds to an earlier price with a production lag",
+    "Demand is perfectly vertical by definition"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A ceiling is a separate intervention and does not define cobweb dynamics.",
+    "1": "The cobweb mechanism centers on producers’ delayed supply response, not buyers choosing output.",
+    "2": "Planting decisions use an observed past price while output arrives later, creating lagged adjustment.",
+    "3": "Vertical demand is not required; the pattern depends on relative supply and demand slopes."
+   },
+   "solution": {
+    "text": "A lag between the price used for planting and the harvest price can generate oscillation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q11",
+   "type": "mcq",
+   "prompt": "A legal maximum price for cooking oil is set below the market-clearing price. In the standard model, what imbalance follows?",
+   "options": [
+    "Surplus because sellers offer more than buyers want",
+    "Shortage because buyers want more than sellers offer",
+    "No effect because every ceiling is nonbinding",
+    "Higher supply because the legal price guarantees profit"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Excess supply is the standard effect of a binding floor above equilibrium.",
+    "1": "Below equilibrium, buyers demand more while sellers supply less, creating excess demand.",
+    "2": "A ceiling below equilibrium is binding and changes the market outcome.",
+    "3": "A lower controlled price does not guarantee seller profit or shift supply outward."
+   },
+   "solution": {
+    "text": "A binding ceiling below equilibrium produces excess demand, or a shortage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q12",
+   "type": "mcq",
+   "prompt": "Total utility rises from 48 to 59 units when a consumer eats one more bowl of soup. What is marginal utility of that bowl?",
+   "options": [
+    "11 units",
+    "48 units",
+    "59 units",
+    "107 units"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Marginal utility is the change in total utility: \\(59 - 48 = 11\\).",
+    "1": "Forty-eight is the earlier total, not the additional satisfaction.",
+    "2": "Fifty-nine is the new total, not the increment from one more bowl.",
+    "3": "Adding the totals counts satisfaction twice instead of finding the difference."
+   },
+   "solution": {
+    "text": "Marginal utility is 11 utility units.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q13",
+   "type": "mcq",
+   "prompt": "A student has ₦9,000, with notebooks at ₦1,500 each and data bundles at ₦750 each. How many data bundles lie at the all-data budget intercept?",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "18"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The notebook intercept is \\(9{,}000/1{,}500 = 6\\); it is not the data-bundle intercept.",
+    "1": "Six is the number of notebooks affordable if the whole budget is spent on notebooks.",
+    "2": "At the all-data intercept, \\(X = 0\\) and \\(Y = 9{,}000/750 = 12\\) bundles.",
+    "3": "Eighteen would require a bundle price of 500, below the stated 750."
+   },
+   "solution": {
+    "text": "Set notebook spending to zero and divide the full budget by the data price: \\(9{,}000/750 = 12\\) bundles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q14",
+   "type": "mcq",
+   "prompt": "For utility \\(U = X^{2}Y\\), find marginal utility of X at \\(X = 3\\) and \\(Y = 2\\).",
+   "options": [
+    "12",
+    "18",
+    "6",
+    "36"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Differentiate \\(U = X^{2}Y\\) with respect to X while holding Y fixed: \\(MU_x = 2XY = 2(3)(2) = 12\\).",
+    "1": "18 is the utility level 3² × 2, not marginal utility with respect to X.",
+    "2": "Differentiating X² gives 2X, so omitting the factor 2 is incorrect.",
+    "3": "The derivative is 2XY; multiplying by X once more has no basis in the derivative."
+   },
+   "solution": {
+    "text": "Holding Y fixed, \\(\\partial U/\\partial X = 2XY\\). At \\(X = 3\\) and \\(Y = 2\\), \\(MU_x = 12\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q15",
+   "type": "mcq",
+   "prompt": "A demand curve has a choke price of ₦2,400; market price is ₦1,600 and 50 units sell. Find triangular consumer surplus.",
+   "options": [
+    "₦120,000",
+    "₦40,000",
+    "₦80,000",
+    "₦20,000"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This uses the choke price as the entire vertical height instead of the ₦800 difference.",
+    "1": "This is the full rectangle; surplus is half that area for a linear demand curve.",
+    "2": "This doubles the rectangle and ignores the triangle’s one-half factor.",
+    "3": "The surplus triangle is \\(\\tfrac{1}{2}  \\times  50  \\times  \\text{N}800 = \\text{N}20{,}000\\)."
+   },
+   "solution": {
+    "text": "Consumer surplus \\(= 0.5  \\times  50  \\times  (2{,}400 - 1{,}600) = \\text{N}20{,}000\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q16",
+   "type": "mcq",
+   "prompt": "A producer can sell a unit for ₦900. If demand is inelastic, what is the likely revenue effect of a small price increase, other factors fixed?",
+   "options": [
+    "Revenue falls because quantity always falls",
+    "Revenue tends to rise because quantity falls proportionately less",
+    "Revenue cannot change when demand is inelastic",
+    "Revenue rises only if the good is inferior"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Quantity usually falls, but inelasticity means its percentage fall is smaller than the price rise.",
+    "1": "The proportionate gain in price exceeds the proportionate loss in sales, tending to raise revenue.",
+    "2": "Price and quantity both change, so total revenue can change.",
+    "3": "Inferiority concerns income response and is irrelevant to the price-elasticity revenue result."
+   },
+   "solution": {
+    "text": "With inelastic demand, a price rise tends to increase total revenue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q17",
+   "type": "mcq",
+   "prompt": "The cross elasticity of demand for yams with respect to the price of cassava is −0.7. What relationship is consistent with this sign?",
+   "options": [
+    "The goods are substitutes",
+    "The goods are complements",
+    "Both goods are inferior",
+    "Yam supply is perfectly elastic"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Substitutes usually have positive cross elasticity because a dearer cassava raises yam demand.",
+    "1": "A negative value means yam demand falls when cassava price rises, consistent with complementarity.",
+    "2": "Income elasticity, not cross elasticity, indicates normal or inferior status.",
+    "3": "The measure concerns related demands, not yam producers’ supply responsiveness."
+   },
+   "solution": {
+    "text": "The negative cross elasticity indicates complementary demand in this context.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q18",
+   "type": "mcq",
+   "prompt": "A binding minimum price for maize is placed above equilibrium. Which quantity gap does the basic model predict?",
+   "options": [
+    "Demand exceeds supply",
+    "Supply equals demand by law",
+    "Both supply and demand disappear",
+    "Supply exceeds demand"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That is the shortage predicted by a binding ceiling below equilibrium.",
+    "1": "A legal floor above equilibrium prevents the market-clearing price from being reached freely.",
+    "2": "The price floor does not erase sellers’ willingness to sell or buyers’ willingness to buy.",
+    "3": "At the higher price sellers offer more while buyers purchase less, creating surplus."
+   },
+   "solution": {
+    "text": "A binding floor creates excess supply because quantity supplied exceeds quantity demanded.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q19",
+   "type": "mcq",
+   "prompt": "A new seed variety raises expected harvest per hectare at every farm-gate price. Which curve change represents this production improvement?",
+   "options": [
+    "A right shift of supply",
+    "A left shift of demand",
+    "Movement up along demand",
+    "A movement down along supply"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Higher productivity lets farmers offer more at each price, shifting supply right.",
+    "1": "Nothing in the scenario changes household demand for the crop.",
+    "2": "A seed technology change affects production capacity, not buyers’ movement along demand.",
+    "3": "No price change is stated; a technology improvement shifts supply rather than moving along it."
+   },
+   "solution": {
+    "text": "Improved productivity shifts the supply curve to the right.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q20",
+   "type": "mcq",
+   "prompt": "A consumer’s total utility from four oranges is 36; utility from five is 41. What is marginal utility of the fifth orange?",
+   "options": [
+    "41",
+    "36",
+    "5",
+    "77"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Forty-one is total utility after the fifth orange, not the extra utility it adds.",
+    "1": "Thirty-six is the earlier total from four oranges.",
+    "2": "Marginal utility is the increase in total utility, \\(41 - 36 = 5\\).",
+    "3": "Adding the old and new totals double-counts rather than measuring the change."
+   },
+   "solution": {
+    "text": "The fifth orange adds 5 utility units.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q21",
+   "type": "mcq",
+   "prompt": "Rice costs ₦1,200 per bag and beans ₦600 per measure. What is the slope of the rice-horizontal, beans-vertical budget line?",
+   "options": [
+    "−2",
+    "−1,800",
+    "2",
+    "−0.5"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "With rice horizontal and beans vertical, slope = −(price of rice)/(price of beans) \\(= -1{,}200/600 = -2\\).",
+    "1": "Adding the prices gives a monetary amount, not the vertical change in beans per horizontal change in rice.",
+    "2": "The budget line slopes downward, but its magnitude must be computed from the axis price ratio.",
+    "3": "This reverses the price ratio. The slope is −(price of rice)/(price of beans) \\(= -1{,}200/600 = -2\\), not −0.5."
+   },
+   "solution": {
+    "text": "The budget equation is \\(1{,}200R + 600B = M\\). Solving for vertical-axis beans gives \\(B = M/600 - 2R\\), so the slope is −2.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q22",
+   "type": "mcq",
+   "prompt": "For \\(U = XY\\), what is MUy at \\(X = 7\\) and \\(Y = 3\\)?",
+   "options": [
+    "21",
+    "3",
+    "7",
+    "10"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Twenty-one is total utility XY, not the marginal utility of Y.",
+    "1": "Three is Y itself; differentiating with respect to Y leaves X.",
+    "2": "\\(\\partial U/\\partial Y = X\\), so MUy equals 7 at this bundle.",
+    "3": "Adding the quantities is not a partial derivative."
+   },
+   "solution": {
+    "text": "Differentiating XY with respect to Y gives \\(X = 7\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q23",
+   "type": "mcq",
+   "prompt": "At a consumer’s interior optimum, \\(MU_x/P_x\\) is below \\(MU_y/P_y\\). Which adjustment can raise utility under the usual assumptions?",
+   "options": [
+    "Buy more X and less Y",
+    "Shift spending toward Y and away from X",
+    "Spend the same on both goods regardless of prices",
+    "Raise both prices until the ratios match"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This moves funds toward the lower-return good and away from the higher-return one.",
+    "1": "Y yields more marginal utility per naira, so reallocating expenditure toward Y can improve utility.",
+    "2": "Equal expenditure is not the equilibrium rule; compare marginal utility per naira.",
+    "3": "The consumer chooses quantities given market prices rather than setting prices to force equality."
+   },
+   "solution": {
+    "text": "Move expenditure toward Y until marginal utilities per naira are equal or a boundary is reached.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q24",
+   "type": "mcq",
+   "prompt": "A straight demand curve has price intercept ₦3,000. Market price is ₦2,000 and quantity is 120. What is consumer surplus?",
+   "options": [
+    "₦60,000",
+    "₦120,000",
+    "₦180,000",
+    "₦240,000"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Triangle area is one-half times 120 times the ₦1,000 willingness-to-pay gap: ₦60,000.",
+    "1": "This halves quantity incorrectly and gives only half the correct triangle area.",
+    "2": "This uses a ₦3,000 height rather than the gap between intercept and market price.",
+    "3": "This is the rectangle 120 × ₦2,000, not surplus above the price."
+   },
+   "solution": {
+    "text": "Area \\(= \\tfrac{1}{2}  \\times  120  \\times  (\\text{N}3{,}000 - \\text{N}2{,}000) = \\text{N}60{,}000\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q25",
+   "type": "mcq",
+   "prompt": "A price fall makes a good cheaper relative to alternatives. Which consumer response is called the substitution effect?",
+   "options": [
+    "Buying less because nominal income has not changed",
+    "Buying more because real income has increased",
+    "Purchasing more of the cheaper good because its relative price fell",
+    "Replacing preferences with market prices"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A lower price expands what nominal income can buy, not contracts it automatically.",
+    "1": "That describes the purchasing-power or income effect of the price fall.",
+    "2": "The substitution effect isolates the response to a change in relative price.",
+    "3": "Preferences remain part of choice; prices alter the trade-off rather than replace tastes."
+   },
+   "solution": {
+    "text": "Choosing the relatively cheaper good is the substitution effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q26",
+   "type": "mcq",
+   "prompt": "A factory’s output rises from 240 to 282 units when labour increases from 8 to 9 workers and capital stays fixed. Find the ninth worker’s marginal product.",
+   "options": [
+    "42 units",
+    "31.3 units",
+    "282 units",
+    "522 units"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Output changes by \\(282 - 240 = 42\\) units for one additional worker.",
+    "1": "This is approximately new average product, 282/9, not marginal product.",
+    "2": "Two hundred eighty-two is total output after hiring the worker.",
+    "3": "Adding output totals does not measure the worker’s contribution."
+   },
+   "solution": {
+    "text": "Marginal product equals the 42-unit increase in output.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q27",
+   "type": "mcq",
+   "prompt": "A bakery’s total product is 360 loaves with 8 workers. What is average product of labour?",
+   "options": [
+    "2,880 loaves per worker",
+    "352 loaves per worker",
+    "360 loaves per worker",
+    "45 loaves per worker"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Multiplying output by labour reverses the required division.",
+    "1": "Subtracting workers from loaves has no meaning for average product.",
+    "2": "This reports total output without dividing by the number of workers.",
+    "3": "Average product is total output divided by labour: \\(360/8 = 45\\)."
+   },
+   "solution": {
+    "text": "Average product is 45 loaves per worker.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q28",
+   "type": "mcq",
+   "prompt": "Two workers added to a fixed machine raise output from 90 to 130 units. What is marginal product per added worker over the interval?",
+   "options": [
+    "40 units",
+    "20 units",
+    "65 units",
+    "110 units"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Forty is the total output increase; two workers produced that increase together.",
+    "1": "The interval average is \\((130 - 90)/2 = 20\\) units per worker.",
+    "2": "Sixty-five is new total output divided by two, not the output change per worker.",
+    "3": "Adding the output totals ignores the original baseline."
+   },
+   "solution": {
+    "text": "The 40-unit increase divided by two added workers equals 20 each on average.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q29",
+   "type": "mcq",
+   "prompt": "One operator can be replaced by two units of capital along a fixed-output isoquant. What does this trade-off measure locally?",
+   "options": [
+    "Marginal product of labour",
+    "Marginal rate of technical substitution",
+    "Price elasticity of demand",
+    "Average fixed cost"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Marginal product measures extra output with capital held fixed, unlike this constant-output trade-off.",
+    "1": "MRTS records how much capital can be surrendered for an additional labour unit at unchanged output.",
+    "2": "Elasticity concerns demand response to price, not production input substitution.",
+    "3": "Average fixed cost divides a fixed payment by output and is unrelated to the isoquant slope."
+   },
+   "solution": {
+    "text": "The input trade-off along an isoquant is the MRTS.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q30",
+   "type": "mcq",
+   "prompt": "If \\(MPL = 18\\) and \\(MPK = 6\\) at a production point, what is the absolute MRTS of labour for capital?",
+   "options": [
+    "108",
+    "0.33",
+    "12",
+    "3"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Multiplying marginal products does not measure capital replaced per labour unit.",
+    "1": "This reverses the ratio, calculating \\(MPK/MPL\\).",
+    "2": "Subtracting marginal products is not the technical substitution ratio.",
+    "3": "For the usual definition, \\(MRTS_{L,K} = MPL/MPK = 18/6 = 3\\)."
+   },
+   "solution": {
+    "text": "Absolute MRTS equals \\(MPL/MPK = 3\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q31",
+   "type": "mcq",
+   "prompt": "A firm pays ₦60,000 rent and ₦140,000 for variable inputs while producing 200 units. What is average total cost?",
+   "options": [
+    "₦1,000",
+    "₦700",
+    "₦300",
+    "₦200"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Total cost is ₦200,000, and dividing by 200 units gives ₦1,000 each.",
+    "1": "₦700 is variable cost per unit only; fixed rent must also be included in total cost.",
+    "2": "₦300,000 incorrectly adds rent and variable cost rather than the stated amounts.",
+    "3": "This divides rent alone by output and omits variable costs."
+   },
+   "solution": {
+    "text": "\\(ATC = (\\text{N}60{,}000 + \\text{N}140{,}000)/200 = \\text{N}1{,}000\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q32",
+   "type": "mcq",
+   "prompt": "Total cost is ₦84,000 at 120 units and ₦90,000 at 130 units. Find marginal cost per unit over this interval.",
+   "options": [
+    "₦690",
+    "₦6,000",
+    "₦600",
+    "₦900"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "₦690 is the new average total cost, not marginal cost.",
+    "1": "₦6,000 is the total interval cost increase, not per-unit marginal cost.",
+    "2": "Cost rises ₦6,000 over 10 units, giving ₦600 per added unit.",
+    "3": "₦900 is total cost at the endpoint divided by 100, not the interval change."
+   },
+   "solution": {
+    "text": "\\(MC = (\\text{N}90{,}000 - \\text{N}84{,}000)/(130 - 120) = \\text{N}600\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q33",
+   "type": "mcq",
+   "prompt": "Monthly rent remains ₦75,000 while a firm’s output grows from 300 to 500 units. What happens to average fixed cost?",
+   "options": [
+    "It rises from ₦150 to ₦250",
+    "It becomes zero",
+    "It stays at ₦75,000 per unit",
+    "It falls from ₦250 to ₦150"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These values reverse the divisions; spreading fixed rent across more units lowers AFC.",
+    "1": "A positive fixed payment divided across output remains positive.",
+    "2": "₦75,000 is total fixed cost, not fixed cost per unit.",
+    "3": "AFC is \\(75{,}000/300 = \\text{N}250\\), then \\(75{,}000/500 = \\text{N}150\\)."
+   },
+   "solution": {
+    "text": "Average fixed cost falls from ₦250 to ₦150 per unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q34",
+   "type": "mcq",
+   "prompt": "Marginal cost is ₦420 while average total cost is ₦500. If the next output unit is produced, which direction does ATC move?",
+   "options": [
+    "It stays fixed because the firm has fixed cost",
+    "It rises because every added unit increases total cost",
+    "It falls because the added unit costs less than the current average",
+    "It becomes equal to marginal cost immediately"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Fixed cost does not freeze average total cost when output changes.",
+    "1": "Total cost rising does not ensure average cost rises; compare MC with ATC.",
+    "2": "A marginal value below the current average pulls the average downward.",
+    "3": "One unit does not generally make ATC equal MC; MC crosses at the minimum under usual curves."
+   },
+   "solution": {
+    "text": "ATC falls when marginal cost lies below it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q35",
+   "type": "mcq",
+   "prompt": "A firm’s wage is ₦6,000 per worker-day and machine rental is ₦12,000 per day. What is the isocost slope when labour is horizontal and capital vertical?",
+   "options": [
+    "−2",
+    "−0.5",
+    "0.5",
+    "−18,000"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This uses \\(-r/w\\), reversing the input-price ratio.",
+    "1": "Slope is \\(-w/r = -6{,}000/12{,}000 = -0.5\\).",
+    "2": "The slope must be negative because more labour requires less capital at fixed cost.",
+    "3": "Adding prices gives a monetary amount, not a dimensionless input trade-off."
+   },
+   "solution": {
+    "text": "The isocost slope is \\(-w/r = -0.5\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q36",
+   "type": "mcq",
+   "prompt": "A worker adds 24 units of output and costs ₦6,000; a machine-day adds 36 units and costs ₦12,000. Which input has higher marginal product per naira?",
+   "options": [
+    "Labour, at 0.004 versus 0.003",
+    "Capital, at 0.004 versus 0.003",
+    "Both yield 0.006",
+    "Capital, because 36 is greater than 24"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "\\(24/6{,}000 = 0.004\\) while \\(36/12{,}000 = 0.003\\) output units per naira.",
+    "1": "The ratios are assigned backward; the machine’s higher output is paired with twice the cost.",
+    "2": "Neither division yields 0.006; use extra output divided by input cost.",
+    "3": "Compare output per naira, not marginal output without considering price."
+   },
+   "solution": {
+    "text": "Labour has the greater marginal product per naira, so a suitable adjustment toward labour can lower cost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q37",
+   "type": "mcq",
+   "prompt": "A bakery can vary workers and flour this month but cannot enlarge its oven until next year. Which horizon applies now?",
+   "options": [
+    "A period with no production",
+    "The long run",
+    "The short run",
+    "A period in which all costs are fixed"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The bakery can produce despite its fixed capacity.",
+    "1": "Long run requires that all inputs can be adjusted, which is not yet possible.",
+    "2": "At least one input, the oven capacity, is fixed during the stated period.",
+    "3": "Some inputs such as flour and labour can vary, so not all costs are fixed."
+   },
+   "solution": {
+    "text": "The fixed oven makes the current period short run.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q38",
+   "type": "mcq",
+   "prompt": "With land fixed, total harvest rises from 420 to 455 tonnes after labour increases from 14 to 15 workers. What is the fifteenth worker’s marginal product?",
+   "options": [
+    "35 tonnes",
+    "30.3 tonnes",
+    "455 tonnes",
+    "875 tonnes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The added worker increases harvest by \\(455 - 420 = 35\\) tonnes.",
+    "1": "This is approximately average product at the new total, not marginal product.",
+    "2": "Four hundred fifty-five tonnes is total output after the change.",
+    "3": "Adding totals has no interpretation as an input’s marginal product."
+   },
+   "solution": {
+    "text": "Marginal product is 35 tonnes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q39",
+   "type": "mcq",
+   "prompt": "A mill’s marginal product drops from 32 to 23 bags as successive operators are hired around fixed equipment. Which principle is illustrated?",
+   "options": [
+    "Constant marginal utility",
+    "Increasing returns to scale",
+    "A falling market demand curve",
+    "Diminishing marginal returns"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Marginal utility is a consumer concept rather than an input productivity measure.",
+    "1": "Returns to scale require all inputs to change proportionally in the long run.",
+    "2": "The example concerns production output, not a change in buyers’ demand.",
+    "3": "More variable labour with fixed equipment yields smaller successive output additions."
+   },
+   "solution": {
+    "text": "The falling marginal product illustrates diminishing marginal returns.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q40",
+   "type": "mcq",
+   "prompt": "An isoquant links combinations of workers and machines that produce 75 identical desks. What does a point farther from the origin normally represent?",
+   "options": [
+    "The same 75 desks by definition",
+    "A greater output level",
+    "A lower input cost for every price",
+    "A higher wage rate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The same isoquant contains bundles producing 75 desks; a farther isoquant represents a different output level.",
+    "1": "With productive inputs, an isoquant farther from the origin normally represents a larger output target.",
+    "2": "Input prices determine expenditure; distance from the origin alone cannot establish lower cost.",
+    "3": "The wage is an input price and is not shown by an isoquant’s position."
+   },
+   "solution": {
+    "text": "The given isoquant represents 75 desks. A higher isoquant, farther from the origin under standard assumptions, represents greater output.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q41",
+   "type": "mcq",
+   "prompt": "A producer moves along an isoquant and gives up 4 capital units for each additional worker while output stays fixed. What does this indicate?",
+   "options": [
+    "Marginal product of labour is 4 output units",
+    "MRTS is 4 capital units per worker",
+    "The wage is four naira",
+    "Average product is 4 units"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Output is held fixed, so the number describes input substitution, not added output.",
+    "1": "The isoquant’s local trade-off is four units of capital per added worker.",
+    "2": "No input prices were provided to determine a wage.",
+    "3": "Average product needs output and labour quantities, neither of which is supplied."
+   },
+   "solution": {
+    "text": "The stated constant-output input trade-off is an MRTS of four.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q42",
+   "type": "mcq",
+   "prompt": "For \\(Q = L^{0.6}K^{0.4}\\), if both inputs double, by what factor does output change?",
+   "options": [
+    "0.2",
+    "1.6",
+    "4",
+    "2"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A proportional expansion of productive inputs does not reduce output here.",
+    "1": "Adding exponents gives one; the output multiplier is 2, not 1.6.",
+    "2": "Four would mean output quadruples, which requires a scale exponent of two.",
+    "3": "The exponent sum is one, so doubling both inputs doubles output."
+   },
+   "solution": {
+    "text": "Since \\(0.6 + 0.4 = 1\\), the function has constant returns to scale and output doubles.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q43",
+   "type": "mcq",
+   "prompt": "If \\(Q = L^{0.8}K^{0.5}\\), what scale classification applies when all inputs are doubled?",
+   "options": [
+    "Increasing returns to scale",
+    "Constant returns to scale",
+    "Decreasing returns to scale",
+    "Diminishing marginal utility"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The powers sum to 1.3, so doubling inputs multiplies output by \\(2^{1.3}\\), more than two.",
+    "1": "Constant returns require the exponent sum to equal one.",
+    "2": "Decreasing returns require a sum below one, whereas this sum exceeds one.",
+    "3": "Utility concerns household satisfaction, not output scaling in a production function."
+   },
+   "solution": {
+    "text": "The exponent sum 1.3 exceeds one, so returns to scale increase.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q44",
+   "type": "mcq",
+   "prompt": "A firm’s least-cost bundles for progressively larger output targets are joined on a graph. What is this locus called?",
+   "options": [
+    "Production possibility frontier",
+    "Demand curve",
+    "Expansion path",
+    "Average cost schedule"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A frontier shows maximum combinations of outputs, not one firm’s least-cost input mixes.",
+    "1": "A demand curve relates a good’s price to quantity buyers demand.",
+    "2": "The expansion path links cost-minimizing input combinations as output targets rise.",
+    "3": "An average cost schedule relates output to unit cost rather than labour-capital bundles."
+   },
+   "solution": {
+    "text": "The locus is the firm’s expansion path.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q45",
+   "type": "mcq",
+   "prompt": "Long-run average cost falls from ₦1,100 to ₦920 as output scale expands. Which pattern is present over this interval?",
+   "options": [
+    "A binding price ceiling",
+    "Diseconomies of scale",
+    "Constant returns to scale by definition",
+    "Economies of scale"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The scenario describes the firm’s costs, not a government price limit.",
+    "1": "Diseconomies require long-run average cost to rise with expansion.",
+    "2": "Returns to scale concern physical output from proportionate input changes, not this cost definition.",
+    "3": "Falling long-run average cost as scale grows defines economies of scale."
+   },
+   "solution": {
+    "text": "The firm experiences economies of scale over the stated range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q46",
+   "type": "mcq",
+   "prompt": "A firm’s total cost is ₦96,000 at 160 units and ₦102,000 at 170. What is marginal cost over these additional units?",
+   "options": [
+    "₦1,020",
+    "₦6,000",
+    "₦600",
+    "₦10"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "₦1,020 is endpoint total cost divided by 100, a mismatched calculation.",
+    "1": "This is the total change in cost, not the change per additional unit.",
+    "2": "The ₦6,000 cost increase spread over 10 units is ₦600 per unit.",
+    "3": "Dividing by 600 instead of the 10-unit output increase gives this erroneous scale."
+   },
+   "solution": {
+    "text": "Marginal cost is \\(\\text{N}6{,}000/10 = \\text{N}600\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q47",
+   "type": "mcq",
+   "prompt": "If marginal product of labour falls while the wage stays constant and capital is fixed, what pressure is placed on short-run marginal cost?",
+   "options": [
+    "It must fall",
+    "It tends to rise",
+    "It remains zero",
+    "It becomes fixed cost"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This reverses the usual inverse relation between marginal product and marginal cost at a fixed wage.",
+    "1": "Lower output per extra worker means more labour is needed for another unit, tending to raise marginal cost.",
+    "2": "A positive wage and production costs do not imply zero marginal cost.",
+    "3": "Marginal cost is an added-output cost, not a fixed payment."
+   },
+   "solution": {
+    "text": "With wage fixed, diminishing marginal product tends to increase marginal cost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q48",
+   "type": "mcq",
+   "prompt": "A firm’s wage rises while machine rental and its total input budget stay fixed. How does the isocost line change?",
+   "options": [
+    "It pivots inward on the labour axis",
+    "It shifts outward parallel to itself",
+    "It becomes an isoquant",
+    "It pivots outward on the capital axis only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Costlier labour buys fewer worker units from the fixed budget, while the capital intercept stays put.",
+    "1": "A parallel outward shift requires a larger budget with unchanged input prices.",
+    "2": "Isocosts record equal expenditure; isoquants record equal output.",
+    "3": "With fixed rental price the capital intercept does not change, and costlier labour reduces its intercept."
+   },
+   "solution": {
+    "text": "The labour intercept contracts, so the line pivots inward at that axis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q49",
+   "type": "mcq",
+   "prompt": "An interior least-cost input choice has \\(MPL/w\\) greater than \\(MPK/r\\). Which direction of substitution can lower cost for the output target?",
+   "options": [
+    "Keep input mix fixed because the ratios differ",
+    "Use relatively more capital and less labour",
+    "Use relatively more labour and less capital",
+    "Raise the wage until the firm reaches equilibrium"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Unequal ratios signal that the current interior combination is not cost minimizing.",
+    "1": "This shifts toward the input with the lower marginal product per naira.",
+    "2": "Labour yields more output per naira, so shifting toward it can maintain output at lower cost.",
+    "3": "The firm takes input prices as given and adjusts its choices rather than setting wages."
+   },
+   "solution": {
+    "text": "Increase labour’s share of the input mix until marginal products per naira balance or a boundary is reached.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q50",
+   "type": "mcq",
+   "prompt": "A 10 percent increase in all inputs raises output by only 6 percent. What returns-to-scale pattern does this observation indicate?",
+   "options": [
+    "Decreasing returns to scale",
+    "Constant returns to scale",
+    "Increasing returns to scale",
+    "Diminishing marginal utility"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Output increased less proportionally than the full input bundle, indicating decreasing returns.",
+    "1": "Constant returns would require output to rise by the same 10 percent.",
+    "2": "Increasing returns would require output growth greater than 10 percent.",
+    "3": "Marginal utility applies to consumer choices rather than proportional production scaling."
+   },
+   "solution": {
+    "text": "Because output rises less than inputs, returns to scale are decreasing over this change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q51",
+   "type": "mcq",
+   "prompt": "A long-run average-cost curve is horizontal as a plant expands from 2,000 to 3,000 units. What scale-cost description fits this range?",
+   "options": [
+    "Diminishing returns to one input",
+    "Economies of scale",
+    "Diseconomies of scale",
+    "Constant long-run average cost"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The statement concerns long-run scale cost, not a fixed-input marginal product pattern.",
+    "1": "Economies require unit cost to fall with expansion.",
+    "2": "Diseconomies require unit cost to rise.",
+    "3": "Unit cost is unchanged as scale rises, which is constant long-run average cost."
+   },
+   "solution": {
+    "text": "Long-run average cost remains constant over the specified range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q52",
+   "type": "mcq",
+   "prompt": "A low legal maximum price is imposed on rented rooms. Which outcome may appear alongside the model’s shortage?",
+   "options": [
+    "Guaranteed larger housing supply",
+    "Queues or non-price rationing",
+    "A surplus of vacant rooms",
+    "Automatic improvement in room quality"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A low ceiling can reduce returns and does not guarantee more construction.",
+    "1": "When demand exceeds offered rooms, landlords or authorities may allocate scarce units through queues or other rules.",
+    "2": "Vacant-room surplus is inconsistent with excess demand at a binding low ceiling.",
+    "3": "The price limit alone does not provide funds or incentives to improve units."
+   },
+   "solution": {
+    "text": "A binding rent ceiling can create shortages and non-price allocation mechanisms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q53",
+   "type": "mcq",
+   "prompt": "After a price decrease, a normal good’s substitution and income effects both increase its consumption. What happens to quantity demanded overall?",
+   "options": [
+    "It falls because the price is lower",
+    "It rises through both channels",
+    "It is unchanged because nominal income is fixed",
+    "Its direction cannot be inferred even under the stated normal-good assumption"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Both identified effects point toward more consumption, not less.",
+    "1": "The cheaper relative price encourages substitution, and higher real purchasing power raises demand for a normal good.",
+    "2": "Real income changes when price falls even if nominal income stays fixed.",
+    "3": "The stated sign of both effects determines the overall direction in this case."
+   },
+   "solution": {
+    "text": "Quantity demanded rises because both effects reinforce one another.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q54",
+   "type": "mcq",
+   "prompt": "At a point on a convex isoquant, what does diminishing MRTS mean as more labour replaces capital?",
+   "options": [
+    "The wage falls with every worker",
+    "Each extra worker replaces progressively more capital",
+    "Output increases along the isoquant",
+    "Each extra worker replaces progressively less capital"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Wage is an input price and is not determined by the isoquant’s shape.",
+    "1": "That is an increasing MRTS, contrary to the stated convexity pattern.",
+    "2": "Output is held constant along an isoquant.",
+    "3": "A diminishing technical substitution rate means the capital surrendered per additional labour unit gets smaller."
+   },
+   "solution": {
+    "text": "MRTS falls as labour becomes more abundant relative to capital along a convex isoquant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q55",
+   "type": "mcq",
+   "prompt": "A producer’s rent is fixed within the month, but it adds shifts and packaging as output changes. Which cost is variable in this setting?",
+   "options": [
+    "Packaging expenditure",
+    "Monthly rent",
+    "The fixed rental obligation",
+    "Past building construction cost"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Packaging use changes with production volume in the stated short run.",
+    "1": "Rent is explicitly unchanged within the month, so it is fixed for this horizon.",
+    "2": "The rental obligation is the same fixed payment described in the question.",
+    "3": "Past construction is a sunk historical expenditure, not a current variable cost."
+   },
+   "solution": {
+    "text": "Packaging expenditure varies with output, while monthly rent is fixed in the stated period.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q56",
+   "type": "mcq",
+   "prompt": "A firm doubles labour and capital and its output rises from 500 to 1,000 units. Which conclusion is justified?",
+   "options": [
+    "Increasing returns because output is larger",
+    "Decreasing returns because inputs cost more",
+    "Constant returns to scale over this comparison",
+    "Diminishing marginal returns to labour"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Output is larger, but the relevant test is proportionality; it doubled exactly.",
+    "1": "Input expenditure does not classify physical returns to scale.",
+    "2": "Doubling every input exactly doubles output, the definition of constant returns to scale.",
+    "3": "Diminishing marginal returns vary one input while another is fixed, unlike this proportional change."
+   },
+   "solution": {
+    "text": "All inputs and output doubled, so the observed scale response is constant.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q57",
+   "type": "mcq",
+   "prompt": "A firm’s cost-minimizing bundle for a target output is where its isocost touches the lowest reachable isoquant. What is being identified?",
+   "options": [
+    "The household’s utility-maximizing bundle",
+    "The maximum possible market price",
+    "The highest output from any conceivable input bundle",
+    "The least-cost input combination for that output"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Consumer utility is represented by indifference curves and budgets, not isoquants and isocosts.",
+    "1": "The diagram contains input prices and technology, not a product-market selling price.",
+    "2": "A tangency selects a cost minimum for a target, not the maximum across all bundles.",
+    "3": "The lowest expenditure line that can produce the target gives the cost-minimizing bundle."
+   },
+   "solution": {
+    "text": "The tangency identifies the firm’s least-cost way to produce the specified output.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q58",
+   "type": "mcq",
+   "prompt": "A market clears at ₦1,800 per crate. At ₦1,500, buyers plan 90 crates while sellers offer 65. What is the shortage at ₦1,500?",
+   "options": [
+    "65 crates",
+    "155 crates",
+    "25 crates",
+    "90 crates"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Sixty-five is the quantity sellers offer, not the shortage gap.",
+    "1": "Adding demand and supply counts both sides rather than the unmet amount.",
+    "2": "Excess demand is quantity demanded minus quantity supplied: \\(90 - 65 = 25\\).",
+    "3": "Ninety is buyers’ desired quantity, not the difference between plans."
+   },
+   "solution": {
+    "text": "The shortage is 25 crates.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q59",
+   "type": "mcq",
+   "prompt": "Demand for a good is described by a vertical line over the price range. What does this shape imply in the model?",
+   "options": [
+    "Demand is perfectly elastic at one price",
+    "Quantity demanded is unresponsive to price over that range",
+    "Buyers have no income constraint",
+    "Supply is fixed at every price"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Perfectly elastic demand is horizontal, not vertical.",
+    "1": "A vertical demand curve represents zero quantity response to price over the stated range.",
+    "2": "The curve shape says nothing about whether budgets constrain buyers.",
+    "3": "The demand curve does not specify sellers’ supply response."
+   },
+   "solution": {
+    "text": "The vertical curve represents perfectly inelastic demand in the modeled range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q60",
+   "type": "mcq",
+   "prompt": "A rise in household income shifts demand for a good left, with other determinants unchanged. What classification fits the good over this range?",
+   "options": [
+    "Inferior good",
+    "Normal good",
+    "Complementary good",
+    "Public good"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Demand falls when income rises, which is the defining income-response pattern of an inferior good.",
+    "1": "For a normal good, higher income shifts demand right.",
+    "2": "Complementarity describes a relationship with another good’s price, not income response.",
+    "3": "Public-good status concerns consumption characteristics, not this demand shift."
+   },
+   "solution": {
+    "text": "A negative income-demand relationship indicates an inferior good over the observed range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q61",
+   "type": "mcq",
+   "prompt": "At a tangency, \\(MU_x = 12\\), \\(MU_y = 6\\), and \\(P_y = \\text{N}500\\). What Px is consistent with consumer equilibrium?",
+   "options": [
+    "₦250",
+    "₦500",
+    "₦1,000",
+    "₦2,000"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This uses the inverse marginal-utility ratio, 0.5, for the price ratio.",
+    "1": "Equal prices would require equal marginal utilities at this tangency.",
+    "2": "\\(MU_x/MU_y = P_x/P_y\\) gives \\(2 = P_x/500\\), hence \\(P_x = \\text{N}1{,}000\\).",
+    "3": "This doubles the correct result by reversing a price-ratio step."
+   },
+   "solution": {
+    "text": "At equilibrium \\(P_x/P_y = 12/6 = 2\\), so \\(P_x = \\text{N}1{,}000\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q62",
+   "type": "written",
+   "prompt": "Explain the distinction between a movement along a demand curve and a shift of demand. Use one Nigerian market example for each and state how each change can affect equilibrium price and quantity.",
+   "marks": 8,
+   "rubric": "Defines movement as response to own-price change; defines shift as change in a demand determinant; gives relevant separate examples; traces equilibrium effects with supply fixed.",
+   "solution": {
+    "text": "A complete answer should distinguish own-price movement from a determinant-driven shift and reason through the market equilibrium consequences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q63",
+   "type": "written",
+   "prompt": "For \\(Q_d = 120 - 2P\\) and \\(Q_s = 24 + 2P\\), calculate equilibrium price and quantity. Then find the shortage if price is held at \\(P = 20\\).",
+   "marks": 8,
+   "rubric": "Equates equations; obtains \\(P = 24\\); obtains \\(Q = 72\\); at \\(P=20\\) calculates \\(Q_d=80\\), \\(Q_s=64\\) and shortage 16.",
+   "solution": {
+    "text": "Equilibrium is \\(120 - 2P = 24 + 2P\\), so \\(P = 24\\) and \\(Q = 72\\). At \\(P = 20\\), demand is 80 and supply 64, giving a shortage of 16.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q64",
+   "type": "written",
+   "prompt": "A price rises from ₦200 to ₦240 and quantity demanded falls from 100 to 80. Use the midpoint method to calculate arc price elasticity and interpret the result.",
+   "marks": 8,
+   "rubric": "Uses average quantity 90 and average price 220; computes quantity percentage change 20/90 and price percentage change 40/220; magnitude about 1.22; identifies elastic demand.",
+   "solution": {
+    "text": "The quantity change is −20/90 and price change is 40/220. Their ratio is about −1.22, so absolute arc elasticity is 1.22 and demand is elastic over the interval.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q65",
+   "type": "written",
+   "prompt": "A binding ceiling is introduced below the equilibrium rent in a Nigerian city. Explain the intended benefit, the predicted shortage, and two ways the shortage may be allocated or affect housing quality.",
+   "marks": 8,
+   "rubric": "Identifies affordability aim; explains excess demand; gives two plausible consequences such as queues, informal payments, screening, reduced maintenance or fewer units; notes outcomes depend on implementation.",
+   "solution": {
+    "text": "A below-equilibrium rent ceiling can lower the posted rent for accommodated tenants but creates excess demand. Queues, informal payments, stricter tenant selection or weaker maintenance may follow, depending on enforcement and supply response.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q66",
+   "type": "written",
+   "prompt": "For a consumer with \\(U = XY\\), \\(P_x = \\text{N}2{,}000\\), \\(P_y = \\text{N}1{,}000\\) and income ₦12,000, use the tangency and budget conditions to find the utility-maximizing quantities.",
+   "marks": 10,
+   "rubric": "Find \\(MU_x=Y\\) and \\(MU_y=X\\); sets \\(MRS=Y/X=P_x/P_y=2\\); uses \\(2X+Y=12\\) (in thousand-naira units); solves \\(X=3\\) and \\(Y=6\\); verifies budget.",
+   "solution": {
+    "text": "\\(MU_x = Y\\) and \\(MU_y = X\\), so \\(MRS = Y/X\\). Tangency requires \\(Y/X = 2\\). With \\(2X + Y = 12\\), substitution gives \\(4X = 12\\), hence \\(X = 3\\) and \\(Y = 6\\). The bundle uses the full budget.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "eco-201-exam-questions-q67",
+   "type": "written",
+   "prompt": "A firm uses production data to compare short-run variable proportions with long-run returns to scale. Define both ideas, distinguish them, and illustrate each with a numerical example.",
+   "marks": 10,
+   "rubric": "Defines one variable input with at least one fixed factor for variable proportions; defines proportional change in all inputs for returns to scale; gives a correct numerical example for both; distinguishes time horizon and inference.",
+   "solution": {
+    "text": "Variable proportions change one input while another remains fixed, such as adding labour to fixed equipment and observing smaller successive output increments. Returns to scale multiply all inputs, such as doubling labour and capital and checking whether output rises less than, equal to or more than twofold.",
+    "provenance": "authored"
+   }
+  }
+ ]
 }
