@@ -8,3 +8,5 @@ Consumption theories and household decisions formula outside \( \): worked_examp
 Saving, APC, APS, MPC and MPS formula outside \( \): worked_example
 The spending multiplier and adjustment process formula outside \( \): worked_example
 Government in a three-sector macroeconomic model ; counts unavailable; mismatches unavailable
+2026-12-30T18:25:01.695Z ECO 203: check failure remains retryable; checks failed after four fix rounds: 0 course-check problems
+eco-203-exam-questions-20261230-q1 option 1: reason restates its option; counts unavailable; mismatches unavailable
