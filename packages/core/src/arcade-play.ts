@@ -173,7 +173,8 @@ export function buildBugHunt(lessons: HuntLesson[]): BugPuzzle[] {
     return [...left].filter(word => right.has(word)).length * 2 >= Math.min(left.size, right.size);
   };
   const out = lessons.filter(lesson => lesson.title !== "General").flatMap(lesson => {
-    const terms = pairTerms([lesson]);
+    // A meaning written as a question cannot be turned into a "X means ..." statement.
+    const terms = pairTerms([lesson]).filter(item => !item.meaning.endsWith("?"));
     return terms.flatMap((item, index) => {
       const others = [...terms.slice(index + 1), ...terms.slice(0, index)];
       const distractor = others.find(other => other.term !== item.term && !alike(item.meaning, other.meaning)
