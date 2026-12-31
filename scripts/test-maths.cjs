@@ -21,6 +21,9 @@ for (const ext of ['.ts', '.tsx']) require.extensions[ext] = (module, filename) 
   });
   module._compile(output.outputText, filename);
 };
+// Components import their stylesheets; rendering here needs none. Registered last, so a
+// component is still found before a stylesheet of the same name.
+require.extensions['.css'] = () => {};
 const React = webRequire('react');
 const { renderToStaticMarkup } = webRequire('react-dom/server');
 const { MathText, Equation } = require(path.join(web, 'components/math/math-text.tsx'));
