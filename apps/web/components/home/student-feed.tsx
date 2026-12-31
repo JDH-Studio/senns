@@ -51,7 +51,7 @@ function MascotCard({ name }: { name: string }) {
   const first = name.trim().split(/\s+/)[0];
   return <section className="mascot-card">
     {/* eslint-disable-next-line @next/next/no-img-element -- a still pose from the designer's robot */}
-    <img src="/mascot/hands-up.webp" alt="" width={160} height={160} className="mascot" />
+    <img src="/mascot/two-fingers.webp" alt="" width={160} height={160} className="mascot" />
     <div>
       <blockquote>{tip}</blockquote>
       <p>{first ? `Keep going, ${first}` : "Keep going"}</p>
