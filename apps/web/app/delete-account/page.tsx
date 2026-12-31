@@ -4,7 +4,7 @@ export const metadata: Metadata = { title: "Delete your account", description: "
 export const viewport: Viewport = { width: "device-width", initialScale: 1, maximumScale: 5, userScalable: true };
 const sections = [
   { id: "how", title: "How to ask", paragraphs: [
-    "Sign in to Senns, open your Profile, then Settings, then Security, and choose Delete account.",
+    "Sign in to Senns, open your Profile, then Settings, then Password and security, and choose Delete account.",
     "If you cannot sign in, or you no longer have the app, email info@senns.app from the email address on your account and say you want your account deleted. You do not need to install the app again.",
     "Our support team checks that the account is yours, deletes it and confirms with you. It is not instant.",
   ] },

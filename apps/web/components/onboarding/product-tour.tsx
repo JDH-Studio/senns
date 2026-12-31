@@ -13,11 +13,11 @@ import styles from "./product-tour.module.css";
 const steps: { text: string; robot: MascotName; target?: string; ask?: boolean }[] = [
   { text: "Hi, I’m your Senns study buddy. Let me show you around.", robot: "waving" },
   { text: "Your lessons start here. Senns remembers where you stopped.", robot: "pointing-left", target: "continue" },
-  { text: "Try one. Which part of the cell releases most of its energy?", robot: "resting", ask: true },
+  { text: "Try one. Which reading method helps you find one fact quickly?", robot: "resting", ask: true },
   { text: "This is your streak. Study a little every day to keep it going.", robot: "pointing-right", target: "streak" },
   { text: "Lost? Tap me in the corner.", robot: "waving" },
 ];
-const options = ["Nucleus", "Mitochondrion", "Ribosome"];
+const options = ["Skimming", "Scanning", "Proofreading"];
 const size = 150;
 /** Stands the robot so that its finger touches the lit part. The numbers are where the finger is in the designer's 512 picture. */
 function beside(name: MascotName, box: { top: number; left: number; width: number; height: number }): CSSProperties {
@@ -97,7 +97,7 @@ export function ProductTour({ owner, ready }: { owner: string; ready: boolean })
   // The robot takes whichever half of the screen the lit part is not in.
   const high = lit ? lit.top + lit.height / 2 > window.innerHeight / 2 : false;
   const robot = current.ask && answer !== null ? (answer === 1 ? "thumbs-up" : "sad") : current.robot;
-  const text = current.ask && answer !== null ? (answer === 1 ? "Correct! It is the mitochondrion." : "Not quite. It is the mitochondrion. You’ll get the next one.") : current.text;
+  const text = current.ask && answer !== null ? (answer === 1 ? "Correct! It is scanning." : "Not quite. It is scanning. You’ll get the next one.") : current.text;
   return <dialog ref={dialog} tabIndex={-1} className={styles.tour} data-lit={lit ? true : undefined} data-high={high || undefined} aria-label="Introduction to Senns" onCancel={event => { event.preventDefault(); dismiss(); }}>
     {lit ? <div className={styles.spot} style={lit as CSSProperties} aria-hidden /> : null}
     <button type="button" className={styles.skip} onClick={dismiss}>{last ? <X size={20} aria-label="Close" /> : "Skip"}</button>
