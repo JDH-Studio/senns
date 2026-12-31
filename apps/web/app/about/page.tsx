@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/logo";
 import "@/components/legal/policy.css";
-import { SITE_URL } from "@/lib/seo";
+import { SITE_FULL_NAME, SITE_URL } from "@/lib/seo";
 
-const description = "Senns is a study app for university students, with lessons, past questions, quizzes and study tools for their courses.";
+const description = `Senns (${SITE_FULL_NAME}) is a study app for university students in Nigeria, with lessons, past questions, quizzes and study tools for their courses.`;
 export const metadata: Metadata = { title: "About", description, alternates: { canonical: `${SITE_URL}/about` }, robots: { index: true, follow: true } };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, maximumScale: 5, userScalable: true };
 
@@ -21,7 +21,7 @@ export default function AboutPage() {
         <p>Lecturers can set up classrooms, quizzes and assignments for their own courses.</p>
       </section>
       <section className="legal-section"><h2>Who it is for</h2>
-        <p>Senns is made for university students, starting with courses taught at Adeleke University. It is an independent study app and does not replace lectures or official course materials. University names do not mean that a university endorses Senns.</p>
+        <p>Senns is made for university students in Nigeria, starting with courses taught at Adeleke University. It is an independent study app and does not replace lectures or official course materials. University names do not mean that a university endorses Senns.</p>
       </section>
       <section className="legal-section"><h2>Signing in with Google</h2>
         <p>You can create an account with your email address or with Google. If you use Google, we receive your name, email address and profile picture. We use them only to sign you in, manage your account and show your profile. We do not ask for access to your Gmail, Drive, calendar or contacts, and we do not sell your information. Our <Link href="/privacy">Privacy Policy</Link> explains this in full.</p>

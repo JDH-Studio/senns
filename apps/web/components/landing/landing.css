@@ -29,6 +29,7 @@
 .landing > main { position: relative; z-index: 1; margin-top: auto; padding: 0 24px calc(var(--h) * .055); outline: none; text-align: center; }
 .landing h1 { font-size: calc(var(--h) * .107); font-weight: 680; letter-spacing: -.035em; line-height: 1.02; }
 .landing > main p { max-width: 33em; margin: calc(var(--h) * .03) auto calc(var(--h) * .038); color: var(--color-ink-muted); font-size: clamp(16px, calc(var(--h) * .026), 20px); line-height: 1.5; text-wrap: balance; }
+.landing > main p.landing-name { margin: 0 auto calc(var(--h) * .018); color: var(--color-brand-primary); font-size: clamp(13px, calc(var(--h) * .019), 16px); font-weight: 600; }
 .landing > main .ui-button { min-height: 54px; padding: 0 34px; font-size: 17px; }
 .landing > footer { position: relative; z-index: 1; display: flex; justify-content: center; gap: 28px; padding: 0 24px calc(8px + env(safe-area-inset-bottom)); color: var(--color-ink-muted); font-size: 14px; white-space: nowrap; }
 .landing > footer :is(a, button) { display: inline-flex; min-height: 44px; align-items: center; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
