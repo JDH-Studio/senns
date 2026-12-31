@@ -14,7 +14,7 @@ import { GameIcon } from "./game-icon";
 import "./play.css";
 
 type NewGame = "code-order" | "sort-it" | "bug-hunt" | "mini-crossword";
-const games: { game: PuzzleGame | "swipe" | NewGame; name: string; copy: string; isNew?: boolean }[] = [
+const games: { game: PuzzleGame | "swipe" | NewGame; name: string; copy: string }[] = [
   { game: "ayo", name: "Ayo", copy: "Sow the seeds and beat the computer" },
   { game: "lights", name: "Lights on", copy: "Light up every window in the hostel" },
   { game: "words", name: "Word hunt", copy: "Find words from your courses" },
@@ -22,11 +22,11 @@ const games: { game: PuzzleGame | "swipe" | NewGame; name: string; copy: string;
   { game: "target", name: "Target", copy: "Use every number to make the target" },
   { game: "arrows", name: "Arrow maze", copy: "Clear the way, one arrow at a time" },
   { game: "pairs", name: "Pairs", copy: "Match course terms with their meanings" },
-  { game: "swipe", name: "Swipe true or false", copy: "Quick-fire facts from your courses", isNew: true },
-  { game: "code-order", name: "Code order", copy: "Put steps in the right order", isNew: true },
-  { game: "sort-it", name: "Sort it", copy: "Drop each item into its bucket", isNew: true },
-  { game: "bug-hunt", name: "Bug hunt", copy: "Find the wrong word", isNew: true },
-  { game: "mini-crossword", name: "Mini crossword", copy: "Fill a grid from course clues", isNew: true },
+  { game: "swipe", name: "Swipe true or false", copy: "Quick-fire facts from your courses" },
+  { game: "code-order", name: "Code order", copy: "Put steps in the right order" },
+  { game: "sort-it", name: "Sort it", copy: "Drop each item into its bucket" },
+  { game: "bug-hunt", name: "Bug hunt", copy: "Spot the mistake" },
+  { game: "mini-crossword", name: "Mini crossword", copy: "Fill a grid from course clues" },
 ];
 
 export function PlayCatalog() {
@@ -72,13 +72,13 @@ function PlayCatalogContent({ userId, name, avatar }: { userId: string; name: st
           {featured || library.isError ? <Group title="Games">
             {featured ? <Link className="games-first" href={featured.current ? `/play/${featured.game}?level=${featured.current.id}` : `/play/${featured.game}`} prefetch={false}>
               <GameIcon game={featured.game} size="lg" />
-              <span className="games-first-text"><strong>{featured.name}{featured.isNew ? <em className="game-new">New</em> : null}</strong><span>{featured.copy}</span></span>
+              <span className="games-first-text"><strong>{featured.name}</strong><span>{featured.copy}</span></span>
               <Button asChild><span>{featured.current ? `Continue level ${featured.current.ordinal}` : "Play"}</span></Button>
             </Link> : null}
             {open.length > 1 ? <div className="games-grid">
               {open.filter(item => item !== featured).map(item => <Link key={item.game} className="games-tile" href={`/play/${item.game}`} prefetch={false}>
                 <GameIcon game={item.game} />
-                <span><strong>{item.name}{item.isNew ? <em className="game-new">New</em> : null}</strong><small>{item.game === "words" || item.game === "pairs" || item.game === "swipe" || item.game === "code-order" || item.game === "sort-it" || item.game === "bug-hunt" || item.game === "mini-crossword" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
+                <span><strong>{item.name}</strong><small>{item.game === "words" || item.game === "pairs" || item.game === "swipe" || item.game === "code-order" || item.game === "sort-it" || item.game === "bug-hunt" || item.game === "mini-crossword" ? "General and courses" : item.total ? `${item.cleared} of ${item.total}` : ""}</small></span>
               </Link>)}
             </div> : null}
             {library.isError ? <p className="group-note">The games are not loading right now. <button type="button" className="text-action" onClick={() => void library.refetch()}>Try again</button></p> : null}

@@ -1,16 +1,16 @@
 import type { PairTerm } from "./course-play";
-import { pairTerms } from "./course-play";
+import { pairTerms, swipeStatements } from "./course-play";
 import type { HuntLesson } from "./word-hunt";
 
-export type OrderedPuzzle = { title: string; steps: string[]; shuffled: string[]; explanation: string; lesson: string };
-export type SortPuzzle = { buckets: { name: string; items: string[] }[]; explanation: string; lesson: string };
+export type OrderedPuzzle = { title: string; steps: string[]; shuffled: string[]; explanation: string; lesson: string; reasons?: string[]; code?: boolean };
+export type SortPuzzle = { buckets: { name: string; items: string[] }[]; explanation: string; lesson: string; notes?: Record<string, string> };
 export type BugPuzzle = {
   text: string;
   wrong: string;
   correctText: string;
   explanation: string;
   lesson: string;
-  kind?: "definition" | "code";
+  kind?: "definition" | "code" | "answers";
   lines?: string[];
   correctLines?: string[];
 };
@@ -26,17 +26,19 @@ const shuffle = <T,>(items: T[], seed: string) => {
 };
 
 const orderedGeneral = [
-  ["Open the application", "Enter the required details", "Submit the form"],
-  ["Read the question", "Choose an answer", "Review the result"],
-  ["Gather the materials", "Measure each material", "Record the measurements"],
-  ["Write a topic sentence", "Add supporting details", "Write a conclusion"],
-  ["Turn on the computer", "Sign in to the account", "Open the document"],
-  ["Identify the known values", "Choose the operation", "Calculate and check"],
-  ["Plant the seed", "Water the soil", "Place it in sunlight"],
-  ["Wash the hands", "Rinse with clean water", "Dry with a clean towel"],
-  ["Read the instructions", "Complete each step", "Check the finished work"],
-  ["Choose a destination", "Plan the route", "Check the travel time"],
-].map((items, i) => ({ type: "list" as const, ordered: true, items, title: ["Send a form", "Answer a quiz question", "Take a measurement", "Write a paragraph", "Open a document", "Solve a sum", "Grow a seedling", "Wash your hands", "Finish a task", "Plan a trip"][i] }));
+  { title: "Add up a list of prices (JavaScript)", code: true, items: ["const prices = [200, 350, 150];", "let total = 0;", "for (const price of prices) {", "  total += price;", "}", "console.log(total);"], why: "The list and the total are set up first. The loop then adds each price, and the total is printed once the loop has closed." },
+  { title: "Find the largest number (Python)", code: true, items: ["numbers = [4, 9, 2]", "largest = numbers[0]", "for n in numbers:", "    if n > largest:", "        largest = n", "print(largest)"], why: "Start with the first number as the largest, compare every number with it, and print after the loop." },
+  { title: "Write a function and call it (Python)", code: true, items: ["def square(x):", "    result = x * x", "    return result", "answer = square(5)", "print(answer)"], why: "A function is defined before it is called, and its value is returned before it can be printed." },
+  { title: "Check whether a student passed (JavaScript)", code: true, items: ["const score = 62;", "if (score >= 40) {", "  console.log(\"Pass\");", "} else {", "  console.log(\"Fail\");", "}"], why: "The score is set, then tested. The pass branch comes with the if, and the fail branch follows else." },
+  { title: "Count down with a loop (Python)", code: true, items: ["count = 3", "while count > 0:", "    print(count)", "    count = count - 1", "print(\"Go\")"], why: "The loop prints the number, then lowers it. \"Go\" is outside the loop, so it prints last." },
+  { title: "Stages of the software development life cycle", code: false, items: ["Gather the requirements", "Design the system", "Write the code", "Test the software", "Release and maintain it"], why: "You need to know what to build before designing it, and you design before coding, testing and releasing." },
+  { title: "How a web page reaches your screen", code: false, items: ["You type the address", "DNS finds the server's IP address", "The browser sends a request", "The server sends back a response", "The browser draws the page"], why: "The browser needs the IP address before it can send a request, and can only draw what the server sends back." },
+  { title: "The scientific method", code: false, items: ["Make an observation", "Ask a question", "State a hypothesis", "Carry out an experiment", "Draw a conclusion"], why: "A hypothesis answers the question raised by the observation, and the experiment tests it before you conclude." },
+  { title: "The water cycle, starting from the sea", code: false, items: ["The sun heats the water", "Water evaporates", "Vapour cools and condenses into clouds", "Rain falls", "Water flows back to the sea"], why: "Heat causes evaporation, cooling causes condensation, and the droplets fall and drain back." },
+  { title: "Stages of mitosis", code: false, items: ["Prophase", "Metaphase", "Anaphase", "Telophase"], why: "Chromosomes condense, line up in the middle, separate, then two new nuclei form." },
+  { title: "How a bill becomes law in Nigeria", code: false, items: ["The bill has its first reading", "It is debated at second reading", "A committee studies it", "The third reading passes it", "The President signs it"], why: "A bill is introduced, debated, examined in detail and passed before it goes to the President for assent." },
+  { title: "Solve 2x + 6 = 14", code: false, items: ["2x + 6 = 14", "2x = 14 - 6", "2x = 8", "x = 8 ÷ 2", "x = 4"], why: "Remove the 6 from the left first, then divide both sides by 2." },
+].map(item => ({ type: "list" as const, ordered: true, ...item }));
 
 const sortGeneral: Array<[string, string[], string, string[]]> = [
   ["Input devices", ["Keyboard", "Mouse", "Microphone"], "Output devices", ["Monitor", "Speaker", "Printer"]],
@@ -101,14 +103,17 @@ const explicitGeneralBugs: BugPuzzle[] = [
     return { text: `${wrong} means ${meaning.replace(/[.]$/, "")}.`, wrong, correctText: `${answer} means ${meaning}`, explanation: `${answer}: ${fact[1]}`, lesson: fact[2], kind: "definition" as const };
   }),
   ...([
-    { lines: ["let score = 10;", "console.log(score);"], wrong: "console.log(scroe);", correctLines: ["let score = 10;", "console.log(score);"], lesson: "Computing" },
-    { lines: ["const total = 4 + 5;", "console.log(totel);"], wrong: "console.log(totel);", correctLines: ["const total = 4 + 5;", "console.log(total);"], lesson: "Computing" },
-    { lines: ["let count = 3;", "count = count + 1;", "count = count +;"], wrong: "count = count +;", correctLines: ["let count = 3;", "count = count + 1;", "console.log(count);"], lesson: "Computing" },
-    { lines: ["// Calculate rectangle area", "const width = 4;", "const height = 3;", "const area = width + height;"], wrong: "const area = width + height;", correctLines: ["// Calculate rectangle area", "const width = 4;", "const height = 3;", "const area = width * height;"], lesson: "Maths" },
-  ] as Array<{ lines: string[]; wrong: string; correctLines: string[]; lesson: string }>).map(item => {
-    const wrong = item.wrong;
-    const lines = item.lines.map((line, i) => i === item.lines.length - 1 ? item.wrong : line);
-    return { text: lines.join("\n"), wrong, correctText: item.correctLines.join("\n"), explanation: `Correct version: ${item.correctLines.join(" ")}`, lesson: item.lesson, kind: "code" as const, lines, correctLines: item.correctLines };
+    { lines: ["let score = 10;", "score = score + 5;", "console.log(scroe);"], at: 2, fix: "console.log(score);", why: "The variable is called score. \"scroe\" is a spelling mistake, so JavaScript cannot find it.", lesson: "Computing" },
+    { lines: ["const total = 4;", "total = total + 1;", "console.log(total);"], at: 0, fix: "let total = 4;", why: "A const cannot be given a new value. Use let when the value will change.", lesson: "Computing" },
+    { lines: ["const width = 4;", "const height = 3;", "const area = width + height;"], at: 2, fix: "const area = width * height;", why: "The area of a rectangle is width times height, not width plus height.", lesson: "Maths" },
+    { lines: ["names = [\"Ada\", \"Bayo\"]", "print(names[2])", "print(len(names))"], at: 1, fix: "print(names[1])", why: "List positions start at 0, so a list of two has positions 0 and 1 only.", lesson: "Computing" },
+    { lines: ["score = 50", "if score = 50:", "    print(\"Half marks\")"], at: 1, fix: "if score == 50:", why: "A single = gives a value. A comparison needs ==.", lesson: "Computing" },
+    { lines: ["for (let i = 0; i < 3; i--) {", "  console.log(i);", "}"], at: 0, fix: "for (let i = 0; i < 3; i++) {", why: "i-- makes i smaller each time, so the loop never ends. It must count up with i++.", lesson: "Computing" },
+    { lines: ["def double(x):", "    x * 2", "print(double(4))"], at: 1, fix: "    return x * 2", why: "Without return the function gives back nothing, so None is printed.", lesson: "Computing" },
+    { lines: ["SELECT name", "WHERE students", "ORDER BY name;"], at: 1, fix: "FROM students", why: "SQL names the table with FROM. WHERE is for conditions.", lesson: "Computing" },
+  ] as Array<{ lines: string[]; at: number; fix: string; why: string; lesson: string }>).map(item => {
+    const correctLines = item.lines.map((line, i) => i === item.at ? item.fix : line);
+    return { text: item.lines.join("\n"), wrong: item.lines[item.at]!, correctText: correctLines.join("\n"), explanation: item.why, lesson: item.lesson, kind: "code" as const, lines: item.lines, correctLines };
   }),
 ];
 
@@ -126,24 +131,41 @@ export const GENERAL_ARCADE_LESSON: HuntLesson = {
   flashcards: generalPairs.map(([front, back]) => ({ front, back })),
 };
 
+// A worked step is TeX with no delimiters. Steps written as words are left as they are.
+const asMaths = (step: string) => /\\[([]|`/.test(step) || (!/\\[a-zA-Z]+|\^|_\{/.test(step) && /[A-Za-z]{3,} [A-Za-z]{2,}/.test(step)) ? step : `\\(${step}\\)`;
+
 export function buildCodeOrder(lessons: HuntLesson[]): OrderedPuzzle[] {
   const puzzles: OrderedPuzzle[] = [];
   for (const lesson of lessons) for (const block of lesson.blocks ?? []) {
     let steps: string[] | undefined;
     let title = lesson.title;
-    if (block.type === "list" && block.ordered) { steps = block.items; title = "title" in block && typeof block.title === "string" ? block.title : "Ordered lesson steps"; }
-    if (block.type === "worked_example") { title = block.title; steps = [...block.steps.map(s => s.calculation), block.answer]; }
-    if (!steps || steps.length < 3 || steps.length > 8 || steps.some(s => !clean(s) || clean(s).length > 110)) continue;
-    if (new Set(steps.map(s => s.toLowerCase())).size !== steps.length) continue;
-    const ordered = steps.map(clean);
-    let scrambled = shuffle(ordered, lesson.title + title + steps.join("|"));
-    if (scrambled.every((step, i) => step === ordered[i])) scrambled = [...scrambled.slice(1), scrambled[0]!];
-    puzzles.push({ title, steps: ordered, shuffled: scrambled, explanation: "Put the steps in the order shown in the lesson.", lesson: lesson.title });
+    let explanation = `This is the order given in the lesson “${lesson.title}”.`;
+    let reasons: string[] | undefined;
+    let code = false;
+    if (block.type === "list" && block.ordered) {
+      steps = block.items.map(clean);
+      // The general set carries its own title, explanation and code layout.
+      const own = block as { title?: string; why?: string; code?: boolean };
+      if (own.title) title = own.title;
+      if (own.why) explanation = own.why;
+      if (own.code) { code = true; steps = block.items; }
+    }
+    if (block.type === "worked_example") {
+      title = block.problem;
+      steps = block.steps.map(step => asMaths(clean(step.calculation)));
+      reasons = block.steps.map(step => step.explanation);
+      explanation = `Answer: ${block.answer}`;
+    }
+    if (!steps || steps.length < 3 || steps.length > 8 || steps.some(step => !step.trim() || step.length > 170)) continue;
+    if (new Set(steps.map(step => step.toLowerCase())).size !== steps.length) continue;
+    let scrambled = shuffle(steps, lesson.title + title + steps.join("|"));
+    if (scrambled.every((step, i) => step === steps![i])) scrambled = [...scrambled.slice(1), scrambled[0]!];
+    puzzles.push({ title, steps, shuffled: scrambled, explanation, reasons, code, lesson: lesson.title });
   }
   return puzzles;
 }
 
-export function buildSortIt(lessons: HuntLesson[]): SortPuzzle[] {
+function listPuzzles(lessons: HuntLesson[]): SortPuzzle[] {
   const puzzles: SortPuzzle[] = [];
   for (const lesson of lessons) {
     let heading = "";
@@ -156,12 +178,40 @@ export function buildSortIt(lessons: HuntLesson[]): SortPuzzle[] {
       categories.push({ name: heading, items: block.items.map(clean) }); heading = "";
       if (categories.length === 2) {
         const all = categories.flatMap(category => category.items.map(item => item.toLowerCase()));
-        if (new Set(all).size === all.length) puzzles.push({ buckets: categories.splice(0), explanation: "Each item belongs in the category named on its bucket.", lesson: lesson.title });
-        else categories.length = 0;
+        if (new Set(all).size === all.length) {
+          const buckets = categories.splice(0);
+          puzzles.push({ buckets, explanation: buckets.map(bucket => `${bucket.name}: ${bucket.items.join(", ")}.`).join("\n"), lesson: lesson.title });
+        } else categories.length = 0;
       }
     }
   }
   return puzzles;
+}
+
+/** Terms from two different lessons, sorted back into the lesson that teaches them. */
+function topicPuzzles(lessons: HuntLesson[]): SortPuzzle[] {
+  const terms = pairTerms(lessons);
+  const text = new Map(lessons.map(lesson => [lesson.title, JSON.stringify([lesson.blocks, lesson.flashcards]).toLowerCase()]));
+  const groups = lessons.filter(lesson => lesson.title !== "General" && lesson.title.length <= 60)
+    .map(lesson => ({ name: lesson.title, terms: terms.filter(term => term.lesson === lesson.title) }))
+    .filter(group => group.terms.length >= 2);
+  const puzzles: SortPuzzle[] = [];
+  for (let at = 0; at + 1 < groups.length; at += 2) {
+    const pair = [groups[at]!, groups[at + 1]!];
+    // A term the other lesson also mentions could fairly go in either bucket, so it is left out.
+    const buckets = pair.map((group, i) => ({ name: group.name, terms: group.terms.filter(item => !text.get(pair[1 - i]!.name)!.includes(item.term.toLowerCase())).slice(0, 4) }));
+    if (buckets.some(bucket => bucket.terms.length < 2)) continue;
+    puzzles.push({
+      buckets: buckets.map(bucket => ({ name: bucket.name, items: bucket.terms.map(item => item.term) })),
+      explanation: buckets.flatMap(bucket => bucket.terms.map(item => item.meaning.endsWith("?") ? `${item.term} answers: ${item.meaning}` : `${item.term}: ${item.meaning}.`)).join("\n"),
+      lesson: pair[0]!.name,
+    });
+  }
+  return puzzles;
+}
+
+export function buildSortIt(lessons: HuntLesson[]): SortPuzzle[] {
+  return [...listPuzzles(lessons), ...topicPuzzles(lessons)];
 }
 
 export function buildBugHunt(lessons: HuntLesson[]): BugPuzzle[] {
@@ -186,7 +236,18 @@ export function buildBugHunt(lessons: HuntLesson[]): BugPuzzle[] {
     });
   });
   // General items never appear in a course deck.
-  return lessons.every(lesson => lesson.title === "General") ? explicitGeneralBugs : out;
+  return lessons.every(lesson => lesson.title === "General") ? explicitGeneralBugs : [...out, ...answerBugs(lessons)];
+}
+
+/** Three of the course's questions with an answer beside each, one of them wrong. */
+function answerBugs(lessons: HuntLesson[]): BugPuzzle[] {
+  const cards = swipeStatements(lessons).filter(card => card.shown !== undefined);
+  const right = cards.filter(card => card.answer), wrong = cards.filter(card => !card.answer);
+  const line = (card: (typeof cards)[number]) => `${card.text} → ${card.shown}`;
+  return wrong.slice(0, Math.floor(right.length / 2)).map((card, i) => {
+    const lines = shuffle([line(right[i * 2]!), line(card), line(right[i * 2 + 1]!)], card.text);
+    return { text: lines.join("\n"), wrong: line(card), correctText: card.explanation, explanation: `${card.text}\n${card.explanation}`, lesson: card.lesson, kind: "answers" as const, lines };
+  });
 }
 
 type Cell = { r: number; c: number; ch: string };

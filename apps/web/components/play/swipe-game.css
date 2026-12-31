@@ -1,4 +1,3 @@
-.game-new{display:inline-flex;margin-left:8px;padding:2px 7px;border-radius:999px;background:var(--color-brand-primary);color:var(--color-brand-on-primary);font-size:10px;font-style:normal;font-weight:750;line-height:1.35;vertical-align:middle}
 .swipe-screen{width:100%;max-width:760px;margin-inline:auto;padding-inline:16px;box-sizing:border-box}
 .swipe-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;color:var(--color-ink-muted);font-size:14px}
 .swipe-toolbar select{max-width:min(75vw,360px)}
@@ -22,3 +21,8 @@
 @keyframes swipe-enter{from{opacity:.4;transform:translateY(24px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes swipe-shake{25%{transform:translateX(-8px) rotate(-1deg)}65%{transform:translateX(6px) rotate(1deg)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.swipe-card{transition:none;animation:none}.swipe-confetti{display:none}}
+.swipe-card>p{overflow-wrap:anywhere}
+.swipe-shown{display:grid;gap:6px;padding:14px 16px;border:2px solid var(--color-brand-primary);border-radius:14px;background:var(--color-surface-tint);font-size:19px;overflow-wrap:anywhere}
+.swipe-shown small{color:var(--color-ink-muted);font-size:13px}
+.swipe-feedback{max-height:240px;overflow-y:auto;font-size:15px}
+.swipe-feedback span{white-space:pre-line}

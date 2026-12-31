@@ -5,7 +5,8 @@ import { sentencesOf, shuffler, stem, VAGUE, type HuntLesson } from "./word-hunt
 
 /** A quick question for a hint, a life or the end of a level. It is one of the lesson's own checkpoints. */
 export interface CourseQuestion { prompt: string; options: string[]; correct: number; explanation: string; lesson: string }
-export interface SwipeStatement { text: string; answer: boolean; explanation: string; lesson: string }
+/** `shown` is an answer offered for the question in `text`; without it `text` is a statement. */
+export interface SwipeStatement { text: string; shown?: string; answer: boolean; explanation: string; lesson: string }
 export interface CoursePlay { pairs: PuzzleLevel[]; questions: CourseQuestion[]; swipe: SwipeStatement[]; codeOrder: import("./arcade-play").OrderedPuzzle[]; sortIt: import("./arcade-play").SortPuzzle[]; bugHunt: import("./arcade-play").BugPuzzle[]; crossword: import("./arcade-play").CrosswordPuzzle | null }
 export interface PairTerm { term: string; meaning: string; lesson: string }
 
@@ -41,20 +42,29 @@ export function courseQuestions(lessons: HuntLesson[]): CourseQuestion[] {
   return questions.slice(0, MAX_QUESTIONS);
 }
 
-/** Safe course-derived Swipe cards: only confirmed checkpoint answers are marked true. */
+// A card must be plainly true or false on its own, so negatives, choose-from-the-list wording and blanks are left out.
+const UNCLEAR = /\b(?:not|except|least|false|incorrect|cannot|never)\b|n't\b|\bwhich (?:of|one)\b|\b(?:following|these|those|above|below|best describes|most likely|statements?|options?|pairs?)\b|_{2,}|\.\.\.|…|\b(?:this|the) (?:lesson|chapter|course|handout|lecture|topic|note|notes|section|example|table|figure|diagram|passage|text)\b/i;
+const OPTION_REFERENCE = /\b(?:all|none|both|neither)\b|\b[A-E](?:\s*(?:,|and|or)\s*[A-E])+\b|\b(?:first|second|third|fourth|last) (?:option|one)\b/i;
+
+/** One card for each checkpoint that reads clearly, half with its right answer and half with a wrong one. */
 export function swipeStatements(lessons: HuntLesson[]): SwipeStatement[] {
-  const unsafe = /\b(?:all|none|both) of the above\b|\b(?:all|none) of these\b|\b[A-E](?:\s*(?:,|and|or)\s*[A-E])+\b|\boption\s+[A-E]\b|\b(?:first|second|third|fourth|last) option\b/i;
+  const seen = new Set<string>();
+  let made = 0;
   return checkpoints(lessons).flatMap(({ block, lesson }) => {
-    const options = block.options.map(option => option.trim().replace(/[.!?]+$/, ""));
+    if (!Array.isArray(block.options) || typeof block.question !== "string") return [];
+    const question = block.question.trim();
+    const why = typeof block.explanation === "string" ? block.explanation.trim() : "";
+    const options = block.options.map(option => String(option).trim().replace(/(?<!\\)[.!?]+$/, ""));
     const correct = options[block.correct_index];
-    if (!correct || block.question.length > 160 || unsafe.test(block.question) || unsafe.test(correct)) return [];
-    const safeWrong = options.filter((option, index) => index !== block.correct_index && option && !unsafe.test(option));
-    if (!safeWrong.length) return [];
-    const explanation = `Correct answer: ${correct}. ${block.explanation?.trim() || ""}`.trim();
-    return [
-      { text: `${block.question.replace(/[?]+$/, "?")}\nAnswer: ${correct}.`, answer: true, explanation, lesson: lesson.title },
-      { text: `${block.question.replace(/[?]+$/, "?")}\nAnswer: ${safeWrong[0]}.`, answer: false, explanation, lesson: lesson.title },
-    ];
+    if (!correct || why.split(/\s+/).length < 4 || question.length > 160 || seen.has(question.toLowerCase()) || UNCLEAR.test(question) || OPTION_REFERENCE.test(correct) || correct.length > 90) return [];
+    const wrong = options.map((option, index) => ({ option, index })).filter(({ option, index }) => index !== block.correct_index && option && option.length <= 90 && !OPTION_REFERENCE.test(option) && option.toLowerCase() !== correct.toLowerCase());
+    if (!wrong.length) return [];
+    seen.add(question.toLowerCase());
+    const answer = made++ % 2 === 0;
+    const pick = wrong.find(({ index }) => block.option_explanations?.[String(index)]) ?? wrong[0]!;
+    const reason = answer ? "" : block.option_explanations?.[String(pick.index)]?.trim() ?? "";
+    const explanation = [`Answer: ${correct}.`, why, reason && `Why not ${pick.option}: ${reason}`].filter(Boolean).join("\n");
+    return [{ text: question, shown: answer ? correct : pick.option, answer, explanation, lesson: lesson.title }];
   }).slice(0, MAX_QUESTIONS);
 }
 

@@ -13,15 +13,19 @@ const lesson: HuntLesson = {
   ],
 };
 
-test("course swipe builder makes balanced true and false cards from each safe checkpoint", () => {
-  const cards = swipeStatements([lesson]);
-  assert.equal(cards.length, 6);
-  assert.equal(cards.filter(card => card.answer).length, 3);
-  assert.equal(cards.filter(card => !card.answer).length, 3);
-  assert.equal(cards[0]!.text, "Which device forwards packets?\nAnswer: A router.");
-  assert.match(cards[1]!.explanation, /Correct answer: A router/);
-  assert.ok(cards.every(card => card.lesson === "Networks"));
-  assert.ok(cards.every(card => !/all of the above|A and C/i.test(card.text)));
+test("course swipe builder makes one card per clear checkpoint, never the same question twice", () => {
+  const cards = swipeStatements([lesson, lesson]);
+  assert.equal(cards.length, 3);
+  assert.deepEqual(cards.map(card => card.answer), [true, false, true]);
+  assert.deepEqual([cards[0]!.text, cards[0]!.shown], ["Which device forwards packets?", "A router"]);
+  assert.equal(cards[1]!.shown, "Large access number");
+  assert.ok(cards.every(card => card.explanation.startsWith("Answer: ")));
+});
+
+test("negative and choose-from-the-list questions make no card", () => {
+  const unclear: HuntLesson = { title: "Unclear", blocks: ["Which of these is a router?", "Which device does not forward packets?", "A packet is sent by a ____."].map(question => (
+    { type: "checkpoint" as const, question, options: ["A router", "A monitor"], correct_index: 0, explanation: "Routers forward packets between networks." })) };
+  assert.equal(swipeStatements([unclear]).length, 0);
 });
 
 test("General has thirty balanced hand-checked cards across five subjects", () => {
@@ -33,6 +37,6 @@ test("General has thirty balanced hand-checked cards across five subjects", () =
 });
 
 test("course play exposes only its own generated swipe cards", () => {
-  assert.equal(makeCoursePlay("course-1", [lesson]).swipe.length, 6);
+  assert.equal(makeCoursePlay("course-1", [lesson]).swipe.length, 3);
   assert.equal(new Set(GENERAL_SWIPE.map(card => card.text)).size, GENERAL_SWIPE.length);
 });
