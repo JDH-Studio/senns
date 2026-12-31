@@ -1,0 +1,1413 @@
+{
+ "courseCode": "MTH 101",
+ "questions": [
+  {
+   "id": "mth-101-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "Which symbol denotes the union of sets \\(A\\) and \\(B\\)?",
+   "options": [
+    "\\(A \\cup B\\)",
+    "\\(A^{c}\\)",
+    "\\(A \\setminus B\\)",
+    "\\(A \\cap B\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A union collects all elements that belong to either set.",
+    "1": "A complement means outside the set, not every element in the union.",
+    "2": "The intersection keeps only shared elements, while union includes both sets.",
+    "3": "The union includes elements from either set; intersection includes only shared elements."
+   },
+   "solution": {
+    "text": "A union collects all elements that belong to either set.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "Which symbol denotes the intersection of sets \\(A\\) and \\(B\\)?",
+   "options": [
+    "\\(A \\cup B\\)",
+    "\\(A \\setminus B\\)",
+    "\\(A \\cap B\\)",
+    "\\(A^{c}\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The union includes either set; intersection includes only shared elements.",
+    "1": "Set difference removes elements of one set from the other.",
+    "2": "An intersection keeps exactly the elements shared by both sets.",
+    "3": "A complement excludes elements in the set from the universal set."
+   },
+   "solution": {
+    "text": "An intersection keeps exactly the elements shared by both sets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "What does the complement of set \\(A\\) contain, relative to a universal set?",
+   "options": [
+    "Every element outside the universal set",
+    "Elements that belong to \\(A\\) and every subset",
+    "Elements in the universal set that are not in \\(A\\)",
+    "Only elements shared by \\(A\\) and another set"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A complement is limited to the universal set, not outside it.",
+    "1": "The complement excludes elements of A; it does not include A itself.",
+    "2": "A complement contains universal-set elements that are not in A.",
+    "3": "Intersection requires membership in both sets, unlike a complement."
+   },
+   "solution": {
+    "text": "A complement contains universal-set elements that are not in A.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "What does it mean for \\(A\\) to be a subset of \\(B\\)?",
+   "options": [
+    "Every element of \\(B\\) must be in \\(A\\)",
+    "Every element of \\(A\\) is also an element of \\(B\\)",
+    "\\(A\\) must contain exactly one element",
+    "\\(A\\) and \\(B\\) must have no elements in common"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Subset inclusion runs from every element of A into B, not the reverse.",
+    "1": "Subset inclusion means every element of A also belongs to B.",
+    "2": "A subset can have several elements and need not be a singleton.",
+    "3": "Disjoint sets have no overlap, but subset status does not require that."
+   },
+   "solution": {
+    "text": "Subset inclusion means every element of A also belongs to B.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "If \\(A = \\{1, 2\\}\\) and \\(B = \\{2, 3\\}\\), what is \\(A \\cap B\\)?",
+   "options": [
+    "\\(\\{1, 2, 3\\}\\)",
+    "\\(\\{2\\}\\)",
+    "\\(\\{1, 2\\}\\)",
+    "\\(\\{1, 3\\}\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Only the shared element belongs to the intersection; this includes A-only elements.",
+    "1": "Only the element two belongs to both listed sets.",
+    "2": "This removes the shared value, though intersection keeps it.",
+    "3": "This is the union, which includes elements not shared by both sets."
+   },
+   "solution": {
+    "text": "Only the element two belongs to both listed sets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "If \\(A = \\{1, 2\\}\\) and \\(B = \\{2, 3\\}\\), what is \\(A \\cup B\\)?",
+   "options": [
+    "\\(\\{1, 2, 3\\}\\)",
+    "\\(\\{2\\}\\)",
+    "\\(\\{1, 3\\}\\)",
+    "\\(\\{1, 2\\}\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The union contains all distinct elements from both sets.",
+    "1": "This is the intersection, which keeps only shared elements.",
+    "2": "A union includes the shared value as well as values unique to either set.",
+    "3": "This omits the value three, which belongs to set B."
+   },
+   "solution": {
+    "text": "The union contains all distinct elements from both sets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "If a set has \\(3\\) distinct elements, how many subsets does it have?",
+   "options": [
+    "\\(9\\)",
+    "\\(8\\)",
+    "\\(6\\)",
+    "\\(3\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Nine squares the element count instead of counting inclusion choices.",
+    "1": "Each element can be included or excluded, giving eight subsets.",
+    "2": "Six is not the subset count; each element can be included or excluded.",
+    "3": "Three counts the elements, not the possible subsets."
+   },
+   "solution": {
+    "text": "Each element can be included or excluded, giving eight subsets.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "What is the empty set?",
+   "options": [
+    "A set containing every possible element",
+    "A set with exactly one element",
+    "A set containing no elements",
+    "A set whose elements cannot be named"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The empty set has no elements, not every element.",
+    "1": "A singleton contains one element, unlike the empty set.",
+    "2": "An empty set has no member elements by definition.",
+    "3": "Unnameable elements do not define an empty set."
+   },
+   "solution": {
+    "text": "An empty set has no member elements by definition.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "What is a rational number?",
+   "options": [
+    "Any number that is positive",
+    "A number expressible as \\(m/n\\) for integers \\(m,n\\) with \\(n \\ne 0\\)",
+    "A number whose decimal expansion must terminate",
+    "A number that cannot be placed on a number line"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Positivity does not determine whether a number is rational.",
+    "1": "Rational numbers can be expressed as ratios of integers with nonzero denominator.",
+    "2": "A rational number need not have a terminating decimal; repeating decimals also qualify.",
+    "3": "Rational numbers can be placed on the real number line."
+   },
+   "solution": {
+    "text": "Rational numbers can be expressed as ratios of integers with nonzero denominator.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "Which statement describes an irrational real number?",
+   "options": [
+    "\\(\\sqrt{2}\\)",
+    "It must be a negative integer",
+    "It is not a real number",
+    "It always has a terminating decimal expansion"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Irrational real numbers cannot be expressed as ratios of integers.",
+    "1": "The definition concerns integer ratios, not whether a number is negative.",
+    "2": "Irrational numbers are real but cannot be expressed as integer ratios.",
+    "3": "A terminating decimal is rational, not irrational. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Irrational real numbers cannot be expressed as ratios of integers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "Which number is an integer?",
+   "options": [
+    "\\(3/5\\)",
+    "\\(\\pi\\)",
+    "\\(-4\\)",
+    "\\(\\sqrt{2}\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Three-fifths is a ratio of integers, not an integer.",
+    "1": "Pi is not an integer and is irrational.",
+    "2": "Negative four is an integer because integers include negative whole values.",
+    "3": "Square root of two is irrational, not an integer."
+   },
+   "solution": {
+    "text": "Negative four is an integer because integers include negative whole values.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "What is the additive inverse of \\(-7\\)?",
+   "options": [
+    "\\(0\\)",
+    "\\(1/7\\)",
+    "\\(-7\\)",
+    "\\(7\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Zero is the sum, not the number that adds to negative seven.",
+    "1": "One-seventh is a reciprocal, not the additive inverse.",
+    "2": "A number and its additive inverse sum to zero, so negative seven is wrong.",
+    "3": "Seven added to negative seven produces zero. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Seven added to negative seven produces zero. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "What is the multiplicative inverse of a nonzero number \\(a\\)?",
+   "options": [
+    "\\(1/a\\)",
+    "\\(0\\)",
+    "\\(-a\\)",
+    "\\(a + 1\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A reciprocal multiplied by a nonzero value gives one.",
+    "1": "Adding one does not generally produce a multiplicative inverse.",
+    "2": "The reciprocal multiplies a nonzero a to give one.",
+    "3": "The negative changes addition, not multiplication to one."
+   },
+   "solution": {
+    "text": "A reciprocal multiplied by a nonzero value gives one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "What is the absolute value of \\(-9\\)?",
+   "options": [
+    "\\(-9\\)",
+    "\\(9\\)",
+    "\\(0\\)",
+    "\\(1/9\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Absolute value is nonnegative distance from zero, so negative nine is wrong.",
+    "1": "Nine is the distance of negative nine from zero.",
+    "2": "Zero is not the distance of negative nine from zero.",
+    "3": "One-ninth is a reciprocal, not an absolute value."
+   },
+   "solution": {
+    "text": "Nine is the distance of negative nine from zero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "Which property is shown by \\(a + b = b + a\\)?",
+   "options": [
+    "Commutative property of addition",
+    "Distributive property",
+    "Multiplicative identity",
+    "Associative property of addition"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Swapping addend order demonstrates commutativity of addition. This applies to the values in this question.",
+    "1": "Distribution applies multiplication across addition, not this order swap.",
+    "2": "The multiplicative identity concerns multiplying by one. This applies to the values in this question.",
+    "3": "Associativity changes grouping, while this equation swaps order."
+   },
+   "solution": {
+    "text": "Swapping addend order demonstrates commutativity of addition. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "Which property is shown by \\(a(b + c) = ab + ac\\)?",
+   "options": [
+    "Distributive property",
+    "Additive inverse property",
+    "Commutative property",
+    "Associative property of multiplication"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Multiplication distributes over each term inside parentheses. This applies to the values in this question.",
+    "1": "An additive inverse produces zero when added, unlike this expansion.",
+    "2": "Commutativity swaps order, while this expands a product over a sum.",
+    "3": "Associativity changes grouping, not multiplication across addition. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Multiplication distributes over each term inside parentheses. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "Simplify \\(3x + 2x\\).",
+   "options": [
+    "\\(6x\\)",
+    "\\(5x^{2}\\)",
+    "\\(5x\\)",
+    "\\(x\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This multiplies the coefficients instead of adding them.",
+    "1": "This squares the variable, which is not part of addition.",
+    "2": "Like terms add coefficients while keeping the common variable unchanged.",
+    "3": "This subtracts coefficients rather than adding like terms."
+   },
+   "solution": {
+    "text": "Like terms add coefficients while keeping the common variable unchanged.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "Expand \\(2(x + 4)\\).",
+   "options": [
+    "\\(2x + 8\\)",
+    "\\(2x + 4x\\)",
+    "\\(2x + 4\\)",
+    "\\(x + 8\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The distributive property multiplies both terms by two.",
+    "1": "This treats the constant four as though it contained x.",
+    "2": "This multiplies only the variable term and leaves the constant unchanged.",
+    "3": "This fails to multiply the variable term by two."
+   },
+   "solution": {
+    "text": "The distributive property multiplies both terms by two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "Factor \\(x^{2} - 9\\) over the real numbers.",
+   "options": [
+    "\\(x(x - 9)\\)",
+    "\\((x - 9)(x + 1)\\)",
+    "\\((x - 3)(x + 3)\\)",
+    "\\((x - 3)^{2}\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This factorisation expands to x squared minus nine x.",
+    "1": "These factors expand to a different quadratic expression.",
+    "2": "Difference of squares uses the conjugate factor pair shown.",
+    "3": "This square expands to x squared minus six x plus nine."
+   },
+   "solution": {
+    "text": "Difference of squares uses the conjugate factor pair shown.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "Solve \\(2x + 3 = 11\\).",
+   "options": [
+    "\\(x = 4\\)",
+    "\\(x = 14\\)",
+    "\\(x = 2\\)",
+    "\\(x = 7\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "This does not satisfy the original equation when substituted.",
+    "1": "This adds three instead of subtracting it before division.",
+    "2": "This divides eleven by two without first removing three.",
+    "3": "Subtracting three from both sides gives x equals four."
+   },
+   "solution": {
+    "text": "This does not satisfy the original equation when substituted.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "Solve \\(3(x - 2) = 9\\).",
+   "options": [
+    "\\(x = 1\\)",
+    "\\(x = 3\\)",
+    "\\(x = 11\\)",
+    "\\(x = 5\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This distributes three incorrectly across the parentheses. This applies to the values in this question.",
+    "1": "This divides nine by three but omits adding back two.",
+    "2": "This adds two after division rather than before correctly.",
+    "3": "Expanding or isolating x gives five. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Expanding or isolating x gives five. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "What is the degree of the polynomial \\(4x^{3} - 2x + 1\\)?",
+   "options": [
+    "\\(3\\)",
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(4\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The highest power in the polynomial is three.",
+    "1": "The highest exponent is three, so one is too small.",
+    "2": "The nonzero constant term does not set the polynomial degree.",
+    "3": "The leading coefficient is not the degree of this polynomial."
+   },
+   "solution": {
+    "text": "The highest power in the polynomial is three.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "What is the leading coefficient of \\(-2x^{2} + 5x - 1\\)?",
+   "options": [
+    "\\(-2\\)",
+    "\\(5\\)",
+    "\\(-1\\)",
+    "\\(2\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The constant term is negative one, not the leading coefficient.",
+    "1": "The coefficient of the highest power is negative two.",
+    "2": "Five multiplies x, not the highest power term.",
+    "3": "This drops the negative sign from the leading coefficient."
+   },
+   "solution": {
+    "text": "The constant term is negative one, not the leading coefficient.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "What is the remainder when \\(x^{2} + 3x + 2\\) is divided by \\(x + 1\\)?",
+   "options": [
+    "\\(-1\\)",
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(2\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This confuses a coefficient with the remainder value.",
+    "1": "Substitution of negative one gives zero remainder. This applies to the values in this question.",
+    "2": "The factor theorem shows x plus one divides the polynomial.",
+    "3": "This is not the remainder from evaluating the polynomial at negative one."
+   },
+   "solution": {
+    "text": "The factor theorem shows x plus one divides the polynomial.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "Which equation is quadratic in \\(x\\)?",
+   "options": [
+    "\\(1/x + 2 = 0\\)",
+    "\\(x^{2} + 2x - 3 = 0\\)",
+    "\\(x^{3} - 1 = 0\\)",
+    "\\(2x + 5 = 0\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This reciprocal equation is not a quadratic polynomial in x.",
+    "1": "A nonzero x-squared term makes this equation quadratic.",
+    "2": "This equation is cubic because its highest power is three.",
+    "3": "This equation is linear because its highest power is one."
+   },
+   "solution": {
+    "text": "A nonzero x-squared term makes this equation quadratic.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "What is the standard form of a quadratic equation?",
+   "options": [
+    "\\(ax^{2} + bx + c = 0\\), with \\(a \\ne 0\\)",
+    "\\(ax + b = 0\\), with \\(a \\ne 0\\)",
+    "\\(ax^{3} + bx^{2} + c = 0\\)",
+    "\\(a/x^{2} + b = 0\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The degree-two term and nonzero leading coefficient define quadratic form.",
+    "1": "This is linear, not a quadratic equation. This applies to the values in this question.",
+    "2": "This has degree three, so it is cubic.",
+    "3": "This expression is not in quadratic polynomial form."
+   },
+   "solution": {
+    "text": "The degree-two term and nonzero leading coefficient define quadratic form.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "What are the roots of \\(x^{2} - 5x + 6 = 0\\)?",
+   "options": [
+    "\\(1\\) and \\(6\\)",
+    "\\(-2\\) and \\(-3\\)",
+    "\\(-1\\) and \\(-6\\)",
+    "\\(2\\) and \\(3\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "These roots multiply to six but sum to seven, not five.",
+    "1": "Substituting negative roots gives factors inconsistent with the constant term.",
+    "2": "These negative roots produce a positive x coefficient instead.",
+    "3": "Factoring gives x minus two times x minus three."
+   },
+   "solution": {
+    "text": "Factoring gives x minus two times x minus three.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "What is the discriminant of \\(ax^{2} + bx + c = 0\\)?",
+   "options": [
+    "\\(b^{2} - 4ac\\)",
+    "\\(a^{2} - 4bc\\)",
+    "\\(b^{2} + 4ac\\)",
+    "\\(2a - b\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The stated expression is the standard discriminant. This applies to the values in this question.",
+    "1": "This is not the quadratic discriminant expression. This applies to the values in this question.",
+    "2": "The discriminant subtracts four a c from b squared.",
+    "3": "This uses addition where the formula requires subtraction."
+   },
+   "solution": {
+    "text": "The stated expression is the standard discriminant. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "What does a positive discriminant indicate for a real quadratic equation?",
+   "options": [
+    "Two distinct real roots",
+    "Exactly three real roots",
+    "One repeated real root",
+    "No real roots"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A positive discriminant gives two distinct real quadratic roots.",
+    "1": "A zero discriminant gives a repeated root instead.",
+    "2": "No real roots follow from a negative discriminant instead.",
+    "3": "A positive discriminant gives two distinct real roots."
+   },
+   "solution": {
+    "text": "A positive discriminant gives two distinct real quadratic roots.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "What does a zero discriminant indicate for a real quadratic equation?",
+   "options": [
+    "Two non-real roots",
+    "One repeated real root",
+    "Two distinct real roots",
+    "No real roots"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Two non-real roots are not implied by a zero discriminant.",
+    "1": "A zero discriminant gives one repeated real quadratic root.",
+    "2": "Two distinct real roots correspond to a positive discriminant.",
+    "3": "No real roots correspond to a negative discriminant."
+   },
+   "solution": {
+    "text": "A zero discriminant gives one repeated real quadratic root.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "For \\(x^{2} + 4x + 4 = 0\\), what is the repeated root?",
+   "options": [
+    "\\(-4\\)",
+    "\\(-2\\)",
+    "\\(4\\)",
+    "\\(2\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The repeated root is not the negative of the linear coefficient.",
+    "1": "The equation factors as x plus two squared.",
+    "2": "Positive four does not make the polynomial zero.",
+    "3": "Substitution shows positive two does not solve the equation."
+   },
+   "solution": {
+    "text": "The equation factors as x plus two squared.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "If the roots of \\(x^{2} - 7x + 10 = 0\\) are \\(r\\) and \\(s\\), what is \\(r + s\\)?",
+   "options": [
+    "\\(7\\)",
+    "\\(-10\\)",
+    "\\(-7\\)",
+    "\\(10\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The coefficient relation gives the sum as seven.",
+    "1": "The product is ten, not negative ten. This applies to the values in this question.",
+    "2": "For this monic quadratic the root sum is seven.",
+    "3": "The root sum is seven, not the product ten."
+   },
+   "solution": {
+    "text": "The coefficient relation gives the sum as seven.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "If the roots of \\(x^{2} - 7x + 10 = 0\\) are \\(r\\) and \\(s\\), what is \\(rs\\)?",
+   "options": [
+    "\\(-7\\)",
+    "\\(10\\)",
+    "\\(7\\)",
+    "\\(-10\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The negative root sum is not the product.",
+    "1": "The constant term gives the root product ten.",
+    "2": "The root sum is seven, not the product.",
+    "3": "The product is positive ten, not negative ten."
+   },
+   "solution": {
+    "text": "The constant term gives the root product ten.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "What is the next term in the arithmetic sequence \\(4, 7, 10, 13, \\ldots\\)?",
+   "options": [
+    "\\(16\\)",
+    "\\(15\\)",
+    "\\(26\\)",
+    "\\(17\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The sequence increases by three at each step.",
+    "1": "Adding the common difference three gives sixteen. This applies to the values in this question.",
+    "2": "Twenty-six does not continue the constant difference pattern.",
+    "3": "Seventeen would require a difference of four. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "The sequence increases by three at each step.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "What is the common difference of \\(12, 8, 4, 0, \\ldots\\)?",
+   "options": [
+    "\\(-4\\)",
+    "\\(-12\\)",
+    "\\(4\\)",
+    "\\(0\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each successive term is four less than the preceding term.",
+    "1": "This is the first term, not the common difference.",
+    "2": "The terms decrease by four, not increase by four.",
+    "3": "Zero is a sequence term, not the difference."
+   },
+   "solution": {
+    "text": "Each successive term is four less than the preceding term.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "What is the nth term of an arithmetic sequence with first term \\(a\\) and difference \\(d\\)?",
+   "options": [
+    "\\(a + nd^{2}\\)",
+    "\\(a + (n - 1)d\\)",
+    "\\(a(n - 1) + d\\)",
+    "\\(ad^{n}\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "This multiplies the difference by n squared incorrectly.",
+    "1": "The formula adds n minus one common differences to a.",
+    "2": "This applies the difference once after multiplying the first term.",
+    "3": "A geometric-style power is not an arithmetic term rule."
+   },
+   "solution": {
+    "text": "The formula adds n minus one common differences to a.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "What is the next term in the geometric sequence \\(3, 6, 12, 24, \\ldots\\)?",
+   "options": [
+    "\\(27\\)",
+    "\\(30\\)",
+    "\\(48\\)",
+    "\\(36\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Twenty-seven does not continue the doubling pattern. This applies to the values in this question.",
+    "1": "Adding six ignores the fixed ratio of two.",
+    "2": "Doubling twenty-four gives forty-eight. This applies to the values in this question.",
+    "3": "Adding twelve does not preserve the sequence ratio."
+   },
+   "solution": {
+    "text": "Doubling twenty-four gives forty-eight. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "What is the common ratio of \\(5, 15, 45, 135, \\ldots\\)?",
+   "options": [
+    "\\(3\\)",
+    "\\(15\\)",
+    "\\(5\\)",
+    "\\(10\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Each term is three times its predecessor. This applies to the values in this question.",
+    "1": "Fifteen is the second term, not the ratio.",
+    "2": "Five is the initial term, not the common ratio.",
+    "3": "Ten is the difference, not the ratio. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Each term is three times its predecessor. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "What is the nth term of a geometric sequence with first term \\(a\\) and ratio \\(r\\)?",
+   "options": [
+    "\\(ar^{n-1}\\)",
+    "\\(a + rn^{2}\\)",
+    "\\(a + (n - 1)r\\)",
+    "\\(a(n + r)\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The first term is multiplied by r to the n minus one power.",
+    "1": "This uses n squared instead of the exponent n minus one.",
+    "2": "This adds a multiple of r instead of multiplying by its power.",
+    "3": "This does not apply the repeated common ratio correctly."
+   },
+   "solution": {
+    "text": "The first term is multiplied by r to the n minus one power.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "What condition is needed for the infinite geometric series to converge?",
+   "options": [
+    "\\(|r| > 1\\)",
+    "\\(r = 2\\)",
+    "The first term must be zero",
+    "\\(|r| < 1\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Convergence requires the ratio magnitude below one, not above.",
+    "1": "A ratio fixed at two makes terms fail to approach zero.",
+    "2": "A zero first term is sufficient but not the required general condition.",
+    "3": "The geometric series converges when the ratio magnitude is below one."
+   },
+   "solution": {
+    "text": "The geometric series converges when the ratio magnitude is below one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "What is the sum of the first \\(n\\) positive integers?",
+   "options": [
+    "\\(n(n + 1)/2\\)",
+    "\\(n^{2}\\)",
+    "\\(2n + 1\\)",
+    "\\(n(n - 1)/2\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pairing terms gives n times n plus one over two.",
+    "1": "This omits the factor needed for the arithmetic sum.",
+    "2": "This is not the sum formula for the first n positive integers.",
+    "3": "This expression is one n too small in the paired-sum formula."
+   },
+   "solution": {
+    "text": "Pairing terms gives n times n plus one over two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "What is the coefficient of \\(x^{2}\\) in \\((1 + x)^{4}\\)?",
+   "options": [
+    "\\(6\\)",
+    "\\(4\\)",
+    "\\(12\\)",
+    "\\(8\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Choosing two of four factors gives coefficient six, not four.",
+    "1": "The coefficient of x squared is the binomial coefficient six.",
+    "2": "Twelve does not match the number of ways to choose two factors.",
+    "3": "Eight is not the coefficient from the binomial expansion."
+   },
+   "solution": {
+    "text": "Choosing two of four factors gives coefficient six, not four.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "In a binomial expansion, what does the binomial coefficient count?",
+   "options": [
+    "The number of terms in every polynomial",
+    "The value of the variable in each term",
+    "Ways to choose a specified number of factors",
+    "The sum of the powers in the expression"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The coefficient counts selections, not all terms in every polynomial.",
+    "1": "It counts combinations of selected factors, not a variable value.",
+    "2": "The coefficient counts ways to choose terms from the factors.",
+    "3": "It counts choices of factors, not the sum of powers."
+   },
+   "solution": {
+    "text": "The coefficient counts ways to choose terms from the factors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "What is the coefficient of \\(x\\) in \\((1 + x)^{5}\\)?",
+   "options": [
+    "\\(10\\)",
+    "\\(5\\)",
+    "\\(25\\)",
+    "\\(1\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ten is the coefficient for the x-squared term.",
+    "1": "Choosing one of five factors gives coefficient five.",
+    "2": "Twenty-five is not a binomial coefficient in this expansion.",
+    "3": "The constant coefficient is one, not the x coefficient."
+   },
+   "solution": {
+    "text": "Choosing one of five factors gives coefficient five.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "What is \\(i^{2}\\) in the complex number system?",
+   "options": [
+    "\\(1\\)",
+    "\\(-1\\)",
+    "\\(0\\)",
+    "\\(i\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "One is the square of the real number one, not i.",
+    "1": "The defining relation for i makes its square negative one.",
+    "2": "Zero is not the square of i. This applies to the values in this question.",
+    "3": "i squared is real and equals negative one."
+   },
+   "solution": {
+    "text": "The defining relation for i makes its square negative one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "What is the real part of \\(4 - 3i\\)?",
+   "options": [
+    "\\(-3\\)",
+    "\\(3i\\)",
+    "\\(-4\\)",
+    "\\(4\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the coefficient of i, not the real part.",
+    "1": "This includes the imaginary unit, so it is not the real part.",
+    "2": "The real part is not the negative of four.",
+    "3": "The real component is four. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "The real component is four. This applies to the values in this question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "What is the imaginary part of \\(4 - 3i\\)?",
+   "options": [
+    "\\(-3i\\)",
+    "\\(-3\\)",
+    "\\(3\\)",
+    "\\(4\\)"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The imaginary part is the coefficient negative three.",
+    "1": "The imaginary part is the coefficient of i, not the full term.",
+    "2": "Three has the wrong sign for this complex number.",
+    "3": "Four is the real component, not the imaginary coefficient."
+   },
+   "solution": {
+    "text": "The imaginary part is the coefficient of i, not the full term.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "What is \\((2 + i) + (3 - 4i)\\)?",
+   "options": [
+    "\\(6 - 4i\\)",
+    "\\(1 + 3i\\)",
+    "\\(5 - 3i\\)",
+    "\\(5 + 5i\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The imaginary coefficients add to negative three, not positive five.",
+    "1": "This does not add either the real or imaginary parts correctly.",
+    "2": "The real parts add to five and imaginary parts to negative three.",
+    "3": "Adding real and imaginary parts separately gives five minus three i."
+   },
+   "solution": {
+    "text": "The real parts add to five and imaginary parts to negative three.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "What is the modulus of \\(3 + 4i\\)?",
+   "options": [
+    "\\(5\\)",
+    "\\(25\\)",
+    "\\(1\\)",
+    "\\(7\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The modulus is the square root of nine plus sixteen.",
+    "1": "Twenty-five is the squared modulus, not the modulus.",
+    "2": "One is not the distance from the origin.",
+    "3": "Seven is the sum of the component magnitudes, not modulus."
+   },
+   "solution": {
+    "text": "The modulus is the square root of nine plus sixteen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "What is the conjugate of \\(2 - 5i\\)?",
+   "options": [
+    "\\(2 - 5i\\)",
+    "\\(-2 - 5i\\)",
+    "\\(2 + 5i\\)",
+    "\\(-2 + 5i\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "This leaves the original number unchanged. This applies to the values in this question.",
+    "1": "This changes the real sign as well, which conjugation does not.",
+    "2": "The conjugate reverses the sign on the imaginary component.",
+    "3": "Conjugation changes the sign of the imaginary part only."
+   },
+   "solution": {
+    "text": "The conjugate reverses the sign on the imaginary component.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "Which coordinate represents \\(a + bi\\) on the Argand diagram?",
+   "options": [
+    "\\((a, b)\\)",
+    "\\((b, a)\\)",
+    "\\((0, a - b)\\)",
+    "\\((a + b, 0)\\)"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The Argand point is the real part paired with imaginary coefficient.",
+    "1": "The real part is horizontal and imaginary coefficient vertical.",
+    "2": "This does not encode the real and imaginary components.",
+    "3": "This reverses the real and imaginary coordinates. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "The Argand point is the real part paired with imaginary coefficient.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "What is \\(\\sin^{2}\\theta + \\cos^{2}\\theta\\) equal to for every real angle \\(\\theta\\)?",
+   "options": [
+    "\\(2\\)",
+    "\\(\\tan \\theta\\)",
+    "\\(0\\)",
+    "\\(1\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Two is not the value of the sine-cosine square sum.",
+    "1": "Tangent is not the constant value of this identity.",
+    "2": "The Pythagorean identity equals one for every real angle.",
+    "3": "The fundamental identity states that this sum equals one."
+   },
+   "solution": {
+    "text": "The fundamental identity states that this sum equals one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "What is \\(\\tan \\theta\\) equal to when \\(\\cos \\theta\\) is nonzero?",
+   "options": [
+    "\\(1 / \\sin \\theta\\)",
+    "\\(\\cos \\theta / \\sin \\theta\\)",
+    "\\(\\sin \\theta \\times \\cos \\theta\\)",
+    "\\(\\sin \\theta / \\cos \\theta\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is cosecant, not tangent. This applies to the values in this question.",
+    "1": "This is cotangent, the reciprocal ratio. This applies to the values in this question.",
+    "2": "Multiplying sine and cosine does not define tangent.",
+    "3": "Tangent is sine divided by cosine when cosine is nonzero."
+   },
+   "solution": {
+    "text": "Tangent is sine divided by cosine when cosine is nonzero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "What is \\(\\sin 30^{\\circ}\\)?",
+   "options": [
+    "\\(\\sqrt{3}/2\\)",
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(1/2\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is the sine value for sixty degrees, not thirty.",
+    "1": "Sine of thirty degrees is not one. This applies to the values in this question.",
+    "2": "Zero is not the sine of thirty degrees.",
+    "3": "The unit-circle sine of thirty degrees is one half."
+   },
+   "solution": {
+    "text": "The unit-circle sine of thirty degrees is one half.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "What is \\(\\cos 60^{\\circ}\\)?",
+   "options": [
+    "\\(-1\\)",
+    "\\(\\sqrt{3}/2\\)",
+    "\\(1/2\\)",
+    "\\(0\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The cosine value is positive one half, not negative one.",
+    "1": "This is the cosine value for thirty degrees, not sixty.",
+    "2": "One half is the standard cosine value at sixty degrees.",
+    "3": "Cosine of sixty degrees equals one half. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "One half is the standard cosine value at sixty degrees.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "What is \\(\\tan 45^{\\circ}\\)?",
+   "options": [
+    "\\(1/2\\)",
+    "\\(0\\)",
+    "\\(1\\)",
+    "\\(\\sqrt{3}\\)"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One half is not the tangent of forty-five degrees.",
+    "1": "Tangent of forty-five degrees is not zero. This applies to the values in this question.",
+    "2": "Equal legs give a forty-five-degree tangent ratio of one.",
+    "3": "Square root of three is tangent of sixty degrees."
+   },
+   "solution": {
+    "text": "Equal legs give a forty-five-degree tangent ratio of one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "In a right triangle, what is sine of an acute angle?",
+   "options": [
+    "Opposite side divided by hypotenuse",
+    "Opposite side divided by adjacent side",
+    "Hypotenuse divided by opposite side",
+    "Adjacent side divided by hypotenuse"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Sine is defined as opposite side divided by hypotenuse.",
+    "1": "Adjacent over hypotenuse is cosine, not sine. This applies to the values in this question.",
+    "2": "Opposite over adjacent is tangent, not sine. This applies to the values in this question.",
+    "3": "Sine uses the opposite side over the hypotenuse."
+   },
+   "solution": {
+    "text": "Sine is defined as opposite side divided by hypotenuse.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "In a right triangle, what is cosine of an acute angle?",
+   "options": [
+    "Adjacent side divided by opposite side",
+    "Adjacent side divided by hypotenuse",
+    "Hypotenuse divided by adjacent side",
+    "Opposite side divided by hypotenuse"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Adjacent over opposite is cotangent, not cosine. This applies to the values in this question.",
+    "1": "Cosine is defined as adjacent side divided by hypotenuse.",
+    "2": "This reverses the cosine ratio’s numerator and denominator.",
+    "3": "Opposite over hypotenuse is sine, not cosine. This applies to the values in this question."
+   },
+   "solution": {
+    "text": "Cosine is defined as adjacent side divided by hypotenuse.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "What is the period of \\(\\sin \\theta\\) when \\(\\theta\\) is measured in radians?",
+   "options": [
+    "\\(\\pi\\)",
+    "\\(\\pi/2\\)",
+    "\\(4\\pi\\)",
+    "\\(2\\pi\\)"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Sine completes a full cycle after two pi radians.",
+    "1": "Pi is half the sine period, not the full period.",
+    "2": "Four pi is twice the sine period. This applies to the values in this question.",
+    "3": "The full period is two pi, not pi over two."
+   },
+   "solution": {
+    "text": "The full period is two pi, not pi over two.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "What does mathematical induction establish?",
+   "options": [
+    "A graph has exactly one intercept",
+    "A proposition holds for all integers from a starting value onward",
+    "A proposition holds for every real number automatically",
+    "A finite list contains no repeated terms"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An intercept claim is unrelated to the induction method.",
+    "1": "Induction proves a base case and then each successor case.",
+    "2": "Induction proves a sequence of integer cases, not every real number automatically.",
+    "3": "Repeated values in a finite list are unrelated to induction."
+   },
+   "solution": {
+    "text": "Induction proves a base case and then each successor case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "What is the first step in a standard proof by induction?",
+   "options": [
+    "Differentiate both sides of the statement",
+    "List examples without stating a base case",
+    "Assume the conclusion is false for all cases",
+    "Verify the statement for the base case"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Assuming falsehood does not establish an induction proof.",
+    "1": "Differentiation is not the first step of ordinary induction.",
+    "2": "The base case must be checked before the induction step.",
+    "3": "A proof by induction begins by verifying its base case."
+   },
+   "solution": {
+    "text": "A proof by induction begins by verifying its base case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Explain the difference between union, intersection, and complement of sets, using a small example.",
+   "marks": 10,
+   "rubric": "The union of two sets contains every element that belongs to either set. Their intersection contains only elements shared by both. A complement contains elements in the chosen universal set that are not in the set being complemented. For example, if the universal set is \\(U = \\{1, 2, 3, 4\\}\\) and \\(A = \\{1, 2\\}\\), then the complement of \\(A\\) is \\(\\{3, 4\\}\\). A Venn diagram can show these regions clearly.",
+   "solution": {
+    "text": "The union of two sets contains every element that belongs to either set. Their intersection contains only elements shared by both. A complement contains elements in the chosen universal set that are not in the set being complemented. For example, if the universal set is \\(U = \\{1, 2, 3, 4\\}\\) and \\(A = \\{1, 2\\}\\), then the complement of \\(A\\) is \\(\\{3, 4\\}\\). A Venn diagram can show these regions clearly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Describe how the discriminant helps classify the roots of a quadratic equation.",
+   "marks": 10,
+   "rubric": "For a quadratic equation \\(ax^{2} + bx + c = 0\\), the discriminant is \\(b^{2} - 4ac\\). If it is positive, the equation has two distinct real roots. If it is zero, there is one repeated real root. If it is negative, there are no real roots, though there are complex roots. This classification follows from the quadratic formula and assumes the coefficient \\(a\\) is nonzero.",
+   "solution": {
+    "text": "For a quadratic equation \\(ax^{2} + bx + c = 0\\), the discriminant is \\(b^{2} - 4ac\\). If it is positive, the equation has two distinct real roots. If it is zero, there is one repeated real root. If it is negative, there are no real roots, though there are complex roots. This classification follows from the quadratic formula and assumes the coefficient \\(a\\) is nonzero.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Explain the difference between arithmetic and geometric sequences and give a term rule for each.",
+   "marks": 10,
+   "rubric": "An arithmetic sequence adds the same fixed difference \\(d\\) at each step. Its nth term can be written as \\(a + (n - 1)d\\), where \\(a\\) is the first term. A geometric sequence multiplies by a fixed ratio \\(r\\) at each step. Its nth term is \\(ar^{n-1}\\). For example, \\(2, 5, 8\\) has difference \\(3\\), while \\(2, 6, 18\\) has ratio \\(3\\).",
+   "solution": {
+    "text": "An arithmetic sequence adds the same fixed difference \\(d\\) at each step. Its nth term can be written as \\(a + (n - 1)d\\), where \\(a\\) is the first term. A geometric sequence multiplies by a fixed ratio \\(r\\) at each step. Its nth term is \\(ar^{n-1}\\). For example, \\(2, 5, 8\\) has difference \\(3\\), while \\(2, 6, 18\\) has ratio \\(3\\).",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "State the sine, cosine, and tangent ratios for an acute angle in a right-angled triangle.",
+   "marks": 10,
+   "rubric": "For an acute angle in a right-angled triangle, sine is the length of the opposite side divided by the hypotenuse. Cosine is the adjacent side divided by the hypotenuse. Tangent is the opposite side divided by the adjacent side. These ratios relate an angle to side lengths, so the learner must identify the sides relative to the selected angle.",
+   "solution": {
+    "text": "For an acute angle in a right-angled triangle, sine is the length of the opposite side divided by the hypotenuse. Cosine is the adjacent side divided by the hypotenuse. Tangent is the opposite side divided by the adjacent side. These ratios relate an angle to side lengths, so the learner must identify the sides relative to the selected angle.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Outline the steps in a proof by mathematical induction.",
+   "marks": 10,
+   "rubric": "First state the proposition and the starting integer. Verify the base case directly. Then assume the proposition holds for an arbitrary integer \\(k\\) in the allowed range. Using that assumption, prove it holds for \\(k + 1\\). Finally, explain that the base case and implication together establish the proposition for all integers from the starting value onward.",
+   "solution": {
+    "text": "First state the proposition and the starting integer. Verify the base case directly. Then assume the proposition holds for an arbitrary integer \\(k\\) in the allowed range. Using that assumption, prove it holds for \\(k + 1\\). Finally, explain that the base case and implication together establish the proposition for all integers from the starting value onward.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "mth-101-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "Explain how complex numbers can be represented on an Argand diagram.",
+   "marks": 10,
+   "rubric": "A complex number \\(a + bi\\) is represented by the point \\((a, b)\\) on a plane. The horizontal coordinate is the real part \\(a\\) and the vertical coordinate is the coefficient \\(b\\) of \\(i\\). The modulus is the distance from the origin, equal to the square root of \\(a^{2} + b^{2}\\). The conjugate \\(a - bi\\) reflects the point across the real axis.",
+   "solution": {
+    "text": "A complex number \\(a + bi\\) is represented by the point \\((a, b)\\) on a plane. The horizontal coordinate is the real part \\(a\\) and the vertical coordinate is the coefficient \\(b\\) of \\(i\\). The modulus is the distance from the origin, equal to the square root of \\(a^{2} + b^{2}\\). The conjugate \\(a - bi\\) reflects the point across the real axis.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
