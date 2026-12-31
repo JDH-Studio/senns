@@ -1,0 +1,392 @@
+{
+  "code": "GST 212",
+  "title": "Philosophy, Logic and Human Existence",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Communication-and-Media-Studies-CCMAS-2023-FINAL.pdf#page=34",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes philosophy?",
+      "options": [
+        "A critical inquiry into fundamental questions, reasons, and concepts",
+        "A list of opinions that cannot be questioned",
+        "The study of only physical objects",
+        "A method for memorising conclusions without reasons"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains philosophy.",
+        "This describes a list of opinions that cannot be questioned, which is a different logic concept. The question concerns philosophy, so this mismatch makes the choice unsuitable.",
+        "This describes the study of only physical objects, which is a different logic concept. The question concerns philosophy, so this mismatch makes the choice unsuitable.",
+        "This describes a method for memorising conclusions without reasons, which is a different logic concept. The question concerns philosophy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes logic?",
+      "options": [
+        "A study limited to human emotions",
+        "The study of principles used to assess reasoning",
+        "A method for measuring population size",
+        "A rule that makes every conclusion true"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a study limited to human emotions, which is a different logic concept. The question concerns logic, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains logic.",
+        "This describes a method for measuring population size, which is a different logic concept. The question concerns logic, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that makes every conclusion true, which is a different logic concept. The question concerns logic, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes argument?",
+      "options": [
+        "A disagreement without any stated reasons",
+        "A question followed by an unrelated statement",
+        "A set of claims in which premises support a conclusion",
+        "A list of terms without a claim"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a disagreement without any stated reasons, which is a different logic concept. The question concerns argument, so this mismatch makes the choice unsuitable.",
+        "This describes a question followed by an unrelated statement, which is a different logic concept. The question concerns argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains argument.",
+        "This describes a list of terms without a claim, which is a different logic concept. The question concerns argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes premise?",
+      "options": [
+        "The claim an argument is intended to establish",
+        "An example unrelated to the argument",
+        "A question that ends a discussion",
+        "A statement offered as a reason for a conclusion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the claim an argument is intended to establish, which is a different logic concept. The question concerns premise, so this mismatch makes the choice unsuitable.",
+        "This describes an example unrelated to the argument, which is a different logic concept. The question concerns premise, so this mismatch makes the choice unsuitable.",
+        "This describes a question that ends a discussion, which is a different logic concept. The question concerns premise, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains premise."
+      ]
+    },
+    {
+      "question": "Which statement best describes conclusion?",
+      "options": [
+        "The claim an argument’s premises are meant to support",
+        "A reason offered before any claim",
+        "A definition that cannot be assessed",
+        "An example that replaces all premises"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains conclusion.",
+        "This describes a reason offered before any claim, which is a different logic concept. The question concerns conclusion, so this mismatch makes the choice unsuitable.",
+        "This describes a definition that cannot be assessed, which is a different logic concept. The question concerns conclusion, so this mismatch makes the choice unsuitable.",
+        "This describes an example that replaces all premises, which is a different logic concept. The question concerns conclusion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes deductive argument?",
+      "options": [
+        "An argument that generalises from observed cases",
+        "An argument that aims for its conclusion to follow necessarily from premises",
+        "An argument based only on emotional appeal",
+        "A list of premises without a conclusion"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes an argument that generalises from observed cases, which is a different logic concept. The question concerns deductive argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains deductive argument.",
+        "This describes an argument based only on emotional appeal, which is a different logic concept. The question concerns deductive argument, so this mismatch makes the choice unsuitable.",
+        "This describes a list of premises without a conclusion, which is a different logic concept. The question concerns deductive argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes inductive argument?",
+      "options": [
+        "An argument whose conclusion follows with logical necessity",
+        "An argument that contains no evidence",
+        "An argument whose premises support a probable conclusion",
+        "An argument that is valid only by definition"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an argument whose conclusion follows with logical necessity, which is a different logic concept. The question concerns inductive argument, so this mismatch makes the choice unsuitable.",
+        "This describes an argument that contains no evidence, which is a different logic concept. The question concerns inductive argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains inductive argument.",
+        "This describes an argument that is valid only by definition, which is a different logic concept. The question concerns inductive argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes valid argument?",
+      "options": [
+        "An argument with premises that are actually true",
+        "An argument whose conclusion is popular",
+        "An argument that has many premises",
+        "An argument where true premises cannot lead to a false conclusion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes an argument with premises that are actually true, which is a different logic concept. The question concerns valid argument, so this mismatch makes the choice unsuitable.",
+        "This describes an argument whose conclusion is popular, which is a different logic concept. The question concerns valid argument, so this mismatch makes the choice unsuitable.",
+        "This describes an argument that has many premises, which is a different logic concept. The question concerns valid argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains valid argument."
+      ]
+    },
+    {
+      "question": "Which statement best describes sound argument?",
+      "options": [
+        "A valid deductive argument with true premises",
+        "Any argument that has a persuasive conclusion",
+        "An invalid argument with one true premise",
+        "An inductive argument with a certain conclusion"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains sound argument.",
+        "This describes any argument that has a persuasive conclusion, which is a different logic concept. The question concerns sound argument, so this mismatch makes the choice unsuitable.",
+        "This describes an invalid argument with one true premise, which is a different logic concept. The question concerns sound argument, so this mismatch makes the choice unsuitable.",
+        "This describes an inductive argument with a certain conclusion, which is a different logic concept. The question concerns sound argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes counterexample?",
+      "options": [
+        "A supporting reason that proves every premise",
+        "A case that shows a general claim or inference fails",
+        "A definition with two synonyms",
+        "A conclusion repeated in different words"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a supporting reason that proves every premise, which is a different logic concept. The question concerns counterexample, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains counterexample.",
+        "This describes a definition with two synonyms, which is a different logic concept. The question concerns counterexample, so this mismatch makes the choice unsuitable.",
+        "This describes a conclusion repeated in different words, which is a different logic concept. The question concerns counterexample, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes modus ponens?",
+      "options": [
+        "From Q and if P then Q, infer P",
+        "From not P infer Q",
+        "From P and if P then Q, infer Q",
+        "From P or Q infer both"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes from Q and if P then Q, infer P, which is a different logic concept. The question concerns modus ponens, so this mismatch makes the choice unsuitable.",
+        "This describes from not P infer Q, which is a different logic concept. The question concerns modus ponens, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains modus ponens.",
+        "This describes from P or Q infer both, which is a different logic concept. The question concerns modus ponens, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes modus tollens?",
+      "options": [
+        "From P and if P then Q, infer not Q",
+        "From P or Q infer P",
+        "From if P then Q infer P without another premise",
+        "From not Q and if P then Q, infer not P"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes from P and if P then Q, infer not Q, which is a different logic concept. The question concerns modus tollens, so this mismatch makes the choice unsuitable.",
+        "This describes from P or Q infer P, which is a different logic concept. The question concerns modus tollens, so this mismatch makes the choice unsuitable.",
+        "This describes from if P then Q infer P without another premise, which is a different logic concept. The question concerns modus tollens, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains modus tollens."
+      ]
+    },
+    {
+      "question": "Which statement best describes affirming the consequent?",
+      "options": [
+        "The invalid form: if P then Q; Q; therefore P",
+        "The valid form: if P then Q; P; therefore Q",
+        "The valid form: not Q; therefore not P, given if P then Q",
+        "The valid form: P and Q; therefore P"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains affirming the consequent.",
+        "This describes the valid form: if P then Q; P; therefore Q, which is a different logic concept. The question concerns affirming the consequent, so this mismatch makes the choice unsuitable.",
+        "This describes the valid form: not Q; therefore not P, given if P then Q, which is a different logic concept. The question concerns affirming the consequent, so this mismatch makes the choice unsuitable.",
+        "This describes the valid form: P and Q; therefore P, which is a different logic concept. The question concerns affirming the consequent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes denying the antecedent?",
+      "options": [
+        "The valid form: if P then Q; P; therefore Q",
+        "The invalid form: if P then Q; not P; therefore not Q",
+        "The valid form: P or Q; not P; therefore Q",
+        "The valid form: P and Q; therefore Q"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the valid form: if P then Q; P; therefore Q, which is a different logic concept. The question concerns denying the antecedent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains denying the antecedent.",
+        "This describes the valid form: P or Q; not P; therefore Q, which is a different logic concept. The question concerns denying the antecedent, so this mismatch makes the choice unsuitable.",
+        "This describes the valid form: P and Q; therefore Q, which is a different logic concept. The question concerns denying the antecedent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes conjunction?",
+      "options": [
+        "The claim that at least one component is true",
+        "The negation of one component claim",
+        "The compound claim that both component claims are true",
+        "The conditional relation from one claim to another"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the claim that at least one component is true, which is a different logic concept. The question concerns conjunction, so this mismatch makes the choice unsuitable.",
+        "This describes the negation of one component claim, which is a different logic concept. The question concerns conjunction, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains conjunction.",
+        "This describes the conditional relation from one claim to another, which is a different logic concept. The question concerns conjunction, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes disjunction?",
+      "options": [
+        "The claim that both components must be false",
+        "The conditional claim that one causes another",
+        "The negation of both component claims",
+        "The compound claim that at least one component is true"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the claim that both components must be false, which is a different logic concept. The question concerns disjunction, so this mismatch makes the choice unsuitable.",
+        "This describes the conditional claim that one causes another, which is a different logic concept. The question concerns disjunction, so this mismatch makes the choice unsuitable.",
+        "This describes the negation of both component claims, which is a different logic concept. The question concerns disjunction, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains disjunction."
+      ]
+    },
+    {
+      "question": "Which statement best describes conditional statement?",
+      "options": [
+        "A statement with an if-part and a then-part",
+        "A statement that joins two claims with and",
+        "A statement that denies every alternative",
+        "A statement with no truth conditions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains conditional statement.",
+        "This describes a statement that joins two claims with and, which is a different logic concept. The question concerns conditional statement, so this mismatch makes the choice unsuitable.",
+        "This describes a statement that denies every alternative, which is a different logic concept. The question concerns conditional statement, so this mismatch makes the choice unsuitable.",
+        "This describes a statement with no truth conditions, which is a different logic concept. The question concerns conditional statement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes necessary condition?",
+      "options": [
+        "A condition that alone guarantees another condition",
+        "A condition that must hold for another condition to hold",
+        "A condition that is unrelated to an outcome",
+        "A condition that can never be tested"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a condition that alone guarantees another condition, which is a different logic concept. The question concerns necessary condition, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains necessary condition.",
+        "This describes a condition that is unrelated to an outcome, which is a different logic concept. The question concerns necessary condition, so this mismatch makes the choice unsuitable.",
+        "This describes a condition that can never be tested, which is a different logic concept. The question concerns necessary condition, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sufficient condition?",
+      "options": [
+        "A condition required in every possible case",
+        "A condition that makes an outcome impossible",
+        "A condition that guarantees another condition when it holds",
+        "A condition that is neither required nor relevant"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a condition required in every possible case, which is a different logic concept. The question concerns sufficient condition, so this mismatch makes the choice unsuitable.",
+        "This describes a condition that makes an outcome impossible, which is a different logic concept. The question concerns sufficient condition, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sufficient condition.",
+        "This describes a condition that is neither required nor relevant, which is a different logic concept. The question concerns sufficient condition, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes equivocation?",
+      "options": [
+        "A valid inference from two universal premises",
+        "A conclusion supported by a relevant example",
+        "A statement that clearly defines its terms",
+        "A fallacy that shifts the meaning of a key term"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a valid inference from two universal premises, which is a different logic concept. The question concerns equivocation, so this mismatch makes the choice unsuitable.",
+        "This describes a conclusion supported by a relevant example, which is a different logic concept. The question concerns equivocation, so this mismatch makes the choice unsuitable.",
+        "This describes a statement that clearly defines its terms, which is a different logic concept. The question concerns equivocation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains equivocation."
+      ]
+    },
+    {
+      "question": "Which statement best describes ad hominem?",
+      "options": [
+        "Attacking a person instead of addressing their argument",
+        "Showing that premises entail a conclusion",
+        "Offering relevant evidence for a claim",
+        "Clarifying a disputed term’s meaning"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains ad hominem.",
+        "This describes showing that premises entail a conclusion, which is a different logic concept. The question concerns ad hominem, so this mismatch makes the choice unsuitable.",
+        "This describes offering relevant evidence for a claim, which is a different logic concept. The question concerns ad hominem, so this mismatch makes the choice unsuitable.",
+        "This describes clarifying a disputed term’s meaning, which is a different logic concept. The question concerns ad hominem, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes false dilemma?",
+      "options": [
+        "Drawing a conclusion from representative evidence",
+        "Presenting too few options as if they were the only choices",
+        "Using a term consistently throughout an argument",
+        "Showing a valid relation between premises and conclusion"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes drawing a conclusion from representative evidence, which is a different logic concept. The question concerns false dilemma, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains false dilemma.",
+        "This describes using a term consistently throughout an argument, which is a different logic concept. The question concerns false dilemma, so this mismatch makes the choice unsuitable.",
+        "This describes showing a valid relation between premises and conclusion, which is a different logic concept. The question concerns false dilemma, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Distinguish validity from soundness in deductive reasoning.",
+      "marks": 10,
+      "model_answer": "A deductive argument is valid when it is impossible for its premises to be true and its conclusion false at the same time. Validity concerns the relationship between premises and conclusion, not whether the premises are actually true. A sound argument is valid and has true premises. Therefore, every sound deductive argument is valid, but a valid argument with a false premise is not sound."
+    },
+    {
+      "question": "Explain the difference between deductive and inductive arguments.",
+      "marks": 10,
+      "model_answer": "A deductive argument aims to make its conclusion follow necessarily if its premises are true. An inductive argument uses premises to support a conclusion as probable, often by generalising from observations or identifying patterns. Deductive arguments are assessed for validity and soundness. Inductive arguments are assessed by the strength and relevance of their evidence, and their conclusions remain open to revision."
+    },
+    {
+      "question": "Identify the error in affirming the consequent and give its general form.",
+      "marks": 10,
+      "model_answer": "Affirming the consequent is the invalid form: if P then Q; Q; therefore P. The fact that Q occurred does not show that P caused it or that P is the only possible explanation. Other conditions may also lead to Q. A valid related form is modus ponens: if P then Q; P; therefore Q."
+    },
+    {
+      "question": "Explain how a counterexample can help assess a general claim.",
+      "marks": 10,
+      "model_answer": "A counterexample is a specific case that contradicts a universal or general claim. To test a claim that every item in a group has a property, one case in the group without that property is enough to show the claim is false. A counterexample does not prove the opposite universal claim; it only defeats the original generalisation."
+    },
+    {
+      "question": "Describe two informal fallacies and explain why each weakens reasoning.",
+      "marks": 10,
+      "model_answer": "An ad hominem fallacy attacks the person making a claim instead of addressing the claim’s reasons. A false dilemma presents a restricted set of options as if no other possibilities exist. Both weaken reasoning because they distract from relevant evidence or omit alternatives. A careful response examines premises and asks whether the stated choices are complete."
+    },
+    {
+      "question": "Explain the roles of premises and conclusions in an argument.",
+      "marks": 10,
+      "model_answer": "Premises are statements offered as reasons or evidence. The conclusion is the claim those reasons are intended to support. To assess an argument, identify the conclusion, list the premises, and ask whether they are clear, relevant, and adequate. A conclusion may be true while the argument for it is weak; the support relation must be evaluated separately."
+    }
+  ]
+}

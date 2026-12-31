@@ -1,0 +1,344 @@
+{
+  "code": "AUE-CSC 204",
+  "title": "Web Technologies",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes HTML?",
+      "options": [
+        "The markup language used to structure web page content",
+        "A database language used to query tables",
+        "A protocol that encrypts network traffic",
+        "A programming language executed only by a server"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains HTML.",
+        "This describes a database language used to query tables, which is a different web concept. The question concerns HTML, so this mismatch makes the choice unsuitable.",
+        "This describes a protocol that encrypts network traffic, which is a different web concept. The question concerns HTML, so this mismatch makes the choice unsuitable.",
+        "This describes a programming language executed only by a server, which is a different web concept. The question concerns HTML, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes CSS?",
+      "options": [
+        "A format for storing relational database rows",
+        "A language used to describe the presentation of web documents",
+        "A protocol for transferring email",
+        "A tool used only to compile JavaScript"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a format for storing relational database rows, which is a different web concept. The question concerns CSS, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains CSS.",
+        "This describes a protocol for transferring email, which is a different web concept. The question concerns CSS, so this mismatch makes the choice unsuitable.",
+        "This describes a tool used only to compile JavaScript, which is a different web concept. The question concerns CSS, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes JavaScript?",
+      "options": [
+        "A markup language for defining page headings",
+        "A network cable standard",
+        "A programming language commonly used to add behaviour to web pages",
+        "A database management system"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a markup language for defining page headings, which is a different web concept. The question concerns JavaScript, so this mismatch makes the choice unsuitable.",
+        "This describes a network cable standard, which is a different web concept. The question concerns JavaScript, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains JavaScript.",
+        "This describes a database management system, which is a different web concept. The question concerns JavaScript, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes HTTP?",
+      "options": [
+        "A programming language for browser styling",
+        "A file compression algorithm",
+        "A hardware interface for displays",
+        "An application protocol used for web communication"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a programming language for browser styling, which is a different web concept. The question concerns HTTP, so this mismatch makes the choice unsuitable.",
+        "This describes a file compression algorithm, which is a different web concept. The question concerns HTTP, so this mismatch makes the choice unsuitable.",
+        "This describes a hardware interface for displays, which is a different web concept. The question concerns HTTP, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains HTTP."
+      ]
+    },
+    {
+      "question": "Which statement best describes HTTPS?",
+      "options": [
+        "HTTP communication protected using TLS",
+        "A version of HTML with extra tags",
+        "A database backup format",
+        "A browser extension language"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains HTTPS.",
+        "This describes a version of HTML with extra tags, which is a different web concept. The question concerns HTTPS, so this mismatch makes the choice unsuitable.",
+        "This describes a database backup format, which is a different web concept. The question concerns HTTPS, so this mismatch makes the choice unsuitable.",
+        "This describes a browser extension language, which is a different web concept. The question concerns HTTPS, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes URL?",
+      "options": [
+        "A style rule applied to a page element",
+        "An address identifying a resource on a network",
+        "A unique password for a web server",
+        "A data type for storing a colour"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a style rule applied to a page element, which is a different web concept. The question concerns URL, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains URL.",
+        "This describes a unique password for a web server, which is a different web concept. The question concerns URL, so this mismatch makes the choice unsuitable.",
+        "This describes a data type for storing a colour, which is a different web concept. The question concerns URL, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DNS?",
+      "options": [
+        "A system for encrypting local files",
+        "A language used to style document layouts",
+        "A system that maps domain names to network addresses",
+        "A protocol that stores browser history"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a system for encrypting local files, which is a different web concept. The question concerns DNS, so this mismatch makes the choice unsuitable.",
+        "This describes a language used to style document layouts, which is a different web concept. The question concerns DNS, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DNS.",
+        "This describes a protocol that stores browser history, which is a different web concept. The question concerns DNS, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes web server?",
+      "options": [
+        "A browser feature that edits local images",
+        "A database row used for one visitor",
+        "A stylesheet that defines page colours",
+        "Software or a computer that responds to web requests"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a browser feature that edits local images, which is a different web concept. The question concerns web server, so this mismatch makes the choice unsuitable.",
+        "This describes a database row used for one visitor, which is a different web concept. The question concerns web server, so this mismatch makes the choice unsuitable.",
+        "This describes a stylesheet that defines page colours, which is a different web concept. The question concerns web server, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains web server."
+      ]
+    },
+    {
+      "question": "Which statement best describes web browser?",
+      "options": [
+        "Client software that requests and renders web resources",
+        "A server process that assigns domain names",
+        "A programming language for page layout",
+        "A service that stores DNS records only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains web browser.",
+        "This describes a server process that assigns domain names, which is a different web concept. The question concerns web browser, so this mismatch makes the choice unsuitable.",
+        "This describes a programming language for page layout, which is a different web concept. The question concerns web browser, so this mismatch makes the choice unsuitable.",
+        "This describes a service that stores DNS records only, which is a different web concept. The question concerns web browser, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes HTML element?",
+      "options": [
+        "A network connection between two routers",
+        "A document component identified by markup",
+        "A compiled instruction in a database",
+        "A browser setting for font size"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a network connection between two routers, which is a different web concept. The question concerns HTML element, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains HTML element.",
+        "This describes a compiled instruction in a database, which is a different web concept. The question concerns HTML element, so this mismatch makes the choice unsuitable.",
+        "This describes a browser setting for font size, which is a different web concept. The question concerns HTML element, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes HTML attribute?",
+      "options": [
+        "A separate server required for every tag",
+        "A CSS file stored in a database",
+        "Additional information specified on an element",
+        "A browser history entry"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a separate server required for every tag, which is a different web concept. The question concerns HTML attribute, so this mismatch makes the choice unsuitable.",
+        "This describes a CSS file stored in a database, which is a different web concept. The question concerns HTML attribute, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains HTML attribute.",
+        "This describes a browser history entry, which is a different web concept. The question concerns HTML attribute, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes semantic HTML?",
+      "options": [
+        "Markup that uses only visual styling",
+        "Markup that hides all page content",
+        "Markup that runs database queries",
+        "Markup whose elements communicate the meaning of content"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes markup that uses only visual styling, which is a different web concept. The question concerns semantic HTML, so this mismatch makes the choice unsuitable.",
+        "This describes markup that hides all page content, which is a different web concept. The question concerns semantic HTML, so this mismatch makes the choice unsuitable.",
+        "This describes markup that runs database queries, which is a different web concept. The question concerns semantic HTML, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains semantic HTML."
+      ]
+    },
+    {
+      "question": "Which statement best describes responsive design?",
+      "options": [
+        "Design that adapts a layout to different screen sizes",
+        "Design that always uses one fixed pixel width",
+        "Design that removes content on mobile devices",
+        "Design that works only without a browser"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains responsive design.",
+        "This describes design that always uses one fixed pixel width, which is a different web concept. The question concerns responsive design, so this mismatch makes the choice unsuitable.",
+        "This describes design that removes content on mobile devices, which is a different web concept. The question concerns responsive design, so this mismatch makes the choice unsuitable.",
+        "This describes design that works only without a browser, which is a different web concept. The question concerns responsive design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes CSS selector?",
+      "options": [
+        "A tool that selects a web hosting provider",
+        "A pattern that identifies elements for styling",
+        "A command that removes HTML from a server",
+        "A method for choosing database indexes"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a tool that selects a web hosting provider, which is a different web concept. The question concerns CSS selector, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains CSS selector.",
+        "This describes a command that removes HTML from a server, which is a different web concept. The question concerns CSS selector, so this mismatch makes the choice unsuitable.",
+        "This describes a method for choosing database indexes, which is a different web concept. The question concerns CSS selector, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DOM?",
+      "options": [
+        "A server-side encryption standard",
+        "A domain name registration system",
+        "A structured object representation of a web document",
+        "A stylesheet file format"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a server-side encryption standard, which is a different web concept. The question concerns DOM, so this mismatch makes the choice unsuitable.",
+        "This describes a domain name registration system, which is a different web concept. The question concerns DOM, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DOM.",
+        "This describes a stylesheet file format, which is a different web concept. The question concerns DOM, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes client-side validation?",
+      "options": [
+        "A guarantee that server data is always valid",
+        "A method for hiding all form fields",
+        "A database backup performed by the browser",
+        "Checks performed in the user’s browser before submission"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a guarantee that server data is always valid, which is a different web concept. The question concerns client-side validation, so this mismatch makes the choice unsuitable.",
+        "This describes a method for hiding all form fields, which is a different web concept. The question concerns client-side validation, so this mismatch makes the choice unsuitable.",
+        "This describes a database backup performed by the browser, which is a different web concept. The question concerns client-side validation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains client-side validation."
+      ]
+    },
+    {
+      "question": "Which statement best describes server-side validation?",
+      "options": [
+        "Checks performed by the server on received data",
+        "A visual effect that highlights invalid text only",
+        "A browser cache control directive",
+        "A domain name lookup performed by CSS"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains server-side validation.",
+        "This describes a visual effect that highlights invalid text only, which is a different web concept. The question concerns server-side validation, so this mismatch makes the choice unsuitable.",
+        "This describes a browser cache control directive, which is a different web concept. The question concerns server-side validation, so this mismatch makes the choice unsuitable.",
+        "This describes a domain name lookup performed by CSS, which is a different web concept. The question concerns server-side validation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cookie?",
+      "options": [
+        "A program that compiles HTML into CSS",
+        "A small piece of data stored by a browser for a site",
+        "A database table containing every web page",
+        "A network packet that always contains a password"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a program that compiles HTML into CSS, which is a different web concept. The question concerns cookie, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cookie.",
+        "This describes a database table containing every web page, which is a different web concept. The question concerns cookie, so this mismatch makes the choice unsuitable.",
+        "This describes a network packet that always contains a password, which is a different web concept. The question concerns cookie, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes accessibility?",
+      "options": [
+        "Making a website available only to registered staff",
+        "Removing text alternatives from images",
+        "Designing web content so people with varied abilities can use it",
+        "Reducing every page to one colour"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes making a website available only to registered staff, which is a different web concept. The question concerns accessibility, so this mismatch makes the choice unsuitable.",
+        "This describes removing text alternatives from images, which is a different web concept. The question concerns accessibility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains accessibility.",
+        "This describes reducing every page to one colour, which is a different web concept. The question concerns accessibility, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how HTML, CSS, and JavaScript commonly work together in a web page.",
+      "marks": 10,
+      "model_answer": "HTML gives a page its structure and identifies content such as headings, links, and forms. CSS describes presentation, including layout and visual styles. JavaScript can respond to events and update page behaviour. A browser processes these resources together to present an interactive document. Clear separation of responsibilities can make a site easier to maintain."
+    },
+    {
+      "question": "Describe the steps that occur when a browser requests a page using a domain name.",
+      "marks": 10,
+      "model_answer": "The browser resolves the domain name through DNS to obtain a network address. It then makes a request to the relevant server using a web protocol such as HTTPS. The server processes the request and returns a response, often containing HTML and references to other resources. The browser reads those resources and renders the page. Exact details can vary with caching and application design."
+    },
+    {
+      "question": "Explain why responsive design and accessibility should be considered in web development.",
+      "marks": 10,
+      "model_answer": "Responsive design helps a layout remain usable across different screen sizes and devices. Accessibility considers how people with varied abilities interact with content, including keyboard use and assistive technologies. Developers can use meaningful structure, readable contrast, text alternatives, and flexible layouts. These practices improve access and usability for a broader range of users."
+    },
+    {
+      "question": "Distinguish client-side and server-side validation and explain why both may be useful.",
+      "marks": 10,
+      "model_answer": "Client-side validation runs in the browser and can give users quick feedback before they submit a form. Server-side validation checks data after it reaches the server and is necessary because browser checks can be bypassed. Both can improve the user experience and protect application logic. The server must treat received input as untrusted and validate it independently."
+    },
+    {
+      "question": "Describe the role of HTTP and HTTPS in web communication.",
+      "marks": 10,
+      "model_answer": "HTTP is an application protocol used for requests and responses between web clients and servers. HTTPS protects HTTP communication using TLS, helping provide confidentiality and integrity in transit and authentication of the server. HTTPS does not prove that a site’s content is truthful or safe, so users and developers still need other checks."
+    },
+    {
+      "question": "Explain what the DOM is and how a script can use it.",
+      "marks": 10,
+      "model_answer": "The Document Object Model is a structured object representation of a web document. Browser scripts can use it to find elements, read or change content, and respond to events. For example, a script may update a status message after a form action. Developers should keep the page usable and avoid relying only on visual changes to communicate important information."
+    }
+  ]
+}

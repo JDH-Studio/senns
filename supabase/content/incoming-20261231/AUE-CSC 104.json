@@ -1,0 +1,1016 @@
+{
+  "code": "AUE-CSC 104",
+  "title": "Computer Hardware",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes central processing unit?",
+      "options": [
+        "The component that executes instructions and controls processing",
+        "A device that displays output",
+        "A permanent storage medium for files",
+        "A network cable connector"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains central processing unit.",
+        "This describes a device that displays output, which is a different hardware concept. The question concerns central processing unit, so this mismatch makes the choice unsuitable.",
+        "This describes a permanent storage medium for files, which is a different hardware concept. The question concerns central processing unit, so this mismatch makes the choice unsuitable.",
+        "This describes a network cable connector, which is a different hardware concept. The question concerns central processing unit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes arithmetic logic unit?",
+      "options": [
+        "A device that stores files permanently",
+        "The CPU component that performs arithmetic and logical operations",
+        "A circuit that displays images only",
+        "A module that supplies electrical power"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a device that stores files permanently, which is a different hardware concept. The question concerns arithmetic logic unit, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains arithmetic logic unit.",
+        "This describes a circuit that displays images only, which is a different hardware concept. The question concerns arithmetic logic unit, so this mismatch makes the choice unsuitable.",
+        "This describes a module that supplies electrical power, which is a different hardware concept. The question concerns arithmetic logic unit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes control unit?",
+      "options": [
+        "A memory chip that stores user files",
+        "A port used to connect a keyboard",
+        "The CPU component that directs instruction execution and data movement",
+        "A unit that prints documents"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a memory chip that stores user files, which is a different hardware concept. The question concerns control unit, so this mismatch makes the choice unsuitable.",
+        "This describes a port used to connect a keyboard, which is a different hardware concept. The question concerns control unit, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains control unit.",
+        "This describes a unit that prints documents, which is a different hardware concept. The question concerns control unit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes register?",
+      "options": [
+        "A removable storage device",
+        "A cable carrying network traffic",
+        "A graphics display technology",
+        "A small, fast storage location inside the processor"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a removable storage device, which is a different hardware concept. The question concerns register, so this mismatch makes the choice unsuitable.",
+        "This describes a cable carrying network traffic, which is a different hardware concept. The question concerns register, so this mismatch makes the choice unsuitable.",
+        "This describes a graphics display technology, which is a different hardware concept. The question concerns register, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains register."
+      ]
+    },
+    {
+      "question": "Which statement best describes program counter?",
+      "options": [
+        "A register that indicates the address of the next instruction to fetch",
+        "A register that stores the last printed character",
+        "A counter measuring fan rotation",
+        "A memory region holding only pictures"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains program counter.",
+        "This describes a register that stores the last printed character, which is a different hardware concept. The question concerns program counter, so this mismatch makes the choice unsuitable.",
+        "This describes a counter measuring fan rotation, which is a different hardware concept. The question concerns program counter, so this mismatch makes the choice unsuitable.",
+        "This describes a memory region holding only pictures, which is a different hardware concept. The question concerns program counter, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes instruction register?",
+      "options": [
+        "A disk area storing the operating system permanently",
+        "A register holding the instruction currently being processed",
+        "A memory address for the first file",
+        "A keyboard buffer containing typed words"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a disk area storing the operating system permanently, which is a different hardware concept. The question concerns instruction register, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains instruction register.",
+        "This describes a memory address for the first file, which is a different hardware concept. The question concerns instruction register, so this mismatch makes the choice unsuitable.",
+        "This describes a keyboard buffer containing typed words, which is a different hardware concept. The question concerns instruction register, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes clock signal?",
+      "options": [
+        "A measure of storage capacity in bytes",
+        "A type of file permission",
+        "A timing signal used to coordinate operations in digital circuits",
+        "A way to cool the processor"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a measure of storage capacity in bytes, which is a different hardware concept. The question concerns clock signal, so this mismatch makes the choice unsuitable.",
+        "This describes a type of file permission, which is a different hardware concept. The question concerns clock signal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains clock signal.",
+        "This describes a way to cool the processor, which is a different hardware concept. The question concerns clock signal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes clock speed?",
+      "options": [
+        "The amount of memory installed",
+        "The number of files on a disk",
+        "The maximum monitor brightness",
+        "A rate describing clock cycles per unit time"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the amount of memory installed, which is a different hardware concept. The question concerns clock speed, so this mismatch makes the choice unsuitable.",
+        "This describes the number of files on a disk, which is a different hardware concept. The question concerns clock speed, so this mismatch makes the choice unsuitable.",
+        "This describes the maximum monitor brightness, which is a different hardware concept. The question concerns clock speed, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains clock speed."
+      ]
+    },
+    {
+      "question": "Which statement best describes motherboard?",
+      "options": [
+        "The main circuit board connecting system components",
+        "A portable drive used to back up files",
+        "A processor instruction set",
+        "A cooling fan attached to the case"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains motherboard.",
+        "This describes a portable drive used to back up files, which is a different hardware concept. The question concerns motherboard, so this mismatch makes the choice unsuitable.",
+        "This describes a processor instruction set, which is a different hardware concept. The question concerns motherboard, so this mismatch makes the choice unsuitable.",
+        "This describes a cooling fan attached to the case, which is a different hardware concept. The question concerns motherboard, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes system bus?",
+      "options": [
+        "A software program used for word processing",
+        "A communication pathway linking components",
+        "A storage device for system settings",
+        "A power switch on the case"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a software program used for word processing, which is a different hardware concept. The question concerns system bus, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains system bus.",
+        "This describes a storage device for system settings, which is a different hardware concept. The question concerns system bus, so this mismatch makes the choice unsuitable.",
+        "This describes a power switch on the case, which is a different hardware concept. The question concerns system bus, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes data bus?",
+      "options": [
+        "A pathway carrying addresses only",
+        "A pathway carrying control signals only",
+        "A pathway carrying data between components",
+        "A cooling channel for the CPU"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a pathway carrying addresses only, which is a different hardware concept. The question concerns data bus, so this mismatch makes the choice unsuitable.",
+        "This describes a pathway carrying control signals only, which is a different hardware concept. The question concerns data bus, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains data bus.",
+        "This describes a cooling channel for the CPU, which is a different hardware concept. The question concerns data bus, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes address bus?",
+      "options": [
+        "A pathway carrying text data to a display",
+        "A pathway carrying audio signals only",
+        "A cable used only for electrical power",
+        "A pathway carrying addresses that identify locations"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a pathway carrying text data to a display, which is a different hardware concept. The question concerns address bus, so this mismatch makes the choice unsuitable.",
+        "This describes a pathway carrying audio signals only, which is a different hardware concept. The question concerns address bus, so this mismatch makes the choice unsuitable.",
+        "This describes a cable used only for electrical power, which is a different hardware concept. The question concerns address bus, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains address bus."
+      ]
+    },
+    {
+      "question": "Which statement best describes control bus?",
+      "options": [
+        "A pathway carrying control and timing signals",
+        "A pathway used only for permanent storage",
+        "A collection of files on a hard drive",
+        "A connector for headphones"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains control bus.",
+        "This describes a pathway used only for permanent storage, which is a different hardware concept. The question concerns control bus, so this mismatch makes the choice unsuitable.",
+        "This describes a collection of files on a hard drive, which is a different hardware concept. The question concerns control bus, so this mismatch makes the choice unsuitable.",
+        "This describes a connector for headphones, which is a different hardware concept. The question concerns control bus, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes RAM?",
+      "options": [
+        "Nonvolatile storage for long-term files only",
+        "Volatile memory used for active data and instructions",
+        "A processor arithmetic unit",
+        "A network protocol for data transfer"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes nonvolatile storage for long-term files only, which is a different hardware concept. The question concerns RAM, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains RAM.",
+        "This describes a processor arithmetic unit, which is a different hardware concept. The question concerns RAM, so this mismatch makes the choice unsuitable.",
+        "This describes a network protocol for data transfer, which is a different hardware concept. The question concerns RAM, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ROM?",
+      "options": [
+        "Volatile working memory that clears when power is removed",
+        "A type of processor register only",
+        "Nonvolatile memory commonly holding firmware",
+        "A cable that connects a printer"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes volatile working memory that clears when power is removed, which is a different hardware concept. The question concerns ROM, so this mismatch makes the choice unsuitable.",
+        "This describes a type of processor register only, which is a different hardware concept. The question concerns ROM, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ROM.",
+        "This describes a cable that connects a printer, which is a different hardware concept. The question concerns ROM, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes volatile memory?",
+      "options": [
+        "Memory that retains contents without power",
+        "Memory that can only store read-only files",
+        "Memory that is outside the computer",
+        "Memory that generally loses stored contents without power"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes memory that retains contents without power, which is a different hardware concept. The question concerns volatile memory, so this mismatch makes the choice unsuitable.",
+        "This describes memory that can only store read-only files, which is a different hardware concept. The question concerns volatile memory, so this mismatch makes the choice unsuitable.",
+        "This describes memory that is outside the computer, which is a different hardware concept. The question concerns volatile memory, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains volatile memory."
+      ]
+    },
+    {
+      "question": "Which statement best describes nonvolatile memory?",
+      "options": [
+        "Memory that retains stored contents without power",
+        "Memory that loses every bit when power is removed",
+        "A memory location inside the ALU only",
+        "A signal used to synchronise processors"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains nonvolatile memory.",
+        "This describes memory that loses every bit when power is removed, which is a different hardware concept. The question concerns nonvolatile memory, so this mismatch makes the choice unsuitable.",
+        "This describes a memory location inside the ALU only, which is a different hardware concept. The question concerns nonvolatile memory, so this mismatch makes the choice unsuitable.",
+        "This describes a signal used to synchronise processors, which is a different hardware concept. The question concerns nonvolatile memory, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cache memory?",
+      "options": [
+        "A backup drive connected over a network",
+        "Small, fast memory that keeps data likely to be reused by the CPU",
+        "A register that stores the program counter only",
+        "A display buffer used only for printing"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a backup drive connected over a network, which is a different hardware concept. The question concerns cache memory, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cache memory.",
+        "This describes a register that stores the program counter only, which is a different hardware concept. The question concerns cache memory, so this mismatch makes the choice unsuitable.",
+        "This describes a display buffer used only for printing, which is a different hardware concept. The question concerns cache memory, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cache hit?",
+      "options": [
+        "A requested item is missing from all storage",
+        "A processor instruction is rejected",
+        "A requested item is found in the cache",
+        "A memory module loses power"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a requested item is missing from all storage, which is a different hardware concept. The question concerns cache hit, so this mismatch makes the choice unsuitable.",
+        "This describes a processor instruction is rejected, which is a different hardware concept. The question concerns cache hit, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cache hit.",
+        "This describes a memory module loses power, which is a different hardware concept. The question concerns cache hit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cache miss?",
+      "options": [
+        "A requested item is found in the cache",
+        "A file is deleted from permanent storage",
+        "A clock cycle is skipped",
+        "A requested item is not found in the cache"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a requested item is found in the cache, which is a different hardware concept. The question concerns cache miss, so this mismatch makes the choice unsuitable.",
+        "This describes a file is deleted from permanent storage, which is a different hardware concept. The question concerns cache miss, so this mismatch makes the choice unsuitable.",
+        "This describes a clock cycle is skipped, which is a different hardware concept. The question concerns cache miss, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cache miss."
+      ]
+    },
+    {
+      "question": "Which statement best describes secondary storage?",
+      "options": [
+        "Nonvolatile storage for long-term data and programs",
+        "A register used for current calculations",
+        "A short-term CPU cache",
+        "A bus carrying addresses"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains secondary storage.",
+        "This describes a register used for current calculations, which is a different hardware concept. The question concerns secondary storage, so this mismatch makes the choice unsuitable.",
+        "This describes a short-term CPU cache, which is a different hardware concept. The question concerns secondary storage, so this mismatch makes the choice unsuitable.",
+        "This describes a bus carrying addresses, which is a different hardware concept. The question concerns secondary storage, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes solid-state drive?",
+      "options": [
+        "Storage using a rotating magnetic disk only",
+        "Storage using flash memory and no spinning magnetic platters",
+        "A volatile memory module for active programs",
+        "A chip that executes arithmetic"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes storage using a rotating magnetic disk only, which is a different hardware concept. The question concerns solid-state drive, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains solid-state drive.",
+        "This describes a volatile memory module for active programs, which is a different hardware concept. The question concerns solid-state drive, so this mismatch makes the choice unsuitable.",
+        "This describes a chip that executes arithmetic, which is a different hardware concept. The question concerns solid-state drive, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes hard disk drive?",
+      "options": [
+        "Storage using only processor registers",
+        "A flash drive with no moving parts",
+        "Storage using rotating magnetic platters and read/write heads",
+        "A volatile cache inside the CPU"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes storage using only processor registers, which is a different hardware concept. The question concerns hard disk drive, so this mismatch makes the choice unsuitable.",
+        "This describes a flash drive with no moving parts, which is a different hardware concept. The question concerns hard disk drive, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains hard disk drive.",
+        "This describes a volatile cache inside the CPU, which is a different hardware concept. The question concerns hard disk drive, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes power supply unit?",
+      "options": [
+        "Hardware that stores the boot instructions",
+        "A component that processes graphics only",
+        "A controller that routes network packets",
+        "Hardware that supplies regulated electrical power to components"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes hardware that stores the boot instructions, which is a different hardware concept. The question concerns power supply unit, so this mismatch makes the choice unsuitable.",
+        "This describes a component that processes graphics only, which is a different hardware concept. The question concerns power supply unit, so this mismatch makes the choice unsuitable.",
+        "This describes a controller that routes network packets, which is a different hardware concept. The question concerns power supply unit, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains power supply unit."
+      ]
+    },
+    {
+      "question": "Which statement best describes heat sink?",
+      "options": [
+        "A component that transfers heat away from an electronic part",
+        "A device that stores backup files",
+        "A chip that interprets keyboard input",
+        "A cable that carries video data"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains heat sink.",
+        "This describes a device that stores backup files, which is a different hardware concept. The question concerns heat sink, so this mismatch makes the choice unsuitable.",
+        "This describes a chip that interprets keyboard input, which is a different hardware concept. The question concerns heat sink, so this mismatch makes the choice unsuitable.",
+        "This describes a cable that carries video data, which is a different hardware concept. The question concerns heat sink, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes fan?",
+      "options": [
+        "A memory device for firmware",
+        "A component that moves air to help remove heat",
+        "A processor register for data",
+        "A circuit that encrypts files"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a memory device for firmware, which is a different hardware concept. The question concerns fan, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains fan.",
+        "This describes a processor register for data, which is a different hardware concept. The question concerns fan, so this mismatch makes the choice unsuitable.",
+        "This describes a circuit that encrypts files, which is a different hardware concept. The question concerns fan, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes GPU?",
+      "options": [
+        "A device that stores the operating system permanently",
+        "A controller used only for network addresses",
+        "A processor designed to handle graphics and parallel workloads",
+        "A type of mechanical storage"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a device that stores the operating system permanently, which is a different hardware concept. The question concerns GPU, so this mismatch makes the choice unsuitable.",
+        "This describes a controller used only for network addresses, which is a different hardware concept. The question concerns GPU, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains GPU.",
+        "This describes a type of mechanical storage, which is a different hardware concept. The question concerns GPU, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes network interface controller?",
+      "options": [
+        "Hardware that converts AC power to DC",
+        "A device that displays images",
+        "A memory chip that stores firmware",
+        "Hardware that connects a computer to a network"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes hardware that converts AC power to DC, which is a different hardware concept. The question concerns network interface controller, so this mismatch makes the choice unsuitable.",
+        "This describes a device that displays images, which is a different hardware concept. The question concerns network interface controller, so this mismatch makes the choice unsuitable.",
+        "This describes a memory chip that stores firmware, which is a different hardware concept. The question concerns network interface controller, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains network interface controller."
+      ]
+    },
+    {
+      "question": "Which statement best describes input device?",
+      "options": [
+        "Hardware used to send data or commands to a computer",
+        "Hardware that presents results from a computer",
+        "Hardware used only for long-term storage",
+        "A circuit that executes instructions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains input device.",
+        "This describes hardware that presents results from a computer, which is a different hardware concept. The question concerns input device, so this mismatch makes the choice unsuitable.",
+        "This describes hardware used only for long-term storage, which is a different hardware concept. The question concerns input device, so this mismatch makes the choice unsuitable.",
+        "This describes a circuit that executes instructions, which is a different hardware concept. The question concerns input device, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes output device?",
+      "options": [
+        "Hardware that enters commands only",
+        "Hardware that presents information from a computer",
+        "A chip that stores active program data",
+        "A cable that connects two processors"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes hardware that enters commands only, which is a different hardware concept. The question concerns output device, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains output device.",
+        "This describes a chip that stores active program data, which is a different hardware concept. The question concerns output device, so this mismatch makes the choice unsuitable.",
+        "This describes a cable that connects two processors, which is a different hardware concept. The question concerns output device, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes peripheral?",
+      "options": [
+        "A CPU instruction stored in a register",
+        "A permanent file inside ROM",
+        "A device connected to a computer to provide additional functions",
+        "A value used in an arithmetic operation"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a CPU instruction stored in a register, which is a different hardware concept. The question concerns peripheral, so this mismatch makes the choice unsuitable.",
+        "This describes a permanent file inside ROM, which is a different hardware concept. The question concerns peripheral, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains peripheral.",
+        "This describes a value used in an arithmetic operation, which is a different hardware concept. The question concerns peripheral, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes firmware?",
+      "options": [
+        "A user document saved to a hard drive",
+        "A temporary value held only in the ALU",
+        "A browser page displayed on a monitor",
+        "Software stored in hardware memory to control low-level operations"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a user document saved to a hard drive, which is a different hardware concept. The question concerns firmware, so this mismatch makes the choice unsuitable.",
+        "This describes a temporary value held only in the ALU, which is a different hardware concept. The question concerns firmware, so this mismatch makes the choice unsuitable.",
+        "This describes a browser page displayed on a monitor, which is a different hardware concept. The question concerns firmware, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains firmware."
+      ]
+    },
+    {
+      "question": "Which statement best describes BIOS or UEFI?",
+      "options": [
+        "Firmware that helps initialise hardware and start the boot process",
+        "A word processor used to edit documents",
+        "A type of network switch",
+        "A memory module for running applications"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains BIOS or UEFI.",
+        "This describes a word processor used to edit documents, which is a different hardware concept. The question concerns BIOS or UEFI, so this mismatch makes the choice unsuitable.",
+        "This describes a type of network switch, which is a different hardware concept. The question concerns BIOS or UEFI, so this mismatch makes the choice unsuitable.",
+        "This describes a memory module for running applications, which is a different hardware concept. The question concerns BIOS or UEFI, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes boot process?",
+      "options": [
+        "The process of saving a file to a USB drive",
+        "The sequence that starts a computer and loads an operating system",
+        "The process of cooling the CPU after shutdown",
+        "The method for printing a document"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the process of saving a file to a USB drive, which is a different hardware concept. The question concerns boot process, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains boot process.",
+        "This describes the process of cooling the CPU after shutdown, which is a different hardware concept. The question concerns boot process, so this mismatch makes the choice unsuitable.",
+        "This describes the method for printing a document, which is a different hardware concept. The question concerns boot process, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes POST?",
+      "options": [
+        "A command that permanently formats every disk",
+        "A protocol for transferring web pages",
+        "A startup check that tests or initialises hardware",
+        "A program that edits system photos"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a command that permanently formats every disk, which is a different hardware concept. The question concerns POST, so this mismatch makes the choice unsuitable.",
+        "This describes a protocol for transferring web pages, which is a different hardware concept. The question concerns POST, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains POST.",
+        "This describes a program that edits system photos, which is a different hardware concept. The question concerns POST, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes device driver?",
+      "options": [
+        "A physical cable connecting two devices",
+        "A permanent storage chip for firmware",
+        "A processor component that controls arithmetic",
+        "Software enabling an operating system to communicate with hardware"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a physical cable connecting two devices, which is a different hardware concept. The question concerns device driver, so this mismatch makes the choice unsuitable.",
+        "This describes a permanent storage chip for firmware, which is a different hardware concept. The question concerns device driver, so this mismatch makes the choice unsuitable.",
+        "This describes a processor component that controls arithmetic, which is a different hardware concept. The question concerns device driver, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains device driver."
+      ]
+    },
+    {
+      "question": "Which statement best describes port?",
+      "options": [
+        "A connection point or interface for attaching a device",
+        "A program that stores user passwords",
+        "A measure of CPU temperature",
+        "A file system for removable media"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains port.",
+        "This describes a program that stores user passwords, which is a different hardware concept. The question concerns port, so this mismatch makes the choice unsuitable.",
+        "This describes a measure of CPU temperature, which is a different hardware concept. The question concerns port, so this mismatch makes the choice unsuitable.",
+        "This describes a file system for removable media, which is a different hardware concept. The question concerns port, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes USB?",
+      "options": [
+        "A processor architecture for graphics only",
+        "A common interface standard for connecting peripherals and transferring data",
+        "A type of cache replacement algorithm",
+        "A storage format limited to magnetic disks"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a processor architecture for graphics only, which is a different hardware concept. The question concerns USB, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains USB.",
+        "This describes a type of cache replacement algorithm, which is a different hardware concept. The question concerns USB, so this mismatch makes the choice unsuitable.",
+        "This describes a storage format limited to magnetic disks, which is a different hardware concept. The question concerns USB, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes HDMI?",
+      "options": [
+        "A memory technology used for main RAM",
+        "A power supply connector only",
+        "An interface commonly carrying digital audio and video",
+        "A processor instruction format"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a memory technology used for main RAM, which is a different hardware concept. The question concerns HDMI, so this mismatch makes the choice unsuitable.",
+        "This describes a power supply connector only, which is a different hardware concept. The question concerns HDMI, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains HDMI.",
+        "This describes a processor instruction format, which is a different hardware concept. The question concerns HDMI, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes PCI Express?",
+      "options": [
+        "A file system for optical discs",
+        "A keyboard communication protocol only",
+        "A type of volatile memory cell",
+        "A high-speed expansion interface used to connect components"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a file system for optical discs, which is a different hardware concept. The question concerns PCI Express, so this mismatch makes the choice unsuitable.",
+        "This describes a keyboard communication protocol only, which is a different hardware concept. The question concerns PCI Express, so this mismatch makes the choice unsuitable.",
+        "This describes a type of volatile memory cell, which is a different hardware concept. The question concerns PCI Express, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains PCI Express."
+      ]
+    },
+    {
+      "question": "Which statement best describes expansion card?",
+      "options": [
+        "A circuit board added to provide or extend system functions",
+        "A software patch that changes a document",
+        "A permanent file stored in firmware",
+        "A tool used to clean a processor"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains expansion card.",
+        "This describes a software patch that changes a document, which is a different hardware concept. The question concerns expansion card, so this mismatch makes the choice unsuitable.",
+        "This describes a permanent file stored in firmware, which is a different hardware concept. The question concerns expansion card, so this mismatch makes the choice unsuitable.",
+        "This describes a tool used to clean a processor, which is a different hardware concept. The question concerns expansion card, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes integrated circuit?",
+      "options": [
+        "A group of programs installed on a computer",
+        "A set of electronic components fabricated on a semiconductor chip",
+        "A bundle of cables in a case",
+        "A file containing circuit diagrams only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a group of programs installed on a computer, which is a different hardware concept. The question concerns integrated circuit, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains integrated circuit.",
+        "This describes a bundle of cables in a case, which is a different hardware concept. The question concerns integrated circuit, so this mismatch makes the choice unsuitable.",
+        "This describes a file containing circuit diagrams only, which is a different hardware concept. The question concerns integrated circuit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes transistor?",
+      "options": [
+        "A storage device for user documents",
+        "A cooling device for a laptop",
+        "An electronic component that can switch or amplify signals",
+        "A connector used for network cables"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a storage device for user documents, which is a different hardware concept. The question concerns transistor, so this mismatch makes the choice unsuitable.",
+        "This describes a cooling device for a laptop, which is a different hardware concept. The question concerns transistor, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains transistor.",
+        "This describes a connector used for network cables, which is a different hardware concept. The question concerns transistor, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes binary representation?",
+      "options": [
+        "Representing all information only with decimal digits",
+        "A method for cooling digital circuits",
+        "A system for naming computer ports",
+        "Representing information using two-valued digits"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes representing all information only with decimal digits, which is a different hardware concept. The question concerns binary representation, so this mismatch makes the choice unsuitable.",
+        "This describes a method for cooling digital circuits, which is a different hardware concept. The question concerns binary representation, so this mismatch makes the choice unsuitable.",
+        "This describes a system for naming computer ports, which is a different hardware concept. The question concerns binary representation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains binary representation."
+      ]
+    },
+    {
+      "question": "Which statement best describes bit?",
+      "options": [
+        "A binary digit, the basic unit of digital information",
+        "A group of eight bytes",
+        "A physical memory module",
+        "A processor clock cycle"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains bit.",
+        "This describes a group of eight bytes, which is a different hardware concept. The question concerns bit, so this mismatch makes the choice unsuitable.",
+        "This describes a physical memory module, which is a different hardware concept. The question concerns bit, so this mismatch makes the choice unsuitable.",
+        "This describes a processor clock cycle, which is a different hardware concept. The question concerns bit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes byte?",
+      "options": [
+        "A single binary digit only",
+        "A common unit of digital storage consisting of eight bits",
+        "A group of eight processors",
+        "A network cable standard"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a single binary digit only, which is a different hardware concept. The question concerns byte, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains byte.",
+        "This describes a group of eight processors, which is a different hardware concept. The question concerns byte, so this mismatch makes the choice unsuitable.",
+        "This describes a network cable standard, which is a different hardware concept. The question concerns byte, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes word size?",
+      "options": [
+        "The length of a text document",
+        "The physical size of a memory chip",
+        "The number of bits a processor handles as a natural unit",
+        "The number of programs in RAM"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the length of a text document, which is a different hardware concept. The question concerns word size, so this mismatch makes the choice unsuitable.",
+        "This describes the physical size of a memory chip, which is a different hardware concept. The question concerns word size, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains word size.",
+        "This describes the number of programs in RAM, which is a different hardware concept. The question concerns word size, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes two’s complement?",
+      "options": [
+        "A method for storing decimal fractions in text",
+        "A circuit that converts video to audio",
+        "A memory technology for firmware",
+        "A common binary representation for signed integers"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a method for storing decimal fractions in text, which is a different hardware concept. The question concerns two’s complement, so this mismatch makes the choice unsuitable.",
+        "This describes a circuit that converts video to audio, which is a different hardware concept. The question concerns two’s complement, so this mismatch makes the choice unsuitable.",
+        "This describes a memory technology for firmware, which is a different hardware concept. The question concerns two’s complement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains two’s complement."
+      ]
+    },
+    {
+      "question": "Which statement best describes parity bit?",
+      "options": [
+        "An added bit used for simple error detection",
+        "A bit that stores a processor address",
+        "A signal that increases clock speed",
+        "A byte used only for graphics"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains parity bit.",
+        "This describes a bit that stores a processor address, which is a different hardware concept. The question concerns parity bit, so this mismatch makes the choice unsuitable.",
+        "This describes a signal that increases clock speed, which is a different hardware concept. The question concerns parity bit, so this mismatch makes the choice unsuitable.",
+        "This describes a byte used only for graphics, which is a different hardware concept. The question concerns parity bit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes error-correcting code?",
+      "options": [
+        "A file format for source code",
+        "A coding method that can detect and correct some data errors",
+        "A circuit that performs floating-point division",
+        "A cache policy that removes old entries"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a file format for source code, which is a different hardware concept. The question concerns error-correcting code, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains error-correcting code.",
+        "This describes a circuit that performs floating-point division, which is a different hardware concept. The question concerns error-correcting code, so this mismatch makes the choice unsuitable.",
+        "This describes a cache policy that removes old entries, which is a different hardware concept. The question concerns error-correcting code, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes interrupt?",
+      "options": [
+        "A permanent shutdown of the CPU",
+        "A memory cell that stores a file name",
+        "A signal that requests processor attention for an event",
+        "A bus that carries only addresses"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a permanent shutdown of the CPU, which is a different hardware concept. The question concerns interrupt, so this mismatch makes the choice unsuitable.",
+        "This describes a memory cell that stores a file name, which is a different hardware concept. The question concerns interrupt, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains interrupt.",
+        "This describes a bus that carries only addresses, which is a different hardware concept. The question concerns interrupt, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes direct memory access?",
+      "options": [
+        "A process where the CPU copies every bit itself",
+        "A type of processor cache",
+        "A method for naming memory locations",
+        "A method allowing a device to transfer data to or from memory with limited CPU involvement"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a process where the CPU copies every bit itself, which is a different hardware concept. The question concerns direct memory access, so this mismatch makes the choice unsuitable.",
+        "This describes a type of processor cache, which is a different hardware concept. The question concerns direct memory access, so this mismatch makes the choice unsuitable.",
+        "This describes a method for naming memory locations, which is a different hardware concept. The question concerns direct memory access, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains direct memory access."
+      ]
+    },
+    {
+      "question": "Which statement best describes memory hierarchy?",
+      "options": [
+        "An organisation of storage levels with different speed, size, and cost",
+        "A list of files sorted by date",
+        "A collection of processors with identical speed",
+        "A table of keyboard shortcuts"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains memory hierarchy.",
+        "This describes a list of files sorted by date, which is a different hardware concept. The question concerns memory hierarchy, so this mismatch makes the choice unsuitable.",
+        "This describes a collection of processors with identical speed, which is a different hardware concept. The question concerns memory hierarchy, so this mismatch makes the choice unsuitable.",
+        "This describes a table of keyboard shortcuts, which is a different hardware concept. The question concerns memory hierarchy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes virtual memory?",
+      "options": [
+        "A cache located inside every CPU core",
+        "A system that uses storage to extend the apparent memory available to programs",
+        "A type of read-only firmware",
+        "A method for increasing monitor resolution"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a cache located inside every CPU core, which is a different hardware concept. The question concerns virtual memory, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains virtual memory.",
+        "This describes a type of read-only firmware, which is a different hardware concept. The question concerns virtual memory, so this mismatch makes the choice unsuitable.",
+        "This describes a method for increasing monitor resolution, which is a different hardware concept. The question concerns virtual memory, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes motherboard chipset?",
+      "options": [
+        "A set of application files stored on disk",
+        "A graphics program used for video editing",
+        "Logic that helps coordinate communication among platform components",
+        "A power cable connected to a monitor"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a set of application files stored on disk, which is a different hardware concept. The question concerns motherboard chipset, so this mismatch makes the choice unsuitable.",
+        "This describes a graphics program used for video editing, which is a different hardware concept. The question concerns motherboard chipset, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains motherboard chipset.",
+        "This describes a power cable connected to a monitor, which is a different hardware concept. The question concerns motherboard chipset, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes form factor?",
+      "options": [
+        "A method for measuring processor speed",
+        "A type of program instruction",
+        "A file compression ratio",
+        "A standard describing physical dimensions and layout compatibility"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a method for measuring processor speed, which is a different hardware concept. The question concerns form factor, so this mismatch makes the choice unsuitable.",
+        "This describes a type of program instruction, which is a different hardware concept. The question concerns form factor, so this mismatch makes the choice unsuitable.",
+        "This describes a file compression ratio, which is a different hardware concept. The question concerns form factor, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains form factor."
+      ]
+    },
+    {
+      "question": "Which statement best describes thermal throttling?",
+      "options": [
+        "Reducing performance to manage excessive temperature",
+        "Increasing voltage whenever the CPU is idle",
+        "Moving files into cache automatically",
+        "Turning off all memory protection"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains thermal throttling.",
+        "This describes increasing voltage whenever the CPU is idle, which is a different hardware concept. The question concerns thermal throttling, so this mismatch makes the choice unsuitable.",
+        "This describes moving files into cache automatically, which is a different hardware concept. The question concerns thermal throttling, so this mismatch makes the choice unsuitable.",
+        "This describes turning off all memory protection, which is a different hardware concept. The question concerns thermal throttling, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes electrostatic discharge?",
+      "options": [
+        "A normal data transfer between RAM and CPU",
+        "A transfer of static electricity that can damage components",
+        "A method for grounding a network address",
+        "A routine cache miss"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a normal data transfer between RAM and CPU, which is a different hardware concept. The question concerns electrostatic discharge, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains electrostatic discharge.",
+        "This describes a method for grounding a network address, which is a different hardware concept. The question concerns electrostatic discharge, so this mismatch makes the choice unsuitable.",
+        "This describes a routine cache miss, which is a different hardware concept. The question concerns electrostatic discharge, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes surge protector?",
+      "options": [
+        "A device that stores system backups",
+        "A circuit that increases CPU frequency",
+        "A device intended to limit voltage spikes reaching equipment",
+        "A method for cooling a hard disk"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a device that stores system backups, which is a different hardware concept. The question concerns surge protector, so this mismatch makes the choice unsuitable.",
+        "This describes a circuit that increases CPU frequency, which is a different hardware concept. The question concerns surge protector, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains surge protector.",
+        "This describes a method for cooling a hard disk, which is a different hardware concept. The question concerns surge protector, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes redundant power supply?",
+      "options": [
+        "A supply with extra storage capacity",
+        "A processor with duplicate instruction registers",
+        "A backup copy of system firmware",
+        "A setup with multiple supplies to improve power availability"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a supply with extra storage capacity, which is a different hardware concept. The question concerns redundant power supply, so this mismatch makes the choice unsuitable.",
+        "This describes a processor with duplicate instruction registers, which is a different hardware concept. The question concerns redundant power supply, so this mismatch makes the choice unsuitable.",
+        "This describes a backup copy of system firmware, which is a different hardware concept. The question concerns redundant power supply, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains redundant power supply."
+      ]
+    },
+    {
+      "question": "Which statement best describes hardware compatibility?",
+      "options": [
+        "The ability of components to work together under their standards and requirements",
+        "The ability of software to display a logo",
+        "The number of files a user can store",
+        "The speed of an internet connection"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains hardware compatibility.",
+        "This describes the ability of software to display a logo, which is a different hardware concept. The question concerns hardware compatibility, so this mismatch makes the choice unsuitable.",
+        "This describes the number of files a user can store, which is a different hardware concept. The question concerns hardware compatibility, so this mismatch makes the choice unsuitable.",
+        "This describes the speed of an internet connection, which is a different hardware concept. The question concerns hardware compatibility, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the roles of the CPU, RAM, and secondary storage while a program is running.",
+      "marks": 10,
+      "model_answer": "The CPU fetches and executes instructions and processes data. RAM holds active instructions and data for quick access while the system is operating, and it is generally volatile. Secondary storage retains programs and files when power is off. The operating system and program data are typically loaded from secondary storage into RAM for execution."
+    },
+    {
+      "question": "Explain how the memory hierarchy balances speed, capacity, and cost.",
+      "marks": 10,
+      "model_answer": "Registers and cache are small and fast, while main memory is larger but generally slower. Secondary storage offers much greater capacity and persistence but has higher access latency. A hierarchy keeps frequently needed data in faster levels and less frequently used data in larger levels. The design balances performance, capacity, and cost rather than making all storage equally fast."
+    },
+    {
+      "question": "Describe the purpose of firmware and the boot process.",
+      "marks": 10,
+      "model_answer": "Firmware provides low-level instructions stored in nonvolatile memory. During startup, firmware initialises or checks hardware, then locates a bootable device and starts the operating system loader. The operating system then establishes its services and prepares the computer for applications. Exact steps vary by system, but firmware plays an early role before the main operating system is running."
+    },
+    {
+      "question": "Compare volatile and nonvolatile memory with one example of each.",
+      "marks": 10,
+      "model_answer": "Volatile memory generally requires power to retain its contents; RAM is a common example used for active work. Nonvolatile memory retains contents without power; flash storage and ROM are examples. A computer uses different kinds for different purposes. The terms describe retention behaviour and do not alone indicate how fast or large a memory is."
+    },
+    {
+      "question": "Explain how buses support communication among computer components.",
+      "marks": 10,
+      "model_answer": "Buses provide pathways for communication among components. A data bus carries data, an address bus carries location information, and a control bus carries signals coordinating operations. Actual architectures may combine or organise these functions differently. Communication pathways allow the processor, memory, and devices to exchange information under system control."
+    },
+    {
+      "question": "State two safe practices when handling computer hardware and explain why they matter.",
+      "marks": 10,
+      "model_answer": "Power down and disconnect equipment before installing or removing components, following the device instructions. Use appropriate anti-static precautions, such as grounding yourself, because electrostatic discharge can damage electronics. Handle boards by their edges and avoid forcing connectors. These practices reduce risks to the hardware and the person doing the work."
+    }
+  ]
+}

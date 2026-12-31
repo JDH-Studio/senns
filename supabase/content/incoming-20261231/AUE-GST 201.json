@@ -1,0 +1,1016 @@
+{
+  "code": "AUE-GST 201",
+  "title": "Philosophy of Education",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "What is the central concern of philosophy of education?",
+      "options": [
+        "Examining the aims, meanings, and values of education",
+        "Recording attendance and examination scores only",
+        "Choosing classroom furniture and building colours",
+        "Preparing school meals and transport schedules"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is the central concern of philosophy.",
+        "This choice concerns recording attendance and examination scores only, which does not establish the point being asked. The question concerns What is the central concern of philosophy, so this mismatch makes the choice unsuitable.",
+        "This choice concerns choosing classroom furniture and building colours, which does not establish the point being asked. The question concerns What is the central concern of philosophy, so this mismatch makes the choice unsuitable.",
+        "This choice concerns preparing school meals and transport schedules, which does not establish the point being asked. The question concerns What is the central concern of philosophy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which question is primarily normative?",
+      "options": [
+        "How many pupils enrolled last year?",
+        "What aims should a school pursue?",
+        "What time does the school open?",
+        "Which room has the largest window?"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns how many pupils enrolled last year?, which does not establish the point being asked. The question concerns Which question is primarily normative, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which question is primarily normative.",
+        "This choice concerns what time does the school open?, which does not establish the point being asked. The question concerns Which question is primarily normative, so this mismatch makes the choice unsuitable.",
+        "This choice concerns which room has the largest window?, which does not establish the point being asked. The question concerns Which question is primarily normative, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "In education, epistemology mainly studies what?",
+      "options": [
+        "The design of school buildings",
+        "The legal ownership of school land",
+        "The nature and grounds of knowledge",
+        "The timing of school holidays"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns the design of school buildings, which does not establish the point being asked. The question concerns In education epistemology mainly studies what, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the legal ownership of school land, which does not establish the point being asked. The question concerns In education epistemology mainly studies what, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains In education epistemology mainly studies what.",
+        "This choice concerns the timing of school holidays, which does not establish the point being asked. The question concerns In education epistemology mainly studies what, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which issue belongs most directly to ethics in education?",
+      "options": [
+        "Whether a classroom has enough chairs",
+        "Whether a timetable uses coloured ink",
+        "Whether a noticeboard is near the door",
+        "Whether a teacher treats learners fairly"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns whether a classroom has enough chairs, which does not establish the point being asked. The question concerns Which issue belongs most directly to ethics, so this mismatch makes the choice unsuitable.",
+        "This choice concerns whether a timetable uses coloured ink, which does not establish the point being asked. The question concerns Which issue belongs most directly to ethics, so this mismatch makes the choice unsuitable.",
+        "This choice concerns whether a noticeboard is near the door, which does not establish the point being asked. The question concerns Which issue belongs most directly to ethics, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which issue belongs most directly to ethics."
+      ]
+    },
+    {
+      "question": "A teacher asks learners to give reasons for a claim. Which philosophical practice is shown?",
+      "options": [
+        "Critical examination of reasons",
+        "Memorising a claim without reflection",
+        "Avoiding questions about evidence",
+        "Replacing discussion with silent copying"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains A teacher asks learners to give reasons.",
+        "This choice concerns memorising a claim without reflection, which does not establish the point being asked. The question concerns A teacher asks learners to give reasons, so this mismatch makes the choice unsuitable.",
+        "This choice concerns avoiding questions about evidence, which does not establish the point being asked. The question concerns A teacher asks learners to give reasons, so this mismatch makes the choice unsuitable.",
+        "This choice concerns replacing discussion with silent copying, which does not establish the point being asked. The question concerns A teacher asks learners to give reasons, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does a philosophy of education help educators clarify?",
+      "options": [
+        "How to avoid making any educational choices",
+        "Why particular educational goals are worth pursuing",
+        "How to guarantee identical outcomes for everyone",
+        "How to replace all teaching with testing"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns how to avoid making any educational choices, which does not establish the point being asked. The question concerns What does a philosophy of education help, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does a philosophy of education help.",
+        "This choice concerns how to guarantee identical outcomes for everyone, which does not establish the point being asked. The question concerns What does a philosophy of education help, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how to replace all teaching with testing, which does not establish the point being asked. The question concerns What does a philosophy of education help, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes a value in education?",
+      "options": [
+        "A count of desks in a classroom",
+        "A record of a learner’s birth date",
+        "A belief about what is worthwhile or desirable",
+        "A measurement of a school wall"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a count of desks in a classroom, which does not establish the point being asked. The question concerns a value in education, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a record of a learner’s birth date, which does not establish the point being asked. The question concerns a value in education, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains a value in education.",
+        "This choice concerns a measurement of a school wall, which does not establish the point being asked. The question concerns a value in education, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should educational aims be examined critically?",
+      "options": [
+        "Aims make classroom decisions unnecessary",
+        "Aims prevent learners from asking questions",
+        "Aims always remain identical across communities",
+        "Aims influence what schools teach and reward"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns aims make classroom decisions unnecessary, which does not establish the point being asked. The question concerns Why should educational aims be examined critically, so this mismatch makes the choice unsuitable.",
+        "This choice concerns aims prevent learners from asking questions, which does not establish the point being asked. The question concerns Why should educational aims be examined critically, so this mismatch makes the choice unsuitable.",
+        "This choice concerns aims always remain identical across communities, which does not establish the point being asked. The question concerns Why should educational aims be examined critically, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should educational aims be examined critically."
+      ]
+    },
+    {
+      "question": "Which is an example of an educational aim?",
+      "options": [
+        "Developing learners’ ability to reason responsibly",
+        "Keeping every classroom door painted green",
+        "Starting every lesson at the same minute",
+        "Buying books without considering their use"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Which is an example of an educational.",
+        "This choice concerns keeping every classroom door painted green, which does not establish the point being asked. The question concerns Which is an example of an educational, so this mismatch makes the choice unsuitable.",
+        "This choice concerns starting every lesson at the same minute, which does not establish the point being asked. The question concerns Which is an example of an educational, so this mismatch makes the choice unsuitable.",
+        "This choice concerns buying books without considering their use, which does not establish the point being asked. The question concerns Which is an example of an educational, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a key difference between a fact claim and a value claim?",
+      "options": [
+        "A fact claim always expresses a personal preference",
+        "A value claim judges what ought to matter",
+        "A value claim can never be discussed rationally",
+        "A fact claim is always about future events"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a fact claim always expresses a personal preference, which does not establish the point being asked. The question concerns What is a key difference between a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a key difference between a.",
+        "This choice concerns a value claim can never be discussed rationally, which does not establish the point being asked. The question concerns What is a key difference between a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a fact claim is always about future events, which does not establish the point being asked. The question concerns What is a key difference between a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "A school debates whether discipline should focus on punishment or growth. What is being examined?",
+      "options": [
+        "The spelling of the school name",
+        "The number of windows in each class",
+        "The values and purposes behind discipline",
+        "The distance between two school gates"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns the spelling of the school name, which does not establish the point being asked. The question concerns A school debates whether discipline should focus, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the number of windows in each class, which does not establish the point being asked. The question concerns A school debates whether discipline should focus, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains A school debates whether discipline should focus.",
+        "This choice concerns the distance between two school gates, which does not establish the point being asked. The question concerns A school debates whether discipline should focus, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which question best invites philosophical inquiry about teaching?",
+      "options": [
+        "How many chalk pieces remain in the store?",
+        "Which teacher arrived first this morning?",
+        "Where is the nearest stationery shop?",
+        "What makes a teaching method educationally good?"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns how many chalk pieces remain in the store?, which does not establish the point being asked. The question concerns Which question best invites philosophical inquiry about, so this mismatch makes the choice unsuitable.",
+        "This choice concerns which teacher arrived first this morning?, which does not establish the point being asked. The question concerns Which question best invites philosophical inquiry about, so this mismatch makes the choice unsuitable.",
+        "This choice concerns where is the nearest stationery shop?, which does not establish the point being asked. The question concerns Which question best invites philosophical inquiry about, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which question best invites philosophical inquiry about."
+      ]
+    },
+    {
+      "question": "What does it mean to justify an educational belief?",
+      "options": [
+        "To support it with relevant reasons and evidence",
+        "To repeat it loudly until others agree",
+        "To treat it as correct because it is familiar",
+        "To avoid explaining it to affected learners"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What does it mean to justify an.",
+        "This choice concerns to repeat it loudly until others agree, which does not establish the point being asked. The question concerns What does it mean to justify an, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to treat it as correct because it is familiar, which does not establish the point being asked. The question concerns What does it mean to justify an, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to avoid explaining it to affected learners, which does not establish the point being asked. The question concerns What does it mean to justify an, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which habit supports careful philosophical discussion?",
+      "options": [
+        "Interrupting whenever a different view appears",
+        "Listening to an opposing reason before replying",
+        "Changing the topic when evidence is requested",
+        "Mocking a speaker instead of assessing claims"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns interrupting whenever a different view appears, which does not establish the point being asked. The question concerns Which habit supports careful philosophical discussion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which habit supports careful philosophical discussion.",
+        "This choice concerns changing the topic when evidence is requested, which does not establish the point being asked. The question concerns Which habit supports careful philosophical discussion, so this mismatch makes the choice unsuitable.",
+        "This choice concerns mocking a speaker instead of assessing claims, which does not establish the point being asked. The question concerns Which habit supports careful philosophical discussion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why is conceptual clarification useful in education?",
+      "options": [
+        "It makes every disagreement disappear permanently",
+        "It removes the need to consider evidence",
+        "It reduces confusion about important terms",
+        "It ensures all learners reach the same opinion"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns it makes every disagreement disappear permanently, which does not establish the point being asked. The question concerns Why is conceptual clarification useful in education, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it removes the need to consider evidence, which does not establish the point being asked. The question concerns Why is conceptual clarification useful in education, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why is conceptual clarification useful in education.",
+        "This choice concerns it ensures all learners reach the same opinion, which does not establish the point being asked. The question concerns Why is conceptual clarification useful in education, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which example shows a conceptual question?",
+      "options": [
+        "How many teachers are on duty today?",
+        "When will the next bus leave campus?",
+        "Which shop sells exercise books nearby?",
+        "What do we mean by being educated?"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns how many teachers are on duty today?, which does not establish the point being asked. The question concerns Which example shows a conceptual question, so this mismatch makes the choice unsuitable.",
+        "This choice concerns when will the next bus leave campus?, which does not establish the point being asked. The question concerns Which example shows a conceptual question, so this mismatch makes the choice unsuitable.",
+        "This choice concerns which shop sells exercise books nearby?, which does not establish the point being asked. The question concerns Which example shows a conceptual question, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which example shows a conceptual question."
+      ]
+    },
+    {
+      "question": "What is a reasonable response when two educational values conflict?",
+      "options": [
+        "Compare their reasons and likely consequences",
+        "Assume the louder person must be correct",
+        "Ignore both values and make no decision",
+        "Choose whichever option is easiest to explain"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a reasonable response when two.",
+        "This choice concerns assume the louder person must be correct, which does not establish the point being asked. The question concerns What is a reasonable response when two, so this mismatch makes the choice unsuitable.",
+        "This choice concerns ignore both values and make no decision, which does not establish the point being asked. The question concerns What is a reasonable response when two, so this mismatch makes the choice unsuitable.",
+        "This choice concerns choose whichever option is easiest to explain, which does not establish the point being asked. The question concerns What is a reasonable response when two, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which practice best supports intellectual humility?",
+      "options": [
+        "Claiming certainty before hearing the question",
+        "Admitting when new reasons change your view",
+        "Rejecting every criticism as disrespectful",
+        "Treating personal experience as conclusive proof"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns claiming certainty before hearing the question, which does not establish the point being asked. The question concerns Which practice best supports intellectual humility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which practice best supports intellectual humility.",
+        "This choice concerns rejecting every criticism as disrespectful, which does not establish the point being asked. The question concerns Which practice best supports intellectual humility, so this mismatch makes the choice unsuitable.",
+        "This choice concerns treating personal experience as conclusive proof, which does not establish the point being asked. The question concerns Which practice best supports intellectual humility, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "How can philosophical reflection help a teacher?",
+      "options": [
+        "It guarantees that no learner will struggle",
+        "It replaces subject knowledge and lesson preparation",
+        "It can reveal assumptions behind classroom choices",
+        "It makes school rules unnecessary in every case"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns it guarantees that no learner will struggle, which does not establish the point being asked. The question concerns How can philosophical reflection help a teacher, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it replaces subject knowledge and lesson preparation, which does not establish the point being asked. The question concerns How can philosophical reflection help a teacher, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains How can philosophical reflection help a teacher.",
+        "This choice concerns it makes school rules unnecessary in every case, which does not establish the point being asked. The question concerns How can philosophical reflection help a teacher, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which claim is most clearly descriptive?",
+      "options": [
+        "The class should reward curiosity more often",
+        "Every learner deserves respectful treatment",
+        "Schools ought to teach civic responsibility",
+        "The class has thirty learners enrolled"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns the class should reward curiosity more often, which does not establish the point being asked. The question concerns Which claim is most clearly descriptive, so this mismatch makes the choice unsuitable.",
+        "This choice concerns every learner deserves respectful treatment, which does not establish the point being asked. The question concerns Which claim is most clearly descriptive, so this mismatch makes the choice unsuitable.",
+        "This choice concerns schools ought to teach civic responsibility, which does not establish the point being asked. The question concerns Which claim is most clearly descriptive, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which claim is most clearly descriptive."
+      ]
+    },
+    {
+      "question": "Which claim is most clearly prescriptive?",
+      "options": [
+        "Teachers should explain rules consistently",
+        "The lesson began at nine this morning",
+        "The register contains thirty names",
+        "The school has four science rooms"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Which claim is most clearly prescriptive.",
+        "This choice concerns the lesson began at nine this morning, which does not establish the point being asked. The question concerns Which claim is most clearly prescriptive, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the register contains thirty names, which does not establish the point being asked. The question concerns Which claim is most clearly prescriptive, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the school has four science rooms, which does not establish the point being asked. The question concerns Which claim is most clearly prescriptive, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a premise in an argument?",
+      "options": [
+        "A question asked after an argument ends",
+        "A reason offered in support of a conclusion",
+        "A feeling that replaces support for a claim",
+        "A conclusion copied without any explanation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a question asked after an argument ends, which does not establish the point being asked. The question concerns What is a premise in an argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a premise in an argument.",
+        "This choice concerns a feeling that replaces support for a claim, which does not establish the point being asked. The question concerns What is a premise in an argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a conclusion copied without any explanation, which does not establish the point being asked. The question concerns What is a premise in an argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the conclusion of an argument?",
+      "options": [
+        "The first example mentioned in a discussion",
+        "A word whose meaning has not been explained",
+        "The claim that the reasons are meant to support",
+        "A list of unrelated classroom materials"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns the first example mentioned in a discussion, which does not establish the point being asked. The question concerns What is the conclusion of an argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a word whose meaning has not been explained, which does not establish the point being asked. The question concerns What is the conclusion of an argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the conclusion of an argument.",
+        "This choice concerns a list of unrelated classroom materials, which does not establish the point being asked. The question concerns What is the conclusion of an argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which feature makes an argument stronger?",
+      "options": [
+        "Its speaker uses a confident tone throughout",
+        "Its conclusion is repeated many times",
+        "Its examples appeal only to popularity",
+        "Its reasons are relevant and support its conclusion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns its speaker uses a confident tone throughout, which does not establish the point being asked. The question concerns Which feature makes an argument stronger, so this mismatch makes the choice unsuitable.",
+        "This choice concerns its conclusion is repeated many times, which does not establish the point being asked. The question concerns Which feature makes an argument stronger, so this mismatch makes the choice unsuitable.",
+        "This choice concerns its examples appeal only to popularity, which does not establish the point being asked. The question concerns Which feature makes an argument stronger, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which feature makes an argument stronger."
+      ]
+    },
+    {
+      "question": "A learner says a rule is fair because it applies equally to everyone. What should be examined next?",
+      "options": [
+        "Whether equal application addresses relevant differences",
+        "Whether the rule is printed in large letters",
+        "Whether the learner speaks before the bell",
+        "Whether the classroom has enough noticeboards"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains A learner says a rule is fair.",
+        "This choice concerns whether the rule is printed in large letters, which does not establish the point being asked. The question concerns A learner says a rule is fair, so this mismatch makes the choice unsuitable.",
+        "This choice concerns whether the learner speaks before the bell, which does not establish the point being asked. The question concerns A learner says a rule is fair, so this mismatch makes the choice unsuitable.",
+        "This choice concerns whether the classroom has enough noticeboards, which does not establish the point being asked. The question concerns A learner says a rule is fair, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a counterexample used for in reasoning?",
+      "options": [
+        "Making a claim sound more emotional",
+        "Testing whether a general claim has exceptions",
+        "Replacing a conclusion with a definition",
+        "Avoiding the need to give any reasons"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns making a claim sound more emotional, which does not establish the point being asked. The question concerns What is a counterexample used for in, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a counterexample used for in.",
+        "This choice concerns replacing a conclusion with a definition, which does not establish the point being asked. The question concerns What is a counterexample used for in, so this mismatch makes the choice unsuitable.",
+        "This choice concerns avoiding the need to give any reasons, which does not establish the point being asked. The question concerns What is a counterexample used for in, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should a teacher distinguish a claim from its evidence?",
+      "options": [
+        "Claims and evidence always mean exactly the same",
+        "Evidence is useful only when learners agree",
+        "Evidence can be assessed separately from the claim",
+        "A claim becomes true when written on a board"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns claims and evidence always mean exactly the same, which does not establish the point being asked. The question concerns Why should a teacher distinguish a claim, so this mismatch makes the choice unsuitable.",
+        "This choice concerns evidence is useful only when learners agree, which does not establish the point being asked. The question concerns Why should a teacher distinguish a claim, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should a teacher distinguish a claim.",
+        "This choice concerns a claim becomes true when written on a board, which does not establish the point being asked. The question concerns Why should a teacher distinguish a claim, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which response best addresses a weak argument?",
+      "options": [
+        "Insult the person who offered the argument",
+        "Ignore the reasons and change the subject",
+        "Repeat the conclusion with greater confidence",
+        "Point out the unsupported step and explain why"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns insult the person who offered the argument, which does not establish the point being asked. The question concerns Which response best addresses a weak argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns ignore the reasons and change the subject, which does not establish the point being asked. The question concerns Which response best addresses a weak argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns repeat the conclusion with greater confidence, which does not establish the point being asked. The question concerns Which response best addresses a weak argument, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which response best addresses a weak argument."
+      ]
+    },
+    {
+      "question": "What is an assumption in an argument?",
+      "options": [
+        "An idea treated as true without being stated",
+        "A fact that has been carefully measured",
+        "A conclusion supported by several stated reasons",
+        "A question that has no possible interpretation"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is an assumption in an argument.",
+        "This choice concerns a fact that has been carefully measured, which does not establish the point being asked. The question concerns What is an assumption in an argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a conclusion supported by several stated reasons, which does not establish the point being asked. The question concerns What is an assumption in an argument, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a question that has no possible interpretation, which does not establish the point being asked. The question concerns What is an assumption in an argument, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which is an example of a relevant reason for teaching numeracy?",
+      "options": [
+        "Numeracy lessons use desks made from wood",
+        "Numeracy helps learners interpret everyday quantities",
+        "Numeracy appears on a school noticeboard",
+        "Numeracy books have pages with printed edges"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns numeracy lessons use desks made from wood, which does not establish the point being asked. The question concerns Which is an example of a relevant, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which is an example of a relevant.",
+        "This choice concerns numeracy appears on a school noticeboard, which does not establish the point being asked. The question concerns Which is an example of a relevant, so this mismatch makes the choice unsuitable.",
+        "This choice concerns numeracy books have pages with printed edges, which does not establish the point being asked. The question concerns Which is an example of a relevant, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the purpose of asking for a definition during debate?",
+      "options": [
+        "To delay every decision until the term changes",
+        "To show that examples can never provide support",
+        "To make clear how a key term is being used",
+        "To end discussion before reasons are considered"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns to delay every decision until the term changes, which does not establish the point being asked. The question concerns What is the purpose of asking for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to show that examples can never provide support, which does not establish the point being asked. The question concerns What is the purpose of asking for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the purpose of asking for.",
+        "This choice concerns to end discussion before reasons are considered, which does not establish the point being asked. The question concerns What is the purpose of asking for, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which choice shows a false dilemma?",
+      "options": [
+        "Comparing several ways to support classroom learning",
+        "Asking whether a rule has fair exceptions",
+        "Giving reasons for two possible teaching methods",
+        "Claiming schools must choose only strictness or disorder"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns comparing several ways to support classroom learning, which does not establish the point being asked. The question concerns Which choice shows a false dilemma, so this mismatch makes the choice unsuitable.",
+        "This choice concerns asking whether a rule has fair exceptions, which does not establish the point being asked. The question concerns Which choice shows a false dilemma, so this mismatch makes the choice unsuitable.",
+        "This choice concerns giving reasons for two possible teaching methods, which does not establish the point being asked. The question concerns Which choice shows a false dilemma, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which choice shows a false dilemma."
+      ]
+    },
+    {
+      "question": "Why is popularity alone insufficient proof of a belief?",
+      "options": [
+        "Many people can share a belief that lacks support",
+        "Popular beliefs are always impossible to discuss",
+        "A belief becomes evidence once it is repeated",
+        "Groups cannot ever reach a well-supported view"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why is popularity alone insufficient proof of.",
+        "This choice concerns popular beliefs are always impossible to discuss, which does not establish the point being asked. The question concerns Why is popularity alone insufficient proof of, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a belief becomes evidence once it is repeated, which does not establish the point being asked. The question concerns Why is popularity alone insufficient proof of, so this mismatch makes the choice unsuitable.",
+        "This choice concerns groups cannot ever reach a well-supported view, which does not establish the point being asked. The question concerns Why is popularity alone insufficient proof of, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What should a learner do when a source conflicts with other evidence?",
+      "options": [
+        "Accept whichever statement appears more familiar",
+        "Check the source and compare the supporting reasons",
+        "Discard all evidence without checking its quality",
+        "Choose the source with the shortest explanation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns accept whichever statement appears more familiar, which does not establish the point being asked. The question concerns What should a learner do when a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What should a learner do when a.",
+        "This choice concerns discard all evidence without checking its quality, which does not establish the point being asked. The question concerns What should a learner do when a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns choose the source with the shortest explanation, which does not establish the point being asked. The question concerns What should a learner do when a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which classroom action best reflects learner-centred education?",
+      "options": [
+        "Require silence during every learning activity",
+        "Let only the teacher ask questions in class",
+        "Invite learners to connect ideas with their experiences",
+        "Assess learners without sharing learning goals"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns require silence during every learning activity, which does not establish the point being asked. The question concerns Which classroom action best reflects learner centred, so this mismatch makes the choice unsuitable.",
+        "This choice concerns let only the teacher ask questions in class, which does not establish the point being asked. The question concerns Which classroom action best reflects learner centred, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which classroom action best reflects learner centred.",
+        "This choice concerns assess learners without sharing learning goals, which does not establish the point being asked. The question concerns Which classroom action best reflects learner centred, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is one educational purpose of dialogue?",
+      "options": [
+        "Learners can avoid explaining their beliefs",
+        "Teachers can remove all differences of opinion",
+        "Classes can finish without listening to anyone",
+        "Learners can test ideas by giving and hearing reasons"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns learners can avoid explaining their beliefs, which does not establish the point being asked. The question concerns What is one educational purpose of dialogue, so this mismatch makes the choice unsuitable.",
+        "This choice concerns teachers can remove all differences of opinion, which does not establish the point being asked. The question concerns What is one educational purpose of dialogue, so this mismatch makes the choice unsuitable.",
+        "This choice concerns classes can finish without listening to anyone, which does not establish the point being asked. The question concerns What is one educational purpose of dialogue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is one educational purpose of dialogue."
+      ]
+    },
+    {
+      "question": "Which practice supports inclusive participation?",
+      "options": [
+        "Offer more than one way to contribute to discussion",
+        "Allow only the fastest speakers to answer",
+        "Use unfamiliar examples without explanation",
+        "Ignore barriers that prevent some learners joining"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Which practice supports inclusive participation.",
+        "This choice concerns allow only the fastest speakers to answer, which does not establish the point being asked. The question concerns Which practice supports inclusive participation, so this mismatch makes the choice unsuitable.",
+        "This choice concerns use unfamiliar examples without explanation, which does not establish the point being asked. The question concerns Which practice supports inclusive participation, so this mismatch makes the choice unsuitable.",
+        "This choice concerns ignore barriers that prevent some learners joining, which does not establish the point being asked. The question concerns Which practice supports inclusive participation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should examples in teaching be relevant to learners?",
+      "options": [
+        "Familiar contexts guarantee every answer is correct",
+        "Familiar contexts can help learners connect new ideas",
+        "Examples remove the need to explain concepts",
+        "Local examples make careful reasoning unnecessary"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns familiar contexts guarantee every answer is correct, which does not establish the point being asked. The question concerns Why should examples in teaching be relevant, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should examples in teaching be relevant.",
+        "This choice concerns examples remove the need to explain concepts, which does not establish the point being asked. The question concerns Why should examples in teaching be relevant, so this mismatch makes the choice unsuitable.",
+        "This choice concerns local examples make careful reasoning unnecessary, which does not establish the point being asked. The question concerns Why should examples in teaching be relevant, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does assessment for learning mainly help a teacher do?",
+      "options": [
+        "Rank learners without giving useful feedback",
+        "Replace instruction with a final score only",
+        "Use evidence of learning to guide next teaching steps",
+        "Keep learning goals hidden from the class"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns rank learners without giving useful feedback, which does not establish the point being asked. The question concerns What does assessment for learning mainly help, so this mismatch makes the choice unsuitable.",
+        "This choice concerns replace instruction with a final score only, which does not establish the point being asked. The question concerns What does assessment for learning mainly help, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does assessment for learning mainly help.",
+        "This choice concerns keep learning goals hidden from the class, which does not establish the point being asked. The question concerns What does assessment for learning mainly help, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which feedback is most useful for improvement?",
+      "options": [
+        "It labels the learner without naming any work",
+        "It gives a score but no information about progress",
+        "It compares the learner publicly with a friend",
+        "It identifies a specific strength and a next step"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns it labels the learner without naming any work, which does not establish the point being asked. The question concerns Which feedback is most useful for improvement, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it gives a score but no information about progress, which does not establish the point being asked. The question concerns Which feedback is most useful for improvement, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it compares the learner publicly with a friend, which does not establish the point being asked. The question concerns Which feedback is most useful for improvement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which feedback is most useful for improvement."
+      ]
+    },
+    {
+      "question": "What is the role of a teacher in a guided discussion?",
+      "options": [
+        "Support inquiry while keeping attention on reasons",
+        "Provide every answer before learners can think",
+        "Prevent learners from questioning any classroom claim",
+        "Choose a winner before hearing the participants"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is the role of a teacher.",
+        "This choice concerns provide every answer before learners can think, which does not establish the point being asked. The question concerns What is the role of a teacher, so this mismatch makes the choice unsuitable.",
+        "This choice concerns prevent learners from questioning any classroom claim, which does not establish the point being asked. The question concerns What is the role of a teacher, so this mismatch makes the choice unsuitable.",
+        "This choice concerns choose a winner before hearing the participants, which does not establish the point being asked. The question concerns What is the role of a teacher, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why can rote recall alone be insufficient as an educational aim?",
+      "options": [
+        "Remembering information is never useful in learning",
+        "Recall may not show understanding or wise application",
+        "Learners cannot recall ideas after understanding them",
+        "Every subject requires only discussion and no knowledge"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns remembering information is never useful in learning, which does not establish the point being asked. The question concerns Why can rote recall alone be insufficient, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why can rote recall alone be insufficient.",
+        "This choice concerns learners cannot recall ideas after understanding them, which does not establish the point being asked. The question concerns Why can rote recall alone be insufficient, so this mismatch makes the choice unsuitable.",
+        "This choice concerns every subject requires only discussion and no knowledge, which does not establish the point being asked. The question concerns Why can rote recall alone be insufficient, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which is an example of formative assessment?",
+      "options": [
+        "A final certificate issued after graduation",
+        "A school sign showing the term dates",
+        "A short task used to identify a current misunderstanding",
+        "A receipt for books purchased by the class"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a final certificate issued after graduation, which does not establish the point being asked. The question concerns Which is an example of formative assessment, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a school sign showing the term dates, which does not establish the point being asked. The question concerns Which is an example of formative assessment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which is an example of formative assessment.",
+        "This choice concerns a receipt for books purchased by the class, which does not establish the point being asked. The question concerns Which is an example of formative assessment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a benefit of reflective teaching?",
+      "options": [
+        "Teachers can avoid adjusting lessons for learners",
+        "Teachers can guarantee identical results in every class",
+        "Teachers can replace subject learning with self-report",
+        "Teachers can reconsider choices using classroom evidence"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns teachers can avoid adjusting lessons for learners, which does not establish the point being asked. The question concerns What is a benefit of reflective teaching, so this mismatch makes the choice unsuitable.",
+        "This choice concerns teachers can guarantee identical results in every class, which does not establish the point being asked. The question concerns What is a benefit of reflective teaching, so this mismatch makes the choice unsuitable.",
+        "This choice concerns teachers can replace subject learning with self-report, which does not establish the point being asked. The question concerns What is a benefit of reflective teaching, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a benefit of reflective teaching."
+      ]
+    },
+    {
+      "question": "Which classroom norm best protects respectful disagreement?",
+      "options": [
+        "Critique reasons without attacking the person speaking",
+        "Treat disagreement as proof of bad character",
+        "Allow interruptions only from popular learners",
+        "Require agreement before anyone may ask questions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Which classroom norm best protects respectful disagreement.",
+        "This choice concerns treat disagreement as proof of bad character, which does not establish the point being asked. The question concerns Which classroom norm best protects respectful disagreement, so this mismatch makes the choice unsuitable.",
+        "This choice concerns allow interruptions only from popular learners, which does not establish the point being asked. The question concerns Which classroom norm best protects respectful disagreement, so this mismatch makes the choice unsuitable.",
+        "This choice concerns require agreement before anyone may ask questions, which does not establish the point being asked. The question concerns Which classroom norm best protects respectful disagreement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should a teacher explain the purpose of a classroom rule?",
+      "options": [
+        "Rules work only when their purpose stays secret",
+        "Learners can understand the reason guiding its use",
+        "Explaining a rule prevents learners from following it",
+        "A purpose removes the need for consistent application"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns rules work only when their purpose stays secret, which does not establish the point being asked. The question concerns Why should a teacher explain the purpose, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should a teacher explain the purpose.",
+        "This choice concerns explaining a rule prevents learners from following it, which does not establish the point being asked. The question concerns Why should a teacher explain the purpose, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a purpose removes the need for consistent application, which does not establish the point being asked. The question concerns Why should a teacher explain the purpose, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which situation raises a question of educational justice?",
+      "options": [
+        "A classroom wall needs a fresh coat of paint",
+        "A bell rings at the end of a lesson",
+        "Some learners cannot access the materials needed for class",
+        "A teacher keeps a spare marker in a drawer"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a classroom wall needs a fresh coat of paint, which does not establish the point being asked. The question concerns Which situation raises a question of educational, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a bell rings at the end of a lesson, which does not establish the point being asked. The question concerns Which situation raises a question of educational, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which situation raises a question of educational.",
+        "This choice concerns a teacher keeps a spare marker in a drawer, which does not establish the point being asked. The question concerns Which situation raises a question of educational, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does equal treatment mean in a classroom?",
+      "options": [
+        "Giving every learner identical help in all situations",
+        "Ignoring differences that affect access to learning",
+        "Awarding the same score regardless of demonstrated work",
+        "Applying relevant standards fairly to each learner"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns giving every learner identical help in all situations, which does not establish the point being asked. The question concerns What does equal treatment mean in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns ignoring differences that affect access to learning, which does not establish the point being asked. The question concerns What does equal treatment mean in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns awarding the same score regardless of demonstrated work, which does not establish the point being asked. The question concerns What does equal treatment mean in a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does equal treatment mean in a."
+      ]
+    },
+    {
+      "question": "Why might equitable support differ between learners?",
+      "options": [
+        "Different barriers can require different help to access learning",
+        "Fairness requires some learners to be excluded",
+        "Different help means standards can never be explained",
+        "Support should depend only on friendship with a teacher"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why might equitable support differ between learners.",
+        "This choice concerns fairness requires some learners to be excluded, which does not establish the point being asked. The question concerns Why might equitable support differ between learners, so this mismatch makes the choice unsuitable.",
+        "This choice concerns different help means standards can never be explained, which does not establish the point being asked. The question concerns Why might equitable support differ between learners, so this mismatch makes the choice unsuitable.",
+        "This choice concerns support should depend only on friendship with a teacher, which does not establish the point being asked. The question concerns Why might equitable support differ between learners, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which action best respects a learner’s dignity?",
+      "options": [
+        "Use mistakes to entertain the rest of the class",
+        "Correct the work without humiliating the learner",
+        "Discuss private difficulties in a public assembly",
+        "Dismiss a learner’s question before hearing it"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns use mistakes to entertain the rest of the class, which does not establish the point being asked. The question concerns Which action best respects a learner s, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which action best respects a learner s.",
+        "This choice concerns discuss private difficulties in a public assembly, which does not establish the point being asked. The question concerns Which action best respects a learner s, so this mismatch makes the choice unsuitable.",
+        "This choice concerns dismiss a learner’s question before hearing it, which does not establish the point being asked. The question concerns Which action best respects a learner s, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a responsible way to handle a classroom disagreement?",
+      "options": [
+        "Let status decide whose view will be accepted",
+        "Stop discussion whenever a reason is challenged",
+        "Set a fair process and hear each relevant reason",
+        "Treat a majority vote as proof of truth"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns let status decide whose view will be accepted, which does not establish the point being asked. The question concerns What is a responsible way to handle, so this mismatch makes the choice unsuitable.",
+        "This choice concerns stop discussion whenever a reason is challenged, which does not establish the point being asked. The question concerns What is a responsible way to handle, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a responsible way to handle.",
+        "This choice concerns treat a majority vote as proof of truth, which does not establish the point being asked. The question concerns What is a responsible way to handle, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should educational rules be reviewed over time?",
+      "options": [
+        "Every rule becomes invalid after one school term",
+        "Reviewing rules means learners need no guidance",
+        "A rule is fair only if nobody questions it",
+        "New experience may show that a rule works unfairly"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns every rule becomes invalid after one school term, which does not establish the point being asked. The question concerns Why should educational rules be reviewed over, so this mismatch makes the choice unsuitable.",
+        "This choice concerns reviewing rules means learners need no guidance, which does not establish the point being asked. The question concerns Why should educational rules be reviewed over, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a rule is fair only if nobody questions it, which does not establish the point being asked. The question concerns Why should educational rules be reviewed over, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should educational rules be reviewed over."
+      ]
+    },
+    {
+      "question": "Which value is most directly shown by giving learners a voice?",
+      "options": [
+        "Respect for participation and agency",
+        "Preference for avoiding all classroom decisions",
+        "Belief that evidence has no educational role",
+        "Commitment to keeping learning goals hidden"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Which value is most directly shown by.",
+        "This choice concerns preference for avoiding all classroom decisions, which does not establish the point being asked. The question concerns Which value is most directly shown by, so this mismatch makes the choice unsuitable.",
+        "This choice concerns belief that evidence has no educational role, which does not establish the point being asked. The question concerns Which value is most directly shown by, so this mismatch makes the choice unsuitable.",
+        "This choice concerns commitment to keeping learning goals hidden, which does not establish the point being asked. The question concerns Which value is most directly shown by, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a philosophical reason to teach civic responsibility?",
+      "options": [
+        "Civic topics eliminate the need to study subjects",
+        "Learners share duties within communities and institutions",
+        "Citizens always agree about every public question",
+        "Schools can decide every matter for their communities"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns civic topics eliminate the need to study subjects, which does not establish the point being asked. The question concerns What is a philosophical reason to teach, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a philosophical reason to teach.",
+        "This choice concerns citizens always agree about every public question, which does not establish the point being asked. The question concerns What is a philosophical reason to teach, so this mismatch makes the choice unsuitable.",
+        "This choice concerns schools can decide every matter for their communities, which does not establish the point being asked. The question concerns What is a philosophical reason to teach, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which action encourages responsible autonomy?",
+      "options": [
+        "Make every choice for learners without discussion",
+        "Remove all boundaries from classroom decisions",
+        "Let learners make choices and explain their reasons",
+        "Reward choices without considering their effects"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns make every choice for learners without discussion, which does not establish the point being asked. The question concerns Which action encourages responsible autonomy, so this mismatch makes the choice unsuitable.",
+        "This choice concerns remove all boundaries from classroom decisions, which does not establish the point being asked. The question concerns Which action encourages responsible autonomy, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which action encourages responsible autonomy.",
+        "This choice concerns reward choices without considering their effects, which does not establish the point being asked. The question concerns Which action encourages responsible autonomy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a practical way to connect theory with teaching?",
+      "options": [
+        "Memorise a principle without applying it anywhere",
+        "Avoid classroom examples when discussing educational ideas",
+        "Assume theory and practice cannot inform each other",
+        "Use a principle to examine a real classroom decision"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns memorise a principle without applying it anywhere, which does not establish the point being asked. The question concerns What is a practical way to connect, so this mismatch makes the choice unsuitable.",
+        "This choice concerns avoid classroom examples when discussing educational ideas, which does not establish the point being asked. The question concerns What is a practical way to connect, so this mismatch makes the choice unsuitable.",
+        "This choice concerns assume theory and practice cannot inform each other, which does not establish the point being asked. The question concerns What is a practical way to connect, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a practical way to connect."
+      ]
+    },
+    {
+      "question": "Why should educational aims be discussed with communities?",
+      "options": [
+        "People affected by schooling can contribute relevant perspectives",
+        "Community views automatically settle every factual question",
+        "Only community leaders experience the effects of schooling",
+        "Discussion means professional knowledge has no value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why should educational aims be discussed with.",
+        "This choice concerns community views automatically settle every factual question, which does not establish the point being asked. The question concerns Why should educational aims be discussed with, so this mismatch makes the choice unsuitable.",
+        "This choice concerns only community leaders experience the effects of schooling, which does not establish the point being asked. The question concerns Why should educational aims be discussed with, so this mismatch makes the choice unsuitable.",
+        "This choice concerns discussion means professional knowledge has no value, which does not establish the point being asked. The question concerns Why should educational aims be discussed with, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes reflective professional judgement?",
+      "options": [
+        "Following habit even when it harms learning",
+        "Choosing an action after weighing reasons and context",
+        "Making choices randomly to avoid personal responsibility",
+        "Applying one method without considering the learners"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns following habit even when it harms learning, which does not establish the point being asked. The question concerns reflective professional judgement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains reflective professional judgement.",
+        "This choice concerns making choices randomly to avoid personal responsibility, which does not establish the point being asked. The question concerns reflective professional judgement, so this mismatch makes the choice unsuitable.",
+        "This choice concerns applying one method without considering the learners, which does not establish the point being asked. The question concerns reflective professional judgement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What question helps evaluate a teaching method ethically?",
+      "options": [
+        "What colour is the teacher’s marker today?",
+        "How many letters appear in the method name?",
+        "Who may benefit or face barriers from this method?",
+        "Which desk is closest to the classroom entrance?"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns what colour is the teacher’s marker today?, which does not establish the point being asked. The question concerns What question helps evaluate a teaching method, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how many letters appear in the method name?, which does not establish the point being asked. The question concerns What question helps evaluate a teaching method, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What question helps evaluate a teaching method.",
+        "This choice concerns which desk is closest to the classroom entrance?, which does not establish the point being asked. The question concerns What question helps evaluate a teaching method, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which aim combines knowledge with responsible action?",
+      "options": [
+        "Repeat information without considering its meaning",
+        "Collect facts but never explain or apply them",
+        "Finish tasks quickly without checking their consequences",
+        "Use evidence to make thoughtful decisions in daily life"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns repeat information without considering its meaning, which does not establish the point being asked. The question concerns Which aim combines knowledge with responsible action, so this mismatch makes the choice unsuitable.",
+        "This choice concerns collect facts but never explain or apply them, which does not establish the point being asked. The question concerns Which aim combines knowledge with responsible action, so this mismatch makes the choice unsuitable.",
+        "This choice concerns finish tasks quickly without checking their consequences, which does not establish the point being asked. The question concerns Which aim combines knowledge with responsible action, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which aim combines knowledge with responsible action."
+      ]
+    },
+    {
+      "question": "How can philosophy of education contribute to school improvement?",
+      "options": [
+        "It helps examine whether practices serve justified aims",
+        "It supplies a single method for every classroom",
+        "It makes evidence from learners unnecessary",
+        "It guarantees that all disagreements will end"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains How can philosophy of education contribute to.",
+        "This choice concerns it supplies a single method for every classroom, which does not establish the point being asked. The question concerns How can philosophy of education contribute to, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it makes evidence from learners unnecessary, which does not establish the point being asked. The question concerns How can philosophy of education contribute to, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it guarantees that all disagreements will end, which does not establish the point being asked. The question concerns How can philosophy of education contribute to, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how philosophy of education can help a teacher choose and justify a classroom practice. Use one realistic example.",
+      "marks": 10,
+      "model_answer": "Philosophy of education examines the aims and values behind teaching. A teacher can identify the goal of a practice, state the reasons for it, and consider who may benefit or face barriers. For example, a teacher who uses group discussion to build reasoning should make space for quieter learners to contribute and assess whether learners support claims with reasons. The teacher can then review classroom evidence and adjust the practice if it does not serve the stated aim."
+    },
+    {
+      "question": "Distinguish a descriptive claim from a prescriptive claim and give one educational example of each.",
+      "marks": 10,
+      "model_answer": "A descriptive claim says what is or what has happened and can be checked against observation or records. For example, “The class has thirty learners enrolled” describes a count. A prescriptive claim says what ought to happen or what should be valued. For example, “Teachers should explain classroom rules consistently” recommends an action. The distinction matters because evidence about current practice does not by itself settle what practice is morally or educationally best."
+    },
+    {
+      "question": "Describe the parts of an argument and explain how a learner can assess whether its conclusion is supported.",
+      "marks": 10,
+      "model_answer": "An argument contains premises, which are reasons offered in support, and a conclusion, which is the claim those reasons are meant to support. A learner should identify each premise and the conclusion, check whether the premises are clear and credible, and ask whether they are relevant. The learner should also look for an unstated assumption or a counterexample. If an important step lacks support, the conclusion is not adequately justified by that argument."
+    },
+    {
+      "question": "Discuss how fairness and equity can guide a teacher responding to different learning barriers.",
+      "marks": 10,
+      "model_answer": "Fairness requires the teacher to use relevant standards consistently and treat learners with dignity. Equity recognises that learners may face different barriers, so access may require different forms of support. For example, a learner who cannot read a small print handout may need an accessible copy to work toward the same learning goal. The teacher should explain the goal, listen to the learner, protect privacy, and check whether the support enables meaningful participation."
+    },
+    {
+      "question": "Give an example of a classroom rule and explain how a teacher could examine its purpose, fairness, and effects.",
+      "marks": 10,
+      "model_answer": "A rule might require learners to take turns before speaking in a discussion. Its purpose could be to make participation possible and help learners hear reasons. The teacher should ask whether the rule is applied consistently, whether it creates barriers for learners who need more time, and whether it has the intended effect. The teacher can invite feedback, observe who participates, and adjust the process while preserving respectful discussion."
+    },
+    {
+      "question": "Explain why reflective teaching connects educational ideas with evidence from classroom experience.",
+      "marks": 10,
+      "model_answer": "Educational ideas give teachers aims and principles for making decisions, while classroom evidence shows how those decisions work in a particular setting. Reflection connects the two: a teacher states the intended aim, observes learner participation or work, considers whether the evidence supports the chosen practice, and revises the approach where needed. This process does not make one experience conclusive proof, but it helps teachers make better justified decisions over time."
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "code": "AUE-CSC 301",
+  "title": "Formal Theory of Computation and Automata",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes alphabet?",
+      "options": [
+        "A finite nonempty set of symbols",
+        "A sequence of states with no symbols",
+        "A language containing every possible string",
+        "A single accepting computation"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains alphabet.",
+        "This statement describes a sequence of states with no symbols, which is not the concept asked about. The question concerns alphabet, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language containing every possible string, which is not the concept asked about. The question concerns alphabet, so this mismatch makes the choice unsuitable.",
+        "This statement describes a single accepting computation, which is not the concept asked about. The question concerns alphabet, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes string?",
+      "options": [
+        "A set of all states in a machine",
+        "A finite sequence of symbols from an alphabet",
+        "A rule that maps states to states",
+        "An infinite collection of grammars"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a set of all states in a machine, which is not the concept asked about. The question concerns string, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains string.",
+        "This statement describes a rule that maps states to states, which is not the concept asked about. The question concerns string, so this mismatch makes the choice unsuitable.",
+        "This statement describes an infinite collection of grammars, which is not the concept asked about. The question concerns string, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes empty string?",
+      "options": [
+        "A string containing one blank symbol",
+        "A string outside every alphabet",
+        "The string with length zero",
+        "A language with no accepted words"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a string containing one blank symbol, which is not the concept asked about. The question concerns empty string, so this mismatch makes the choice unsuitable.",
+        "This statement describes a string outside every alphabet, which is not the concept asked about. The question concerns empty string, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains empty string.",
+        "This statement describes a language with no accepted words, which is not the concept asked about. The question concerns empty string, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes language?",
+      "options": [
+        "A set containing only machine states",
+        "A finite list of transition rules necessarily",
+        "A single symbol repeated forever",
+        "A set of strings over an alphabet"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a set containing only machine states, which is not the concept asked about. The question concerns language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a finite list of transition rules necessarily, which is not the concept asked about. The question concerns language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a single symbol repeated forever, which is not the concept asked about. The question concerns language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains language."
+      ]
+    },
+    {
+      "question": "Which statement best describes string concatenation?",
+      "options": [
+        "Joining two strings in order",
+        "Removing every symbol from both strings",
+        "Sorting symbols alphabetically",
+        "Replacing all symbols with states"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains string concatenation.",
+        "This statement describes removing every symbol from both strings, which is not the concept asked about. The question concerns string concatenation, so this mismatch makes the choice unsuitable.",
+        "This statement describes sorting symbols alphabetically, which is not the concept asked about. The question concerns string concatenation, so this mismatch makes the choice unsuitable.",
+        "This statement describes replacing all symbols with states, which is not the concept asked about. The question concerns string concatenation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Kleene star?",
+      "options": [
+        "Exactly one repetition of every language string",
+        "All finite repetitions of strings from a language, including empty string",
+        "Only strings of positive odd length",
+        "The complement of a language"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes exactly one repetition of every language string, which is not the concept asked about. The question concerns Kleene star, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Kleene star.",
+        "This statement describes only strings of positive odd length, which is not the concept asked about. The question concerns Kleene star, so this mismatch makes the choice unsuitable.",
+        "This statement describes the complement of a language, which is not the concept asked about. The question concerns Kleene star, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes finite automaton?",
+      "options": [
+        "A machine with an unbounded tape and writable cells",
+        "A grammar that must use two stacks",
+        "A machine with finitely many states that reads input symbols",
+        "A program that accepts every infinite input"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a machine with an unbounded tape and writable cells, which is not the concept asked about. The question concerns finite automaton, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar that must use two stacks, which is not the concept asked about. The question concerns finite automaton, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains finite automaton.",
+        "This statement describes a program that accepts every infinite input, which is not the concept asked about. The question concerns finite automaton, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DFA?",
+      "options": [
+        "An automaton that may choose any number of next states",
+        "A machine whose transitions read two symbols at once",
+        "A grammar with ambiguous productions",
+        "An automaton with exactly one next state for each state-symbol pair"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes an automaton that may choose any number of next states, which is not the concept asked about. The question concerns DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes a machine whose transitions read two symbols at once, which is not the concept asked about. The question concerns DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar with ambiguous productions, which is not the concept asked about. The question concerns DFA, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DFA."
+      ]
+    },
+    {
+      "question": "Which statement best describes initial state?",
+      "options": [
+        "The state where an automaton begins processing input",
+        "The state reached after every input string",
+        "A state that must be rejecting",
+        "A symbol that appears only at the end of input"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains initial state.",
+        "This statement describes the state reached after every input string, which is not the concept asked about. The question concerns initial state, so this mismatch makes the choice unsuitable.",
+        "This statement describes a state that must be rejecting, which is not the concept asked about. The question concerns initial state, so this mismatch makes the choice unsuitable.",
+        "This statement describes a symbol that appears only at the end of input, which is not the concept asked about. The question concerns initial state, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes accepting state?",
+      "options": [
+        "A state that is never reachable",
+        "A state that makes the input accepted when processing ends there",
+        "A state entered only when input is empty",
+        "A symbol that defines an alphabet"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a state that is never reachable, which is not the concept asked about. The question concerns accepting state, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains accepting state.",
+        "This statement describes a state entered only when input is empty, which is not the concept asked about. The question concerns accepting state, so this mismatch makes the choice unsuitable.",
+        "This statement describes a symbol that defines an alphabet, which is not the concept asked about. The question concerns accepting state, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes transition function?",
+      "options": [
+        "A rule assigning a grammar terminal to every state",
+        "A list of accepted strings only",
+        "A rule specifying the next state for a state and input symbol",
+        "A method for counting symbols in a tape"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a rule assigning a grammar terminal to every state, which is not the concept asked about. The question concerns transition function, so this mismatch makes the choice unsuitable.",
+        "This statement describes a list of accepted strings only, which is not the concept asked about. The question concerns transition function, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains transition function.",
+        "This statement describes a method for counting symbols in a tape, which is not the concept asked about. The question concerns transition function, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes acceptance by DFA?",
+      "options": [
+        "The machine visits any state at least once",
+        "The input contains the alphabet’s first symbol",
+        "The machine has no transition on any symbol",
+        "The machine ends in an accepting state after reading the whole input"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes the machine visits any state at least once, which is not the concept asked about. The question concerns acceptance by DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes the input contains the alphabet’s first symbol, which is not the concept asked about. The question concerns acceptance by DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes the machine has no transition on any symbol, which is not the concept asked about. The question concerns acceptance by DFA, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains acceptance by DFA."
+      ]
+    },
+    {
+      "question": "Which statement best describes NFA?",
+      "options": [
+        "An automaton that may have several possible next states",
+        "A deterministic machine with one transition per input pair",
+        "A grammar that has no nonterminals",
+        "A tape machine that cannot read input"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains NFA.",
+        "This statement describes a deterministic machine with one transition per input pair, which is not the concept asked about. The question concerns NFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar that has no nonterminals, which is not the concept asked about. The question concerns NFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes a tape machine that cannot read input, which is not the concept asked about. The question concerns NFA, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes epsilon transition?",
+      "options": [
+        "A transition that consumes every remaining symbol",
+        "A transition that consumes no input symbol",
+        "A transition that writes to an unbounded tape",
+        "A transition that accepts all strings"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a transition that consumes every remaining symbol, which is not the concept asked about. The question concerns epsilon transition, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains epsilon transition.",
+        "This statement describes a transition that writes to an unbounded tape, which is not the concept asked about. The question concerns epsilon transition, so this mismatch makes the choice unsuitable.",
+        "This statement describes a transition that accepts all strings, which is not the concept asked about. The question concerns epsilon transition, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DFA and NFA expressive power?",
+      "options": [
+        "An NFA recognises every language a Turing machine can recognise",
+        "A DFA recognises only finite languages",
+        "They recognise the same class of regular languages",
+        "They recognise disjoint language classes"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes an NFA recognises every language a Turing machine can recognise, which is not the concept asked about. The question concerns DFA and NFA expressive power, so this mismatch makes the choice unsuitable.",
+        "This statement describes a DFA recognises only finite languages, which is not the concept asked about. The question concerns DFA and NFA expressive power, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DFA and NFA expressive power.",
+        "This statement describes they recognise disjoint language classes, which is not the concept asked about. The question concerns DFA and NFA expressive power, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes subset construction?",
+      "options": [
+        "A method for converting every grammar to a PDA",
+        "A method for adding a tape to a finite automaton",
+        "A proof that a language is undecidable",
+        "A method for converting an NFA to an equivalent DFA"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a method for converting every grammar to a PDA, which is not the concept asked about. The question concerns subset construction, so this mismatch makes the choice unsuitable.",
+        "This statement describes a method for adding a tape to a finite automaton, which is not the concept asked about. The question concerns subset construction, so this mismatch makes the choice unsuitable.",
+        "This statement describes a proof that a language is undecidable, which is not the concept asked about. The question concerns subset construction, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains subset construction."
+      ]
+    },
+    {
+      "question": "Which statement best describes regular expression?",
+      "options": [
+        "A notation that describes a regular language",
+        "A notation that describes only context-sensitive languages",
+        "A finite automaton with a stack",
+        "A proof of non-computability"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains regular expression.",
+        "This statement describes a notation that describes only context-sensitive languages, which is not the concept asked about. The question concerns regular expression, so this mismatch makes the choice unsuitable.",
+        "This statement describes a finite automaton with a stack, which is not the concept asked about. The question concerns regular expression, so this mismatch makes the choice unsuitable.",
+        "This statement describes a proof of non-computability, which is not the concept asked about. The question concerns regular expression, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes union of languages?",
+      "options": [
+        "Strings that belong to both languages only",
+        "Strings that belong to at least one of the languages",
+        "Strings that belong to neither language",
+        "Strings formed by reversing every word"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes strings that belong to both languages only, which is not the concept asked about. The question concerns union of languages, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains union of languages.",
+        "This statement describes strings that belong to neither language, which is not the concept asked about. The question concerns union of languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes strings formed by reversing every word, which is not the concept asked about. The question concerns union of languages, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes intersection of languages?",
+      "options": [
+        "Strings that belong to either language",
+        "Strings that belong to exactly one language",
+        "Strings that belong to both languages",
+        "Strings that contain no alphabet symbols"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes strings that belong to either language, which is not the concept asked about. The question concerns intersection of languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes strings that belong to exactly one language, which is not the concept asked about. The question concerns intersection of languages, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains intersection of languages.",
+        "This statement describes strings that contain no alphabet symbols, which is not the concept asked about. The question concerns intersection of languages, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes complement of a language?",
+      "options": [
+        "Strings that appear in every language",
+        "Strings formed by doubling accepted words",
+        "Strings that have odd length only",
+        "Strings over the stated alphabet that are not in the language"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes strings that appear in every language, which is not the concept asked about. The question concerns complement of a language, so this mismatch makes the choice unsuitable.",
+        "This statement describes strings formed by doubling accepted words, which is not the concept asked about. The question concerns complement of a language, so this mismatch makes the choice unsuitable.",
+        "This statement describes strings that have odd length only, which is not the concept asked about. The question concerns complement of a language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains complement of a language."
+      ]
+    },
+    {
+      "question": "Which statement best describes regular language closure?",
+      "options": [
+        "Regular languages remain regular under operations such as union and concatenation",
+        "Regular languages become nonregular after every union",
+        "Only finite languages are closed under concatenation",
+        "Complement is not defined for any language"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains regular language closure.",
+        "This statement describes regular languages become nonregular after every union, which is not the concept asked about. The question concerns regular language closure, so this mismatch makes the choice unsuitable.",
+        "This statement describes only finite languages are closed under concatenation, which is not the concept asked about. The question concerns regular language closure, so this mismatch makes the choice unsuitable.",
+        "This statement describes complement is not defined for any language, which is not the concept asked about. The question concerns regular language closure, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes context-free grammar?",
+      "options": [
+        "A grammar whose rules have only terminals on the left",
+        "A grammar with productions having one nonterminal on the left side",
+        "A machine with exactly one state",
+        "A set of regular expressions without variables"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a grammar whose rules have only terminals on the left, which is not the concept asked about. The question concerns context-free grammar, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains context-free grammar.",
+        "This statement describes a machine with exactly one state, which is not the concept asked about. The question concerns context-free grammar, so this mismatch makes the choice unsuitable.",
+        "This statement describes a set of regular expressions without variables, which is not the concept asked about. The question concerns context-free grammar, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes terminal symbol?",
+      "options": [
+        "A variable that must be replaced in a derivation",
+        "A state used only to begin a computation",
+        "A symbol that appears in generated strings and is not expanded",
+        "A stack marker that is never read"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a variable that must be replaced in a derivation, which is not the concept asked about. The question concerns terminal symbol, so this mismatch makes the choice unsuitable.",
+        "This statement describes a state used only to begin a computation, which is not the concept asked about. The question concerns terminal symbol, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains terminal symbol.",
+        "This statement describes a stack marker that is never read, which is not the concept asked about. The question concerns terminal symbol, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes nonterminal symbol?",
+      "options": [
+        "A final input symbol that cannot be rewritten",
+        "A character that is outside the alphabet",
+        "A state that accepts every input",
+        "A grammar variable that can be expanded by productions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a final input symbol that cannot be rewritten, which is not the concept asked about. The question concerns nonterminal symbol, so this mismatch makes the choice unsuitable.",
+        "This statement describes a character that is outside the alphabet, which is not the concept asked about. The question concerns nonterminal symbol, so this mismatch makes the choice unsuitable.",
+        "This statement describes a state that accepts every input, which is not the concept asked about. The question concerns nonterminal symbol, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains nonterminal symbol."
+      ]
+    },
+    {
+      "question": "Which statement best describes derivation?",
+      "options": [
+        "A sequence of production applications generating a string",
+        "A path through a DFA without reading symbols",
+        "A list of states that cannot repeat",
+        "A method for complementing a language"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains derivation.",
+        "This statement describes a path through a DFA without reading symbols, which is not the concept asked about. The question concerns derivation, so this mismatch makes the choice unsuitable.",
+        "This statement describes a list of states that cannot repeat, which is not the concept asked about. The question concerns derivation, so this mismatch makes the choice unsuitable.",
+        "This statement describes a method for complementing a language, which is not the concept asked about. The question concerns derivation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes parse tree?",
+      "options": [
+        "A graph of states in a deterministic automaton",
+        "A tree showing how grammar productions generate a string",
+        "A diagram of tape movement only",
+        "A proof that a grammar is finite"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a graph of states in a deterministic automaton, which is not the concept asked about. The question concerns parse tree, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains parse tree.",
+        "This statement describes a diagram of tape movement only, which is not the concept asked about. The question concerns parse tree, so this mismatch makes the choice unsuitable.",
+        "This statement describes a proof that a grammar is finite, which is not the concept asked about. The question concerns parse tree, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ambiguous grammar?",
+      "options": [
+        "A grammar that generates no strings",
+        "A grammar with exactly one production",
+        "A grammar that gives some string more than one parse tree",
+        "A grammar whose terminals are all unique"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a grammar that generates no strings, which is not the concept asked about. The question concerns ambiguous grammar, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar with exactly one production, which is not the concept asked about. The question concerns ambiguous grammar, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ambiguous grammar.",
+        "This statement describes a grammar whose terminals are all unique, which is not the concept asked about. The question concerns ambiguous grammar, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Chomsky normal form?",
+      "options": [
+        "A grammar form allowing arbitrary-length left sides only",
+        "A notation for deterministic automata",
+        "A form of a Turing machine tape",
+        "A CFG form with restricted binary-variable or single-terminal productions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a grammar form allowing arbitrary-length left sides only, which is not the concept asked about. The question concerns Chomsky normal form, so this mismatch makes the choice unsuitable.",
+        "This statement describes a notation for deterministic automata, which is not the concept asked about. The question concerns Chomsky normal form, so this mismatch makes the choice unsuitable.",
+        "This statement describes a form of a Turing machine tape, which is not the concept asked about. The question concerns Chomsky normal form, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Chomsky normal form."
+      ]
+    },
+    {
+      "question": "Which statement best describes pushdown automaton?",
+      "options": [
+        "An automaton equipped with a stack",
+        "A finite automaton with no memory states",
+        "A Turing machine with two read-only inputs",
+        "A grammar with no nonterminals"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains pushdown automaton.",
+        "This statement describes a finite automaton with no memory states, which is not the concept asked about. The question concerns pushdown automaton, so this mismatch makes the choice unsuitable.",
+        "This statement describes a Turing machine with two read-only inputs, which is not the concept asked about. The question concerns pushdown automaton, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar with no nonterminals, which is not the concept asked about. The question concerns pushdown automaton, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stack in a PDA?",
+      "options": [
+        "A first-in, first-out queue only",
+        "A last-in, first-out memory structure",
+        "An unbounded tape that can move both ways",
+        "A finite alphabet with no order"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a first-in, first-out queue only, which is not the concept asked about. The question concerns stack in a PDA, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stack in a PDA.",
+        "This statement describes an unbounded tape that can move both ways, which is not the concept asked about. The question concerns stack in a PDA, so this mismatch makes the choice unsuitable.",
+        "This statement describes a finite alphabet with no order, which is not the concept asked about. The question concerns stack in a PDA, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes context-free language?",
+      "options": [
+        "A language accepted only by a DFA",
+        "A language that must be finite",
+        "A language generated by some context-free grammar",
+        "A language containing only one symbol"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a language accepted only by a DFA, which is not the concept asked about. The question concerns context-free language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language that must be finite, which is not the concept asked about. The question concerns context-free language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains context-free language.",
+        "This statement describes a language containing only one symbol, which is not the concept asked about. The question concerns context-free language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes PDA and context-free languages?",
+      "options": [
+        "PDAs recognise exactly all decidable languages",
+        "PDAs recognise only regular languages",
+        "PDAs cannot accept the empty string",
+        "Nondeterministic PDAs recognise context-free languages"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes pDAs recognise exactly all decidable languages, which is not the concept asked about. The question concerns PDA and context-free languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes pDAs recognise only regular languages, which is not the concept asked about. The question concerns PDA and context-free languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes pDAs cannot accept the empty string, which is not the concept asked about. The question concerns PDA and context-free languages, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains PDA and context-free languages."
+      ]
+    },
+    {
+      "question": "Which statement best describes pumping lemma for regular languages?",
+      "options": [
+        "A property used to show certain languages are not regular",
+        "A construction that turns any language into a DFA",
+        "A method for minimising every grammar",
+        "A proof that every infinite language is regular"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains pumping lemma for regular languages.",
+        "This statement describes a construction that turns any language into a DFA, which is not the concept asked about. The question concerns pumping lemma for regular languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes a method for minimising every grammar, which is not the concept asked about. The question concerns pumping lemma for regular languages, so this mismatch makes the choice unsuitable.",
+        "This statement describes a proof that every infinite language is regular, which is not the concept asked about. The question concerns pumping lemma for regular languages, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Turing machine?",
+      "options": [
+        "A finite automaton with no input",
+        "An abstract computation model with a read-write tape and control states",
+        "A context-free grammar with a stack only",
+        "A regular expression with a start symbol"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a finite automaton with no input, which is not the concept asked about. The question concerns Turing machine, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Turing machine.",
+        "This statement describes a context-free grammar with a stack only, which is not the concept asked about. The question concerns Turing machine, so this mismatch makes the choice unsuitable.",
+        "This statement describes a regular expression with a start symbol, which is not the concept asked about. The question concerns Turing machine, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Turing machine tape?",
+      "options": [
+        "A fixed finite input string that cannot be changed",
+        "A collection of grammar terminals only",
+        "A storage medium whose cells can be read and written by the machine",
+        "A set of accepting states"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a fixed finite input string that cannot be changed, which is not the concept asked about. The question concerns Turing machine tape, so this mismatch makes the choice unsuitable.",
+        "This statement describes a collection of grammar terminals only, which is not the concept asked about. The question concerns Turing machine tape, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Turing machine tape.",
+        "This statement describes a set of accepting states, which is not the concept asked about. The question concerns Turing machine tape, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Turing machine configuration?",
+      "options": [
+        "A list of all strings in a language",
+        "A parse tree without terminal leaves",
+        "A transition function with no state",
+        "A description of the current state, tape contents, and head position"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a list of all strings in a language, which is not the concept asked about. The question concerns Turing machine configuration, so this mismatch makes the choice unsuitable.",
+        "This statement describes a parse tree without terminal leaves, which is not the concept asked about. The question concerns Turing machine configuration, so this mismatch makes the choice unsuitable.",
+        "This statement describes a transition function with no state, which is not the concept asked about. The question concerns Turing machine configuration, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Turing machine configuration."
+      ]
+    },
+    {
+      "question": "Which statement best describes decidable language?",
+      "options": [
+        "A language for which a Turing machine halts on every input and answers correctly",
+        "A language accepted only by an NFA",
+        "A language with infinitely many strings",
+        "A language whose complement is empty"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains decidable language.",
+        "This statement describes a language accepted only by an NFA, which is not the concept asked about. The question concerns decidable language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language with infinitely many strings, which is not the concept asked about. The question concerns decidable language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language whose complement is empty, which is not the concept asked about. The question concerns decidable language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes recognisable language?",
+      "options": [
+        "A language whose machine must reject every input",
+        "A language whose members are accepted by a Turing machine, which may not halt on nonmembers",
+        "A language that is always finite",
+        "A language recognised only by a regular expression"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a language whose machine must reject every input, which is not the concept asked about. The question concerns recognisable language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains recognisable language.",
+        "This statement describes a language that is always finite, which is not the concept asked about. The question concerns recognisable language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language recognised only by a regular expression, which is not the concept asked about. The question concerns recognisable language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes halting problem?",
+      "options": [
+        "The problem of finding a DFA’s initial state",
+        "The problem of parsing a finite grammar",
+        "The problem of deciding whether an arbitrary program halts on a given input",
+        "The problem of sorting an alphabet"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes the problem of finding a DFA’s initial state, which is not the concept asked about. The question concerns halting problem, so this mismatch makes the choice unsuitable.",
+        "This statement describes the problem of parsing a finite grammar, which is not the concept asked about. The question concerns halting problem, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains halting problem.",
+        "This statement describes the problem of sorting an alphabet, which is not the concept asked about. The question concerns halting problem, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes undecidable problem?",
+      "options": [
+        "A problem that is difficult but always has a known fast algorithm",
+        "A finite search with a guaranteed answer",
+        "A problem that has no input strings",
+        "A decision problem with no algorithm that always halts and answers correctly"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a problem that is difficult but always has a known fast algorithm, which is not the concept asked about. The question concerns undecidable problem, so this mismatch makes the choice unsuitable.",
+        "This statement describes a finite search with a guaranteed answer, which is not the concept asked about. The question concerns undecidable problem, so this mismatch makes the choice unsuitable.",
+        "This statement describes a problem that has no input strings, which is not the concept asked about. The question concerns undecidable problem, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains undecidable problem."
+      ]
+    },
+    {
+      "question": "Which statement best describes many-one reduction?",
+      "options": [
+        "A computable mapping that transforms instances while preserving yes-or-no answers",
+        "A method for minimising states without changing transitions",
+        "A proof that two grammars have the same parse tree",
+        "A construction that removes all accepting states"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains many-one reduction.",
+        "This statement describes a method for minimising states without changing transitions, which is not the concept asked about. The question concerns many-one reduction, so this mismatch makes the choice unsuitable.",
+        "This statement describes a proof that two grammars have the same parse tree, which is not the concept asked about. The question concerns many-one reduction, so this mismatch makes the choice unsuitable.",
+        "This statement describes a construction that removes all accepting states, which is not the concept asked about. The question concerns many-one reduction, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Rice theorem?",
+      "options": [
+        "Every syntactic property of a DFA is undecidable",
+        "Every nontrivial semantic property of Turing-recognisable languages is undecidable",
+        "Every finite language is not recognisable",
+        "Every context-free language is ambiguous"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes every syntactic property of a DFA is undecidable, which is not the concept asked about. The question concerns Rice theorem, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Rice theorem.",
+        "This statement describes every finite language is not recognisable, which is not the concept asked about. The question concerns Rice theorem, so this mismatch makes the choice unsuitable.",
+        "This statement describes every context-free language is ambiguous, which is not the concept asked about. The question concerns Rice theorem, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Chomsky hierarchy?",
+      "options": [
+        "A ranking of programs by execution time",
+        "A list of automaton states in alphabetical order",
+        "A classification of formal languages by grammar restrictions",
+        "A method for translating source code to machine code"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes a ranking of programs by execution time, which is not the concept asked about. The question concerns Chomsky hierarchy, so this mismatch makes the choice unsuitable.",
+        "This statement describes a list of automaton states in alphabetical order, which is not the concept asked about. The question concerns Chomsky hierarchy, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Chomsky hierarchy.",
+        "This statement describes a method for translating source code to machine code, which is not the concept asked about. The question concerns Chomsky hierarchy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes regular grammar?",
+      "options": [
+        "A grammar with arbitrary nested dependencies",
+        "A grammar whose language is always empty",
+        "A grammar that requires two stacks",
+        "A restricted grammar generating a regular language"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes a grammar with arbitrary nested dependencies, which is not the concept asked about. The question concerns regular grammar, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar whose language is always empty, which is not the concept asked about. The question concerns regular grammar, so this mismatch makes the choice unsuitable.",
+        "This statement describes a grammar that requires two stacks, which is not the concept asked about. The question concerns regular grammar, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains regular grammar."
+      ]
+    },
+    {
+      "question": "Which statement best describes finite language?",
+      "options": [
+        "A language containing only finitely many strings",
+        "A language with a finite alphabet necessarily only",
+        "A language recognised only by a PDA",
+        "A language that contains every possible string"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains finite language.",
+        "This statement describes a language with a finite alphabet necessarily only, which is not the concept asked about. The question concerns finite language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language recognised only by a PDA, which is not the concept asked about. The question concerns finite language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language that contains every possible string, which is not the concept asked about. The question concerns finite language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes infinite language?",
+      "options": [
+        "A language with infinitely many alphabet symbols necessarily",
+        "A language containing infinitely many strings",
+        "A language that no machine can recognise",
+        "A language accepted only by a DFA"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes a language with infinitely many alphabet symbols necessarily, which is not the concept asked about. The question concerns infinite language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains infinite language.",
+        "This statement describes a language that no machine can recognise, which is not the concept asked about. The question concerns infinite language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language accepted only by a DFA, which is not the concept asked about. The question concerns infinite language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes closure under reversal?",
+      "options": [
+        "Reversal makes every regular language undecidable",
+        "Reversal is defined only for finite languages",
+        "Reversing every string in a regular language yields a regular language",
+        "Reversal removes all accepting strings"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes reversal makes every regular language undecidable, which is not the concept asked about. The question concerns closure under reversal, so this mismatch makes the choice unsuitable.",
+        "This statement describes reversal is defined only for finite languages, which is not the concept asked about. The question concerns closure under reversal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains closure under reversal.",
+        "This statement describes reversal removes all accepting strings, which is not the concept asked about. The question concerns closure under reversal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes automaton minimisation?",
+      "options": [
+        "Adding states until every string is accepted",
+        "Converting a grammar into an ambiguous grammar",
+        "Removing the alphabet from a machine",
+        "Finding an equivalent DFA with the fewest states"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes adding states until every string is accepted, which is not the concept asked about. The question concerns automaton minimisation, so this mismatch makes the choice unsuitable.",
+        "This statement describes converting a grammar into an ambiguous grammar, which is not the concept asked about. The question concerns automaton minimisation, so this mismatch makes the choice unsuitable.",
+        "This statement describes removing the alphabet from a machine, which is not the concept asked about. The question concerns automaton minimisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains automaton minimisation."
+      ]
+    },
+    {
+      "question": "Which statement best describes equivalent automata?",
+      "options": [
+        "Automata that accept exactly the same language",
+        "Automata that have the same number of states",
+        "Automata that use identical transition diagrams",
+        "Automata that accept the same input length only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains equivalent automata.",
+        "This statement describes automata that have the same number of states, which is not the concept asked about. The question concerns equivalent automata, so this mismatch makes the choice unsuitable.",
+        "This statement describes automata that use identical transition diagrams, which is not the concept asked about. The question concerns equivalent automata, so this mismatch makes the choice unsuitable.",
+        "This statement describes automata that accept the same input length only, which is not the concept asked about. The question concerns equivalent automata, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes distinguishable states?",
+      "options": [
+        "States that have identical names",
+        "States for which some suffix leads to different acceptance outcomes",
+        "States that cannot be reached from the start",
+        "States that both reject the empty string"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes states that have identical names, which is not the concept asked about. The question concerns distinguishable states, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains distinguishable states.",
+        "This statement describes states that cannot be reached from the start, which is not the concept asked about. The question concerns distinguishable states, so this mismatch makes the choice unsuitable.",
+        "This statement describes states that both reject the empty string, which is not the concept asked about. The question concerns distinguishable states, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Myhill-Nerode idea?",
+      "options": [
+        "Every language has exactly two DFA states",
+        "A CFG is regular if it has two terminals",
+        "Language equivalence classes characterise regular languages and minimal DFA states",
+        "A Turing machine is minimal when it halts"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes every language has exactly two DFA states, which is not the concept asked about. The question concerns Myhill-Nerode idea, so this mismatch makes the choice unsuitable.",
+        "This statement describes a CFG is regular if it has two terminals, which is not the concept asked about. The question concerns Myhill-Nerode idea, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Myhill-Nerode idea.",
+        "This statement describes a Turing machine is minimal when it halts, which is not the concept asked about. The question concerns Myhill-Nerode idea, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes empty language?",
+      "options": [
+        "The language containing only the empty string",
+        "The set of all strings over an alphabet",
+        "A language with one accepting word",
+        "The language containing no strings"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes the language containing only the empty string, which is not the concept asked about. The question concerns empty language, so this mismatch makes the choice unsuitable.",
+        "This statement describes the set of all strings over an alphabet, which is not the concept asked about. The question concerns empty language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language with one accepting word, which is not the concept asked about. The question concerns empty language, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains empty language."
+      ]
+    },
+    {
+      "question": "Which statement best describes singleton language?",
+      "options": [
+        "A language containing exactly one string",
+        "A language containing no strings",
+        "A language containing every finite string",
+        "A language with one nonterminal"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains singleton language.",
+        "This statement describes a language containing no strings, which is not the concept asked about. The question concerns singleton language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language containing every finite string, which is not the concept asked about. The question concerns singleton language, so this mismatch makes the choice unsuitable.",
+        "This statement describes a language with one nonterminal, which is not the concept asked about. The question concerns singleton language, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes closure under concatenation?",
+      "options": [
+        "Concatenation always produces an undecidable language",
+        "Concatenating two regular languages produces a regular language",
+        "Only finite languages can be concatenated",
+        "Concatenation removes every empty string"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This statement describes concatenation always produces an undecidable language, which is not the concept asked about. The question concerns closure under concatenation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains closure under concatenation.",
+        "This statement describes only finite languages can be concatenated, which is not the concept asked about. The question concerns closure under concatenation, so this mismatch makes the choice unsuitable.",
+        "This statement describes concatenation removes every empty string, which is not the concept asked about. The question concerns closure under concatenation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes closure under Kleene star?",
+      "options": [
+        "Kleene star makes a language non-context-free",
+        "Kleene star applies only to a single symbol",
+        "Applying Kleene star to a regular language yields a regular language",
+        "Kleene star removes all finite repetitions"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This statement describes kleene star makes a language non-context-free, which is not the concept asked about. The question concerns closure under Kleene star, so this mismatch makes the choice unsuitable.",
+        "This statement describes kleene star applies only to a single symbol, which is not the concept asked about. The question concerns closure under Kleene star, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains closure under Kleene star.",
+        "This statement describes kleene star removes all finite repetitions, which is not the concept asked about. The question concerns closure under Kleene star, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes language equivalence problem for DFAs?",
+      "options": [
+        "It is undecidable whether a DFA accepts any string",
+        "It requires comparing every possible string one by one",
+        "It can be solved only by a Turing machine that never halts",
+        "It is decidable whether two given DFAs accept the same language"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This statement describes it is undecidable whether a DFA accepts any string, which is not the concept asked about. The question concerns language equivalence problem for DFAs, so this mismatch makes the choice unsuitable.",
+        "This statement describes it requires comparing every possible string one by one, which is not the concept asked about. The question concerns language equivalence problem for DFAs, so this mismatch makes the choice unsuitable.",
+        "This statement describes it can be solved only by a Turing machine that never halts, which is not the concept asked about. The question concerns language equivalence problem for DFAs, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains language equivalence problem for DFAs."
+      ]
+    },
+    {
+      "question": "Which statement best describes emptiness for a DFA?",
+      "options": [
+        "Reachability can determine whether any accepting state is reachable",
+        "It requires generating infinitely many strings",
+        "It is undecidable for every finite automaton",
+        "It depends on whether the alphabet is empty"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains emptiness for a DFA.",
+        "This statement describes it requires generating infinitely many strings, which is not the concept asked about. The question concerns emptiness for a DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes it is undecidable for every finite automaton, which is not the concept asked about. The question concerns emptiness for a DFA, so this mismatch makes the choice unsuitable.",
+        "This statement describes it depends on whether the alphabet is empty, which is not the concept asked about. The question concerns emptiness for a DFA, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Compare deterministic and nondeterministic finite automata and explain their relationship in language recognition.",
+      "marks": 10,
+      "model_answer": "A deterministic finite automaton has one defined next state for each state and input symbol. A nondeterministic finite automaton may have several possible next states and may include transitions that consume no input. An input is accepted by an NFA if at least one possible computation ends in an accepting state. DFAs and NFAs recognise exactly the regular languages; subset construction can convert an NFA to an equivalent DFA."
+    },
+    {
+      "question": "Explain how a context-free grammar and a pushdown automaton relate to context-free languages.",
+      "marks": 10,
+      "model_answer": "A context-free grammar uses productions with a single nonterminal on the left side to generate strings. A pushdown automaton adds stack memory to finite control. Nondeterministic pushdown automata recognise the context-free languages. The stack can represent nested structure, which finite-state memory alone cannot generally track, such as matching arbitrarily many opening and closing symbols."
+    },
+    {
+      "question": "Distinguish a decidable language from a recognisable language.",
+      "marks": 10,
+      "model_answer": "A language is decidable if a Turing machine halts on every input and correctly accepts members and rejects nonmembers. A language is recognisable if a Turing machine accepts every member, but it may run forever on some nonmembers. Every decidable language is recognisable, while not every recognisable language is decidable. The difference concerns guaranteed termination on inputs outside the language."
+    },
+    {
+      "question": "Describe the role of a reduction in proving that a decision problem is undecidable.",
+      "marks": 10,
+      "model_answer": "A reduction transforms instances of a known problem into instances of a target problem in a computable way while preserving yes-or-no answers. If the target problem had a decision algorithm, the transformation could solve the known problem as well. Therefore, reducing a known undecidable problem to a target problem shows that the target cannot be decidable. The mapping and answer preservation must be explained carefully."
+    },
+    {
+      "question": "Explain what a regular expression represents and name operations used to build regular languages.",
+      "marks": 10,
+      "model_answer": "A regular expression is a notation for describing a regular language over an alphabet. Basic constructions include union, concatenation, and Kleene star. Union allows strings from either language, concatenation joins strings in order, and Kleene star allows finite repetition including zero repetitions. These operations can describe many patterns that finite automata recognise."
+    },
+    {
+      "question": "What does the pumping lemma for regular languages establish, and how is it used?",
+      "marks": 10,
+      "model_answer": "The pumping lemma states a necessary property of every regular language: sufficiently long strings can be split into parts so that a middle section can be repeated while the resulting strings remain in the language. To prove a language is not regular, one assumes it is regular and uses the property to derive a contradiction for a carefully chosen string. Satisfying the lemma alone does not prove that a language is regular."
+    }
+  ]
+}

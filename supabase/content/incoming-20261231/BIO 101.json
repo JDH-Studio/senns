@@ -1,0 +1,1016 @@
+{
+  "code": "BIO 101",
+  "title": "General Biology I",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2022/12/Agriculture-CCMAS.pdf#page=285",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "What is the basic structural and functional unit of life?",
+      "options": [
+        "The cell",
+        "The tissue",
+        "The organ",
+        "The ecosystem"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is the basic structural and functional.",
+        "This choice describes the tissue, which does not match the concept asked about. The question concerns What is the basic structural and functional, so this mismatch makes the choice unsuitable.",
+        "This choice describes the organ, which does not match the concept asked about. The question concerns What is the basic structural and functional, so this mismatch makes the choice unsuitable.",
+        "This choice describes the ecosystem, which does not match the concept asked about. The question concerns What is the basic structural and functional, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which structure forms a selective boundary around many cells?",
+      "options": [
+        "The nucleolus",
+        "The cell membrane",
+        "The ribosome",
+        "The chromosome"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes the nucleolus, which does not match the concept asked about. The question concerns Which structure forms a selective boundary around, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which structure forms a selective boundary around.",
+        "This choice describes the ribosome, which does not match the concept asked about. The question concerns Which structure forms a selective boundary around, so this mismatch makes the choice unsuitable.",
+        "This choice describes the chromosome, which does not match the concept asked about. The question concerns Which structure forms a selective boundary around, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which organelle is a major site of aerobic respiration in eukaryotic cells?",
+      "options": [
+        "The Golgi apparatus",
+        "The lysosome",
+        "The mitochondrion",
+        "The nucleolus"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes the Golgi apparatus, which does not match the concept asked about. The question concerns Which organelle is a major site of, so this mismatch makes the choice unsuitable.",
+        "This choice describes the lysosome, which does not match the concept asked about. The question concerns Which organelle is a major site of, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which organelle is a major site of.",
+        "This choice describes the nucleolus, which does not match the concept asked about. The question concerns Which organelle is a major site of, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which organelle is associated with protein synthesis?",
+      "options": [
+        "The vacuole",
+        "The centrosome",
+        "The cell wall",
+        "The ribosome"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes the vacuole, which does not match the concept asked about. The question concerns Which organelle is associated with protein synthesis, so this mismatch makes the choice unsuitable.",
+        "This choice describes the centrosome, which does not match the concept asked about. The question concerns Which organelle is associated with protein synthesis, so this mismatch makes the choice unsuitable.",
+        "This choice describes the cell wall, which does not match the concept asked about. The question concerns Which organelle is associated with protein synthesis, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which organelle is associated with protein synthesis."
+      ]
+    },
+    {
+      "question": "What is a major role of the nucleus in a eukaryotic cell?",
+      "options": [
+        "It contains genetic material and helps regulate cell activities",
+        "It makes all cellular energy directly",
+        "It digests every substance entering the cell",
+        "It forms the outer boundary in every organism"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a major role of the.",
+        "This choice describes it makes all cellular energy directly, which does not match the concept asked about. The question concerns What is a major role of the, so this mismatch makes the choice unsuitable.",
+        "This choice describes it digests every substance entering the cell, which does not match the concept asked about. The question concerns What is a major role of the, so this mismatch makes the choice unsuitable.",
+        "This choice describes it forms the outer boundary in every organism, which does not match the concept asked about. The question concerns What is a major role of the, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the main role of chloroplasts in green plant cells?",
+      "options": [
+        "They control inheritance by making genes",
+        "They carry out photosynthesis",
+        "They digest worn-out mitochondria only",
+        "They move water through xylem"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes they control inheritance by making genes, which does not match the concept asked about. The question concerns What is the main role of chloroplasts, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the main role of chloroplasts.",
+        "This choice describes they digest worn-out mitochondria only, which does not match the concept asked about. The question concerns What is the main role of chloroplasts, so this mismatch makes the choice unsuitable.",
+        "This choice describes they move water through xylem, which does not match the concept asked about. The question concerns What is the main role of chloroplasts, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which structure gives many plant cells support and shape outside the membrane?",
+      "options": [
+        "The nuclear envelope",
+        "The nucleolus",
+        "The cell wall",
+        "The Golgi vesicle"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes the nuclear envelope, which does not match the concept asked about. The question concerns Which structure gives many plant cells support, so this mismatch makes the choice unsuitable.",
+        "This choice describes the nucleolus, which does not match the concept asked about. The question concerns Which structure gives many plant cells support, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which structure gives many plant cells support.",
+        "This choice describes the Golgi vesicle, which does not match the concept asked about. The question concerns Which structure gives many plant cells support, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is cytoplasm?",
+      "options": [
+        "The genetic code found only outside cells",
+        "A rigid layer around every animal cell",
+        "A reproductive cell of a flowering plant",
+        "Cell material in which many structures and reactions occur"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes the genetic code found only outside cells, which does not match the concept asked about. The question concerns What is cytoplasm, so this mismatch makes the choice unsuitable.",
+        "This choice describes a rigid layer around every animal cell, which does not match the concept asked about. The question concerns What is cytoplasm, so this mismatch makes the choice unsuitable.",
+        "This choice describes a reproductive cell of a flowering plant, which does not match the concept asked about. The question concerns What is cytoplasm, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is cytoplasm."
+      ]
+    },
+    {
+      "question": "What is a tissue?",
+      "options": [
+        "A group of similar cells performing related functions",
+        "A group of unrelated ecosystems",
+        "A single molecule carrying hereditary information",
+        "A population containing several species"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a tissue.",
+        "This choice describes a group of unrelated ecosystems, which does not match the concept asked about. The question concerns What is a tissue, so this mismatch makes the choice unsuitable.",
+        "This choice describes a single molecule carrying hereditary information, which does not match the concept asked about. The question concerns What is a tissue, so this mismatch makes the choice unsuitable.",
+        "This choice describes a population containing several species, which does not match the concept asked about. The question concerns What is a tissue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an organ?",
+      "options": [
+        "A collection of organisms from different habitats",
+        "A structure made of tissues working together",
+        "A cell part that makes proteins",
+        "A set of genes on one chromosome"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes a collection of organisms from different habitats, which does not match the concept asked about. The question concerns What is an organ, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an organ.",
+        "This choice describes a cell part that makes proteins, which does not match the concept asked about. The question concerns What is an organ, so this mismatch makes the choice unsuitable.",
+        "This choice describes a set of genes on one chromosome, which does not match the concept asked about. The question concerns What is an organ, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a unicellular organism?",
+      "options": [
+        "An organism with no genetic material",
+        "An organism that contains only plant tissues",
+        "An organism consisting of one cell",
+        "An organism that lives in only one habitat"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes an organism with no genetic material, which does not match the concept asked about. The question concerns What is a unicellular organism, so this mismatch makes the choice unsuitable.",
+        "This choice describes an organism that contains only plant tissues, which does not match the concept asked about. The question concerns What is a unicellular organism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a unicellular organism.",
+        "This choice describes an organism that lives in only one habitat, which does not match the concept asked about. The question concerns What is a unicellular organism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which characteristic is shared by living organisms?",
+      "options": [
+        "They all move from place to place",
+        "They all make their own food",
+        "They all have a nervous system",
+        "They carry out life processes such as metabolism"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes they all move from place to place, which does not match the concept asked about. The question concerns Which characteristic is shared by living organisms, so this mismatch makes the choice unsuitable.",
+        "This choice describes they all make their own food, which does not match the concept asked about. The question concerns Which characteristic is shared by living organisms, so this mismatch makes the choice unsuitable.",
+        "This choice describes they all have a nervous system, which does not match the concept asked about. The question concerns Which characteristic is shared by living organisms, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which characteristic is shared by living organisms."
+      ]
+    },
+    {
+      "question": "What is biological classification intended to do?",
+      "options": [
+        "Organise organisms into groups using shared characteristics",
+        "Describe only where an organism was found",
+        "Name every individual organism separately",
+        "Replace observation with personal preference"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is biological classification intended to do.",
+        "This choice describes describe only where an organism was found, which does not match the concept asked about. The question concerns What is biological classification intended to do, so this mismatch makes the choice unsuitable.",
+        "This choice describes name every individual organism separately, which does not match the concept asked about. The question concerns What is biological classification intended to do, so this mismatch makes the choice unsuitable.",
+        "This choice describes replace observation with personal preference, which does not match the concept asked about. The question concerns What is biological classification intended to do, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a species commonly understood to be?",
+      "options": [
+        "All organisms living in one particular habitat",
+        "A group of organisms able to interbreed and produce fertile offspring",
+        "Any two organisms with the same body size",
+        "Every organism in a food chain"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes all organisms living in one particular habitat, which does not match the concept asked about. The question concerns What is a species commonly understood to, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a species commonly understood to.",
+        "This choice describes any two organisms with the same body size, which does not match the concept asked about. The question concerns What is a species commonly understood to, so this mismatch makes the choice unsuitable.",
+        "This choice describes every organism in a food chain, which does not match the concept asked about. The question concerns What is a species commonly understood to, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a population in ecology?",
+      "options": [
+        "All species and physical factors on Earth",
+        "Organisms of different species in a community",
+        "Members of one species in an area at a given time",
+        "One organism together with its internal organs"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes all species and physical factors on Earth, which does not match the concept asked about. The question concerns What is a population in ecology, so this mismatch makes the choice unsuitable.",
+        "This choice describes organisms of different species in a community, which does not match the concept asked about. The question concerns What is a population in ecology, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a population in ecology.",
+        "This choice describes one organism together with its internal organs, which does not match the concept asked about. The question concerns What is a population in ecology, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a community in ecology?",
+      "options": [
+        "One species living in an area",
+        "All non-living features of a habitat",
+        "A single organism and its offspring",
+        "Populations of different species living and interacting in an area"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes one species living in an area, which does not match the concept asked about. The question concerns What is a community in ecology, so this mismatch makes the choice unsuitable.",
+        "This choice describes all non-living features of a habitat, which does not match the concept asked about. The question concerns What is a community in ecology, so this mismatch makes the choice unsuitable.",
+        "This choice describes a single organism and its offspring, which does not match the concept asked about. The question concerns What is a community in ecology, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a community in ecology."
+      ]
+    },
+    {
+      "question": "What is an ecosystem?",
+      "options": [
+        "A community of organisms interacting with their physical environment",
+        "A population of one species only",
+        "A climate region without living organisms",
+        "A food chain without non-living factors"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is an ecosystem.",
+        "This choice describes a population of one species only, which does not match the concept asked about. The question concerns What is an ecosystem, so this mismatch makes the choice unsuitable.",
+        "This choice describes a climate region without living organisms, which does not match the concept asked about. The question concerns What is an ecosystem, so this mismatch makes the choice unsuitable.",
+        "This choice describes a food chain without non-living factors, which does not match the concept asked about. The question concerns What is an ecosystem, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a habitat?",
+      "options": [
+        "The role a species performs in a food web",
+        "The place and conditions where an organism lives",
+        "The complete genetic makeup of an organism",
+        "The process by which cells divide"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes the role a species performs in a food web, which does not match the concept asked about. The question concerns What is a habitat, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a habitat.",
+        "This choice describes the complete genetic makeup of an organism, which does not match the concept asked about. The question concerns What is a habitat, so this mismatch makes the choice unsuitable.",
+        "This choice describes the process by which cells divide, which does not match the concept asked about. The question concerns What is a habitat, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an adaptation?",
+      "options": [
+        "A temporary change made by an organism’s decision",
+        "A structure that has no effect on survival or reproduction",
+        "A feature that can help an organism survive or reproduce in its environment",
+        "A learned fact passed directly into genes"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes a temporary change made by an organism’s decision, which does not match the concept asked about. The question concerns What is an adaptation, so this mismatch makes the choice unsuitable.",
+        "This choice describes a structure that has no effect on survival or reproduction, which does not match the concept asked about. The question concerns What is an adaptation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an adaptation.",
+        "This choice describes a learned fact passed directly into genes, which does not match the concept asked about. The question concerns What is an adaptation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is predation?",
+      "options": [
+        "An interaction where both organisms benefit equally",
+        "A relationship where one organism benefits without affecting another",
+        "Competition between members of the same species only",
+        "An interaction where one organism captures and eats another"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes an interaction where both organisms benefit equally, which does not match the concept asked about. The question concerns What is predation, so this mismatch makes the choice unsuitable.",
+        "This choice describes a relationship where one organism benefits without affecting another, which does not match the concept asked about. The question concerns What is predation, so this mismatch makes the choice unsuitable.",
+        "This choice describes competition between members of the same species only, which does not match the concept asked about. The question concerns What is predation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is predation."
+      ]
+    },
+    {
+      "question": "What is parasitism?",
+      "options": [
+        "An interaction where a parasite benefits while harming its host",
+        "An interaction where both organisms benefit",
+        "A relationship where neither organism is affected",
+        "A process in which decomposers make sunlight"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is parasitism.",
+        "This choice describes an interaction where both organisms benefit, which does not match the concept asked about. The question concerns What is parasitism, so this mismatch makes the choice unsuitable.",
+        "This choice describes a relationship where neither organism is affected, which does not match the concept asked about. The question concerns What is parasitism, so this mismatch makes the choice unsuitable.",
+        "This choice describes a process in which decomposers make sunlight, which does not match the concept asked about. The question concerns What is parasitism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is mutualism?",
+      "options": [
+        "An interaction in which one benefits and the other is harmed",
+        "An interaction in which both participating species benefit",
+        "A relationship where neither species benefits",
+        "A competition for exactly the same resource"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes an interaction in which one benefits and the other is harmed, which does not match the concept asked about. The question concerns What is mutualism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is mutualism.",
+        "This choice describes a relationship where neither species benefits, which does not match the concept asked about. The question concerns What is mutualism, so this mismatch makes the choice unsuitable.",
+        "This choice describes a competition for exactly the same resource, which does not match the concept asked about. The question concerns What is mutualism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is commensalism?",
+      "options": [
+        "An interaction where both species are harmed",
+        "A relationship where both species benefit equally",
+        "An interaction where one species benefits and the other is not significantly affected",
+        "A process where one predator eats another"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes an interaction where both species are harmed, which does not match the concept asked about. The question concerns What is commensalism, so this mismatch makes the choice unsuitable.",
+        "This choice describes a relationship where both species benefit equally, which does not match the concept asked about. The question concerns What is commensalism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is commensalism.",
+        "This choice describes a process where one predator eats another, which does not match the concept asked about. The question concerns What is commensalism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is competition between organisms?",
+      "options": [
+        "A relationship where one organism always benefits without effect",
+        "A process where organisms exchange genetic material only",
+        "A relationship where both species receive unlimited resources",
+        "A struggle for limited resources such as food or space"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes a relationship where one organism always benefits without effect, which does not match the concept asked about. The question concerns What is competition between organisms, so this mismatch makes the choice unsuitable.",
+        "This choice describes a process where organisms exchange genetic material only, which does not match the concept asked about. The question concerns What is competition between organisms, so this mismatch makes the choice unsuitable.",
+        "This choice describes a relationship where both species receive unlimited resources, which does not match the concept asked about. The question concerns What is competition between organisms, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is competition between organisms."
+      ]
+    },
+    {
+      "question": "What is a producer in a food chain?",
+      "options": [
+        "An organism that makes organic food from simpler substances",
+        "An organism that eats only other consumers",
+        "An organism that breaks down dead matter only",
+        "An organism that receives energy from the Sun directly in all cases"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a producer in a food.",
+        "This choice describes an organism that eats only other consumers, which does not match the concept asked about. The question concerns What is a producer in a food, so this mismatch makes the choice unsuitable.",
+        "This choice describes an organism that breaks down dead matter only, which does not match the concept asked about. The question concerns What is a producer in a food, so this mismatch makes the choice unsuitable.",
+        "This choice describes an organism that receives energy from the Sun directly in all cases, which does not match the concept asked about. The question concerns What is a producer in a food, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a decomposer’s ecological role?",
+      "options": [
+        "Producing sunlight for plants",
+        "Breaking down dead organic matter and recycling materials",
+        "Preventing all nutrient movement in soil",
+        "Hunting only the largest consumers"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes producing sunlight for plants, which does not match the concept asked about. The question concerns What is a decomposer s ecological role, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a decomposer s ecological role.",
+        "This choice describes preventing all nutrient movement in soil, which does not match the concept asked about. The question concerns What is a decomposer s ecological role, so this mismatch makes the choice unsuitable.",
+        "This choice describes hunting only the largest consumers, which does not match the concept asked about. The question concerns What is a decomposer s ecological role, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a food web?",
+      "options": [
+        "A single linear feeding sequence only",
+        "A diagram of cell organelles in a plant",
+        "A network of interconnected feeding relationships",
+        "A map showing one species’ range only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes a single linear feeding sequence only, which does not match the concept asked about. The question concerns What is a food web, so this mismatch makes the choice unsuitable.",
+        "This choice describes a diagram of cell organelles in a plant, which does not match the concept asked about. The question concerns What is a food web, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a food web.",
+        "This choice describes a map showing one species’ range only, which does not match the concept asked about. The question concerns What is a food web, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why is energy transfer between trophic levels not fully efficient?",
+      "options": [
+        "Energy is created anew at every feeding step",
+        "All consumed energy becomes new body tissue",
+        "Producers contain no stored chemical energy",
+        "Organisms use and lose some energy through life processes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes energy is created anew at every feeding step, which does not match the concept asked about. The question concerns Why is energy transfer between trophic levels, so this mismatch makes the choice unsuitable.",
+        "This choice describes all consumed energy becomes new body tissue, which does not match the concept asked about. The question concerns Why is energy transfer between trophic levels, so this mismatch makes the choice unsuitable.",
+        "This choice describes producers contain no stored chemical energy, which does not match the concept asked about. The question concerns Why is energy transfer between trophic levels, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why is energy transfer between trophic levels."
+      ]
+    },
+    {
+      "question": "What is a chromosome?",
+      "options": [
+        "A DNA-containing structure that carries genes",
+        "A cell organelle that produces glucose",
+        "A habitat occupied by one population",
+        "A protein that always forms a cell wall"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a chromosome.",
+        "This choice describes a cell organelle that produces glucose, which does not match the concept asked about. The question concerns What is a chromosome, so this mismatch makes the choice unsuitable.",
+        "This choice describes a habitat occupied by one population, which does not match the concept asked about. The question concerns What is a chromosome, so this mismatch makes the choice unsuitable.",
+        "This choice describes a protein that always forms a cell wall, which does not match the concept asked about. The question concerns What is a chromosome, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a gene?",
+      "options": [
+        "A complete organism’s entire habitat",
+        "A DNA sequence associated with a functional product or inherited trait",
+        "A type of cell membrane lipid",
+        "A group of unrelated individuals"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes a complete organism’s entire habitat, which does not match the concept asked about. The question concerns What is a gene, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a gene.",
+        "This choice describes a type of cell membrane lipid, which does not match the concept asked about. The question concerns What is a gene, so this mismatch makes the choice unsuitable.",
+        "This choice describes a group of unrelated individuals, which does not match the concept asked about. The question concerns What is a gene, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Where are genes located in a typical eukaryotic cell?",
+      "options": [
+        "Only in the cell wall",
+        "Only in the cytoplasm of every cell",
+        "On chromosomes in the nucleus, with some DNA also in organelles",
+        "Inside the Golgi apparatus exclusively"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes only in the cell wall, which does not match the concept asked about. The question concerns Where are genes located in a typical, so this mismatch makes the choice unsuitable.",
+        "This choice describes only in the cytoplasm of every cell, which does not match the concept asked about. The question concerns Where are genes located in a typical, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Where are genes located in a typical.",
+        "This choice describes inside the Golgi apparatus exclusively, which does not match the concept asked about. The question concerns Where are genes located in a typical, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an allele?",
+      "options": [
+        "A complete chromosome pair",
+        "A type of cell division",
+        "A physical feature of a habitat",
+        "One of the alternative forms of a gene"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes a complete chromosome pair, which does not match the concept asked about. The question concerns What is an allele, so this mismatch makes the choice unsuitable.",
+        "This choice describes a type of cell division, which does not match the concept asked about. The question concerns What is an allele, so this mismatch makes the choice unsuitable.",
+        "This choice describes a physical feature of a habitat, which does not match the concept asked about. The question concerns What is an allele, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an allele."
+      ]
+    },
+    {
+      "question": "What is a genotype?",
+      "options": [
+        "The genetic constitution or allele combination of an organism",
+        "The observable appearance of an organism only",
+        "The environment in which an organism lives",
+        "The number of populations in a community"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a genotype.",
+        "This choice describes the observable appearance of an organism only, which does not match the concept asked about. The question concerns What is a genotype, so this mismatch makes the choice unsuitable.",
+        "This choice describes the environment in which an organism lives, which does not match the concept asked about. The question concerns What is a genotype, so this mismatch makes the choice unsuitable.",
+        "This choice describes the number of populations in a community, which does not match the concept asked about. The question concerns What is a genotype, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a phenotype?",
+      "options": [
+        "The entire sequence of an organism’s DNA only",
+        "Observable characteristics shaped by genes and environment",
+        "A pair of alleles with no visible effects",
+        "The set of habitats occupied by a species"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes the entire sequence of an organism’s DNA only, which does not match the concept asked about. The question concerns What is a phenotype, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a phenotype.",
+        "This choice describes a pair of alleles with no visible effects, which does not match the concept asked about. The question concerns What is a phenotype, so this mismatch makes the choice unsuitable.",
+        "This choice describes the set of habitats occupied by a species, which does not match the concept asked about. The question concerns What is a phenotype, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does homozygous mean for a gene?",
+      "options": [
+        "Having two different alleles at that gene locus",
+        "Having no chromosome in a cell",
+        "Having two identical alleles at that gene locus",
+        "Having two different species in a population"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes having two different alleles at that gene locus, which does not match the concept asked about. The question concerns What does homozygous mean for a gene, so this mismatch makes the choice unsuitable.",
+        "This choice describes having no chromosome in a cell, which does not match the concept asked about. The question concerns What does homozygous mean for a gene, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does homozygous mean for a gene.",
+        "This choice describes having two different species in a population, which does not match the concept asked about. The question concerns What does homozygous mean for a gene, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does heterozygous mean for a gene?",
+      "options": [
+        "Having two identical alleles at that gene locus",
+        "Having no genes on a chromosome",
+        "Having only one cell in an organism",
+        "Having two different alleles at that gene locus"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes having two identical alleles at that gene locus, which does not match the concept asked about. The question concerns What does heterozygous mean for a gene, so this mismatch makes the choice unsuitable.",
+        "This choice describes having no genes on a chromosome, which does not match the concept asked about. The question concerns What does heterozygous mean for a gene, so this mismatch makes the choice unsuitable.",
+        "This choice describes having only one cell in an organism, which does not match the concept asked about. The question concerns What does heterozygous mean for a gene, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does heterozygous mean for a gene."
+      ]
+    },
+    {
+      "question": "In simple Mendelian inheritance, what is a dominant allele?",
+      "options": [
+        "An allele expressed in a heterozygote for the trait considered",
+        "An allele found only in every population member",
+        "An allele that is always more common",
+        "An allele that cannot be inherited"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains In simple Mendelian inheritance what is a.",
+        "This choice describes an allele found only in every population member, which does not match the concept asked about. The question concerns In simple Mendelian inheritance what is a, so this mismatch makes the choice unsuitable.",
+        "This choice describes an allele that is always more common, which does not match the concept asked about. The question concerns In simple Mendelian inheritance what is a, so this mismatch makes the choice unsuitable.",
+        "This choice describes an allele that cannot be inherited, which does not match the concept asked about. The question concerns In simple Mendelian inheritance what is a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the usual result of meiosis in humans?",
+      "options": [
+        "Diploid cells with twice the chromosome number are produced",
+        "Haploid cells with half the chromosome number are produced",
+        "Identical body cells are made for growth",
+        "All chromosomes are removed from the cell"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes diploid cells with twice the chromosome number are produced, which does not match the concept asked about. The question concerns What is the usual result of meiosis, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the usual result of meiosis.",
+        "This choice describes identical body cells are made for growth, which does not match the concept asked about. The question concerns What is the usual result of meiosis, so this mismatch makes the choice unsuitable.",
+        "This choice describes all chromosomes are removed from the cell, which does not match the concept asked about. The question concerns What is the usual result of meiosis, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is mitosis commonly used for in multicellular organisms?",
+      "options": [
+        "Production of gametes with half the chromosome number only",
+        "Mixing alleles between two individuals",
+        "Growth and replacement of cells",
+        "Changing an organism’s habitat"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes production of gametes with half the chromosome number only, which does not match the concept asked about. The question concerns What is mitosis commonly used for in, so this mismatch makes the choice unsuitable.",
+        "This choice describes mixing alleles between two individuals, which does not match the concept asked about. The question concerns What is mitosis commonly used for in, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is mitosis commonly used for in.",
+        "This choice describes changing an organism’s habitat, which does not match the concept asked about. The question concerns What is mitosis commonly used for in, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is fertilisation?",
+      "options": [
+        "Division of one body cell into two identical cells",
+        "Movement of pollen to a stigma only",
+        "Breakdown of an organism by decomposers",
+        "Fusion of gametes to form a zygote"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes division of one body cell into two identical cells, which does not match the concept asked about. The question concerns What is fertilisation, so this mismatch makes the choice unsuitable.",
+        "This choice describes movement of pollen to a stigma only, which does not match the concept asked about. The question concerns What is fertilisation, so this mismatch makes the choice unsuitable.",
+        "This choice describes breakdown of an organism by decomposers, which does not match the concept asked about. The question concerns What is fertilisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is fertilisation."
+      ]
+    },
+    {
+      "question": "What is a zygote?",
+      "options": [
+        "The cell formed after the fusion of gametes",
+        "A mature unfertilised egg in every organism",
+        "A group of cells forming a tissue",
+        "An allele found in a chromosome"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a zygote.",
+        "This choice describes a mature unfertilised egg in every organism, which does not match the concept asked about. The question concerns What is a zygote, so this mismatch makes the choice unsuitable.",
+        "This choice describes a group of cells forming a tissue, which does not match the concept asked about. The question concerns What is a zygote, so this mismatch makes the choice unsuitable.",
+        "This choice describes an allele found in a chromosome, which does not match the concept asked about. The question concerns What is a zygote, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does heredity refer to?",
+      "options": [
+        "Changes in weather across a habitat",
+        "Transmission of biological characteristics from parents to offspring",
+        "Movement of organisms between communities",
+        "Acquisition of every learned behaviour by genes"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes changes in weather across a habitat, which does not match the concept asked about. The question concerns What does heredity refer to, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does heredity refer to.",
+        "This choice describes movement of organisms between communities, which does not match the concept asked about. The question concerns What does heredity refer to, so this mismatch makes the choice unsuitable.",
+        "This choice describes acquisition of every learned behaviour by genes, which does not match the concept asked about. The question concerns What does heredity refer to, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a mutation?",
+      "options": [
+        "A temporary change in body position",
+        "A transfer of energy between trophic levels",
+        "A change in genetic material",
+        "A normal pairing of identical cells"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes a temporary change in body position, which does not match the concept asked about. The question concerns What is a mutation, so this mismatch makes the choice unsuitable.",
+        "This choice describes a transfer of energy between trophic levels, which does not match the concept asked about. The question concerns What is a mutation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a mutation.",
+        "This choice describes a normal pairing of identical cells, which does not match the concept asked about. The question concerns What is a mutation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "How can genetic variation arise in sexually reproducing populations?",
+      "options": [
+        "Every offspring receives identical DNA from both parents",
+        "The environment always creates the same genotype",
+        "Natural selection removes all genetic differences immediately",
+        "Mutation and recombination can produce different allele combinations"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes every offspring receives identical DNA from both parents, which does not match the concept asked about. The question concerns How can genetic variation arise in sexually, so this mismatch makes the choice unsuitable.",
+        "This choice describes the environment always creates the same genotype, which does not match the concept asked about. The question concerns How can genetic variation arise in sexually, so this mismatch makes the choice unsuitable.",
+        "This choice describes natural selection removes all genetic differences immediately, which does not match the concept asked about. The question concerns How can genetic variation arise in sexually, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains How can genetic variation arise in sexually."
+      ]
+    },
+    {
+      "question": "What is natural selection?",
+      "options": [
+        "Differences in survival and reproduction linked to heritable variation",
+        "An organism choosing useful genes during its lifetime",
+        "A deliberate breeding programme by a farmer",
+        "A sudden change in an individual’s needs"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is natural selection.",
+        "This choice describes an organism choosing useful genes during its lifetime, which does not match the concept asked about. The question concerns What is natural selection, so this mismatch makes the choice unsuitable.",
+        "This choice describes a deliberate breeding programme by a farmer, which does not match the concept asked about. The question concerns What is natural selection, so this mismatch makes the choice unsuitable.",
+        "This choice describes a sudden change in an individual’s needs, which does not match the concept asked about. The question concerns What is natural selection, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is biological evolution?",
+      "options": [
+        "A single organism changing its body by intention",
+        "Change in heritable characteristics of populations across generations",
+        "Daily movement of organisms within a habitat",
+        "A change in an ecosystem’s weather over one day"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes a single organism changing its body by intention, which does not match the concept asked about. The question concerns What is biological evolution, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is biological evolution.",
+        "This choice describes daily movement of organisms within a habitat, which does not match the concept asked about. The question concerns What is biological evolution, so this mismatch makes the choice unsuitable.",
+        "This choice describes a change in an ecosystem’s weather over one day, which does not match the concept asked about. The question concerns What is biological evolution, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is one basic idea in Darwinian natural selection?",
+      "options": [
+        "All individuals change equally when they need to",
+        "Traits acquired during life always pass to offspring",
+        "Heritable variations linked to reproductive success can become more common",
+        "Evolution has a fixed goal for every species"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes all individuals change equally when they need to, which does not match the concept asked about. The question concerns What is one basic idea in Darwinian, so this mismatch makes the choice unsuitable.",
+        "This choice describes traits acquired during life always pass to offspring, which does not match the concept asked about. The question concerns What is one basic idea in Darwinian, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is one basic idea in Darwinian.",
+        "This choice describes evolution has a fixed goal for every species, which does not match the concept asked about. The question concerns What is one basic idea in Darwinian, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why is acquired use or disuse alone not a sufficient modern explanation of inherited evolutionary change?",
+      "options": [
+        "Organisms never change their behaviour during life",
+        "All inherited traits are caused only by learning",
+        "Natural selection requires organisms to stop reproducing",
+        "Changes acquired during life are not necessarily passed through genes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes organisms never change their behaviour during life, which does not match the concept asked about. The question concerns Why is acquired use or disuse alone, so this mismatch makes the choice unsuitable.",
+        "This choice describes all inherited traits are caused only by learning, which does not match the concept asked about. The question concerns Why is acquired use or disuse alone, so this mismatch makes the choice unsuitable.",
+        "This choice describes natural selection requires organisms to stop reproducing, which does not match the concept asked about. The question concerns Why is acquired use or disuse alone, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why is acquired use or disuse alone."
+      ]
+    },
+    {
+      "question": "What is a fossil useful for in studying evolution?",
+      "options": [
+        "It provides evidence of past life and change through time",
+        "It proves every extinct organism had identical descendants",
+        "It shows an organism’s complete DNA in all cases",
+        "It identifies the exact behaviour of every ancient species"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a fossil useful for in.",
+        "This choice describes it proves every extinct organism had identical descendants, which does not match the concept asked about. The question concerns What is a fossil useful for in, so this mismatch makes the choice unsuitable.",
+        "This choice describes it shows an organism’s complete DNA in all cases, which does not match the concept asked about. The question concerns What is a fossil useful for in, so this mismatch makes the choice unsuitable.",
+        "This choice describes it identifies the exact behaviour of every ancient species, which does not match the concept asked about. The question concerns What is a fossil useful for in, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does biodiversity mean?",
+      "options": [
+        "The number of cells inside one organism",
+        "The variety of life at genetic, species, and ecosystem levels",
+        "The amount of rainfall in a habitat",
+        "The total energy stored in one food chain"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes the number of cells inside one organism, which does not match the concept asked about. The question concerns What does biodiversity mean, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does biodiversity mean.",
+        "This choice describes the amount of rainfall in a habitat, which does not match the concept asked about. The question concerns What does biodiversity mean, so this mismatch makes the choice unsuitable.",
+        "This choice describes the total energy stored in one food chain, which does not match the concept asked about. The question concerns What does biodiversity mean, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an abiotic factor in a habitat?",
+      "options": [
+        "A predator feeding on prey",
+        "A plant producing seeds",
+        "A non-living environmental condition such as temperature",
+        "A parasite living on a host"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes a predator feeding on prey, which does not match the concept asked about. The question concerns What is an abiotic factor in a, so this mismatch makes the choice unsuitable.",
+        "This choice describes a plant producing seeds, which does not match the concept asked about. The question concerns What is an abiotic factor in a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an abiotic factor in a.",
+        "This choice describes a parasite living on a host, which does not match the concept asked about. The question concerns What is an abiotic factor in a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which is a biotic factor?",
+      "options": [
+        "The pH of pond water",
+        "The amount of sunlight",
+        "The soil temperature",
+        "Competition among organisms for food"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes the pH of pond water, which does not match the concept asked about. The question concerns Which is a biotic factor, so this mismatch makes the choice unsuitable.",
+        "This choice describes the amount of sunlight, which does not match the concept asked about. The question concerns Which is a biotic factor, so this mismatch makes the choice unsuitable.",
+        "This choice describes the soil temperature, which does not match the concept asked about. The question concerns Which is a biotic factor, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which is a biotic factor."
+      ]
+    },
+    {
+      "question": "What is an aquatic habitat?",
+      "options": [
+        "A habitat in which water is the main living environment",
+        "A habitat found only inside a host organism",
+        "A dry region without living organisms",
+        "A place used only during migration"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is an aquatic habitat.",
+        "This choice describes a habitat found only inside a host organism, which does not match the concept asked about. The question concerns What is an aquatic habitat, so this mismatch makes the choice unsuitable.",
+        "This choice describes a dry region without living organisms, which does not match the concept asked about. The question concerns What is an aquatic habitat, so this mismatch makes the choice unsuitable.",
+        "This choice describes a place used only during migration, which does not match the concept asked about. The question concerns What is an aquatic habitat, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why can organisms in a habitat be interdependent?",
+      "options": [
+        "Each species lives without affecting any other",
+        "They affect one another through feeding and other interactions",
+        "All resources are unlimited in every habitat",
+        "Organisms do not respond to physical conditions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes each species lives without affecting any other, which does not match the concept asked about. The question concerns Why can organisms in a habitat be, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why can organisms in a habitat be.",
+        "This choice describes all resources are unlimited in every habitat, which does not match the concept asked about. The question concerns Why can organisms in a habitat be, so this mismatch makes the choice unsuitable.",
+        "This choice describes organisms do not respond to physical conditions, which does not match the concept asked about. The question concerns Why can organisms in a habitat be, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is reproduction?",
+      "options": [
+        "A process that only increases an organism’s body size",
+        "A form of competition between populations",
+        "The biological process by which organisms produce offspring",
+        "A method for classifying ecosystems"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes a process that only increases an organism’s body size, which does not match the concept asked about. The question concerns What is reproduction, so this mismatch makes the choice unsuitable.",
+        "This choice describes a form of competition between populations, which does not match the concept asked about. The question concerns What is reproduction, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is reproduction.",
+        "This choice describes a method for classifying ecosystems, which does not match the concept asked about. The question concerns What is reproduction, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is asexual reproduction?",
+      "options": [
+        "Production of offspring through fusion of gametes",
+        "A process that always involves two parents",
+        "The transfer of pollen between flowers only",
+        "Production of offspring from one parent without gamete fusion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes production of offspring through fusion of gametes, which does not match the concept asked about. The question concerns What is asexual reproduction, so this mismatch makes the choice unsuitable.",
+        "This choice describes a process that always involves two parents, which does not match the concept asked about. The question concerns What is asexual reproduction, so this mismatch makes the choice unsuitable.",
+        "This choice describes the transfer of pollen between flowers only, which does not match the concept asked about. The question concerns What is asexual reproduction, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is asexual reproduction."
+      ]
+    },
+    {
+      "question": "What is a major possible advantage of sexual reproduction?",
+      "options": [
+        "It can generate genetic variation among offspring",
+        "It always produces offspring faster than asexual reproduction",
+        "It guarantees every offspring survives",
+        "It removes all harmful alleles from a population"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a major possible advantage of.",
+        "This choice describes it always produces offspring faster than asexual reproduction, which does not match the concept asked about. The question concerns What is a major possible advantage of, so this mismatch makes the choice unsuitable.",
+        "This choice describes it guarantees every offspring survives, which does not match the concept asked about. The question concerns What is a major possible advantage of, so this mismatch makes the choice unsuitable.",
+        "This choice describes it removes all harmful alleles from a population, which does not match the concept asked about. The question concerns What is a major possible advantage of, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is pollination in flowering plants?",
+      "options": [
+        "Fusion of sperm and egg in the ovary",
+        "Transfer of pollen from anther to stigma",
+        "Movement of seeds from fruit to soil",
+        "Absorption of minerals by the roots"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice describes fusion of sperm and egg in the ovary, which does not match the concept asked about. The question concerns What is pollination in flowering plants, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is pollination in flowering plants.",
+        "This choice describes movement of seeds from fruit to soil, which does not match the concept asked about. The question concerns What is pollination in flowering plants, so this mismatch makes the choice unsuitable.",
+        "This choice describes absorption of minerals by the roots, which does not match the concept asked about. The question concerns What is pollination in flowering plants, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the role of the stigma in a flower?",
+      "options": [
+        "It produces roots for the plant",
+        "It stores all food for the embryo",
+        "It receives pollen during pollination",
+        "It forms the plant’s vascular tissue"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice describes it produces roots for the plant, which does not match the concept asked about. The question concerns What is the role of the stigma, so this mismatch makes the choice unsuitable.",
+        "This choice describes it stores all food for the embryo, which does not match the concept asked about. The question concerns What is the role of the stigma, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the role of the stigma.",
+        "This choice describes it forms the plant’s vascular tissue, which does not match the concept asked about. The question concerns What is the role of the stigma, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is ecological succession?",
+      "options": [
+        "A sudden change in an individual’s genotype",
+        "The daily movement of animals to feed",
+        "The transfer of pollen between two plants",
+        "A gradual change in a community’s composition over time"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice describes a sudden change in an individual’s genotype, which does not match the concept asked about. The question concerns What is ecological succession, so this mismatch makes the choice unsuitable.",
+        "This choice describes the daily movement of animals to feed, which does not match the concept asked about. The question concerns What is ecological succession, so this mismatch makes the choice unsuitable.",
+        "This choice describes the transfer of pollen between two plants, which does not match the concept asked about. The question concerns What is ecological succession, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is ecological succession."
+      ]
+    },
+    {
+      "question": "What is carrying capacity?",
+      "options": [
+        "The population size an environment can support under given conditions",
+        "The number of species that can ever evolve",
+        "The amount of food one organism consumes in a day",
+        "The total number of cells in a population"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is carrying capacity.",
+        "This choice describes the number of species that can ever evolve, which does not match the concept asked about. The question concerns What is carrying capacity, so this mismatch makes the choice unsuitable.",
+        "This choice describes the amount of food one organism consumes in a day, which does not match the concept asked about. The question concerns What is carrying capacity, so this mismatch makes the choice unsuitable.",
+        "This choice describes the total number of cells in a population, which does not match the concept asked about. The question concerns What is carrying capacity, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the relationship between cells, tissues, organs, and organ systems in a multicellular organism.",
+      "marks": 10,
+      "model_answer": "Cells are the basic structural and functional units of life. Similar cells can work together as a tissue. Different tissues combine to form an organ with particular functions. Organs coordinate within organ systems, and organ systems work together to support the whole organism. This organisation allows specialised tasks while keeping the organism’s activities connected."
+    },
+    {
+      "question": "Explain how genes, alleles, genotype, and phenotype are related.",
+      "marks": 10,
+      "model_answer": "A gene is a DNA sequence associated with a functional product or inherited characteristic. Alleles are alternative forms of a gene. An organism’s genotype describes its allele combination, while its phenotype describes observable characteristics. Phenotype can reflect both genotype and environmental influences. Inheritance passes genetic information from parents to offspring, but offspring may receive different allele combinations."
+    },
+    {
+      "question": "Compare mitosis and meiosis by purpose and outcome.",
+      "marks": 10,
+      "model_answer": "Mitosis commonly produces genetically similar body cells used in growth and cell replacement. It generally maintains the chromosome number of the parent cell. Meiosis produces haploid cells used in sexual reproduction and reduces chromosome number by half. It can contribute to genetic variation through processes that create different allele combinations. The two processes therefore have different roles in organisms."
+    },
+    {
+      "question": "Explain natural selection and how it can change a population over generations.",
+      "marks": 10,
+      "model_answer": "Individuals in a population may have heritable variations. If some variations are associated with greater survival or reproductive success in a particular environment, individuals carrying them may leave more offspring. Over generations, the associated alleles can become more common. Natural selection acts on variation already present or arising through genetic processes; it does not require individuals to develop traits simply because they need them."
+    },
+    {
+      "question": "Compare mutualism, commensalism, and parasitism with a description of who benefits.",
+      "marks": 10,
+      "model_answer": "In mutualism, both participating species benefit. In commensalism, one species benefits while the other is not significantly affected. In parasitism, the parasite benefits while the host is harmed. These terms describe ecological interactions and should be applied to the relationship being examined. The effects can depend on the organisms and conditions involved."
+    },
+    {
+      "question": "Explain how biotic and abiotic factors can affect organisms in a habitat.",
+      "marks": 10,
+      "model_answer": "Biotic factors are living influences such as predators, competitors, food organisms, and parasites. Abiotic factors are non-living conditions such as light, water, temperature, and soil properties. Both can affect where organisms survive and reproduce. For example, water availability can limit plant growth, while competition can affect access to space or nutrients. Organisms also interact with and sometimes change their surroundings."
+    }
+  ]
+}

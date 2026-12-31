@@ -1,0 +1,984 @@
+{
+  "code": "AUE-CSC 202",
+  "title": "System Analysis and Design",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes systems analysis?",
+      "options": [
+        "Studying a system and its needs to understand what it should do",
+        "Installing hardware without identifying a need",
+        "Writing source code before meeting users",
+        "Testing only the final interface"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains systems analysis.",
+        "This describes installing hardware without identifying a need, which is a different systems concept. The question concerns systems analysis, so this mismatch makes the choice unsuitable.",
+        "This describes writing source code before meeting users, which is a different systems concept. The question concerns systems analysis, so this mismatch makes the choice unsuitable.",
+        "This describes testing only the final interface, which is a different systems concept. The question concerns systems analysis, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes systems design?",
+      "options": [
+        "Listing complaints without proposing a solution",
+        "Specifying how a proposed system will meet requirements",
+        "Collecting data without analysing it",
+        "Operating a system after retirement"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes listing complaints without proposing a solution, which is a different systems concept. The question concerns systems design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains systems design.",
+        "This describes collecting data without analysing it, which is a different systems concept. The question concerns systems design, so this mismatch makes the choice unsuitable.",
+        "This describes operating a system after retirement, which is a different systems concept. The question concerns systems design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes system boundary?",
+      "options": [
+        "A database field separating first and last names",
+        "The physical edge of a computer screen",
+        "The line that defines what is inside a system and what is external",
+        "A rule that forbids users from giving feedback"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a database field separating first and last names, which is a different systems concept. The question concerns system boundary, so this mismatch makes the choice unsuitable.",
+        "This describes the physical edge of a computer screen, which is a different systems concept. The question concerns system boundary, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains system boundary.",
+        "This describes a rule that forbids users from giving feedback, which is a different systems concept. The question concerns system boundary, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stakeholder?",
+      "options": [
+        "A database record with no user relationship",
+        "A programmer who never interacts with the system",
+        "A software licence key",
+        "A person or group affected by or able to affect a system"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a database record with no user relationship, which is a different systems concept. The question concerns stakeholder, so this mismatch makes the choice unsuitable.",
+        "This describes a programmer who never interacts with the system, which is a different systems concept. The question concerns stakeholder, so this mismatch makes the choice unsuitable.",
+        "This describes a software licence key, which is a different systems concept. The question concerns stakeholder, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stakeholder."
+      ]
+    },
+    {
+      "question": "Which statement best describes requirements elicitation?",
+      "options": [
+        "Gathering stakeholder needs and expectations",
+        "Writing interface code from assumptions only",
+        "Deploying a system before investigation",
+        "Removing features after release"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains requirements elicitation.",
+        "This describes writing interface code from assumptions only, which is a different systems concept. The question concerns requirements elicitation, so this mismatch makes the choice unsuitable.",
+        "This describes deploying a system before investigation, which is a different systems concept. The question concerns requirements elicitation, so this mismatch makes the choice unsuitable.",
+        "This describes removing features after release, which is a different systems concept. The question concerns requirements elicitation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes interview technique?",
+      "options": [
+        "Observing only system logs without speaking to anyone",
+        "Asking stakeholders questions to learn about their work and needs",
+        "Drawing a database without requirements",
+        "Testing a program with random values only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes observing only system logs without speaking to anyone, which is a different systems concept. The question concerns interview technique, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains interview technique.",
+        "This describes drawing a database without requirements, which is a different systems concept. The question concerns interview technique, so this mismatch makes the choice unsuitable.",
+        "This describes testing a program with random values only, which is a different systems concept. The question concerns interview technique, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes observation technique?",
+      "options": [
+        "Asking users to predict every future requirement",
+        "Reviewing only the system’s colour palette",
+        "Watching users perform work to understand actual processes",
+        "Checking whether a program compiles"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes asking users to predict every future requirement, which is a different systems concept. The question concerns observation technique, so this mismatch makes the choice unsuitable.",
+        "This describes reviewing only the system’s colour palette, which is a different systems concept. The question concerns observation technique, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains observation technique.",
+        "This describes checking whether a program compiles, which is a different systems concept. The question concerns observation technique, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes questionnaire?",
+      "options": [
+        "A diagram showing data movement through a system",
+        "A tool for executing database transactions",
+        "A table that stores application passwords",
+        "A structured set of questions used to collect responses"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a diagram showing data movement through a system, which is a different systems concept. The question concerns questionnaire, so this mismatch makes the choice unsuitable.",
+        "This describes a tool for executing database transactions, which is a different systems concept. The question concerns questionnaire, so this mismatch makes the choice unsuitable.",
+        "This describes a table that stores application passwords, which is a different systems concept. The question concerns questionnaire, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains questionnaire."
+      ]
+    },
+    {
+      "question": "Which statement best describes document analysis?",
+      "options": [
+        "Reviewing existing forms, reports, and records to understand work",
+        "Deleting old files before studying the process",
+        "Writing new code without inspecting current materials",
+        "Testing a server’s physical power supply"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains document analysis.",
+        "This describes deleting old files before studying the process, which is a different systems concept. The question concerns document analysis, so this mismatch makes the choice unsuitable.",
+        "This describes writing new code without inspecting current materials, which is a different systems concept. The question concerns document analysis, so this mismatch makes the choice unsuitable.",
+        "This describes testing a server’s physical power supply, which is a different systems concept. The question concerns document analysis, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes requirement?",
+      "options": [
+        "A programming language keyword only",
+        "A needed capability, quality, or constraint of a system",
+        "A hardware component used to store data",
+        "A diagram that shows staff hierarchy"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a programming language keyword only, which is a different systems concept. The question concerns requirement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains requirement.",
+        "This describes a hardware component used to store data, which is a different systems concept. The question concerns requirement, so this mismatch makes the choice unsuitable.",
+        "This describes a diagram that shows staff hierarchy, which is a different systems concept. The question concerns requirement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes functional requirement?",
+      "options": [
+        "A statement about performance or security quality",
+        "A record of the project budget only",
+        "A statement of what a system must do",
+        "A description of the user’s physical office"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a statement about performance or security quality, which is a different systems concept. The question concerns functional requirement, so this mismatch makes the choice unsuitable.",
+        "This describes a record of the project budget only, which is a different systems concept. The question concerns functional requirement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains functional requirement.",
+        "This describes a description of the user’s physical office, which is a different systems concept. The question concerns functional requirement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes nonfunctional requirement?",
+      "options": [
+        "A feature that specifies a user task only",
+        "A list of database table names",
+        "A description of the project sponsor",
+        "A quality or constraint such as security, usability, or performance"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a feature that specifies a user task only, which is a different systems concept. The question concerns nonfunctional requirement, so this mismatch makes the choice unsuitable.",
+        "This describes a list of database table names, which is a different systems concept. The question concerns nonfunctional requirement, so this mismatch makes the choice unsuitable.",
+        "This describes a description of the project sponsor, which is a different systems concept. The question concerns nonfunctional requirement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains nonfunctional requirement."
+      ]
+    },
+    {
+      "question": "Which statement best describes requirements validation?",
+      "options": [
+        "Checking that requirements are correct, complete, and agreed",
+        "Converting all requirements directly into code",
+        "Removing stakeholder review from a project",
+        "Testing only the system’s colour scheme"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains requirements validation.",
+        "This describes converting all requirements directly into code, which is a different systems concept. The question concerns requirements validation, so this mismatch makes the choice unsuitable.",
+        "This describes removing stakeholder review from a project, which is a different systems concept. The question concerns requirements validation, so this mismatch makes the choice unsuitable.",
+        "This describes testing only the system’s colour scheme, which is a different systems concept. The question concerns requirements validation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes use case?",
+      "options": [
+        "A list of server IP addresses",
+        "A description of interactions between an actor and a system to achieve a goal",
+        "A table of hardware prices",
+        "A chart of staff reporting lines"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a list of server IP addresses, which is a different systems concept. The question concerns use case, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains use case.",
+        "This describes a table of hardware prices, which is a different systems concept. The question concerns use case, so this mismatch makes the choice unsuitable.",
+        "This describes a chart of staff reporting lines, which is a different systems concept. The question concerns use case, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes actor in a use case?",
+      "options": [
+        "A process that never has external interaction",
+        "A database field used as a primary key",
+        "A role that interacts with the system",
+        "A data store in a DFD"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a process that never has external interaction, which is a different systems concept. The question concerns actor in a use case, so this mismatch makes the choice unsuitable.",
+        "This describes a database field used as a primary key, which is a different systems concept. The question concerns actor in a use case, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains actor in a use case.",
+        "This describes a data store in a DFD, which is a different systems concept. The question concerns actor in a use case, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes data flow diagram?",
+      "options": [
+        "A diagram showing class inheritance only",
+        "A chart of project task durations",
+        "A screen layout specification",
+        "A model showing processes, data flows, data stores, and external entities"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a diagram showing class inheritance only, which is a different systems concept. The question concerns data flow diagram, so this mismatch makes the choice unsuitable.",
+        "This describes a chart of project task durations, which is a different systems concept. The question concerns data flow diagram, so this mismatch makes the choice unsuitable.",
+        "This describes a screen layout specification, which is a different systems concept. The question concerns data flow diagram, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains data flow diagram."
+      ]
+    },
+    {
+      "question": "Which statement best describes DFD process?",
+      "options": [
+        "An activity that transforms input data into output data",
+        "A passive store where data rests",
+        "An external person or system",
+        "A labelled arrow between two actors"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains DFD process.",
+        "This describes a passive store where data rests, which is a different systems concept. The question concerns DFD process, so this mismatch makes the choice unsuitable.",
+        "This describes an external person or system, which is a different systems concept. The question concerns DFD process, so this mismatch makes the choice unsuitable.",
+        "This describes a labelled arrow between two actors, which is a different systems concept. The question concerns DFD process, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DFD data store?",
+      "options": [
+        "An actor outside the system",
+        "A place where data is held for later use",
+        "A process that calculates an output",
+        "A flow showing a user action"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes an actor outside the system, which is a different systems concept. The question concerns DFD data store, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DFD data store.",
+        "This describes a process that calculates an output, which is a different systems concept. The question concerns DFD data store, so this mismatch makes the choice unsuitable.",
+        "This describes a flow showing a user action, which is a different systems concept. The question concerns DFD data store, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes DFD external entity?",
+      "options": [
+        "A process operating inside the system",
+        "A repository of stored application data",
+        "A person or system outside the model that sends or receives data",
+        "A decision made by a manager"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a process operating inside the system, which is a different systems concept. The question concerns DFD external entity, so this mismatch makes the choice unsuitable.",
+        "This describes a repository of stored application data, which is a different systems concept. The question concerns DFD external entity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains DFD external entity.",
+        "This describes a decision made by a manager, which is a different systems concept. The question concerns DFD external entity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes context diagram?",
+      "options": [
+        "A detailed view of every database field",
+        "A class diagram with method signatures",
+        "A schedule of project milestones",
+        "A high-level view of a system and its interactions with external entities"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a detailed view of every database field, which is a different systems concept. The question concerns context diagram, so this mismatch makes the choice unsuitable.",
+        "This describes a class diagram with method signatures, which is a different systems concept. The question concerns context diagram, so this mismatch makes the choice unsuitable.",
+        "This describes a schedule of project milestones, which is a different systems concept. The question concerns context diagram, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains context diagram."
+      ]
+    },
+    {
+      "question": "Which statement best describes data flow balancing?",
+      "options": [
+        "Keeping external inputs and outputs consistent between DFD levels",
+        "Ensuring every process has identical execution time",
+        "Making every data store contain the same records",
+        "Matching screen colours across user interfaces"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains data flow balancing.",
+        "This describes ensuring every process has identical execution time, which is a different systems concept. The question concerns data flow balancing, so this mismatch makes the choice unsuitable.",
+        "This describes making every data store contain the same records, which is a different systems concept. The question concerns data flow balancing, so this mismatch makes the choice unsuitable.",
+        "This describes matching screen colours across user interfaces, which is a different systems concept. The question concerns data flow balancing, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes entity-relationship model?",
+      "options": [
+        "A diagram of program control flow",
+        "A representation of data entities and relationships among them",
+        "A report of system response time",
+        "A list of user permissions only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a diagram of program control flow, which is a different systems concept. The question concerns entity-relationship model, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains entity-relationship model.",
+        "This describes a report of system response time, which is a different systems concept. The question concerns entity-relationship model, so this mismatch makes the choice unsuitable.",
+        "This describes a list of user permissions only, which is a different systems concept. The question concerns entity-relationship model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes entity?",
+      "options": [
+        "A relationship connecting two database tables only",
+        "A button on a screen",
+        "A distinguishable object or concept about which data is stored",
+        "A program instruction"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a relationship connecting two database tables only, which is a different systems concept. The question concerns entity, so this mismatch makes the choice unsuitable.",
+        "This describes a button on a screen, which is a different systems concept. The question concerns entity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains entity.",
+        "This describes a program instruction, which is a different systems concept. The question concerns entity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes attribute?",
+      "options": [
+        "A connection between two actors in a use case",
+        "A system boundary",
+        "A data flow arrow",
+        "A property that describes an entity or relationship"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a connection between two actors in a use case, which is a different systems concept. The question concerns attribute, so this mismatch makes the choice unsuitable.",
+        "This describes a system boundary, which is a different systems concept. The question concerns attribute, so this mismatch makes the choice unsuitable.",
+        "This describes a data flow arrow, which is a different systems concept. The question concerns attribute, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains attribute."
+      ]
+    },
+    {
+      "question": "Which statement best describes primary key?",
+      "options": [
+        "An attribute or set of attributes that uniquely identifies a record",
+        "A field that may repeat without constraint",
+        "A key used to encrypt all files",
+        "A label describing a relationship only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains primary key.",
+        "This describes a field that may repeat without constraint, which is a different systems concept. The question concerns primary key, so this mismatch makes the choice unsuitable.",
+        "This describes a key used to encrypt all files, which is a different systems concept. The question concerns primary key, so this mismatch makes the choice unsuitable.",
+        "This describes a label describing a relationship only, which is a different systems concept. The question concerns primary key, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes foreign key?",
+      "options": [
+        "A key that uniquely identifies every table without exception",
+        "An attribute that references a key in another table",
+        "A password used to access a database",
+        "A field that cannot contain a value"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a key that uniquely identifies every table without exception, which is a different systems concept. The question concerns foreign key, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains foreign key.",
+        "This describes a password used to access a database, which is a different systems concept. The question concerns foreign key, so this mismatch makes the choice unsuitable.",
+        "This describes a field that cannot contain a value, which is a different systems concept. The question concerns foreign key, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes one-to-many relationship?",
+      "options": [
+        "Each record on both sides must match one only",
+        "Every record must relate to every record",
+        "One record in a first entity can relate to several records in another",
+        "A relationship with no participating entities"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes each record on both sides must match one only, which is a different systems concept. The question concerns one-to-many relationship, so this mismatch makes the choice unsuitable.",
+        "This describes every record must relate to every record, which is a different systems concept. The question concerns one-to-many relationship, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains one-to-many relationship.",
+        "This describes a relationship with no participating entities, which is a different systems concept. The question concerns one-to-many relationship, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes many-to-many relationship?",
+      "options": [
+        "One record may relate to only one record total",
+        "A relationship with exactly one entity",
+        "A relationship that cannot be represented in data",
+        "Records on each side may relate to several records on the other"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes one record may relate to only one record total, which is a different systems concept. The question concerns many-to-many relationship, so this mismatch makes the choice unsuitable.",
+        "This describes a relationship with exactly one entity, which is a different systems concept. The question concerns many-to-many relationship, so this mismatch makes the choice unsuitable.",
+        "This describes a relationship that cannot be represented in data, which is a different systems concept. The question concerns many-to-many relationship, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains many-to-many relationship."
+      ]
+    },
+    {
+      "question": "Which statement best describes normalisation?",
+      "options": [
+        "Structuring relational data to reduce redundancy and update anomalies",
+        "Adding duplicate fields to every table",
+        "Combining every entity into one large record",
+        "Encrypting data before storage"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains normalisation.",
+        "This describes adding duplicate fields to every table, which is a different systems concept. The question concerns normalisation, so this mismatch makes the choice unsuitable.",
+        "This describes combining every entity into one large record, which is a different systems concept. The question concerns normalisation, so this mismatch makes the choice unsuitable.",
+        "This describes encrypting data before storage, which is a different systems concept. The question concerns normalisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes data dictionary?",
+      "options": [
+        "A list of user passwords and access tokens",
+        "A catalogue defining data elements and their meanings",
+        "A chart of system execution time",
+        "A sequence of UI screen mockups"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a list of user passwords and access tokens, which is a different systems concept. The question concerns data dictionary, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains data dictionary.",
+        "This describes a chart of system execution time, which is a different systems concept. The question concerns data dictionary, so this mismatch makes the choice unsuitable.",
+        "This describes a sequence of UI screen mockups, which is a different systems concept. The question concerns data dictionary, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes process modelling?",
+      "options": [
+        "Representing only physical network cables",
+        "Choosing a programming language before analysis",
+        "Representing activities and how they transform information",
+        "Recording the organisation’s annual budget"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes representing only physical network cables, which is a different systems concept. The question concerns process modelling, so this mismatch makes the choice unsuitable.",
+        "This describes choosing a programming language before analysis, which is a different systems concept. The question concerns process modelling, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains process modelling.",
+        "This describes recording the organisation’s annual budget, which is a different systems concept. The question concerns process modelling, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes top-down design?",
+      "options": [
+        "Combining small modules into one unstructured program",
+        "Starting with hardware purchases before requirements",
+        "Testing the finished product without a design",
+        "Decomposing a large system into progressively smaller parts"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes combining small modules into one unstructured program, which is a different systems concept. The question concerns top-down design, so this mismatch makes the choice unsuitable.",
+        "This describes starting with hardware purchases before requirements, which is a different systems concept. The question concerns top-down design, so this mismatch makes the choice unsuitable.",
+        "This describes testing the finished product without a design, which is a different systems concept. The question concerns top-down design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains top-down design."
+      ]
+    },
+    {
+      "question": "Which statement best describes bottom-up design?",
+      "options": [
+        "Building larger structures from smaller components",
+        "Breaking the system goal into smaller objectives",
+        "Ignoring reusable components during development",
+        "Starting with a user guide before analysis"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains bottom-up design.",
+        "This describes breaking the system goal into smaller objectives, which is a different systems concept. The question concerns bottom-up design, so this mismatch makes the choice unsuitable.",
+        "This describes ignoring reusable components during development, which is a different systems concept. The question concerns bottom-up design, so this mismatch makes the choice unsuitable.",
+        "This describes starting with a user guide before analysis, which is a different systems concept. The question concerns bottom-up design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes software development life cycle?",
+      "options": [
+        "A method for measuring user satisfaction only",
+        "A structured set of activities from planning through maintenance",
+        "A type of data model",
+        "A process limited to writing code"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for measuring user satisfaction only, which is a different systems concept. The question concerns software development life cycle, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains software development life cycle.",
+        "This describes a type of data model, which is a different systems concept. The question concerns software development life cycle, so this mismatch makes the choice unsuitable.",
+        "This describes a process limited to writing code, which is a different systems concept. The question concerns software development life cycle, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes feasibility study?",
+      "options": [
+        "Writing detailed program code before approval",
+        "Measuring only a system’s font size",
+        "Assessing whether a proposed system is practical and worthwhile",
+        "Removing all cost estimates from a project"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes writing detailed program code before approval, which is a different systems concept. The question concerns feasibility study, so this mismatch makes the choice unsuitable.",
+        "This describes measuring only a system’s font size, which is a different systems concept. The question concerns feasibility study, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains feasibility study.",
+        "This describes removing all cost estimates from a project, which is a different systems concept. The question concerns feasibility study, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes technical feasibility?",
+      "options": [
+        "Checking whether users like a logo",
+        "Estimating only the system’s marketing cost",
+        "Deciding whether the organisation needs any system",
+        "Assessing whether required technology and skills are available"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes checking whether users like a logo, which is a different systems concept. The question concerns technical feasibility, so this mismatch makes the choice unsuitable.",
+        "This describes estimating only the system’s marketing cost, which is a different systems concept. The question concerns technical feasibility, so this mismatch makes the choice unsuitable.",
+        "This describes deciding whether the organisation needs any system, which is a different systems concept. The question concerns technical feasibility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains technical feasibility."
+      ]
+    },
+    {
+      "question": "Which statement best describes economic feasibility?",
+      "options": [
+        "Assessing expected costs and benefits of a proposal",
+        "Checking whether a data flow has an arrow",
+        "Choosing a database column name",
+        "Testing whether users can read a button"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains economic feasibility.",
+        "This describes checking whether a data flow has an arrow, which is a different systems concept. The question concerns economic feasibility, so this mismatch makes the choice unsuitable.",
+        "This describes choosing a database column name, which is a different systems concept. The question concerns economic feasibility, so this mismatch makes the choice unsuitable.",
+        "This describes testing whether users can read a button, which is a different systems concept. The question concerns economic feasibility, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes operational feasibility?",
+      "options": [
+        "Checking if a programming language supports recursion",
+        "Assessing whether the system can work within the organisation",
+        "Measuring database storage capacity only",
+        "Comparing screen resolutions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes checking if a programming language supports recursion, which is a different systems concept. The question concerns operational feasibility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains operational feasibility.",
+        "This describes measuring database storage capacity only, which is a different systems concept. The question concerns operational feasibility, so this mismatch makes the choice unsuitable.",
+        "This describes comparing screen resolutions, which is a different systems concept. The question concerns operational feasibility, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes project scope?",
+      "options": [
+        "The size of a data field",
+        "The number of users who log in each day",
+        "The boundaries of work and deliverables included in a project",
+        "The list of program variables"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the size of a data field, which is a different systems concept. The question concerns project scope, so this mismatch makes the choice unsuitable.",
+        "This describes the number of users who log in each day, which is a different systems concept. The question concerns project scope, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains project scope.",
+        "This describes the list of program variables, which is a different systems concept. The question concerns project scope, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes prototyping?",
+      "options": [
+        "Deploying a final product without evaluation",
+        "Copying an existing system without analysis",
+        "Removing stakeholder involvement",
+        "Creating an early model to explore or validate a design"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes deploying a final product without evaluation, which is a different systems concept. The question concerns prototyping, so this mismatch makes the choice unsuitable.",
+        "This describes copying an existing system without analysis, which is a different systems concept. The question concerns prototyping, so this mismatch makes the choice unsuitable.",
+        "This describes removing stakeholder involvement, which is a different systems concept. The question concerns prototyping, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains prototyping."
+      ]
+    },
+    {
+      "question": "Which statement best describes requirements traceability?",
+      "options": [
+        "Linking requirements to design, implementation, and tests",
+        "Storing requirements without unique identifiers",
+        "Mapping data fields to screen colours only",
+        "Keeping project tasks in alphabetical order"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains requirements traceability.",
+        "This describes storing requirements without unique identifiers, which is a different systems concept. The question concerns requirements traceability, so this mismatch makes the choice unsuitable.",
+        "This describes mapping data fields to screen colours only, which is a different systems concept. The question concerns requirements traceability, so this mismatch makes the choice unsuitable.",
+        "This describes keeping project tasks in alphabetical order, which is a different systems concept. The question concerns requirements traceability, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes system architecture?",
+      "options": [
+        "The physical decoration of a computer room",
+        "The high-level structure of components and their interactions",
+        "The order of rows in a spreadsheet",
+        "The text shown on one button"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the physical decoration of a computer room, which is a different systems concept. The question concerns system architecture, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains system architecture.",
+        "This describes the order of rows in a spreadsheet, which is a different systems concept. The question concerns system architecture, so this mismatch makes the choice unsuitable.",
+        "This describes the text shown on one button, which is a different systems concept. The question concerns system architecture, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes modular design?",
+      "options": [
+        "Combining all functions into one inseparable unit",
+        "Duplicating every data field in every module",
+        "Dividing a system into components with defined responsibilities",
+        "Avoiding interfaces between components"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes combining all functions into one inseparable unit, which is a different systems concept. The question concerns modular design, so this mismatch makes the choice unsuitable.",
+        "This describes duplicating every data field in every module, which is a different systems concept. The question concerns modular design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains modular design.",
+        "This describes avoiding interfaces between components, which is a different systems concept. The question concerns modular design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes coupling?",
+      "options": [
+        "The clarity of a module’s single responsibility",
+        "The number of records in a database",
+        "The time users spend on a home page",
+        "The degree of dependency between system modules"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the clarity of a module’s single responsibility, which is a different systems concept. The question concerns coupling, so this mismatch makes the choice unsuitable.",
+        "This describes the number of records in a database, which is a different systems concept. The question concerns coupling, so this mismatch makes the choice unsuitable.",
+        "This describes the time users spend on a home page, which is a different systems concept. The question concerns coupling, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains coupling."
+      ]
+    },
+    {
+      "question": "Which statement best describes cohesion?",
+      "options": [
+        "How closely related the responsibilities within a module are",
+        "The number of modules connected to a network",
+        "The amount of data stored in memory",
+        "The speed of a processor"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains cohesion.",
+        "This describes the number of modules connected to a network, which is a different systems concept. The question concerns cohesion, so this mismatch makes the choice unsuitable.",
+        "This describes the amount of data stored in memory, which is a different systems concept. The question concerns cohesion, so this mismatch makes the choice unsuitable.",
+        "This describes the speed of a processor, which is a different systems concept. The question concerns cohesion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes interface design?",
+      "options": [
+        "Defining only database indexes",
+        "Planning how users interact with system functions",
+        "Choosing server hardware without user input",
+        "Writing system logs after an error"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes defining only database indexes, which is a different systems concept. The question concerns interface design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains interface design.",
+        "This describes choosing server hardware without user input, which is a different systems concept. The question concerns interface design, so this mismatch makes the choice unsuitable.",
+        "This describes writing system logs after an error, which is a different systems concept. The question concerns interface design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes usability?",
+      "options": [
+        "The number of features in a software package",
+        "The amount of code written by a team",
+        "How effectively and satisfactorily intended users can use a system",
+        "The physical size of a database server"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the number of features in a software package, which is a different systems concept. The question concerns usability, so this mismatch makes the choice unsuitable.",
+        "This describes the amount of code written by a team, which is a different systems concept. The question concerns usability, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains usability.",
+        "This describes the physical size of a database server, which is a different systems concept. The question concerns usability, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes accessibility?",
+      "options": [
+        "Limiting system use to users with the newest devices",
+        "Removing text labels from controls",
+        "Using colour as the only way to convey information",
+        "Designing interactions to work for people with varied abilities"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes limiting system use to users with the newest devices, which is a different systems concept. The question concerns accessibility, so this mismatch makes the choice unsuitable.",
+        "This describes removing text labels from controls, which is a different systems concept. The question concerns accessibility, so this mismatch makes the choice unsuitable.",
+        "This describes using colour as the only way to convey information, which is a different systems concept. The question concerns accessibility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains accessibility."
+      ]
+    },
+    {
+      "question": "Which statement best describes input design?",
+      "options": [
+        "Planning how users or devices enter data into a system",
+        "Planning how a system archives old reports",
+        "Choosing the project’s organisation chart",
+        "Designing only the system’s network cables"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains input design.",
+        "This describes planning how a system archives old reports, which is a different systems concept. The question concerns input design, so this mismatch makes the choice unsuitable.",
+        "This describes choosing the project’s organisation chart, which is a different systems concept. The question concerns input design, so this mismatch makes the choice unsuitable.",
+        "This describes designing only the system’s network cables, which is a different systems concept. The question concerns input design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes output design?",
+      "options": [
+        "Defining how users enter all data",
+        "Planning how system results are presented to users",
+        "Choosing a project sponsor",
+        "Deciding which requirements to ignore"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes defining how users enter all data, which is a different systems concept. The question concerns output design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains output design.",
+        "This describes choosing a project sponsor, which is a different systems concept. The question concerns output design, so this mismatch makes the choice unsuitable.",
+        "This describes deciding which requirements to ignore, which is a different systems concept. The question concerns output design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes database design?",
+      "options": [
+        "Designing the colour theme of a screen",
+        "Choosing only the system’s help text",
+        "Structuring data storage, relationships, and access",
+        "Scheduling meetings for the project team"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes designing the colour theme of a screen, which is a different systems concept. The question concerns database design, so this mismatch makes the choice unsuitable.",
+        "This describes choosing only the system’s help text, which is a different systems concept. The question concerns database design, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains database design.",
+        "This describes scheduling meetings for the project team, which is a different systems concept. The question concerns database design, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes validation rule?",
+      "options": [
+        "A method for granting every user administrator rights",
+        "A diagram that shows organisational reporting",
+        "A process that sends data to a printer",
+        "A constraint that checks whether input satisfies defined conditions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a method for granting every user administrator rights, which is a different systems concept. The question concerns validation rule, so this mismatch makes the choice unsuitable.",
+        "This describes a diagram that shows organisational reporting, which is a different systems concept. The question concerns validation rule, so this mismatch makes the choice unsuitable.",
+        "This describes a process that sends data to a printer, which is a different systems concept. The question concerns validation rule, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains validation rule."
+      ]
+    },
+    {
+      "question": "Which statement best describes system testing?",
+      "options": [
+        "Evaluating an integrated system against specified requirements",
+        "Checking one function in isolation only",
+        "Reviewing the project’s marketing brochure",
+        "Installing the system without testing"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains system testing.",
+        "This describes checking one function in isolation only, which is a different systems concept. The question concerns system testing, so this mismatch makes the choice unsuitable.",
+        "This describes reviewing the project’s marketing brochure, which is a different systems concept. The question concerns system testing, so this mismatch makes the choice unsuitable.",
+        "This describes installing the system without testing, which is a different systems concept. The question concerns system testing, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes acceptance testing?",
+      "options": [
+        "Measuring CPU temperature after shutdown",
+        "Checking whether a system meets user or business acceptance criteria",
+        "Testing a single source-code statement only",
+        "Reviewing a database schema without users"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes measuring CPU temperature after shutdown, which is a different systems concept. The question concerns acceptance testing, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains acceptance testing.",
+        "This describes testing a single source-code statement only, which is a different systems concept. The question concerns acceptance testing, so this mismatch makes the choice unsuitable.",
+        "This describes reviewing a database schema without users, which is a different systems concept. The question concerns acceptance testing, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes change management?",
+      "options": [
+        "Making production changes without records",
+        "Removing user training after deployment",
+        "Controlling and communicating changes to a system or project",
+        "Changing requirements without impact review"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes making production changes without records, which is a different systems concept. The question concerns change management, so this mismatch makes the choice unsuitable.",
+        "This describes removing user training after deployment, which is a different systems concept. The question concerns change management, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains change management.",
+        "This describes changing requirements without impact review, which is a different systems concept. The question concerns change management, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes system maintenance?",
+      "options": [
+        "The initial collection of requirements only",
+        "A one-time project feasibility check",
+        "The design of a single data-entry form",
+        "Activities that keep or improve a system after deployment"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the initial collection of requirements only, which is a different systems concept. The question concerns system maintenance, so this mismatch makes the choice unsuitable.",
+        "This describes a one-time project feasibility check, which is a different systems concept. The question concerns system maintenance, so this mismatch makes the choice unsuitable.",
+        "This describes the design of a single data-entry form, which is a different systems concept. The question concerns system maintenance, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains system maintenance."
+      ]
+    },
+    {
+      "question": "Which statement best describes computer-aided software engineering?",
+      "options": [
+        "Tools that support software analysis, design, development, or maintenance",
+        "Hardware used only for gaming",
+        "A method of selecting project sponsors",
+        "A standard for shipping computers"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains computer-aided software engineering.",
+        "This describes hardware used only for gaming, which is a different systems concept. The question concerns computer-aided software engineering, so this mismatch makes the choice unsuitable.",
+        "This describes a method of selecting project sponsors, which is a different systems concept. The question concerns computer-aided software engineering, so this mismatch makes the choice unsuitable.",
+        "This describes a standard for shipping computers, which is a different systems concept. The question concerns computer-aided software engineering, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes implementation strategy?",
+      "options": [
+        "A method for changing a user’s password",
+        "A planned approach for building or introducing a system",
+        "A process for counting database rows",
+        "A diagram of a single user screen"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for changing a user’s password, which is a different systems concept. The question concerns implementation strategy, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains implementation strategy.",
+        "This describes a process for counting database rows, which is a different systems concept. The question concerns implementation strategy, so this mismatch makes the choice unsuitable.",
+        "This describes a diagram of a single user screen, which is a different systems concept. The question concerns implementation strategy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes system conversion?",
+      "options": [
+        "Changing the colour of a single interface button",
+        "Converting a data value from text to a number only",
+        "Moving from an existing system to a replacement system",
+        "Backing up one user’s documents"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes changing the colour of a single interface button, which is a different systems concept. The question concerns system conversion, so this mismatch makes the choice unsuitable.",
+        "This describes converting a data value from text to a number only, which is a different systems concept. The question concerns system conversion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains system conversion.",
+        "This describes backing up one user’s documents, which is a different systems concept. The question concerns system conversion, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how requirements elicitation and validation contribute to a successful information system.",
+      "marks": 10,
+      "model_answer": "Elicitation gathers needs and constraints from stakeholders using methods such as interviews, observation, questionnaires, and document analysis. Validation checks that requirements are clear, feasible, consistent, and agreed by relevant people. Together, these activities reduce misunderstandings and help the team build a system that addresses real work needs. Requirements should remain traceable to design choices and tests."
+    },
+    {
+      "question": "Compare data flow diagrams and entity-relationship models.",
+      "marks": 10,
+      "model_answer": "A data flow diagram models processes, data flows, data stores, and external entities, showing how information moves and is transformed. An entity-relationship model describes data entities, their attributes, and relationships. The two models answer different questions: how work and data move, and how persistent data is structured. They can complement each other during analysis and design."
+    },
+    {
+      "question": "Describe the purpose of feasibility analysis and name three dimensions it may consider.",
+      "marks": 10,
+      "model_answer": "Feasibility analysis helps determine whether a proposed system is practical and worthwhile before major investment. Technical feasibility considers technology and skills. Economic feasibility compares expected costs and benefits. Operational feasibility considers whether the system can function in the organisation and be accepted by its users. Other project constraints may also matter."
+    },
+    {
+      "question": "Explain how modular design, coupling, and cohesion relate to system architecture.",
+      "marks": 10,
+      "model_answer": "Modular design divides a system into components with defined responsibilities. Cohesion describes how closely related a module’s responsibilities are; higher cohesion is generally desirable. Coupling describes dependencies between modules; lower unnecessary coupling can make change and testing easier. Architecture defines the high-level components and their interactions, so these qualities influence maintainability."
+    },
+    {
+      "question": "Discuss two principles of usable and accessible user-interface design.",
+      "marks": 10,
+      "model_answer": "A usable interface makes common tasks understandable and gives clear feedback about system state. An accessible interface supports people with varied abilities, including keyboard access, readable content, and alternatives to colour-only cues. Designers should involve intended users, test prototypes, and revise based on observed difficulties. Consistent controls and clear error messages can also help."
+    },
+    {
+      "question": "Describe how a prototype can support analysis and design.",
+      "marks": 10,
+      "model_answer": "A prototype is an early model used to explore requirements or a proposed design. Stakeholders can react to screens or workflows and reveal missing needs or misunderstandings. The team can revise the model before full implementation. A prototype is not automatically a finished system, and its purpose and limitations should be clear to participants."
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "code": "AUE-GST 101",
+  "title": "Use of Library",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "What is the main purpose of a university library?",
+      "options": [
+        "Support learning, teaching, and research with organised information resources",
+        "Replace every course with a single reference book",
+        "Provide leisure services unrelated to learning",
+        "Store materials without helping users locate them"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is the main purpose of a.",
+        "This choice concerns replace every course with a single reference book, which does not answer the question accurately. The question concerns What is the main purpose of a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns provide leisure services unrelated to learning, which does not answer the question accurately. The question concerns What is the main purpose of a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns store materials without helping users locate them, which does not answer the question accurately. The question concerns What is the main purpose of a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a catalogue used for in a library?",
+      "options": [
+        "To calculate a student’s examination average",
+        "To search records describing resources held or accessed",
+        "To reserve classrooms for lectures",
+        "To measure the age of printed paper"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns to calculate a student’s examination average, which does not answer the question accurately. The question concerns What is a catalogue used for in, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a catalogue used for in.",
+        "This choice concerns to reserve classrooms for lectures, which does not answer the question accurately. The question concerns What is a catalogue used for in, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to measure the age of printed paper, which does not answer the question accurately. The question concerns What is a catalogue used for in, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does an author search help a library user find?",
+      "options": [
+        "Every resource about a chosen subject only",
+        "Items published in one particular year only",
+        "Resources associated with a known creator",
+        "Books currently available for borrowing only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns every resource about a chosen subject only, which does not answer the question accurately. The question concerns What does an author search help a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns items published in one particular year only, which does not answer the question accurately. The question concerns What does an author search help a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does an author search help a.",
+        "This choice concerns books currently available for borrowing only, which does not answer the question accurately. The question concerns What does an author search help a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does a title search require the user to know?",
+      "options": [
+        "The book’s shelf location before searching",
+        "The author’s home address",
+        "The number of pages in every edition",
+        "Some or all words from the resource title"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns the book’s shelf location before searching, which does not answer the question accurately. The question concerns What does a title search require the, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the author’s home address, which does not answer the question accurately. The question concerns What does a title search require the, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the number of pages in every edition, which does not answer the question accurately. The question concerns What does a title search require the, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does a title search require the."
+      ]
+    },
+    {
+      "question": "What is a subject search useful for?",
+      "options": [
+        "Finding resources about a topic or concept",
+        "Finding all books by one known author",
+        "Checking a borrower’s return history",
+        "Locating a library building on campus"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a subject search useful for.",
+        "This choice concerns finding all books by one known author, which does not answer the question accurately. The question concerns What is a subject search useful for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns checking a borrower’s return history, which does not answer the question accurately. The question concerns What is a subject search useful for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns locating a library building on campus, which does not answer the question accurately. The question concerns What is a subject search useful for, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why use keywords when searching a catalogue?",
+      "options": [
+        "They guarantee that every result is authoritative",
+        "They can retrieve records containing relevant terms",
+        "They replace the need to assess search results",
+        "They limit results to printed books only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns they guarantee that every result is authoritative, which does not answer the question accurately. The question concerns Why use keywords when searching a catalogue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why use keywords when searching a catalogue.",
+        "This choice concerns they replace the need to assess search results, which does not answer the question accurately. The question concerns Why use keywords when searching a catalogue, so this mismatch makes the choice unsuitable.",
+        "This choice concerns they limit results to printed books only, which does not answer the question accurately. The question concerns Why use keywords when searching a catalogue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a call number for?",
+      "options": [
+        "Recording the price a user paid for a book",
+        "Showing how many pages a book contains",
+        "Identifying a resource’s organised shelf location",
+        "Naming the person who borrowed a resource"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns recording the price a user paid for a book, which does not answer the question accurately. The question concerns What is a call number for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns showing how many pages a book contains, which does not answer the question accurately. The question concerns What is a call number for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a call number for.",
+        "This choice concerns naming the person who borrowed a resource, which does not answer the question accurately. The question concerns What is a call number for, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What should a user do after finding a catalogue record?",
+      "options": [
+        "Assume the item is on the nearest desk",
+        "Return to the search without reading the record",
+        "Treat every edition as identical in location",
+        "Check its location and availability details"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns assume the item is on the nearest desk, which does not answer the question accurately. The question concerns What should a user do after finding, so this mismatch makes the choice unsuitable.",
+        "This choice concerns return to the search without reading the record, which does not answer the question accurately. The question concerns What should a user do after finding, so this mismatch makes the choice unsuitable.",
+        "This choice concerns treat every edition as identical in location, which does not answer the question accurately. The question concerns What should a user do after finding, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What should a user do after finding."
+      ]
+    },
+    {
+      "question": "What is a reference resource commonly designed to provide?",
+      "options": [
+        "Focused information for consultation on particular questions",
+        "A complete substitute for all course instruction",
+        "A personal record of library borrowing",
+        "A guaranteed answer to every research question"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a reference resource commonly designed.",
+        "This choice concerns a complete substitute for all course instruction, which does not answer the question accurately. The question concerns What is a reference resource commonly designed, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a personal record of library borrowing, which does not answer the question accurately. The question concerns What is a reference resource commonly designed, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a guaranteed answer to every research question, which does not answer the question accurately. The question concerns What is a reference resource commonly designed, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which resource is a common example of a reference work?",
+      "options": [
+        "A student’s private diary",
+        "An encyclopaedia that summarises topics",
+        "A blank exercise book",
+        "A daily meal timetable"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a student’s private diary, which does not answer the question accurately. The question concerns Which resource is a common example of, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Which resource is a common example of.",
+        "This choice concerns a blank exercise book, which does not answer the question accurately. The question concerns Which resource is a common example of, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a daily meal timetable, which does not answer the question accurately. The question concerns Which resource is a common example of, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a dictionary especially useful for checking?",
+      "options": [
+        "The circulation status of a library book",
+        "The accuracy of every historical claim",
+        "Word meanings, spelling, and usage information",
+        "The location of an entire university campus"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns the circulation status of a library book, which does not answer the question accurately. The question concerns What is a dictionary especially useful for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the accuracy of every historical claim, which does not answer the question accurately. The question concerns What is a dictionary especially useful for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a dictionary especially useful for.",
+        "This choice concerns the location of an entire university campus, which does not answer the question accurately. The question concerns What is a dictionary especially useful for, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What does an atlas primarily contain?",
+      "options": [
+        "Biographies arranged by occupation",
+        "Definitions arranged alphabetically",
+        "Research papers arranged by citation count",
+        "Maps and related geographic information"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns biographies arranged by occupation, which does not answer the question accurately. The question concerns What does an atlas primarily contain, so this mismatch makes the choice unsuitable.",
+        "This choice concerns definitions arranged alphabetically, which does not answer the question accurately. The question concerns What does an atlas primarily contain, so this mismatch makes the choice unsuitable.",
+        "This choice concerns research papers arranged by citation count, which does not answer the question accurately. The question concerns What does an atlas primarily contain, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What does an atlas primarily contain."
+      ]
+    },
+    {
+      "question": "What information does a bibliography provide?",
+      "options": [
+        "Details of sources relevant to a work or topic",
+        "A list of library staff duty hours",
+        "A summary of every chapter in a book",
+        "A record of examination marks for a class"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What information does a bibliography provide.",
+        "This choice concerns a list of library staff duty hours, which does not answer the question accurately. The question concerns What information does a bibliography provide, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a summary of every chapter in a book, which does not answer the question accurately. The question concerns What information does a bibliography provide, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a record of examination marks for a class, which does not answer the question accurately. The question concerns What information does a bibliography provide, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an index designed to help readers do?",
+      "options": [
+        "Borrow a resource without library registration",
+        "Locate topics or terms within a larger work",
+        "Identify the author’s academic qualifications",
+        "Determine whether an argument is morally acceptable"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns borrow a resource without library registration, which does not answer the question accurately. The question concerns What is an index designed to help, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an index designed to help.",
+        "This choice concerns identify the author’s academic qualifications, which does not answer the question accurately. The question concerns What is an index designed to help, so this mismatch makes the choice unsuitable.",
+        "This choice concerns determine whether an argument is morally acceptable, which does not answer the question accurately. The question concerns What is an index designed to help, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a scholarly journal article typically written to do?",
+      "options": [
+        "Advertise consumer products to a general audience",
+        "Record informal messages between classmates",
+        "Present or discuss research for an academic audience",
+        "Provide a fiction story for entertainment only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns advertise consumer products to a general audience, which does not answer the question accurately. The question concerns What is a scholarly journal article typically, so this mismatch makes the choice unsuitable.",
+        "This choice concerns record informal messages between classmates, which does not answer the question accurately. The question concerns What is a scholarly journal article typically, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a scholarly journal article typically.",
+        "This choice concerns provide a fiction story for entertainment only, which does not answer the question accurately. The question concerns What is a scholarly journal article typically, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why might a peer-reviewed article be useful?",
+      "options": [
+        "Review guarantees every finding is correct forever",
+        "Review removes the need to inspect methods",
+        "Review means the article has no limitations",
+        "Subject specialists have assessed it before publication"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns review guarantees every finding is correct forever, which does not answer the question accurately. The question concerns Why might a peer reviewed article be, so this mismatch makes the choice unsuitable.",
+        "This choice concerns review removes the need to inspect methods, which does not answer the question accurately. The question concerns Why might a peer reviewed article be, so this mismatch makes the choice unsuitable.",
+        "This choice concerns review means the article has no limitations, which does not answer the question accurately. The question concerns Why might a peer reviewed article be, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why might a peer reviewed article be."
+      ]
+    },
+    {
+      "question": "What should a researcher check when evaluating an information source?",
+      "options": [
+        "Its author, evidence, purpose, and relevance",
+        "Its cover colour and page thickness alone",
+        "Whether it agrees with the researcher’s first opinion",
+        "How often the title appears in conversation"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What should a researcher check when evaluating.",
+        "This choice concerns its cover colour and page thickness alone, which does not answer the question accurately. The question concerns What should a researcher check when evaluating, so this mismatch makes the choice unsuitable.",
+        "This choice concerns whether it agrees with the researcher’s first opinion, which does not answer the question accurately. The question concerns What should a researcher check when evaluating, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how often the title appears in conversation, which does not answer the question accurately. The question concerns What should a researcher check when evaluating, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why is publication date relevant when evaluating a source?",
+      "options": [
+        "Older sources are always false and useless",
+        "Some topics change and require current information",
+        "New sources are always accurate without checking",
+        "Dates reveal whether a source has a clear argument"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns older sources are always false and useless, which does not answer the question accurately. The question concerns Why is publication date relevant when evaluating, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why is publication date relevant when evaluating.",
+        "This choice concerns new sources are always accurate without checking, which does not answer the question accurately. The question concerns Why is publication date relevant when evaluating, so this mismatch makes the choice unsuitable.",
+        "This choice concerns dates reveal whether a source has a clear argument, which does not answer the question accurately. The question concerns Why is publication date relevant when evaluating, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a primary source in research?",
+      "options": [
+        "A later overview that summarises many studies",
+        "A catalogue record describing a resource",
+        "Material created as direct evidence from the period or activity studied",
+        "A reference list copied from another assignment"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a later overview that summarises many studies, which does not answer the question accurately. The question concerns What is a primary source in research, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a catalogue record describing a resource, which does not answer the question accurately. The question concerns What is a primary source in research, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a primary source in research.",
+        "This choice concerns a reference list copied from another assignment, which does not answer the question accurately. The question concerns What is a primary source in research, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a secondary source?",
+      "options": [
+        "An original interview recording made by a researcher",
+        "A raw dataset collected for the current study",
+        "A photograph taken during the event being studied",
+        "A work that analyses or interprets other evidence"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns an original interview recording made by a researcher, which does not answer the question accurately. The question concerns What is a secondary source, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a raw dataset collected for the current study, which does not answer the question accurately. The question concerns What is a secondary source, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a photograph taken during the event being studied, which does not answer the question accurately. The question concerns What is a secondary source, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a secondary source."
+      ]
+    },
+    {
+      "question": "What is plagiarism?",
+      "options": [
+        "Presenting another person’s words or ideas as one’s own",
+        "Using a properly acknowledged quotation in an assignment",
+        "Summarising a source while citing its author",
+        "Developing an independent argument from evidence"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is plagiarism.",
+        "This choice concerns using a properly acknowledged quotation in an assignment, which does not answer the question accurately. The question concerns What is plagiarism, so this mismatch makes the choice unsuitable.",
+        "This choice concerns summarising a source while citing its author, which does not answer the question accurately. The question concerns What is plagiarism, so this mismatch makes the choice unsuitable.",
+        "This choice concerns developing an independent argument from evidence, which does not answer the question accurately. The question concerns What is plagiarism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why cite sources in academic work?",
+      "options": [
+        "To make every sentence appear more complicated",
+        "To credit contributions and let readers trace evidence",
+        "To avoid explaining how evidence supports a claim",
+        "To guarantee that every cited source is correct"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns to make every sentence appear more complicated, which does not answer the question accurately. The question concerns Why cite sources in academic work, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why cite sources in academic work.",
+        "This choice concerns to avoid explaining how evidence supports a claim, which does not answer the question accurately. The question concerns Why cite sources in academic work, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to guarantee that every cited source is correct, which does not answer the question accurately. The question concerns Why cite sources in academic work, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a direct quotation?",
+      "options": [
+        "A summary written in the student’s own words",
+        "An idea developed without consulting any source",
+        "The source’s exact wording reproduced with attribution",
+        "A list of headings taken from a catalogue"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a summary written in the student’s own words, which does not answer the question accurately. The question concerns What is a direct quotation, so this mismatch makes the choice unsuitable.",
+        "This choice concerns an idea developed without consulting any source, which does not answer the question accurately. The question concerns What is a direct quotation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a direct quotation.",
+        "This choice concerns a list of headings taken from a catalogue, which does not answer the question accurately. The question concerns What is a direct quotation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "When is paraphrasing appropriate?",
+      "options": [
+        "When replacing a citation with different punctuation",
+        "When copying a full paragraph without quotation marks",
+        "When changing only a few words in the source",
+        "When restating a source’s idea in genuinely new wording"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns when replacing a citation with different punctuation, which does not answer the question accurately. The question concerns When is paraphrasing appropriate, so this mismatch makes the choice unsuitable.",
+        "This choice concerns when copying a full paragraph without quotation marks, which does not answer the question accurately. The question concerns When is paraphrasing appropriate, so this mismatch makes the choice unsuitable.",
+        "This choice concerns when changing only a few words in the source, which does not answer the question accurately. The question concerns When is paraphrasing appropriate, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains When is paraphrasing appropriate."
+      ]
+    },
+    {
+      "question": "What does a citation usually help identify?",
+      "options": [
+        "The source used to support a statement or idea",
+        "The student’s preferred library opening hours",
+        "The physical weight of a printed book",
+        "The number of people who read an assignment"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What does a citation usually help identify.",
+        "This choice concerns the student’s preferred library opening hours, which does not answer the question accurately. The question concerns What does a citation usually help identify, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the physical weight of a printed book, which does not answer the question accurately. The question concerns What does a citation usually help identify, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the number of people who read an assignment, which does not answer the question accurately. The question concerns What does a citation usually help identify, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why keep source details while researching?",
+      "options": [
+        "It removes the need to assess source credibility",
+        "It makes accurate citation and later retrieval easier",
+        "It ensures the source will remain available forever",
+        "It replaces the need to read the source carefully"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns it removes the need to assess source credibility, which does not answer the question accurately. The question concerns Why keep source details while researching, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why keep source details while researching.",
+        "This choice concerns it ensures the source will remain available forever, which does not answer the question accurately. The question concerns Why keep source details while researching, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it replaces the need to read the source carefully, which does not answer the question accurately. The question concerns Why keep source details while researching, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an academic database?",
+      "options": [
+        "A list of personal passwords stored by a student",
+        "A catalogue of campus buildings and classrooms",
+        "An organised collection of searchable scholarly information",
+        "A social platform devoted only to entertainment"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a list of personal passwords stored by a student, which does not answer the question accurately. The question concerns What is an academic database, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a catalogue of campus buildings and classrooms, which does not answer the question accurately. The question concerns What is an academic database, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an academic database.",
+        "This choice concerns a social platform devoted only to entertainment, which does not answer the question accurately. The question concerns What is an academic database, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What can Boolean AND do in many database searches?",
+      "options": [
+        "Broaden results by accepting either concept",
+        "Remove all results that mention either concept",
+        "Sort results by the author’s surname automatically",
+        "Narrow results by requiring both search concepts"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns broaden results by accepting either concept, which does not answer the question accurately. The question concerns What can Boolean AND do in many, so this mismatch makes the choice unsuitable.",
+        "This choice concerns remove all results that mention either concept, which does not answer the question accurately. The question concerns What can Boolean AND do in many, so this mismatch makes the choice unsuitable.",
+        "This choice concerns sort results by the author’s surname automatically, which does not answer the question accurately. The question concerns What can Boolean AND do in many, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What can Boolean AND do in many."
+      ]
+    },
+    {
+      "question": "What can Boolean OR do in many database searches?",
+      "options": [
+        "Broaden results by accepting either related term",
+        "Require every result to contain both terms",
+        "Exclude results containing either search term",
+        "Limit results to one publication year"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What can Boolean OR do in many.",
+        "This choice concerns require every result to contain both terms, which does not answer the question accurately. The question concerns What can Boolean OR do in many, so this mismatch makes the choice unsuitable.",
+        "This choice concerns exclude results containing either search term, which does not answer the question accurately. The question concerns What can Boolean OR do in many, so this mismatch makes the choice unsuitable.",
+        "This choice concerns limit results to one publication year, which does not answer the question accurately. The question concerns What can Boolean OR do in many, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What can Boolean NOT do in a search?",
+      "options": [
+        "Require all synonyms to appear together",
+        "Exclude a specified term from retrieved results",
+        "Search only for exact phrases in quotation marks",
+        "Automatically correct a source’s factual errors"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns require all synonyms to appear together, which does not answer the question accurately. The question concerns What can Boolean NOT do in a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What can Boolean NOT do in a.",
+        "This choice concerns search only for exact phrases in quotation marks, which does not answer the question accurately. The question concerns What can Boolean NOT do in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns automatically correct a source’s factual errors, which does not answer the question accurately. The question concerns What can Boolean NOT do in a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why put a phrase in quotation marks in some searches?",
+      "options": [
+        "To ask the database to verify the claim",
+        "To search every synonym for each word",
+        "To search for the words together in that order",
+        "To remove those words from all results"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns to ask the database to verify the claim, which does not answer the question accurately. The question concerns Why put a phrase in quotation marks, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to search every synonym for each word, which does not answer the question accurately. The question concerns Why put a phrase in quotation marks, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why put a phrase in quotation marks.",
+        "This choice concerns to remove those words from all results, which does not answer the question accurately. The question concerns Why put a phrase in quotation marks, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a useful first step when planning a research search?",
+      "options": [
+        "Open random pages until one looks familiar",
+        "Copy a classmate’s search without considering the topic",
+        "Choose the longest possible phrase as a query",
+        "Turn the topic into focused concepts and questions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns open random pages until one looks familiar, which does not answer the question accurately. The question concerns What is a useful first step when, so this mismatch makes the choice unsuitable.",
+        "This choice concerns copy a classmate’s search without considering the topic, which does not answer the question accurately. The question concerns What is a useful first step when, so this mismatch makes the choice unsuitable.",
+        "This choice concerns choose the longest possible phrase as a query, which does not answer the question accurately. The question concerns What is a useful first step when, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a useful first step when."
+      ]
+    },
+    {
+      "question": "Why use synonyms in a literature search?",
+      "options": [
+        "Different authors may describe the same idea with different terms",
+        "Synonyms ensure every result is equally relevant",
+        "Synonyms prevent databases from retrieving articles",
+        "Synonyms eliminate the need to define the topic"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why use synonyms in a literature search.",
+        "This choice concerns synonyms ensure every result is equally relevant, which does not answer the question accurately. The question concerns Why use synonyms in a literature search, so this mismatch makes the choice unsuitable.",
+        "This choice concerns synonyms prevent databases from retrieving articles, which does not answer the question accurately. The question concerns Why use synonyms in a literature search, so this mismatch makes the choice unsuitable.",
+        "This choice concerns synonyms eliminate the need to define the topic, which does not answer the question accurately. The question concerns Why use synonyms in a literature search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a useful way to narrow an overly broad search?",
+      "options": [
+        "Delete every meaningful term from the query",
+        "Add a specific concept or suitable limit",
+        "Select only results with the shortest titles",
+        "Assume all retrieved records answer the question"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns delete every meaningful term from the query, which does not answer the question accurately. The question concerns What is a useful way to narrow, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a useful way to narrow.",
+        "This choice concerns select only results with the shortest titles, which does not answer the question accurately. The question concerns What is a useful way to narrow, so this mismatch makes the choice unsuitable.",
+        "This choice concerns assume all retrieved records answer the question, which does not answer the question accurately. The question concerns What is a useful way to narrow, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What should a researcher do when a search gives too few results?",
+      "options": [
+        "Add more restrictive limits immediately",
+        "Assume no information exists on the topic",
+        "Try related terms and broader wording",
+        "Repeat the identical search without changes"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns add more restrictive limits immediately, which does not answer the question accurately. The question concerns What should a researcher do when a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns assume no information exists on the topic, which does not answer the question accurately. The question concerns What should a researcher do when a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What should a researcher do when a.",
+        "This choice concerns repeat the identical search without changes, which does not answer the question accurately. The question concerns What should a researcher do when a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an abstract?",
+      "options": [
+        "A complete copy of the article’s references",
+        "A list of all library rules for readers",
+        "A detailed biography of each cited author",
+        "A brief overview of an article’s purpose and content"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns a complete copy of the article’s references, which does not answer the question accurately. The question concerns What is an abstract, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a list of all library rules for readers, which does not answer the question accurately. The question concerns What is an abstract, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a detailed biography of each cited author, which does not answer the question accurately. The question concerns What is an abstract, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an abstract."
+      ]
+    },
+    {
+      "question": "What can an article’s keywords help a reader understand?",
+      "options": [
+        "The main concepts associated with the article",
+        "Whether the article is certainly free from bias",
+        "How many readers borrowed the journal issue",
+        "Where the author keeps research data"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What can an article s keywords help.",
+        "This choice concerns whether the article is certainly free from bias, which does not answer the question accurately. The question concerns What can an article s keywords help, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how many readers borrowed the journal issue, which does not answer the question accurately. The question concerns What can an article s keywords help, so this mismatch makes the choice unsuitable.",
+        "This choice concerns where the author keeps research data, which does not answer the question accurately. The question concerns What can an article s keywords help, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why read an article’s methods section?",
+      "options": [
+        "It guarantees that conclusions apply everywhere",
+        "It explains how the study gathered or analysed evidence",
+        "It contains only the author’s personal biography",
+        "It replaces the need to read the findings"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns it guarantees that conclusions apply everywhere, which does not answer the question accurately. The question concerns Why read an article s methods section, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why read an article s methods section.",
+        "This choice concerns it contains only the author’s personal biography, which does not answer the question accurately. The question concerns Why read an article s methods section, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it replaces the need to read the findings, which does not answer the question accurately. The question concerns Why read an article s methods section, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a literature review intended to do?",
+      "options": [
+        "List every book owned by a university library",
+        "Present only the researcher’s personal preferences",
+        "Discuss relevant existing scholarship on a research topic",
+        "Guarantee that a proposed study will succeed"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns list every book owned by a university library, which does not answer the question accurately. The question concerns What is a literature review intended to, so this mismatch makes the choice unsuitable.",
+        "This choice concerns present only the researcher’s personal preferences, which does not answer the question accurately. The question concerns What is a literature review intended to, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a literature review intended to.",
+        "This choice concerns guarantee that a proposed study will succeed, which does not answer the question accurately. The question concerns What is a literature review intended to, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why compare several sources on a research question?",
+      "options": [
+        "Multiple sources always prove a claim beyond doubt",
+        "Different sources cannot address the same topic",
+        "Comparison removes the need to evaluate credibility",
+        "Comparison can reveal agreement, differences, and gaps"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns multiple sources always prove a claim beyond doubt, which does not answer the question accurately. The question concerns Why compare several sources on a research, so this mismatch makes the choice unsuitable.",
+        "This choice concerns different sources cannot address the same topic, which does not answer the question accurately. The question concerns Why compare several sources on a research, so this mismatch makes the choice unsuitable.",
+        "This choice concerns comparison removes the need to evaluate credibility, which does not answer the question accurately. The question concerns Why compare several sources on a research, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why compare several sources on a research."
+      ]
+    },
+    {
+      "question": "What is information literacy?",
+      "options": [
+        "The ability to find, evaluate, and use information responsibly",
+        "The ability to memorise every catalogue record",
+        "The skill of reading only printed materials",
+        "The practice of accepting search results without review"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is information literacy.",
+        "This choice concerns the ability to memorise every catalogue record, which does not answer the question accurately. The question concerns What is information literacy, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the skill of reading only printed materials, which does not answer the question accurately. The question concerns What is information literacy, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the practice of accepting search results without review, which does not answer the question accurately. The question concerns What is information literacy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should users follow library borrowing rules?",
+      "options": [
+        "Rules make all resources permanently available",
+        "Rules support fair access and responsible circulation",
+        "Rules ensure every borrower needs identical materials",
+        "Rules remove the need to return borrowed items"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns rules make all resources permanently available, which does not answer the question accurately. The question concerns Why should users follow library borrowing rules, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should users follow library borrowing rules.",
+        "This choice concerns rules ensure every borrower needs identical materials, which does not answer the question accurately. The question concerns Why should users follow library borrowing rules, so this mismatch makes the choice unsuitable.",
+        "This choice concerns rules remove the need to return borrowed items, which does not answer the question accurately. The question concerns Why should users follow library borrowing rules, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What should a borrower do if a due date is unclear?",
+      "options": [
+        "Assume the item may be kept indefinitely",
+        "Wait until another borrower requests the item",
+        "Check the library record or ask library staff",
+        "Change the date written in the library system"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns assume the item may be kept indefinitely, which does not answer the question accurately. The question concerns What should a borrower do if a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns wait until another borrower requests the item, which does not answer the question accurately. The question concerns What should a borrower do if a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What should a borrower do if a.",
+        "This choice concerns change the date written in the library system, which does not answer the question accurately. The question concerns What should a borrower do if a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why handle library materials carefully?",
+      "options": [
+        "Care makes a book’s information automatically current",
+        "Care prevents all disagreement about the text",
+        "Care removes the need for a library catalogue",
+        "Care helps keep resources usable for other readers"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns care makes a book’s information automatically current, which does not answer the question accurately. The question concerns Why handle library materials carefully, so this mismatch makes the choice unsuitable.",
+        "This choice concerns care prevents all disagreement about the text, which does not answer the question accurately. The question concerns Why handle library materials carefully, so this mismatch makes the choice unsuitable.",
+        "This choice concerns care removes the need for a library catalogue, which does not answer the question accurately. The question concerns Why handle library materials carefully, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why handle library materials carefully."
+      ]
+    },
+    {
+      "question": "What is an institutional repository?",
+      "options": [
+        "A digital collection of an institution’s scholarly outputs",
+        "A private folder containing a student’s passwords",
+        "A list of campus building repair schedules",
+        "A catalogue limited to commercially sold textbooks"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is an institutional repository.",
+        "This choice concerns a private folder containing a student’s passwords, which does not answer the question accurately. The question concerns What is an institutional repository, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a list of campus building repair schedules, which does not answer the question accurately. The question concerns What is an institutional repository, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a catalogue limited to commercially sold textbooks, which does not answer the question accurately. The question concerns What is an institutional repository, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is open access in scholarly communication?",
+      "options": [
+        "A guarantee that research has no copyright conditions",
+        "Access to research online without a reader subscription charge",
+        "Permission to alter any study and claim authorship",
+        "A rule that only students may read research"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a guarantee that research has no copyright conditions, which does not answer the question accurately. The question concerns What is open access in scholarly communication, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is open access in scholarly communication.",
+        "This choice concerns permission to alter any study and claim authorship, which does not answer the question accurately. The question concerns What is open access in scholarly communication, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a rule that only students may read research, which does not answer the question accurately. The question concerns What is open access in scholarly communication, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why check a source’s URL and publisher details?",
+      "options": [
+        "They prove that all statements on the page are true",
+        "They show how many people agree with the source",
+        "They help assess origin and locate the responsible organisation",
+        "They replace checking an author’s evidence"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns they prove that all statements on the page are true, which does not answer the question accurately. The question concerns Why check a source s URL and, so this mismatch makes the choice unsuitable.",
+        "This choice concerns they show how many people agree with the source, which does not answer the question accurately. The question concerns Why check a source s URL and, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why check a source s URL and.",
+        "This choice concerns they replace checking an author’s evidence, which does not answer the question accurately. The question concerns Why check a source s URL and, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a predatory publishing concern?",
+      "options": [
+        "A journal uses a clear and transparent review process",
+        "A library provides free access to scholarly work",
+        "An article reports limitations alongside its findings",
+        "A publisher may collect fees without reliable editorial standards"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns a journal uses a clear and transparent review process, which does not answer the question accurately. The question concerns What is a predatory publishing concern, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a library provides free access to scholarly work, which does not answer the question accurately. The question concerns What is a predatory publishing concern, so this mismatch makes the choice unsuitable.",
+        "This choice concerns an article reports limitations alongside its findings, which does not answer the question accurately. The question concerns What is a predatory publishing concern, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a predatory publishing concern."
+      ]
+    },
+    {
+      "question": "What is a research question?",
+      "options": [
+        "A focused question that guides an investigation",
+        "A list of every source found during a search",
+        "A conclusion written before evidence is collected",
+        "A topic label with no inquiry to investigate"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a research question.",
+        "This choice concerns a list of every source found during a search, which does not answer the question accurately. The question concerns What is a research question, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a conclusion written before evidence is collected, which does not answer the question accurately. The question concerns What is a research question, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a topic label with no inquiry to investigate, which does not answer the question accurately. The question concerns What is a research question, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why should a research topic be narrowed?",
+      "options": [
+        "A narrow topic guarantees a correct conclusion",
+        "A manageable scope supports focused searching and analysis",
+        "A broad topic always has too few sources",
+        "Narrowing removes the need to define key terms"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a narrow topic guarantees a correct conclusion, which does not answer the question accurately. The question concerns Why should a research topic be narrowed, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why should a research topic be narrowed.",
+        "This choice concerns a broad topic always has too few sources, which does not answer the question accurately. The question concerns Why should a research topic be narrowed, so this mismatch makes the choice unsuitable.",
+        "This choice concerns narrowing removes the need to define key terms, which does not answer the question accurately. The question concerns Why should a research topic be narrowed, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a subject heading in a catalogue?",
+      "options": [
+        "A reader’s informal comment about a book",
+        "A publisher’s price for an electronic article",
+        "A controlled term used to describe a resource’s topic",
+        "A code for the library’s opening hours"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a reader’s informal comment about a book, which does not answer the question accurately. The question concerns What is a subject heading in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a publisher’s price for an electronic article, which does not answer the question accurately. The question concerns What is a subject heading in a, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a subject heading in a.",
+        "This choice concerns a code for the library’s opening hours, which does not answer the question accurately. The question concerns What is a subject heading in a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why might a subject heading help more than a guessed keyword?",
+      "options": [
+        "It guarantees the item will be available today",
+        "It searches only words in a resource title",
+        "It removes unrelated records from every database",
+        "It may match the catalogue’s standard topic vocabulary"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns it guarantees the item will be available today, which does not answer the question accurately. The question concerns Why might a subject heading help more, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it searches only words in a resource title, which does not answer the question accurately. The question concerns Why might a subject heading help more, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it removes unrelated records from every database, which does not answer the question accurately. The question concerns Why might a subject heading help more, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why might a subject heading help more."
+      ]
+    },
+    {
+      "question": "What is a call slip or request action used for in some libraries?",
+      "options": [
+        "To ask for a particular resource or service",
+        "To record a student’s examination answer",
+        "To report a change in a course timetable",
+        "To cite a source in a research paper"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a call slip or request.",
+        "This choice concerns to record a student’s examination answer, which does not answer the question accurately. The question concerns What is a call slip or request, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to report a change in a course timetable, which does not answer the question accurately. The question concerns What is a call slip or request, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to cite a source in a research paper, which does not answer the question accurately. The question concerns What is a call slip or request, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What should users do if a needed item is not on the shelf?",
+      "options": [
+        "Assume the catalogue record is deliberately false",
+        "Check its status and ask about available access options",
+        "Take a similar item without recording the loan",
+        "Stop searching because no other copy can exist"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns assume the catalogue record is deliberately false, which does not answer the question accurately. The question concerns What should users do if a needed, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What should users do if a needed.",
+        "This choice concerns take a similar item without recording the loan, which does not answer the question accurately. The question concerns What should users do if a needed, so this mismatch makes the choice unsuitable.",
+        "This choice concerns stop searching because no other copy can exist, which does not answer the question accurately. The question concerns What should users do if a needed, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why may electronic resources require institutional login?",
+      "options": [
+        "Login proves every document is authoritative",
+        "Login means the user owns the resource",
+        "Access may be provided through the institution’s subscription",
+        "Login prevents the resource from being cited"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns login proves every document is authoritative, which does not answer the question accurately. The question concerns Why may electronic resources require institutional login, so this mismatch makes the choice unsuitable.",
+        "This choice concerns login means the user owns the resource, which does not answer the question accurately. The question concerns Why may electronic resources require institutional login, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why may electronic resources require institutional login.",
+        "This choice concerns login prevents the resource from being cited, which does not answer the question accurately. The question concerns Why may electronic resources require institutional login, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a stable permalink useful for?",
+      "options": [
+        "Changing the resource’s original author",
+        "Guaranteeing continued access under all conditions",
+        "Replacing the need to record citation details",
+        "Returning to a specific online resource or record"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns changing the resource’s original author, which does not answer the question accurately. The question concerns What is a stable permalink useful for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns guaranteeing continued access under all conditions, which does not answer the question accurately. The question concerns What is a stable permalink useful for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns replacing the need to record citation details, which does not answer the question accurately. The question concerns What is a stable permalink useful for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a stable permalink useful for."
+      ]
+    },
+    {
+      "question": "Why back up important research files?",
+      "options": [
+        "A second copy can reduce loss from device problems",
+        "A backup checks the truth of every source",
+        "A backup makes files immune to all security risks",
+        "A backup replaces careful organisation of documents"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why back up important research files.",
+        "This choice concerns a backup checks the truth of every source, which does not answer the question accurately. The question concerns Why back up important research files, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a backup makes files immune to all security risks, which does not answer the question accurately. The question concerns Why back up important research files, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a backup replaces careful organisation of documents, which does not answer the question accurately. The question concerns Why back up important research files, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a sensible way to organise research notes?",
+      "options": [
+        "Mix copied text and personal ideas without labels",
+        "Record source details and separate notes from quotations",
+        "Save every file under the same unclear name",
+        "Keep only screenshots without recording source details"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns mix copied text and personal ideas without labels, which does not answer the question accurately. The question concerns What is a sensible way to organise, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a sensible way to organise.",
+        "This choice concerns save every file under the same unclear name, which does not answer the question accurately. The question concerns What is a sensible way to organise, so this mismatch makes the choice unsuitable.",
+        "This choice concerns keep only screenshots without recording source details, which does not answer the question accurately. The question concerns What is a sensible way to organise, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why label a copied quotation in personal notes?",
+      "options": [
+        "It ensures the quotation supports every later claim",
+        "It removes the need to cite the source",
+        "It helps prevent accidental presentation as original wording",
+        "It makes the source’s wording belong to the note taker"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns it ensures the quotation supports every later claim, which does not answer the question accurately. The question concerns Why label a copied quotation in personal, so this mismatch makes the choice unsuitable.",
+        "This choice concerns it removes the need to cite the source, which does not answer the question accurately. The question concerns Why label a copied quotation in personal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why label a copied quotation in personal.",
+        "This choice concerns it makes the source’s wording belong to the note taker, which does not answer the question accurately. The question concerns Why label a copied quotation in personal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a useful way to assess a website’s purpose?",
+      "options": [
+        "Assume every educational-looking page is unbiased",
+        "Count its images and ignore its claims",
+        "Trust the page if it has a professional design",
+        "Consider who produced it and what it seeks to do"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns assume every educational-looking page is unbiased, which does not answer the question accurately. The question concerns What is a useful way to assess, so this mismatch makes the choice unsuitable.",
+        "This choice concerns count its images and ignore its claims, which does not answer the question accurately. The question concerns What is a useful way to assess, so this mismatch makes the choice unsuitable.",
+        "This choice concerns trust the page if it has a professional design, which does not answer the question accurately. The question concerns What is a useful way to assess, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a useful way to assess."
+      ]
+    },
+    {
+      "question": "Why should a researcher distinguish evidence from opinion?",
+      "options": [
+        "They require different forms of support and evaluation",
+        "Opinions can never contribute to academic inquiry",
+        "Evidence is always free from interpretation",
+        "A source’s opinion is identical to measured data"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Why should a researcher distinguish evidence from.",
+        "This choice concerns opinions can never contribute to academic inquiry, which does not answer the question accurately. The question concerns Why should a researcher distinguish evidence from, so this mismatch makes the choice unsuitable.",
+        "This choice concerns evidence is always free from interpretation, which does not answer the question accurately. The question concerns Why should a researcher distinguish evidence from, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a source’s opinion is identical to measured data, which does not answer the question accurately. The question concerns Why should a researcher distinguish evidence from, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe a practical search process a student can use to find scholarly sources for an assignment.",
+      "marks": 10,
+      "model_answer": "The student should first clarify the assignment question and identify its main concepts. They can list synonyms and related terms, then search a library catalogue and suitable academic databases. Boolean operators and phrase searching can adjust the results. The student should inspect titles and abstracts, use relevant subject headings, and follow useful references. Finally, they should assess each source’s relevance, author, evidence, purpose, and date, while recording citation details."
+    },
+    {
+      "question": "Explain how a student can distinguish primary and secondary sources, giving an example of each.",
+      "marks": 10,
+      "model_answer": "A primary source is direct evidence from the period or activity being studied, such as an original interview recording or a dataset collected for a study. A secondary source analyses or interprets other evidence, such as a review article discussing several studies. The distinction depends on the research question: an item may be primary for one investigation and secondary for another. Students should explain how the source relates to their question."
+    },
+    {
+      "question": "Explain plagiarism and describe three practices that help a student avoid it.",
+      "marks": 10,
+      "model_answer": "Plagiarism is presenting another person’s words or ideas as one’s own. A student can avoid it by recording source details while researching, using quotation marks and citations for exact wording, and writing genuine paraphrases in new wording while still citing the source. The student should distinguish their own notes from copied text and check that every borrowed idea is acknowledged according to the required citation style."
+    },
+    {
+      "question": "Discuss how a student should evaluate an online source before using it in academic work.",
+      "marks": 10,
+      "model_answer": "The student should identify the author or responsible organisation and consider relevant expertise. They should examine the source’s purpose, evidence, references, and possible interests. The publication date matters when information may change. The student should compare important claims with independent credible sources and assess whether the content is relevant to the research question. A professional design or high search ranking alone does not establish reliability."
+    },
+    {
+      "question": "Explain the purpose of a library catalogue and how a call number supports access to resources.",
+      "marks": 10,
+      "model_answer": "A library catalogue contains searchable records describing resources the library holds or provides access to. A user can search by author, title, subject, or keywords and inspect details such as edition, location, and availability. A call number identifies an organised shelf location so the user can find the physical item. The user should check the record and current status because an item may be borrowed or otherwise unavailable."
+    },
+    {
+      "question": "Describe responsible ways to keep research notes and source information organised.",
+      "marks": 10,
+      "model_answer": "A student should record full citation details when first finding a source, including stable links where useful. Notes should identify which statements are direct quotations, which are paraphrases, and which are the student’s own ideas. A consistent folder and file naming system makes documents easier to retrieve. Backing up important files can reduce loss. Organisation supports accurate writing but does not replace evaluating sources or checking citations."
+    }
+  ]
+}

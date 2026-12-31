@@ -1,0 +1,1016 @@
+{
+  "code": "STA 111",
+  "title": "Descriptive Statistics",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=99",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes population?",
+      "options": [
+        "The complete group a statistical study aims to describe",
+        "A small subset selected from that group",
+        "A numerical summary calculated from observations",
+        "A chart used to display categories"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains population.",
+        "This describes a small subset selected from that group, which is a different statistical idea. The question concerns population, so this mismatch makes the choice unsuitable.",
+        "This describes a numerical summary calculated from observations, which is a different statistical idea. The question concerns population, so this mismatch makes the choice unsuitable.",
+        "This describes a chart used to display categories, which is a different statistical idea. The question concerns population, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sample?",
+      "options": [
+        "Every member of the population",
+        "A subset of a population observed in a study",
+        "A fixed value describing a population",
+        "The title given to a frequency table"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes every member of the population, which is a different statistical idea. The question concerns sample, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sample.",
+        "This describes a fixed value describing a population, which is a different statistical idea. The question concerns sample, so this mismatch makes the choice unsuitable.",
+        "This describes the title given to a frequency table, which is a different statistical idea. The question concerns sample, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes parameter?",
+      "options": [
+        "A numerical characteristic calculated from a sample",
+        "An error caused by rounding values",
+        "A numerical characteristic of a population",
+        "A graphical method of presenting data"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a numerical characteristic calculated from a sample, which is a different statistical idea. The question concerns parameter, so this mismatch makes the choice unsuitable.",
+        "This describes an error caused by rounding values, which is a different statistical idea. The question concerns parameter, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains parameter.",
+        "This describes a graphical method of presenting data, which is a different statistical idea. The question concerns parameter, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes statistic?",
+      "options": [
+        "A fixed population value known in advance",
+        "A type of sampling frame",
+        "A category label in a table",
+        "A numerical summary calculated from sample data"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a fixed population value known in advance, which is a different statistical idea. The question concerns statistic, so this mismatch makes the choice unsuitable.",
+        "This describes a type of sampling frame, which is a different statistical idea. The question concerns statistic, so this mismatch makes the choice unsuitable.",
+        "This describes a category label in a table, which is a different statistical idea. The question concerns statistic, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains statistic."
+      ]
+    },
+    {
+      "question": "Which statement best describes census?",
+      "options": [
+        "Collection of data from every member of a defined population",
+        "Selection of only the easiest members to contact",
+        "Use of a graph instead of data collection",
+        "Estimation from an unrepresentative sample"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains census.",
+        "This describes selection of only the easiest members to contact, which is a different statistical idea. The question concerns census, so this mismatch makes the choice unsuitable.",
+        "This describes use of a graph instead of data collection, which is a different statistical idea. The question concerns census, so this mismatch makes the choice unsuitable.",
+        "This describes estimation from an unrepresentative sample, which is a different statistical idea. The question concerns census, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sampling frame?",
+      "options": [
+        "A chart showing values in ascending order",
+        "A list or representation of population units available for selection",
+        "A summary of the sample mean",
+        "A scale for measuring dispersion"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a chart showing values in ascending order, which is a different statistical idea. The question concerns sampling frame, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sampling frame.",
+        "This describes a summary of the sample mean, which is a different statistical idea. The question concerns sampling frame, so this mismatch makes the choice unsuitable.",
+        "This describes a scale for measuring dispersion, which is a different statistical idea. The question concerns sampling frame, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sampling bias?",
+      "options": [
+        "Random variation from one sample to another",
+        "A rounding difference in a calculation",
+        "A systematic tendency for some population members to be underrepresented",
+        "A chart whose bars touch each other"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes random variation from one sample to another, which is a different statistical idea. The question concerns sampling bias, so this mismatch makes the choice unsuitable.",
+        "This describes a rounding difference in a calculation, which is a different statistical idea. The question concerns sampling bias, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sampling bias.",
+        "This describes a chart whose bars touch each other, which is a different statistical idea. The question concerns sampling bias, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes primary data?",
+      "options": [
+        "Data previously collected for another purpose",
+        "Data that contain only numerical values",
+        "Data arranged from smallest to largest",
+        "Data collected directly for the current study"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes data previously collected for another purpose, which is a different statistical idea. The question concerns primary data, so this mismatch makes the choice unsuitable.",
+        "This describes data that contain only numerical values, which is a different statistical idea. The question concerns primary data, so this mismatch makes the choice unsuitable.",
+        "This describes data arranged from smallest to largest, which is a different statistical idea. The question concerns primary data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains primary data."
+      ]
+    },
+    {
+      "question": "Which statement best describes secondary data?",
+      "options": [
+        "Data already collected by another party or for another purpose",
+        "Measurements taken firsthand for the current study",
+        "Data with no identifiable source",
+        "A population parameter written in a report"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains secondary data.",
+        "This describes measurements taken firsthand for the current study, which is a different statistical idea. The question concerns secondary data, so this mismatch makes the choice unsuitable.",
+        "This describes data with no identifiable source, which is a different statistical idea. The question concerns secondary data, so this mismatch makes the choice unsuitable.",
+        "This describes a population parameter written in a report, which is a different statistical idea. The question concerns secondary data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes qualitative data?",
+      "options": [
+        "Measurements expressed only on a numerical scale",
+        "Observations describing categories or qualities",
+        "Data that must always be continuous",
+        "Values that can only be ratios"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes measurements expressed only on a numerical scale, which is a different statistical idea. The question concerns qualitative data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains qualitative data.",
+        "This describes data that must always be continuous, which is a different statistical idea. The question concerns qualitative data, so this mismatch makes the choice unsuitable.",
+        "This describes values that can only be ratios, which is a different statistical idea. The question concerns qualitative data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes quantitative data?",
+      "options": [
+        "Labels that identify categories only",
+        "Opinions that cannot be classified",
+        "Observations expressed as numerical amounts or counts",
+        "Names used as unordered groups"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes labels that identify categories only, which is a different statistical idea. The question concerns quantitative data, so this mismatch makes the choice unsuitable.",
+        "This describes opinions that cannot be classified, which is a different statistical idea. The question concerns quantitative data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains quantitative data.",
+        "This describes names used as unordered groups, which is a different statistical idea. The question concerns quantitative data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes discrete data?",
+      "options": [
+        "Any measurement that can take every value in an interval",
+        "Categories with no numerical meaning",
+        "A list in which every value is missing",
+        "Countable values that occur as separate outcomes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes any measurement that can take every value in an interval, which is a different statistical idea. The question concerns discrete data, so this mismatch makes the choice unsuitable.",
+        "This describes categories with no numerical meaning, which is a different statistical idea. The question concerns discrete data, so this mismatch makes the choice unsuitable.",
+        "This describes a list in which every value is missing, which is a different statistical idea. The question concerns discrete data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains discrete data."
+      ]
+    },
+    {
+      "question": "Which statement best describes continuous data?",
+      "options": [
+        "Measurements that can take values across an interval",
+        "Counts that must be whole numbers",
+        "Categories with a natural rank only",
+        "Data recorded only as yes or no"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains continuous data.",
+        "This describes counts that must be whole numbers, which is a different statistical idea. The question concerns continuous data, so this mismatch makes the choice unsuitable.",
+        "This describes categories with a natural rank only, which is a different statistical idea. The question concerns continuous data, so this mismatch makes the choice unsuitable.",
+        "This describes data recorded only as yes or no, which is a different statistical idea. The question concerns continuous data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes nominal scale?",
+      "options": [
+        "Categories with a meaningful ranking",
+        "Categories with names but no inherent order",
+        "Measurements with equal intervals and a true zero",
+        "Values where ratios have no meaning"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes categories with a meaningful ranking, which is a different statistical idea. The question concerns nominal scale, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains nominal scale.",
+        "This describes measurements with equal intervals and a true zero, which is a different statistical idea. The question concerns nominal scale, so this mismatch makes the choice unsuitable.",
+        "This describes values where ratios have no meaning, which is a different statistical idea. The question concerns nominal scale, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ordinal scale?",
+      "options": [
+        "Categories with no meaningful ordering",
+        "Measurements with a true zero and equal intervals",
+        "Categories with a meaningful order but not necessarily equal gaps",
+        "Counts that cannot be ranked"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes categories with no meaningful ordering, which is a different statistical idea. The question concerns ordinal scale, so this mismatch makes the choice unsuitable.",
+        "This describes measurements with a true zero and equal intervals, which is a different statistical idea. The question concerns ordinal scale, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ordinal scale.",
+        "This describes counts that cannot be ranked, which is a different statistical idea. The question concerns ordinal scale, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ratio scale?",
+      "options": [
+        "A scale of unordered category names",
+        "A ranking scale with unknown gaps",
+        "A scale where negative values are impossible by definition",
+        "A scale with equal intervals and a meaningful zero"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a scale of unordered category names, which is a different statistical idea. The question concerns ratio scale, so this mismatch makes the choice unsuitable.",
+        "This describes a ranking scale with unknown gaps, which is a different statistical idea. The question concerns ratio scale, so this mismatch makes the choice unsuitable.",
+        "This describes a scale where negative values are impossible by definition, which is a different statistical idea. The question concerns ratio scale, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ratio scale."
+      ]
+    },
+    {
+      "question": "Which statement best describes frequency?",
+      "options": [
+        "The number of observations in a category or class",
+        "The width of a graph axis",
+        "The average distance from the median",
+        "The number of variables in a study"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains frequency.",
+        "This describes the width of a graph axis, which is a different statistical idea. The question concerns frequency, so this mismatch makes the choice unsuitable.",
+        "This describes the average distance from the median, which is a different statistical idea. The question concerns frequency, so this mismatch makes the choice unsuitable.",
+        "This describes the number of variables in a study, which is a different statistical idea. The question concerns frequency, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes relative frequency?",
+      "options": [
+        "The difference between maximum and minimum",
+        "A category frequency expressed as a fraction or proportion of the total",
+        "The count in the largest class only",
+        "The position of the median observation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the difference between maximum and minimum, which is a different statistical idea. The question concerns relative frequency, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains relative frequency.",
+        "This describes the count in the largest class only, which is a different statistical idea. The question concerns relative frequency, so this mismatch makes the choice unsuitable.",
+        "This describes the position of the median observation, which is a different statistical idea. The question concerns relative frequency, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cumulative frequency?",
+      "options": [
+        "The frequency divided by the class width",
+        "The total number of distinct variables",
+        "A running total of frequencies through ordered classes",
+        "The sum of class midpoints"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the frequency divided by the class width, which is a different statistical idea. The question concerns cumulative frequency, so this mismatch makes the choice unsuitable.",
+        "This describes the total number of distinct variables, which is a different statistical idea. The question concerns cumulative frequency, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cumulative frequency.",
+        "This describes the sum of class midpoints, which is a different statistical idea. The question concerns cumulative frequency, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes class interval?",
+      "options": [
+        "A gap between two separate studies",
+        "A measurement unit used for a rate",
+        "A rank assigned to an observation",
+        "A range of values grouped together in a distribution"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a gap between two separate studies, which is a different statistical idea. The question concerns class interval, so this mismatch makes the choice unsuitable.",
+        "This describes a measurement unit used for a rate, which is a different statistical idea. The question concerns class interval, so this mismatch makes the choice unsuitable.",
+        "This describes a rank assigned to an observation, which is a different statistical idea. The question concerns class interval, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains class interval."
+      ]
+    },
+    {
+      "question": "Which statement best describes class midpoint?",
+      "options": [
+        "The central value of a class interval",
+        "The upper boundary of every class",
+        "The frequency of the middle class",
+        "The cumulative total at the final class"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains class midpoint.",
+        "This describes the upper boundary of every class, which is a different statistical idea. The question concerns class midpoint, so this mismatch makes the choice unsuitable.",
+        "This describes the frequency of the middle class, which is a different statistical idea. The question concerns class midpoint, so this mismatch makes the choice unsuitable.",
+        "This describes the cumulative total at the final class, which is a different statistical idea. The question concerns class midpoint, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes bar chart?",
+      "options": [
+        "A display of continuous intervals with touching bars",
+        "A display with separated bars for distinct categories",
+        "A curve connecting cumulative totals only",
+        "A diagram that must show two variables"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a display of continuous intervals with touching bars, which is a different statistical idea. The question concerns bar chart, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains bar chart.",
+        "This describes a curve connecting cumulative totals only, which is a different statistical idea. The question concerns bar chart, so this mismatch makes the choice unsuitable.",
+        "This describes a diagram that must show two variables, which is a different statistical idea. The question concerns bar chart, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes histogram?",
+      "options": [
+        "A graph of categories with separated bars",
+        "A circle divided into labelled sectors",
+        "A graph of grouped quantitative data using adjacent bars",
+        "A table listing only cumulative totals"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a graph of categories with separated bars, which is a different statistical idea. The question concerns histogram, so this mismatch makes the choice unsuitable.",
+        "This describes a circle divided into labelled sectors, which is a different statistical idea. The question concerns histogram, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains histogram.",
+        "This describes a table listing only cumulative totals, which is a different statistical idea. The question concerns histogram, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes pie chart?",
+      "options": [
+        "A line graph showing change over time",
+        "A plot of values against their ranks",
+        "A table of class limits and midpoints",
+        "A circle divided into sectors representing parts of a whole"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a line graph showing change over time, which is a different statistical idea. The question concerns pie chart, so this mismatch makes the choice unsuitable.",
+        "This describes a plot of values against their ranks, which is a different statistical idea. The question concerns pie chart, so this mismatch makes the choice unsuitable.",
+        "This describes a table of class limits and midpoints, which is a different statistical idea. The question concerns pie chart, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains pie chart."
+      ]
+    },
+    {
+      "question": "Which statement best describes frequency polygon?",
+      "options": [
+        "A line graph connecting class midpoint frequencies",
+        "A circle divided according to class widths",
+        "A diagram that displays categories as separate bars",
+        "A cumulative curve that must decrease"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains frequency polygon.",
+        "This describes a circle divided according to class widths, which is a different statistical idea. The question concerns frequency polygon, so this mismatch makes the choice unsuitable.",
+        "This describes a diagram that displays categories as separate bars, which is a different statistical idea. The question concerns frequency polygon, so this mismatch makes the choice unsuitable.",
+        "This describes a cumulative curve that must decrease, which is a different statistical idea. The question concerns frequency polygon, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ogive?",
+      "options": [
+        "A graph of raw values against time only",
+        "A graph of cumulative frequency against class boundaries",
+        "A chart of unordered category counts",
+        "A plot of each observation against itself"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a graph of raw values against time only, which is a different statistical idea. The question concerns ogive, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ogive.",
+        "This describes a chart of unordered category counts, which is a different statistical idea. The question concerns ogive, so this mismatch makes the choice unsuitable.",
+        "This describes a plot of each observation against itself, which is a different statistical idea. The question concerns ogive, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes mean?",
+      "options": [
+        "The middle ordered observation",
+        "The most frequently occurring value",
+        "The arithmetic average of observations",
+        "The difference between the largest and smallest values"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the middle ordered observation, which is a different statistical idea. The question concerns mean, so this mismatch makes the choice unsuitable.",
+        "This describes the most frequently occurring value, which is a different statistical idea. The question concerns mean, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains mean.",
+        "This describes the difference between the largest and smallest values, which is a different statistical idea. The question concerns mean, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes median?",
+      "options": [
+        "The sum of observations divided by their count",
+        "The value appearing most often",
+        "The average of the first and last observations only",
+        "The central value after observations are ordered"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the sum of observations divided by their count, which is a different statistical idea. The question concerns median, so this mismatch makes the choice unsuitable.",
+        "This describes the value appearing most often, which is a different statistical idea. The question concerns median, so this mismatch makes the choice unsuitable.",
+        "This describes the average of the first and last observations only, which is a different statistical idea. The question concerns median, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains median."
+      ]
+    },
+    {
+      "question": "Which statement best describes mode?",
+      "options": [
+        "The value or category occurring most frequently",
+        "The central ordered observation in every dataset",
+        "The sum divided by the number of observations",
+        "The difference between the two extreme values"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains mode.",
+        "This describes the central ordered observation in every dataset, which is a different statistical idea. The question concerns mode, so this mismatch makes the choice unsuitable.",
+        "This describes the sum divided by the number of observations, which is a different statistical idea. The question concerns mode, so this mismatch makes the choice unsuitable.",
+        "This describes the difference between the two extreme values, which is a different statistical idea. The question concerns mode, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes range?",
+      "options": [
+        "The average squared distance from the mean",
+        "The maximum value minus the minimum value",
+        "The middle half of ordered observations",
+        "The sum of all observations"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the average squared distance from the mean, which is a different statistical idea. The question concerns range, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains range.",
+        "This describes the middle half of ordered observations, which is a different statistical idea. The question concerns range, so this mismatch makes the choice unsuitable.",
+        "This describes the sum of all observations, which is a different statistical idea. The question concerns range, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes quartile?",
+      "options": [
+        "A value dividing data into ten equal parts",
+        "The most frequent observation",
+        "A value dividing ordered data into four parts",
+        "A class midpoint in every distribution"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a value dividing data into ten equal parts, which is a different statistical idea. The question concerns quartile, so this mismatch makes the choice unsuitable.",
+        "This describes the most frequent observation, which is a different statistical idea. The question concerns quartile, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains quartile.",
+        "This describes a class midpoint in every distribution, which is a different statistical idea. The question concerns quartile, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes percentile?",
+      "options": [
+        "A measure of spread based only on extremes",
+        "The average of category labels",
+        "A frequency total that cannot be ranked",
+        "A position measure dividing ordered data into one hundred parts"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a measure of spread based only on extremes, which is a different statistical idea. The question concerns percentile, so this mismatch makes the choice unsuitable.",
+        "This describes the average of category labels, which is a different statistical idea. The question concerns percentile, so this mismatch makes the choice unsuitable.",
+        "This describes a frequency total that cannot be ranked, which is a different statistical idea. The question concerns percentile, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains percentile."
+      ]
+    },
+    {
+      "question": "Which statement best describes interquartile range?",
+      "options": [
+        "The third quartile minus the first quartile",
+        "The maximum minus the minimum",
+        "The square root of the mean",
+        "The difference between the mean and mode"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains interquartile range.",
+        "This describes the maximum minus the minimum, which is a different statistical idea. The question concerns interquartile range, so this mismatch makes the choice unsuitable.",
+        "This describes the square root of the mean, which is a different statistical idea. The question concerns interquartile range, so this mismatch makes the choice unsuitable.",
+        "This describes the difference between the mean and mode, which is a different statistical idea. The question concerns interquartile range, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes variance?",
+      "options": [
+        "The average position of ordered observations",
+        "A measure based on squared deviations from a mean",
+        "The most common category in a dataset",
+        "The difference between two quartiles only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the average position of ordered observations, which is a different statistical idea. The question concerns variance, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains variance.",
+        "This describes the most common category in a dataset, which is a different statistical idea. The question concerns variance, so this mismatch makes the choice unsuitable.",
+        "This describes the difference between two quartiles only, which is a different statistical idea. The question concerns variance, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes standard deviation?",
+      "options": [
+        "The square of the median",
+        "The ratio of the maximum to the minimum",
+        "The square root of variance, expressed in original data units",
+        "The number of categories in a table"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the square of the median, which is a different statistical idea. The question concerns standard deviation, so this mismatch makes the choice unsuitable.",
+        "This describes the ratio of the maximum to the minimum, which is a different statistical idea. The question concerns standard deviation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains standard deviation.",
+        "This describes the number of categories in a table, which is a different statistical idea. The question concerns standard deviation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes coefficient of variation?",
+      "options": [
+        "A count of observations in a class",
+        "A measure of central location in original units",
+        "The difference between two means only",
+        "A relative dispersion measure comparing standard deviation with the mean"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a count of observations in a class, which is a different statistical idea. The question concerns coefficient of variation, so this mismatch makes the choice unsuitable.",
+        "This describes a measure of central location in original units, which is a different statistical idea. The question concerns coefficient of variation, so this mismatch makes the choice unsuitable.",
+        "This describes the difference between two means only, which is a different statistical idea. The question concerns coefficient of variation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains coefficient of variation."
+      ]
+    },
+    {
+      "question": "Which statement best describes positive skewness?",
+      "options": [
+        "A distribution with a longer tail toward larger values",
+        "A symmetric distribution with equal tails",
+        "A distribution with a longer tail toward smaller values",
+        "A distribution with no observations"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains positive skewness.",
+        "This describes a symmetric distribution with equal tails, which is a different statistical idea. The question concerns positive skewness, so this mismatch makes the choice unsuitable.",
+        "This describes a distribution with a longer tail toward smaller values, which is a different statistical idea. The question concerns positive skewness, so this mismatch makes the choice unsuitable.",
+        "This describes a distribution with no observations, which is a different statistical idea. The question concerns positive skewness, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes negative skewness?",
+      "options": [
+        "A distribution with a longer tail toward larger values",
+        "A distribution with a longer tail toward smaller values",
+        "A perfectly uniform set of observations",
+        "A distribution whose mean is always zero"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a distribution with a longer tail toward larger values, which is a different statistical idea. The question concerns negative skewness, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains negative skewness.",
+        "This describes a perfectly uniform set of observations, which is a different statistical idea. The question concerns negative skewness, so this mismatch makes the choice unsuitable.",
+        "This describes a distribution whose mean is always zero, which is a different statistical idea. The question concerns negative skewness, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes symmetric distribution?",
+      "options": [
+        "A distribution with all observations identical",
+        "A distribution with no central value",
+        "A distribution with similar shape on both sides of its centre",
+        "A distribution containing only categories"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a distribution with all observations identical, which is a different statistical idea. The question concerns symmetric distribution, so this mismatch makes the choice unsuitable.",
+        "This describes a distribution with no central value, which is a different statistical idea. The question concerns symmetric distribution, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains symmetric distribution.",
+        "This describes a distribution containing only categories, which is a different statistical idea. The question concerns symmetric distribution, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes kurtosis?",
+      "options": [
+        "A count of categories in a dataset",
+        "A measure that always equals the median",
+        "A method of selecting a sample",
+        "A description of aspects of a distribution’s tail weight or peakedness"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a count of categories in a dataset, which is a different statistical idea. The question concerns kurtosis, so this mismatch makes the choice unsuitable.",
+        "This describes a measure that always equals the median, which is a different statistical idea. The question concerns kurtosis, so this mismatch makes the choice unsuitable.",
+        "This describes a method of selecting a sample, which is a different statistical idea. The question concerns kurtosis, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains kurtosis."
+      ]
+    },
+    {
+      "question": "Which statement best describes outlier?",
+      "options": [
+        "An observation unusually distant from the main pattern of data",
+        "The midpoint of every class interval",
+        "The most frequent value in a dataset",
+        "A cumulative total at the final class"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains outlier.",
+        "This describes the midpoint of every class interval, which is a different statistical idea. The question concerns outlier, so this mismatch makes the choice unsuitable.",
+        "This describes the most frequent value in a dataset, which is a different statistical idea. The question concerns outlier, so this mismatch makes the choice unsuitable.",
+        "This describes a cumulative total at the final class, which is a different statistical idea. The question concerns outlier, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes robust measure?",
+      "options": [
+        "A measure that changes greatly with one extreme value",
+        "A measure relatively resistant to extreme observations",
+        "A chart that has no labels",
+        "A value calculated without using data"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a measure that changes greatly with one extreme value, which is a different statistical idea. The question concerns robust measure, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains robust measure.",
+        "This describes a chart that has no labels, which is a different statistical idea. The question concerns robust measure, so this mismatch makes the choice unsuitable.",
+        "This describes a value calculated without using data, which is a different statistical idea. The question concerns robust measure, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes rate?",
+      "options": [
+        "A comparison of two quantities of the same kind only",
+        "A count with no stated reference amount",
+        "A comparison involving quantities measured relative to time or another denominator",
+        "A name assigned to a population"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a comparison of two quantities of the same kind only, which is a different statistical idea. The question concerns rate, so this mismatch makes the choice unsuitable.",
+        "This describes a count with no stated reference amount, which is a different statistical idea. The question concerns rate, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains rate.",
+        "This describes a name assigned to a population, which is a different statistical idea. The question concerns rate, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ratio?",
+      "options": [
+        "A measure of change per unit of time only",
+        "A class interval with two endpoints",
+        "The average of ranked categories",
+        "A comparison of one quantity with another quantity"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a measure of change per unit of time only, which is a different statistical idea. The question concerns ratio, so this mismatch makes the choice unsuitable.",
+        "This describes a class interval with two endpoints, which is a different statistical idea. The question concerns ratio, so this mismatch makes the choice unsuitable.",
+        "This describes the average of ranked categories, which is a different statistical idea. The question concerns ratio, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ratio."
+      ]
+    },
+    {
+      "question": "Which statement best describes index number?",
+      "options": [
+        "A measure showing relative change from a chosen reference period",
+        "A count of all values in a frequency table",
+        "A measure that can only describe population size",
+        "A graph of a single categorical variable"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains index number.",
+        "This describes a count of all values in a frequency table, which is a different statistical idea. The question concerns index number, so this mismatch makes the choice unsuitable.",
+        "This describes a measure that can only describe population size, which is a different statistical idea. The question concerns index number, so this mismatch makes the choice unsuitable.",
+        "This describes a graph of a single categorical variable, which is a different statistical idea. The question concerns index number, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes base period?",
+      "options": [
+        "The period with the greatest recorded value by definition",
+        "The reference period against which index values are compared",
+        "The final period in every time series",
+        "A class with the highest cumulative frequency"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the period with the greatest recorded value by definition, which is a different statistical idea. The question concerns base period, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains base period.",
+        "This describes the final period in every time series, which is a different statistical idea. The question concerns base period, so this mismatch makes the choice unsuitable.",
+        "This describes a class with the highest cumulative frequency, which is a different statistical idea. The question concerns base period, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes weighted index?",
+      "options": [
+        "An index that ignores every component value",
+        "An index calculated only from category names",
+        "An index that gives components different importance weights",
+        "A graph whose bars have unequal widths"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an index that ignores every component value, which is a different statistical idea. The question concerns weighted index, so this mismatch makes the choice unsuitable.",
+        "This describes an index calculated only from category names, which is a different statistical idea. The question concerns weighted index, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains weighted index.",
+        "This describes a graph whose bars have unequal widths, which is a different statistical idea. The question concerns weighted index, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Laspeyres price index?",
+      "options": [
+        "A price index using current-period quantities as weights",
+        "An index using no quantity information",
+        "A measure based on the sample median",
+        "A price index using base-period quantities as weights"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a price index using current-period quantities as weights, which is a different statistical idea. The question concerns Laspeyres price index, so this mismatch makes the choice unsuitable.",
+        "This describes an index using no quantity information, which is a different statistical idea. The question concerns Laspeyres price index, so this mismatch makes the choice unsuitable.",
+        "This describes a measure based on the sample median, which is a different statistical idea. The question concerns Laspeyres price index, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Laspeyres price index."
+      ]
+    },
+    {
+      "question": "Which statement best describes Paasche price index?",
+      "options": [
+        "A price index using current-period quantities as weights",
+        "A price index using base-period quantities as weights",
+        "A simple count of current prices",
+        "A cumulative frequency ratio"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Paasche price index.",
+        "This describes a price index using base-period quantities as weights, which is a different statistical idea. The question concerns Paasche price index, so this mismatch makes the choice unsuitable.",
+        "This describes a simple count of current prices, which is a different statistical idea. The question concerns Paasche price index, so this mismatch makes the choice unsuitable.",
+        "This describes a cumulative frequency ratio, which is a different statistical idea. The question concerns Paasche price index, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Fisher ideal index?",
+      "options": [
+        "The sum of the two indices divided by quantities",
+        "The geometric mean of Laspeyres and Paasche indices",
+        "The difference between current and base prices",
+        "A median of all price observations"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the sum of the two indices divided by quantities, which is a different statistical idea. The question concerns Fisher ideal index, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Fisher ideal index.",
+        "This describes the difference between current and base prices, which is a different statistical idea. The question concerns Fisher ideal index, so this mismatch makes the choice unsuitable.",
+        "This describes a median of all price observations, which is a different statistical idea. The question concerns Fisher ideal index, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes simple aggregate index?",
+      "options": [
+        "A weighted average of individual growth rates only",
+        "A ratio of two sample medians",
+        "A comparison of summed prices across periods",
+        "A chart made from class midpoints"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a weighted average of individual growth rates only, which is a different statistical idea. The question concerns simple aggregate index, so this mismatch makes the choice unsuitable.",
+        "This describes a ratio of two sample medians, which is a different statistical idea. The question concerns simple aggregate index, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains simple aggregate index.",
+        "This describes a chart made from class midpoints, which is a different statistical idea. The question concerns simple aggregate index, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes time series?",
+      "options": [
+        "A single cross-section of categories only",
+        "A list of unrelated population names",
+        "A set of class boundaries without frequencies",
+        "Observations of a variable recorded across time"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a single cross-section of categories only, which is a different statistical idea. The question concerns time series, so this mismatch makes the choice unsuitable.",
+        "This describes a list of unrelated population names, which is a different statistical idea. The question concerns time series, so this mismatch makes the choice unsuitable.",
+        "This describes a set of class boundaries without frequencies, which is a different statistical idea. The question concerns time series, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains time series."
+      ]
+    },
+    {
+      "question": "Which statement best describes cumulative percentage?",
+      "options": [
+        "Cumulative frequency expressed as a percentage of the total",
+        "A percentage calculated from the largest value only",
+        "The class width multiplied by the midpoint",
+        "The sample size divided by the median"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains cumulative percentage.",
+        "This describes a percentage calculated from the largest value only, which is a different statistical idea. The question concerns cumulative percentage, so this mismatch makes the choice unsuitable.",
+        "This describes the class width multiplied by the midpoint, which is a different statistical idea. The question concerns cumulative percentage, so this mismatch makes the choice unsuitable.",
+        "This describes the sample size divided by the median, which is a different statistical idea. The question concerns cumulative percentage, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes approximation?",
+      "options": [
+        "An exact result with no uncertainty",
+        "A value close to a stated quantity under a rounding rule",
+        "A category label with no numerical value",
+        "A frequency total that excludes observations"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes an exact result with no uncertainty, which is a different statistical idea. The question concerns approximation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains approximation.",
+        "This describes a category label with no numerical value, which is a different statistical idea. The question concerns approximation, so this mismatch makes the choice unsuitable.",
+        "This describes a frequency total that excludes observations, which is a different statistical idea. The question concerns approximation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes significant figures?",
+      "options": [
+        "Every zero written before a decimal point",
+        "The number of classes in a frequency table",
+        "Digits that communicate the precision of a measured or calculated value",
+        "Digits used only to label graph axes"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes every zero written before a decimal point, which is a different statistical idea. The question concerns significant figures, so this mismatch makes the choice unsuitable.",
+        "This describes the number of classes in a frequency table, which is a different statistical idea. The question concerns significant figures, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains significant figures.",
+        "This describes digits used only to label graph axes, which is a different statistical idea. The question concerns significant figures, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes measurement error?",
+      "options": [
+        "A deliberate change in the population",
+        "A charting method for cumulative frequency",
+        "The number of observations collected",
+        "The difference between a measured value and the relevant true or accepted value"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a deliberate change in the population, which is a different statistical idea. The question concerns measurement error, so this mismatch makes the choice unsuitable.",
+        "This describes a charting method for cumulative frequency, which is a different statistical idea. The question concerns measurement error, so this mismatch makes the choice unsuitable.",
+        "This describes the number of observations collected, which is a different statistical idea. The question concerns measurement error, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains measurement error."
+      ]
+    },
+    {
+      "question": "Which statement best describes random error?",
+      "options": [
+        "Unpredictable variation that can differ across repeated measurements",
+        "A consistent shift in every measurement",
+        "A bias caused by choosing only volunteers",
+        "An error caused solely by a wrong title"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains random error.",
+        "This describes a consistent shift in every measurement, which is a different statistical idea. The question concerns random error, so this mismatch makes the choice unsuitable.",
+        "This describes a bias caused by choosing only volunteers, which is a different statistical idea. The question concerns random error, so this mismatch makes the choice unsuitable.",
+        "This describes an error caused solely by a wrong title, which is a different statistical idea. The question concerns random error, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes systematic error?",
+      "options": [
+        "Unpredictable variation with no consistent direction",
+        "A consistent tendency to measure too high or too low",
+        "A random selection of respondents",
+        "A variation caused only by sample size"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes unpredictable variation with no consistent direction, which is a different statistical idea. The question concerns systematic error, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains systematic error.",
+        "This describes a random selection of respondents, which is a different statistical idea. The question concerns systematic error, so this mismatch makes the choice unsuitable.",
+        "This describes a variation caused only by sample size, which is a different statistical idea. The question concerns systematic error, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stratified sample?",
+      "options": [
+        "A sample made only of nearby volunteers",
+        "A sample that includes every population member",
+        "A sample selected from defined population subgroups",
+        "A sample chosen by taking the first records listed"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a sample made only of nearby volunteers, which is a different statistical idea. The question concerns stratified sample, so this mismatch makes the choice unsuitable.",
+        "This describes a sample that includes every population member, which is a different statistical idea. The question concerns stratified sample, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stratified sample.",
+        "This describes a sample chosen by taking the first records listed, which is a different statistical idea. The question concerns stratified sample, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes simple random sample?",
+      "options": [
+        "A sample selected only from one convenient subgroup",
+        "A sample in which the researcher chooses preferred cases",
+        "A sample made from every available record",
+        "A sample selected so each eligible unit has a known equal chance"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a sample selected only from one convenient subgroup, which is a different statistical idea. The question concerns simple random sample, so this mismatch makes the choice unsuitable.",
+        "This describes a sample in which the researcher chooses preferred cases, which is a different statistical idea. The question concerns simple random sample, so this mismatch makes the choice unsuitable.",
+        "This describes a sample made from every available record, which is a different statistical idea. The question concerns simple random sample, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains simple random sample."
+      ]
+    },
+    {
+      "question": "Which statement best describes cluster sample?",
+      "options": [
+        "A sample formed by selecting groups or clusters of units",
+        "A sample chosen by sorting observations by value",
+        "A sample with one member from each stratum necessarily",
+        "A sample containing only extreme values"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains cluster sample.",
+        "This describes a sample chosen by sorting observations by value, which is a different statistical idea. The question concerns cluster sample, so this mismatch makes the choice unsuitable.",
+        "This describes a sample with one member from each stratum necessarily, which is a different statistical idea. The question concerns cluster sample, so this mismatch makes the choice unsuitable.",
+        "This describes a sample containing only extreme values, which is a different statistical idea. The question concerns cluster sample, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain the difference between a population, a sample, a parameter, and a statistic.",
+      "marks": 10,
+      "model_answer": "A population is the complete group a study aims to describe. A sample is a subset observed from that group. A parameter is a numerical characteristic of the population, while a statistic is a numerical summary calculated from sample data. Researchers use sample statistics to learn about population parameters, while considering how sampling methods and data quality affect conclusions."
+    },
+    {
+      "question": "Compare the mean, median, and mode as measures of location.",
+      "marks": 10,
+      "model_answer": "The mean is the arithmetic average, found by dividing the sum of values by their number. The median is the central value after ordering observations. The mode is the most frequently occurring value or category. The mean uses all numerical values and can be affected by extremes; the median is often more resistant to outliers, while the mode can describe categorical data."
+    },
+    {
+      "question": "Describe how a histogram differs from a bar chart and state when each is useful.",
+      "marks": 10,
+      "model_answer": "A histogram represents grouped quantitative data with adjacent bars whose intervals touch, reflecting continuous ranges. A bar chart represents distinct categories with separated bars. Histograms help show the shape and spread of a numerical distribution, while bar charts compare counts or values across categories. The axes and labels should make the measured variable and scale clear."
+    },
+    {
+      "question": "Explain range, interquartile range, variance, and standard deviation as measures of dispersion.",
+      "marks": 10,
+      "model_answer": "The range is the maximum minus the minimum and uses only the extreme values. The interquartile range is the third quartile minus the first and describes the spread of the middle half of ordered data. Variance summarises squared deviations from a mean. Standard deviation is the square root of variance and is expressed in the original data units. Each measure communicates a different aspect of spread."
+    },
+    {
+      "question": "Distinguish a rate from a ratio and explain the purpose of an index number.",
+      "marks": 10,
+      "model_answer": "A ratio compares one quantity with another; the quantities may be of the same or different kinds. A rate is a comparison relative to a denominator such as time, often describing how quickly something occurs. An index number summarises relative change from a chosen reference period. Definitions, units, and the base period should be stated so interpretations are meaningful."
+    },
+    {
+      "question": "Describe two ways a data collection process can produce error or bias.",
+      "marks": 10,
+      "model_answer": "Sampling bias can occur when the selection process systematically underrepresents parts of the population, such as relying only on people who are easy to reach. Measurement error can arise from a faulty instrument or inconsistent recording. Random error varies unpredictably, while systematic error tends to shift measurements in a consistent direction. Researchers should explain collection methods and take steps to reduce these problems."
+    }
+  ]
+}

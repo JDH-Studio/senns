@@ -1,0 +1,968 @@
+{
+  "code": "CSC 309",
+  "title": "Artificial Intelligence",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=78",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes artificial intelligence?",
+      "options": [
+        "The study and engineering of systems that perform tasks associated with intelligence",
+        "A method for storing files without computation",
+        "A guarantee that software has human feelings",
+        "A type of computer hardware only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains artificial intelligence.",
+        "This describes a method for storing files without computation, which is a different AI concept. The question concerns artificial intelligence, so this mismatch makes the choice unsuitable.",
+        "This describes a guarantee that software has human feelings, which is a different AI concept. The question concerns artificial intelligence, so this mismatch makes the choice unsuitable.",
+        "This describes a type of computer hardware only, which is a different AI concept. The question concerns artificial intelligence, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes intelligent agent?",
+      "options": [
+        "A database table that stores only labels",
+        "An entity that perceives an environment and acts in it",
+        "A program that cannot receive input",
+        "A person who writes every algorithm manually"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a database table that stores only labels, which is a different AI concept. The question concerns intelligent agent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains intelligent agent.",
+        "This describes a program that cannot receive input, which is a different AI concept. The question concerns intelligent agent, so this mismatch makes the choice unsuitable.",
+        "This describes a person who writes every algorithm manually, which is a different AI concept. The question concerns intelligent agent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes rational agent?",
+      "options": [
+        "An agent that always imitates human actions",
+        "An agent that knows the future with certainty",
+        "An agent that selects actions expected to best meet its performance measure",
+        "An agent that chooses actions randomly"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an agent that always imitates human actions, which is a different AI concept. The question concerns rational agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that knows the future with certainty, which is a different AI concept. The question concerns rational agent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains rational agent.",
+        "This describes an agent that chooses actions randomly, which is a different AI concept. The question concerns rational agent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes performance measure?",
+      "options": [
+        "A list of every input symbol",
+        "A record of processor temperature only",
+        "A function that generates training data",
+        "A criterion for evaluating an agent’s success"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a list of every input symbol, which is a different AI concept. The question concerns performance measure, so this mismatch makes the choice unsuitable.",
+        "This describes a record of processor temperature only, which is a different AI concept. The question concerns performance measure, so this mismatch makes the choice unsuitable.",
+        "This describes a function that generates training data, which is a different AI concept. The question concerns performance measure, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains performance measure."
+      ]
+    },
+    {
+      "question": "Which statement best describes agent environment?",
+      "options": [
+        "The external setting in which an agent perceives and acts",
+        "The source code inside an agent only",
+        "A list of all possible programming languages",
+        "A set of model weights without inputs"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains agent environment.",
+        "This describes the source code inside an agent only, which is a different AI concept. The question concerns agent environment, so this mismatch makes the choice unsuitable.",
+        "This describes a list of all possible programming languages, which is a different AI concept. The question concerns agent environment, so this mismatch makes the choice unsuitable.",
+        "This describes a set of model weights without inputs, which is a different AI concept. The question concerns agent environment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes fully observable environment?",
+      "options": [
+        "An environment that never changes",
+        "An environment where the agent can access all relevant state information",
+        "An environment with no possible actions",
+        "An environment that hides every observation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes an environment that never changes, which is a different AI concept. The question concerns fully observable environment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains fully observable environment.",
+        "This describes an environment with no possible actions, which is a different AI concept. The question concerns fully observable environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment that hides every observation, which is a different AI concept. The question concerns fully observable environment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes partially observable environment?",
+      "options": [
+        "An environment with complete state access",
+        "An environment containing one fixed action",
+        "An environment where observations do not reveal the full state",
+        "An environment that cannot receive sensors"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an environment with complete state access, which is a different AI concept. The question concerns partially observable environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment containing one fixed action, which is a different AI concept. The question concerns partially observable environment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains partially observable environment.",
+        "This describes an environment that cannot receive sensors, which is a different AI concept. The question concerns partially observable environment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes deterministic environment?",
+      "options": [
+        "An environment where outcomes are always random",
+        "An environment whose state is never recorded",
+        "An environment with multiple agents necessarily",
+        "An environment where an action and state determine the next state"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes an environment where outcomes are always random, which is a different AI concept. The question concerns deterministic environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment whose state is never recorded, which is a different AI concept. The question concerns deterministic environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment with multiple agents necessarily, which is a different AI concept. The question concerns deterministic environment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains deterministic environment."
+      ]
+    },
+    {
+      "question": "Which statement best describes stochastic environment?",
+      "options": [
+        "An environment where outcomes can involve uncertainty",
+        "An environment where each action has one guaranteed result",
+        "An environment without any possible states",
+        "An environment where the agent never acts"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains stochastic environment.",
+        "This describes an environment where each action has one guaranteed result, which is a different AI concept. The question concerns stochastic environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment without any possible states, which is a different AI concept. The question concerns stochastic environment, so this mismatch makes the choice unsuitable.",
+        "This describes an environment where the agent never acts, which is a different AI concept. The question concerns stochastic environment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes episodic task?",
+      "options": [
+        "A task where every action changes all future states",
+        "A task where each decision episode is largely independent",
+        "A task with no observations",
+        "A task requiring a single lifetime plan"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a task where every action changes all future states, which is a different AI concept. The question concerns episodic task, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains episodic task.",
+        "This describes a task with no observations, which is a different AI concept. The question concerns episodic task, so this mismatch makes the choice unsuitable.",
+        "This describes a task requiring a single lifetime plan, which is a different AI concept. The question concerns episodic task, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sequential task?",
+      "options": [
+        "A task whose decisions are independent episodes",
+        "A task that ends before any action",
+        "A task where current actions can affect later states and decisions",
+        "A task in which the environment has no memory"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a task whose decisions are independent episodes, which is a different AI concept. The question concerns sequential task, so this mismatch makes the choice unsuitable.",
+        "This describes a task that ends before any action, which is a different AI concept. The question concerns sequential task, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sequential task.",
+        "This describes a task in which the environment has no memory, which is a different AI concept. The question concerns sequential task, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes simple reflex agent?",
+      "options": [
+        "An agent that searches every future sequence",
+        "An agent that learns only from labelled examples",
+        "An agent that maintains a full probabilistic state model",
+        "An agent that selects actions from current percepts using condition-action rules"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes an agent that searches every future sequence, which is a different AI concept. The question concerns simple reflex agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that learns only from labelled examples, which is a different AI concept. The question concerns simple reflex agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that maintains a full probabilistic state model, which is a different AI concept. The question concerns simple reflex agent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains simple reflex agent."
+      ]
+    },
+    {
+      "question": "Which statement best describes model-based agent?",
+      "options": [
+        "An agent that maintains an internal state or model to handle incomplete observations",
+        "An agent that acts without using percepts",
+        "An agent that stores no information between actions",
+        "An agent that can only classify images"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains model-based agent.",
+        "This describes an agent that acts without using percepts, which is a different AI concept. The question concerns model-based agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that stores no information between actions, which is a different AI concept. The question concerns model-based agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that can only classify images, which is a different AI concept. The question concerns model-based agent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes goal-based agent?",
+      "options": [
+        "An agent that selects only the fastest action",
+        "An agent that considers whether actions help reach a goal",
+        "An agent that maximises reward without a goal representation",
+        "An agent that follows fixed rules without state"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes an agent that selects only the fastest action, which is a different AI concept. The question concerns goal-based agent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains goal-based agent.",
+        "This describes an agent that maximises reward without a goal representation, which is a different AI concept. The question concerns goal-based agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that follows fixed rules without state, which is a different AI concept. The question concerns goal-based agent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes utility-based agent?",
+      "options": [
+        "An agent that chooses goals alphabetically",
+        "An agent that has no way to compare outcomes",
+        "An agent that evaluates outcomes using a utility measure",
+        "An agent that always chooses the shortest action"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an agent that chooses goals alphabetically, which is a different AI concept. The question concerns utility-based agent, so this mismatch makes the choice unsuitable.",
+        "This describes an agent that has no way to compare outcomes, which is a different AI concept. The question concerns utility-based agent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains utility-based agent.",
+        "This describes an agent that always chooses the shortest action, which is a different AI concept. The question concerns utility-based agent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes search problem formulation?",
+      "options": [
+        "Listing every possible program in a language",
+        "Choosing a user interface colour scheme",
+        "Training a model without defining its output",
+        "Specifying states, actions, transition model, initial state, and goal test"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes listing every possible program in a language, which is a different AI concept. The question concerns search problem formulation, so this mismatch makes the choice unsuitable.",
+        "This describes choosing a user interface colour scheme, which is a different AI concept. The question concerns search problem formulation, so this mismatch makes the choice unsuitable.",
+        "This describes training a model without defining its output, which is a different AI concept. The question concerns search problem formulation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains search problem formulation."
+      ]
+    },
+    {
+      "question": "Which statement best describes state space?",
+      "options": [
+        "The set of states reachable or considered in a problem",
+        "The number of variables in source code",
+        "A list of training labels only",
+        "A database of user permissions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains state space.",
+        "This describes the number of variables in source code, which is a different AI concept. The question concerns state space, so this mismatch makes the choice unsuitable.",
+        "This describes a list of training labels only, which is a different AI concept. The question concerns state space, so this mismatch makes the choice unsuitable.",
+        "This describes a database of user permissions, which is a different AI concept. The question concerns state space, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes search tree?",
+      "options": [
+        "A data structure used only for images",
+        "A representation of paths explored from an initial state",
+        "A grammar that generates natural language",
+        "A map of physical computer networks"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a data structure used only for images, which is a different AI concept. The question concerns search tree, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains search tree.",
+        "This describes a grammar that generates natural language, which is a different AI concept. The question concerns search tree, so this mismatch makes the choice unsuitable.",
+        "This describes a map of physical computer networks, which is a different AI concept. The question concerns search tree, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes breadth-first search?",
+      "options": [
+        "Expanding the deepest node first",
+        "Choosing a node with the smallest heuristic only",
+        "Expanding the shallowest frontier nodes first",
+        "Following one random path indefinitely"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes expanding the deepest node first, which is a different AI concept. The question concerns breadth-first search, so this mismatch makes the choice unsuitable.",
+        "This describes choosing a node with the smallest heuristic only, which is a different AI concept. The question concerns breadth-first search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains breadth-first search.",
+        "This describes following one random path indefinitely, which is a different AI concept. The question concerns breadth-first search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes depth-first search?",
+      "options": [
+        "Expanding all nodes at one level first",
+        "Choosing the least costly full path necessarily",
+        "Sorting nodes by their names",
+        "Expanding a deepest frontier node first"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes expanding all nodes at one level first, which is a different AI concept. The question concerns depth-first search, so this mismatch makes the choice unsuitable.",
+        "This describes choosing the least costly full path necessarily, which is a different AI concept. The question concerns depth-first search, so this mismatch makes the choice unsuitable.",
+        "This describes sorting nodes by their names, which is a different AI concept. The question concerns depth-first search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains depth-first search."
+      ]
+    },
+    {
+      "question": "Which statement best describes uniform-cost search?",
+      "options": [
+        "Expanding a frontier path with lowest accumulated path cost",
+        "Expanding the shallowest node regardless of cost",
+        "Choosing the largest heuristic value",
+        "Expanding only goal states"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains uniform-cost search.",
+        "This describes expanding the shallowest node regardless of cost, which is a different AI concept. The question concerns uniform-cost search, so this mismatch makes the choice unsuitable.",
+        "This describes choosing the largest heuristic value, which is a different AI concept. The question concerns uniform-cost search, so this mismatch makes the choice unsuitable.",
+        "This describes expanding only goal states, which is a different AI concept. The question concerns uniform-cost search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes greedy best-first search?",
+      "options": [
+        "Selecting the path with lowest accumulated cost only",
+        "Selecting a node using an estimate of distance to a goal",
+        "Expanding nodes by insertion order",
+        "Guaranteeing an optimal path for every heuristic"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes selecting the path with lowest accumulated cost only, which is a different AI concept. The question concerns greedy best-first search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains greedy best-first search.",
+        "This describes expanding nodes by insertion order, which is a different AI concept. The question concerns greedy best-first search, so this mismatch makes the choice unsuitable.",
+        "This describes guaranteeing an optimal path for every heuristic, which is a different AI concept. The question concerns greedy best-first search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes A* search?",
+      "options": [
+        "Using only depth and ignoring costs",
+        "Choosing random states until success",
+        "Ranking nodes using path cost plus heuristic estimate",
+        "Sorting actions alphabetically"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes using only depth and ignoring costs, which is a different AI concept. The question concerns A* search, so this mismatch makes the choice unsuitable.",
+        "This describes choosing random states until success, which is a different AI concept. The question concerns A* search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains A* search.",
+        "This describes sorting actions alphabetically, which is a different AI concept. The question concerns A* search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes admissible heuristic?",
+      "options": [
+        "A heuristic that always overestimates the true cost",
+        "A heuristic unrelated to the goal",
+        "A rule that returns negative infinity for all states",
+        "A heuristic that never overestimates the true remaining cost"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a heuristic that always overestimates the true cost, which is a different AI concept. The question concerns admissible heuristic, so this mismatch makes the choice unsuitable.",
+        "This describes a heuristic unrelated to the goal, which is a different AI concept. The question concerns admissible heuristic, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that returns negative infinity for all states, which is a different AI concept. The question concerns admissible heuristic, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains admissible heuristic."
+      ]
+    },
+    {
+      "question": "Which statement best describes search completeness?",
+      "options": [
+        "Whether a search method finds a solution when one exists under stated conditions",
+        "Whether a method always finds the cheapest solution",
+        "Whether a heuristic is easy to compute",
+        "Whether a state contains every variable"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains search completeness.",
+        "This describes whether a method always finds the cheapest solution, which is a different AI concept. The question concerns search completeness, so this mismatch makes the choice unsuitable.",
+        "This describes whether a heuristic is easy to compute, which is a different AI concept. The question concerns search completeness, so this mismatch makes the choice unsuitable.",
+        "This describes whether a state contains every variable, which is a different AI concept. The question concerns search completeness, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes search optimality?",
+      "options": [
+        "Whether a method always terminates without a solution",
+        "Whether a method returns a least-cost solution under stated conditions",
+        "Whether all states are expanded",
+        "Whether a heuristic returns an integer"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes whether a method always terminates without a solution, which is a different AI concept. The question concerns search optimality, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains search optimality.",
+        "This describes whether all states are expanded, which is a different AI concept. The question concerns search optimality, so this mismatch makes the choice unsuitable.",
+        "This describes whether a heuristic returns an integer, which is a different AI concept. The question concerns search optimality, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes combinatorial explosion?",
+      "options": [
+        "A method for compressing training data",
+        "A reduction in the number of search states",
+        "Rapid growth in possible combinations as problem size increases",
+        "A guarantee that every branch reaches a goal"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a method for compressing training data, which is a different AI concept. The question concerns combinatorial explosion, so this mismatch makes the choice unsuitable.",
+        "This describes a reduction in the number of search states, which is a different AI concept. The question concerns combinatorial explosion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains combinatorial explosion.",
+        "This describes a guarantee that every branch reaches a goal, which is a different AI concept. The question concerns combinatorial explosion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes local search?",
+      "options": [
+        "A method that stores every path from the start",
+        "A breadth-first search on a finite tree only",
+        "A technique for translating sentences",
+        "Search that focuses on a current candidate and neighbouring candidates"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a method that stores every path from the start, which is a different AI concept. The question concerns local search, so this mismatch makes the choice unsuitable.",
+        "This describes a breadth-first search on a finite tree only, which is a different AI concept. The question concerns local search, so this mismatch makes the choice unsuitable.",
+        "This describes a technique for translating sentences, which is a different AI concept. The question concerns local search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains local search."
+      ]
+    },
+    {
+      "question": "Which statement best describes knowledge representation?",
+      "options": [
+        "Encoding facts and relationships so a system can reason with them",
+        "Displaying all system files in a folder",
+        "Measuring the speed of a processor",
+        "Collecting labels without storing relationships"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains knowledge representation.",
+        "This describes displaying all system files in a folder, which is a different AI concept. The question concerns knowledge representation, so this mismatch makes the choice unsuitable.",
+        "This describes measuring the speed of a processor, which is a different AI concept. The question concerns knowledge representation, so this mismatch makes the choice unsuitable.",
+        "This describes collecting labels without storing relationships, which is a different AI concept. The question concerns knowledge representation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes propositional logic?",
+      "options": [
+        "A method for measuring image brightness",
+        "A logic of propositions that can be true or false",
+        "A database language for sorting values",
+        "A grammar that contains only numerical symbols"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for measuring image brightness, which is a different AI concept. The question concerns propositional logic, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains propositional logic.",
+        "This describes a database language for sorting values, which is a different AI concept. The question concerns propositional logic, so this mismatch makes the choice unsuitable.",
+        "This describes a grammar that contains only numerical symbols, which is a different AI concept. The question concerns propositional logic, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes predicate logic?",
+      "options": [
+        "A logic limited to single unstructured truth values",
+        "A search algorithm based only on path depth",
+        "A logic that represents objects, predicates, and quantified statements",
+        "A programming style that avoids variables"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a logic limited to single unstructured truth values, which is a different AI concept. The question concerns predicate logic, so this mismatch makes the choice unsuitable.",
+        "This describes a search algorithm based only on path depth, which is a different AI concept. The question concerns predicate logic, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains predicate logic.",
+        "This describes a programming style that avoids variables, which is a different AI concept. The question concerns predicate logic, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes universal quantifier?",
+      "options": [
+        "A symbol meaning a statement applies to at least one object",
+        "A symbol for logical negation only",
+        "A symbol for probability of an event",
+        "A symbol meaning a statement applies to every object in a domain"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a symbol meaning a statement applies to at least one object, which is a different AI concept. The question concerns universal quantifier, so this mismatch makes the choice unsuitable.",
+        "This describes a symbol for logical negation only, which is a different AI concept. The question concerns universal quantifier, so this mismatch makes the choice unsuitable.",
+        "This describes a symbol for probability of an event, which is a different AI concept. The question concerns universal quantifier, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains universal quantifier."
+      ]
+    },
+    {
+      "question": "Which statement best describes existential quantifier?",
+      "options": [
+        "A symbol meaning at least one object satisfies a statement",
+        "A symbol meaning every object satisfies a statement",
+        "A symbol for conjunction only",
+        "A symbol identifying the goal state"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains existential quantifier.",
+        "This describes a symbol meaning every object satisfies a statement, which is a different AI concept. The question concerns existential quantifier, so this mismatch makes the choice unsuitable.",
+        "This describes a symbol for conjunction only, which is a different AI concept. The question concerns existential quantifier, so this mismatch makes the choice unsuitable.",
+        "This describes a symbol identifying the goal state, which is a different AI concept. The question concerns existential quantifier, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes knowledge base?",
+      "options": [
+        "A set of graphic files used to train a screen",
+        "A collection of facts and rules used by a reasoning system",
+        "A processor cache containing instructions only",
+        "A list of search states with no relationships"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a set of graphic files used to train a screen, which is a different AI concept. The question concerns knowledge base, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains knowledge base.",
+        "This describes a processor cache containing instructions only, which is a different AI concept. The question concerns knowledge base, so this mismatch makes the choice unsuitable.",
+        "This describes a list of search states with no relationships, which is a different AI concept. The question concerns knowledge base, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes inference?",
+      "options": [
+        "Collecting raw input without analysing it",
+        "Changing a variable name in source code",
+        "Deriving a conclusion from known statements or rules",
+        "Compressing a file without examining its contents"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes collecting raw input without analysing it, which is a different AI concept. The question concerns inference, so this mismatch makes the choice unsuitable.",
+        "This describes changing a variable name in source code, which is a different AI concept. The question concerns inference, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains inference.",
+        "This describes compressing a file without examining its contents, which is a different AI concept. The question concerns inference, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes semantic network?",
+      "options": [
+        "A network cable standard",
+        "A list of unrelated terms in alphabetical order",
+        "A tree that stores only numeric keys",
+        "A graph representing concepts and relationships between them"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a network cable standard, which is a different AI concept. The question concerns semantic network, so this mismatch makes the choice unsuitable.",
+        "This describes a list of unrelated terms in alphabetical order, which is a different AI concept. The question concerns semantic network, so this mismatch makes the choice unsuitable.",
+        "This describes a tree that stores only numeric keys, which is a different AI concept. The question concerns semantic network, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains semantic network."
+      ]
+    },
+    {
+      "question": "Which statement best describes frame representation?",
+      "options": [
+        "A structured record of an object or concept and its attributes",
+        "A sequence of actions ordered by cost",
+        "A method for drawing a search tree only",
+        "A type of encryption used in web requests"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains frame representation.",
+        "This describes a sequence of actions ordered by cost, which is a different AI concept. The question concerns frame representation, so this mismatch makes the choice unsuitable.",
+        "This describes a method for drawing a search tree only, which is a different AI concept. The question concerns frame representation, so this mismatch makes the choice unsuitable.",
+        "This describes a type of encryption used in web requests, which is a different AI concept. The question concerns frame representation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes expert system?",
+      "options": [
+        "A system that stores expert biographies only",
+        "A program that applies domain knowledge and rules to offer conclusions or advice",
+        "A robot that must have a physical body",
+        "A search engine that ranks web pages"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a system that stores expert biographies only, which is a different AI concept. The question concerns expert system, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains expert system.",
+        "This describes a robot that must have a physical body, which is a different AI concept. The question concerns expert system, so this mismatch makes the choice unsuitable.",
+        "This describes a search engine that ranks web pages, which is a different AI concept. The question concerns expert system, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes inference engine?",
+      "options": [
+        "A device that captures camera images",
+        "A database index for product names",
+        "The component that applies rules to a knowledge base",
+        "A processor that executes only arithmetic"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a device that captures camera images, which is a different AI concept. The question concerns inference engine, so this mismatch makes the choice unsuitable.",
+        "This describes a database index for product names, which is a different AI concept. The question concerns inference engine, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains inference engine.",
+        "This describes a processor that executes only arithmetic, which is a different AI concept. The question concerns inference engine, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes forward chaining?",
+      "options": [
+        "Starting with a goal and seeking supporting facts",
+        "Searching states by increasing depth",
+        "Converting a sentence to a bitmap",
+        "Reasoning from available facts toward conclusions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes starting with a goal and seeking supporting facts, which is a different AI concept. The question concerns forward chaining, so this mismatch makes the choice unsuitable.",
+        "This describes searching states by increasing depth, which is a different AI concept. The question concerns forward chaining, so this mismatch makes the choice unsuitable.",
+        "This describes converting a sentence to a bitmap, which is a different AI concept. The question concerns forward chaining, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains forward chaining."
+      ]
+    },
+    {
+      "question": "Which statement best describes backward chaining?",
+      "options": [
+        "Reasoning from a goal toward facts that can support it",
+        "Adding every possible fact regardless of a goal",
+        "Searching only from the initial state",
+        "Sorting rules by their file size"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains backward chaining.",
+        "This describes adding every possible fact regardless of a goal, which is a different AI concept. The question concerns backward chaining, so this mismatch makes the choice unsuitable.",
+        "This describes searching only from the initial state, which is a different AI concept. The question concerns backward chaining, so this mismatch makes the choice unsuitable.",
+        "This describes sorting rules by their file size, which is a different AI concept. The question concerns backward chaining, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes natural language processing?",
+      "options": [
+        "A method for assembling computer hardware",
+        "Methods for analysing or generating human language with computers",
+        "A technique for image compression only",
+        "A protocol for routing packets"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for assembling computer hardware, which is a different AI concept. The question concerns natural language processing, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains natural language processing.",
+        "This describes a technique for image compression only, which is a different AI concept. The question concerns natural language processing, so this mismatch makes the choice unsuitable.",
+        "This describes a protocol for routing packets, which is a different AI concept. The question concerns natural language processing, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes tokenisation in NLP?",
+      "options": [
+        "Encrypting a message for secure transfer",
+        "Converting a sentence into a photograph",
+        "Breaking text into units such as words or subword pieces",
+        "Removing all punctuation from a database"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes encrypting a message for secure transfer, which is a different AI concept. The question concerns tokenisation in NLP, so this mismatch makes the choice unsuitable.",
+        "This describes converting a sentence into a photograph, which is a different AI concept. The question concerns tokenisation in NLP, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains tokenisation in NLP.",
+        "This describes removing all punctuation from a database, which is a different AI concept. The question concerns tokenisation in NLP, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sentiment analysis?",
+      "options": [
+        "Translating every word into another language",
+        "Finding objects in an image",
+        "Detecting a network connection failure",
+        "Estimating expressed opinion or emotion from text"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes translating every word into another language, which is a different AI concept. The question concerns sentiment analysis, so this mismatch makes the choice unsuitable.",
+        "This describes finding objects in an image, which is a different AI concept. The question concerns sentiment analysis, so this mismatch makes the choice unsuitable.",
+        "This describes detecting a network connection failure, which is a different AI concept. The question concerns sentiment analysis, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sentiment analysis."
+      ]
+    },
+    {
+      "question": "Which statement best describes machine translation?",
+      "options": [
+        "Automatically converting text or speech between languages",
+        "Transcribing speech into the same language only",
+        "Classifying emails as spam or not spam",
+        "Generating a database query from a table"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains machine translation.",
+        "This describes transcribing speech into the same language only, which is a different AI concept. The question concerns machine translation, so this mismatch makes the choice unsuitable.",
+        "This describes classifying emails as spam or not spam, which is a different AI concept. The question concerns machine translation, so this mismatch makes the choice unsuitable.",
+        "This describes generating a database query from a table, which is a different AI concept. The question concerns machine translation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes supervised learning?",
+      "options": [
+        "Finding patterns in unlabelled data only",
+        "Learning a mapping from labelled examples",
+        "Writing rules without data or evaluation",
+        "Searching a state graph for a path"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes finding patterns in unlabelled data only, which is a different AI concept. The question concerns supervised learning, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains supervised learning.",
+        "This describes writing rules without data or evaluation, which is a different AI concept. The question concerns supervised learning, so this mismatch makes the choice unsuitable.",
+        "This describes searching a state graph for a path, which is a different AI concept. The question concerns supervised learning, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes unsupervised learning?",
+      "options": [
+        "Learning from examples with known outputs only",
+        "Executing a fixed expert rule base only",
+        "Finding structure in data without provided target labels",
+        "Following a shortest path in a graph"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes learning from examples with known outputs only, which is a different AI concept. The question concerns unsupervised learning, so this mismatch makes the choice unsuitable.",
+        "This describes executing a fixed expert rule base only, which is a different AI concept. The question concerns unsupervised learning, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains unsupervised learning.",
+        "This describes following a shortest path in a graph, which is a different AI concept. The question concerns unsupervised learning, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes classification?",
+      "options": [
+        "Predicting a numeric amount only",
+        "Grouping states by search depth",
+        "Creating a language translation",
+        "Predicting a category label for an input"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes predicting a numeric amount only, which is a different AI concept. The question concerns classification, so this mismatch makes the choice unsuitable.",
+        "This describes grouping states by search depth, which is a different AI concept. The question concerns classification, so this mismatch makes the choice unsuitable.",
+        "This describes creating a language translation, which is a different AI concept. The question concerns classification, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains classification."
+      ]
+    },
+    {
+      "question": "Which statement best describes regression?",
+      "options": [
+        "Predicting a numerical value from input features",
+        "Predicting one of several named categories only",
+        "Searching for a goal state",
+        "Generating a symbolic proof only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains regression.",
+        "This describes predicting one of several named categories only, which is a different AI concept. The question concerns regression, so this mismatch makes the choice unsuitable.",
+        "This describes searching for a goal state, which is a different AI concept. The question concerns regression, so this mismatch makes the choice unsuitable.",
+        "This describes generating a symbolic proof only, which is a different AI concept. The question concerns regression, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes training data?",
+      "options": [
+        "Examples reserved only for final reporting",
+        "Examples used to fit a model’s parameters",
+        "A list of model predictions with no inputs",
+        "A collection of database permissions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes examples reserved only for final reporting, which is a different AI concept. The question concerns training data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains training data.",
+        "This describes a list of model predictions with no inputs, which is a different AI concept. The question concerns training data, so this mismatch makes the choice unsuitable.",
+        "This describes a collection of database permissions, which is a different AI concept. The question concerns training data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes test data?",
+      "options": [
+        "Data always used to choose every model parameter",
+        "A set of examples duplicated in training by definition",
+        "Data held out to evaluate a model’s performance",
+        "A list of search actions"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes data always used to choose every model parameter, which is a different AI concept. The question concerns test data, so this mismatch makes the choice unsuitable.",
+        "This describes a set of examples duplicated in training by definition, which is a different AI concept. The question concerns test data, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains test data.",
+        "This describes a list of search actions, which is a different AI concept. The question concerns test data, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes overfitting?",
+      "options": [
+        "A model performs equally well on every future case",
+        "A model has too few features to train",
+        "A database has too many tables",
+        "A model fits training data closely but generalises poorly"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a model performs equally well on every future case, which is a different AI concept. The question concerns overfitting, so this mismatch makes the choice unsuitable.",
+        "This describes a model has too few features to train, which is a different AI concept. The question concerns overfitting, so this mismatch makes the choice unsuitable.",
+        "This describes a database has too many tables, which is a different AI concept. The question concerns overfitting, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains overfitting."
+      ]
+    },
+    {
+      "question": "Which statement best describes generalisation?",
+      "options": [
+        "A model’s ability to perform on relevant unseen data",
+        "A model’s ability to memorise training examples only",
+        "A method for sorting feature names",
+        "A guarantee that predictions are always correct"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains generalisation.",
+        "This describes a model’s ability to memorise training examples only, which is a different AI concept. The question concerns generalisation, so this mismatch makes the choice unsuitable.",
+        "This describes a method for sorting feature names, which is a different AI concept. The question concerns generalisation, so this mismatch makes the choice unsuitable.",
+        "This describes a guarantee that predictions are always correct, which is a different AI concept. The question concerns generalisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes confusion matrix?",
+      "options": [
+        "A matrix that stores every model parameter only",
+        "A table comparing predicted and actual class labels",
+        "A chart of continuous values over time",
+        "A graph of search tree depth"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a matrix that stores every model parameter only, which is a different AI concept. The question concerns confusion matrix, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains confusion matrix.",
+        "This describes a chart of continuous values over time, which is a different AI concept. The question concerns confusion matrix, so this mismatch makes the choice unsuitable.",
+        "This describes a graph of search tree depth, which is a different AI concept. The question concerns confusion matrix, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes precision in classification?",
+      "options": [
+        "The fraction of actual positives correctly identified",
+        "The fraction of all predictions that are wrong",
+        "The fraction of predicted positives that are truly positive",
+        "The average numerical prediction error"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the fraction of actual positives correctly identified, which is a different AI concept. The question concerns precision in classification, so this mismatch makes the choice unsuitable.",
+        "This describes the fraction of all predictions that are wrong, which is a different AI concept. The question concerns precision in classification, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains precision in classification.",
+        "This describes the average numerical prediction error, which is a different AI concept. The question concerns precision in classification, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes recall in classification?",
+      "options": [
+        "The fraction of predicted positives that are truly positive",
+        "The number of classes in the dataset",
+        "The squared difference between two values",
+        "The fraction of actual positives correctly identified"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the fraction of predicted positives that are truly positive, which is a different AI concept. The question concerns recall in classification, so this mismatch makes the choice unsuitable.",
+        "This describes the number of classes in the dataset, which is a different AI concept. The question concerns recall in classification, so this mismatch makes the choice unsuitable.",
+        "This describes the squared difference between two values, which is a different AI concept. The question concerns recall in classification, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains recall in classification."
+      ]
+    },
+    {
+      "question": "Which statement best describes Turing test?",
+      "options": [
+        "A proposed test of whether a machine’s responses can appear human in conversation",
+        "A test of whether a computer can sort data",
+        "A proof that a machine has consciousness",
+        "A test that measures processor temperature"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains Turing test.",
+        "This describes a test of whether a computer can sort data, which is a different AI concept. The question concerns Turing test, so this mismatch makes the choice unsuitable.",
+        "This describes a proof that a machine has consciousness, which is a different AI concept. The question concerns Turing test, so this mismatch makes the choice unsuitable.",
+        "This describes a test that measures processor temperature, which is a different AI concept. The question concerns Turing test, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Chinese Room thought experiment?",
+      "options": [
+        "A method for translating Chinese text",
+        "An argument questioning whether symbol manipulation alone demonstrates understanding",
+        "An experiment measuring human memory in a room",
+        "A test of natural language grammar accuracy"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for translating Chinese text, which is a different AI concept. The question concerns Chinese Room thought experiment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Chinese Room thought experiment.",
+        "This describes an experiment measuring human memory in a room, which is a different AI concept. The question concerns Chinese Room thought experiment, so this mismatch makes the choice unsuitable.",
+        "This describes a test of natural language grammar accuracy, which is a different AI concept. The question concerns Chinese Room thought experiment, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the main components of an intelligent agent and explain how its performance is evaluated.",
+      "marks": 10,
+      "model_answer": "An agent perceives its environment through sensors or inputs and acts through available actions or outputs. Its design may include internal state, goals, utility, or learned behaviour depending on the task. A performance measure specifies what counts as success. Evaluation should consider the task conditions and relevant trade-offs, rather than assuming that human-like behaviour alone means the agent performs well."
+    },
+    {
+      "question": "Compare breadth-first search, depth-first search, and uniform-cost search.",
+      "marks": 10,
+      "model_answer": "Breadth-first search expands the shallowest frontier nodes first. Depth-first search expands a deepest frontier node first. Uniform-cost search expands a path with the lowest accumulated cost. Their completeness and optimality depend on conditions such as branching, path costs, and repeated-state handling. A suitable choice depends on problem structure and resource limits."
+    },
+    {
+      "question": "Explain how a heuristic can help search and define admissibility.",
+      "marks": 10,
+      "model_answer": "A heuristic estimates the remaining cost from a state to a goal and can guide which nodes a search explores first. An admissible heuristic never overestimates the true remaining cost. In A* search, the evaluation combines the cost already paid with the estimated remaining cost. Under suitable conditions, admissibility supports optimality, but a heuristic’s quality also affects efficiency."
+    },
+    {
+      "question": "Compare supervised and unsupervised learning and provide one typical task for each.",
+      "marks": 10,
+      "model_answer": "Supervised learning uses examples with target labels or values. Classification and regression are common supervised tasks. Unsupervised learning seeks patterns or structure without supplied target labels; clustering is one example. Data quality and evaluation design matter for both. A model should be assessed on appropriate data that was not used to fit it."
+    },
+    {
+      "question": "Explain how a knowledge base and inference engine work in an expert system.",
+      "marks": 10,
+      "model_answer": "A knowledge base stores domain facts and rules. An inference engine applies those rules to available information to derive conclusions or recommendations. Forward chaining starts from known facts and derives consequences, while backward chaining starts with a goal and seeks supporting facts. The usefulness of an expert system depends on the quality and scope of its knowledge and the way uncertainty is handled."
+    },
+    {
+      "question": "Discuss two risks that should be considered when deploying an AI system.",
+      "marks": 10,
+      "model_answer": "A system may produce biased or unfair outcomes if its data or design does not represent affected people appropriately. It may also make errors or perform poorly when real conditions differ from evaluation data. Developers should assess performance and limitations in context, protect data, communicate uncertainty where relevant, and provide suitable human review or recourse for consequential uses."
+    }
+  ]
+}

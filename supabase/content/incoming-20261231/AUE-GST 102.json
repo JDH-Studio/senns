@@ -1,0 +1,1016 @@
+{
+  "code": "AUE-GST 102",
+  "title": "God in Modern Society",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes religion?",
+      "options": [
+        "A system of beliefs, practices, communities, and meanings concerning the sacred or ultimate questions",
+        "A single political party with uniform membership",
+        "A scientific instrument for measuring rainfall",
+        "A legal code accepted identically by every society"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religion.",
+        "This describes a single political party with uniform membership, which is a different concept. The question concerns religion, so this mismatch makes the choice unsuitable.",
+        "This describes a scientific instrument for measuring rainfall, which is a different concept. The question concerns religion, so this mismatch makes the choice unsuitable.",
+        "This describes a legal code accepted identically by every society, which is a different concept. The question concerns religion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes belief?",
+      "options": [
+        "A public rule that everyone must obey",
+        "A proposition or commitment a person or community accepts as true or meaningful",
+        "A ritual performed without any interpretation",
+        "A building used only for public meetings"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a public rule that everyone must obey, which is a different concept. The question concerns belief, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains belief.",
+        "This describes a ritual performed without any interpretation, which is a different concept. The question concerns belief, so this mismatch makes the choice unsuitable.",
+        "This describes a building used only for public meetings, which is a different concept. The question concerns belief, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious practice?",
+      "options": [
+        "A scientific measurement made in a laboratory",
+        "An economic transaction between two businesses",
+        "An action or ritual connected with a religious tradition",
+        "A law passed by a local council"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a scientific measurement made in a laboratory, which is a different concept. The question concerns religious practice, so this mismatch makes the choice unsuitable.",
+        "This describes an economic transaction between two businesses, which is a different concept. The question concerns religious practice, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious practice.",
+        "This describes a law passed by a local council, which is a different concept. The question concerns religious practice, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious community?",
+      "options": [
+        "A population defined only by one occupation",
+        "A group that must have identical political views",
+        "A collection of people who share no institutions",
+        "People connected through shared religious identity or practice"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a population defined only by one occupation, which is a different concept. The question concerns religious community, so this mismatch makes the choice unsuitable.",
+        "This describes a group that must have identical political views, which is a different concept. The question concerns religious community, so this mismatch makes the choice unsuitable.",
+        "This describes a collection of people who share no institutions, which is a different concept. The question concerns religious community, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious community."
+      ]
+    },
+    {
+      "question": "Which statement best describes worldview?",
+      "options": [
+        "A broad framework through which a person interprets life and society",
+        "A map showing only physical roads",
+        "A list of laws from one court",
+        "A type of religious building"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains worldview.",
+        "This describes a map showing only physical roads, which is a different concept. The question concerns worldview, so this mismatch makes the choice unsuitable.",
+        "This describes a list of laws from one court, which is a different concept. The question concerns worldview, so this mismatch makes the choice unsuitable.",
+        "This describes a type of religious building, which is a different concept. The question concerns worldview, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes sacred?",
+      "options": [
+        "A resource with a market price only",
+        "Regarded as holy or set apart within a tradition",
+        "A rule accepted by every citizen",
+        "A scientific conclusion that cannot be questioned"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a resource with a market price only, which is a different concept. The question concerns sacred, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains sacred.",
+        "This describes a rule accepted by every citizen, which is a different concept. The question concerns sacred, so this mismatch makes the choice unsuitable.",
+        "This describes a scientific conclusion that cannot be questioned, which is a different concept. The question concerns sacred, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ritual?",
+      "options": [
+        "A random action with no repeated meaning",
+        "A written law passed by a legislature",
+        "A patterned symbolic practice performed in a community or tradition",
+        "A measurement of a person’s income"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a random action with no repeated meaning, which is a different concept. The question concerns ritual, so this mismatch makes the choice unsuitable.",
+        "This describes a written law passed by a legislature, which is a different concept. The question concerns ritual, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ritual.",
+        "This describes a measurement of a person’s income, which is a different concept. The question concerns ritual, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious pluralism?",
+      "options": [
+        "A requirement that all religions become identical",
+        "The absence of any religious belief from society",
+        "A rule that only one group may use public space",
+        "The presence and interaction of multiple religious traditions in a society"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a requirement that all religions become identical, which is a different concept. The question concerns religious pluralism, so this mismatch makes the choice unsuitable.",
+        "This describes the absence of any religious belief from society, which is a different concept. The question concerns religious pluralism, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that only one group may use public space, which is a different concept. The question concerns religious pluralism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious pluralism."
+      ]
+    },
+    {
+      "question": "Which statement best describes interfaith dialogue?",
+      "options": [
+        "Respectful engagement between people from different religious traditions",
+        "A debate intended to silence minority communities",
+        "A demand that participants abandon their beliefs",
+        "A vote to select one tradition as universally correct"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains interfaith dialogue.",
+        "This describes a debate intended to silence minority communities, which is a different concept. The question concerns interfaith dialogue, so this mismatch makes the choice unsuitable.",
+        "This describes a demand that participants abandon their beliefs, which is a different concept. The question concerns interfaith dialogue, so this mismatch makes the choice unsuitable.",
+        "This describes a vote to select one tradition as universally correct, which is a different concept. The question concerns interfaith dialogue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes secular state?",
+      "options": [
+        "A state that must prohibit all private religious practice",
+        "A state whose institutions do not adopt one religion as the state religion",
+        "A society where no one holds religious beliefs",
+        "A government controlled by one religious institution"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a state that must prohibit all private religious practice, which is a different concept. The question concerns secular state, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains secular state.",
+        "This describes a society where no one holds religious beliefs, which is a different concept. The question concerns secular state, so this mismatch makes the choice unsuitable.",
+        "This describes a government controlled by one religious institution, which is a different concept. The question concerns secular state, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes freedom of religion or belief?",
+      "options": [
+        "An entitlement to force others to join a tradition",
+        "A rule that religious views cannot be discussed",
+        "The ability to hold, change, or manifest belief subject to applicable rights limits",
+        "A requirement that every person practise the same faith"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an entitlement to force others to join a tradition, which is a different concept. The question concerns freedom of religion or belief, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that religious views cannot be discussed, which is a different concept. The question concerns freedom of religion or belief, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains freedom of religion or belief.",
+        "This describes a requirement that every person practise the same faith, which is a different concept. The question concerns freedom of religion or belief, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious tolerance?",
+      "options": [
+        "Agreeing that all beliefs make identical claims",
+        "Avoiding all contact with people of other traditions",
+        "Giving one group authority over every other group",
+        "Allowing others to hold or practise different beliefs without coercion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes agreeing that all beliefs make identical claims, which is a different concept. The question concerns religious tolerance, so this mismatch makes the choice unsuitable.",
+        "This describes avoiding all contact with people of other traditions, which is a different concept. The question concerns religious tolerance, so this mismatch makes the choice unsuitable.",
+        "This describes giving one group authority over every other group, which is a different concept. The question concerns religious tolerance, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious tolerance."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious discrimination?",
+      "options": [
+        "Unfair treatment linked to a person’s religion or belief",
+        "A respectful comparison of different traditions",
+        "A voluntary change of religious practice",
+        "A neutral rule applied fairly to everyone"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religious discrimination.",
+        "This describes a respectful comparison of different traditions, which is a different concept. The question concerns religious discrimination, so this mismatch makes the choice unsuitable.",
+        "This describes a voluntary change of religious practice, which is a different concept. The question concerns religious discrimination, so this mismatch makes the choice unsuitable.",
+        "This describes a neutral rule applied fairly to everyone, which is a different concept. The question concerns religious discrimination, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious literacy?",
+      "options": [
+        "Memorising one tradition while dismissing all others",
+        "Understanding religious diversity and interpreting religious ideas with care",
+        "Assuming every member of a faith acts identically",
+        "Treating all religious claims as political laws"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes memorising one tradition while dismissing all others, which is a different concept. The question concerns religious literacy, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious literacy.",
+        "This describes assuming every member of a faith acts identically, which is a different concept. The question concerns religious literacy, so this mismatch makes the choice unsuitable.",
+        "This describes treating all religious claims as political laws, which is a different concept. The question concerns religious literacy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stereotype?",
+      "options": [
+        "A carefully qualified description of one person",
+        "A verified account of a specific event",
+        "An oversimplified generalisation about a group",
+        "A principle that protects individual differences"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a carefully qualified description of one person, which is a different concept. The question concerns stereotype, so this mismatch makes the choice unsuitable.",
+        "This describes a verified account of a specific event, which is a different concept. The question concerns stereotype, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stereotype.",
+        "This describes a principle that protects individual differences, which is a different concept. The question concerns stereotype, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes intra-religious diversity?",
+      "options": [
+        "Differences only between religions",
+        "The absence of interpretation within a tradition",
+        "A requirement for one identical practice everywhere",
+        "Differences among people or groups within one religious tradition"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes differences only between religions, which is a different concept. The question concerns intra-religious diversity, so this mismatch makes the choice unsuitable.",
+        "This describes the absence of interpretation within a tradition, which is a different concept. The question concerns intra-religious diversity, so this mismatch makes the choice unsuitable.",
+        "This describes a requirement for one identical practice everywhere, which is a different concept. The question concerns intra-religious diversity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains intra-religious diversity."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious authority?",
+      "options": [
+        "A person, text, institution, or tradition regarded as guiding belief or practice",
+        "A government office that regulates all science",
+        "A market price set by a seller",
+        "A rule with no source or community recognition"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religious authority.",
+        "This describes a government office that regulates all science, which is a different concept. The question concerns religious authority, so this mismatch makes the choice unsuitable.",
+        "This describes a market price set by a seller, which is a different concept. The question concerns religious authority, so this mismatch makes the choice unsuitable.",
+        "This describes a rule with no source or community recognition, which is a different concept. The question concerns religious authority, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes interpretation of scripture?",
+      "options": [
+        "A claim that every reader must reach one identical view",
+        "A process of explaining the meaning and application of a religious text",
+        "A method for removing texts from public access",
+        "A measurement of the age of a building"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a claim that every reader must reach one identical view, which is a different concept. The question concerns interpretation of scripture, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains interpretation of scripture.",
+        "This describes a method for removing texts from public access, which is a different concept. The question concerns interpretation of scripture, so this mismatch makes the choice unsuitable.",
+        "This describes a measurement of the age of a building, which is a different concept. The question concerns interpretation of scripture, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious ethics?",
+      "options": [
+        "A list of economic prices in a market",
+        "A method for proving mathematical statements",
+        "Reflection on moral questions informed by religious teachings or traditions",
+        "A system that excludes values from every decision"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a list of economic prices in a market, which is a different concept. The question concerns religious ethics, so this mismatch makes the choice unsuitable.",
+        "This describes a method for proving mathematical statements, which is a different concept. The question concerns religious ethics, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious ethics.",
+        "This describes a system that excludes values from every decision, which is a different concept. The question concerns religious ethics, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes moral responsibility?",
+      "options": [
+        "Having authority to control another person’s belief",
+        "Avoiding all decisions in difficult situations",
+        "Receiving a reward for every action",
+        "Being answerable for choices and their effects on others"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes having authority to control another person’s belief, which is a different concept. The question concerns moral responsibility, so this mismatch makes the choice unsuitable.",
+        "This describes avoiding all decisions in difficult situations, which is a different concept. The question concerns moral responsibility, so this mismatch makes the choice unsuitable.",
+        "This describes receiving a reward for every action, which is a different concept. The question concerns moral responsibility, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains moral responsibility."
+      ]
+    },
+    {
+      "question": "Which statement best describes conscience?",
+      "options": [
+        "A person’s capacity for moral reflection and judgement",
+        "A legal institution that hears court cases",
+        "A religious building used for worship",
+        "A scientific method for collecting samples"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains conscience.",
+        "This describes a legal institution that hears court cases, which is a different concept. The question concerns conscience, so this mismatch makes the choice unsuitable.",
+        "This describes a religious building used for worship, which is a different concept. The question concerns conscience, so this mismatch makes the choice unsuitable.",
+        "This describes a scientific method for collecting samples, which is a different concept. The question concerns conscience, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes charity?",
+      "options": [
+        "Charging a fee for every act of assistance",
+        "Giving support or resources to people in need",
+        "A rule that forbids community cooperation",
+        "A political office responsible for taxation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes charging a fee for every act of assistance, which is a different concept. The question concerns charity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains charity.",
+        "This describes a rule that forbids community cooperation, which is a different concept. The question concerns charity, so this mismatch makes the choice unsuitable.",
+        "This describes a political office responsible for taxation, which is a different concept. The question concerns charity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes service?",
+      "options": [
+        "A belief that no responsibility is shared",
+        "A method for excluding vulnerable people",
+        "Action intended to support others or a community",
+        "A product sold at a fixed price"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a belief that no responsibility is shared, which is a different concept. The question concerns service, so this mismatch makes the choice unsuitable.",
+        "This describes a method for excluding vulnerable people, which is a different concept. The question concerns service, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains service.",
+        "This describes a product sold at a fixed price, which is a different concept. The question concerns service, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious education?",
+      "options": [
+        "A course that teaches only government regulations",
+        "A requirement that students adopt one belief",
+        "A method of measuring school attendance",
+        "Learning about religion or learning within a religious tradition, depending on context"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a course that teaches only government regulations, which is a different concept. The question concerns religious education, so this mismatch makes the choice unsuitable.",
+        "This describes a requirement that students adopt one belief, which is a different concept. The question concerns religious education, so this mismatch makes the choice unsuitable.",
+        "This describes a method of measuring school attendance, which is a different concept. The question concerns religious education, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious education."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and public life?",
+      "options": [
+        "The ways religious ideas, groups, and practices relate to civic institutions and society",
+        "A rule that religion has no social effects",
+        "A claim that public decisions must follow one religion",
+        "A topic limited to private rituals only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religion and public life.",
+        "This describes a rule that religion has no social effects, which is a different concept. The question concerns religion and public life, so this mismatch makes the choice unsuitable.",
+        "This describes a claim that public decisions must follow one religion, which is a different concept. The question concerns religion and public life, so this mismatch makes the choice unsuitable.",
+        "This describes a topic limited to private rituals only, which is a different concept. The question concerns religion and public life, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and politics?",
+      "options": [
+        "A claim that every politician shares one faith",
+        "The interaction of religious beliefs or institutions with political ideas and practice",
+        "A rule that religious people cannot participate in civic life",
+        "A method for measuring election results"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a claim that every politician shares one faith, which is a different concept. The question concerns religion and politics, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religion and politics.",
+        "This describes a rule that religious people cannot participate in civic life, which is a different concept. The question concerns religion and politics, so this mismatch makes the choice unsuitable.",
+        "This describes a method for measuring election results, which is a different concept. The question concerns religion and politics, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious nationalism?",
+      "options": [
+        "A policy separating all cultural identities",
+        "A personal ritual performed without public meaning",
+        "A form of nationalism that links national identity with religious identity",
+        "A business model based on religious products"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a policy separating all cultural identities, which is a different concept. The question concerns religious nationalism, so this mismatch makes the choice unsuitable.",
+        "This describes a personal ritual performed without public meaning, which is a different concept. The question concerns religious nationalism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious nationalism.",
+        "This describes a business model based on religious products, which is a different concept. The question concerns religious nationalism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious conflict?",
+      "options": [
+        "Every disagreement between people of different faiths",
+        "A dispute that has only one religious cause",
+        "A situation where every community agrees",
+        "Disagreement or violence in which religious identity or claims may play a role"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes every disagreement between people of different faiths, which is a different concept. The question concerns religious conflict, so this mismatch makes the choice unsuitable.",
+        "This describes a dispute that has only one religious cause, which is a different concept. The question concerns religious conflict, so this mismatch makes the choice unsuitable.",
+        "This describes a situation where every community agrees, which is a different concept. The question concerns religious conflict, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious conflict."
+      ]
+    },
+    {
+      "question": "Which statement best describes conflict prevention?",
+      "options": [
+        "Actions that reduce the likelihood of violence or escalation",
+        "A response that punishes people without inquiry",
+        "A method for spreading rumours between groups",
+        "A rule that removes communication channels"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains conflict prevention.",
+        "This describes a response that punishes people without inquiry, which is a different concept. The question concerns conflict prevention, so this mismatch makes the choice unsuitable.",
+        "This describes a method for spreading rumours between groups, which is a different concept. The question concerns conflict prevention, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that removes communication channels, which is a different concept. The question concerns conflict prevention, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes mediation?",
+      "options": [
+        "A court ruling made without hearing participants",
+        "A process where a neutral third party helps disputants seek agreement",
+        "A threat used to force an immediate outcome",
+        "A public vote on a private disagreement"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a court ruling made without hearing participants, which is a different concept. The question concerns mediation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains mediation.",
+        "This describes a threat used to force an immediate outcome, which is a different concept. The question concerns mediation, so this mismatch makes the choice unsuitable.",
+        "This describes a public vote on a private disagreement, which is a different concept. The question concerns mediation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes peacebuilding?",
+      "options": [
+        "A single meeting that ends every disagreement permanently",
+        "A process of excluding groups from public life",
+        "Longer-term efforts to address causes of conflict and support peaceful relations",
+        "A method of preventing all cultural change"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a single meeting that ends every disagreement permanently, which is a different concept. The question concerns peacebuilding, so this mismatch makes the choice unsuitable.",
+        "This describes a process of excluding groups from public life, which is a different concept. The question concerns peacebuilding, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains peacebuilding.",
+        "This describes a method of preventing all cultural change, which is a different concept. The question concerns peacebuilding, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes reconciliation?",
+      "options": [
+        "A demand that affected people forget events immediately",
+        "A process that avoids responsibility for harm",
+        "A decision to repeat past grievances without dialogue",
+        "A process of addressing harm and rebuilding relationships after conflict"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a demand that affected people forget events immediately, which is a different concept. The question concerns reconciliation, so this mismatch makes the choice unsuitable.",
+        "This describes a process that avoids responsibility for harm, which is a different concept. The question concerns reconciliation, so this mismatch makes the choice unsuitable.",
+        "This describes a decision to repeat past grievances without dialogue, which is a different concept. The question concerns reconciliation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains reconciliation."
+      ]
+    },
+    {
+      "question": "Which statement best describes forgiveness?",
+      "options": [
+        "A response to wrongdoing that may involve releasing resentment",
+        "A claim that harmful actions have no consequences",
+        "A legal ruling that always removes accountability",
+        "A requirement imposed on every affected person"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains forgiveness.",
+        "This describes a claim that harmful actions have no consequences, which is a different concept. The question concerns forgiveness, so this mismatch makes the choice unsuitable.",
+        "This describes a legal ruling that always removes accountability, which is a different concept. The question concerns forgiveness, so this mismatch makes the choice unsuitable.",
+        "This describes a requirement imposed on every affected person, which is a different concept. The question concerns forgiveness, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious freedom and public safety?",
+      "options": [
+        "Allowing safety claims to justify every restriction",
+        "Balancing protection of belief with proportionate responses to genuine safety needs",
+        "Treating every religious practice as a safety threat",
+        "Removing all protections for public participation"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes allowing safety claims to justify every restriction, which is a different concept. The question concerns religious freedom and public safety, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious freedom and public safety.",
+        "This describes treating every religious practice as a safety threat, which is a different concept. The question concerns religious freedom and public safety, so this mismatch makes the choice unsuitable.",
+        "This describes removing all protections for public participation, which is a different concept. The question concerns religious freedom and public safety, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and gender?",
+      "options": [
+        "Assuming every tradition has one identical gender view",
+        "Treating gender as irrelevant to all religious life",
+        "Examining how religious teachings and institutions relate to gender roles and experiences",
+        "Claiming all members experience religion in the same way"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes assuming every tradition has one identical gender view, which is a different concept. The question concerns religion and gender, so this mismatch makes the choice unsuitable.",
+        "This describes treating gender as irrelevant to all religious life, which is a different concept. The question concerns religion and gender, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religion and gender.",
+        "This describes claiming all members experience religion in the same way, which is a different concept. The question concerns religion and gender, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and education?",
+      "options": [
+        "A rule that schools must teach only one tradition",
+        "A claim that education has no ethical questions",
+        "A method for replacing all subjects with worship",
+        "The influence and role of religious beliefs and institutions in learning contexts"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a rule that schools must teach only one tradition, which is a different concept. The question concerns religion and education, so this mismatch makes the choice unsuitable.",
+        "This describes a claim that education has no ethical questions, which is a different concept. The question concerns religion and education, so this mismatch makes the choice unsuitable.",
+        "This describes a method for replacing all subjects with worship, which is a different concept. The question concerns religion and education, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religion and education."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and health?",
+      "options": [
+        "The ways beliefs and communities can shape health meanings, choices, and support",
+        "A claim that religious belief always determines treatment",
+        "A rule that healthcare should exclude patient values",
+        "A method for diagnosing illness without evidence"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religion and health.",
+        "This describes a claim that religious belief always determines treatment, which is a different concept. The question concerns religion and health, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that healthcare should exclude patient values, which is a different concept. The question concerns religion and health, so this mismatch makes the choice unsuitable.",
+        "This describes a method for diagnosing illness without evidence, which is a different concept. The question concerns religion and health, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and science?",
+      "options": [
+        "A claim that all religious and scientific statements use the same methods",
+        "Considering relationships and differences between religious inquiry and scientific methods",
+        "A rule that one field must always replace the other",
+        "A statement that scientific evidence has no public value"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a claim that all religious and scientific statements use the same methods, which is a different concept. The question concerns religion and science, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religion and science.",
+        "This describes a rule that one field must always replace the other, which is a different concept. The question concerns religion and science, so this mismatch makes the choice unsuitable.",
+        "This describes a statement that scientific evidence has no public value, which is a different concept. The question concerns religion and science, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and technology?",
+      "options": [
+        "A claim that technology removes every religious concern",
+        "A rule that online practice is always inauthentic",
+        "Examining how technologies affect religious practice, communication, and ethics",
+        "A statement that religious communities never use media"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a claim that technology removes every religious concern, which is a different concept. The question concerns religion and technology, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that online practice is always inauthentic, which is a different concept. The question concerns religion and technology, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religion and technology.",
+        "This describes a statement that religious communities never use media, which is a different concept. The question concerns religion and technology, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious media representation?",
+      "options": [
+        "A list of private beliefs that cannot be reported",
+        "A guarantee that every media account is unbiased",
+        "A religious service broadcast without an audience",
+        "How media portray religious groups, ideas, and events"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a list of private beliefs that cannot be reported, which is a different concept. The question concerns religious media representation, so this mismatch makes the choice unsuitable.",
+        "This describes a guarantee that every media account is unbiased, which is a different concept. The question concerns religious media representation, so this mismatch makes the choice unsuitable.",
+        "This describes a religious service broadcast without an audience, which is a different concept. The question concerns religious media representation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious media representation."
+      ]
+    },
+    {
+      "question": "Which statement best describes misinformation about religion?",
+      "options": [
+        "False or misleading claims about a religious group or teaching",
+        "A careful explanation that notes uncertainty",
+        "A verified quotation with clear attribution",
+        "A respectful question asked during dialogue"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains misinformation about religion.",
+        "This describes a careful explanation that notes uncertainty, which is a different concept. The question concerns misinformation about religion, so this mismatch makes the choice unsuitable.",
+        "This describes a verified quotation with clear attribution, which is a different concept. The question concerns misinformation about religion, so this mismatch makes the choice unsuitable.",
+        "This describes a respectful question asked during dialogue, which is a different concept. The question concerns misinformation about religion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious extremism?",
+      "options": [
+        "A label that accurately describes every devout person",
+        "A context-dependent term for extreme positions or actions linked with religious claims",
+        "A synonym for all minority religious practice",
+        "A neutral term for any public worship"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a label that accurately describes every devout person, which is a different concept. The question concerns religious extremism, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious extremism.",
+        "This describes a synonym for all minority religious practice, which is a different concept. The question concerns religious extremism, so this mismatch makes the choice unsuitable.",
+        "This describes a neutral term for any public worship, which is a different concept. The question concerns religious extremism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stigma?",
+      "options": [
+        "A verified legal status",
+        "A type of worship service",
+        "A mark of social disapproval attached to a person or group",
+        "A method for resolving a disagreement"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a verified legal status, which is a different concept. The question concerns stigma, so this mismatch makes the choice unsuitable.",
+        "This describes a type of worship service, which is a different concept. The question concerns stigma, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stigma.",
+        "This describes a method for resolving a disagreement, which is a different concept. The question concerns stigma, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes community cohesion?",
+      "options": [
+        "A requirement that every member share one identity",
+        "A measure of how many religious buildings exist",
+        "A process for preventing all disagreement",
+        "The quality of relationships and shared participation within a community"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a requirement that every member share one identity, which is a different concept. The question concerns community cohesion, so this mismatch makes the choice unsuitable.",
+        "This describes a measure of how many religious buildings exist, which is a different concept. The question concerns community cohesion, so this mismatch makes the choice unsuitable.",
+        "This describes a process for preventing all disagreement, which is a different concept. The question concerns community cohesion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains community cohesion."
+      ]
+    },
+    {
+      "question": "Which statement best describes civic responsibility?",
+      "options": [
+        "Duties and participation that support a political community",
+        "A requirement to follow every private opinion",
+        "A rule that only officials may help others",
+        "An entitlement to avoid all community decisions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains civic responsibility.",
+        "This describes a requirement to follow every private opinion, which is a different concept. The question concerns civic responsibility, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that only officials may help others, which is a different concept. The question concerns civic responsibility, so this mismatch makes the choice unsuitable.",
+        "This describes an entitlement to avoid all community decisions, which is a different concept. The question concerns civic responsibility, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes social justice?",
+      "options": [
+        "A rule that outcomes must always be identical",
+        "Concern with fair treatment, rights, and access within society",
+        "A system that ignores unequal barriers",
+        "A process reserved only for courtrooms"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a rule that outcomes must always be identical, which is a different concept. The question concerns social justice, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains social justice.",
+        "This describes a system that ignores unequal barriers, which is a different concept. The question concerns social justice, so this mismatch makes the choice unsuitable.",
+        "This describes a process reserved only for courtrooms, which is a different concept. The question concerns social justice, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes human dignity?",
+      "options": [
+        "A reward given only to successful people",
+        "A title assigned by a religious institution",
+        "The inherent worth of persons that deserves respect",
+        "A measure of a person’s social status"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a reward given only to successful people, which is a different concept. The question concerns human dignity, so this mismatch makes the choice unsuitable.",
+        "This describes a title assigned by a religious institution, which is a different concept. The question concerns human dignity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains human dignity.",
+        "This describes a measure of a person’s social status, which is a different concept. The question concerns human dignity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes compassion?",
+      "options": [
+        "A refusal to recognise another person’s needs",
+        "A method for proving a belief true",
+        "A requirement that every conflict be ignored",
+        "Concern for suffering accompanied by a desire to help"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a refusal to recognise another person’s needs, which is a different concept. The question concerns compassion, so this mismatch makes the choice unsuitable.",
+        "This describes a method for proving a belief true, which is a different concept. The question concerns compassion, so this mismatch makes the choice unsuitable.",
+        "This describes a requirement that every conflict be ignored, which is a different concept. The question concerns compassion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains compassion."
+      ]
+    },
+    {
+      "question": "Which statement best describes religion and environmental care?",
+      "options": [
+        "Examining duties toward the natural world through religious and ethical perspectives",
+        "A claim that environmental issues have no moral dimension",
+        "A rule that every religion teaches one identical policy",
+        "A method for measuring rainfall only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religion and environmental care.",
+        "This describes a claim that environmental issues have no moral dimension, which is a different concept. The question concerns religion and environmental care, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that every religion teaches one identical policy, which is a different concept. The question concerns religion and environmental care, so this mismatch makes the choice unsuitable.",
+        "This describes a method for measuring rainfall only, which is a different concept. The question concerns religion and environmental care, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious giving?",
+      "options": [
+        "A required payment to every private business",
+        "Donations or contributions connected with a religious community or practice",
+        "A government fine for public worship",
+        "A transaction that cannot support community needs"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a required payment to every private business, which is a different concept. The question concerns religious giving, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious giving.",
+        "This describes a government fine for public worship, which is a different concept. The question concerns religious giving, so this mismatch makes the choice unsuitable.",
+        "This describes a transaction that cannot support community needs, which is a different concept. The question concerns religious giving, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious institution?",
+      "options": [
+        "A company that sells only household goods",
+        "A court that handles every civic dispute",
+        "An organised body that supports religious teaching, practice, or community life",
+        "A school with no shared purpose"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a company that sells only household goods, which is a different concept. The question concerns religious institution, so this mismatch makes the choice unsuitable.",
+        "This describes a court that handles every civic dispute, which is a different concept. The question concerns religious institution, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious institution.",
+        "This describes a school with no shared purpose, which is a different concept. The question concerns religious institution, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious leadership?",
+      "options": [
+        "A guarantee that one person controls all members",
+        "A job that requires political office",
+        "A form of leadership that has no responsibilities",
+        "Roles that guide or serve a religious community"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a guarantee that one person controls all members, which is a different concept. The question concerns religious leadership, so this mismatch makes the choice unsuitable.",
+        "This describes a job that requires political office, which is a different concept. The question concerns religious leadership, so this mismatch makes the choice unsuitable.",
+        "This describes a form of leadership that has no responsibilities, which is a different concept. The question concerns religious leadership, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious leadership."
+      ]
+    },
+    {
+      "question": "Which statement best describes conversion?",
+      "options": [
+        "A change in a person’s religious affiliation or commitment",
+        "A requirement that a community change its language",
+        "A process for translating a text",
+        "A method for settling a legal dispute"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains conversion.",
+        "This describes a requirement that a community change its language, which is a different concept. The question concerns conversion, so this mismatch makes the choice unsuitable.",
+        "This describes a process for translating a text, which is a different concept. The question concerns conversion, so this mismatch makes the choice unsuitable.",
+        "This describes a method for settling a legal dispute, which is a different concept. The question concerns conversion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious identity?",
+      "options": [
+        "A label that determines every aspect of a person’s life",
+        "How a person or community understands and expresses religious belonging",
+        "A fixed category that cannot change",
+        "A legal document proving every belief"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a label that determines every aspect of a person’s life, which is a different concept. The question concerns religious identity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious identity.",
+        "This describes a fixed category that cannot change, which is a different concept. The question concerns religious identity, so this mismatch makes the choice unsuitable.",
+        "This describes a legal document proving every belief, which is a different concept. The question concerns religious identity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes intergenerational transmission?",
+      "options": [
+        "A process that guarantees children hold identical views",
+        "A method for transferring money between banks",
+        "How beliefs, practices, and values may be passed between generations",
+        "A rule that prevents traditions from changing"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a process that guarantees children hold identical views, which is a different concept. The question concerns intergenerational transmission, so this mismatch makes the choice unsuitable.",
+        "This describes a method for transferring money between banks, which is a different concept. The question concerns intergenerational transmission, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains intergenerational transmission.",
+        "This describes a rule that prevents traditions from changing, which is a different concept. The question concerns intergenerational transmission, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious change?",
+      "options": [
+        "A claim that every tradition is unchanging",
+        "A requirement to abandon all inherited practices",
+        "A process that affects only buildings",
+        "The way traditions, beliefs, or practices can develop over time"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a claim that every tradition is unchanging, which is a different concept. The question concerns religious change, so this mismatch makes the choice unsuitable.",
+        "This describes a requirement to abandon all inherited practices, which is a different concept. The question concerns religious change, so this mismatch makes the choice unsuitable.",
+        "This describes a process that affects only buildings, which is a different concept. The question concerns religious change, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious change."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious diversity in Nigeria?",
+      "options": [
+        "The presence of varied religious communities and practices across the country",
+        "A claim that all Nigerians follow one tradition",
+        "A statement that faith communities are identical everywhere",
+        "A rule that regional differences do not exist"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains religious diversity in Nigeria.",
+        "This describes a claim that all Nigerians follow one tradition, which is a different concept. The question concerns religious diversity in Nigeria, so this mismatch makes the choice unsuitable.",
+        "This describes a statement that faith communities are identical everywhere, which is a different concept. The question concerns religious diversity in Nigeria, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that regional differences do not exist, which is a different concept. The question concerns religious diversity in Nigeria, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes respectful disagreement?",
+      "options": [
+        "Silencing a person before hearing their reasons",
+        "Expressing different views while recognising others’ dignity and rights",
+        "Pretending all people agree on every belief",
+        "Using insults to replace an argument"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes silencing a person before hearing their reasons, which is a different concept. The question concerns respectful disagreement, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains respectful disagreement.",
+        "This describes pretending all people agree on every belief, which is a different concept. The question concerns respectful disagreement, so this mismatch makes the choice unsuitable.",
+        "This describes using insults to replace an argument, which is a different concept. The question concerns respectful disagreement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes ethical dialogue?",
+      "options": [
+        "A debate where the loudest speaker wins",
+        "A process that forbids questions",
+        "Discussion that considers reasons, effects, and the dignity of participants",
+        "A conversation that requires one side to surrender"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a debate where the loudest speaker wins, which is a different concept. The question concerns ethical dialogue, so this mismatch makes the choice unsuitable.",
+        "This describes a process that forbids questions, which is a different concept. The question concerns ethical dialogue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains ethical dialogue.",
+        "This describes a conversation that requires one side to surrender, which is a different concept. The question concerns ethical dialogue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes religious freedom limitation?",
+      "options": [
+        "Any rule a majority prefers",
+        "A ban on every public religious expression",
+        "A rule that applies to only one disfavoured group",
+        "A restriction that must be justified under applicable rights principles"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes any rule a majority prefers, which is a different concept. The question concerns religious freedom limitation, so this mismatch makes the choice unsuitable.",
+        "This describes a ban on every public religious expression, which is a different concept. The question concerns religious freedom limitation, so this mismatch makes the choice unsuitable.",
+        "This describes a rule that applies to only one disfavoured group, which is a different concept. The question concerns religious freedom limitation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains religious freedom limitation."
+      ]
+    },
+    {
+      "question": "Which statement best describes plural society?",
+      "options": [
+        "A society containing different communities, identities, and perspectives",
+        "A society where everyone shares one culture",
+        "A society without any public institutions",
+        "A community with no disagreement or change"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains plural society.",
+        "This describes a society where everyone shares one culture, which is a different concept. The question concerns plural society, so this mismatch makes the choice unsuitable.",
+        "This describes a society without any public institutions, which is a different concept. The question concerns plural society, so this mismatch makes the choice unsuitable.",
+        "This describes a community with no disagreement or change, which is a different concept. The question concerns plural society, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how religious pluralism and freedom of belief can matter in a diverse society.",
+      "marks": 10,
+      "model_answer": "Religious pluralism describes the presence and interaction of different religious traditions in society. Freedom of belief protects people’s ability to hold, change, or manifest beliefs subject to applicable rights limits. In a diverse society, these ideas support equal civic participation and reduce coercion. Respectful dialogue and fair institutions can help communities address disagreement while protecting human dignity."
+    },
+    {
+      "question": "Discuss two ways religious communities can contribute to public life while respecting diversity.",
+      "marks": 10,
+      "model_answer": "Religious communities may provide charitable support, education, health assistance, or opportunities for civic service. They can also contribute perspectives to public discussions about ethical questions. Participation should respect the rights and dignity of people with different beliefs and those with no religious affiliation. Cooperation can focus on shared community needs without requiring agreement on every doctrine."
+    },
+    {
+      "question": "Explain how a stereotype can harm understanding of a religious group and give a better approach.",
+      "marks": 10,
+      "model_answer": "A stereotype treats a diverse group as if all members think or behave alike. It can misrepresent people, encourage unfair treatment, and block useful discussion. A better approach is to use reliable information, distinguish a tradition’s teachings from individual practice, recognise internal diversity, and listen to people’s own accounts. Claims should be specific and supported rather than assumed from identity."
+    },
+    {
+      "question": "Describe how interfaith dialogue can help address community disagreement.",
+      "marks": 10,
+      "model_answer": "Interfaith dialogue creates a respectful setting for people from different traditions to explain perspectives, ask questions, and identify shared concerns. It can reduce misunderstanding and help participants address practical community issues. Dialogue does not require people to abandon their beliefs or pretend disagreements do not exist. Fair participation and attention to power differences help make the process more constructive."
+    },
+    {
+      "question": "Explain why religion and public policy may require careful ethical discussion.",
+      "marks": 10,
+      "model_answer": "Public policy affects people with varied beliefs and experiences. Religious traditions can contribute moral perspectives, while public institutions also have duties to protect rights and serve the public fairly. Discussion should make reasons clear, consider likely effects, and avoid treating one community as the whole population. Ethical analysis can help identify harms, responsibilities, and competing values."
+    },
+    {
+      "question": "Discuss how religious literacy can support respectful citizenship.",
+      "marks": 10,
+      "model_answer": "Religious literacy helps people understand religious ideas and practices without assuming that every member of a tradition is the same. It supports informed discussion, helps identify inaccurate claims, and encourages respectful engagement across difference. In civic life, this understanding can reduce stereotypes and help people cooperate on shared responsibilities while maintaining different beliefs."
+    }
+  ]
+}

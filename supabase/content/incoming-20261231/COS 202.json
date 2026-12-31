@@ -1,0 +1,328 @@
+{
+  "code": "COS 202",
+  "title": "Computer Programming II",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=104",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "What is a class in object-oriented programming?",
+      "options": [
+        "A definition describing data and behaviour for objects",
+        "A running instance that must be unique",
+        "A variable that stores only an integer",
+        "A network protocol for web requests"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a class in object oriented.",
+        "This choice concerns a running instance that must be unique, which does not fit the concept being tested. The question concerns What is a class in object oriented, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a variable that stores only an integer, which does not fit the concept being tested. The question concerns What is a class in object oriented, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a network protocol for web requests, which does not fit the concept being tested. The question concerns What is a class in object oriented, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an object?",
+      "options": [
+        "A rule that defines a programming language",
+        "An instance created from a class",
+        "A collection of source files only",
+        "A value that cannot have state"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a rule that defines a programming language, which does not fit the concept being tested. The question concerns What is an object, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an object.",
+        "This choice concerns a collection of source files only, which does not fit the concept being tested. The question concerns What is an object, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a value that cannot have state, which does not fit the concept being tested. The question concerns What is an object, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is encapsulation?",
+      "options": [
+        "Copying one class into every program",
+        "Allowing every part of a program to change all fields",
+        "Bundling data with methods and controlling access to internal details",
+        "Converting source code directly into machine code"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns copying one class into every program, which does not fit the concept being tested. The question concerns What is encapsulation, so this mismatch makes the choice unsuitable.",
+        "This choice concerns allowing every part of a program to change all fields, which does not fit the concept being tested. The question concerns What is encapsulation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is encapsulation.",
+        "This choice concerns converting source code directly into machine code, which does not fit the concept being tested. The question concerns What is encapsulation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is inheritance used for?",
+      "options": [
+        "Making every class unrelated to other classes",
+        "Turning a method into a database table",
+        "Preventing subclasses from using any parent features",
+        "Defining a class that reuses or extends another class’s behaviour"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns making every class unrelated to other classes, which does not fit the concept being tested. The question concerns What is inheritance used for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns turning a method into a database table, which does not fit the concept being tested. The question concerns What is inheritance used for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns preventing subclasses from using any parent features, which does not fit the concept being tested. The question concerns What is inheritance used for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is inheritance used for."
+      ]
+    },
+    {
+      "question": "What is polymorphism?",
+      "options": [
+        "Using a common interface with different implementations",
+        "Using a variable without declaring its type",
+        "Storing multiple values in one array only",
+        "Calling a method only from a constructor"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is polymorphism.",
+        "This choice concerns using a variable without declaring its type, which does not fit the concept being tested. The question concerns What is polymorphism, so this mismatch makes the choice unsuitable.",
+        "This choice concerns storing multiple values in one array only, which does not fit the concept being tested. The question concerns What is polymorphism, so this mismatch makes the choice unsuitable.",
+        "This choice concerns calling a method only from a constructor, which does not fit the concept being tested. The question concerns What is polymorphism, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Why use an abstract class?",
+      "options": [
+        "To create an object that cannot be extended",
+        "To provide shared structure while leaving some behaviour for subclasses",
+        "To store only global constants",
+        "To avoid using methods in a class"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns to create an object that cannot be extended, which does not fit the concept being tested. The question concerns Why use an abstract class, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Why use an abstract class.",
+        "This choice concerns to store only global constants, which does not fit the concept being tested. The question concerns Why use an abstract class, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to avoid using methods in a class, which does not fit the concept being tested. The question concerns Why use an abstract class, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is an interface commonly used to define?",
+      "options": [
+        "The private memory layout of every object",
+        "The exact source code of every method",
+        "A contract of operations that implementing types provide",
+        "A collection of user passwords"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns the private memory layout of every object, which does not fit the concept being tested. The question concerns What is an interface commonly used to, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the exact source code of every method, which does not fit the concept being tested. The question concerns What is an interface commonly used to, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is an interface commonly used to.",
+        "This choice concerns a collection of user passwords, which does not fit the concept being tested. The question concerns What is an interface commonly used to, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is recursion?",
+      "options": [
+        "A loop that cannot terminate",
+        "A class that inherits from itself directly",
+        "A method that can never return a value",
+        "A technique where a function solves a problem by calling itself on smaller cases"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns a loop that cannot terminate, which does not fit the concept being tested. The question concerns What is recursion, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a class that inherits from itself directly, which does not fit the concept being tested. The question concerns What is recursion, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a method that can never return a value, which does not fit the concept being tested. The question concerns What is recursion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is recursion."
+      ]
+    },
+    {
+      "question": "What is a base case in recursion?",
+      "options": [
+        "A condition that stops further recursive calls",
+        "A call that repeats without changing input",
+        "A variable shared by every class",
+        "A loop that starts with the largest value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What is a base case in recursion.",
+        "This choice concerns a call that repeats without changing input, which does not fit the concept being tested. The question concerns What is a base case in recursion, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a variable shared by every class, which does not fit the concept being tested. The question concerns What is a base case in recursion, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a loop that starts with the largest value, which does not fit the concept being tested. The question concerns What is a base case in recursion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a stack data structure?",
+      "options": [
+        "A first-in, first-out collection",
+        "A last-in, first-out collection",
+        "A sorted collection that forbids duplicates",
+        "A table indexed only by text"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns a first-in, first-out collection, which does not fit the concept being tested. The question concerns What is a stack data structure, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a stack data structure.",
+        "This choice concerns a sorted collection that forbids duplicates, which does not fit the concept being tested. The question concerns What is a stack data structure, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a table indexed only by text, which does not fit the concept being tested. The question concerns What is a stack data structure, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a queue data structure?",
+      "options": [
+        "A last-in, first-out collection",
+        "A collection that always removes the smallest item",
+        "A first-in, first-out collection",
+        "A structure that cannot store multiple values"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns a last-in, first-out collection, which does not fit the concept being tested. The question concerns What is a queue data structure, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a collection that always removes the smallest item, which does not fit the concept being tested. The question concerns What is a queue data structure, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a queue data structure.",
+        "This choice concerns a structure that cannot store multiple values, which does not fit the concept being tested. The question concerns What is a queue data structure, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is the purpose of an iterator?",
+      "options": [
+        "To compile a program into bytecode",
+        "To catch every exception automatically",
+        "To draw a graphical window",
+        "To traverse elements in a collection using a consistent interface"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns to compile a program into bytecode, which does not fit the concept being tested. The question concerns What is the purpose of an iterator, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to catch every exception automatically, which does not fit the concept being tested. The question concerns What is the purpose of an iterator, so this mismatch makes the choice unsuitable.",
+        "This choice concerns to draw a graphical window, which does not fit the concept being tested. The question concerns What is the purpose of an iterator, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is the purpose of an iterator."
+      ]
+    },
+    {
+      "question": "What does binary search require for its usual efficient operation?",
+      "options": [
+        "The data must be sorted by the searched key",
+        "The data must contain no numeric values",
+        "The data must be stored as a linked list only",
+        "Every value must appear exactly once"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What does binary search require for its.",
+        "This choice concerns the data must contain no numeric values, which does not fit the concept being tested. The question concerns What does binary search require for its, so this mismatch makes the choice unsuitable.",
+        "This choice concerns the data must be stored as a linked list only, which does not fit the concept being tested. The question concerns What does binary search require for its, so this mismatch makes the choice unsuitable.",
+        "This choice concerns every value must appear exactly once, which does not fit the concept being tested. The question concerns What does binary search require for its, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a key idea of merge sort?",
+      "options": [
+        "Compare each item only with the first item",
+        "Divide data into smaller parts, sort them, then merge",
+        "Choose a random item and stop immediately",
+        "Place all values into a stack without comparison"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns compare each item only with the first item, which does not fit the concept being tested. The question concerns What is a key idea of merge, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a key idea of merge.",
+        "This choice concerns choose a random item and stop immediately, which does not fit the concept being tested. The question concerns What is a key idea of merge, so this mismatch makes the choice unsuitable.",
+        "This choice concerns place all values into a stack without comparison, which does not fit the concept being tested. The question concerns What is a key idea of merge, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is exception handling for?",
+      "options": [
+        "Making all logical errors impossible",
+        "Replacing every conditional statement",
+        "Responding to exceptional runtime conditions in a controlled way",
+        "Ensuring a program never receives invalid input"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This choice concerns making all logical errors impossible, which does not fit the concept being tested. The question concerns What is exception handling for, so this mismatch makes the choice unsuitable.",
+        "This choice concerns replacing every conditional statement, which does not fit the concept being tested. The question concerns What is exception handling for, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is exception handling for.",
+        "This choice concerns ensuring a program never receives invalid input, which does not fit the concept being tested. The question concerns What is exception handling for, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is event-driven programming?",
+      "options": [
+        "Program flow always runs each statement exactly once",
+        "Programs execute only when a database changes",
+        "A program stores every event in an array without response",
+        "Program flow responds to events such as user actions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This choice concerns program flow always runs each statement exactly once, which does not fit the concept being tested. The question concerns What is event driven programming, so this mismatch makes the choice unsuitable.",
+        "This choice concerns programs execute only when a database changes, which does not fit the concept being tested. The question concerns What is event driven programming, so this mismatch makes the choice unsuitable.",
+        "This choice concerns a program stores every event in an array without response, which does not fit the concept being tested. The question concerns What is event driven programming, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is event driven programming."
+      ]
+    },
+    {
+      "question": "What does event propagation describe in a graphical interface?",
+      "options": [
+        "How an event travels through related interface elements",
+        "How a class inherits fields from a parent",
+        "How data is sorted in ascending order",
+        "How an exception is converted into a return value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains What does event propagation describe in a.",
+        "This choice concerns how a class inherits fields from a parent, which does not fit the concept being tested. The question concerns What does event propagation describe in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how data is sorted in ascending order, which does not fit the concept being tested. The question concerns What does event propagation describe in a, so this mismatch makes the choice unsuitable.",
+        "This choice concerns how an exception is converted into a return value, which does not fit the concept being tested. The question concerns What does event propagation describe in a, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "What is a package or namespace useful for?",
+      "options": [
+        "Changing the runtime value of every variable",
+        "Organising related program elements and managing names",
+        "Replacing all classes with global functions",
+        "Storing user interface events permanently"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This choice concerns changing the runtime value of every variable, which does not fit the concept being tested. The question concerns What is a package or namespace useful, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains What is a package or namespace useful.",
+        "This choice concerns replacing all classes with global functions, which does not fit the concept being tested. The question concerns What is a package or namespace useful, so this mismatch makes the choice unsuitable.",
+        "This choice concerns storing user interface events permanently, which does not fit the concept being tested. The question concerns What is a package or namespace useful, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain encapsulation, inheritance, and polymorphism and how they can support software design.",
+      "marks": 10,
+      "model_answer": "Encapsulation groups state and behaviour and controls access to internal details. Inheritance allows a class to reuse or extend behaviour from a parent type. Polymorphism lets code use a shared interface while different implementations respond in their own way. Used carefully, these concepts can support modularity and reuse, though the design should still match the problem."
+    },
+    {
+      "question": "Describe how recursion works and explain why a base case is necessary.",
+      "marks": 10,
+      "model_answer": "A recursive function calls itself on a smaller or simpler version of a problem. The base case identifies a situation that can be answered directly and stops further calls. Each recursive step should move toward that case. Without a reachable base case, calls may continue until resources are exhausted. The function should also combine smaller results correctly."
+    },
+    {
+      "question": "Compare a stack and a queue and give one situation where each is useful.",
+      "marks": 10,
+      "model_answer": "A stack follows last-in, first-out order, so the most recently added item is removed first. It can support undo operations or function-call management. A queue follows first-in, first-out order, so the earliest added item is removed first. It can represent tasks waiting for service. The choice depends on the ordering required by the problem."
+    },
+    {
+      "question": "Explain the main idea of binary search and the condition needed for it.",
+      "marks": 10,
+      "model_answer": "Binary search compares the target with the middle item of a sorted collection. If they differ, it discards the half that cannot contain the target and repeats on the remaining range. Sorting is necessary because the comparison must show which half may contain the target. Each step reduces the search range substantially."
+    },
+    {
+      "question": "Describe how exception handling can improve a program’s behaviour.",
+      "marks": 10,
+      "model_answer": "Exception handling allows a program to detect and respond to exceptional runtime conditions, such as a file being unavailable. A handler can report the problem, attempt recovery, or safely release resources. It should not hide failures or replace ordinary validation. Clear handling helps prevent abrupt failure and gives users or maintainers useful information."
+    },
+    {
+      "question": "Explain how event-driven programming works in a graphical user interface.",
+      "marks": 10,
+      "model_answer": "An event-driven interface waits for events such as clicks, key presses, or completion of an operation. A handler associated with an event runs the relevant code. The interface may update in response and remain ready for later events. Developers should keep handlers focused and consider how events propagate through interface elements."
+    }
+  ]
+}

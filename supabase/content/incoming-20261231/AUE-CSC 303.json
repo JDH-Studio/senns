@@ -1,0 +1,984 @@
+{
+  "code": "AUE-CSC 303",
+  "title": "E-Commerce",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes e-commerce?",
+      "options": [
+        "Commercial activity conducted through electronic networks",
+        "A paper-only record of store inventory",
+        "The physical movement of goods between warehouses",
+        "A method for calculating employee wages"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains e-commerce.",
+        "This describes a paper-only record of store inventory, which is a different commerce concept. The question concerns e-commerce, so this mismatch makes the choice unsuitable.",
+        "This describes the physical movement of goods between warehouses, which is a different commerce concept. The question concerns e-commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a method for calculating employee wages, which is a different commerce concept. The question concerns e-commerce, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes B2C model?",
+      "options": [
+        "Two consumers exchange a used item",
+        "A business sells to an individual consumer",
+        "One business supplies another business",
+        "A government agency sells to a ministry"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes two consumers exchange a used item, which is a different commerce concept. The question concerns B2C model, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains B2C model.",
+        "This describes one business supplies another business, which is a different commerce concept. The question concerns B2C model, so this mismatch makes the choice unsuitable.",
+        "This describes a government agency sells to a ministry, which is a different commerce concept. The question concerns B2C model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes B2B model?",
+      "options": [
+        "A consumer sells a personal item to another consumer",
+        "A business sells directly to a household consumer",
+        "One business sells products or services to another business",
+        "A person buys a product from a local shop"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a consumer sells a personal item to another consumer, which is a different commerce concept. The question concerns B2B model, so this mismatch makes the choice unsuitable.",
+        "This describes a business sells directly to a household consumer, which is a different commerce concept. The question concerns B2B model, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains B2B model.",
+        "This describes a person buys a product from a local shop, which is a different commerce concept. The question concerns B2B model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes C2C model?",
+      "options": [
+        "A manufacturer sells stock to a retailer",
+        "A company sells subscriptions to households",
+        "A government purchases office equipment",
+        "Consumers transact with other consumers, often through a platform"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a manufacturer sells stock to a retailer, which is a different commerce concept. The question concerns C2C model, so this mismatch makes the choice unsuitable.",
+        "This describes a company sells subscriptions to households, which is a different commerce concept. The question concerns C2C model, so this mismatch makes the choice unsuitable.",
+        "This describes a government purchases office equipment, which is a different commerce concept. The question concerns C2C model, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains C2C model."
+      ]
+    },
+    {
+      "question": "Which statement best describes C2B model?",
+      "options": [
+        "An individual offers value to a business",
+        "A business offers a product to a household",
+        "Two companies exchange wholesale inventory",
+        "A consumer buys from another consumer"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains C2B model.",
+        "This describes a business offers a product to a household, which is a different commerce concept. The question concerns C2B model, so this mismatch makes the choice unsuitable.",
+        "This describes two companies exchange wholesale inventory, which is a different commerce concept. The question concerns C2B model, so this mismatch makes the choice unsuitable.",
+        "This describes a consumer buys from another consumer, which is a different commerce concept. The question concerns C2B model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes online marketplace?",
+      "options": [
+        "A private ledger used only by one firm",
+        "A platform that connects multiple buyers and sellers",
+        "A courier service that owns every listed product",
+        "A physical shop with no digital catalogue"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a private ledger used only by one firm, which is a different commerce concept. The question concerns online marketplace, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains online marketplace.",
+        "This describes a courier service that owns every listed product, which is a different commerce concept. The question concerns online marketplace, so this mismatch makes the choice unsuitable.",
+        "This describes a physical shop with no digital catalogue, which is a different commerce concept. The question concerns online marketplace, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes e-commerce storefront?",
+      "options": [
+        "A warehouse used only to store returned items",
+        "A payment network that never displays products",
+        "A digital interface where a seller presents and offers products",
+        "A document listing only staff shifts"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a warehouse used only to store returned items, which is a different commerce concept. The question concerns e-commerce storefront, so this mismatch makes the choice unsuitable.",
+        "This describes a payment network that never displays products, which is a different commerce concept. The question concerns e-commerce storefront, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains e-commerce storefront.",
+        "This describes a document listing only staff shifts, which is a different commerce concept. The question concerns e-commerce storefront, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes product catalogue?",
+      "options": [
+        "A record of completed refunds only",
+        "A list of network passwords",
+        "A report of courier fuel consumption",
+        "An organised listing of items available for consideration or purchase"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a record of completed refunds only, which is a different commerce concept. The question concerns product catalogue, so this mismatch makes the choice unsuitable.",
+        "This describes a list of network passwords, which is a different commerce concept. The question concerns product catalogue, so this mismatch makes the choice unsuitable.",
+        "This describes a report of courier fuel consumption, which is a different commerce concept. The question concerns product catalogue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains product catalogue."
+      ]
+    },
+    {
+      "question": "Which statement best describes shopping cart?",
+      "options": [
+        "A feature that collects selected items before checkout",
+        "A record of goods already delivered to customers",
+        "A storage area for returned physical products",
+        "A database of supplier tax codes"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains shopping cart.",
+        "This describes a record of goods already delivered to customers, which is a different commerce concept. The question concerns shopping cart, so this mismatch makes the choice unsuitable.",
+        "This describes a storage area for returned physical products, which is a different commerce concept. The question concerns shopping cart, so this mismatch makes the choice unsuitable.",
+        "This describes a database of supplier tax codes, which is a different commerce concept. The question concerns shopping cart, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes checkout?",
+      "options": [
+        "The process of designing a product logo",
+        "The process of confirming an order and providing required purchase details",
+        "A method for calculating website traffic",
+        "A warehouse task for counting shelves"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the process of designing a product logo, which is a different commerce concept. The question concerns checkout, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains checkout.",
+        "This describes a method for calculating website traffic, which is a different commerce concept. The question concerns checkout, so this mismatch makes the choice unsuitable.",
+        "This describes a warehouse task for counting shelves, which is a different commerce concept. The question concerns checkout, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes payment gateway?",
+      "options": [
+        "A courier tracking page for parcels",
+        "A catalogue that groups products by colour",
+        "A service that securely passes payment information for processing",
+        "A bank statement created by the customer"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a courier tracking page for parcels, which is a different commerce concept. The question concerns payment gateway, so this mismatch makes the choice unsuitable.",
+        "This describes a catalogue that groups products by colour, which is a different commerce concept. The question concerns payment gateway, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains payment gateway.",
+        "This describes a bank statement created by the customer, which is a different commerce concept. The question concerns payment gateway, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes payment processor?",
+      "options": [
+        "A system for designing online advertisements",
+        "A tool that chooses a website domain",
+        "A record of products in a shop window",
+        "A service that facilitates authorisation and settlement of payments"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a system for designing online advertisements, which is a different commerce concept. The question concerns payment processor, so this mismatch makes the choice unsuitable.",
+        "This describes a tool that chooses a website domain, which is a different commerce concept. The question concerns payment processor, so this mismatch makes the choice unsuitable.",
+        "This describes a record of products in a shop window, which is a different commerce concept. The question concerns payment processor, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains payment processor."
+      ]
+    },
+    {
+      "question": "Which statement best describes payment authorisation?",
+      "options": [
+        "Confirmation that a payment method may be charged for a transaction",
+        "Proof that goods have physically arrived",
+        "A customer’s agreement to receive advertising",
+        "A guarantee that a business will never issue a refund"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains payment authorisation.",
+        "This describes proof that goods have physically arrived, which is a different commerce concept. The question concerns payment authorisation, so this mismatch makes the choice unsuitable.",
+        "This describes a customer’s agreement to receive advertising, which is a different commerce concept. The question concerns payment authorisation, so this mismatch makes the choice unsuitable.",
+        "This describes a guarantee that a business will never issue a refund, which is a different commerce concept. The question concerns payment authorisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes digital wallet?",
+      "options": [
+        "A physical purse kept beside a computer",
+        "An electronic tool that stores payment credentials or value for transactions",
+        "A website’s public product catalogue",
+        "A courier account used to deliver parcels"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a physical purse kept beside a computer, which is a different commerce concept. The question concerns digital wallet, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains digital wallet.",
+        "This describes a website’s public product catalogue, which is a different commerce concept. The question concerns digital wallet, so this mismatch makes the choice unsuitable.",
+        "This describes a courier account used to deliver parcels, which is a different commerce concept. The question concerns digital wallet, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes SSL/TLS in online commerce?",
+      "options": [
+        "A tool that ranks products by popularity",
+        "A method for making a website load without a server",
+        "Protocols that help protect data in transit between systems",
+        "A standard for measuring package weight"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a tool that ranks products by popularity, which is a different commerce concept. The question concerns SSL/TLS in online commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a method for making a website load without a server, which is a different commerce concept. The question concerns SSL/TLS in online commerce, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains SSL/TLS in online commerce.",
+        "This describes a standard for measuring package weight, which is a different commerce concept. The question concerns SSL/TLS in online commerce, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes tokenisation?",
+      "options": [
+        "Publishing payment credentials in a catalogue",
+        "Converting every order into a parcel barcode",
+        "Encrypting only product descriptions after delivery",
+        "Replacing sensitive payment data with a less sensitive token"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes publishing payment credentials in a catalogue, which is a different commerce concept. The question concerns tokenisation, so this mismatch makes the choice unsuitable.",
+        "This describes converting every order into a parcel barcode, which is a different commerce concept. The question concerns tokenisation, so this mismatch makes the choice unsuitable.",
+        "This describes encrypting only product descriptions after delivery, which is a different commerce concept. The question concerns tokenisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains tokenisation."
+      ]
+    },
+    {
+      "question": "Which statement best describes authentication?",
+      "options": [
+        "Verifying a user or system identity",
+        "Determining the price of an item",
+        "Packing goods for shipment",
+        "Displaying a product image"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains authentication.",
+        "This describes determining the price of an item, which is a different commerce concept. The question concerns authentication, so this mismatch makes the choice unsuitable.",
+        "This describes packing goods for shipment, which is a different commerce concept. The question concerns authentication, so this mismatch makes the choice unsuitable.",
+        "This describes displaying a product image, which is a different commerce concept. The question concerns authentication, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes authorisation?",
+      "options": [
+        "Confirming that a customer can be identified",
+        "Determining whether an authenticated user may perform an action",
+        "Creating a shipping label",
+        "Measuring product demand"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes confirming that a customer can be identified, which is a different commerce concept. The question concerns authorisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains authorisation.",
+        "This describes creating a shipping label, which is a different commerce concept. The question concerns authorisation, so this mismatch makes the choice unsuitable.",
+        "This describes measuring product demand, which is a different commerce concept. The question concerns authorisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes multi-factor authentication?",
+      "options": [
+        "Using one password several times",
+        "Asking a customer to repeat an email address",
+        "Using more than one category of evidence to verify identity",
+        "Sending every buyer a marketing message"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes using one password several times, which is a different commerce concept. The question concerns multi-factor authentication, so this mismatch makes the choice unsuitable.",
+        "This describes asking a customer to repeat an email address, which is a different commerce concept. The question concerns multi-factor authentication, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains multi-factor authentication.",
+        "This describes sending every buyer a marketing message, which is a different commerce concept. The question concerns multi-factor authentication, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes phishing?",
+      "options": [
+        "A secure method for encrypting an order",
+        "A process for shipping fish products",
+        "A way to reduce website image size",
+        "A deceptive attempt to obtain sensitive information by impersonation"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a secure method for encrypting an order, which is a different commerce concept. The question concerns phishing, so this mismatch makes the choice unsuitable.",
+        "This describes a process for shipping fish products, which is a different commerce concept. The question concerns phishing, so this mismatch makes the choice unsuitable.",
+        "This describes a way to reduce website image size, which is a different commerce concept. The question concerns phishing, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains phishing."
+      ]
+    },
+    {
+      "question": "Which statement best describes chargeback?",
+      "options": [
+        "A payment reversal initiated through a cardholder’s issuer process",
+        "A discount given before a purchase",
+        "A routine transfer from seller to courier",
+        "A product return accepted by a warehouse"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains chargeback.",
+        "This describes a discount given before a purchase, which is a different commerce concept. The question concerns chargeback, so this mismatch makes the choice unsuitable.",
+        "This describes a routine transfer from seller to courier, which is a different commerce concept. The question concerns chargeback, so this mismatch makes the choice unsuitable.",
+        "This describes a product return accepted by a warehouse, which is a different commerce concept. The question concerns chargeback, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes refund policy?",
+      "options": [
+        "A list of products available for preorder",
+        "The stated conditions and process for returning money to a buyer",
+        "A seller’s password reset process",
+        "A courier’s fuel reimbursement method"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a list of products available for preorder, which is a different commerce concept. The question concerns refund policy, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains refund policy.",
+        "This describes a seller’s password reset process, which is a different commerce concept. The question concerns refund policy, so this mismatch makes the choice unsuitable.",
+        "This describes a courier’s fuel reimbursement method, which is a different commerce concept. The question concerns refund policy, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes order confirmation?",
+      "options": [
+        "A guarantee that a parcel has arrived",
+        "A proof of product quality inspection",
+        "A message acknowledging the details of a placed order",
+        "A request to open a customer account"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a guarantee that a parcel has arrived, which is a different commerce concept. The question concerns order confirmation, so this mismatch makes the choice unsuitable.",
+        "This describes a proof of product quality inspection, which is a different commerce concept. The question concerns order confirmation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains order confirmation.",
+        "This describes a request to open a customer account, which is a different commerce concept. The question concerns order confirmation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes order fulfilment?",
+      "options": [
+        "The process of writing a company mission",
+        "The method for selecting website fonts",
+        "The creation of an online payment password",
+        "The processes that prepare and deliver an order"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the process of writing a company mission, which is a different commerce concept. The question concerns order fulfilment, so this mismatch makes the choice unsuitable.",
+        "This describes the method for selecting website fonts, which is a different commerce concept. The question concerns order fulfilment, so this mismatch makes the choice unsuitable.",
+        "This describes the creation of an online payment password, which is a different commerce concept. The question concerns order fulfilment, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains order fulfilment."
+      ]
+    },
+    {
+      "question": "Which statement best describes inventory management?",
+      "options": [
+        "Tracking stock quantities, movement, and availability",
+        "Managing customers’ browser settings",
+        "Recording only completed refunds",
+        "Choosing a product’s social media caption"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains inventory management.",
+        "This describes managing customers’ browser settings, which is a different commerce concept. The question concerns inventory management, so this mismatch makes the choice unsuitable.",
+        "This describes recording only completed refunds, which is a different commerce concept. The question concerns inventory management, so this mismatch makes the choice unsuitable.",
+        "This describes choosing a product’s social media caption, which is a different commerce concept. The question concerns inventory management, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stockout?",
+      "options": [
+        "A warehouse with excess stock",
+        "A situation where an item is unavailable when demanded",
+        "A payment that has been authorised",
+        "A parcel sent to the correct address"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a warehouse with excess stock, which is a different commerce concept. The question concerns stockout, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stockout.",
+        "This describes a payment that has been authorised, which is a different commerce concept. The question concerns stockout, so this mismatch makes the choice unsuitable.",
+        "This describes a parcel sent to the correct address, which is a different commerce concept. The question concerns stockout, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes dropshipping?",
+      "options": [
+        "A buyer collects every item from the seller’s home",
+        "A seller manufactures all goods after delivery",
+        "A seller arranges for a supplier to ship goods directly to the customer",
+        "A courier purchases the goods for resale"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a buyer collects every item from the seller’s home, which is a different commerce concept. The question concerns dropshipping, so this mismatch makes the choice unsuitable.",
+        "This describes a seller manufactures all goods after delivery, which is a different commerce concept. The question concerns dropshipping, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains dropshipping.",
+        "This describes a courier purchases the goods for resale, which is a different commerce concept. The question concerns dropshipping, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes last-mile delivery?",
+      "options": [
+        "The international movement between manufacturers",
+        "The first order entered into a web catalogue",
+        "The return of money after a cancelled order",
+        "The final delivery stage from a local distribution point to the recipient"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the international movement between manufacturers, which is a different commerce concept. The question concerns last-mile delivery, so this mismatch makes the choice unsuitable.",
+        "This describes the first order entered into a web catalogue, which is a different commerce concept. The question concerns last-mile delivery, so this mismatch makes the choice unsuitable.",
+        "This describes the return of money after a cancelled order, which is a different commerce concept. The question concerns last-mile delivery, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains last-mile delivery."
+      ]
+    },
+    {
+      "question": "Which statement best describes tracking number?",
+      "options": [
+        "An identifier used to follow a shipment’s progress",
+        "A code that proves a product is genuine in every case",
+        "A password used to access a bank account",
+        "A tax rate assigned to a customer"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains tracking number.",
+        "This describes a code that proves a product is genuine in every case, which is a different commerce concept. The question concerns tracking number, so this mismatch makes the choice unsuitable.",
+        "This describes a password used to access a bank account, which is a different commerce concept. The question concerns tracking number, so this mismatch makes the choice unsuitable.",
+        "This describes a tax rate assigned to a customer, which is a different commerce concept. The question concerns tracking number, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes customer acquisition?",
+      "options": [
+        "Activities that record staff attendance",
+        "Activities intended to attract new customers",
+        "Processes that pack a completed order",
+        "Steps to calculate product cost"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes activities that record staff attendance, which is a different commerce concept. The question concerns customer acquisition, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains customer acquisition.",
+        "This describes processes that pack a completed order, which is a different commerce concept. The question concerns customer acquisition, so this mismatch makes the choice unsuitable.",
+        "This describes steps to calculate product cost, which is a different commerce concept. The question concerns customer acquisition, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes customer retention?",
+      "options": [
+        "A method for retaining a payment card number",
+        "A process that removes old products from stock",
+        "Activities intended to maintain ongoing customer relationships",
+        "A rule requiring customers to buy once only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a method for retaining a payment card number, which is a different commerce concept. The question concerns customer retention, so this mismatch makes the choice unsuitable.",
+        "This describes a process that removes old products from stock, which is a different commerce concept. The question concerns customer retention, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains customer retention.",
+        "This describes a rule requiring customers to buy once only, which is a different commerce concept. The question concerns customer retention, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes conversion rate?",
+      "options": [
+        "The number of products in a warehouse",
+        "The time required to dispatch one parcel",
+        "The proportion of payments refunded",
+        "The share of a defined audience that completes a desired action"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the number of products in a warehouse, which is a different commerce concept. The question concerns conversion rate, so this mismatch makes the choice unsuitable.",
+        "This describes the time required to dispatch one parcel, which is a different commerce concept. The question concerns conversion rate, so this mismatch makes the choice unsuitable.",
+        "This describes the proportion of payments refunded, which is a different commerce concept. The question concerns conversion rate, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains conversion rate."
+      ]
+    },
+    {
+      "question": "Which statement best describes cart abandonment?",
+      "options": [
+        "A shopper leaves before completing a selected purchase",
+        "A seller removes an item from a catalogue",
+        "A courier cannot find a delivery address",
+        "A customer requests a refund after delivery"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains cart abandonment.",
+        "This describes a seller removes an item from a catalogue, which is a different commerce concept. The question concerns cart abandonment, so this mismatch makes the choice unsuitable.",
+        "This describes a courier cannot find a delivery address, which is a different commerce concept. The question concerns cart abandonment, so this mismatch makes the choice unsuitable.",
+        "This describes a customer requests a refund after delivery, which is a different commerce concept. The question concerns cart abandonment, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes average order value?",
+      "options": [
+        "The average number of products in inventory",
+        "The average monetary value of orders over a defined period",
+        "The average time to deliver a parcel",
+        "The average number of customer service agents"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the average number of products in inventory, which is a different commerce concept. The question concerns average order value, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains average order value.",
+        "This describes the average time to deliver a parcel, which is a different commerce concept. The question concerns average order value, so this mismatch makes the choice unsuitable.",
+        "This describes the average number of customer service agents, which is a different commerce concept. The question concerns average order value, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes customer lifetime value?",
+      "options": [
+        "The cost of one website visit",
+        "The price of the most expensive item",
+        "An estimate of the value of a customer relationship over time",
+        "The number of days a product remains in stock"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the cost of one website visit, which is a different commerce concept. The question concerns customer lifetime value, so this mismatch makes the choice unsuitable.",
+        "This describes the price of the most expensive item, which is a different commerce concept. The question concerns customer lifetime value, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains customer lifetime value.",
+        "This describes the number of days a product remains in stock, which is a different commerce concept. The question concerns customer lifetime value, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes search engine optimisation?",
+      "options": [
+        "Paying a courier to prioritise a shipment",
+        "Encrypting customer payment details",
+        "Reducing product prices below cost",
+        "Improving a site’s visibility in relevant unpaid search results"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes paying a courier to prioritise a shipment, which is a different commerce concept. The question concerns search engine optimisation, so this mismatch makes the choice unsuitable.",
+        "This describes encrypting customer payment details, which is a different commerce concept. The question concerns search engine optimisation, so this mismatch makes the choice unsuitable.",
+        "This describes reducing product prices below cost, which is a different commerce concept. The question concerns search engine optimisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains search engine optimisation."
+      ]
+    },
+    {
+      "question": "Which statement best describes paid search advertising?",
+      "options": [
+        "Paying for ads displayed in search contexts",
+        "Improving only a site’s server hardware",
+        "Publishing an order confirmation message",
+        "Creating an unpaid customer referral"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains paid search advertising.",
+        "This describes improving only a site’s server hardware, which is a different commerce concept. The question concerns paid search advertising, so this mismatch makes the choice unsuitable.",
+        "This describes publishing an order confirmation message, which is a different commerce concept. The question concerns paid search advertising, so this mismatch makes the choice unsuitable.",
+        "This describes creating an unpaid customer referral, which is a different commerce concept. The question concerns paid search advertising, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes email marketing consent?",
+      "options": [
+        "Proof that an email was delivered",
+        "Permission for promotional email communication under applicable rules",
+        "A buyer’s approval of every future price change",
+        "An automatic entitlement to collect all personal data"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes proof that an email was delivered, which is a different commerce concept. The question concerns email marketing consent, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains email marketing consent.",
+        "This describes a buyer’s approval of every future price change, which is a different commerce concept. The question concerns email marketing consent, so this mismatch makes the choice unsuitable.",
+        "This describes an automatic entitlement to collect all personal data, which is a different commerce concept. The question concerns email marketing consent, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes A/B testing?",
+      "options": [
+        "Testing whether a payment card is counterfeit",
+        "Sending two orders to one customer",
+        "Comparing versions to learn which performs better for a defined outcome",
+        "Comparing two suppliers without recording results"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes testing whether a payment card is counterfeit, which is a different commerce concept. The question concerns A/B testing, so this mismatch makes the choice unsuitable.",
+        "This describes sending two orders to one customer, which is a different commerce concept. The question concerns A/B testing, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains A/B testing.",
+        "This describes comparing two suppliers without recording results, which is a different commerce concept. The question concerns A/B testing, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes analytics metric?",
+      "options": [
+        "A decorative icon on a webpage",
+        "A customer complaint copied into a database",
+        "A type of payment card",
+        "A defined measurement used to understand performance"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a decorative icon on a webpage, which is a different commerce concept. The question concerns analytics metric, so this mismatch makes the choice unsuitable.",
+        "This describes a customer complaint copied into a database, which is a different commerce concept. The question concerns analytics metric, so this mismatch makes the choice unsuitable.",
+        "This describes a type of payment card, which is a different commerce concept. The question concerns analytics metric, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains analytics metric."
+      ]
+    },
+    {
+      "question": "Which statement best describes customer segmentation?",
+      "options": [
+        "Grouping customers by relevant shared characteristics or needs",
+        "Separating orders by parcel size only",
+        "Blocking customers who ask questions",
+        "Grouping every buyer into one identical category"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains customer segmentation.",
+        "This describes separating orders by parcel size only, which is a different commerce concept. The question concerns customer segmentation, so this mismatch makes the choice unsuitable.",
+        "This describes blocking customers who ask questions, which is a different commerce concept. The question concerns customer segmentation, so this mismatch makes the choice unsuitable.",
+        "This describes grouping every buyer into one identical category, which is a different commerce concept. The question concerns customer segmentation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes personalisation?",
+      "options": [
+        "Displaying the same content to everyone by definition",
+        "Tailoring content or offers using relevant user context",
+        "Collecting every possible user detail without purpose",
+        "Hiding a product’s terms and conditions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes displaying the same content to everyone by definition, which is a different commerce concept. The question concerns personalisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains personalisation.",
+        "This describes collecting every possible user detail without purpose, which is a different commerce concept. The question concerns personalisation, so this mismatch makes the choice unsuitable.",
+        "This describes hiding a product’s terms and conditions, which is a different commerce concept. The question concerns personalisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes data minimisation?",
+      "options": [
+        "Keeping customer data indefinitely",
+        "Sharing every customer record with partners",
+        "Collecting only personal data needed for a stated purpose",
+        "Asking for sensitive data during every purchase"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes keeping customer data indefinitely, which is a different commerce concept. The question concerns data minimisation, so this mismatch makes the choice unsuitable.",
+        "This describes sharing every customer record with partners, which is a different commerce concept. The question concerns data minimisation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains data minimisation.",
+        "This describes asking for sensitive data during every purchase, which is a different commerce concept. The question concerns data minimisation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes privacy notice?",
+      "options": [
+        "A promise that data cannot ever be exposed",
+        "A product description written by a supplier",
+        "A payment receipt sent after checkout",
+        "Explaining how an organisation handles personal information"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a promise that data cannot ever be exposed, which is a different commerce concept. The question concerns privacy notice, so this mismatch makes the choice unsuitable.",
+        "This describes a product description written by a supplier, which is a different commerce concept. The question concerns privacy notice, so this mismatch makes the choice unsuitable.",
+        "This describes a payment receipt sent after checkout, which is a different commerce concept. The question concerns privacy notice, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains privacy notice."
+      ]
+    },
+    {
+      "question": "Which statement best describes PCI DSS?",
+      "options": [
+        "A security standard for organisations handling payment card data",
+        "A delivery standard for parcel tracking",
+        "A law governing product warranty periods",
+        "A format for product images"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains PCI DSS.",
+        "This describes a delivery standard for parcel tracking, which is a different commerce concept. The question concerns PCI DSS, so this mismatch makes the choice unsuitable.",
+        "This describes a law governing product warranty periods, which is a different commerce concept. The question concerns PCI DSS, so this mismatch makes the choice unsuitable.",
+        "This describes a format for product images, which is a different commerce concept. The question concerns PCI DSS, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes fraud monitoring?",
+      "options": [
+        "Blocking every purchase by a new customer",
+        "Reviewing activity for patterns that may indicate fraudulent transactions",
+        "Checking product colours before publication",
+        "Measuring delivery speed only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes blocking every purchase by a new customer, which is a different commerce concept. The question concerns fraud monitoring, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains fraud monitoring.",
+        "This describes checking product colours before publication, which is a different commerce concept. The question concerns fraud monitoring, so this mismatch makes the choice unsuitable.",
+        "This describes measuring delivery speed only, which is a different commerce concept. The question concerns fraud monitoring, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes social commerce?",
+      "options": [
+        "Selling only through printed newspapers",
+        "A platform for managing staff payroll",
+        "Using social platforms to support product discovery or transactions",
+        "A method for joining two warehouses"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes selling only through printed newspapers, which is a different commerce concept. The question concerns social commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a platform for managing staff payroll, which is a different commerce concept. The question concerns social commerce, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains social commerce.",
+        "This describes a method for joining two warehouses, which is a different commerce concept. The question concerns social commerce, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes mobile commerce?",
+      "options": [
+        "A payment made only at a physical bank",
+        "A parcel delivered by motorbike necessarily",
+        "A website that blocks small screens",
+        "Commercial transactions conducted through mobile devices"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a payment made only at a physical bank, which is a different commerce concept. The question concerns mobile commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a parcel delivered by motorbike necessarily, which is a different commerce concept. The question concerns mobile commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a website that blocks small screens, which is a different commerce concept. The question concerns mobile commerce, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains mobile commerce."
+      ]
+    },
+    {
+      "question": "Which statement best describes subscription model?",
+      "options": [
+        "Recurring payment for ongoing access or delivery",
+        "One payment for a single permanent transfer",
+        "A fee collected only when a parcel is returned",
+        "A payment method limited to cash"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains subscription model.",
+        "This describes one payment for a single permanent transfer, which is a different commerce concept. The question concerns subscription model, so this mismatch makes the choice unsuitable.",
+        "This describes a fee collected only when a parcel is returned, which is a different commerce concept. The question concerns subscription model, so this mismatch makes the choice unsuitable.",
+        "This describes a payment method limited to cash, which is a different commerce concept. The question concerns subscription model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes freemium model?",
+      "options": [
+        "Every user pays the same price before access",
+        "A basic offering is free while advanced features may be paid",
+        "A product is free only during delivery",
+        "A seller gives discounts without a paid tier"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes every user pays the same price before access, which is a different commerce concept. The question concerns freemium model, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains freemium model.",
+        "This describes a product is free only during delivery, which is a different commerce concept. The question concerns freemium model, so this mismatch makes the choice unsuitable.",
+        "This describes a seller gives discounts without a paid tier, which is a different commerce concept. The question concerns freemium model, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes marketplace commission?",
+      "options": [
+        "A refund paid by a buyer to a courier",
+        "A tax collected from all consumers equally",
+        "A fee a platform earns from transactions or sellers",
+        "A product price set by a manufacturer"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a refund paid by a buyer to a courier, which is a different commerce concept. The question concerns marketplace commission, so this mismatch makes the choice unsuitable.",
+        "This describes a tax collected from all consumers equally, which is a different commerce concept. The question concerns marketplace commission, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains marketplace commission.",
+        "This describes a product price set by a manufacturer, which is a different commerce concept. The question concerns marketplace commission, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cross-border e-commerce?",
+      "options": [
+        "A sale between two departments of one shop",
+        "A cash purchase made within one neighbourhood",
+        "A shipment moved between shelves in a warehouse",
+        "Online trade involving buyers or sellers in different countries"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a sale between two departments of one shop, which is a different commerce concept. The question concerns cross-border e-commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a cash purchase made within one neighbourhood, which is a different commerce concept. The question concerns cross-border e-commerce, so this mismatch makes the choice unsuitable.",
+        "This describes a shipment moved between shelves in a warehouse, which is a different commerce concept. The question concerns cross-border e-commerce, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cross-border e-commerce."
+      ]
+    },
+    {
+      "question": "Which statement best describes customs documentation?",
+      "options": [
+        "Information required to process goods across an international border",
+        "A customer’s login record",
+        "A website’s terms of service",
+        "A local courier’s daily route sheet"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains customs documentation.",
+        "This describes a customer’s login record, which is a different commerce concept. The question concerns customs documentation, so this mismatch makes the choice unsuitable.",
+        "This describes a website’s terms of service, which is a different commerce concept. The question concerns customs documentation, so this mismatch makes the choice unsuitable.",
+        "This describes a local courier’s daily route sheet, which is a different commerce concept. The question concerns customs documentation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes incoterms?",
+      "options": [
+        "A set of rules for website typography",
+        "Standard trade terms that define responsibilities in international sales",
+        "A payment card security code",
+        "A method for measuring customer satisfaction"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a set of rules for website typography, which is a different commerce concept. The question concerns incoterms, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains incoterms.",
+        "This describes a payment card security code, which is a different commerce concept. The question concerns incoterms, so this mismatch makes the choice unsuitable.",
+        "This describes a method for measuring customer satisfaction, which is a different commerce concept. The question concerns incoterms, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes platform reputation?",
+      "options": [
+        "A guarantee that every seller is honest",
+        "A count of all items in stock",
+        "User perceptions shaped by experience, trust, and service signals",
+        "A record of courier vehicle maintenance"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a guarantee that every seller is honest, which is a different commerce concept. The question concerns platform reputation, so this mismatch makes the choice unsuitable.",
+        "This describes a count of all items in stock, which is a different commerce concept. The question concerns platform reputation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains platform reputation.",
+        "This describes a record of courier vehicle maintenance, which is a different commerce concept. The question concerns platform reputation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes review moderation?",
+      "options": [
+        "Deleting every review that is not positive",
+        "Writing customer reviews on behalf of buyers",
+        "Displaying only reviews from staff",
+        "Managing user reviews under clear and fair rules"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes deleting every review that is not positive, which is a different commerce concept. The question concerns review moderation, so this mismatch makes the choice unsuitable.",
+        "This describes writing customer reviews on behalf of buyers, which is a different commerce concept. The question concerns review moderation, so this mismatch makes the choice unsuitable.",
+        "This describes displaying only reviews from staff, which is a different commerce concept. The question concerns review moderation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains review moderation."
+      ]
+    },
+    {
+      "question": "Which statement best describes service level agreement?",
+      "options": [
+        "A documented commitment about service expectations or performance",
+        "A list of customer passwords",
+        "A product warranty issued by a supplier",
+        "An advertisement describing a discount"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains service level agreement.",
+        "This describes a list of customer passwords, which is a different commerce concept. The question concerns service level agreement, so this mismatch makes the choice unsuitable.",
+        "This describes a product warranty issued by a supplier, which is a different commerce concept. The question concerns service level agreement, so this mismatch makes the choice unsuitable.",
+        "This describes an advertisement describing a discount, which is a different commerce concept. The question concerns service level agreement, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes omnichannel commerce?",
+      "options": [
+        "Operating a web shop with no other contact method",
+        "Coordinating customer experiences across connected sales channels",
+        "Selling products through only one social network",
+        "Using a separate brand for every product"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes operating a web shop with no other contact method, which is a different commerce concept. The question concerns omnichannel commerce, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains omnichannel commerce.",
+        "This describes selling products through only one social network, which is a different commerce concept. The question concerns omnichannel commerce, so this mismatch makes the choice unsuitable.",
+        "This describes using a separate brand for every product, which is a different commerce concept. The question concerns omnichannel commerce, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes business continuity?",
+      "options": [
+        "A method for increasing cart abandonment",
+        "A guarantee that outages will never happen",
+        "Planning to maintain or restore essential operations during disruption",
+        "A way to avoid keeping transaction records"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a method for increasing cart abandonment, which is a different commerce concept. The question concerns business continuity, so this mismatch makes the choice unsuitable.",
+        "This describes a guarantee that outages will never happen, which is a different commerce concept. The question concerns business continuity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains business continuity.",
+        "This describes a way to avoid keeping transaction records, which is a different commerce concept. The question concerns business continuity, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the main stages a customer commonly experiences in an online purchase, from product discovery to delivery.",
+      "marks": 10,
+      "model_answer": "A customer may discover a product through search, an advert, or a marketplace. They review the listing, select an item, and place it in a cart. At checkout, they provide required order and delivery information and choose a payment method. The seller or platform confirms the order, processes payment, fulfils it, and provides delivery updates. Support and a clear return process remain relevant after delivery."
+    },
+    {
+      "question": "Explain how an e-commerce seller can protect customer trust during payment and account use.",
+      "marks": 10,
+      "model_answer": "The seller should use secure payment services and protect data in transit. The site should request only information needed for a clear purpose, explain privacy practices, and restrict access to customer records. Strong authentication and monitoring can help reduce account misuse. The seller should communicate accurately, provide clear receipts and policies, and respond promptly to suspected fraud or data incidents."
+    },
+    {
+      "question": "Compare B2B, B2C, C2C, and C2B e-commerce models.",
+      "marks": 10,
+      "model_answer": "B2B describes transactions between businesses. B2C describes a business selling to an individual consumer. C2C describes consumers transacting with other consumers, commonly through a platform. C2B describes individuals offering products or services to businesses. These labels identify the parties involved; they do not by themselves specify payment method, delivery model, or business success."
+    },
+    {
+      "question": "Explain two ways an online retailer can use performance measures to improve its customer journey.",
+      "marks": 10,
+      "model_answer": "A retailer can track conversion rate to understand how often visitors complete a desired action and investigate where shoppers leave the process. It can track cart abandonment and review checkout usability, delivery costs, and payment failures. Measures should have clear definitions and be considered alongside customer feedback. Testing a change and comparing results can help determine whether an improvement worked."
+    },
+    {
+      "question": "Describe how inventory and fulfilment decisions affect e-commerce customers.",
+      "marks": 10,
+      "model_answer": "Accurate inventory information helps prevent selling items that are unavailable. Fulfilment decisions affect order preparation, delivery time, tracking, and handling of returns. A stockout can disappoint customers and damage trust, while unclear delivery promises create uncertainty. Sellers should coordinate stock records with order processing and communicate delays or substitutions honestly."
+    },
+    {
+      "question": "Discuss why privacy and data minimisation matter for an e-commerce business.",
+      "marks": 10,
+      "model_answer": "An e-commerce business handles personal information such as contact and delivery details. It should explain its purposes for collecting information, limit collection to what is needed, protect records, and follow applicable privacy requirements. Minimising data can reduce exposure if a system is misused or breached. Customers should have clear information about relevant choices and how to contact the business."
+    }
+  ]
+}

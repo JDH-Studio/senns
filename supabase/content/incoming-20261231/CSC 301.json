@@ -1,0 +1,936 @@
+{
+  "code": "CSC 301",
+  "title": "Data Structures",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=221",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes array?",
+      "options": [
+        "A collection of indexed elements stored in a sequence",
+        "A graph with no vertices",
+        "A function that calls itself",
+        "A record of network requests"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains array.",
+        "This describes a graph with no vertices, which is a different concept. The question concerns array, so this mismatch makes the choice unsuitable.",
+        "This describes a function that calls itself, which is a different concept. The question concerns array, so this mismatch makes the choice unsuitable.",
+        "This describes a record of network requests, which is a different concept. The question concerns array, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes array index?",
+      "options": [
+        "A memory address for the whole program",
+        "A position used to access an element in an array",
+        "A value that describes algorithm speed",
+        "A pointer to a class definition"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a memory address for the whole program, which is a different concept. The question concerns array index, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains array index.",
+        "This describes a value that describes algorithm speed, which is a different concept. The question concerns array index, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer to a class definition, which is a different concept. The question concerns array index, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes array bounds?",
+      "options": [
+        "The maximum number of functions in a program",
+        "The range of keys in a hash table",
+        "The valid range of indices for an array",
+        "The number of child nodes in a tree"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the maximum number of functions in a program, which is a different concept. The question concerns array bounds, so this mismatch makes the choice unsuitable.",
+        "This describes the range of keys in a hash table, which is a different concept. The question concerns array bounds, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains array bounds.",
+        "This describes the number of child nodes in a tree, which is a different concept. The question concerns array bounds, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes record?",
+      "options": [
+        "A sequence where only one value can exist",
+        "A tree with no root",
+        "A pointer that cannot be dereferenced",
+        "A composite value containing named fields"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a sequence where only one value can exist, which is a different concept. The question concerns record, so this mismatch makes the choice unsuitable.",
+        "This describes a tree with no root, which is a different concept. The question concerns record, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer that cannot be dereferenced, which is a different concept. The question concerns record, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains record."
+      ]
+    },
+    {
+      "question": "Which statement best describes string?",
+      "options": [
+        "A sequence of characters represented as data",
+        "A collection restricted to numeric values",
+        "A queue that removes the newest element",
+        "A record containing only Boolean fields"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains string.",
+        "This describes a collection restricted to numeric values, which is a different concept. The question concerns string, so this mismatch makes the choice unsuitable.",
+        "This describes a queue that removes the newest element, which is a different concept. The question concerns string, so this mismatch makes the choice unsuitable.",
+        "This describes a record containing only Boolean fields, which is a different concept. The question concerns string, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes linked list?",
+      "options": [
+        "A contiguous block whose elements cannot move",
+        "A sequence of nodes connected by links",
+        "A tree where every node has two children",
+        "A table indexed by a hash function"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a contiguous block whose elements cannot move, which is a different concept. The question concerns linked list, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains linked list.",
+        "This describes a tree where every node has two children, which is a different concept. The question concerns linked list, so this mismatch makes the choice unsuitable.",
+        "This describes a table indexed by a hash function, which is a different concept. The question concerns linked list, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes singly linked list node?",
+      "options": [
+        "A node that must link to both previous and next nodes",
+        "A node with no stored data",
+        "A node that links to its next node",
+        "A node that always represents the list head"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a node that must link to both previous and next nodes, which is a different concept. The question concerns singly linked list node, so this mismatch makes the choice unsuitable.",
+        "This describes a node with no stored data, which is a different concept. The question concerns singly linked list node, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains singly linked list node.",
+        "This describes a node that always represents the list head, which is a different concept. The question concerns singly linked list node, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes doubly linked list?",
+      "options": [
+        "A list that can only be traversed in one direction",
+        "An array whose index starts at two",
+        "A queue stored only in a tree",
+        "A list whose nodes link to previous and next nodes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a list that can only be traversed in one direction, which is a different concept. The question concerns doubly linked list, so this mismatch makes the choice unsuitable.",
+        "This describes an array whose index starts at two, which is a different concept. The question concerns doubly linked list, so this mismatch makes the choice unsuitable.",
+        "This describes a queue stored only in a tree, which is a different concept. The question concerns doubly linked list, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains doubly linked list."
+      ]
+    },
+    {
+      "question": "Which statement best describes head pointer?",
+      "options": [
+        "A reference to the first node in a linked list",
+        "A reference to the final array index",
+        "A pointer to every node at once",
+        "A pointer that stores the list length only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains head pointer.",
+        "This describes a reference to the final array index, which is a different concept. The question concerns head pointer, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer to every node at once, which is a different concept. The question concerns head pointer, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer that stores the list length only, which is a different concept. The question concerns head pointer, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes null pointer?",
+      "options": [
+        "A pointer to the first element in every array",
+        "A pointer value that refers to no valid object",
+        "A pointer guaranteed to contain a memory address",
+        "A reference to the last tree leaf"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a pointer to the first element in every array, which is a different concept. The question concerns null pointer, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains null pointer.",
+        "This describes a pointer guaranteed to contain a memory address, which is a different concept. The question concerns null pointer, so this mismatch makes the choice unsuitable.",
+        "This describes a reference to the last tree leaf, which is a different concept. The question concerns null pointer, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes pointer?",
+      "options": [
+        "A variable that always stores a whole number",
+        "A method for sorting linked records",
+        "A value that refers to a memory location or object",
+        "A class with no fields or methods"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a variable that always stores a whole number, which is a different concept. The question concerns pointer, so this mismatch makes the choice unsuitable.",
+        "This describes a method for sorting linked records, which is a different concept. The question concerns pointer, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains pointer.",
+        "This describes a class with no fields or methods, which is a different concept. The question concerns pointer, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes reference?",
+      "options": [
+        "A copied source-code comment",
+        "A special form of array sorting",
+        "A queue that stores duplicate values only",
+        "An access path to an existing object or value"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a copied source-code comment, which is a different concept. The question concerns reference, so this mismatch makes the choice unsuitable.",
+        "This describes a special form of array sorting, which is a different concept. The question concerns reference, so this mismatch makes the choice unsuitable.",
+        "This describes a queue that stores duplicate values only, which is a different concept. The question concerns reference, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains reference."
+      ]
+    },
+    {
+      "question": "Which statement best describes stack?",
+      "options": [
+        "A last-in, first-out structure",
+        "A first-in, first-out structure",
+        "A structure that returns the smallest key",
+        "A graph with one vertex"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains stack.",
+        "This describes a first-in, first-out structure, which is a different concept. The question concerns stack, so this mismatch makes the choice unsuitable.",
+        "This describes a structure that returns the smallest key, which is a different concept. The question concerns stack, so this mismatch makes the choice unsuitable.",
+        "This describes a graph with one vertex, which is a different concept. The question concerns stack, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes push operation?",
+      "options": [
+        "Removing the oldest item from a queue",
+        "Adding an item to the top of a stack",
+        "Finding a key in a tree",
+        "Sorting a list in place"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes removing the oldest item from a queue, which is a different concept. The question concerns push operation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains push operation.",
+        "This describes finding a key in a tree, which is a different concept. The question concerns push operation, so this mismatch makes the choice unsuitable.",
+        "This describes sorting a list in place, which is a different concept. The question concerns push operation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes pop operation?",
+      "options": [
+        "Adding an item to the back of a queue",
+        "Inserting a node at a tree root",
+        "Removing the top item from a stack",
+        "Comparing two array elements"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes adding an item to the back of a queue, which is a different concept. The question concerns pop operation, so this mismatch makes the choice unsuitable.",
+        "This describes inserting a node at a tree root, which is a different concept. The question concerns pop operation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains pop operation.",
+        "This describes comparing two array elements, which is a different concept. The question concerns pop operation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes queue?",
+      "options": [
+        "A last-in, first-out structure",
+        "A structure that removes the largest value",
+        "An array that cannot change size",
+        "A first-in, first-out structure"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a last-in, first-out structure, which is a different concept. The question concerns queue, so this mismatch makes the choice unsuitable.",
+        "This describes a structure that removes the largest value, which is a different concept. The question concerns queue, so this mismatch makes the choice unsuitable.",
+        "This describes an array that cannot change size, which is a different concept. The question concerns queue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains queue."
+      ]
+    },
+    {
+      "question": "Which statement best describes enqueue?",
+      "options": [
+        "Adding an item to the back of a queue",
+        "Removing the front item from a queue",
+        "Adding a node to a binary search tree",
+        "Returning the smallest hash key"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains enqueue.",
+        "This describes removing the front item from a queue, which is a different concept. The question concerns enqueue, so this mismatch makes the choice unsuitable.",
+        "This describes adding a node to a binary search tree, which is a different concept. The question concerns enqueue, so this mismatch makes the choice unsuitable.",
+        "This describes returning the smallest hash key, which is a different concept. The question concerns enqueue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes dequeue?",
+      "options": [
+        "Adding an item to the back of a queue",
+        "Removing an item from the front of a queue",
+        "Reversing an array in place",
+        "Balancing a tree"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes adding an item to the back of a queue, which is a different concept. The question concerns dequeue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains dequeue.",
+        "This describes reversing an array in place, which is a different concept. The question concerns dequeue, so this mismatch makes the choice unsuitable.",
+        "This describes balancing a tree, which is a different concept. The question concerns dequeue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes circular queue?",
+      "options": [
+        "A queue that removes items from both ends only",
+        "A stack whose top pointer never changes",
+        "A queue where the end can wrap to the beginning of storage",
+        "A tree whose root is also every leaf"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a queue that removes items from both ends only, which is a different concept. The question concerns circular queue, so this mismatch makes the choice unsuitable.",
+        "This describes a stack whose top pointer never changes, which is a different concept. The question concerns circular queue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains circular queue.",
+        "This describes a tree whose root is also every leaf, which is a different concept. The question concerns circular queue, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes priority queue?",
+      "options": [
+        "A queue that always removes the oldest item only",
+        "A linked list sorted by insertion time only",
+        "A stack where every item has equal priority",
+        "A structure that removes items according to priority"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a queue that always removes the oldest item only, which is a different concept. The question concerns priority queue, so this mismatch makes the choice unsuitable.",
+        "This describes a linked list sorted by insertion time only, which is a different concept. The question concerns priority queue, so this mismatch makes the choice unsuitable.",
+        "This describes a stack where every item has equal priority, which is a different concept. The question concerns priority queue, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains priority queue."
+      ]
+    },
+    {
+      "question": "Which statement best describes tree?",
+      "options": [
+        "A hierarchical structure made of nodes and edges",
+        "A sequence with one predecessor and successor per element",
+        "A table where every key is identical",
+        "A graph with no connections"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains tree.",
+        "This describes a sequence with one predecessor and successor per element, which is a different concept. The question concerns tree, so this mismatch makes the choice unsuitable.",
+        "This describes a table where every key is identical, which is a different concept. The question concerns tree, so this mismatch makes the choice unsuitable.",
+        "This describes a graph with no connections, which is a different concept. The question concerns tree, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes root node?",
+      "options": [
+        "A node with no parent that must be a leaf",
+        "The topmost node of a rooted tree",
+        "The final node visited in every traversal",
+        "A node with exactly two children"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a node with no parent that must be a leaf, which is a different concept. The question concerns root node, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains root node.",
+        "This describes the final node visited in every traversal, which is a different concept. The question concerns root node, so this mismatch makes the choice unsuitable.",
+        "This describes a node with exactly two children, which is a different concept. The question concerns root node, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes leaf node?",
+      "options": [
+        "The root of every nonempty tree",
+        "A node that has at least one child",
+        "A tree node with no children",
+        "A node that must have two parents"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the root of every nonempty tree, which is a different concept. The question concerns leaf node, so this mismatch makes the choice unsuitable.",
+        "This describes a node that has at least one child, which is a different concept. The question concerns leaf node, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains leaf node.",
+        "This describes a node that must have two parents, which is a different concept. The question concerns leaf node, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes binary tree?",
+      "options": [
+        "A tree with exactly two roots",
+        "A tree where all nodes have two parents",
+        "A tree containing only two nodes",
+        "A tree in which each node has at most two children"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a tree with exactly two roots, which is a different concept. The question concerns binary tree, so this mismatch makes the choice unsuitable.",
+        "This describes a tree where all nodes have two parents, which is a different concept. The question concerns binary tree, so this mismatch makes the choice unsuitable.",
+        "This describes a tree containing only two nodes, which is a different concept. The question concerns binary tree, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains binary tree."
+      ]
+    },
+    {
+      "question": "Which statement best describes binary search tree property?",
+      "options": [
+        "Keys in left and right subtrees follow an ordering relative to each node",
+        "Every node must have exactly two children",
+        "Values are stored without any comparison",
+        "All leaves occur at different depths"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains binary search tree property.",
+        "This describes every node must have exactly two children, which is a different concept. The question concerns binary search tree property, so this mismatch makes the choice unsuitable.",
+        "This describes values are stored without any comparison, which is a different concept. The question concerns binary search tree property, so this mismatch makes the choice unsuitable.",
+        "This describes all leaves occur at different depths, which is a different concept. The question concerns binary search tree property, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes tree height?",
+      "options": [
+        "The total number of values in an array",
+        "The length of a longest root-to-leaf path under a stated convention",
+        "The number of children of the root only",
+        "The position of a node in an inorder traversal"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the total number of values in an array, which is a different concept. The question concerns tree height, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains tree height.",
+        "This describes the number of children of the root only, which is a different concept. The question concerns tree height, so this mismatch makes the choice unsuitable.",
+        "This describes the position of a node in an inorder traversal, which is a different concept. The question concerns tree height, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes preorder traversal?",
+      "options": [
+        "Visit a node between its left and right subtrees",
+        "Visit all leaves before the root",
+        "Visit a node before its subtrees",
+        "Visit nodes by insertion time"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes visit a node between its left and right subtrees, which is a different concept. The question concerns preorder traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit all leaves before the root, which is a different concept. The question concerns preorder traversal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains preorder traversal.",
+        "This describes visit nodes by insertion time, which is a different concept. The question concerns preorder traversal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes inorder traversal?",
+      "options": [
+        "Visit node, then left subtree, then right subtree",
+        "Visit right subtree, then left subtree, then node",
+        "Visit nodes in level order only",
+        "Visit left subtree, node, then right subtree"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes visit node, then left subtree, then right subtree, which is a different concept. The question concerns inorder traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit right subtree, then left subtree, then node, which is a different concept. The question concerns inorder traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit nodes in level order only, which is a different concept. The question concerns inorder traversal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains inorder traversal."
+      ]
+    },
+    {
+      "question": "Which statement best describes postorder traversal?",
+      "options": [
+        "Visit a node after its subtrees",
+        "Visit node before its left subtree",
+        "Visit each node by key size only",
+        "Visit nodes in breadth-first order"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains postorder traversal.",
+        "This describes visit node before its left subtree, which is a different concept. The question concerns postorder traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit each node by key size only, which is a different concept. The question concerns postorder traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit nodes in breadth-first order, which is a different concept. The question concerns postorder traversal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes breadth-first traversal?",
+      "options": [
+        "Visit each node before descending left",
+        "Visit nodes level by level",
+        "Visit leaves before their parents only",
+        "Visit nodes in descending key order"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes visit each node before descending left, which is a different concept. The question concerns breadth-first traversal, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains breadth-first traversal.",
+        "This describes visit leaves before their parents only, which is a different concept. The question concerns breadth-first traversal, so this mismatch makes the choice unsuitable.",
+        "This describes visit nodes in descending key order, which is a different concept. The question concerns breadth-first traversal, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes binary heap?",
+      "options": [
+        "A binary search tree with all keys unique",
+        "A sorted array that supports constant-time insertion",
+        "A complete binary tree satisfying a heap-order property",
+        "A linked list whose nodes have two parents"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a binary search tree with all keys unique, which is a different concept. The question concerns binary heap, so this mismatch makes the choice unsuitable.",
+        "This describes a sorted array that supports constant-time insertion, which is a different concept. The question concerns binary heap, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains binary heap.",
+        "This describes a linked list whose nodes have two parents, which is a different concept. The question concerns binary heap, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes max-heap property?",
+      "options": [
+        "Each parent key is smaller than every descendant",
+        "Leaves are always sorted from left to right",
+        "The root is always the smallest key",
+        "Each parent key is at least as large as its children"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes each parent key is smaller than every descendant, which is a different concept. The question concerns max-heap property, so this mismatch makes the choice unsuitable.",
+        "This describes leaves are always sorted from left to right, which is a different concept. The question concerns max-heap property, so this mismatch makes the choice unsuitable.",
+        "This describes the root is always the smallest key, which is a different concept. The question concerns max-heap property, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains max-heap property."
+      ]
+    },
+    {
+      "question": "Which statement best describes hash table?",
+      "options": [
+        "A structure that uses a hash function to map keys to slots",
+        "A tree where every node stores a hash value only",
+        "A queue ordered by insertion time",
+        "An array requiring all keys to be integers"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains hash table.",
+        "This describes a tree where every node stores a hash value only, which is a different concept. The question concerns hash table, so this mismatch makes the choice unsuitable.",
+        "This describes a queue ordered by insertion time, which is a different concept. The question concerns hash table, so this mismatch makes the choice unsuitable.",
+        "This describes an array requiring all keys to be integers, which is a different concept. The question concerns hash table, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes hash collision?",
+      "options": [
+        "A key is found at its expected table location",
+        "Two distinct keys map to the same table location",
+        "A table is resized before insertion",
+        "A node has two children with equal values"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a key is found at its expected table location, which is a different concept. The question concerns hash collision, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains hash collision.",
+        "This describes a table is resized before insertion, which is a different concept. The question concerns hash collision, so this mismatch makes the choice unsuitable.",
+        "This describes a node has two children with equal values, which is a different concept. The question concerns hash collision, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes separate chaining?",
+      "options": [
+        "Rejecting every key that maps to an occupied slot",
+        "Moving every item into a binary heap",
+        "Handling hash collisions by storing a collection at a slot",
+        "Using a stack to reverse all table keys"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes rejecting every key that maps to an occupied slot, which is a different concept. The question concerns separate chaining, so this mismatch makes the choice unsuitable.",
+        "This describes moving every item into a binary heap, which is a different concept. The question concerns separate chaining, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains separate chaining.",
+        "This describes using a stack to reverse all table keys, which is a different concept. The question concerns separate chaining, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes open addressing?",
+      "options": [
+        "Storing colliding values in external linked lists only",
+        "Changing every key into a tree node",
+        "Allowing duplicate slot addresses without resolution",
+        "Resolving hash collisions by probing other table slots"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes storing colliding values in external linked lists only, which is a different concept. The question concerns open addressing, so this mismatch makes the choice unsuitable.",
+        "This describes changing every key into a tree node, which is a different concept. The question concerns open addressing, so this mismatch makes the choice unsuitable.",
+        "This describes allowing duplicate slot addresses without resolution, which is a different concept. The question concerns open addressing, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains open addressing."
+      ]
+    },
+    {
+      "question": "Which statement best describes linear search?",
+      "options": [
+        "Checking elements in sequence until a match or end is found",
+        "Repeatedly halving a sorted search interval",
+        "Visiting tree nodes in inorder only",
+        "Comparing keys using a hash function"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains linear search.",
+        "This describes repeatedly halving a sorted search interval, which is a different concept. The question concerns linear search, so this mismatch makes the choice unsuitable.",
+        "This describes visiting tree nodes in inorder only, which is a different concept. The question concerns linear search, so this mismatch makes the choice unsuitable.",
+        "This describes comparing keys using a hash function, which is a different concept. The question concerns linear search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes binary search?",
+      "options": [
+        "Checking each element from the beginning",
+        "Repeatedly halving a sorted search range",
+        "Following every link in a linked list",
+        "Sorting data before each individual comparison"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes checking each element from the beginning, which is a different concept. The question concerns binary search, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains binary search.",
+        "This describes following every link in a linked list, which is a different concept. The question concerns binary search, so this mismatch makes the choice unsuitable.",
+        "This describes sorting data before each individual comparison, which is a different concept. The question concerns binary search, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes selection sort?",
+      "options": [
+        "Merging sorted halves recursively",
+        "Partitioning around a pivot and recursing",
+        "Repeatedly selecting the smallest remaining item into place",
+        "Building a hash table from all keys"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes merging sorted halves recursively, which is a different concept. The question concerns selection sort, so this mismatch makes the choice unsuitable.",
+        "This describes partitioning around a pivot and recursing, which is a different concept. The question concerns selection sort, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains selection sort.",
+        "This describes building a hash table from all keys, which is a different concept. The question concerns selection sort, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes insertion sort?",
+      "options": [
+        "Selecting the minimum from the unsorted suffix",
+        "Splitting the list into equal halves",
+        "Using a stack to store every comparison",
+        "Inserting each next item into its place in a sorted prefix"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes selecting the minimum from the unsorted suffix, which is a different concept. The question concerns insertion sort, so this mismatch makes the choice unsuitable.",
+        "This describes splitting the list into equal halves, which is a different concept. The question concerns insertion sort, so this mismatch makes the choice unsuitable.",
+        "This describes using a stack to store every comparison, which is a different concept. The question concerns insertion sort, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains insertion sort."
+      ]
+    },
+    {
+      "question": "Which statement best describes merge sort?",
+      "options": [
+        "Sorting smaller parts and merging them",
+        "Choosing one pivot and partitioning around it",
+        "Comparing only adjacent items once",
+        "Placing each value in a hash bucket"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains merge sort.",
+        "This describes choosing one pivot and partitioning around it, which is a different concept. The question concerns merge sort, so this mismatch makes the choice unsuitable.",
+        "This describes comparing only adjacent items once, which is a different concept. The question concerns merge sort, so this mismatch makes the choice unsuitable.",
+        "This describes placing each value in a hash bucket, which is a different concept. The question concerns merge sort, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes quicksort?",
+      "options": [
+        "Merging two sorted linked lists only",
+        "Partitioning around a pivot and sorting the partitions",
+        "Selecting the minimum item on every pass",
+        "Searching a tree without comparing keys"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes merging two sorted linked lists only, which is a different concept. The question concerns quicksort, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains quicksort.",
+        "This describes selecting the minimum item on every pass, which is a different concept. The question concerns quicksort, so this mismatch makes the choice unsuitable.",
+        "This describes searching a tree without comparing keys, which is a different concept. The question concerns quicksort, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stable sorting algorithm?",
+      "options": [
+        "An algorithm that always runs in constant time",
+        "An algorithm that cannot sort duplicate values",
+        "An algorithm that preserves the order of equal-key items",
+        "An algorithm that uses no comparisons"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an algorithm that always runs in constant time, which is a different concept. The question concerns stable sorting algorithm, so this mismatch makes the choice unsuitable.",
+        "This describes an algorithm that cannot sort duplicate values, which is a different concept. The question concerns stable sorting algorithm, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stable sorting algorithm.",
+        "This describes an algorithm that uses no comparisons, which is a different concept. The question concerns stable sorting algorithm, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes in-place algorithm?",
+      "options": [
+        "An algorithm that stores all data in a new file",
+        "An algorithm that cannot modify its input",
+        "An algorithm that must run on a single processor",
+        "An algorithm using only a limited amount of extra storage"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes an algorithm that stores all data in a new file, which is a different concept. The question concerns in-place algorithm, so this mismatch makes the choice unsuitable.",
+        "This describes an algorithm that cannot modify its input, which is a different concept. The question concerns in-place algorithm, so this mismatch makes the choice unsuitable.",
+        "This describes an algorithm that must run on a single processor, which is a different concept. The question concerns in-place algorithm, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains in-place algorithm."
+      ]
+    },
+    {
+      "question": "Which statement best describes time complexity?",
+      "options": [
+        "A description of how running time grows with input size",
+        "The exact time a program takes on every computer",
+        "The amount of memory available in a machine",
+        "The number of values in the output only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains time complexity.",
+        "This describes the exact time a program takes on every computer, which is a different concept. The question concerns time complexity, so this mismatch makes the choice unsuitable.",
+        "This describes the amount of memory available in a machine, which is a different concept. The question concerns time complexity, so this mismatch makes the choice unsuitable.",
+        "This describes the number of values in the output only, which is a different concept. The question concerns time complexity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes space complexity?",
+      "options": [
+        "The elapsed time required to read input",
+        "A description of how memory use grows with input size",
+        "The number of branches in a source file",
+        "The size of the largest key in an array"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the elapsed time required to read input, which is a different concept. The question concerns space complexity, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains space complexity.",
+        "This describes the number of branches in a source file, which is a different concept. The question concerns space complexity, so this mismatch makes the choice unsuitable.",
+        "This describes the size of the largest key in an array, which is a different concept. The question concerns space complexity, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes Big-O notation?",
+      "options": [
+        "An exact count of processor cycles in every run",
+        "A notation used only for memory addresses",
+        "An asymptotic upper-bound description of growth",
+        "A guarantee that an algorithm is optimal"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes an exact count of processor cycles in every run, which is a different concept. The question concerns Big-O notation, so this mismatch makes the choice unsuitable.",
+        "This describes a notation used only for memory addresses, which is a different concept. The question concerns Big-O notation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains Big-O notation.",
+        "This describes a guarantee that an algorithm is optimal, which is a different concept. The question concerns Big-O notation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes linear-time growth?",
+      "options": [
+        "Growth proportional to the square of input size",
+        "Constant growth regardless of input size",
+        "Growth proportional to input size factorial",
+        "Growth proportional to input size under the model used"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes growth proportional to the square of input size, which is a different concept. The question concerns linear-time growth, so this mismatch makes the choice unsuitable.",
+        "This describes constant growth regardless of input size, which is a different concept. The question concerns linear-time growth, so this mismatch makes the choice unsuitable.",
+        "This describes growth proportional to input size factorial, which is a different concept. The question concerns linear-time growth, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains linear-time growth."
+      ]
+    },
+    {
+      "question": "Which statement best describes logarithmic-time growth?",
+      "options": [
+        "Growth by a logarithm of input size under the model used",
+        "Growth proportional to all pairs of inputs",
+        "Growth that is always exponential",
+        "A fixed number of operations independent of data"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains logarithmic-time growth.",
+        "This describes growth proportional to all pairs of inputs, which is a different concept. The question concerns logarithmic-time growth, so this mismatch makes the choice unsuitable.",
+        "This describes growth that is always exponential, which is a different concept. The question concerns logarithmic-time growth, so this mismatch makes the choice unsuitable.",
+        "This describes a fixed number of operations independent of data, which is a different concept. The question concerns logarithmic-time growth, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes recursion?",
+      "options": [
+        "A loop that never changes state",
+        "A function calling itself on a smaller problem",
+        "A class storing two parent pointers",
+        "A pointer referring to an array index"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a loop that never changes state, which is a different concept. The question concerns recursion, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains recursion.",
+        "This describes a class storing two parent pointers, which is a different concept. The question concerns recursion, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer referring to an array index, which is a different concept. The question concerns recursion, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes recursive base case?",
+      "options": [
+        "A call that repeats with identical input forever",
+        "A global variable shared across all functions",
+        "A condition that terminates recursive calls",
+        "A tree traversal visiting only the root"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a call that repeats with identical input forever, which is a different concept. The question concerns recursive base case, so this mismatch makes the choice unsuitable.",
+        "This describes a global variable shared across all functions, which is a different concept. The question concerns recursive base case, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains recursive base case.",
+        "This describes a tree traversal visiting only the root, which is a different concept. The question concerns recursive base case, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes dynamic memory allocation?",
+      "options": [
+        "Declaring all memory at compile time only",
+        "Sorting all records before execution",
+        "Converting a pointer into a string",
+        "Requesting memory during program execution"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes declaring all memory at compile time only, which is a different concept. The question concerns dynamic memory allocation, so this mismatch makes the choice unsuitable.",
+        "This describes sorting all records before execution, which is a different concept. The question concerns dynamic memory allocation, so this mismatch makes the choice unsuitable.",
+        "This describes converting a pointer into a string, which is a different concept. The question concerns dynamic memory allocation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains dynamic memory allocation."
+      ]
+    },
+    {
+      "question": "Which statement best describes memory leak?",
+      "options": [
+        "Allocated memory that is no longer needed but not released or reachable for reuse",
+        "A valid pointer to an active object",
+        "A stack item removed by pop",
+        "A compiler warning about variable names"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains memory leak.",
+        "This describes a valid pointer to an active object, which is a different concept. The question concerns memory leak, so this mismatch makes the choice unsuitable.",
+        "This describes a stack item removed by pop, which is a different concept. The question concerns memory leak, so this mismatch makes the choice unsuitable.",
+        "This describes a compiler warning about variable names, which is a different concept. The question concerns memory leak, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes stack allocation?",
+      "options": [
+        "A method for placing all objects on a heap",
+        "Memory management commonly used for automatic local storage and call frames",
+        "A queue operation that removes an element",
+        "A hashing strategy for collisions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes a method for placing all objects on a heap, which is a different concept. The question concerns stack allocation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains stack allocation.",
+        "This describes a queue operation that removes an element, which is a different concept. The question concerns stack allocation, so this mismatch makes the choice unsuitable.",
+        "This describes a hashing strategy for collisions, which is a different concept. The question concerns stack allocation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes heap allocation?",
+      "options": [
+        "A tree traversal order",
+        "A fixed-size local array in every function",
+        "Dynamic memory allocation from a managed or runtime heap",
+        "An array sort that uses a pivot"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a tree traversal order, which is a different concept. The question concerns heap allocation, so this mismatch makes the choice unsuitable.",
+        "This describes a fixed-size local array in every function, which is a different concept. The question concerns heap allocation, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains heap allocation.",
+        "This describes an array sort that uses a pivot, which is a different concept. The question concerns heap allocation, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes abstract data type?",
+      "options": [
+        "A specific memory layout required for all languages",
+        "A source file with no executable statements",
+        "A pointer that does not refer to an object",
+        "A specification of values and operations independent of implementation"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a specific memory layout required for all languages, which is a different concept. The question concerns abstract data type, so this mismatch makes the choice unsuitable.",
+        "This describes a source file with no executable statements, which is a different concept. The question concerns abstract data type, so this mismatch makes the choice unsuitable.",
+        "This describes a pointer that does not refer to an object, which is a different concept. The question concerns abstract data type, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains abstract data type."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Compare arrays and linked lists in terms of access and storage organisation.",
+      "marks": 10,
+      "model_answer": "An array stores elements in indexed sequence locations and can provide direct access by index, subject to its implementation. A linked list stores nodes connected by references, so reaching a later node generally requires following links. Arrays may be convenient for indexed access, while linked lists can support certain insertions and removals without shifting a contiguous sequence. Each structure has memory and performance trade-offs."
+    },
+    {
+      "question": "Explain how stacks and queues differ and describe one application for each.",
+      "marks": 10,
+      "model_answer": "A stack follows last-in, first-out order; push adds to the top and pop removes the top. It can support undo history or function-call management. A queue follows first-in, first-out order; enqueue adds at the back and dequeue removes from the front. It can represent jobs waiting for service. The required order determines which structure fits."
+    },
+    {
+      "question": "Describe the binary search tree ordering property and explain how inorder traversal uses it.",
+      "marks": 10,
+      "model_answer": "In a binary search tree, keys in the left subtree are ordered below the node’s key and keys in the right subtree above it, according to the chosen duplicate policy. Inorder traversal visits the left subtree, then the node, then the right subtree. Under the ordering property, this traversal lists keys in sorted order. A badly shaped tree can still have inefficient operations."
+    },
+    {
+      "question": "Compare merge sort and quicksort at a high level.",
+      "marks": 10,
+      "model_answer": "Merge sort divides data into smaller parts, sorts them, and merges sorted parts. Quicksort partitions data around a pivot and recursively sorts the partitions. Both use divide-and-conquer ideas. Their time and extra-space behaviour depends on implementation and input conditions; a good analysis should state assumptions rather than treating one as universally faster."
+    },
+    {
+      "question": "Explain what Big-O notation communicates and why it is useful.",
+      "marks": 10,
+      "model_answer": "Big-O notation describes an asymptotic upper-bound pattern for how an algorithm’s resource use grows with input size, under a stated model. It helps compare approaches as inputs become large while abstracting away many machine-specific details. It does not give the exact runtime on every computer. Complexity analysis should identify the resource being discussed, such as time or space."
+    },
+    {
+      "question": "Explain how hashing handles keys and what happens when a collision occurs.",
+      "marks": 10,
+      "model_answer": "A hash function maps a key to a table location. Different keys can map to the same location, producing a collision. Separate chaining stores colliding entries in a collection associated with that location, while open addressing probes other table slots. Good performance depends on the hash function, table capacity, and collision strategy; a collision does not mean the key is lost."
+    }
+  ]
+}

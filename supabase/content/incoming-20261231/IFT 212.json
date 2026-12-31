@@ -1,0 +1,184 @@
+{
+  "code": "IFT 212",
+  "title": "Computer Architecture and Organization",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Education-CCMAS-2023-New.pdf#page=282",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Which statement best describes von Neumann architecture?",
+      "options": [
+        "A stored-program design in which instructions and data share memory in a common model",
+        "A system with no processor or memory",
+        "A design where each instruction is permanently wired into a separate circuit",
+        "A network model using only distributed storage"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains von Neumann architecture.",
+        "This describes a system with no processor or memory, which is a different concept. The question concerns von Neumann architecture, so this mismatch makes the choice unsuitable.",
+        "This describes a design where each instruction is permanently wired into a separate circuit, which is a different concept. The question concerns von Neumann architecture, so this mismatch makes the choice unsuitable.",
+        "This describes a network model using only distributed storage, which is a different concept. The question concerns von Neumann architecture, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes instruction format?",
+      "options": [
+        "The physical size of a computer case",
+        "The arrangement of fields such as operation code and operands",
+        "The sequence of bytes in a user document",
+        "The layout of a motherboard connector"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes the physical size of a computer case, which is a different concept. The question concerns instruction format, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains instruction format.",
+        "This describes the sequence of bytes in a user document, which is a different concept. The question concerns instruction format, so this mismatch makes the choice unsuitable.",
+        "This describes the layout of a motherboard connector, which is a different concept. The question concerns instruction format, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes addressing mode?",
+      "options": [
+        "The method a computer uses to connect to Wi-Fi",
+        "The sequence for installing an operating system",
+        "The method an instruction uses to identify an operand",
+        "The way a monitor selects its resolution"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes the method a computer uses to connect to Wi-Fi, which is a different concept. The question concerns addressing mode, so this mismatch makes the choice unsuitable.",
+        "This describes the sequence for installing an operating system, which is a different concept. The question concerns addressing mode, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains addressing mode.",
+        "This describes the way a monitor selects its resolution, which is a different concept. The question concerns addressing mode, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes datapath?",
+      "options": [
+        "The software used to manage files",
+        "The list of instructions stored in a manual",
+        "The cable that connects a keyboard",
+        "The hardware units and connections that process and move data"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes the software used to manage files, which is a different concept. The question concerns datapath, so this mismatch makes the choice unsuitable.",
+        "This describes the list of instructions stored in a manual, which is a different concept. The question concerns datapath, so this mismatch makes the choice unsuitable.",
+        "This describes the cable that connects a keyboard, which is a different concept. The question concerns datapath, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains datapath."
+      ]
+    },
+    {
+      "question": "Which statement best describes control unit?",
+      "options": [
+        "The component that generates signals to direct processor operations",
+        "A memory device that stores files permanently",
+        "A component that displays graphical output",
+        "A unit that supplies electrical power"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains control unit.",
+        "This describes a memory device that stores files permanently, which is a different concept. The question concerns control unit, so this mismatch makes the choice unsuitable.",
+        "This describes a component that displays graphical output, which is a different concept. The question concerns control unit, so this mismatch makes the choice unsuitable.",
+        "This describes a unit that supplies electrical power, which is a different concept. The question concerns control unit, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes microprogrammed control?",
+      "options": [
+        "Control signals generated only by fixed logic gates",
+        "Control signals generated using stored microinstructions",
+        "A program running in a web browser",
+        "A method for writing data to a hard drive"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This describes control signals generated only by fixed logic gates, which is a different concept. The question concerns microprogrammed control, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains microprogrammed control.",
+        "This describes a program running in a web browser, which is a different concept. The question concerns microprogrammed control, so this mismatch makes the choice unsuitable.",
+        "This describes a method for writing data to a hard drive, which is a different concept. The question concerns microprogrammed control, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes cache memory?",
+      "options": [
+        "A permanent archive for all user documents",
+        "A device that converts instructions into source code",
+        "A small, fast memory that can reduce average access time",
+        "A method for routing network packets"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This describes a permanent archive for all user documents, which is a different concept. The question concerns cache memory, so this mismatch makes the choice unsuitable.",
+        "This describes a device that converts instructions into source code, which is a different concept. The question concerns cache memory, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains cache memory.",
+        "This describes a method for routing network packets, which is a different concept. The question concerns cache memory, so this mismatch makes the choice unsuitable."
+      ]
+    },
+    {
+      "question": "Which statement best describes interrupt?",
+      "options": [
+        "A command that always shuts down a computer",
+        "A memory location used only for graphics",
+        "A register that stores every program permanently",
+        "A signal that requests processor attention for an event"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This describes a command that always shuts down a computer, which is a different concept. The question concerns interrupt, so this mismatch makes the choice unsuitable.",
+        "This describes a memory location used only for graphics, which is a different concept. The question concerns interrupt, so this mismatch makes the choice unsuitable.",
+        "This describes a register that stores every program permanently, which is a different concept. The question concerns interrupt, so this mismatch makes the choice unsuitable.",
+        "This option is correct because it accurately explains interrupt."
+      ]
+    },
+    {
+      "question": "Which statement best describes subroutine call?",
+      "options": [
+        "A transfer of control to reusable code with a way to return",
+        "A deletion of the current program from memory",
+        "A method for copying a file between disks",
+        "A comparison of two processor clock speeds"
+      ],
+      "correct": 0,
+      "reasons": [
+        "This option is correct because it accurately explains subroutine call.",
+        "This describes a deletion of the current program from memory, which is a different concept. The question concerns subroutine call, so this mismatch makes the choice unsuitable.",
+        "This describes a method for copying a file between disks, which is a different concept. The question concerns subroutine call, so this mismatch makes the choice unsuitable.",
+        "This describes a comparison of two processor clock speeds, which is a different concept. The question concerns subroutine call, so this mismatch makes the choice unsuitable."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the major functional units in a classical stored-program computer.",
+      "marks": 10,
+      "model_answer": "A processor includes a control unit, an arithmetic logic unit, and registers. Main memory holds instructions and data. Input and output units communicate with external devices. The processor fetches instructions from memory, interprets them, and carries out operations, transferring data through suitable pathways. The exact organisation varies among computer designs."
+    },
+    {
+      "question": "Explain how instruction format and addressing mode help determine how an instruction is executed.",
+      "marks": 10,
+      "model_answer": "An instruction format defines fields such as an operation code and operand information. The operation code identifies the operation, while addressing modes specify how operands are located or represented. The processor decodes these fields and uses its control and datapath to perform the operation. Different formats and modes support different instructions and trade-offs."
+    },
+    {
+      "question": "Explain why cache memory can improve processor performance and state one limitation.",
+      "marks": 10,
+      "model_answer": "A cache keeps copies of data or instructions likely to be used again near the processor. If a request is a cache hit, access can be faster than retrieving the item from a slower level. A miss requires looking elsewhere in the memory hierarchy. Cache capacity is limited, and performance depends on access patterns and design."
+    },
+    {
+      "question": "Describe the basic steps in handling an interrupt.",
+      "marks": 10,
+      "model_answer": "A device or event signals that processor attention is needed. The processor completes or pauses suitable current work, saves relevant execution state, and transfers control to an interrupt handler. The handler services the event and acknowledges it as required. The saved state is restored so execution can resume. Details depend on the architecture and interrupt system."
+    },
+    {
+      "question": "Compare hardwired and microprogrammed control at a high level.",
+      "marks": 10,
+      "model_answer": "Hardwired control generates control signals through fixed logic circuits. Microprogrammed control uses stored microinstructions to generate sequences of control signals. Hardwired designs can be fast but may be harder to modify, while microprogrammed designs can be more flexible. The trade-offs depend on the processor design and implementation goals."
+    },
+    {
+      "question": "Explain how a subroutine call and return use processor state.",
+      "marks": 10,
+      "model_answer": "A subroutine call transfers control to reusable code. The processor or program saves a return address, often using a stack or another agreed mechanism, so execution can resume after the call. The subroutine performs its work and returns to that address. Arguments, local state, and registers may also need agreed handling by the calling convention."
+    }
+  ]
+}
