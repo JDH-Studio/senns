@@ -1,0 +1,1413 @@
+{
+ "courseCode": "AUE-GST 201",
+ "questions": [
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A school is deciding whether its main goal should be job preparation, civic participation, or personal growth. Which kind of inquiry is needed first?",
+   "options": [
+    "Count the number of chairs in each classroom",
+    "Assume all three goals have identical meaning",
+    "Choose a goal based only on which one is easiest to measure",
+    "Clarify and compare the educational aims behind each proposal"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Furniture counts provide no reason for choosing among purposes of education.",
+    "1": "The proposals name different outcomes and should not be treated as synonyms.",
+    "2": "A convenient measure does not settle the purposes or values that define education.",
+    "3": "Educational aims state what schooling is for, so their meanings and value need examination."
+   },
+   "solution": {
+    "text": "Educational aims state what schooling is for, so their meanings and value need examination.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A lecturer reports that attendance fell this term, then recommends that the university require daily attendance. Which part is descriptive?",
+   "options": [
+    "The university should require daily attendance",
+    "Attendance fell this term",
+    "Attendance ought to be higher",
+    "The university must value presence"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A recommendation says what the university ought to do, so it is prescriptive.",
+    "1": "The statement reports an observed change rather than prescribing what should happen.",
+    "2": "This judges a preferred outcome instead of reporting an observed fact.",
+    "3": "The phrase expresses a value judgement, not a measured attendance result."
+   },
+   "solution": {
+    "text": "The statement reports an observed change rather than prescribing what should happen.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A teacher asks whether a test measures understanding or only memorised facts. Which branch of philosophy is most directly involved?",
+   "options": [
+    "Epistemology",
+    "Metaphysics",
+    "Aesthetics",
+    "Ethics"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Epistemology examines knowledge and how claims of knowing are justified.",
+    "1": "Metaphysics studies broad questions about reality, not chiefly assessment of knowing.",
+    "2": "Aesthetics focuses on art, beauty, and related judgements rather than knowledge tests.",
+    "3": "Ethics examines moral questions, while epistemology concerns knowledge and justification."
+   },
+   "solution": {
+    "text": "Epistemology examines knowledge and how claims of knowing are justified.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A school wants to publish a learner’s sensitive information to discourage misconduct. Which question should guide ethical review?",
+   "options": [
+    "Can the announcement be printed in colour?",
+    "Will the policy make the school look strict?",
+    "Does the policy respect dignity, privacy, and fairness?",
+    "Does the policy increase the number of notices sent?"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Printing choices do not settle whether public disclosure is justified.",
+    "1": "An image of strictness does not establish that the policy is morally acceptable.",
+    "2": "Ethical review asks whether a practice respects people and treats them fairly.",
+    "3": "Notice volume does not show whether disclosure respects a learner’s rights."
+   },
+   "solution": {
+    "text": "Ethical review asks whether a practice respects people and treats them fairly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "Two teachers disagree about what counts as a successful lesson. What should they do before debating examples?",
+   "options": [
+    "Vote immediately for the more senior teacher",
+    "Avoid explaining their criteria",
+    "Choose whichever definition appears in the textbook index",
+    "Clarify what each means by success"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Seniority does not determine the meaning or educational value of success.",
+    "1": "Unstated criteria make the disagreement harder to assess fairly.",
+    "2": "A reference index locates terms but does not resolve what the teachers mean by success.",
+    "3": "Clarifying the key term reveals whether their disagreement concerns the same goal."
+   },
+   "solution": {
+    "text": "Clarifying the key term reveals whether their disagreement concerns the same goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A teacher changes her view after hearing evidence that a new reading activity excludes some learners. Which intellectual habit is shown?",
+   "options": [
+    "Confirmation bias",
+    "Rote memorisation",
+    "Avoidance of responsibility",
+    "Intellectual humility"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Changing a view after counterevidence shows openness, not protecting an existing belief.",
+    "1": "Changing a judgement based on evidence is not memorising information.",
+    "2": "She takes responsibility by reconsidering the effects of her practice.",
+    "3": "She is willing to revise a belief when relevant evidence challenges it."
+   },
+   "solution": {
+    "text": "She is willing to revise a belief when relevant evidence challenges it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A debate about school uniforms shifts from cost to whether uniforms promote equality. What should the facilitator do?",
+   "options": [
+    "Separate the factual cost question from the value question",
+    "Decide equality only by comparing uniform prices",
+    "End the discussion because values cannot be reasoned about",
+    "Treat both issues as the same kind of claim"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Costs can be investigated empirically, while equality requires examining a value claim.",
+    "1": "Price comparisons cannot establish how uniforms affect belonging or fair treatment.",
+    "2": "People can give and assess reasons about values even when they disagree.",
+    "3": "The two questions need different kinds of support and clarification."
+   },
+   "solution": {
+    "text": "Costs can be investigated empirically, while equality requires examining a value claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A learner argues, “Our school should teach financial literacy because graduates need to make informed money decisions.” What is the conclusion?",
+   "options": [
+    "Money exists in society",
+    "Learners attend school",
+    "Graduates make decisions",
+    "The school should teach financial literacy"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "This is a broad background fact and does not state the argument’s point.",
+    "1": "Attendance is not asserted as the conclusion in this argument.",
+    "2": "This is part of the supporting rationale, not the recommendation itself.",
+    "3": "The first clause is the recommendation that the supporting reason is meant to establish."
+   },
+   "solution": {
+    "text": "The first clause is the recommendation that the supporting reason is meant to establish.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A principal says a rule is fair because “everyone follows it,” but offers no other reason. What should be examined?",
+   "options": [
+    "Whether the principal repeated the claim often",
+    "Whether learners can memorise the rule",
+    "Whether equal application addresses relevant differences among learners",
+    "Whether the rule has existed for many years"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Repetition adds no evidence about the rule’s fairness.",
+    "1": "Memorising a rule does not show that its effects are equitable.",
+    "2": "Identical application may overlook barriers that affect learners differently.",
+    "3": "Tradition alone cannot show that a rule accounts for relevant differences among learners."
+   },
+   "solution": {
+    "text": "Identical application may overlook barriers that affect learners differently.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A tutor claims every learner prefers group work because two friends said they do. What is the main reasoning weakness?",
+   "options": [
+    "The tutor used a counterexample",
+    "The evidence is too limited to support a broad generalisation",
+    "The tutor has collected a representative survey from every class",
+    "The conclusion is a definition rather than a claim"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "No case contradicting the generalisation was presented, so this is not a counterexample.",
+    "1": "Two people’s preferences may not represent the varied views of all learners.",
+    "2": "Two friends are anecdotal evidence, not a representative sample of all learners.",
+    "3": "The statement generalises about preferences and does not define a term."
+   },
+   "solution": {
+    "text": "Two people’s preferences may not represent the varied views of all learners.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A school proposes a new homework policy. Which evidence would most directly test whether it improves learning?",
+   "options": [
+    "Measure the colour of students’ notebooks",
+    "Compare learner work and feedback before and after implementation",
+    "Count how many posters announce the policy",
+    "Ask only the policy’s author whether it is effective"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Notebook colour has no clear connection to the policy’s learning goal.",
+    "1": "Learning evidence and learner feedback relate directly to the policy’s intended outcome.",
+    "2": "Poster counts measure communication activity, not improvement in learning.",
+    "3": "The author’s opinion alone cannot show how learners are affected."
+   },
+   "solution": {
+    "text": "Learning evidence and learner feedback relate directly to the policy’s intended outcome.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A teacher wants learners to challenge a claim without mocking its speaker. Which classroom norm best supports this?",
+   "options": [
+    "Ask for reasons and critique ideas respectfully",
+    "Require the class to agree before discussion",
+    "Treat disagreement as personal disrespect",
+    "Reward interruptions from confident speakers"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Reason-focused discussion lets learners test ideas while protecting each person’s dignity.",
+    "1": "Premature agreement prevents learners from examining reasons and evidence.",
+    "2": "Respectful critique targets reasons and claims rather than the speaker’s dignity.",
+    "3": "Interruptions reduce fair participation and do not improve argument quality."
+   },
+   "solution": {
+    "text": "Reason-focused discussion lets learners test ideas while protecting each person’s dignity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A learner asks, “What does it mean to be educated?” Why is this a philosophical question?",
+   "options": [
+    "It asks for a count of enrolled learners",
+    "It asks which classroom has the most desks",
+    "It requests the school’s opening hours",
+    "It asks for the meaning and criteria of an important concept"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Enrollment is measurable but does not define being educated.",
+    "1": "A count is empirical; the question asks what education means and how to judge it.",
+    "2": "Opening hours are a factual administrative detail rather than a conceptual inquiry.",
+    "3": "The question seeks conceptual clarity about an educational idea and its standards."
+   },
+   "solution": {
+    "text": "The question seeks conceptual clarity about an educational idea and its standards.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A school has limited funds and must choose between repairing ramps and buying extra display screens. Which response best reflects justice?",
+   "options": [
+    "Assume equal spending always creates equal opportunity",
+    "Ignore learners who cannot enter the building",
+    "Assess which choice removes serious barriers and supports fair access",
+    "Split the funds evenly without assessing the access barriers"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Equal spending can leave unequal barriers unchanged when learners need different access supports.",
+    "1": "Excluding affected learners ignores a central fairness concern.",
+    "2": "Justice asks how resources and barriers affect learners’ real access to education.",
+    "3": "Equal division may preserve unequal access when some learners face serious barriers."
+   },
+   "solution": {
+    "text": "Justice asks how resources and barriers affect learners’ real access to education.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A teacher gives one learner an audio version of a reading while everyone works toward the same objective. What principle is illustrated?",
+   "options": [
+    "Lowering the learning aim for the whole class",
+    "Equitable support tailored to a learning barrier",
+    "Avoiding assessment altogether",
+    "Favouritism without an educational reason"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The objective remains shared even though the access support differs.",
+    "1": "Different support can help learners access the same meaningful learning goal.",
+    "2": "Providing an accessible format does not remove assessment of learning.",
+    "3": "The support responds to a stated barrier rather than personal preference."
+   },
+   "solution": {
+    "text": "Different support can help learners access the same meaningful learning goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A learner makes an incorrect calculation during class. Which teacher response best protects dignity while supporting learning?",
+   "options": [
+    "Move on without explaining the concept",
+    "Announce the mistake as evidence the learner did not study",
+    "Identify the mistaken step and invite the learner to correct it",
+    "Use the error to entertain classmates"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Skipping explanation leaves the misunderstanding unresolved and gives the learner no corrective guidance.",
+    "1": "One error does not establish effort, and public blame can obstruct learning.",
+    "2": "Specific feedback helps the learner understand and repair the reasoning error.",
+    "3": "Humour at a learner’s expense can discourage participation and trust."
+   },
+   "solution": {
+    "text": "Specific feedback helps the learner understand and repair the reasoning error.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A class discusses whether school discipline should focus on punishment or restoration. What is the central task?",
+   "options": [
+    "Compare the educational purposes and consequences of each approach",
+    "Count how many desks are in the room",
+    "Use whichever approach requires less staff training",
+    "Assume punishment and restoration mean the same thing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The choice depends on what each approach aims to achieve and how it affects learners.",
+    "1": "Furniture counts are unrelated to the purposes of discipline.",
+    "2": "Convenience alone does not compare the moral and educational effects of discipline practices.",
+    "3": "The approaches differ in how they respond to harm and responsibility."
+   },
+   "solution": {
+    "text": "The choice depends on what each approach aims to achieve and how it affects learners.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A teacher uses a short exit question to find out which idea remains confusing before planning tomorrow’s lesson. What kind of assessment is this?",
+   "options": [
+    "A school census",
+    "A final certification decision",
+    "A placement examination only",
+    "Formative assessment"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A census counts a population and does not assess current understanding.",
+    "1": "A final certification judgement occurs after instruction rather than guiding tomorrow’s lesson.",
+    "2": "The purpose is feedback for teaching, not selection into a programme.",
+    "3": "The evidence is used during learning to guide the teacher’s next instructional step."
+   },
+   "solution": {
+    "text": "The evidence is used during learning to guide the teacher’s next instructional step.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A lecturer gives a mark but no explanation of what the student can improve. What would make the feedback more useful?",
+   "options": [
+    "Describe the student’s personality instead of the work",
+    "Name a strength and a specific next step",
+    "Repeat the score several times",
+    "Compare the learner with the lowest-scoring classmate"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Feedback should address evidence in the work rather than label the person.",
+    "1": "Actionable feedback connects demonstrated work to a manageable improvement.",
+    "2": "Repeating a mark adds no guidance about how to improve.",
+    "3": "Peer ranking does not give the student specific guidance about improving the work."
+   },
+   "solution": {
+    "text": "Actionable feedback connects demonstrated work to a manageable improvement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A class discussion becomes dominated by three confident students. Which change could widen meaningful participation?",
+   "options": [
+    "Allow only the fastest speakers to answer",
+    "Offer quiet writing time and invite several ways to contribute",
+    "Stop all questions until the end of term",
+    "Keep the same speaking format and assume it is equally accessible"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Speed-based turns reinforce the existing imbalance in who is heard.",
+    "1": "More than one participation route can help learners prepare and contribute.",
+    "2": "Long delays remove opportunities for learners to clarify ideas.",
+    "3": "Identical formats may advantage fast speakers and restrict other learners’ participation."
+   },
+   "solution": {
+    "text": "More than one participation route can help learners prepare and contribute.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A lecturer uses an example about bus fares to teach proportional reasoning to students who commute daily. Why may this help?",
+   "options": [
+    "Only local examples can teach a general concept",
+    "A familiar context can connect an abstract idea to lived experience",
+    "A familiar example removes the need for mathematical explanation",
+    "Local examples guarantee every learner understands immediately"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Examples from many contexts can help teach general reasoning.",
+    "1": "Recognisable situations can help learners interpret and apply a new idea.",
+    "2": "Teachers still need to explain the mathematical relationship clearly.",
+    "3": "Familiarity may support learning but does not guarantee understanding."
+   },
+   "solution": {
+    "text": "Recognisable situations can help learners interpret and apply a new idea.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A teacher reviews learners’ work, notices repeated confusion about fractions, and changes the next lesson plan. What is this practice?",
+   "options": [
+    "Rote delivery without adjustment",
+    "A marketing review of the school’s public image",
+    "Reflective teaching guided by evidence",
+    "A school branding exercise"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The lesson changes in response to observed learner needs.",
+    "1": "Adapting instruction to learner evidence is pedagogical reflection, not branding.",
+    "2": "The teacher uses evidence from learning to reconsider and adapt instruction.",
+    "3": "The decision concerns pedagogy and learning, not an institution’s public identity."
+   },
+   "solution": {
+    "text": "The teacher uses evidence from learning to reconsider and adapt instruction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "A school rule is applied equally, but it prevents a learner with a mobility impairment from joining class. What should leaders examine?",
+   "options": [
+    "Whether the learner should simply try harder",
+    "Whether the learner’s attendance record is complete",
+    "Whether equal wording proves the rule is fair",
+    "Whether the rule and environment create an unjust access barrier"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Effort does not remove an environmental barrier that the institution can address.",
+    "1": "Attendance records cannot show whether a physical barrier makes the policy unjust.",
+    "2": "Identical wording can still produce unequal access when environments impose different barriers.",
+    "3": "Fairness requires attention to the rule’s actual effects and barriers to participation."
+   },
+   "solution": {
+    "text": "Fairness requires attention to the rule’s actual effects and barriers to participation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "A student asks why a class rule exists. Which response best supports responsible rule-following?",
+   "options": [
+    "Tell the student that only punishment matters",
+    "Tell the student that explanations weaken discipline",
+    "Hide the reason to preserve authority",
+    "Explain the purpose and how the rule protects learning or safety"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "That claim offers no purpose for the rule and discourages reasoned responsibility.",
+    "1": "Reasoned explanations can support consistent, respectful discipline by making expectations understandable.",
+    "2": "Secrecy makes it harder for learners to judge or follow the rule thoughtfully.",
+    "3": "Understanding a rule’s purpose helps learners see when and why it matters."
+   },
+   "solution": {
+    "text": "Understanding a rule’s purpose helps learners see when and why it matters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "A school asks students and local families to discuss which civic skills should be taught. Why include affected communities?",
+   "options": [
+    "Consultation means professional knowledge is unnecessary",
+    "Community opinion automatically settles every factual question",
+    "Consultation replaces the need to examine evidence",
+    "They can contribute relevant experience while educators assess educational reasons"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Community perspectives complement rather than replace educational expertise.",
+    "1": "Factual claims still require evidence even when community members agree.",
+    "2": "Community experience informs decisions but does not settle every factual or educational claim.",
+    "3": "People affected by schooling can identify needs that inform thoughtful decisions."
+   },
+   "solution": {
+    "text": "People affected by schooling can identify needs that inform thoughtful decisions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A student chooses to challenge a popular class opinion and supports the challenge with evidence. Which educational aim does this show?",
+   "options": [
+    "Obedience without reflection",
+    "Responsible autonomy and reasoned participation",
+    "Avoidance of civic responsibility",
+    "Popularity as the standard of truth"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The student reflects and gives evidence rather than obeying automatically.",
+    "1": "The student exercises judgement while offering reasons for a public claim.",
+    "2": "Evidence-based participation is a form of civic responsibility.",
+    "3": "The challenge questions popularity instead of treating it as proof."
+   },
+   "solution": {
+    "text": "The student exercises judgement while offering reasons for a public claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A lecturer teaches a theory about fair assessment, then asks students to evaluate a real marking policy. What link is being made?",
+   "options": [
+    "Replacing evidence with abstract language",
+    "Treat the theory as true without examining the policy",
+    "Memorising terminology without application",
+    "Using an educational idea to examine practice"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The class examines a policy rather than relying on terminology alone.",
+    "1": "Application requires testing how an idea bears on a real decision, not assuming it.",
+    "2": "Students are evaluating an example, not only memorising a definition.",
+    "3": "The principle is applied to a concrete decision that affects learners."
+   },
+   "solution": {
+    "text": "The principle is applied to a concrete decision that affects learners.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A teacher sees that a quiet learner rarely speaks during whole-class debate. Which next step best tests whether the discussion is inclusive?",
+   "options": [
+    "Treat the current format as fair because it is identical for everyone",
+    "Ask the learner to speak only after the debate has ended",
+    "Ask about barriers and offer another way to contribute",
+    "Require a public speech without warning"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A uniform format can still exclude learners with different needs.",
+    "1": "A delayed invitation does not test or improve access to participation during discussion.",
+    "2": "Learning about barriers can guide a participation option that preserves the shared goal.",
+    "3": "An unprepared demand may increase anxiety without identifying the barrier."
+   },
+   "solution": {
+    "text": "Learning about barriers can guide a participation option that preserves the shared goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A teacher notices that learners can repeat a definition but cannot use it in a new example. What should the teacher assess next?",
+   "options": [
+    "Whether the definition appears on the board",
+    "Whether learners can explain and apply the idea",
+    "Whether the definition has been copied exactly",
+    "Whether they can copy the definition faster"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Display location does not show what learners understand.",
+    "1": "Application provides evidence of understanding beyond recalling the wording.",
+    "2": "Verbatim recall does not show whether learners can use the concept in a new case.",
+    "3": "Copying speed measures transcription more than conceptual learning."
+   },
+   "solution": {
+    "text": "Application provides evidence of understanding beyond recalling the wording.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A school reviews a policy after evidence shows it burdens one group of learners more than others. What does this review recognise?",
+   "options": [
+    "Keep the policy unchanged because its wording is neutral",
+    "Experience can reveal unfair effects that were not visible earlier",
+    "A fair rule can never need revision",
+    "The policy should be changed whenever anyone disagrees"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Neutral wording can still produce unequal effects for different groups of learners.",
+    "1": "New evidence can show that an apparently neutral practice has unequal consequences.",
+    "2": "Reviewing effects is compatible with having justified and useful rules.",
+    "3": "Disagreement invites examination, while evidence and reasons guide revision."
+   },
+   "solution": {
+    "text": "New evidence can show that an apparently neutral practice has unequal consequences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A curriculum gives extensive time to examination drills but little time to discussion or creative work. Which issue should educators examine?",
+   "options": [
+    "Whether the curriculum includes the same number of chapters as another school",
+    "Whether the curriculum’s priorities match its stated educational aims",
+    "Whether all schools use the same wall paint",
+    "Whether the curriculum has enough page numbers"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Chapter counts do not reveal whether teaching time supports the curriculum’s educational aims.",
+    "1": "Time allocation can reveal which forms of learning a curriculum actually values.",
+    "2": "Paint colour is unrelated to the balance of learning experiences.",
+    "3": "Page numbering cannot show whether learners develop the intended capabilities."
+   },
+   "solution": {
+    "text": "Time allocation can reveal which forms of learning a curriculum actually values.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A learner says a teacher is unfair because she gave a low mark. What evidence should the teacher review first?",
+   "options": [
+    "The learner’s work and the stated assessment criteria",
+    "The learner’s reputation for being difficult",
+    "The teacher’s preferred marking colour",
+    "The learner’s friendship with classmates"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Comparing work with clear criteria helps determine whether the judgement was consistent.",
+    "1": "Reputation is not evidence; assessment should be judged against the work and criteria.",
+    "2": "Ink colour does not explain the academic basis of a mark.",
+    "3": "Friendships do not establish whether the submitted work met learning standards."
+   },
+   "solution": {
+    "text": "Comparing work with clear criteria helps determine whether the judgement was consistent.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A student memorises a definition of citizenship but cannot explain how it applies to a community dispute. What learning gap is evident?",
+   "options": [
+    "The student has mastered the concept completely",
+    "The student can recall wording but has not shown application or understanding",
+    "The student has demonstrated practical judgement",
+    "The student has disproved the value of definitions"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Mastery would require more than repeating a phrase without explaining its use.",
+    "1": "Recall is present, but the learner has not yet connected the idea to a new case.",
+    "2": "No reasoned application to the dispute has been demonstrated.",
+    "3": "A definition can help learning even when further application is needed."
+   },
+   "solution": {
+    "text": "Recall is present, but the learner has not yet connected the idea to a new case.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "A lecturer asks students to compare two arguments and identify each premise before stating which conclusion follows. What skill is being taught?",
+   "options": [
+    "Analysing reasoning structure",
+    "Avoiding conceptual distinctions",
+    "Memorising each argument’s conclusion only",
+    "Reciting a conclusion without support"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Separating premises from conclusions helps learners judge how evidence supports a claim.",
+    "1": "The activity clarifies distinctions instead of avoiding them.",
+    "2": "Conclusions alone hide the premises needed to evaluate how reasoning supports a claim.",
+    "3": "The task explicitly asks students to inspect support rather than merely repeat an outcome."
+   },
+   "solution": {
+    "text": "Separating premises from conclusions helps learners judge how evidence supports a claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "A school chooses a digital learning platform because a vendor promises higher scores, but no evidence is supplied. What is the main problem?",
+   "options": [
+    "The platform is digital rather than printed",
+    "The decision relies on an unsupported claim about educational outcomes",
+    "The vendor’s confidence is sufficient evidence",
+    "The school asked learners what they need"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Digital format alone neither proves nor disproves the platform’s effectiveness.",
+    "1": "A promise without relevant evidence does not justify expecting better learning outcomes.",
+    "2": "Confidence does not demonstrate that a platform will improve learning outcomes.",
+    "3": "Learner consultation can provide useful information rather than create the problem."
+   },
+   "solution": {
+    "text": "A promise without relevant evidence does not justify expecting better learning outcomes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A classroom rule is applied to every learner, but one group loses access to a required activity because transport is unavailable. What should the teacher consider?",
+   "options": [
+    "Whether uniform enforcement always settles fairness",
+    "Whether the group should be blamed for missing the activity",
+    "Whether the activity should become secret",
+    "Whether the rule’s equal wording creates unequal participation in practice"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Uniform enforcement alone cannot show that burdens are distributed fairly.",
+    "1": "Blame does not address the transport condition affecting participation.",
+    "2": "Secrecy would not improve access or explain the rule’s purpose.",
+    "3": "Fairness includes real effects, so identical wording may still create an access barrier."
+   },
+   "solution": {
+    "text": "Fairness includes real effects, so identical wording may still create an access barrier.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A teacher gives extra reading time to a learner who needs it, while keeping the same learning objective. Which distinction matters here?",
+   "options": [
+    "Fairness always means identical resources and timing",
+    "Equity can require different support to pursue a shared standard",
+    "The learner has been excused from learning",
+    "The learner should receive a lower standard because support was added"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Identical timing can disadvantage learners whose needs differ.",
+    "1": "Equitable support responds to different barriers without necessarily changing the common goal.",
+    "2": "Additional time supports access; it does not remove the task.",
+    "3": "Extra time changes access conditions, not necessarily the shared learning objective."
+   },
+   "solution": {
+    "text": "Equitable support responds to different barriers without necessarily changing the common goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A teacher wants a class debate to develop reasoning, not just reward quick answers. Which structure best fits that aim?",
+   "options": [
+    "Give preparation time and ask speakers to support claims with reasons",
+    "End discussion whenever a claim is challenged",
+    "Award points only for speaking first",
+    "Let the teacher supply every conclusion"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Preparation and reasons support thoughtful participation beyond speed or confidence.",
+    "1": "Challenges can help test claims when handled respectfully.",
+    "2": "Speed rewards quick responses rather than careful reasoning and supported claims.",
+    "3": "Learners need opportunities to construct and assess arguments themselves."
+   },
+   "solution": {
+    "text": "Preparation and reasons support thoughtful participation beyond speed or confidence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A teacher wants to know whether learners can transfer a science concept to a local water-quality problem. Which task is most suitable?",
+   "options": [
+    "Ask them to copy the concept definition repeatedly",
+    "Ask learners to use the concept to interpret a new water sample scenario",
+    "Ask them to list the textbook page number",
+    "Ask whether they like the classroom chairs"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Repeated copying measures reproduction of words rather than application.",
+    "1": "Applying a concept to a new situation provides evidence of transfer.",
+    "2": "A page number does not show conceptual understanding.",
+    "3": "Furniture preference is unrelated to the science learning objective."
+   },
+   "solution": {
+    "text": "Applying a concept to a new situation provides evidence of transfer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A principal says a strict policy must be right because “successful schools use it.” What is the weakness in that support?",
+   "options": [
+    "It establishes that all schools share the same context",
+    "It explains how the policy affects learners",
+    "It appeals to examples of popularity or success without showing relevant reasons",
+    "The policy’s popularity is adequate proof of its fairness"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Different schools may have different needs and conditions.",
+    "1": "The statement does not describe actual effects on learners.",
+    "2": "Other schools’ use of a policy does not by itself show that it is justified here.",
+    "3": "Popularity or adoption does not establish that the policy is justified in this setting."
+   },
+   "solution": {
+    "text": "Other schools’ use of a policy does not by itself show that it is justified here.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A teacher hears one parent’s complaint and concludes that all families oppose a new reading programme. What should happen next?",
+   "options": [
+    "Use the one complaint as a complete sample",
+    "Gather broader perspectives before making a claim about families generally",
+    "Assume silence from other families means agreement",
+    "Stop collecting feedback"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "One family’s view cannot support a broad conclusion about all families.",
+    "1": "A wider, fair inquiry is needed before generalising about a varied group.",
+    "2": "Silence has many possible causes and is not proof of support.",
+    "3": "Further feedback could clarify the range of views and concerns."
+   },
+   "solution": {
+    "text": "A wider, fair inquiry is needed before generalising about a varied group.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A student says a policy is harmful because it caused one learner to miss class. What information would strengthen the argument?",
+   "options": [
+    "A guess about the principal’s motives",
+    "Relevant details about the policy, the barrier, and whether the effect recurs",
+    "A more forceful statement of the same conclusion",
+    "The number of words in the policy title"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Speculating about motive does not establish what the policy did.",
+    "1": "Specific evidence can show how the policy produced the outcome and whether it is a pattern.",
+    "2": "Repetition strengthens no causal claim without evidence about how the policy produced the absence.",
+    "3": "A title’s length has no bearing on policy effects."
+   },
+   "solution": {
+    "text": "Specific evidence can show how the policy produced the outcome and whether it is a pattern.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A learner changes a claim after classmates point out a counterexample. What is the strongest interpretation?",
+   "options": [
+    "The learner must agree with every classmate",
+    "The learner has lost all ability to reason",
+    "The counterexample should be ignored to preserve consistency",
+    "The learner is revising a generalisation in response to relevant evidence"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Revision follows the evidence rather than a duty to agree with peers.",
+    "1": "Updating a belief after evidence is a feature of careful reasoning.",
+    "2": "Relevant counterexamples can show where a general claim is too broad.",
+    "3": "A counterexample can reveal that a broad claim needs narrowing or correction."
+   },
+   "solution": {
+    "text": "A counterexample can reveal that a broad claim needs narrowing or correction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A teacher asks learners to consider who benefits and who may be burdened by a school policy. Which kind of reasoning is encouraged?",
+   "options": [
+    "Measurement of classroom noise",
+    "Memorisation of the policy wording only",
+    "Prediction of the next school holiday",
+    "Ethical evaluation of consequences and fairness"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Noise measurement cannot show who benefits or bears a burden.",
+    "1": "The task goes beyond repeating words to assess the policy’s impact.",
+    "2": "Holiday timing does not address the policy’s ethical consequences.",
+    "3": "Considering benefits and burdens examines moral effects and fair treatment."
+   },
+   "solution": {
+    "text": "Considering benefits and burdens examines moral effects and fair treatment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A learner argues that a rule is unjust because it applies differently to students with documented access needs. What should the class examine?",
+   "options": [
+    "Whether the different treatment removes a barrier while preserving a fair goal",
+    "Whether all differences in treatment are automatically unfair",
+    "Different treatment is unjust whenever it is not identical",
+    "Whether the learner’s identity settles the argument"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A justified accommodation can support equal access to a shared educational purpose.",
+    "1": "Different treatment may be necessary to address unequal barriers.",
+    "2": "Accommodation may remove a barrier while keeping a fair learning goal in place.",
+    "3": "Identity alone does not decide whether the policy is justified."
+   },
+   "solution": {
+    "text": "A justified accommodation can support equal access to a shared educational purpose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A learner says an idea is true because it appears in a respected source. What should a critical reader also check?",
+   "options": [
+    "The source’s reputation alone proves its conclusion",
+    "Whether the claim is easy to memorise",
+    "How many pages the source has",
+    "The source’s evidence, reasoning, context, and possible limitations"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Authority can matter, but readers should also evaluate evidence and reasoning.",
+    "1": "Memorability does not establish truth; evidence and reasoning must support the claim.",
+    "2": "Length is not a reliable measure of a claim’s quality.",
+    "3": "Authority can matter, but claims still need relevant evidence and careful interpretation."
+   },
+   "solution": {
+    "text": "Authority can matter, but claims still need relevant evidence and careful interpretation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A student uses an example from personal experience to support a claim about every university learner. What limitation should be noted?",
+   "options": [
+    "Personal experience can never count as evidence",
+    "One experience may not represent the wider student population",
+    "The claim is automatically true because it is firsthand",
+    "The example proves the claim because it happened personally"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Experience can provide evidence when its scope and limits are recognised.",
+    "1": "A personal case can inform discussion but is too narrow for a universal conclusion alone.",
+    "2": "Firsthand knowledge does not make a broad generalisation automatically true.",
+    "3": "A firsthand case may be sincere but still fail to represent a wider population."
+   },
+   "solution": {
+    "text": "A personal case can inform discussion but is too narrow for a universal conclusion alone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A teacher says learners should obey because “the rule is the rule.” What is missing from this argument?",
+   "options": [
+    "A different name for the rule",
+    "A reason explaining why the rule is justified or useful",
+    "A rule is justified whenever a teacher announces it",
+    "A louder repetition of the same statement"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Renaming the rule would not supply a supporting reason.",
+    "1": "The statement repeats authority but does not explain the rule’s educational purpose.",
+    "2": "Authority does not replace reasons that explain a rule’s purpose or fairness.",
+    "3": "Repeating an unsupported claim does not add justification."
+   },
+   "solution": {
+    "text": "The statement repeats authority but does not explain the rule’s educational purpose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A teacher wants to encourage learner agency but must also keep a laboratory safe. Which approach best balances these aims?",
+   "options": [
+    "Offer meaningful choices within clear safety boundaries",
+    "Remove every rule so learners can decide all risks",
+    "Treat safety and agency as impossible to combine",
+    "Make every choice for learners without explanation"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Bounded choices allow participation while preserving protections needed for safe work.",
+    "1": "Unrestricted risk can expose learners to avoidable harm.",
+    "2": "Learners can exercise agency within reasonable safety requirements.",
+    "3": "Explaining boundaries supports informed responsibility rather than passive compliance."
+   },
+   "solution": {
+    "text": "Bounded choices allow participation while preserving protections needed for safe work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "A lecturer’s lesson plan assumes every student has reliable internet at home. What should be examined before assigning online work?",
+   "options": [
+    "Whether internet access is a fashionable topic",
+    "Whether the assignment title is short",
+    "Whether access conditions make the task fair and feasible",
+    "Assume every learner has identical access because the task is online"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A trend does not replace checking practical conditions.",
+    "1": "Title length does not address whether students can access required online materials.",
+    "2": "Access differences can affect whether learners have a fair chance to complete the task.",
+    "3": "Online delivery can exclude learners with unreliable connectivity or limited devices."
+   },
+   "solution": {
+    "text": "Access differences can affect whether learners have a fair chance to complete the task.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A teacher notices that boys are called on more often even though all learners raise their hands. What is a useful first response?",
+   "options": [
+    "Wait until a learner files a formal complaint",
+    "Review participation patterns and adjust turn-taking fairly",
+    "Assume the pattern is harmless because no one complained",
+    "Conclude that every learner prefers silence"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Participation patterns can reveal inequity before someone feels safe enough to complain.",
+    "1": "Observed participation data can reveal whether classroom practice gives learners fair voice.",
+    "2": "Lack of complaint does not prove that participation is equitable.",
+    "3": "The observed difference does not show that all learners want silence."
+   },
+   "solution": {
+    "text": "Observed participation data can reveal whether classroom practice gives learners fair voice.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A class studies a disputed historical event. Which teacher action best reflects epistemic care?",
+   "options": [
+    "Declare one account correct without showing support",
+    "Present credible sources, distinguish evidence from interpretation, and note uncertainty",
+    "Present only the source that supports the teacher’s preferred view",
+    "Treat every claim as equally evidenced"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An unsupported declaration hides the grounds for accepting the account.",
+    "1": "Source comparison helps learners understand what evidence supports and where interpretation remains.",
+    "2": "Selective evidence hides disagreement and prevents learners from separating facts from interpretation.",
+    "3": "Claims can differ in quality and evidential support."
+   },
+   "solution": {
+    "text": "Source comparison helps learners understand what evidence supports and where interpretation remains.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A student challenges a teacher’s conclusion but offers no supporting reason. What is the best next step in discussion?",
+   "options": [
+    "Accept the challenge as proven",
+    "Invite the student to explain the grounds for the challenge",
+    "Change topic to avoid uncertainty",
+    "Treat the challenge as disrespect and end the discussion"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A challenge still needs support before it establishes a conclusion.",
+    "1": "Asking for reasons keeps the exchange open while making the claim assessable.",
+    "2": "Avoidance leaves the issue and its supporting reasoning unexamined by learners.",
+    "3": "A request for reasons can test an objection without dismissing the learner."
+   },
+   "solution": {
+    "text": "Asking for reasons keeps the exchange open while making the claim assessable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "A school praises students only for test scores, although it also claims to value creativity and cooperation. What inconsistency should be discussed?",
+   "options": [
+    "Cooperation has no educational meaning",
+    "Its rewards may conflict with its stated educational values",
+    "Creativity cannot be taught in a school",
+    "Its test results automatically measure every valuable outcome"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cooperation can be an educational aim and deserves clear meaning.",
+    "1": "What institutions reward can shape behaviour differently from what their statements proclaim.",
+    "2": "The claim is about institutional priorities, not whether creativity is teachable.",
+    "3": "Test scores may measure some learning but not every valued capability."
+   },
+   "solution": {
+    "text": "What institutions reward can shape behaviour differently from what their statements proclaim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A student asks whether education should prepare people only for employment. Which follow-up question broadens the philosophical inquiry?",
+   "options": [
+    "How many jobs are listed online today?",
+    "Which office prints the employment forms?",
+    "Which classroom has the most computers?",
+    "What other personal and civic purposes should schooling serve?"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Current vacancy counts describe labour conditions, not all schooling aims.",
+    "1": "Printing processes do not broaden the discussion of educational purpose.",
+    "2": "A resource count does not explore education’s personal, civic, or social purposes.",
+    "3": "The question examines additional purposes rather than assuming work is education’s only aim."
+   },
+   "solution": {
+    "text": "The question examines additional purposes rather than assuming work is education’s only aim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A teacher wants learners to disagree productively about a moral dilemma. What should she establish first?",
+   "options": [
+    "A rule that only one viewpoint may be spoken",
+    "Require learners to reach a single moral answer",
+    "Shared expectations for listening, reasons, and respectful challenge",
+    "A prize for the most forceful speaker"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Silencing views prevents learners from examining reasons or learning from disagreement.",
+    "1": "Reasoned discussion can compare values without forcing premature consensus.",
+    "2": "Clear discussion norms support inquiry and make disagreement safer and more useful.",
+    "3": "Forcefulness does not indicate ethical insight or good evidence."
+   },
+   "solution": {
+    "text": "Clear discussion norms support inquiry and make disagreement safer and more useful.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "A student says a policy is fair because it has always existed. Which response is most philosophically useful?",
+   "options": [
+    "Keep it because changing old rules is always harmful",
+    "Reject the policy only because it is old",
+    "Avoid checking who is affected",
+    "Ask whether its history provides reasons for keeping it now"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Age alone gives no reason to retain a policy; current effects also matter.",
+    "1": "Age alone is not evidence that a rule is harmful.",
+    "2": "Affected learners’ experiences are relevant to judging a policy.",
+    "3": "A policy’s age does not settle its present effects or justification."
+   },
+   "solution": {
+    "text": "A policy’s age does not settle its present effects or justification.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A class discusses a religiously sensitive topic and one learner feels misrepresented. What should the teacher do?",
+   "options": [
+    "Invite clarification, represent views carefully, and protect respectful participation",
+    "Treat the complaint as proof that one side is correct",
+    "Ask the learner to speak for every person in that faith",
+    "End all discussion of religion permanently"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Careful clarification can correct misrepresentation while keeping discussion respectful.",
+    "1": "A complaint identifies a concern but does not settle every factual question.",
+    "2": "No learner can represent every diverse member of a tradition.",
+    "3": "A concern calls for better facilitation, not automatic silence on the topic."
+   },
+   "solution": {
+    "text": "Careful clarification can correct misrepresentation while keeping discussion respectful.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "A teacher reviews a lesson and notices that examples consistently portray rural life as backward. What should be reconsidered?",
+   "options": [
+    "The number of pages in the lesson plan",
+    "The learners’ ability to memorise the examples",
+    "Add more examples without checking their assumptions",
+    "The assumptions and representations built into the teaching examples"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Page count has no bearing on whether examples reinforce a stereotype.",
+    "1": "Memorisation does not address the examples’ social meaning.",
+    "2": "More examples may repeat the same bias unless their representations are examined.",
+    "3": "Repeated framing can communicate a hidden judgement that deserves critical review."
+   },
+   "solution": {
+    "text": "Repeated framing can communicate a hidden judgement that deserves critical review.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "A student asks whether a lecturer’s authority makes every lecture claim correct. Which reply is strongest?",
+   "options": [
+    "Every claim from an authority is automatically false",
+    "Expertise matters, but claims should still be supported and open to scrutiny",
+    "Students should never ask for clarification",
+    "Accept the claim without asking for its evidence"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Rejecting claims solely because of authority is also poor reasoning.",
+    "1": "Expert knowledge can guide learning, while reasons and evidence still matter.",
+    "2": "Questions can clarify claims and support deeper understanding.",
+    "3": "Expertise is relevant, but claims remain open to evidence-based scrutiny."
+   },
+   "solution": {
+    "text": "Expert knowledge can guide learning, while reasons and evidence still matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "A school evaluates a new teaching method using only one enthusiastic volunteer class. What limitation should be reported?",
+   "options": [
+    "The small self-selected group may not represent other learners or settings",
+    "The method is proven for every school",
+    "Volunteers cannot provide any useful evidence",
+    "The enthusiastic class proves the method works for everyone"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Self-selection and one setting limit how confidently results can be generalised.",
+    "1": "One class cannot establish effectiveness across every school context.",
+    "2": "Volunteer feedback may be useful, though its limits should be stated.",
+    "3": "A single self-selected class cannot establish effects across different learners and settings."
+   },
+   "solution": {
+    "text": "Self-selection and one setting limit how confidently results can be generalised.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Explain how a school’s stated aims can differ from the values shown by its daily practices. Use one example.",
+   "marks": 10,
+   "rubric": "A school may state that it values creativity, fairness, or civic participation, while its routines reward different behaviours. For example, if it praises collaboration but grades only individual speed, learners may receive a mixed message about what matters. Philosophical reflection compares stated aims with actual teaching, assessment, discipline, and resource choices. Evidence from learners’ experiences can help the school decide whether practice should change.",
+   "solution": {
+    "text": "A school may state that it values creativity, fairness, or civic participation, while its routines reward different behaviours. For example, if it praises collaboration but grades only individual speed, learners may receive a mixed message about what matters. Philosophical reflection compares stated aims with actual teaching, assessment, discipline, and resource choices. Evidence from learners’ experiences can help the school decide whether practice should change.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Discuss how a teacher can make classroom assessment more fair while keeping clear learning standards.",
+   "marks": 10,
+   "rubric": "The teacher should state the learning objective and criteria clearly, then use evidence from each learner’s work consistently. Fairness may require accessible formats, extra time, or different ways to demonstrate learning when barriers exist. Support should enable access to the shared standard rather than remove the educational goal. The teacher should review outcomes and feedback to see whether the assessment works as intended.",
+   "solution": {
+    "text": "The teacher should state the learning objective and criteria clearly, then use evidence from each learner’s work consistently. Fairness may require accessible formats, extra time, or different ways to demonstrate learning when barriers exist. Support should enable access to the shared standard rather than remove the educational goal. The teacher should review outcomes and feedback to see whether the assessment works as intended.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Describe how a facilitator can support respectful disagreement during a philosophical discussion.",
+   "marks": 10,
+   "rubric": "A facilitator can establish norms for listening, giving reasons, asking clarifying questions, and criticising claims without attacking people. The facilitator should invite quieter participants to contribute through different formats and keep attention on evidence and assumptions. Disagreement should remain open to revision when new reasons appear. These practices help learners examine ideas while protecting dignity and participation.",
+   "solution": {
+    "text": "A facilitator can establish norms for listening, giving reasons, asking clarifying questions, and criticising claims without attacking people. The facilitator should invite quieter participants to contribute through different formats and keep attention on evidence and assumptions. Disagreement should remain open to revision when new reasons appear. These practices help learners examine ideas while protecting dignity and participation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Explain why a claim about all learners should be supported by more than one person’s experience.",
+   "marks": 10,
+   "rubric": "One person’s experience can reveal an important possibility, but it may not represent the range of learners. Broad claims require evidence that fits the group and context being discussed. A teacher can gather varied perspectives, observe learning, and note limitations in the evidence. This reduces overgeneralisation and helps decisions respond to actual differences rather than assumptions.",
+   "solution": {
+    "text": "One person’s experience can reveal an important possibility, but it may not represent the range of learners. Broad claims require evidence that fits the group and context being discussed. A teacher can gather varied perspectives, observe learning, and note limitations in the evidence. This reduces overgeneralisation and helps decisions respond to actual differences rather than assumptions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Compare equality and equity in an educational setting and give an example of each idea.",
+   "marks": 10,
+   "rubric": "Equality can mean applying the same rule or providing the same resource to everyone. Equity considers whether learners face different barriers and may need different support to access a shared educational goal. For example, giving every learner the same printed handout is equal treatment, while also providing an accessible format for a learner who needs it supports equitable access. Fairness requires examining outcomes and reasons.",
+   "solution": {
+    "text": "Equality can mean applying the same rule or providing the same resource to everyone. Equity considers whether learners face different barriers and may need different support to access a shared educational goal. For example, giving every learner the same printed handout is equal treatment, while also providing an accessible format for a learner who needs it supports equitable access. Fairness requires examining outcomes and reasons.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-201-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "Explain how philosophical reflection can connect an educational principle to a classroom decision.",
+   "marks": 10,
+   "rubric": "A teacher can identify the principle, such as learner agency or fairness, then clarify what it means in context. The teacher considers who is affected, what reasons support a choice, and what consequences may follow. Evidence from classroom work and participation can show whether the decision serves its aim. Reflection allows the teacher to revise practice when the reasons or evidence change.",
+   "solution": {
+    "text": "A teacher can identify the principle, such as learner agency or fairness, then clarify what it means in context. The teacher considers who is affected, what reasons support a choice, and what consequences may follow. Evidence from classroom work and participation can show whether the decision serves its aim. Reflection allows the teacher to revise practice when the reasons or evidence change.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

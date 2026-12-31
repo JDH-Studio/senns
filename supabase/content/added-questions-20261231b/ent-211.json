@@ -1,0 +1,1413 @@
+{
+ "courseCode": "ENT 211",
+ "questions": [
+  {
+   "id": "ent-211-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "Several students complain that affordable lunch options near campus are limited. What should an aspiring founder do first?",
+   "options": [
+    "Rent a large restaurant before checking demand",
+    "Interview potential buyers and observe existing choices",
+    "Choose the restaurant menu before finding any potential buyers",
+    "Print adverts claiming the food is already popular"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A costly commitment before learning demand exposes the founder to avoidable financial risk.",
+    "1": "Customer conversations and observation test whether the reported need is widespread and specific.",
+    "2": "A menu does not establish that a problem exists or that buyers will pay for a solution.",
+    "3": "Unsupported popularity claims mislead buyers and provide no evidence about customer needs."
+   },
+   "solution": {
+    "text": "Customer conversations and observation test whether the reported need is widespread and specific.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A staff member designs a faster stock-counting process for the supermarket where she works. Which entrepreneurial activity is this?",
+   "options": [
+    "Consumer-to-consumer trading",
+    "A public sector procurement exercise",
+    "Intrapreneurship within an existing organisation",
+    "A joint venture between unrelated businesses"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No consumers are selling or exchanging goods with one another here.",
+    "1": "The example describes internal process improvement, not government purchasing.",
+    "2": "She is developing an improvement inside an organisation that already employs her.",
+    "3": "A joint venture requires cooperating separate parties, which this workplace example does not show."
+   },
+   "solution": {
+    "text": "She is developing an improvement inside an organisation that already employs her.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A graduate starts a phone-repair service after struggling to find paid work. What best explains the venture’s initial motivation?",
+   "options": [
+    "Necessity-based entrepreneurship",
+    "A corporate acquisition strategy",
+    "A planned merger between two established corporations",
+    "A guaranteed high-growth opportunity"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Limited employment alternatives can motivate a person to create a livelihood through self-employment.",
+    "1": "No existing company is being purchased in this example.",
+    "2": "A corporate merger is an acquisition or strategy event, not the founder’s reason for starting a venture.",
+    "3": "The scenario gives no evidence of unusually strong market growth or guaranteed demand."
+   },
+   "solution": {
+    "text": "Limited employment alternatives can motivate a person to create a livelihood through self-employment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A trader sees that market women spend hours tracking orders by hand and proposes a simple shared order service. What is she acting on?",
+   "options": [
+    "A market with no possible competitors",
+    "A guaranteed source of profit",
+    "A production process selected without customer information",
+    "An opportunity identified through a customer problem"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The scenario says nothing about whether competing services exist.",
+    "1": "A problem can suggest opportunity, but it cannot guarantee commercial success.",
+    "2": "A production choice without customer evidence is not an opportunity grounded in a market problem.",
+    "3": "A recurring customer difficulty may point to a useful service if testing confirms demand."
+   },
+   "solution": {
+    "text": "A recurring customer difficulty may point to a useful service if testing confirms demand.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "Before buying equipment for a new delivery service, an entrepreneur compares likely demand, cost, and possible losses. What does this show?",
+   "options": [
+    "Borrow as much as possible because all ventures succeed",
+    "Informed risk-taking",
+    "Risk avoidance at every cost",
+    "Certainty about future income"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Borrowing without evaluating uncertainty ignores the possibility of losses and market failure.",
+    "1": "Considering evidence and possible downside helps make uncertainty more manageable.",
+    "2": "The founder is proceeding after assessment rather than refusing every uncertain choice.",
+    "3": "Estimating outcomes cannot make future demand certain, so risk remains despite careful planning."
+   },
+   "solution": {
+    "text": "Considering evidence and possible downside helps make uncertainty more manageable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A company replaces paper receipts with a tested digital receipt system that reduces customer waiting. Which feature makes this innovation?",
+   "options": [
+    "A new approach is applied to create practical value",
+    "An existing process is renamed without changing it",
+    "A product is copied without adapting it",
+    "A visual rebrand with no change to customer value"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The company put a changed process into use and reports a customer benefit.",
+    "1": "The described process changes how receipts are delivered, not merely its name.",
+    "2": "The scenario describes an applied improvement rather than simple copying.",
+    "3": "Changing a name or appearance alone does not create practical value for users."
+   },
+   "solution": {
+    "text": "The company put a changed process into use and reports a customer benefit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A mobile payment service makes cash-only ticket booths less common. Which economic idea does this illustrate?",
+   "options": [
+    "Creative destruction",
+    "A business partnership",
+    "Economies of scale",
+    "Price discrimination"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A new service can displace older ways of serving the same customer need.",
+    "1": "The prompt describes market change, not an agreement between owners.",
+    "2": "Scale economies concern lower unit cost, not a new service displacing old business practices.",
+    "3": "Nothing indicates that different buyers are charged different prices."
+   },
+   "solution": {
+    "text": "A new service can displace older ways of serving the same customer need.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A maker of school bags explains that its product is lightweight, repairable, and designed for daily bus travel. What has the maker clarified?",
+   "options": [
+    "The location of every competitor",
+    "The legal form of ownership",
+    "The value proposition for a defined customer need",
+    "The firm’s complete annual budget"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The statement contains no competitor locations or market map.",
+    "1": "The maker has described product value rather than ownership arrangements.",
+    "2": "The statement identifies practical benefits relevant to how intended buyers use the bags.",
+    "3": "No income, expense, or financial forecast appears in the description."
+   },
+   "solution": {
+    "text": "The statement identifies practical benefits relevant to how intended buyers use the bags.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A tutoring start-up has little time for promotion. Which group is the clearest initial target market?",
+   "options": [
+    "All people who have ever attended school",
+    "Any organisation regardless of its learning needs",
+    "First-year students in two nearby departments who need introductory maths support",
+    "Everyone who might someday consider learning mathematics"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Past schooling does not show current interest in this tutoring service.",
+    "1": "Organisations with unrelated needs are not a coherent initial customer segment.",
+    "2": "This group is specific by location, study stage, subject, and likely need.",
+    "3": "An audience that broad gives little guidance about immediate needs or reachable buyers."
+   },
+   "solution": {
+    "text": "This group is specific by location, study stage, subject, and likely need.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A founder wants to sell rechargeable study lamps. Which research question would best help test demand?",
+   "options": [
+    "How do students currently study during outages, and what would they pay for a lamp?",
+    "How can the founder avoid speaking with possible buyers?",
+    "Which logo colour does the founder personally like most?",
+    "What colour should the founder paint the office?"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The question investigates current behaviour and willingness to pay among intended users.",
+    "1": "Avoiding buyers leaves the central demand assumptions untested.",
+    "2": "Founder preference does not show whether customers need or value the product.",
+    "3": "Office décor does not test student’s current study problem or willingness to pay."
+   },
+   "solution": {
+    "text": "The question investigates current behaviour and willingness to pay among intended users.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A student surveys 40 traders herself about how they receive supplier orders. What kind of data is she collecting?",
+   "options": [
+    "A published index number",
+    "Secondary data",
+    "A population parameter",
+    "Primary data"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An index number summarises relative change and is not these interview responses.",
+    "1": "Secondary data were collected previously or by another party for another purpose.",
+    "2": "A parameter is a numerical characteristic of a population, not a response source.",
+    "3": "She is obtaining responses directly for the investigation she is conducting."
+   },
+   "solution": {
+    "text": "She is obtaining responses directly for the investigation she is conducting.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A founder reads an existing industry report on online grocery buying before interviewing local households. What kind of source is the report?",
+   "options": [
+    "A revenue stream",
+    "Secondary research",
+    "A forecast the founder created before research",
+    "Primary research"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "The report is not a method through which the venture earns income.",
+    "1": "The report already exists and was not collected directly for this founder’s study.",
+    "2": "A founder’s forecast is original analysis, not an existing report produced by another source.",
+    "3": "The founder’s later household interviews would be primary research instead."
+   },
+   "solution": {
+    "text": "The report already exists and was not collected directly for this founder’s study.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A team is unsure whether students will use a low-data budgeting app. What is a sensible minimum viable product test?",
+   "options": [
+    "Buy advertising nationwide before showing a prototype",
+    "Claim that the app is proven because friends praised its idea",
+    "Build every planned feature before inviting any user",
+    "Offer a simple working budget tracker to a small group and observe use"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Large-scale promotion commits resources before testing whether users will adopt the product.",
+    "1": "Praise for an idea is weaker evidence than observed use and feedback.",
+    "2": "Building all features first delays learning and increases the cost of a wrong assumption.",
+    "3": "A simple usable version can test important assumptions with real users at limited cost."
+   },
+   "solution": {
+    "text": "A simple usable version can test important assumptions with real users at limited cost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "Users repeatedly abandon a prototype because registration asks for unnecessary details. What should the team learn from this test?",
+   "options": [
+    "Reconsider the registration assumptions and remove avoidable friction",
+    "Add more questions to make the form seem serious",
+    "Conclude that every digital service will fail",
+    "Ignore the feedback because the prototype is already built"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Observed abandonment points to a testable design problem in the current registration flow.",
+    "1": "Adding questions would likely increase the friction users already reported.",
+    "2": "One prototype test cannot establish that all digital services are unwanted.",
+    "3": "The purpose of a test is to learn, even after work has been done."
+   },
+   "solution": {
+    "text": "Observed abandonment points to a testable design problem in the current registration flow.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A cooperative buys grain from members, processes it, and sells packaged flour. Which description best captures its business model?",
+   "options": [
+    "How it creates value for buyers and brings in income",
+    "A list of every social media comment",
+    "A list of the owner’s favourite business books",
+    "The founder’s personal biography"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The model explains the value created and how sales or other income support operations.",
+    "1": "Comments may inform decisions but do not define the operating model.",
+    "2": "Personal reading preferences do not explain how the firm creates and captures customer value.",
+    "3": "A biography does not describe the venture’s customer offer or revenue logic."
+   },
+   "solution": {
+    "text": "The model explains the value created and how sales or other income support operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A software service charges subscribers monthly for access to its scheduling tool. What is this payment method in its model?",
+   "options": [
+    "A one-time capital purchase",
+    "A customer acquisition cost",
+    "A recurring revenue stream",
+    "A fixed asset"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Buying equipment is an asset investment, not recurring income from monthly subscriptions.",
+    "1": "The payment comes from customers rather than being an expense to attract them.",
+    "2": "Monthly subscription payments are a repeated way the service earns income.",
+    "3": "An asset is a resource owned or controlled, not the subscription income method."
+   },
+   "solution": {
+    "text": "Monthly subscription payments are a repeated way the service earns income.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A bakery pays for flour, wages, and electricity to produce orders. How should these be treated in a basic plan?",
+   "options": [
+    "As evidence that demand is guaranteed",
+    "As a target market definition",
+    "As guaranteed profit that needs no tracking",
+    "As operating costs that require estimation"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Paying costs does not establish that enough customers will buy.",
+    "1": "The items are expenses, not a description of intended buyers.",
+    "2": "Expenses reduce available funds and should be estimated rather than treated as proof of demand.",
+    "3": "These resources and services require spending to operate and fulfil orders."
+   },
+   "solution": {
+    "text": "These resources and services require spending to operate and fulfil orders.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A founder’s plan says only, “We will become successful soon.” How could the objective be improved?",
+   "options": [
+    "Keep the statement broad so it cannot be evaluated",
+    "Set a specific, measurable milestone with a time frame",
+    "Describe success as an attitude with no deadline",
+    "Change the target whenever progress is reviewed"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An uncheckable statement gives little direction or basis for learning.",
+    "1": "A clear milestone and time frame let the team guide and assess its work.",
+    "2": "An unmeasurable aspiration gives no way to assess progress or completion.",
+    "3": "Moving targets prevent meaningful comparison with actual progress."
+   },
+   "solution": {
+    "text": "A clear milestone and time frame let the team guide and assess its work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "Two friends agree to own and operate a printing shop together. Which ownership arrangement are they forming?",
+   "options": [
+    "A customer relationship",
+    "An employment contract",
+    "A partnership",
+    "A loan agreement"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The prompt describes ownership and operation, not a buyer purchasing a service.",
+    "1": "Neither person is described as an employee working for an owner.",
+    "2": "They are two owners agreeing to conduct the business together.",
+    "3": "No lender or borrowed funds are mentioned, so this is not a financing arrangement."
+   },
+   "solution": {
+    "text": "They are two owners agreeing to conduct the business together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "Two partners both assume the other will manage supplier payments, and invoices are missed. What would have helped prevent this?",
+   "options": [
+    "Assuming both partners will infer the same tasks",
+    "Allowing duties to change without telling each other",
+    "Avoiding any discussion of roles",
+    "Agreeing on responsibilities and decision processes early"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Unstated expectations can leave essential financial responsibilities unattended.",
+    "1": "Uncommunicated changes make accountability and supplier-payment tracking harder to maintain.",
+    "2": "Silence about roles leaves the same uncertainty that caused missed invoices.",
+    "3": "Clear responsibility for supplier payments reduces gaps and confusion between owners."
+   },
+   "solution": {
+    "text": "Clear responsibility for supplier payments reduces gaps and confusion between owners.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A local farm and a food processor jointly develop a new packaged product while remaining separate organisations. What arrangement fits?",
+   "options": [
+    "A sole proprietorship",
+    "A joint venture",
+    "A franchise agreement with a national brand",
+    "A customer refund"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A sole proprietorship has one owner rather than two separate organisations collaborating.",
+    "1": "Separate parties are cooperating on a specific shared business undertaking.",
+    "2": "A franchise is a licensing arrangement and is not the described collaboration between separate organisations.",
+    "3": "No cancelled purchase or repayment is described in this joint product-development example."
+   },
+   "solution": {
+    "text": "Separate parties are cooperating on a specific shared business undertaking.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A new tailor meets fabric suppliers and other designers to learn about reliable materials and referrals. What is the main value of this activity?",
+   "options": [
+    "Avoiding contact with customers and suppliers",
+    "Using networking only to avoid selling to customers",
+    "Collecting names without a business purpose",
+    "Building relationships that support learning and cooperation"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The example explicitly involves interacting with suppliers and designers.",
+    "1": "Avoiding customers prevents learning about demand and does not capture the cooperative value of relationships.",
+    "2": "The tailor is seeking relevant information and referrals, not contacts for their own sake.",
+    "3": "Useful professional relationships can provide information, referrals, and opportunities to work together."
+   },
+   "solution": {
+    "text": "Useful professional relationships can provide information, referrals, and opportunities to work together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "A delivery company and a retailer coordinate order data so customers receive clearer updates. What does this cooperation illustrate?",
+   "options": [
+    "A consumer complaint",
+    "A market survey",
+    "A sole-owner structure",
+    "A business alliance"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No dissatisfied customer or complaint process is involved.",
+    "1": "They are coordinating operations rather than collecting research responses.",
+    "2": "Two organisations are participating, so this is not sole ownership.",
+    "3": "Separate businesses are cooperating to improve a shared part of customer service."
+   },
+   "solution": {
+    "text": "Separate businesses are cooperating to improve a shared part of customer service.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "Before opening a food-processing business, an owner checks which formal registrations and permissions apply. Why is this prudent?",
+   "options": [
+    "Requirements can apply and should be understood before trading",
+    "Registration alone proves the product is safe",
+    "Every business faces identical requirements in every location",
+    "Assume registration makes the business exempt from product standards"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Checking applicable obligations helps the venture plan lawful and responsible operations.",
+    "1": "Registration does not replace product safety practices or relevant approvals.",
+    "2": "Requirements can depend on the activity, location, and applicable rules.",
+    "3": "Registration does not automatically remove safety, licensing, or operating obligations."
+   },
+   "solution": {
+    "text": "Checking applicable obligations helps the venture plan lawful and responsible operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "A designer wants to use another company’s protected logo on her packaging. What should she do first?",
+   "options": [
+    "Check the rights and obtain permission if required",
+    "Assume every popular logo is free to use",
+    "Use it because the business is still small",
+    "Copy it and remove the logo’s registered colour"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A protected identifier may require permission or a licence before commercial use.",
+    "1": "Popularity does not remove another owner’s rights or grant a commercial-use licence.",
+    "2": "Small businesses are not automatically exempt from intellectual-property obligations.",
+    "3": "Changing a colour does not necessarily remove intellectual-property rights or permission requirements."
+   },
+   "solution": {
+    "text": "A protected identifier may require permission or a licence before commercial use.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A customer orders and pays for a phone accessory through a seller’s website. What kind of commercial activity is this?",
+   "options": [
+    "A business merger",
+    "A physical inventory count",
+    "E-commerce",
+    "A cash-only transaction"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A customer purchase does not combine two businesses.",
+    "1": "No stock-counting activity is described; the customer is buying through a website instead.",
+    "2": "The purchase is conducted through an electronic network.",
+    "3": "The customer pays online, so the example is not cash-only."
+   },
+   "solution": {
+    "text": "The purchase is conducted through an electronic network.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A Nigerian online shop sells a school bag directly to a student buying for personal use. Which model is this?",
+   "options": [
+    "B2C",
+    "B2B",
+    "C2C",
+    "A university buys bags in bulk for resale"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A business is selling directly to an individual consumer.",
+    "1": "B2B requires both transaction parties to be businesses.",
+    "2": "C2C describes two consumers trading, whereas this transaction has a business seller.",
+    "3": "A university purchasing for institutional use is a business or organisation buyer, not B2C."
+   },
+   "solution": {
+    "text": "A business is selling directly to an individual consumer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A student lists a used calculator on a platform and another student buys it. Which transaction model applies?",
+   "options": [
+    "C2C",
+    "C2B",
+    "B2B",
+    "A platform sells new calculators directly to schools"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Both seller and buyer are consumers in this example.",
+    "1": "The student is selling to another consumer, not offering work to a firm.",
+    "2": "Neither participant is a business, which rules out a business-to-business transaction here.",
+    "3": "That is an organisation-to-organisation sale rather than a consumer-to-consumer resale."
+   },
+   "solution": {
+    "text": "Both seller and buyer are consumers in this example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A wholesaler sells cartons of bottled water to a supermarket through an online portal. Which model is this?",
+   "options": [
+    "A student sells a used water bottle to a friend",
+    "C2C",
+    "B2B",
+    "B2C"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An individual resale between consumers is C2C rather than a wholesale business sale.",
+    "1": "Neither party is acting as a private consumer here.",
+    "2": "Both the wholesaler and supermarket are businesses in this transaction.",
+    "3": "The buyer is a retailer, not an individual consumer."
+   },
+   "solution": {
+    "text": "Both the wholesaler and supermarket are businesses in this transaction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A new shop uses local radio and a referral offer to bring in first-time buyers. What business activity is it pursuing?",
+   "options": [
+    "Customer acquisition",
+    "Supplier networking",
+    "Reducing staff turnover among current employees",
+    "Customer retention"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The activity is intended to attract people who have not bought before.",
+    "1": "The promotion targets buyers rather than supplier relationships.",
+    "2": "Staff retention concerns employees, while acquisition brings new customers to the business.",
+    "3": "Retention focuses on encouraging existing customers to continue buying."
+   },
+   "solution": {
+    "text": "The activity is intended to attract people who have not bought before.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A first seller of solar lanterns enters a rural market, but later sellers improve reliability and service. What does this show about early entry?",
+   "options": [
+    "Later competitors cannot improve an existing product",
+    "Early entry can help, but it does not guarantee lasting success",
+    "Being first removes the need to understand buyers",
+    "First entry guarantees customers will never switch"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Competitors can improve products or delivery and attract dissatisfied buyers.",
+    "1": "An early position may create benefits, yet buyers still judge value and service.",
+    "2": "Customer needs remain important even for the first entrant.",
+    "3": "Later entrants can compete through improved reliability, service, or value."
+   },
+   "solution": {
+    "text": "An early position may create benefits, yet buyers still judge value and service.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A small design team works from different towns and uses shared online tools for meetings and files. Which arrangement supports this work?",
+   "options": [
+    "A physical franchise",
+    "A joint venture",
+    "A virtual office",
+    "A pop-up stall that must operate in one fixed location"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A franchise concerns a business format or brand arrangement, not remote coordination itself.",
+    "1": "A joint venture involves cooperating parties pursuing a business undertaking.",
+    "2": "Digital communication tools let staff coordinate work without one shared office building.",
+    "3": "A single physical stall does not provide the remote, digitally connected workspace described."
+   },
+   "solution": {
+    "text": "Digital communication tools let staff coordinate work without one shared office building.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A shop starts taking orders through social media but shares customer phone numbers in a public group. What should the owner change?",
+   "options": [
+    "Limit access to customer details and use them only for stated business needs",
+    "Collect even more personal details before fulfilling each order",
+    "Post the numbers again so buyers can verify the list",
+    "Keep no record of orders or consent"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Restricting personal data to necessary uses reduces privacy exposure for customers.",
+    "1": "Unneeded collection increases risk without improving order fulfilment.",
+    "2": "Publicly reposting contact details exposes customers to unwanted contact.",
+    "3": "Accurate private records can support fulfilment while respecting data protection duties."
+   },
+   "solution": {
+    "text": "Restricting personal data to necessary uses reduces privacy exposure for customers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "A founder wants to build a venture that earns income while improving access to clean water in a community. Which description fits best?",
+   "options": [
+    "A grant application that guarantees impact",
+    "A one-time charity gift without an organised trading activity",
+    "A venture that must avoid all revenue",
+    "A social enterprise pursuing a social purpose through organised activity"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Funding approval alone cannot guarantee meaningful social outcomes.",
+    "1": "A donation may support a cause but does not describe a venture earning revenue through organised activity.",
+    "2": "Revenue can support a social enterprise’s continued operations and services.",
+    "3": "A social enterprise combines an organised activity with a stated social purpose."
+   },
+   "solution": {
+    "text": "A social enterprise combines an organised activity with a stated social purpose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "A food processor considers water use, worker conditions, and long-term operating costs before expanding. What kind of planning is this?",
+   "options": [
+    "Increase output while ignoring worker and environmental effects",
+    "Sustainable entrepreneurship",
+    "A fixed-asset inventory",
+    "Purely short-term sales planning"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ignoring broader consequences is not sustainable planning across social, environmental, and financial concerns.",
+    "1": "The founder is weighing longer-term economic, social, and environmental effects together.",
+    "2": "The decision considers impacts and costs, not only a list of assets.",
+    "3": "The scenario explicitly considers effects beyond the next sale."
+   },
+   "solution": {
+    "text": "The founder is weighing longer-term economic, social, and environmental effects together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A delivery app works well in central Abuja but often fails where network coverage and addresses differ. What should its founders do?",
+   "options": [
+    "Assume all Nigerian communities have identical needs",
+    "Adapt the service after studying local infrastructure and customer conditions",
+    "Copy the same launch plan without testing",
+    "Blame users for not following the original design"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Infrastructure and customer circumstances vary across communities, so founders need local testing.",
+    "1": "Local conditions can affect access, addresses, and how customers use a service.",
+    "2": "Repeating an untested plan ignores the problems already observed.",
+    "3": "The app’s design may not fit the setting, so user blame misses useful evidence."
+   },
+   "solution": {
+    "text": "Local conditions can affect access, addresses, and how customers use a service.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A start-up receives coaching, workspace, and introductions to possible suppliers through a structured support programme. What is this programme likely providing?",
+   "options": [
+    "A product warranty for customers",
+    "Business incubation support",
+    "A customer refund service",
+    "A market monopoly"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Warranties cover product remedies; an incubator provides structured venture development support.",
+    "1": "Incubators commonly support early ventures with guidance, resources, or networks.",
+    "2": "No buyer is returning a purchase or requesting repayment.",
+    "3": "The listed services do not create exclusive control of a market."
+   },
+   "solution": {
+    "text": "Incubators commonly support early ventures with guidance, resources, or networks.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A founder asks an experienced operator to review a launch plan and point out overlooked risks. What role is the operator playing?",
+   "options": [
+    "A supplier competing for the same customers",
+    "Distributor",
+    "Competitor",
+    "Mentor"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A competitor seeks the same market rather than advising the founder on risks.",
+    "1": "A distributor moves or sells products through a supply channel.",
+    "2": "The operator is advising the founder rather than competing for buyers.",
+    "3": "A mentor offers guidance and questions based on experience."
+   },
+   "solution": {
+    "text": "A mentor offers guidance and questions based on experience.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A caterer starts with personal savings, rents equipment by the day, and reinvests early sales. Which funding approach is shown?",
+   "options": [
+    "A guaranteed bank grant",
+    "A franchise purchase",
+    "Bootstrapping",
+    "A public listing"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The money comes from savings and sales, not a confirmed grant.",
+    "1": "The scenario does not describe purchasing another firm’s branded format.",
+    "2": "The founder is building with limited resources and money generated internally.",
+    "3": "No shares are being offered to public investors."
+   },
+   "solution": {
+    "text": "The founder is building with limited resources and money generated internally.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A shop owner records daily sales, supplier invoices, and cash withdrawals. Why are these records useful?",
+   "options": [
+    "They help track transactions and understand business performance",
+    "They eliminate the need to prepare a forecast",
+    "They remove the need to monitor cash",
+    "They ensure no surprise expense can occur"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Transaction records help the owner see income, expenses, and patterns over time.",
+    "1": "Records provide evidence for forecasting but cannot guarantee that future estimates are unnecessary.",
+    "2": "Cash monitoring is one reason to keep records, not something records replace.",
+    "3": "Records reveal expenses but cannot prevent every unexpected event."
+   },
+   "solution": {
+    "text": "Transaction records help the owner see income, expenses, and patterns over time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A wholesaler records a sale today, but the retailer will pay in thirty days. What should the wholesaler monitor closely?",
+   "options": [
+    "Only the total number of invoices issued",
+    "When cash is expected and when bills are due",
+    "The colour of the invoice paper",
+    "Only the number of social media followers"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Invoice counts do not show the timing of incoming cash and upcoming payment obligations.",
+    "1": "Timing receipts against obligations helps the business manage available cash.",
+    "2": "Paper colour has no meaningful effect on payment timing.",
+    "3": "Follower counts do not show whether funds will arrive before bills fall due."
+   },
+   "solution": {
+    "text": "Timing receipts against obligations helps the business manage available cash.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A business reports sales above its costs but cannot pay rent this week because customers have not settled invoices. What explains this?",
+   "options": [
+    "Delayed payment means the business made no sale",
+    "Revenue and cash always arrive on the sale date",
+    "Profit and cash availability occur on different timing schedules",
+    "Costs disappear when a sale is recorded"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The sale can be real while payment is still outstanding.",
+    "1": "Credit sales can be recognised before cash is collected, creating a short-term liquidity gap.",
+    "2": "Recorded profit can precede cash receipt, leaving a short-term liquidity gap.",
+    "3": "Expenses remain obligations even after a sale is recorded."
+   },
+   "solution": {
+    "text": "Recorded profit can precede cash receipt, leaving a short-term liquidity gap.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A shop pays the same monthly rent whether it sells 100 or 200 exercise books. How is rent treated in this simple analysis?",
+   "options": [
+    "A fixed cost",
+    "A revenue stream",
+    "A cost that rises with every additional book printed",
+    "A variable cost per book"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The rent amount is not changing directly with each book sold in this example.",
+    "1": "Rent is an expense paid by the shop, not income it receives.",
+    "2": "Monthly rent generally stays fixed over the relevant output range, unlike a per-unit variable cost.",
+    "3": "A variable cost rises or falls with activity or units produced."
+   },
+   "solution": {
+    "text": "The rent amount is not changing directly with each book sold in this example.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A bakery buys more flour when it produces more loaves. How should flour spending usually be classified?",
+   "options": [
+    "An ownership share",
+    "A fixed cost unrelated to output",
+    "A variable cost",
+    "A customer retention measure"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Buying flour does not change who owns the bakery.",
+    "1": "The example links flour purchases to how many loaves are made.",
+    "2": "Flour use changes with production volume, so the related cost varies with output.",
+    "3": "Ingredient spending does not measure whether existing customers return."
+   },
+   "solution": {
+    "text": "Flour use changes with production volume, so the related cost varies with output.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A student estimates the sales needed for a campus printing kiosk to cover its relevant costs. What is she estimating?",
+   "options": [
+    "The number of competitors in the market",
+    "A customer lifetime value",
+    "The break-even point",
+    "A network alliance"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Competitor counts do not calculate when revenue covers the venture’s relevant costs.",
+    "1": "Customer lifetime value estimates value over a customer relationship.",
+    "2": "Break-even analysis identifies the activity level at which revenue covers relevant costs.",
+    "3": "An alliance is cooperation between organisations, not a sales threshold."
+   },
+   "solution": {
+    "text": "Break-even analysis identifies the activity level at which revenue covers relevant costs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A tailor tests one sample uniform with students before ordering cloth for a full class set. Why is this useful?",
+   "options": [
+    "A prototype removes all production costs",
+    "A prototype can reveal design issues before wider production",
+    "A promise that no quality problems can occur",
+    "Testing means later quality checks are unnecessary"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Creating and testing a sample still uses time and resources.",
+    "1": "A sample lets intended users respond before the tailor commits to larger production.",
+    "2": "A sample can expose defects but cannot guarantee that every future unit will be fault-free.",
+    "3": "Later production still needs quality control and reliable delivery."
+   },
+   "solution": {
+    "text": "A sample lets intended users respond before the tailor commits to larger production.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A seller offers two price points to comparable customer groups and records their responses. What is the seller learning?",
+   "options": [
+    "How to eliminate all business risk",
+    "Whether accounting records are legally required",
+    "Whether customers prefer a specific business name",
+    "How customers respond to different proposed prices"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Testing reduces uncertainty but cannot eliminate every risk.",
+    "1": "A price test does not answer legal bookkeeping requirements.",
+    "2": "Name preference does not test how willingness to pay changes across proposed price levels.",
+    "3": "Comparing responses can provide evidence about willingness to buy at each price."
+   },
+   "solution": {
+    "text": "Comparing responses can provide evidence about willingness to buy at each price.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A new laundry service learns that nearby competitors offer same-day pickup but poor status updates. How can this information help?",
+   "options": [
+    "It guarantees the new service will dominate",
+    "It reveals alternatives and a possible service gap to investigate",
+    "It makes customer interviews unnecessary",
+    "A guarantee that the start-up has no competitors"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A service gap is a possibility, not proof of future market leadership.",
+    "1": "Competitor information can show what buyers already have and where service may be weak.",
+    "2": "Customers can explain whether the observed gap matters to them.",
+    "3": "Competitor research identifies alternatives and gaps; it cannot guarantee market dominance."
+   },
+   "solution": {
+    "text": "Competitor information can show what buyers already have and where service may be weak.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A phone-repair shop earns repeat business because it gives clear estimates and returns devices when promised. What may be its competitive advantage?",
+   "options": [
+    "A high rent bill that competitors also pay",
+    "Reliable service that matters to customers",
+    "A claim of superiority without customer benefit",
+    "A permanent ban on other repair shops"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Rent is a cost, not a customer-valued reason to choose this repair shop.",
+    "1": "Trustworthy estimates and delivery can distinguish the shop in a way buyers value.",
+    "2": "An unsupported claim does not show a meaningful customer benefit.",
+    "3": "No legal restriction on other shops is described."
+   },
+   "solution": {
+    "text": "Trustworthy estimates and delivery can distinguish the shop in a way buyers value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "An online seller advertises a power bank as lasting “all day” despite having no test results. What should ethical marketing require?",
+   "options": [
+    "Keep the claim because stronger wording gets attention",
+    "Use claims that the seller can support and explain clearly",
+    "Hide uncertainty in small print after payment",
+    "Copy a competitor’s claim without checking it"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Attention does not justify promising performance without evidence.",
+    "1": "Accurate, supportable claims let buyers make informed decisions about the product.",
+    "2": "Disclosing limitations only after payment prevents informed choice before purchase.",
+    "3": "A competitor’s statement is not evidence that the claim is true."
+   },
+   "solution": {
+    "text": "Accurate, supportable claims let buyers make informed decisions about the product.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "Several customers complain that a delivery service gives no notice when riders are delayed. What is a useful response?",
+   "options": [
+    "Review the complaints for a recurring service gap and improve updates",
+    "Assume every complainant is dishonest",
+    "Promise delivery times that cannot be met",
+    "Send a discount without checking the cause"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Repeated complaints can identify a process problem worth investigating and correcting.",
+    "1": "Dismissing every report prevents the business from learning about real failures.",
+    "2": "Unsupported promises can create more disappointment and weaken trust.",
+    "3": "A discount may not solve missing communication about delays and can obscure the service problem."
+   },
+   "solution": {
+    "text": "Repeated complaints can identify a process problem worth investigating and correcting.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A founder is unsure whether students will pay for a second-hand textbook delivery service. What is the most sensible next move?",
+   "options": [
+    "Use a national campaign as the first demand test",
+    "Treat one friend’s praise as proof of broad demand",
+    "Run a small test and compare stated interest with actual behaviour",
+    "Spend all available funds on a national launch"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A costly broad launch tests after major spending rather than with a limited experiment.",
+    "1": "One person’s opinion cannot represent a broad customer group.",
+    "2": "A limited test gathers evidence while reducing the cost of an untested assumption.",
+    "3": "A large launch commits resources before the demand question is answered."
+   },
+   "solution": {
+    "text": "A limited test gathers evidence while reducing the cost of an untested assumption.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A first batch of reusable bottles sells poorly because the lids leak. What can the founder usefully take from the setback?",
+   "options": [
+    "Keep the same design because the first batch sold once",
+    "The next product will certainly fail too",
+    "The product design and quality assumptions need review",
+    "The market must accept the unchanged design"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A single sale does not excuse a recurring defect that undermines customer value.",
+    "1": "One unsuccessful batch cannot predict every future product outcome.",
+    "2": "The observed defect gives concrete evidence about what needs redesign or testing.",
+    "3": "Buyers’ rejection is evidence to address, not a command to ignore."
+   },
+   "solution": {
+    "text": "The observed defect gives concrete evidence about what needs redesign or testing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "A bookshop sends existing buyers a useful reading list and lets them know when requested titles arrive. Which goal is this most likely supporting?",
+   "options": [
+    "Customer acquisition only",
+    "Market entry",
+    "Supplier registration",
+    "Customer retention"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The activity focuses on people who already bought, not only attracting new ones.",
+    "1": "The shop is serving existing customers rather than entering a market for the first time.",
+    "2": "The message concerns buyers rather than formalising suppliers.",
+    "3": "Helpful follow-up encourages current buyers to maintain a relationship with the shop."
+   },
+   "solution": {
+    "text": "Helpful follow-up encourages current buyers to maintain a relationship with the shop.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A food vendor gets many first-time orders from a campus event but few repeat purchases. Which next question best supports improvement?",
+   "options": [
+    "What part of the product or service failed to meet repeat buyers’ needs?",
+    "How can all customer feedback be removed?",
+    "Which new logo colour will guarantee loyalty?",
+    "Whether the vendor can avoid hearing from repeat buyers"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Understanding the experience can reveal reasons customers did not return.",
+    "1": "Removing feedback would hide evidence needed to improve service.",
+    "2": "A logo change cannot guarantee that customers will buy again.",
+    "3": "Avoiding feedback prevents diagnosis of product or service problems behind low retention."
+   },
+   "solution": {
+    "text": "Understanding the experience can reveal reasons customers did not return.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A cooperative is considering a loan to buy processing equipment. Which comparison should members make before deciding?",
+   "options": [
+    "Choose the largest loan because it buys more equipment",
+    "How many unrelated products other firms sell",
+    "Expected added capacity and income against repayment costs and risks",
+    "Whether the lender is popular on social media"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A larger loan raises repayment obligations and risk, so members should compare benefits and costs.",
+    "1": "Unrelated products do not inform this equipment-financing decision.",
+    "2": "The investment should be judged against expected benefits, obligations, and uncertainty.",
+    "3": "Online popularity does not show whether repayment terms fit the cooperative."
+   },
+   "solution": {
+    "text": "The investment should be judged against expected benefits, obligations, and uncertainty.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "A women-led food business wants to grow but has limited access to equipment finance and distribution contacts. Which response is most useful?",
+   "options": [
+    "Stop learning about customers until funding arrives",
+    "Accept funding terms without reviewing restrictions",
+    "Identify relevant support institutions and networks, then assess their terms",
+    "Assume no support can ever be available"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Customer learning can continue even while financing options are explored.",
+    "1": "Support may impose conditions; assessing the terms protects the venture from unsuitable obligations.",
+    "2": "Relevant support networks may offer resources or connections, but terms need evaluation.",
+    "3": "The scenario identifies barriers, not proof that support is impossible."
+   },
+   "solution": {
+    "text": "Relevant support networks may offer resources or connections, but terms need evaluation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A shop sells through a website and a physical kiosk but gives different prices and return information on each channel. What should it improve?",
+   "options": [
+    "Hide the return policy until a dispute occurs",
+    "Treat each customer as unrelated to the business",
+    "Close every channel except the website",
+    "Coordinate customer information and policies across channels"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Late disclosure prevents customers from understanding terms before purchase.",
+    "1": "Recognising customer relationships can help provide coherent service.",
+    "2": "The problem is coordination, not evidence that the physical kiosk should close.",
+    "3": "Consistent information reduces confusion for buyers moving between sales channels."
+   },
+   "solution": {
+    "text": "Consistent information reduces confusion for buyers moving between sales channels.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "An online seller’s ordering system goes offline during a busy period. What planning would best support continuity?",
+   "options": [
+    "Wait until customers complain before considering recovery",
+    "Assume outages can never happen",
+    "Prepare backup procedures and a way to restore essential operations",
+    "Rely on the same unavailable system during an outage"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Waiting until harm occurs delays a response to an avoidable operational risk.",
+    "1": "Systems can fail, so assuming perfect availability leaves the business unprepared.",
+    "2": "A continuity plan helps the venture maintain or restore important work during disruption.",
+    "3": "A single failed system cannot preserve essential operations without backups or recovery steps."
+   },
+   "solution": {
+    "text": "A continuity plan helps the venture maintain or restore important work during disruption.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "A founder keeps changing the product after every individual comment, even when comments conflict. What should guide the next revision?",
+   "options": [
+    "Select the most recent comment as the only evidence",
+    "Add every requested feature regardless of cost",
+    "Look for patterns across relevant users and test the strongest assumptions",
+    "Ignore all feedback and keep the first version"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "One comment may be atypical; repeated patterns and tested assumptions should guide product revisions.",
+    "1": "Unfiltered feature additions can increase cost without proving customer value.",
+    "2": "Patterns and focused tests help distinguish recurring needs from isolated preferences.",
+    "3": "The purpose of feedback is to inform decisions, not to be discarded wholesale."
+   },
+   "solution": {
+    "text": "Patterns and focused tests help distinguish recurring needs from isolated preferences.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "A founder tells investors that projected sales are certain even though no customers have tested the product. What is the main problem?",
+   "options": [
+    "Treat the projection as a confirmed sale",
+    "The statement proves the venture has a revenue stream",
+    "The founder has identified a customer segment",
+    "The claim presents an uncertain forecast as established evidence"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A forecast remains uncertain until customer evidence supports it; it is not realised revenue.",
+    "1": "A forecast does not itself show that customers are paying.",
+    "2": "The statement does not define a group of intended buyers.",
+    "3": "Untested projections are assumptions and should not be represented as guaranteed outcomes."
+   },
+   "solution": {
+    "text": "Untested projections are assumptions and should not be represented as guaranteed outcomes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "A student notices that nearby market traders struggle to receive orders reliably. Describe how the student could test whether a delivery service is a viable opportunity.",
+   "marks": 10,
+   "rubric": "The student should speak with traders to understand current ordering and delivery problems, then identify a focused customer group. They can study existing alternatives and estimate what buyers might pay. A simple pilot with a few traders can test order handling, timing, and costs. The student should compare observed use and feedback with the original assumptions, then revise the service before expanding.",
+   "solution": {
+    "text": "The student should speak with traders to understand current ordering and delivery problems, then identify a focused customer group. They can study existing alternatives and estimate what buyers might pay. A simple pilot with a few traders can test order handling, timing, and costs. The student should compare observed use and feedback with the original assumptions, then revise the service before expanding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Explain how a small venture can prepare a useful business plan without treating its forecasts as certain.",
+   "marks": 10,
+   "rubric": "A useful plan describes the customer problem, target buyers, value offered, operating approach, revenue sources, costs, and major risks. The founder should label estimates as assumptions, state how they were formed, and test them with market evidence. A plan can guide decisions and communicate the venture to partners, but it should be updated when customer behaviour or conditions differ from expectations.",
+   "solution": {
+    "text": "A useful plan describes the customer problem, target buyers, value offered, operating approach, revenue sources, costs, and major risks. The founder should label estimates as assumptions, state how they were formed, and test them with market evidence. A plan can guide decisions and communicate the venture to partners, but it should be updated when customer behaviour or conditions differ from expectations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Compare necessity-driven and opportunity-driven entrepreneurship and explain why both require evidence-based decisions.",
+   "marks": 10,
+   "rubric": "Necessity-driven entrepreneurship may begin because a person needs income and has limited alternatives. Opportunity-driven entrepreneurship begins from a perceived need or promising possibility. Neither motivation guarantees success. Both founders should understand customers, estimate resources and costs, test assumptions, and respond to evidence. Responsible decisions help limit avoidable harm and improve the chance that the venture offers useful value.",
+   "solution": {
+    "text": "Necessity-driven entrepreneurship may begin because a person needs income and has limited alternatives. Opportunity-driven entrepreneurship begins from a perceived need or promising possibility. Neither motivation guarantees success. Both founders should understand customers, estimate resources and costs, test assumptions, and respond to evidence. Responsible decisions help limit avoidable harm and improve the chance that the venture offers useful value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Describe two ways a venture can protect customer trust when selling online.",
+   "marks": 10,
+   "rubric": "A venture should describe products, prices, delivery timing, and return conditions accurately so customers can make informed choices. It should also protect personal and payment information by limiting collection, restricting access, and using suitable secure services. Clear order confirmation and prompt responses to problems can strengthen confidence. Trust depends on reliable conduct after payment as well as attractive advertising.",
+   "solution": {
+    "text": "A venture should describe products, prices, delivery timing, and return conditions accurately so customers can make informed choices. It should also protect personal and payment information by limiting collection, restricting access, and using suitable secure services. Clear order confirmation and prompt responses to problems can strengthen confidence. Trust depends on reliable conduct after payment as well as attractive advertising.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Explain why cash-flow planning matters even when a venture expects sales to exceed its costs.",
+   "marks": 10,
+   "rubric": "Sales may be recorded before customers pay, while rent, suppliers, and wages can be due sooner. Cash-flow planning tracks the timing of expected receipts and payments so the owner can identify shortfalls. It helps the venture follow up on invoices, plan purchases, and consider funding needs. Profitability and available cash are related but not identical measures.",
+   "solution": {
+    "text": "Sales may be recorded before customers pay, while rent, suppliers, and wages can be due sooner. Cash-flow planning tracks the timing of expected receipts and payments so the owner can identify shortfalls. It helps the venture follow up on invoices, plan purchases, and consider funding needs. Profitability and available cash are related but not identical measures.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ent-211-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "Discuss how customer feedback and competitor research can inform a venture’s competitive advantage.",
+   "marks": 10,
+   "rubric": "Customer feedback can show which benefits matter and where current service disappoints buyers. Competitor research helps identify alternatives and areas that may be underserved. A venture can use these findings to develop a meaningful strength, such as dependable delivery or a product suited to local needs. The proposed advantage should be tested with customers and supported by reliable operations.",
+   "solution": {
+    "text": "Customer feedback can show which benefits matter and where current service disappoints buyers. Competitor research helps identify alternatives and areas that may be underserved. A venture can use these findings to develop a meaningful strength, such as dependable delivery or a product suited to local needs. The proposed advantage should be tested with customers and supported by reliable operations.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

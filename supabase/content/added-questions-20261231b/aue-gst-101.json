@@ -1,0 +1,1413 @@
+{
+ "courseCode": "AUE-GST 101",
+ "questions": [
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A student knows the exact name of a book but not its shelf location. Which search should she try first?",
+   "options": [
+    "Ask a classmate to guess the shelf",
+    "Search the library catalogue by title",
+    "Search only by the book’s colour",
+    "Look up the publisher’s office hours in a campus directory"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A guess may not match the library’s organised call-number arrangement.",
+    "1": "A title search can retrieve the catalogue record with location and availability details.",
+    "2": "Cover colour is not a dependable catalogue search field.",
+    "3": "A directory locates people or offices but does not retrieve a book’s catalogue record."
+   },
+   "solution": {
+    "text": "A title search can retrieve the catalogue record with location and availability details.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A learner is gathering sources on rural maternal health but knows no authors yet. What search approach is most useful?",
+   "options": [
+    "Search by the book’s cover colour",
+    "Search only by a known author’s surname",
+    "Check only the circulation desk queue",
+    "Use subject terms and related keywords"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Cover design does not reliably identify scholarly sources on a topic.",
+    "1": "An author search helps only when the researcher already knows a relevant creator.",
+    "2": "The loan queue says nothing about the available research literature.",
+    "3": "Subject terms and keywords can retrieve works about the topic even without known authors."
+   },
+   "solution": {
+    "text": "Subject terms and keywords can retrieve works about the topic even without known authors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A catalogue record shows a call number and a status of “on loan.” What should the student infer?",
+   "options": [
+    "The call number states the book’s price",
+    "The item is definitely on the nearest table",
+    "The book is permanently missing from every library",
+    "The record identifies where the item belongs, but it is currently borrowed"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Call numbers organise resources rather than list purchase prices.",
+    "1": "An on-loan status means the item is not currently available on the shelf.",
+    "2": "An on-loan status means borrowed currently, not permanently lost or unavailable forever.",
+    "3": "A call number guides shelf placement, while the status indicates current circulation."
+   },
+   "solution": {
+    "text": "A call number guides shelf placement, while the status indicates current circulation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A student needs a concise explanation of “opportunity cost” before reading journal articles. Which resource is a sensible starting point?",
+   "options": [
+    "A blank laboratory notebook",
+    "A relevant dictionary or encyclopaedia entry",
+    "A subject bibliography listing only journal issue numbers",
+    "A list of classroom furniture"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A blank notebook contains no definition or reference information.",
+    "1": "Reference works provide concise explanations that can orient a reader to a term.",
+    "2": "A bibliography helps find sources but may not give a concise meaning for an unfamiliar term.",
+    "3": "Furniture inventories do not explain an economics concept."
+   },
+   "solution": {
+    "text": "Reference works provide concise explanations that can orient a reader to a term.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A researcher needs maps showing rainfall zones across Nigeria. Which reference source is most directly suited?",
+   "options": [
+    "A subject index of book titles",
+    "A dictionary",
+    "A bibliography",
+    "An atlas"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An index points to topics within a work and does not map geographic rainfall regions.",
+    "1": "A dictionary explains words rather than mapping rainfall patterns.",
+    "2": "A bibliography lists sources but does not supply the requested maps.",
+    "3": "An atlas collects maps and related geographic information for spatial questions."
+   },
+   "solution": {
+    "text": "An atlas collects maps and related geographic information for spatial questions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A student wants to locate every mention of a topic inside a large edited volume. Which feature should she check?",
+   "options": [
+    "The index",
+    "The author’s photograph",
+    "The table of contents",
+    "The book’s price label"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An index points readers to terms and topics within a longer work.",
+    "1": "A photograph does not provide a topic locator.",
+    "2": "Contents show chapters and headings, while an index locates topic mentions across the volume.",
+    "3": "The price label has no guide to where a subject appears."
+   },
+   "solution": {
+    "text": "An index points readers to terms and topics within a longer work.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A lecturer asks students to list sources used in an essay so readers can follow up. What is this list called?",
+   "options": [
+    "A bibliography or reference list",
+    "A cumulative frequency table",
+    "A call number",
+    "A circulation slip"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A bibliography records source details that help readers identify and consult works.",
+    "1": "A frequency table summarises data, not research materials.",
+    "2": "A call number locates a library item rather than listing cited sources.",
+    "3": "A circulation slip records borrowing activity instead of citations."
+   },
+   "solution": {
+    "text": "A bibliography records source details that help readers identify and consult works.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A student finds two articles on the same topic but wants to know whether one has undergone specialist review. What should she inspect?",
+   "options": [
+    "The article’s font size",
+    "The journal’s editorial and peer-review information",
+    "The student’s own first impression",
+    "The article’s file size"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Typography does not establish the article’s review process.",
+    "1": "Editorial policies can show whether specialists review submissions before publication.",
+    "2": "Personal impressions should not replace checking publication practices.",
+    "3": "File size does not reveal editorial review or how an article was evaluated."
+   },
+   "solution": {
+    "text": "Editorial policies can show whether specialists review submissions before publication.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A website gives a strong claim but names no author, evidence, or organisation. What is the best research response?",
+   "options": [
+    "Use it only because it agrees with a first guess",
+    "Copy the claim into notes so it counts as evidence",
+    "Check its origin and compare the claim with credible sources",
+    "Treat every online claim as verified"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Agreement with an initial belief is not a test of reliability.",
+    "1": "Repeating an unsupported assertion does not verify its origin or accuracy.",
+    "2": "Source origin and independent evidence help assess credibility and purpose.",
+    "3": "Online publication does not guarantee accuracy; check authorship and supporting evidence."
+   },
+   "solution": {
+    "text": "Source origin and independent evidence help assess credibility and purpose.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A student is writing about current public transport fares. Why should publication dates be checked carefully?",
+   "options": [
+    "Dates prove that an author is unbiased",
+    "New sources are always correct without review",
+    "Assume all older fare information is more reliable",
+    "Prices and policies can change, making older information outdated"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A date does not reveal every interest or bias.",
+    "1": "Recent publication does not remove the need to assess evidence.",
+    "2": "An older date cannot guarantee accuracy when fares and transport policies have changed.",
+    "3": "Time-sensitive facts may change, so a current source is often needed."
+   },
+   "solution": {
+    "text": "Time-sensitive facts may change, so a current source is often needed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A student uses a recording of a council meeting as direct evidence of what was said. How is that source classified for this study?",
+   "options": [
+    "A textbook chapter explaining the meeting after it occurred",
+    "A secondary source",
+    "A citation style",
+    "A primary source"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A later account is secondary evidence rather than the meeting recording itself.",
+    "1": "A secondary source would later interpret or analyse the meeting.",
+    "2": "Citation style governs formatting rather than source type.",
+    "3": "The recording directly documents the event being investigated."
+   },
+   "solution": {
+    "text": "The recording directly documents the event being investigated.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A review article compares results from several earlier studies. What kind of source is it for a question about those studies?",
+   "options": [
+    "A primary source",
+    "A raw observation",
+    "A secondary source",
+    "A call number"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "It is not the original study data or direct record of one event.",
+    "1": "The article interprets findings rather than presenting only raw observations.",
+    "2": "The review analyses and synthesises evidence produced in earlier research.",
+    "3": "A call number identifies a library location, not a source category."
+   },
+   "solution": {
+    "text": "The review analyses and synthesises evidence produced in earlier research.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A student copies three sentences from a website into an assignment but gives no citation. What academic problem has occurred?",
+   "options": [
+    "Peer review",
+    "Plagiarism",
+    "Paraphrasing",
+    "Accidental citation"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Peer review is an editorial process, not source copying.",
+    "1": "Uncredited copied wording presents another source’s language as the student’s own.",
+    "2": "Paraphrasing restates an idea in new wording and still requires citation.",
+    "3": "Using copied wording without attribution is plagiarism, even when the copying was not intended."
+   },
+   "solution": {
+    "text": "Uncredited copied wording presents another source’s language as the student’s own.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A student paraphrases a researcher’s idea accurately in new wording. What is still needed?",
+   "options": [
+    "A citation crediting the source",
+    "Quotation marks around every sentence",
+    "No source information at all",
+    "A different font and paragraph order"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Paraphrased ideas remain borrowed and should be attributed to their source.",
+    "1": "Quotation marks are for exact wording, not a genuine paraphrase.",
+    "2": "Without attribution, readers cannot trace the source of the idea.",
+    "3": "Changing formatting does not credit the source of a researcher’s idea."
+   },
+   "solution": {
+    "text": "Paraphrased ideas remain borrowed and should be attributed to their source.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A student plans to quote one sentence exactly from an article. Which practice is appropriate?",
+   "options": [
+    "Change one word and omit attribution",
+    "Use quotation marks and cite the source",
+    "Add the article title but no citation",
+    "Present it as the student’s original wording"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Changing a word does not make copied language original.",
+    "1": "Quotation marks identify exact borrowed wording and a citation credits its source.",
+    "2": "A title alone may not identify the source sufficiently or acknowledge the borrowing.",
+    "3": "Exact wording belongs to the source’s author and cannot be claimed as new."
+   },
+   "solution": {
+    "text": "Quotation marks identify exact borrowed wording and a citation credits its source.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A student keeps a note file with copied quotations, paraphrases, and personal thoughts all mixed together. What should she improve?",
+   "options": [
+    "Keep only screenshots without recording where they came from",
+    "Merge all notes into one paragraph before checking sources",
+    "Save every note under the same vague filename",
+    "Label quotations, paraphrases, and her own ideas separately"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Screenshots without source details do not support reliable attribution.",
+    "1": "Unmarked notes make copied language and original analysis difficult to distinguish.",
+    "2": "Vague names make materials hard to retrieve and compare.",
+    "3": "Clear labels reduce accidental copying and help the writer cite borrowed ideas accurately."
+   },
+   "solution": {
+    "text": "Clear labels reduce accidental copying and help the writer cite borrowed ideas accurately.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A student searches an academic database but gets thousands of results for “education.” What is a sensible adjustment?",
+   "options": [
+    "Search only for a broad word such as “learning”",
+    "Add a focused concept such as “teacher feedback”",
+    "Assume all records answer the assignment",
+    "Remove every meaningful term"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A broad term can return many records that do not address the specific assignment.",
+    "1": "A more specific concept narrows results toward the actual research question.",
+    "2": "A broad query will retrieve many records outside the assignment’s scope.",
+    "3": "Removing terms usually broadens rather than focuses a search."
+   },
+   "solution": {
+    "text": "A more specific concept narrows results toward the actual research question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A search for “maternal health AND Nigeria” returns only a small number of results. What change could broaden it?",
+   "options": [
+    "Use a longer exact phrase only",
+    "Try related terms with OR, such as “maternal care”",
+    "Exclude Nigeria using NOT",
+    "Add more required concepts with AND"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A longer exact phrase can miss records using different wording.",
+    "1": "OR can retrieve records using either related term and increase coverage.",
+    "2": "Excluding the country removes records central to the topic.",
+    "3": "More AND terms usually make the search narrower."
+   },
+   "solution": {
+    "text": "OR can retrieve records using either related term and increase coverage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A database search should return records containing both “student” and “wellbeing.” Which operator is usually appropriate?",
+   "options": [
+    "OR",
+    "AND",
+    "XOR",
+    "NOT"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "OR accepts either term and generally broadens the result set.",
+    "1": "AND narrows results by requiring both concepts in a record.",
+    "2": "XOR requires exactly one term and is not the standard operator for requiring both.",
+    "3": "NOT excludes a concept rather than requiring both."
+   },
+   "solution": {
+    "text": "AND narrows results by requiring both concepts in a record.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A researcher wants articles that use either “adolescent” or “teenager.” Which operator can include both word choices?",
+   "options": [
+    "OR",
+    "Equals",
+    "AND",
+    "NOT"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "OR retrieves records containing either related search term.",
+    "1": "Equals is not the usual Boolean operator for combining synonyms.",
+    "2": "AND requires both terms, whereas the search needs records containing either synonym.",
+    "3": "NOT removes a term rather than including alternatives."
+   },
+   "solution": {
+    "text": "OR retrieves records containing either related search term.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A search about “football” keeps returning American football results, but the student wants association football. What could help exclude the unwanted meaning?",
+   "options": [
+    "Use OR with “American”",
+    "Add OR with more unrelated sports",
+    "Use NOT with a carefully chosen unwanted term",
+    "Remove “football” from the search"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "OR broadens the search to records containing either term instead of excluding an unwanted meaning.",
+    "1": "More alternatives may broaden results instead of filtering the problem.",
+    "2": "NOT can exclude records containing a term linked to the unwanted meaning.",
+    "3": "Removing the core term would lose relevant association-football records too."
+   },
+   "solution": {
+    "text": "NOT can exclude records containing a term linked to the unwanted meaning.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A student needs the exact phrase “first-generation students” in database results. Which search form may help?",
+   "options": [
+    "Search only the word “students”",
+    "Separate the words with NOT",
+    "Put the phrase in quotation marks",
+    "Use a random author name"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A single broad word may retrieve many unrelated records.",
+    "1": "NOT would exclude a term rather than preserve the phrase.",
+    "2": "Quotation marks commonly request that the words appear together in that order.",
+    "3": "An unrelated author name is unlikely to retrieve the needed phrase."
+   },
+   "solution": {
+    "text": "Quotation marks commonly request that the words appear together in that order.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "Before searching for sources on food insecurity among university students, what planning step is useful?",
+   "options": [
+    "Search only a library shelf number",
+    "Break the topic into core concepts and possible synonyms",
+    "Start with the full question as one exact phrase",
+    "Copy another student’s query without checking it"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A shelf number locates an item but does not search the topic broadly.",
+    "1": "Concepts and synonyms help create flexible searches across different author wording.",
+    "2": "An exact full prompt may miss sources that use different wording for its concepts.",
+    "3": "Another query may not match this assignment’s scope or terminology."
+   },
+   "solution": {
+    "text": "Concepts and synonyms help create flexible searches across different author wording.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "A database uses “lecturer” while the student searched “instructor.” What is the best next move?",
+   "options": [
+    "Try relevant synonyms and subject terms",
+    "Search only by article page count",
+    "Limit results to records with the longest abstracts",
+    "Repeat the identical search without changes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Authors and databases may use different terms for similar concepts.",
+    "1": "Page counts do not help identify topic terminology.",
+    "2": "Abstract length does not surface alternate vocabulary or improve concept matching.",
+    "3": "An unchanged query is unlikely to address the terminology gap."
+   },
+   "solution": {
+    "text": "Authors and databases may use different terms for similar concepts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "A search returns too many records about “health.” The assignment is specifically about maternal health education. Which edit is best?",
+   "options": [
+    "Accept every result without screening",
+    "Remove “health” and search nothing else",
+    "Add unrelated terms such as “music”",
+    "Add the more specific concept “maternal education”"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Broad results need screening for relevance to the question.",
+    "1": "Removing the topic term would not retrieve a useful focused set.",
+    "2": "Unrelated terms reduce relevance and create noise in the database result list.",
+    "3": "Adding a relevant concept makes the search closer to the assignment’s scope."
+   },
+   "solution": {
+    "text": "Adding a relevant concept makes the search closer to the assignment’s scope.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A database search finds no results for a phrase copied from an assignment prompt. What should the student try?",
+   "options": [
+    "Add more quotation marks around the whole prompt",
+    "Repeat the exact phrase in more databases",
+    "Break the phrase into key ideas and test alternate wording",
+    "Assume the topic has never been studied"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Exact-phrase searching can narrow results further when the wording differs.",
+    "1": "Repeating unchanged wording may preserve the same vocabulary mismatch across databases.",
+    "2": "Different authors may describe the topic using other terms or combinations.",
+    "3": "A failed query may reflect wording rather than absence of research."
+   },
+   "solution": {
+    "text": "Different authors may describe the topic using other terms or combinations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A student wants a quick overview of a journal article before deciding whether to read it fully. Which part is most useful first?",
+   "options": [
+    "The reference list",
+    "The copyright line",
+    "The page footer",
+    "The abstract"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "References identify cited works but do not provide the article’s brief overview.",
+    "1": "Copyright information does not summarise the research question or findings.",
+    "2": "A footer usually provides page details rather than an overview.",
+    "3": "An abstract briefly outlines the article’s purpose, approach, and main content."
+   },
+   "solution": {
+    "text": "An abstract briefly outlines the article’s purpose, approach, and main content.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A reader sees an article’s keywords: “teacher feedback,” “motivation,” and “assessment.” How should these help?",
+   "options": [
+    "They signal key concepts for relevance and further searching",
+    "They prove every claim in the article is true",
+    "Use them as proof that the findings are unbiased",
+    "They guarantee the article is peer reviewed"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Keywords identify central topics and can suggest useful terms for related searches.",
+    "1": "Keywords do not substitute for checking evidence or reasoning.",
+    "2": "Keywords describe topics and cannot establish the quality or impartiality of a study.",
+    "3": "Review status depends on the journal’s editorial process, not keywords alone."
+   },
+   "solution": {
+    "text": "Keywords identify central topics and can suggest useful terms for related searches.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A study reports that a new teaching method improved scores. Which section should the reader inspect to learn how participants were studied?",
+   "options": [
+    "The methods section",
+    "The conclusion",
+    "The acknowledgements only",
+    "The article title only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The methods section explains the study design and how data were collected or analysed.",
+    "1": "Conclusions summarise findings but usually do not detail participant selection and research procedure.",
+    "2": "Acknowledgements credit contributions and do not normally explain the study design.",
+    "3": "A title identifies a topic but cannot describe the full procedure."
+   },
+   "solution": {
+    "text": "The methods section explains the study design and how data were collected or analysed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A student finds one useful article and wants to see how current scholars discuss its topic. What is a strong next step?",
+   "options": [
+    "Choose sources only by the number of pages",
+    "Compare several relevant recent sources and follow useful references",
+    "Copy its bibliography without checking the sources",
+    "Choose the article with the most citations without checking it"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Length does not show how well a source addresses the research question.",
+    "1": "Comparison can reveal agreement, disagreement, and gaps across the research literature.",
+    "2": "A reference list is a path to sources, not proof that each is relevant.",
+    "3": "Citation counts do not show whether a source is current or relevant to this question."
+   },
+   "solution": {
+    "text": "Comparison can reveal agreement, disagreement, and gaps across the research literature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "Two articles disagree about a teaching intervention. Which response best supports a careful review?",
+   "options": [
+    "Average their conclusions without reading either",
+    "Select the article with the newest publication date automatically",
+    "Compare their methods, participants, evidence, and context",
+    "Choose the article with the more confident title"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Conclusions cannot be meaningfully averaged without understanding their evidence.",
+    "1": "Recency alone cannot explain differences in methods, populations, or study context.",
+    "2": "Differences in design and context can explain why findings do not match.",
+    "3": "A confident title is not evidence of sound results."
+   },
+   "solution": {
+    "text": "Differences in design and context can explain why findings do not match.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A student needs scholarly articles rather than general web pages. Where should she search first?",
+   "options": [
+    "A shopping catalogue",
+    "A personal photo album",
+    "A suitable academic database",
+    "A random video comment section"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A shopping catalogue lists products rather than research articles.",
+    "1": "A photo album does not index academic publications.",
+    "2": "Academic databases organise scholarly records and often provide subject-focused search tools.",
+    "3": "Comments are not a systematic source for scholarly literature."
+   },
+   "solution": {
+    "text": "Academic databases organise scholarly records and often provide subject-focused search tools.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A database offers a filter for publication date and document type. When is it useful to apply these limits?",
+   "options": [
+    "Apply every available filter before examining any results",
+    "To avoid reading titles or abstracts",
+    "Before deciding what the assignment is about",
+    "After choosing relevant search terms and reviewing the initial results"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Premature limits may hide useful records before the search terms are understood.",
+    "1": "Titles and abstracts still help determine whether records answer the question.",
+    "2": "Without a defined topic, filters cannot ensure relevance.",
+    "3": "Limits can refine a search once the topic and useful results are understood."
+   },
+   "solution": {
+    "text": "Limits can refine a search once the topic and useful results are understood.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "A lecturer deposits a conference paper and dataset in the university’s online research collection. What kind of service is this?",
+   "options": [
+    "A physical atlas",
+    "An institutional repository",
+    "A commercial newspaper archive",
+    "A citation style guide"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An atlas is a geographic reference work, not a digital research collection.",
+    "1": "An institutional repository preserves and provides access to an organisation’s scholarly outputs.",
+    "2": "A newspaper archive stores news publications rather than the university’s own research outputs.",
+    "3": "A style guide explains citation formatting but does not host research outputs."
+   },
+   "solution": {
+    "text": "An institutional repository preserves and provides access to an organisation’s scholarly outputs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "A journal article can be read online without a reader subscription, though reuse terms still apply. What access model is this?",
+   "options": [
+    "A private loan",
+    "A guaranteed public-domain work",
+    "Open access",
+    "A closed subscription service"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "No individual borrowing transaction is required in this example.",
+    "1": "Free reading does not automatically remove copyright or licence terms.",
+    "2": "Open access removes the reader subscription barrier, while reuse conditions may still apply.",
+    "3": "A closed subscription would restrict reading to authorised subscribers."
+   },
+   "solution": {
+    "text": "Open access removes the reader subscription barrier, while reuse conditions may still apply.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A webpage uses an official-looking logo but gives no organisation address or publication details. What should a student do?",
+   "options": [
+    "Assume the logo proves the page is official",
+    "Use it because official logos cannot be copied",
+    "Cite the page because its colours look familiar",
+    "Verify the domain and responsible publisher before relying on it"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Logos can be copied and do not establish website ownership.",
+    "1": "Logos can be imitated; domain and publisher checks help establish who is responsible.",
+    "2": "Visual familiarity cannot substitute for verifying a source.",
+    "3": "Checking origin and publisher helps confirm who is responsible for the information."
+   },
+   "solution": {
+    "text": "Checking origin and publisher helps confirm who is responsible for the information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A journal requests a large fee, promises publication within days, and gives no clear review policy. What concern should a student investigate?",
+   "options": [
+    "The journal must be high quality because it charges money",
+    "The publisher may lack reliable editorial or peer-review standards",
+    "The journal is a library catalogue",
+    "Investigate whether the publisher’s review and editorial practices are credible"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Payment alone does not demonstrate careful peer review.",
+    "1": "Unclear review practices and rushed promises can signal weak editorial standards.",
+    "2": "The description concerns publication practices, not a resource catalogue.",
+    "3": "Fee size alone does not establish quality, but opaque review and unrealistic speed merit scrutiny."
+   },
+   "solution": {
+    "text": "Unclear review practices and rushed promises can signal weak editorial standards.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "An assignment asks how first-year students use library spaces. Which research question is most focused?",
+   "options": [
+    "How do all libraries serve every person in history?",
+    "Why are all libraries identical?",
+    "How do first-year students at this campus use library spaces for group study?",
+    "What is everything about education everywhere?"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The scope spans too many settings and populations to guide a focused short assignment.",
+    "1": "The claim assumes sameness instead of asking an answerable question.",
+    "2": "It identifies a population, location, behaviour, and context that can guide research.",
+    "3": "The scope is too broad to investigate in one assignment."
+   },
+   "solution": {
+    "text": "It identifies a population, location, behaviour, and context that can guide research.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A topic spans every aspect of public health across the world. What change makes it more manageable for a short paper?",
+   "options": [
+    "Remove the question and keep only a broad title",
+    "Study all public-health topics without choosing a location",
+    "Focus on one population, issue, and setting",
+    "Search without deciding what matters"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A title without an inquiry offers no direction for research.",
+    "1": "A worldwide topic with no defined population or issue remains too broad for a short paper.",
+    "2": "A narrower scope helps the writer find evidence and develop a clear argument.",
+    "3": "A search without scope tends to collect disconnected information."
+   },
+   "solution": {
+    "text": "A narrower scope helps the writer find evidence and develop a clear argument.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A catalogue uses a standard subject heading that differs from the student’s everyday phrase. Why try the heading?",
+   "options": [
+    "It may retrieve records indexed under the library’s controlled vocabulary",
+    "It proves the author agrees with the student",
+    "It guarantees every result will be current",
+    "It changes an item’s shelf location"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Controlled headings connect records that use different wording for a shared topic.",
+    "1": "Index terms reveal subject classification, not author agreement.",
+    "2": "Subject terms do not indicate the publication date.",
+    "3": "A heading describes topic access and does not relocate an item."
+   },
+   "solution": {
+    "text": "Controlled headings connect records that use different wording for a shared topic.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A student searches “teenage wellbeing” but relevant records appear under “adolescent mental health.” What should she learn?",
+   "options": [
+    "Try controlled headings and synonyms used by authors and databases",
+    "Assume the database has duplicated the same record",
+    "Assume the records are unrelated because wording differs",
+    "Conclude that the first search was complete"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Different vocabulary can describe related concepts, so alternate terms improve retrieval.",
+    "1": "Different terms can identify distinct records about related concepts, so compare their subjects.",
+    "2": "Different labels do not necessarily mean different topics.",
+    "3": "The new wording shows that the first query missed relevant records."
+   },
+   "solution": {
+    "text": "Different vocabulary can describe related concepts, so alternate terms improve retrieval.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A library item is stored in a restricted section and the catalogue asks users to submit a request. What action is appropriate?",
+   "options": [
+    "Remove the request and enter the restricted area",
+    "Ask another borrower to conceal the item",
+    "Use the request or call-slip process for that item",
+    "Take a similar item without recording it"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Request procedures protect controlled materials and keep circulation accountable.",
+    "1": "Concealing an item prevents fair access by other readers.",
+    "2": "The request process lets staff retrieve restricted materials while tracking their use.",
+    "3": "Unrecorded removal bypasses library procedures and harms access for others."
+   },
+   "solution": {
+    "text": "The request process lets staff retrieve restricted materials while tracking their use.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A catalogue says a needed book is available, but the shelf is empty. What should the student do next?",
+   "options": [
+    "Assume the catalogue is always wrong",
+    "Stop searching without checking the record",
+    "Take another book with a similar cover",
+    "Check the call number and ask library staff about access options"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A single mismatch does not show that the catalogue is generally unreliable.",
+    "1": "The record may point to a copy or access route the student has not checked.",
+    "2": "A similar cover does not mean the other book answers the same need.",
+    "3": "Staff can verify shelving, circulation, or alternative copies using the item details."
+   },
+   "solution": {
+    "text": "Staff can verify shelving, circulation, or alternative copies using the item details.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A journal database asks for a university login before opening an article. Why might this occur?",
+   "options": [
+    "The article is available for unrestricted reuse",
+    "The student now owns the article",
+    "The institution may provide access through a subscription",
+    "The article cannot be cited"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A university login may authenticate subscription access; it does not grant ownership or reuse rights.",
+    "1": "Reading through a subscription does not transfer copyright ownership.",
+    "2": "Universities often authenticate users to resources licensed for their community.",
+    "3": "Access method does not prevent proper academic citation."
+   },
+   "solution": {
+    "text": "Universities often authenticate users to resources licensed for their community.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A citation includes a stable link to a specific database record. What benefit can that link provide?",
+   "options": [
+    "It replaces the author and title details",
+    "The link substitutes for checking whether the source supports the claim",
+    "It guarantees the page will exist forever",
+    "It can help readers return to the identified resource"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A link supplements rather than replaces bibliographic details.",
+    "1": "A retrievable link aids access but does not evaluate a source’s relevance or evidence.",
+    "2": "Web addresses and services can change, so permanence is not guaranteed.",
+    "3": "A stable link can help readers retrieve the same record later."
+   },
+   "solution": {
+    "text": "A stable link can help readers retrieve the same record later.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A student’s laptop fails after weeks of research notes. Which habit would have reduced the risk of losing the work?",
+   "options": [
+    "Keep a second backup copy in a separate safe location",
+    "Store everything in one unsaved document",
+    "Use the same vague filename for all drafts",
+    "Delete source records after reading"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A separate backup can preserve work if the main device or file is lost.",
+    "1": "Unsaved work may disappear when a device fails.",
+    "2": "Unclear names make it difficult to identify and recover the latest material.",
+    "3": "Source records are needed to rebuild citations and verify claims."
+   },
+   "solution": {
+    "text": "A separate backup can preserve work if the main device or file is lost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A student’s notes mix exact quotations with her own summaries. How should she organise them before drafting?",
+   "options": [
+    "Mark copied wording clearly and separate it from personal analysis",
+    "Remove quotation marks so the notes look consistent",
+    "Rewrite source wording without marking that it came from a source",
+    "Keep only the final paragraph"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Clear separation helps prevent accidental plagiarism and supports accurate citation.",
+    "1": "Removing quotation marks makes exact source wording harder to identify.",
+    "2": "Unmarked paraphrase can still obscure attribution and lead to plagiarism.",
+    "3": "Drafting requires organised evidence and analysis, not only a paragraph fragment."
+   },
+   "solution": {
+    "text": "Clear separation helps prevent accidental plagiarism and supports accurate citation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A student saves a direct quotation in a notes file. Which label helps prevent later confusion?",
+   "options": [
+    "Label it as an original idea",
+    "Delete the page number and author",
+    "Mark it as an exact quote and record its source details",
+    "Save the quotation without its citation until the draft is finished"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The source’s wording is not the student’s original contribution.",
+    "1": "Author and location details help readers trace the quotation.",
+    "2": "A clear quote label preserves wording and attribution for later accurate citation.",
+    "3": "Missing source details make accurate attribution and page-level verification difficult later."
+   },
+   "solution": {
+    "text": "A clear quote label preserves wording and attribution for later accurate citation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A government website explains a new scholarship scheme. Which question helps evaluate the page’s purpose?",
+   "options": [
+    "Can the text be copied quickly?",
+    "Does the colour scheme look modern?",
+    "Does the page contain the same number of images as the article?",
+    "Which agency produced it, and what decision or action is it meant to support?"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Copying convenience says nothing about the claim’s support.",
+    "1": "Design style does not establish the page’s accuracy or purpose.",
+    "2": "Image count does not identify the publisher or the policy purpose of the page.",
+    "3": "Publisher identity and purpose help a reader judge authority and relevance."
+   },
+   "solution": {
+    "text": "Publisher identity and purpose help a reader judge authority and relevance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "A news article quotes an official’s opinion about a policy but gives no data. How should a student treat the quotation?",
+   "options": [
+    "As an attributed opinion that may need independent evidence",
+    "As a source with no author",
+    "As verified research findings because the speaker holds public office",
+    "As measured data because an official said it"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The quotation documents a viewpoint but does not itself verify the policy’s effects.",
+    "1": "The article identifies a speaker, even if further evidence is needed.",
+    "2": "An official’s status does not turn an opinion into measured evidence of an outcome.",
+    "3": "A spoken opinion is not automatically a measured observation."
+   },
+   "solution": {
+    "text": "The quotation documents a viewpoint but does not itself verify the policy’s effects.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A student has searched the catalogue and two databases but cannot access an article needed for an assignment. What can a librarian help with?",
+   "options": [
+    "Guaranteeing the article’s conclusions are correct",
+    "Ask the librarian to write the assignment’s conclusion",
+    "Choosing the student’s final opinion",
+    "Finding access routes and improving the search strategy"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Access support does not certify a source’s scientific claims.",
+    "1": "Librarians help with discovery and access, while the student develops and supports the argument.",
+    "2": "A librarian can support research without deciding the argument’s conclusion.",
+    "3": "Library staff can suggest search terms, holdings, or legitimate access options."
+   },
+   "solution": {
+    "text": "Library staff can suggest search terms, holdings, or legitimate access options.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A student borrows a book and then realises the due date is unclear. What should she do?",
+   "options": [
+    "Check her library account or ask staff to confirm the date",
+    "Assume the book can be kept indefinitely",
+    "Wait until another borrower requests it",
+    "Change the due date on the book label"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The account or library staff can provide the actual return deadline.",
+    "1": "Borrowing rules still apply when a student is unsure of a date.",
+    "2": "The borrower should confirm the deadline before another person needs the item.",
+    "3": "Users must not alter official circulation information; staff maintain the official record."
+   },
+   "solution": {
+    "text": "The account or library staff can provide the actual return deadline.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A student spills water on a borrowed book. What is the responsible next action?",
+   "options": [
+    "Tell library staff promptly and follow the library’s damage procedure",
+    "Replace the barcode with another book’s barcode",
+    "Hide the damage and return it quietly",
+    "Charge another borrower without reporting the damage"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Prompt disclosure lets staff assess the material and apply the proper procedure.",
+    "1": "Changing identifiers corrupts the circulation record and creates further problems.",
+    "2": "Concealment prevents the library from managing damage fairly.",
+    "3": "Blaming someone else avoids disclosure and prevents staff from following the proper damage procedure."
+   },
+   "solution": {
+    "text": "Prompt disclosure lets staff assess the material and apply the proper procedure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "A student photographs a page containing personal information left in a library printer tray. What should she do?",
+   "options": [
+    "Avoid sharing it and alert staff so the page can be handled privately",
+    "Read the details aloud to nearby students",
+    "Post the photograph to ask whether anyone recognises the person",
+    "Keep a copy in case it becomes useful"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Personal information should be protected, and staff can return or dispose of it appropriately.",
+    "1": "Reading the contents aloud increases exposure rather than protecting the person.",
+    "2": "Sharing the image spreads personal information instead of minimising exposure.",
+    "3": "Keeping an unnecessary copy extends the privacy risk."
+   },
+   "solution": {
+    "text": "Personal information should be protected, and staff can return or dispose of it appropriately.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A student finds two sources with similar titles but different authors and publication dates. What should she check before citing one?",
+   "options": [
+    "The full record, edition, and relevance to her question",
+    "Whether the source has the most pages",
+    "Only the title’s first word",
+    "Choose the source with the shortest title"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Full record details distinguish editions and help confirm the source fits the assignment.",
+    "1": "Page count does not show which source supports the claim.",
+    "2": "A shared first word cannot identify the correct work.",
+    "3": "Title length cannot distinguish editions or confirm that a source supports the assignment."
+   },
+   "solution": {
+    "text": "Full record details distinguish editions and help confirm the source fits the assignment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A student wants to know whether an article’s conclusion is supported by its data. Which reading practice helps most?",
+   "options": [
+    "Compare the findings and methods with the conclusion",
+    "Look at the author’s photograph",
+    "Count the article’s references",
+    "Read only the title and abstract"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Checking methods and findings shows whether the conclusion follows from the reported evidence.",
+    "1": "An author’s appearance is irrelevant to the evidence relationship.",
+    "2": "Reference count alone does not show whether data support the claim.",
+    "3": "The abstract summarizes but may not provide enough detail for evaluation."
+   },
+   "solution": {
+    "text": "Checking methods and findings shows whether the conclusion follows from the reported evidence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "A lecturer recommends a source, but the student’s assignment concerns a different population. What should guide source selection?",
+   "options": [
+    "Relevance of the evidence to the research question and population",
+    "The lecturer’s recommendation alone",
+    "The source’s length by itself",
+    "Choose it because a lecturer recommended it regardless of population"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A source must address the question and context to support the student’s argument.",
+    "1": "Recommendations are helpful leads but do not replace relevance checks.",
+    "2": "Length cannot establish a source’s fit to the question.",
+    "3": "A credible recommendation can still be a poor fit when its population differs from the question."
+   },
+   "solution": {
+    "text": "A source must address the question and context to support the student’s argument.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A student’s database results include conference papers, journal articles, and reports. What should she do before treating them alike?",
+   "options": [
+    "Check each item’s type, review process, and purpose",
+    "Rank them only by publication date",
+    "Treat all records as primary sources",
+    "Assume every format has identical methods"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Different formats have different purposes and editorial processes that affect evaluation.",
+    "1": "Date does not reveal whether a source is a report, article, or conference paper.",
+    "2": "Source type depends on how the item relates to the research question.",
+    "3": "A conference paper and a report may differ in review and evidence."
+   },
+   "solution": {
+    "text": "Different formats have different purposes and editorial processes that affect evaluation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "A student wants readers to find the source behind a statistic in her essay. What should accompany the claim?",
+   "options": [
+    "A link to an unrelated home page",
+    "A vague phrase such as “research says”",
+    "A citation with enough details to identify the source",
+    "The student’s memory of the website colour"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An unrelated link cannot verify the statistic’s origin.",
+    "1": "Vague attribution hides which research supports the statement.",
+    "2": "A complete citation lets readers trace and evaluate the evidence.",
+    "3": "Visual memory does not provide a retrievable source record."
+   },
+   "solution": {
+    "text": "A complete citation lets readers trace and evaluate the evidence.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "A student needs to learn the library’s rules for borrowing reserve materials. Which source is most suitable?",
+   "options": [
+    "A general dictionary entry",
+    "A random book review",
+    "A dictionary definition of “reserve”",
+    "The library’s current borrowing guidance or staff"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A dictionary defines language but does not state the local library’s current circulation rules.",
+    "1": "A review does not describe local borrowing policy.",
+    "2": "A dictionary will not specify this library’s circulation procedure.",
+    "3": "Current library guidance or staff can explain the rules that apply locally."
+   },
+   "solution": {
+    "text": "Current library guidance or staff can explain the rules that apply locally.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "A learner needs to consult a high-demand reserve book for one evening. What should she check before borrowing?",
+   "options": [
+    "Whether the book has the brightest cover",
+    "The book’s table-of-contents font size",
+    "The reserve borrowing period and return conditions",
+    "Whether another student can alter the catalogue record"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Cover brightness has no bearing on borrowing duration or return rules.",
+    "1": "Typography cannot tell the borrower how long reserve materials may be kept.",
+    "2": "Reserve materials often have specific loan periods so more learners can access them.",
+    "3": "Catalogue records are managed by the library, not by other borrowers."
+   },
+   "solution": {
+    "text": "Reserve materials often have specific loan periods so more learners can access them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Describe a search process for finding scholarly sources on how students use library spaces. Include at least three steps.",
+   "marks": 10,
+   "rubric": "First, narrow the topic by specifying a student group, setting, and type of library use. Next, identify core concepts and synonyms, then search the catalogue and suitable academic databases. Use Boolean operators and relevant subject headings to refine results. Review titles and abstracts, then inspect methods and evidence in useful sources. Record full citation details and assess each item’s credibility and relevance.",
+   "solution": {
+    "text": "First, narrow the topic by specifying a student group, setting, and type of library use. Next, identify core concepts and synonyms, then search the catalogue and suitable academic databases. Use Boolean operators and relevant subject headings to refine results. Review titles and abstracts, then inspect methods and evidence in useful sources. Record full citation details and assess each item’s credibility and relevance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Explain how a student can distinguish primary and secondary sources for a research question.",
+   "marks": 10,
+   "rubric": "A primary source provides direct evidence related to the event or activity being studied, such as an original interview recording. A secondary source interprets or analyses other evidence, such as a review of several studies. Classification depends on the research question: a source may be primary for one project and secondary for another. Students should explain how each source supports their inquiry.",
+   "solution": {
+    "text": "A primary source provides direct evidence related to the event or activity being studied, such as an original interview recording. A secondary source interprets or analyses other evidence, such as a review of several studies. Classification depends on the research question: a source may be primary for one project and secondary for another. Students should explain how each source supports their inquiry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Discuss how a student can avoid plagiarism while using quotations and paraphrases in an assignment.",
+   "marks": 10,
+   "rubric": "A student should mark exact borrowed wording with quotation marks and cite its source. A paraphrase should restate the idea genuinely in new wording, while still crediting the source. Keeping source details and separating quotations from personal notes helps prevent accidental misattribution. A citation should provide enough information for readers to locate the work. Changing only a few words is not a genuine paraphrase.",
+   "solution": {
+    "text": "A student should mark exact borrowed wording with quotation marks and cite its source. A paraphrase should restate the idea genuinely in new wording, while still crediting the source. Keeping source details and separating quotations from personal notes helps prevent accidental misattribution. A citation should provide enough information for readers to locate the work. Changing only a few words is not a genuine paraphrase.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Explain four questions a student should ask when evaluating an online source.",
+   "marks": 10,
+   "rubric": "The student should ask who created the source and whether the author or organisation is identifiable. They should examine the evidence and references supporting claims, the purpose of publication, and any interests that may affect presentation. The publication date matters when information can change. Finally, the student should compare important claims with credible independent sources and check relevance to the research question.",
+   "solution": {
+    "text": "The student should ask who created the source and whether the author or organisation is identifiable. They should examine the evidence and references supporting claims, the purpose of publication, and any interests that may affect presentation. The publication date matters when information can change. Finally, the student should compare important claims with credible independent sources and check relevance to the research question.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Describe how a library catalogue and a call number help a student locate a resource.",
+   "marks": 10,
+   "rubric": "A catalogue lets users search records by title, author, subject, or keywords. A record provides identifying details and may show location and availability. The call number places a physical item in an organised shelving sequence. The student should follow that number and verify the current status, because a listed item may be on loan or temporarily unavailable. Staff can help when a record and shelf do not match.",
+   "solution": {
+    "text": "A catalogue lets users search records by title, author, subject, or keywords. A record provides identifying details and may show location and availability. The call number places a physical item in an organised shelving sequence. The student should follow that number and verify the current status, because a listed item may be on loan or temporarily unavailable. Staff can help when a record and shelf do not match.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-gst-101-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "Explain why organised research notes and backups support responsible academic work.",
+   "marks": 10,
+   "rubric": "Organised notes distinguish exact quotations, paraphrases, and the student’s own analysis. Recording full source details at the time of research makes later citation more reliable. Clear file names help retrieve evidence, and a separate backup reduces the chance of losing work after a device or file problem. These habits support accuracy but do not replace evaluating sources or checking claims.",
+   "solution": {
+    "text": "Organised notes distinguish exact quotations, paraphrases, and the student’s own analysis. Recording full source details at the time of research makes later citation more reliable. Clear file names help retrieve evidence, and a separate backup reduces the chance of losing work after a device or file problem. These habits support accuracy but do not replace evaluating sources or checking claims.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
