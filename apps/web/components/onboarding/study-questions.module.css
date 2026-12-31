@@ -1,0 +1,27 @@
+.flow { display: flex; flex: 1; flex-direction: column; gap: 1rem; width: 100%; max-width: 26rem; margin: 0 auto; }
+.top { display: flex; min-height: 2.75rem; align-items: center; gap: 0.75rem; }
+.back { display: grid; width: 2.75rem; height: 2.75rem; place-items: center; margin-left: -0.75rem; }
+.bar { flex: 1; height: 0.625rem; overflow: hidden; border-radius: 999px; background: var(--color-line); }
+.bar i { display: block; height: 100%; border-radius: 999px; background: var(--color-brand-fill); transition: width 0.25s; }
+.ask { display: flex; align-items: center; gap: 0.5rem; }
+.bubble { flex: 1; padding: 0.875rem 1rem; border: 1px solid var(--color-line); border-radius: 1.125rem; }
+.bubble h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
+.bubble p { margin-top: 0.25rem; font-size: 0.875rem; color: var(--color-ink-muted); }
+.list { display: flex; max-height: 19rem; flex-direction: column; gap: 0.625rem; overflow-y: auto; }
+.pair { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+.pair > * { flex: 1 1 8rem; }
+.option { position: relative; display: flex; flex-shrink: 0; min-height: 3.25rem; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem 1rem; border: 1px solid var(--color-line-strong); border-radius: 0.875rem; text-align: left; font-weight: 600; }
+.option small { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--color-ink-muted); }
+.levels { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.875rem; }
+.levels .option { width: 6rem; height: 6rem; justify-content: center; border-radius: 50%; text-align: center; }
+.option:has(input:checked), .option[aria-pressed="true"] { border-color: var(--color-brand-fill); box-shadow: inset 0 0 0 1px var(--color-brand-fill); color: var(--color-brand-primary); }
+.option:has(input:focus-visible) { outline: 2px solid var(--color-brand-fill); outline-offset: 2px; }
+.option input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.label { font-size: 0.875rem; font-weight: 600; }
+.center { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; min-height: 22rem; text-align: center; }
+.center h2 { font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+.center p { color: var(--color-ink-muted); }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.chips span { padding: 0.375rem 0.875rem; border: 1px solid var(--color-line); border-radius: 999px; font-size: 0.875rem; font-weight: 600; }
+.foot { margin-top: auto; }
+.foot > button, .foot > a { width: 100%; }

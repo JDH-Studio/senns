@@ -5,6 +5,7 @@ import type { Profile } from "@semms/api";
 import { useSemmsApi } from "@semms/api/react";
 import { readRegistrationAcademic, SEMESTER_LABELS, type AcademicProfileInput } from "@semms/core";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
+import { Group } from "@/components/ui/list";
 import { ErrorState, LoadingState } from "@/components/ui/states";
 import { RegistrationStudyProfileForm } from "./registration-study-profile-form";
 import { AcademicProfileForm } from "./academic-profile-form";
@@ -57,7 +58,9 @@ export function RegistrationAcademicForm({ profile, onCompleted }: { profile: Pr
   if (defaults.isPending) return <LoadingState variant="form" label="Loading your saved study details…" />;
   if (defaults.isError) return <ErrorState error={defaults.error} onRetry={() => void defaults.refetch()} />;
   if (!defaults.data.registration || !defaults.data.values.universityId) {
-    return <RegistrationStudyProfileForm initialValues={defaults.data.registration} onCompleted={onCompleted} />;
+    return <div className="group-body"><RegistrationStudyProfileForm initialValues={defaults.data.registration} onCompleted={onCompleted} /></div>;
   }
-  return <AcademicProfileForm profile={profile} changeMode={false} defaults={defaults.data.values} savedDetails={defaults.data.labels} onCompleted={onCompleted} />;
+  return <Group title="Where do you study?" note="We use this to load the right courses. You can change it later in Profile.">
+    <div className="group-body"><AcademicProfileForm profile={profile} changeMode={false} defaults={defaults.data.values} savedDetails={defaults.data.labels} onCompleted={onCompleted} /></div>
+  </Group>;
 }

@@ -49,62 +49,65 @@ const server = http.createServer(async (req, res) => {
     if(url.pathname === "/api/profile-photo") {photoSizes.push(Number(url.searchParams.get("size")));res.setHeader("Content-Type","image/svg+xml");res.end(await readFile(resolve("apps/web/public/avatars/person-0.svg")));return;}
     if (url.pathname.endsWith(".js")) { const file = resolve(dir, "." + url.pathname); assert.ok(file.startsWith(dir + "/") || file.startsWith(dir + "\\")); res.setHeader("Content-Type", "text/javascript"); res.end(await readFile(file)); return; }
     if (url.pathname === "/style.css") { res.setHeader("Content-Type", "text/css"); res.end(css); return; }
+    if (url.pathname.startsWith("/mascot/")) { res.setHeader("Content-Type", url.pathname.endsWith(".png") ? "image/png" : "image/webp"); res.end(await readFile(resolve("apps/web/public", "." + url.pathname))); return; }
     if (url.pathname.startsWith("/avatars/")) { res.setHeader("Content-Type", "image/svg+xml"); res.end(await readFile(resolve("apps/web/public", "." + url.pathname))); return; }
     res.setHeader("Content-Type", "text/html; charset=utf-8"); res.end(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><body class="bg-surface-page text-ink"><main style="max-width:900px;margin:auto;padding:16px"><div id="root"></div></main><script src="/bundle.js"></script></body></html>`);
   } catch (error) { errors.push(error.message); res.statusCode = 500; res.end(error.message); }
 });
 await new Promise(done => server.listen(0, "127.0.0.1", done));
-const browser = await chromium.launch({ channel: "msedge", headless: true });
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL ?? "msedge", headless: true });
 const page = await browser.newPage(); page.setDefaultTimeout(12000); page.on("pageerror", e => errors.push(e.message));
 let checks = 0; const eq = (a, b) => { assert.deepEqual(a, b); checks++; };
 const url = `http://127.0.0.1:${server.address().port}`;
-const chooseUniversity=async(query)=>{await page.getByRole('combobox',{name:'University',exact:true}).fill(query);await page.getByRole('option').first().click();};
+const shot=async(name)=>{if(process.env.SHOTS){await page.waitForTimeout(700);await page.screenshot({path:`${process.env.SHOTS}/${name}.png`});}};
+const press=(name)=>page.getByRole('button',{name,exact:true}).click();
+const chooseUniversity=async(query,name)=>{await page.getByLabel('Search for your university').fill(query);await page.getByRole('button',{name}).first().click();};
 const catalogueDetails=async()=>{
- await chooseUniversity('Adeleke');
- await page.getByLabel('Faculty',{exact:true}).selectOption({label:'Faculty of Science'});
- await page.getByLabel('Department',{exact:true}).selectOption({label:'Computer Science'});
- await page.getByLabel('Level',{exact:true}).selectOption(id(4));
- await page.getByLabel('Current semester',{exact:true}).selectOption(id(6));
+ await chooseUniversity('Adeleke',/^Adeleke University/);await shot('2-school');await press('Continue');
+ await page.getByRole('button',{name:/^Computer Science/}).click();await shot('3-department');await press('Continue');
+ await page.getByRole('radio',{name:'300 Level'}).check();await press('First semester');await shot('4-level');
 };
 try{
+ await page.setViewportSize({width:390,height:780});
  await page.goto(url);
- const university=page.getByRole('combobox',{name:'University',exact:true});
- await university.click();eq((await page.getByRole('option').count())>100,true);
- await chooseUniversity('UNILAG');
+ await shot('1-hello');await press('Let’s go');
+ eq((await page.getByRole('group',{name:'Universities'}).getByRole('button').count())>100,true);
+ await chooseUniversity('UNILAG',/^University of Lagos/);await press('Continue');
  await page.getByLabel('Faculty',{exact:true}).fill('Science');
  await page.getByLabel('Department',{exact:true}).fill('Computer Science');
- await page.getByLabel('Current semester',{exact:true}).selectOption('second');
- await page.getByRole('button',{name:'Continue',exact:true}).click();
+ await press('Continue');
+ await press('Second semester');await press('Continue');
  await page.waitForFunction(()=>window.lastRoute==='/home');
  eq(stored.academic_profile.universitySlug.startsWith('university-of-lagos'),true);
  eq(stored.academic_profile.faculty,'Science');eq(stored.academic_profile.currentSemester,'second');
  eq(academicCalls.length,0);eq(refreshed,1);
+ // Saved details come back, and another school clears what belonged to the old one.
  await page.reload();
- await university.waitFor();
- eq(await university.inputValue(),stored.academic_profile.universityName);
+ await page.getByRole('heading',{name:'Where do you study?'}).waitFor();checks++;
+ await press('Continue');
  eq(await page.getByLabel('Faculty',{exact:true}).inputValue(),'Science');
- // Moving from a catalogue university back to another university clears IDs and dependent fields.
- await catalogueDetails();
- await chooseUniversity('UNILAG');
- await page.getByLabel('Faculty',{exact:true}).waitFor();
+ await press('Previous question');
+ await chooseUniversity('Adeleke',/^Adeleke University/);await press('Continue');
+ eq(await page.getByRole('button',{name:'Continue',exact:true}).isDisabled(),true);
+ await press('Previous question');
+ await chooseUniversity('UNILAG',/^University of Lagos/);await press('Continue');
  eq(await page.getByLabel('Faculty',{exact:true}).inputValue(),'');
- eq(await page.getByLabel('Department',{exact:true}).inputValue(),'');
- eq(await page.getByLabel('Current semester',{exact:true}).inputValue(),'');
- eq(await page.getByLabel('Level',{exact:true}).count(),0);
  stored={};await page.goto(url);
+ await press('Let’s go');
  await catalogueDetails();
  failSave=true;
- await page.getByRole('button',{name:'Continue',exact:true}).click();
+ await press('Continue');
  await page.getByRole('alert').filter({hasText:'could not be saved'}).waitFor();
  eq(await page.evaluate(()=>window.lastRoute),undefined);
- await page.getByRole('button',{name:'Continue',exact:true}).click();
- await page.waitForFunction(()=>window.lastRoute==='/onboarding/courses');
+ await press('Continue');
+ await page.waitForFunction(()=>window.lastRoute==='/onboarding/courses?first=1');
  eq(academicCalls.length,2);eq(keys[0],keys[1]);
  eq(stored.academic_profile.catalogProfile.universityId,id(1));
+ eq(stored.academic_profile.catalogProfile.levelId,id(4));
  eq(stored.academic_profile.currentSemester,'first');eq(refreshed,2);
  await page.reload();
  await page.getByRole('heading',{name:'Saved from registration',exact:true}).waitFor();checks++;
- eq(await page.getByRole('combobox',{name:'University',exact:true}).count(),0);
+ eq(await page.getByLabel('Search for your university').count(),0);
  eq(errors,[]);
- console.log(`Google study browser: ${checks} checks passed for full university list, non-catalogue save/reload, dependent-field resets, catalogue selection, refresh, idempotent retry and existing saved details.`);
+ console.log(`Google study browser: ${checks} checks passed for the one-question onboarding: full university list, non-catalogue save/reload, dependent-field resets, catalogue selection, retry and saved details.`);
 }finally{await browser.close();await new Promise(done=>server.close(done));}

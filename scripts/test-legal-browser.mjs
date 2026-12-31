@@ -62,13 +62,15 @@ try {
     await page.getByRole('button',{name:'Continue',exact:true}).click();
     const signupResponse=page.waitForResponse(response=>response.url().includes('/auth/v1/signup'));
     if(role==='student') {
-      const university=page.getByRole('combobox',{name:'University',exact:true});
-      await university.fill('Adamawa');
-      await page.getByRole('option').first().click();
+      const press=name=>page.getByRole('button',{name,exact:true}).click();
+      await page.getByLabel('Search for your university').fill('Adamawa');
+      await page.getByRole('group',{name:'Universities'}).getByRole('button').first().click();
+      await press('Continue');
       await page.getByLabel('Faculty',{exact:true}).fill('Science');
       await page.getByLabel('Department',{exact:true}).fill('Computer Science');
-      await page.getByLabel('Current semester',{exact:true}).selectOption({index:1});
-      await page.getByRole('button',{name:'Create account',exact:true}).click();
+      await press('Continue');
+      await press('First semester');
+      await press('Create account');
     } else {
       // Fill by registered field names to keep labels free to include optional hints.
       const fields={full_name:'Test Lecturer',university:'Test University',faculty:'Science',department:'Computing',position:'Lecturer',requested_courses:'COS 101'};

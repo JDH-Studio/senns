@@ -4,7 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import Link from "next/link";
 import { signupRequest } from "@/lib/signup-request";
 import { useState } from "react";
-import { Controller, useForm } from "react-hook-form";
+import { useForm } from "react-hook-form";
 import { type SignUpInput, signUpSchema, registrationAcademicMetadata } from "@semms/core";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -13,8 +13,7 @@ import { Input, PasswordInput } from "@/components/ui/input";
 import { useAnalytics } from "@/lib/analytics";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { authErrorMessage } from "./auth-errors";
-import { UniversitySelect } from "./university-select";
-import { RegistrationStudyFields } from "./registration-study-fields";
+import { StudyQuestions } from "@/components/onboarding/study-questions";
 import { AuthOr, AuthScreen } from "./auth-heading";
 import { GoogleSignIn } from "./google-sign-in";
 import { RegistrationLegal, useRegistrationLegal } from "./registration-legal";
@@ -54,7 +53,9 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       setStep("account");
       return;
     }
-    const destination = values.department.trim().toLowerCase() === "law" ? "/onboarding/courses" : safeNext(next, "/home");
+    const asked = safeNext(next, "/home");
+    const destination = values.department.trim().toLowerCase() === "law" ? "/onboarding/courses"
+      : values.catalogProfile && asked === "/home" ? "/onboarding/courses?first=1" : asked;
     const { data, error: authError } = await signupRequest({
       email: values.email,
       password: values.password,
@@ -88,7 +89,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
     <p className="auth-step" role="progressbar" aria-label="Registration progress" aria-valuemin={0} aria-valuemax={2} aria-valuenow={step === "account" ? 1 : 2}>Step {step === "account" ? 1 : 2} of 2</p>
     <form noValidate className="auth-form" onSubmit={(event) => {
       if (step === "account") { event.preventDefault(); void nextStep(); }
-      else void createAccount(event);
+      else event.preventDefault();
     }}>
       {error ? <Alert tone="error" role="alert">{error}</Alert> : null}
       {step === "account" ? <>
@@ -102,16 +103,8 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
         </Field>
         <RegistrationLegal legal={legal} />
         <Button type="submit" block disabled={legal.loading}>Next</Button>
-      </> : <>
-        <Controller control={form.control} name="universitySlug" render={({ field }) =>
-          <UniversitySelect value={field.value} onChange={value => {
-            field.onChange(value); form.setValue("faculty", ""); form.setValue("department", ""); form.setValue("catalogProfile", undefined);
-          }} onBlur={field.onBlur} inputRef={field.ref} error={errors.universitySlug?.message} />
-        } />
-        <RegistrationStudyFields form={form} />
-        <p className="text-ink-muted">By creating an account you accept the <Link href="/terms" className="text-brand-primary">Terms of Use</Link>. Read our <Link href="/privacy" className="text-brand-primary">Privacy Policy</Link>.</p>
-        <Button type="submit" block loading={isSubmitting}>Create account</Button>
-      </>}
+      </> : <StudyQuestions form={form} finishLabel="Create account" onFinish={() => void createAccount()}
+        note={<p className="text-ink-muted">By creating an account you accept the <Link href="/terms" className="text-brand-primary">Terms of Use</Link>. Read our <Link href="/privacy" className="text-brand-primary">Privacy Policy</Link>.</p>} />}
     </form>
     <p className="auth-foot">Already have an account? <Link href={authHref("/sign-in", context)}>Sign in</Link></p>
   </AuthScreen>;

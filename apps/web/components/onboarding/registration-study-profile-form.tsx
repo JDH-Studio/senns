@@ -1,17 +1,14 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Controller, useForm } from "react-hook-form";
+import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useQueryClient } from "@tanstack/react-query";
 import { useSemmsApi } from "@semms/api/react";
 import { newRequestKey } from "@semms/api";
 import { registrationAcademicMetadata, registrationAcademicSchema, type RegistrationAcademicInput } from "@semms/core";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
-import { Alert } from "@/components/ui/alert";
-import { Button } from "@/components/ui/button";
-import { UniversitySelect } from "@/components/auth/university-select";
-import { RegistrationStudyFields } from "@/components/auth/registration-study-fields";
+import { StudyQuestions } from "./study-questions";
 
 /** Google accounts collect the same study details as email signup, not just catalogue universities. */
 export function RegistrationStudyProfileForm({ initialValues, onCompleted }: {
@@ -48,14 +45,7 @@ export function RegistrationStudyProfileForm({ initialValues, onCompleted }: {
       setError("Your study details could not be saved. Check your connection and try again.");
     }
   };
-  return <form noValidate onSubmit={event => void form.handleSubmit(save)(event)} className="flex flex-col gap-5">
-    {error ? <Alert tone="error" role="alert">{error}</Alert> : null}
-    <Controller control={form.control} name="universitySlug" render={({ field }) => <UniversitySelect value={field.value} onBlur={field.onBlur} inputRef={field.ref} error={form.formState.errors.universitySlug?.message} onChange={value => {
-      field.onChange(value);
-      form.setValue("faculty", ""); form.setValue("department", ""); form.setValue("catalogProfile", undefined);
-      form.setValue("currentSemester", "" as RegistrationAcademicInput["currentSemester"]);
-    }} />} />
-    <RegistrationStudyFields form={form} />
-    <Button type="submit" loading={form.formState.isSubmitting}>Continue</Button>
+  return <form noValidate onSubmit={event => event.preventDefault()} className="flex flex-col">
+    <StudyQuestions form={form} hello={!initialValues} error={error} onFinish={() => void form.handleSubmit(save)()} />
   </form>;
 }

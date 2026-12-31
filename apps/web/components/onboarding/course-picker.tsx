@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { type CatalogOffering, isApiError } from "@semms/api";
 import { useCatalog, useEnrollCourse, useProfile } from "@semms/api/react";
 import { COPY, errorMessage, pluralize } from "@semms/core";
+import { Mascot } from "@/components/mascot/mascot";
+import styles from "./study-questions.module.css";
 import { ReportDialog } from "@/components/report-dialog";
 import { Button } from "@/components/ui/button";
 import { CourseTile, FooterBar, Group, Screen } from "@/components/ui/list";
@@ -103,7 +105,33 @@ function CourseOption({
   );
 }
 
+/** The last onboarding question: which course to open first. Only courses that have lessons are offered. */
+function FirstLesson({ courses }: { courses: CatalogOffering[] }) {
+  const router = useRouter();
+  const [chosen, setChosen] = useState<string | null>(null);
+  return (
+    <Screen narrow>
+      <ScreenBar title="Your first lesson" back={null} />
+      <div className={`group-body ${styles.flow}`}>
+        <div className={styles.ask}><Mascot name="resting" size={96} /><div className={styles.bubble}><h2>What should we start with?</h2><p>Pick one. You can change any time.</p></div></div>
+        <div className={styles.list} role="group" aria-label="Your courses">
+          {courses.map((o) => (
+            <button key={o.offering_id} type="button" className={styles.option} aria-pressed={chosen === o.offering_id} onClick={() => setChosen(o.offering_id)}>
+              <span>{o.course.title}<small>{o.course.code}</small></span>
+            </button>
+          ))}
+        </div>
+        <div className={styles.foot}>
+          <Button disabled={!chosen} onClick={() => router.push(`/study/courses/${chosen}`)}>Start my first lesson</Button>
+          <Button asChild variant="link"><Link href="/home">Look around first</Link></Button>
+        </div>
+      </div>
+    </Screen>
+  );
+}
+
 export function CoursePicker() {
+  const first = useSearchParams().get("first") === "1";
   const router = useRouter();
   const catalog = useCatalog();
   const enroll = useEnrollCourse();
@@ -168,6 +196,10 @@ export function CoursePicker() {
         ? selectedCount > 0 ? "Save your electives to continue." : ""
         : "Choose your electives to continue.";
 
+  if (first && choicesComplete && groups.length === 0) {
+    const ready = offerings.filter((o) => o.lesson_count > 0);
+    if (ready.length > 0) return <FirstLesson courses={ready} />;
+  }
   if (offerings.length === 0) return <Screen narrow><ScreenBar title="Your courses" back={null} /><NoCourses /></Screen>;
   return (
     <Screen narrow>

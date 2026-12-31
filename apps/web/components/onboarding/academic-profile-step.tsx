@@ -34,21 +34,19 @@ export function AcademicProfileStep({ changeRequested }: { changeRequested: bool
   return (
     <Screen narrow>
       {bar}
-      <Group title={changeMode ? undefined : "Where do you study?"} note={changeMode ? undefined : "We use this to load the right courses. You can change it later in Profile."} padded={changeMode}>
-        <div className={changeMode ? undefined : "group-body"}>
-          {changeMode ? <AcademicProfileForm
-            profile={profile.data}
-            changeMode={changeMode}
-            onCompleted={() => {
-              setCompleted(true);
-              router.push(changeMode ? "/profile?view=academic" : "/onboarding/courses");
-            }}
-          /> : <RegistrationAcademicForm profile={profile.data} onCompleted={(hasCatalogueProfile = true) => {
+      {changeMode ? <Group padded>
+        <AcademicProfileForm
+          profile={profile.data}
+          changeMode={changeMode}
+          onCompleted={() => {
             setCompleted(true);
-            router.push(hasCatalogueProfile ? "/onboarding/courses" : "/home");
-          }} />}
-        </div>
-      </Group>
+            router.push("/profile?view=academic");
+          }}
+        />
+      </Group> : <RegistrationAcademicForm profile={profile.data} onCompleted={(hasCatalogueProfile = true) => {
+        setCompleted(true);
+        router.push(hasCatalogueProfile ? "/onboarding/courses?first=1" : "/home");
+      }} />}
     </Screen>
   );
 }
