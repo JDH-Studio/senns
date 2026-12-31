@@ -1,0 +1,429 @@
+{
+  "code": "AUE-GST 101",
+  "title": "Use of Library",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A student knows the exact name of a book but not its shelf location. Which search should she try first?",
+      "options": [
+        "Ask a classmate to guess the shelf",
+        "Search only by the book’s colour",
+        "Search the library catalogue by title"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A guess may not match the library’s organised call-number arrangement.",
+        "Cover colour is not a dependable catalogue search field.",
+        "A title search can retrieve the catalogue record with location and availability details."
+      ]
+    },
+    {
+      "question": "A learner is gathering sources on rural maternal health but knows no authors yet. What search approach is most useful?",
+      "options": [
+        "Search by the book’s cover colour",
+        "Use subject terms and related keywords",
+        "Check only the circulation desk queue",
+        "Search only by a known author’s surname"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Cover design does not reliably identify scholarly sources on a topic.",
+        "Subject terms and keywords can retrieve works about the topic even without known authors.",
+        "The loan queue says nothing about the available research literature.",
+        "An author search helps only when the researcher already knows a relevant creator."
+      ]
+    },
+    {
+      "question": "A catalogue record shows a call number and a status of “on loan.” What should the student infer?",
+      "options": [
+        "The item is definitely on the nearest table",
+        "The call number states the book’s price",
+        "The record identifies where the item belongs, but it is currently borrowed"
+      ],
+      "correct": 3,
+      "reasons": [
+        "An on-loan status means the item is not currently available on the shelf.",
+        "Call numbers organise resources rather than list purchase prices.",
+        "A call number guides shelf placement, while the status indicates current circulation."
+      ]
+    },
+    {
+      "question": "A student needs a concise explanation of “opportunity cost” before reading journal articles. Which resource is a sensible starting point?",
+      "options": [
+        "A blank laboratory notebook",
+        "A relevant dictionary or encyclopaedia entry",
+        "A list of classroom furniture"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A blank notebook contains no definition or reference information.",
+        "Reference works provide concise explanations that can orient a reader to a term.",
+        "Furniture inventories do not explain an economics concept."
+      ]
+    },
+    {
+      "question": "A researcher needs maps showing rainfall zones across Nigeria. Which reference source is most directly suited?",
+      "options": [
+        "A dictionary",
+        "A bibliography",
+        "An atlas"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A dictionary explains words rather than mapping rainfall patterns.",
+        "A bibliography lists sources but does not supply the requested maps.",
+        "An atlas collects maps and related geographic information for spatial questions."
+      ]
+    },
+    {
+      "question": "A student wants to locate every mention of a topic inside a large edited volume. Which feature should she check?",
+      "options": [
+        "The book’s price label",
+        "The index",
+        "The author’s photograph"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The price label has no guide to where a subject appears.",
+        "An index points readers to terms and topics within a longer work.",
+        "A photograph does not provide a topic locator."
+      ]
+    },
+    {
+      "question": "A lecturer asks students to list sources used in an essay so readers can follow up. What is this list called?",
+      "options": [
+        "A bibliography or reference list",
+        "A call number",
+        "A cumulative frequency table",
+        "A circulation slip"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A bibliography records source details that help readers identify and consult works.",
+        "A call number locates a library item rather than listing cited sources.",
+        "A frequency table summarises data, not research materials.",
+        "A circulation slip records borrowing activity instead of citations."
+      ]
+    },
+    {
+      "question": "A student finds two articles on the same topic but wants to know whether one has undergone specialist review. What should she inspect?",
+      "options": [
+        "The article’s font size",
+        "The student’s own first impression",
+        "The journal’s editorial and peer-review information"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Typography does not establish the article’s review process.",
+        "Personal impressions should not replace checking publication practices.",
+        "Editorial policies can show whether specialists review submissions before publication."
+      ]
+    },
+    {
+      "question": "A website gives a strong claim but names no author, evidence, or organisation. What is the best research response?",
+      "options": [
+        "Treat every online claim as verified",
+        "Check its origin and compare the claim with credible sources",
+        "Use it only because it agrees with a first guess"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Online publication does not guarantee accuracy; check authorship and supporting evidence.",
+        "Source origin and independent evidence help assess credibility and purpose.",
+        "Agreement with an initial belief is not a test of reliability."
+      ]
+    },
+    {
+      "question": "A student is writing about current public transport fares. Why should publication dates be checked carefully?",
+      "options": [
+        "New sources are always correct without review",
+        "Dates prove that an author is unbiased",
+        "Prices and policies can change, making older information outdated"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Recent publication does not remove the need to assess evidence.",
+        "A date does not reveal every interest or bias.",
+        "Time-sensitive facts may change, so a current source is often needed."
+      ]
+    },
+    {
+      "question": "A student uses a recording of a council meeting as direct evidence of what was said. How is that source classified for this study?",
+      "options": [
+        "A secondary source",
+        "A citation style",
+        "A primary source"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A secondary source would later interpret or analyse the meeting.",
+        "Citation style governs formatting rather than source type.",
+        "The recording directly documents the event being investigated."
+      ]
+    },
+    {
+      "question": "A review article compares results from several earlier studies. What kind of source is it for a question about those studies?",
+      "options": [
+        "A primary source",
+        "A call number",
+        "A raw observation",
+        "A secondary source"
+      ],
+      "correct": 3,
+      "reasons": [
+        "It is not the original study data or direct record of one event.",
+        "A call number identifies a library location, not a source category.",
+        "The article interprets findings rather than presenting only raw observations.",
+        "The review analyses and synthesises evidence produced in earlier research."
+      ]
+    },
+    {
+      "question": "A student copies three sentences from a website into an assignment but gives no citation. What academic problem has occurred?",
+      "options": [
+        "Paraphrasing",
+        "Peer review",
+        "Plagiarism"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Paraphrasing restates an idea in new wording and still requires citation.",
+        "Peer review is an editorial process, not source copying.",
+        "Uncredited copied wording presents another source’s language as the student’s own."
+      ]
+    },
+    {
+      "question": "A student paraphrases a researcher’s idea accurately in new wording. What is still needed?",
+      "options": [
+        "Quotation marks around every sentence",
+        "No source information at all",
+        "A citation crediting the source"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Quotation marks are for exact wording, not a genuine paraphrase.",
+        "Without attribution, readers cannot trace the source of the idea.",
+        "Paraphrased ideas remain borrowed and should be attributed to their source."
+      ]
+    },
+    {
+      "question": "A student plans to quote one sentence exactly from an article. Which practice is appropriate?",
+      "options": [
+        "Change one word and omit attribution",
+        "Present it as the student’s original wording",
+        "Use quotation marks and cite the source",
+        "Add the article title but no citation"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Changing a word does not make copied language original.",
+        "Exact wording belongs to the source’s author and cannot be claimed as new.",
+        "Quotation marks identify exact borrowed wording and a citation credits its source.",
+        "A title alone may not identify the source sufficiently or acknowledge the borrowing."
+      ]
+    },
+    {
+      "question": "A student keeps a note file with copied quotations, paraphrases, and personal thoughts all mixed together. What should she improve?",
+      "options": [
+        "Save every note under the same vague filename",
+        "Label quotations, paraphrases, and her own ideas separately",
+        "Keep only screenshots without recording where they came from"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Vague names make materials hard to retrieve and compare.",
+        "Clear labels reduce accidental copying and help the writer cite borrowed ideas accurately.",
+        "Screenshots without source details do not support reliable attribution."
+      ]
+    },
+    {
+      "question": "A student searches an academic database but gets thousands of results for “education.” What is a sensible adjustment?",
+      "options": [
+        "Remove every meaningful term",
+        "Assume all records answer the assignment",
+        "Add a focused concept such as “teacher feedback”"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Removing terms usually broadens rather than focuses a search.",
+        "A broad query will retrieve many records outside the assignment’s scope.",
+        "A more specific concept narrows results toward the actual research question."
+      ]
+    },
+    {
+      "question": "A search for “maternal health AND Nigeria” returns only a small number of results. What change could broaden it?",
+      "options": [
+        "Exclude Nigeria using NOT",
+        "Use a longer exact phrase only",
+        "Add more required concepts with AND",
+        "Try related terms with OR, such as “maternal care”"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Excluding the country removes records central to the topic.",
+        "A longer exact phrase can miss records using different wording.",
+        "More AND terms usually make the search narrower.",
+        "OR can retrieve records using either related term and increase coverage."
+      ]
+    },
+    {
+      "question": "A database search should return records containing both “student” and “wellbeing.” Which operator is usually appropriate?",
+      "options": [
+        "OR",
+        "NOT",
+        "AND"
+      ],
+      "correct": 3,
+      "reasons": [
+        "OR accepts either term and generally broadens the result set.",
+        "NOT excludes a concept rather than requiring both.",
+        "AND narrows results by requiring both concepts in a record."
+      ]
+    },
+    {
+      "question": "A researcher wants articles that use either “adolescent” or “teenager.” Which operator can include both word choices?",
+      "options": [
+        "NOT",
+        "OR",
+        "Equals"
+      ],
+      "correct": 1,
+      "reasons": [
+        "NOT removes a term rather than including alternatives.",
+        "OR retrieves records containing either related search term.",
+        "Equals is not the usual Boolean operator for combining synonyms."
+      ]
+    },
+    {
+      "question": "A search about “football” keeps returning American football results, but the student wants association football. What could help exclude the unwanted meaning?",
+      "options": [
+        "Add OR with more unrelated sports",
+        "Remove “football” from the search",
+        "Use NOT with a carefully chosen unwanted term"
+      ],
+      "correct": 3,
+      "reasons": [
+        "More alternatives may broaden results instead of filtering the problem.",
+        "Removing the core term would lose relevant association-football records too.",
+        "NOT can exclude records containing a term linked to the unwanted meaning."
+      ]
+    },
+    {
+      "question": "A student needs the exact phrase “first-generation students” in database results. Which search form may help?",
+      "options": [
+        "Put the phrase in quotation marks",
+        "Search only the word “students”",
+        "Use a random author name",
+        "Separate the words with NOT"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Quotation marks commonly request that the words appear together in that order.",
+        "A single broad word may retrieve many unrelated records.",
+        "An unrelated author name is unlikely to retrieve the needed phrase.",
+        "NOT would exclude a term rather than preserve the phrase."
+      ]
+    },
+    {
+      "question": "Before searching for sources on food insecurity among university students, what planning step is useful?",
+      "options": [
+        "Copy another student’s query without checking it",
+        "Search only a library shelf number",
+        "Break the topic into core concepts and possible synonyms"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Another query may not match this assignment’s scope or terminology.",
+        "A shelf number locates an item but does not search the topic broadly.",
+        "Concepts and synonyms help create flexible searches across different author wording."
+      ]
+    },
+    {
+      "question": "A database uses “lecturer” while the student searched “instructor.” What is the best next move?",
+      "options": [
+        "Repeat the identical search without changes",
+        "Try relevant synonyms and subject terms",
+        "Search only by article page count"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An unchanged query is unlikely to address the terminology gap.",
+        "Authors and databases may use different terms for similar concepts.",
+        "Page counts do not help identify topic terminology."
+      ]
+    },
+    {
+      "question": "A search returns too many records about “health.” The assignment is specifically about maternal health education. Which edit is best?",
+      "options": [
+        "Remove “health” and search nothing else",
+        "Add the more specific concept “maternal education”",
+        "Accept every result without screening",
+        "Add unrelated terms such as “music”"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Removing the topic term would not retrieve a useful focused set.",
+        "Adding a relevant concept makes the search closer to the assignment’s scope.",
+        "Broad results need screening for relevance to the question.",
+        "Unrelated terms reduce relevance and create noise in the database result list."
+      ]
+    },
+    {
+      "question": "A database search finds no results for a phrase copied from an assignment prompt. What should the student try?",
+      "options": [
+        "Assume the topic has never been studied",
+        "Add more quotation marks around the whole prompt",
+        "Break the phrase into key ideas and test alternate wording"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A failed query may reflect wording rather than absence of research.",
+        "Exact-phrase searching can narrow results further when the wording differs.",
+        "Different authors may describe the topic using other terms or combinations."
+      ]
+    },
+    {
+      "question": "A student wants a quick overview of a journal article before deciding whether to read it fully. Which part is most useful first?",
+      "options": [
+        "The copyright line",
+        "The abstract",
+        "The page footer"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Copyright information does not summarise the research question or findings.",
+        "An abstract briefly outlines the article’s purpose, approach, and main content.",
+        "A footer usually provides page details rather than an overview."
+      ]
+    },
+    {
+      "question": "A reader sees an article’s keywords: “teacher feedback,” “motivation,” and “assessment.” How should these help?",
+      "options": [
+        "They prove every claim in the article is true",
+        "They guarantee the article is peer reviewed",
+        "They signal key concepts for relevance and further searching"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Keywords do not substitute for checking evidence or reasoning.",
+        "Review status depends on the journal’s editorial process, not keywords alone.",
+        "Keywords identify central topics and can suggest useful terms for related searches."
+      ]
+    },
+    {
+      "question": "A study reports that a new teaching method improved scores. Which section should the reader inspect to learn how participants were studied?",
+      "options": [
+        "The article title only",
+        "The acknowledgements only",
+        "The methods section"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A title identifies a topic but cannot describe the full procedure.",
+        "Acknowledgements credit contributions and do not normally explain the study design.",
+        "The methods section explains the study design and how data were collected or analysed."
+      ]
+    }
+  ],
+  "written": []
+}

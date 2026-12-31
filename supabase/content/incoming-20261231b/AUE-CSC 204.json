@@ -1,0 +1,344 @@
+{
+  "code": "AUE-CSC 204",
+  "title": "Web Technologies",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A developer marks a title, paragraph, and list so a browser can interpret the page structure. Which language supplies these tags?",
+      "options": [
+        "A programming language executed only by a server",
+        "A protocol that encrypts network traffic",
+        "A database language used to query tables",
+        "The markup language used to structure web page content"
+      ],
+      "correct": 3,
+      "reasons": [
+        "JavaScript can execute in browsers and servers, but HTML supplies document structure.",
+        "TLS protects data in transit; it is not a language for marking page elements.",
+        "SQL queries relational databases and does not define a web document’s content structure.",
+        "HTML uses markup elements to structure page content such as headings, paragraphs, and lists."
+      ]
+    },
+    {
+      "question": "A page already has headings and links, but a designer changes their spacing, colour, and layout. Which language describes these visual rules?",
+      "options": [
+        "A tool used only to compile JavaScript",
+        "A language used to describe the presentation of web documents",
+        "A protocol for transferring email",
+        "A format for storing relational database rows"
+      ],
+      "correct": 1,
+      "reasons": [
+        "CSS styles documents and is not a compiler restricted to JavaScript.",
+        "CSS describes presentation such as colour, spacing, typography, and layout of web content.",
+        "Email transfer protocols move messages between systems, not style web elements.",
+        "Database formats store structured records and do not set presentation rules for web documents."
+      ]
+    },
+    {
+      "question": "A button click opens a menu and updates the page without reloading. Which language commonly implements this behaviour?",
+      "options": [
+        "A network cable standard",
+        "A database management system",
+        "A programming language commonly used to add behaviour to web pages",
+        "A markup language for defining page headings"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Cable standards define physical networking and do not provide page interaction logic.",
+        "A database system stores and queries data, whereas JavaScript can respond to user events.",
+        "JavaScript is a programming language often used in browsers to add behaviour to web pages.",
+        "HTML marks up headings and page structure, while scripts commonly implement interactive behaviour."
+      ]
+    },
+    {
+      "question": "A browser requests a page and the host sends a response containing the requested resource. Which protocol governs this exchange?",
+      "options": [
+        "A file compression algorithm",
+        "A programming language for browser styling",
+        "An application protocol used for web communication",
+        "A hardware interface for displays"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Compression reduces data size and can operate alongside HTTP, but it is not the web exchange protocol.",
+        "CSS controls visual presentation and does not define the browser-server request and response protocol.",
+        "HTTP is an application protocol used for communication between web clients and servers.",
+        "Display interfaces connect hardware components and do not transport web resource requests."
+      ]
+    },
+    {
+      "question": "A browser establishes an encrypted connection before sending an HTTP request to a site. What protocol form is being used?",
+      "options": [
+        "A version of HTML with extra tags",
+        "HTTP communication protected using TLS",
+        "A database backup format",
+        "A browser extension language"
+      ],
+      "correct": 1,
+      "reasons": [
+        "HTML defines page structure; adding tags does not secure network communication.",
+        "HTTPS is HTTP protected by TLS, which provides encryption and server authentication in transit.",
+        "Database backups preserve stored data and do not encrypt browser-server HTTP sessions.",
+        "Extension APIs add browser features, while HTTPS secures web protocol communication."
+      ]
+    },
+    {
+      "question": "A user enters an address that identifies a scheme, host, and path to a document. What kind of string is this?",
+      "options": [
+        "A data type for storing a colour",
+        "A unique password for a web server",
+        "A style rule applied to a page element",
+        "An address identifying a resource on a network"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Colour data represent styling values and are unrelated to locating a web resource.",
+        "Passwords authenticate access and should not be treated as resource addresses.",
+        "A CSS declaration styles an element and does not identify a network resource’s location.",
+        "A URL identifies a resource location and may specify scheme, host, path, or query."
+      ]
+    },
+    {
+      "question": "A browser looks up a human-readable domain and receives the address needed to contact its host. Which service performed the lookup?",
+      "options": [
+        "A system that maps domain names to network addresses",
+        "A language used to style document layouts",
+        "A protocol that stores browser history",
+        "A system for encrypting local files"
+      ],
+      "correct": 0,
+      "reasons": [
+        "DNS maps domain names to network addresses so clients can locate services.",
+        "CSS styles page layout rather than translating host names into addresses.",
+        "Browser history records visited resources and is not the domain-name resolution service.",
+        "Local file encryption protects stored content and does not resolve domain names to network addresses."
+      ]
+    },
+    {
+      "question": "A machine receives HTTP requests and sends page files or generated responses back to clients. What provides this service?",
+      "options": [
+        "Software or a computer that responds to web requests",
+        "A database row used for one visitor",
+        "A stylesheet that defines page colours",
+        "A browser feature that edits local images"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A web server is software or a computer that responds to web requests.",
+        "A database row stores data, whereas a web server handles requests and returns responses.",
+        "A stylesheet controls presentation and is content a server may deliver, not the server itself.",
+        "Image editing happens in a browser or graphics tool and does not answer client web requests."
+      ]
+    },
+    {
+      "question": "A user’s application requests a web page, interprets its HTML and CSS, and displays the result. What software is this?",
+      "options": [
+        "A server process that assigns domain names",
+        "A programming language for page layout",
+        "A service that stores DNS records only",
+        "Client software that requests and renders web resources"
+      ],
+      "correct": 3,
+      "reasons": [
+        "DNS servers resolve names; they do not render pages for people.",
+        "CSS describes layout and appearance, not the application that requests and displays resources.",
+        "DNS stores or serves name records, while browsers interpret web documents.",
+        "Browsers act as clients by requesting resources and rendering them for users."
+      ]
+    },
+    {
+      "question": "A document contains a paragraph marked with opening and closing tags, and the browser treats it as one component. What is it?",
+      "options": [
+        "A compiled instruction in a database",
+        "A document component identified by markup",
+        "A network connection between two routers",
+        "A browser setting for font size"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Database instructions and compiled code are unrelated to markup elements in a web document.",
+        "An HTML element is a document component represented by markup, often with tags and content.",
+        "Router links connect networks and are not components marked within an HTML document.",
+        "Font size is a style property, not the structural component identified by HTML markup."
+      ]
+    },
+    {
+      "question": "An image tag includes src and alt values that specify its file and text alternative. What are these values called?",
+      "options": [
+        "A browser history entry",
+        "Additional information specified on an element",
+        "A separate server required for every tag",
+        "A CSS file stored in a database"
+      ],
+      "correct": 1,
+      "reasons": [
+        "History entries record navigation and do not specify an image’s source or text alternative.",
+        "Attributes provide additional information or settings on an HTML element.",
+        "HTML tags do not each require a dedicated server; attributes add information to elements.",
+        "A CSS file contains style rules and is not the name for element metadata values."
+      ]
+    },
+    {
+      "question": "A page uses nav for navigation, main for primary content, and article for an independent story. What quality does this markup provide?",
+      "options": [
+        "Markup that hides all page content",
+        "Markup that uses only visual styling",
+        "Markup that runs database queries",
+        "Markup whose elements communicate the meaning of content"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Semantic markup identifies content structure rather than hiding it from readers and tools.",
+        "Visual styling is primarily handled by CSS; semantic elements express the roles of content.",
+        "Database queries retrieve data and are not executed by semantic HTML elements.",
+        "Semantic HTML uses elements whose names communicate content meaning and document structure."
+      ]
+    },
+    {
+      "question": "A site rearranges its navigation and columns on a phone while keeping content usable on a desktop. What design approach is shown?",
+      "options": [
+        "Design that always uses one fixed pixel width",
+        "Design that works only without a browser",
+        "Design that adapts a layout to different screen sizes",
+        "Design that removes content on mobile devices"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A fixed-width layout may overflow small screens and does not adapt to viewport changes.",
+        "Responsive web design is intended to work in browsers across screen sizes.",
+        "Responsive design adapts layouts to different viewport sizes while preserving access to content.",
+        "Removing content can reduce access rather than make the layout respond to device constraints."
+      ]
+    },
+    {
+      "question": "A stylesheet applies the same colour rule to every element with class notice. What part identifies the targeted elements?",
+      "options": [
+        "A method for choosing database indexes",
+        "A tool that selects a web hosting provider",
+        "A pattern that identifies elements for styling",
+        "A command that removes HTML from a server"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Database indexes speed queries and do not identify HTML elements for CSS rules.",
+        "Choosing a hosting provider concerns deployment, not targeting document elements for styling.",
+        "A CSS selector matches elements so style declarations can be applied to them.",
+        "Removing server HTML is not the role of a selector in a stylesheet."
+      ]
+    },
+    {
+      "question": "A script finds a paragraph node, changes its text, and inserts a new list item. What document model is it manipulating?",
+      "options": [
+        "A stylesheet file format",
+        "A structured object representation of a web document",
+        "A server-side encryption standard",
+        "A domain name registration system"
+      ],
+      "correct": 1,
+      "reasons": [
+        "CSS files contain style rules, while the DOM represents the page’s document structure.",
+        "The DOM represents a web document as structured objects that scripts can inspect and modify.",
+        "Encryption standards protect data in transit and do not represent page nodes for scripts.",
+        "Domain registration links names to ownership and is separate from a document’s internal structure."
+      ]
+    },
+    {
+      "question": "Before submitting a form, the browser checks that an email field contains a plausible address. Where is this validation performed?",
+      "options": [
+        "A database backup performed by the browser",
+        "A guarantee that server data is always valid",
+        "A method for hiding all form fields",
+        "Checks performed in the user’s browser before submission"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Database backups preserve data and are unrelated to checking a form before submission.",
+        "Browser checks can be bypassed, so they cannot guarantee that server-received data is valid.",
+        "Hiding fields changes presentation and does not check submitted values.",
+        "Client-side validation runs in the user’s browser before data is submitted to a server."
+      ]
+    },
+    {
+      "question": "A server rejects a form submission whose account number is invalid, even if browser checks were bypassed. What protection is being applied?",
+      "options": [
+        "A browser cache control directive",
+        "A domain name lookup performed by CSS",
+        "Checks performed by the server on received data",
+        "A visual effect that highlights invalid text only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Cache directives control storage behaviour and do not verify submitted account values.",
+        "DNS resolution maps names to addresses and is not performed by CSS or form validation.",
+        "Server-side validation checks data on the receiving server and remains necessary even when browser checks exist.",
+        "A visual warning improves usability but cannot enforce rules on the server’s stored data."
+      ]
+    },
+    {
+      "question": "A site stores a small preference in the browser so it can remember the user’s language on a later visit. What is stored?",
+      "options": [
+        "A network packet that always contains a password",
+        "A small piece of data stored by a browser for a site",
+        "A database table containing every web page",
+        "A program that compiles HTML into CSS"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Cookies may hold identifiers but do not always contain passwords, which should not be stored carelessly.",
+        "A cookie is a small piece of data a browser stores for a website.",
+        "A cookie does not contain every page; it stores limited site-related state or preferences.",
+        "HTML and CSS are separate technologies; cookies are data values rather than compilers."
+      ]
+    },
+    {
+      "question": "A site adds keyboard navigation, captions, and text alternatives so more people can use its content. What design goal is this?",
+      "options": [
+        "Reducing every page to one colour",
+        "Removing text alternatives from images",
+        "Making a website available only to registered staff",
+        "Designing web content so people with varied abilities can use it"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Using one colour does not ensure readable contrast or support people with diverse needs.",
+        "Text alternatives help convey image information to people using assistive technology.",
+        "Restricting access limits who can use a site and contradicts inclusive design.",
+        "Accessibility designs content so people with varied abilities can perceive, navigate, and use it."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how HTML, CSS, and JavaScript commonly work together in a web page.",
+      "marks": 10,
+      "model_answer": "HTML gives a page its structure and identifies content such as headings, links, and forms. CSS describes presentation, including layout and visual styles. JavaScript can respond to events and update page behaviour. A browser processes these resources together to present an interactive document. Clear separation of responsibilities can make a site easier to maintain."
+    },
+    {
+      "question": "Describe the steps that occur when a browser requests a page using a domain name.",
+      "marks": 10,
+      "model_answer": "The browser resolves the domain name through DNS to obtain a network address. It then makes a request to the relevant server using a web protocol such as HTTPS. The server processes the request and returns a response, often containing HTML and references to other resources. The browser reads those resources and renders the page. Exact details can vary with caching and application design."
+    },
+    {
+      "question": "Explain why responsive design and accessibility should be considered in web development.",
+      "marks": 10,
+      "model_answer": "Responsive design helps a layout remain usable across different screen sizes and devices. Accessibility considers how people with varied abilities interact with content, including keyboard use and assistive technologies. Developers can use meaningful structure, readable contrast, text alternatives, and flexible layouts. These practices improve access and usability for a broader range of users."
+    },
+    {
+      "question": "Distinguish client-side and server-side validation and explain why both may be useful.",
+      "marks": 10,
+      "model_answer": "Client-side validation runs in the browser and can give users quick feedback before they submit a form. Server-side validation checks data after it reaches the server and is necessary because browser checks can be bypassed. Both can improve the user experience and protect application logic. The server must treat received input as untrusted and validate it independently."
+    },
+    {
+      "question": "Describe the role of HTTP and HTTPS in web communication.",
+      "marks": 10,
+      "model_answer": "HTTP is an application protocol used for requests and responses between web clients and servers. HTTPS protects HTTP communication using TLS, helping provide confidentiality and integrity in transit and authentication of the server. HTTPS does not prove that a site’s content is truthful or safe, so users and developers still need other checks."
+    },
+    {
+      "question": "Explain what the DOM is and how a script can use it.",
+      "marks": 10,
+      "model_answer": "The Document Object Model is a structured object representation of a web document. Browser scripts can use it to find elements, read or change content, and respond to events. For example, a script may update a status message after a form action. Developers should keep the page usable and avoid relying only on visual changes to communicate important information."
+    }
+  ]
+}

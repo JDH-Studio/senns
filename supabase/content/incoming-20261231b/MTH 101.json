@@ -1,0 +1,1016 @@
+{
+  "code": "MTH 101",
+  "title": "Elementary Mathematics I",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Education-CCMAS-2023-New.pdf#page=752",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A student needs one set containing every value found in either A or B. Which operation should be used?",
+      "options": [
+        "\\(A \\setminus B\\)",
+        "\\(A^{c}\\)",
+        "\\(A \\cup B\\)",
+        "\\(A \\cap B\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The intersection keeps only shared elements, while union includes both sets.",
+        "A complement means outside the set, not every element in the union.",
+        "A union collects all elements that belong to either set.",
+        "The union includes elements from either set; intersection includes only shared elements."
+      ]
+    },
+    {
+      "question": "A report must list only values that appear in both sets A and B. Which set operation returns them?",
+      "options": [
+        "\\(A \\cap B\\)",
+        "\\(A \\cup B\\)",
+        "\\(A^{c}\\)",
+        "\\(A \\setminus B\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "An intersection keeps exactly the elements shared by both sets.",
+        "The union includes either set; intersection includes only shared elements.",
+        "A complement excludes elements in the set from the universal set.",
+        "Set difference removes elements of one set from the other."
+      ]
+    },
+    {
+      "question": "A survey's universal set is all respondents, and A contains those who chose option A. Which respondents are in A's complement?",
+      "options": [
+        "Only elements shared by \\(A\\) and another set",
+        "Elements that belong to \\(A\\) and every subset",
+        "Every element outside the universal set",
+        "Elements in the universal set that are not in \\(A\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Intersection requires membership in both sets, unlike a complement.",
+        "The complement excludes elements of A; it does not include A itself.",
+        "A complement is limited to the universal set, not outside it.",
+        "A complement contains universal-set elements that are not in A."
+      ]
+    },
+    {
+      "question": "Every element listed in A also appears in B. What relationship holds between the sets?",
+      "options": [
+        "Every element of \\(B\\) must be in \\(A\\)",
+        "\\(A\\) and \\(B\\) must have no elements in common",
+        "\\(A\\) must contain exactly one element",
+        "Every element of \\(A\\) is also an element of \\(B\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Subset inclusion runs from every element of A into B, not the reverse.",
+        "Disjoint sets have no overlap, but subset status does not require that.",
+        "A subset can have several elements and need not be a singleton.",
+        "Subset inclusion means every element of A also belongs to B."
+      ]
+    },
+    {
+      "question": "A = {1, 2} and B = {2, 3}; which values should appear in a list of their shared members?",
+      "options": [
+        "\\(\\{2\\}\\)",
+        "\\(\\{1, 3\\}\\)",
+        "\\(\\{1, 2\\}\\)",
+        "\\(\\{1, 2, 3\\}\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Only the element two belongs to both listed sets.",
+        "This is the union, which includes elements not shared by both sets.",
+        "This removes the shared value, though intersection keeps it.",
+        "Only the shared element belongs to the intersection; this includes A-only elements."
+      ]
+    },
+    {
+      "question": "A = {1, 2} and B = {2, 3}; what complete set includes each value appearing in either set?",
+      "options": [
+        "\\(\\{2\\}\\)",
+        "\\(\\{1, 2, 3\\}\\)",
+        "\\(\\{1, 2\\}\\)",
+        "\\(\\{1, 3\\}\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This is the intersection, which keeps only shared elements.",
+        "The union contains all distinct elements from both sets.",
+        "This omits the value three, which belongs to set B.",
+        "A union includes the shared value as well as values unique to either set."
+      ]
+    },
+    {
+      "question": "A three-item collection is used to build every possible selection, including the empty selection. How many subsets are possible?",
+      "options": [
+        "\\(3\\)",
+        "\\(6\\)",
+        "\\(9\\)",
+        "\\(8\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Three counts the elements, not the possible subsets.",
+        "Six is not the subset count; each element can be included or excluded.",
+        "Nine squares the element count instead of counting inclusion choices.",
+        "Each element can be included or excluded, giving eight subsets."
+      ]
+    },
+    {
+      "question": "A database query returns no matching records. Which set represents the result?",
+      "options": [
+        "A set with exactly one element",
+        "A set whose elements cannot be named",
+        "A set containing no elements",
+        "A set containing every possible element"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A singleton contains one element, unlike the empty set.",
+        "Unnameable elements do not define an empty set.",
+        "An empty set has no member elements by definition.",
+        "The empty set has no elements, not every element."
+      ]
+    },
+    {
+      "question": "A fraction can be written as p/q with integers p and q and q nonzero. What number class contains it?",
+      "options": [
+        "A number that cannot be placed on a number line",
+        "A number whose decimal expansion must terminate",
+        "A number expressible as \\(m/n\\) for integers \\(m,n\\) with \\(n \\ne 0\\)",
+        "Any number that is positive"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Rational numbers can be placed on the real number line.",
+        "A rational number need not have a terminating decimal; repeating decimals also qualify.",
+        "Rational numbers can be expressed as ratios of integers with nonzero denominator.",
+        "Positivity does not determine whether a number is rational."
+      ]
+    },
+    {
+      "question": "A real value cannot be expressed as a ratio of two integers. How is it classified?",
+      "options": [
+        "It must be a negative integer",
+        "It is not a real number",
+        "It always has a terminating decimal expansion",
+        "\\(\\sqrt{2}\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The definition concerns integer ratios, not whether a number is negative.",
+        "Irrational numbers are real but cannot be expressed as integer ratios.",
+        "A terminating decimal is rational, not irrational. This applies to the values in this question.",
+        "Irrational real numbers cannot be expressed as ratios of integers."
+      ]
+    },
+    {
+      "question": "A temperature is recorded as a whole number below zero with no fractional part. Which number set contains it?",
+      "options": [
+        "\\(-4\\)",
+        "\\(\\pi\\)",
+        "\\(\\sqrt{2}\\)",
+        "\\(3/5\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Negative four is an integer because integers include negative whole values.",
+        "Pi is not an integer and is irrational.",
+        "Square root of two is irrational, not an integer.",
+        "Three-fifths is a ratio of integers, not an integer."
+      ]
+    },
+    {
+      "question": "A ledger balance is −7; what number must be added to bring the total to zero?",
+      "options": [
+        "\\(1/7\\)",
+        "\\(-7\\)",
+        "\\(0\\)",
+        "\\(7\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "One-seventh is a reciprocal, not the additive inverse.",
+        "A number and its additive inverse sum to zero, so negative seven is wrong.",
+        "Zero is the sum, not the number that adds to negative seven.",
+        "Seven added to negative seven produces zero. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A nonzero value a is multiplied by another value to produce 1. Which expression supplies that factor?",
+      "options": [
+        "\\(-a\\)",
+        "\\(a + 1\\)",
+        "\\(0\\)",
+        "\\(1/a\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The reciprocal multiplies a nonzero a to give one.",
+        "The negative changes addition, not multiplication to one.",
+        "Adding one does not generally produce a multiplicative inverse.",
+        "A reciprocal multiplied by a nonzero value gives one."
+      ]
+    },
+    {
+      "question": "A point is located at −9 on a number line. How far is it from zero?",
+      "options": [
+        "\\(9\\)",
+        "\\(1/9\\)",
+        "\\(-9\\)",
+        "\\(0\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Nine is the distance of negative nine from zero.",
+        "One-ninth is a reciprocal, not an absolute value.",
+        "Absolute value is nonnegative distance from zero, so negative nine is wrong.",
+        "Zero is not the distance of negative nine from zero."
+      ]
+    },
+    {
+      "question": "A student changes 6 + 4 to 4 + 6 without changing the result. Which addition property justifies this?",
+      "options": [
+        "Associative property of addition",
+        "Distributive property",
+        "Commutative property of addition",
+        "Multiplicative identity"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Associativity changes grouping, while this equation swaps order.",
+        "Distribution applies multiplication across addition, not this order swap.",
+        "Swapping addend order demonstrates commutativity of addition. This applies to the values in this question.",
+        "The multiplicative identity concerns multiplying by one. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "To simplify 3(x + 5), a student multiplies 3 by both terms inside the parentheses. Which property is used?",
+      "options": [
+        "Distributive property",
+        "Commutative property",
+        "Associative property of multiplication",
+        "Additive inverse property"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Multiplication distributes over each term inside parentheses. This applies to the values in this question.",
+        "Commutativity swaps order, while this expands a product over a sum.",
+        "Associativity changes grouping, not multiplication across addition. This applies to the values in this question.",
+        "An additive inverse produces zero when added, unlike this expansion."
+      ]
+    },
+    {
+      "question": "A shop sells 3x red items and 2x blue items. How many items are represented altogether?",
+      "options": [
+        "\\(x\\)",
+        "\\(5x^{2}\\)",
+        "\\(5x\\)",
+        "\\(6x\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This subtracts coefficients rather than adding like terms.",
+        "This squares the variable, which is not part of addition.",
+        "Like terms add coefficients while keeping the common variable unchanged.",
+        "This multiplies the coefficients instead of adding them."
+      ]
+    },
+    {
+      "question": "Two identical packs each contain x items plus four extras. Which expression represents the total after expansion?",
+      "options": [
+        "\\(2x + 4x\\)",
+        "\\(x + 8\\)",
+        "\\(2x + 8\\)",
+        "\\(2x + 4\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This treats the constant four as though it contained x.",
+        "This fails to multiply the variable term by two.",
+        "The distributive property multiplies both terms by two.",
+        "This multiplies only the variable term and leaves the constant unchanged."
+      ]
+    },
+    {
+      "question": "A quadratic area expression x² − 9 is a difference of squares. Which pair of factors reproduces it?",
+      "options": [
+        "\\(x(x - 9)\\)",
+        "\\((x - 9)(x + 1)\\)",
+        "\\((x - 3)(x + 3)\\)",
+        "\\((x - 3)^{2}\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This factorisation expands to x squared minus nine x.",
+        "These factors expand to a different quadratic expression.",
+        "Difference of squares uses the conjugate factor pair shown.",
+        "This square expands to x squared minus six x plus nine."
+      ]
+    },
+    {
+      "question": "A taxi fare is 2x dollars plus a $3 fee, totaling $11. What value of x satisfies the equation?",
+      "options": [
+        "\\(x = 2\\)",
+        "\\(x = 14\\)",
+        "\\(x = 4\\)",
+        "\\(x = 7\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This divides eleven by two without first removing three.",
+        "This adds three instead of subtracting it before division.",
+        "This does not satisfy the original equation when substituted.",
+        "Subtracting three from both sides gives x equals four."
+      ]
+    },
+    {
+      "question": "Three equal groups each contain x − 2 objects, for 9 objects total. How many objects are in each group's variable amount x?",
+      "options": [
+        "\\(x = 1\\)",
+        "\\(x = 3\\)",
+        "\\(x = 11\\)",
+        "\\(x = 5\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This distributes three incorrectly across the parentheses. This applies to the values in this question.",
+        "This divides nine by three but omits adding back two.",
+        "This adds two after division rather than before correctly.",
+        "Expanding or isolating x gives five. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "An engineer needs the highest power of x in 4x³ − 2x + 1 to classify the polynomial. What is its degree?",
+      "options": [
+        "\\(4\\)",
+        "\\(1\\)",
+        "\\(0\\)",
+        "\\(3\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The leading coefficient is not the degree of this polynomial.",
+        "The highest exponent is three, so one is too small.",
+        "The nonzero constant term does not set the polynomial degree.",
+        "The highest power in the polynomial is three."
+      ]
+    },
+    {
+      "question": "For −2x² + 5x − 1, which number multiplies the term with the greatest power of x?",
+      "options": [
+        "\\(-2\\)",
+        "\\(2\\)",
+        "\\(-1\\)",
+        "\\(5\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The constant term is negative one, not the leading coefficient.",
+        "This drops the negative sign from the leading coefficient.",
+        "Five multiplies x, not the highest power term.",
+        "The coefficient of the highest power is negative two."
+      ]
+    },
+    {
+      "question": "A polynomial x² + 3x + 2 is divided by x + 1; what value remains after the quotient is removed?",
+      "options": [
+        "\\(0\\)",
+        "\\(-1\\)",
+        "\\(2\\)",
+        "\\(1\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The factor theorem shows x plus one divides the polynomial.",
+        "This confuses a coefficient with the remainder value.",
+        "This is not the remainder from evaluating the polynomial at negative one.",
+        "Substitution of negative one gives zero remainder. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A model must use an equation whose highest power of x is two. Which candidate is quadratic?",
+      "options": [
+        "\\(2x + 5 = 0\\)",
+        "\\(x^{2} + 2x - 3 = 0\\)",
+        "\\(x^{3} - 1 = 0\\)",
+        "\\(1/x + 2 = 0\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This equation is linear because its highest power is one.",
+        "A nonzero x-squared term makes this equation quadratic.",
+        "This equation is cubic because its highest power is three.",
+        "This reciprocal equation is not a quadratic polynomial in x."
+      ]
+    },
+    {
+      "question": "A student is preparing to use the quadratic formula. Which arrangement places all terms of a quadratic equation on one side?",
+      "options": [
+        "\\(ax + b = 0\\), with \\(a \\ne 0\\)",
+        "\\(ax^{3} + bx^{2} + c = 0\\)",
+        "\\(a/x^{2} + b = 0\\)",
+        "\\(ax^{2} + bx + c = 0\\), with \\(a \\ne 0\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This is linear, not a quadratic equation. This applies to the values in this question.",
+        "This has degree three, so it is cubic.",
+        "This expression is not in quadratic polynomial form.",
+        "The degree-two term and nonzero leading coefficient define quadratic form."
+      ]
+    },
+    {
+      "question": "A quadratic model gives x² − 5x + 6 = 0. Which two values make the expression zero?",
+      "options": [
+        "\\(-2\\) and \\(-3\\)",
+        "\\(1\\) and \\(6\\)",
+        "\\(2\\) and \\(3\\)",
+        "\\(-1\\) and \\(-6\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Substituting negative roots gives factors inconsistent with the constant term.",
+        "These roots multiply to six but sum to seven, not five.",
+        "Factoring gives x minus two times x minus three.",
+        "These negative roots produce a positive x coefficient instead."
+      ]
+    },
+    {
+      "question": "Before solving ax² + bx + c = 0, which expression predicts the number of real roots?",
+      "options": [
+        "\\(b^{2} + 4ac\\)",
+        "\\(a^{2} - 4bc\\)",
+        "\\(2a - b\\)",
+        "\\(b^{2} - 4ac\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The discriminant subtracts four a c from b squared.",
+        "This is not the quadratic discriminant expression. This applies to the values in this question.",
+        "This uses addition where the formula requires subtraction.",
+        "The stated expression is the standard discriminant. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A quadratic has b² − 4ac greater than zero. How many distinct real solutions should its graph cross?",
+      "options": [
+        "One repeated real root",
+        "Exactly three real roots",
+        "Two distinct real roots",
+        "No real roots"
+      ],
+      "correct": 2,
+      "reasons": [
+        "No real roots follow from a negative discriminant instead.",
+        "A zero discriminant gives a repeated root instead.",
+        "A positive discriminant gives two distinct real quadratic roots.",
+        "A positive discriminant gives two distinct real roots."
+      ]
+    },
+    {
+      "question": "For a real quadratic, b² − 4ac equals zero. What root pattern follows?",
+      "options": [
+        "No real roots",
+        "Two distinct real roots",
+        "Two non-real roots",
+        "One repeated real root"
+      ],
+      "correct": 3,
+      "reasons": [
+        "No real roots correspond to a negative discriminant.",
+        "Two distinct real roots correspond to a positive discriminant.",
+        "Two non-real roots are not implied by a zero discriminant.",
+        "A zero discriminant gives one repeated real quadratic root."
+      ]
+    },
+    {
+      "question": "A quadratic x² + 4x + 4 = 0 has a repeated solution. Which x-value makes its factors both zero?",
+      "options": [
+        "\\(4\\)",
+        "\\(-2\\)",
+        "\\(-4\\)",
+        "\\(2\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Positive four does not make the polynomial zero.",
+        "The equation factors as x plus two squared.",
+        "The repeated root is not the negative of the linear coefficient.",
+        "Substitution shows positive two does not solve the equation."
+      ]
+    },
+    {
+      "question": "A monic quadratic x² − 7x + 10 has roots r and s. What does the coefficient relationship give for their sum?",
+      "options": [
+        "\\(-7\\)",
+        "\\(7\\)",
+        "\\(10\\)",
+        "\\(-10\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "For this monic quadratic the root sum is seven.",
+        "The coefficient relation gives the sum as seven.",
+        "The root sum is seven, not the product ten.",
+        "The product is ten, not negative ten. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "For x² − 7x + 10 = 0 with roots r and s, what does the constant term give for their product?",
+      "options": [
+        "\\(7\\)",
+        "\\(10\\)",
+        "\\(-7\\)",
+        "\\(-10\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The root sum is seven, not the product.",
+        "The constant term gives the root product ten.",
+        "The negative root sum is not the product.",
+        "The product is positive ten, not negative ten."
+      ]
+    },
+    {
+      "question": "A savings balance follows 4, 7, 10, 13, adding the same amount each period. What is the next balance?",
+      "options": [
+        "\\(26\\)",
+        "\\(16\\)",
+        "\\(17\\)",
+        "\\(15\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Twenty-six does not continue the constant difference pattern.",
+        "The sequence increases by three at each step.",
+        "Seventeen would require a difference of four. This applies to the values in this question.",
+        "Adding the common difference three gives sixteen. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A sequence changes from 12 to 8 to 4 to 0 by a constant step. What is that step?",
+      "options": [
+        "\\(-12\\)",
+        "\\(-4\\)",
+        "\\(4\\)",
+        "\\(0\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This is the first term, not the common difference.",
+        "Each successive term is four less than the preceding term.",
+        "The terms decrease by four, not increase by four.",
+        "Zero is a sequence term, not the difference."
+      ]
+    },
+    {
+      "question": "A sequence starts at a and adds d each time. Which formula gives its term in position n?",
+      "options": [
+        "\\(a + nd^{2}\\)",
+        "\\(ad^{n}\\)",
+        "\\(a + (n - 1)d\\)",
+        "\\(a(n - 1) + d\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This multiplies the difference by n squared incorrectly.",
+        "A geometric-style power is not an arithmetic term rule.",
+        "The formula adds n minus one common differences to a.",
+        "This applies the difference once after multiplying the first term."
+      ]
+    },
+    {
+      "question": "A population measure doubles each period: 3, 6, 12, 24. What value comes next?",
+      "options": [
+        "\\(30\\)",
+        "\\(48\\)",
+        "\\(27\\)",
+        "\\(36\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Adding six ignores the fixed ratio of two.",
+        "Doubling twenty-four gives forty-eight. This applies to the values in this question.",
+        "Twenty-seven does not continue the doubling pattern. This applies to the values in this question.",
+        "Adding twelve does not preserve the sequence ratio."
+      ]
+    },
+    {
+      "question": "Each term in 5, 15, 45, 135 is multiplied by the same factor. What is the factor?",
+      "options": [
+        "\\(10\\)",
+        "\\(15\\)",
+        "\\(5\\)",
+        "\\(3\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Ten is the difference, not the ratio. This applies to the values in this question.",
+        "Fifteen is the second term, not the ratio.",
+        "Five is the initial term, not the common ratio.",
+        "Each term is three times its predecessor. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A geometric sequence begins at a and multiplies by r each step. Which expression gives term n?",
+      "options": [
+        "\\(a(n + r)\\)",
+        "\\(a + (n - 1)r\\)",
+        "\\(a + rn^{2}\\)",
+        "\\(ar^{n-1}\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This does not apply the repeated common ratio correctly.",
+        "This adds a multiple of r instead of multiplying by its power.",
+        "This uses n squared instead of the exponent n minus one.",
+        "The first term is multiplied by r to the n minus one power."
+      ]
+    },
+    {
+      "question": "An infinite geometric series has ratio r. Which restriction on r makes its partial sums approach a finite value?",
+      "options": [
+        "\\(|r| < 1\\)",
+        "\\(|r| > 1\\)",
+        "The first term must be zero",
+        "\\(r = 2\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The geometric series converges when the ratio magnitude is below one.",
+        "Convergence requires the ratio magnitude below one, not above.",
+        "A zero first term is sufficient but not the required general condition.",
+        "A ratio fixed at two makes terms fail to approach zero."
+      ]
+    },
+    {
+      "question": "A program adds 1 + 2 + ... + n. Which formula computes the total directly?",
+      "options": [
+        "\\(n^{2}\\)",
+        "\\(2n + 1\\)",
+        "\\(n(n + 1)/2\\)",
+        "\\(n(n - 1)/2\\)"
+      ],
+      "correct": 2,
+      "reasons": [
+        "This omits the factor needed for the arithmetic sum.",
+        "This is not the sum formula for the first n positive integers.",
+        "Pairing terms gives n times n plus one over two.",
+        "This expression is one n too small in the paired-sum formula."
+      ]
+    },
+    {
+      "question": "When expanding (1 + x)⁴, how many x² terms contribute to the coefficient of x²?",
+      "options": [
+        "\\(8\\)",
+        "\\(12\\)",
+        "\\(4\\)",
+        "\\(6\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Eight is not the coefficient from the binomial expansion.",
+        "Twelve does not match the number of ways to choose two factors.",
+        "The coefficient of x squared is the binomial coefficient six.",
+        "Choosing two of four factors gives coefficient six, not four."
+      ]
+    },
+    {
+      "question": "In (a + b)ⁿ, the coefficient of a chosen term counts selections of certain factors. What does it count?",
+      "options": [
+        "The number of terms in every polynomial",
+        "Ways to choose a specified number of factors",
+        "The sum of the powers in the expression",
+        "The value of the variable in each term"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The coefficient counts selections, not all terms in every polynomial.",
+        "The coefficient counts ways to choose terms from the factors.",
+        "It counts choices of factors, not the sum of powers.",
+        "It counts combinations of selected factors, not a variable value."
+      ]
+    },
+    {
+      "question": "A binomial expansion of (1 + x)⁵ is needed for a model. What number multiplies its x term?",
+      "options": [
+        "\\(1\\)",
+        "\\(10\\)",
+        "\\(25\\)",
+        "\\(5\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The constant coefficient is one, not the x coefficient.",
+        "Ten is the coefficient for the x-squared term.",
+        "Twenty-five is not a binomial coefficient in this expansion.",
+        "Choosing one of five factors gives coefficient five."
+      ]
+    },
+    {
+      "question": "A complex-number calculation squares the imaginary unit i. What real value results?",
+      "options": [
+        "\\(0\\)",
+        "\\(-1\\)",
+        "\\(i\\)",
+        "\\(1\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Zero is not the square of i. This applies to the values in this question.",
+        "The defining relation for i makes its square negative one.",
+        "i squared is real and equals negative one.",
+        "One is the square of the real number one, not i."
+      ]
+    },
+    {
+      "question": "A point is written as 4 − 3i. What is its horizontal coordinate on the Argand plane?",
+      "options": [
+        "\\(4\\)",
+        "\\(-3\\)",
+        "\\(-4\\)",
+        "\\(3i\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The real component is four. This applies to the values in this question.",
+        "This is the coefficient of i, not the real part.",
+        "The real part is not the negative of four.",
+        "This includes the imaginary unit, so it is not the real part."
+      ]
+    },
+    {
+      "question": "For 4 − 3i, which signed coefficient is attached to the imaginary unit?",
+      "options": [
+        "\\(-3i\\)",
+        "\\(-3\\)",
+        "\\(4\\)",
+        "\\(3\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The imaginary part is the coefficient negative three.",
+        "The imaginary part is the coefficient of i, not the full term.",
+        "Four is the real component, not the imaginary coefficient.",
+        "Three has the wrong sign for this complex number."
+      ]
+    },
+    {
+      "question": "Two complex signals 2 + i and 3 − 4i are combined. What is their sum after like parts are grouped?",
+      "options": [
+        "\\(5 - 3i\\)",
+        "\\(6 - 4i\\)",
+        "\\(1 + 3i\\)",
+        "\\(5 + 5i\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The real parts add to five and imaginary parts to negative three.",
+        "The imaginary coefficients add to negative three, not positive five.",
+        "This does not add either the real or imaginary parts correctly.",
+        "Adding real and imaginary parts separately gives five minus three i."
+      ]
+    },
+    {
+      "question": "A complex point is 3 + 4i. How far is it from the origin in the Argand plane?",
+      "options": [
+        "\\(5\\)",
+        "\\(25\\)",
+        "\\(1\\)",
+        "\\(7\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The modulus is the square root of nine plus sixteen.",
+        "Twenty-five is the squared modulus, not the modulus.",
+        "One is not the distance from the origin.",
+        "Seven is the sum of the component magnitudes, not modulus."
+      ]
+    },
+    {
+      "question": "To rationalize a denominator containing 2 − 5i, which complex conjugate should be multiplied?",
+      "options": [
+        "\\(2 + 5i\\)",
+        "\\(-2 - 5i\\)",
+        "\\(-2 + 5i\\)",
+        "\\(2 - 5i\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The conjugate reverses the sign on the imaginary component.",
+        "This changes the real sign as well, which conjugation does not.",
+        "Conjugation changes the sign of the imaginary part only.",
+        "This leaves the original number unchanged. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A complex value a + bi is plotted on the Argand diagram. Which ordered pair locates it?",
+      "options": [
+        "\\((a + b, 0)\\)",
+        "\\((b, a)\\)",
+        "\\((0, a - b)\\)",
+        "\\((a, b)\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This reverses the real and imaginary coordinates. This applies to the values in this question.",
+        "The real part is horizontal and imaginary coefficient vertical.",
+        "This does not encode the real and imaginary components.",
+        "The Argand point is the real part paired with imaginary coefficient."
+      ]
+    },
+    {
+      "question": "A trigonometric expression contains sin²θ + cos²θ. Which constant can replace it for any real θ?",
+      "options": [
+        "\\(\\tan \\theta\\)",
+        "\\(2\\)",
+        "\\(0\\)",
+        "\\(1\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Tangent is not the constant value of this identity.",
+        "Two is not the value of the sine-cosine square sum.",
+        "The Pythagorean identity equals one for every real angle.",
+        "The fundamental identity states that this sum equals one."
+      ]
+    },
+    {
+      "question": "For an angle where cos θ is not zero, which quotient expresses tan θ?",
+      "options": [
+        "\\(1 / \\sin \\theta\\)",
+        "\\(\\cos \\theta / \\sin \\theta\\)",
+        "\\(\\sin \\theta \\times \\cos \\theta\\)",
+        "\\(\\sin \\theta / \\cos \\theta\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This is cosecant, not tangent. This applies to the values in this question.",
+        "This is cotangent, the reciprocal ratio. This applies to the values in this question.",
+        "Multiplying sine and cosine does not define tangent.",
+        "Tangent is sine divided by cosine when cosine is nonzero."
+      ]
+    },
+    {
+      "question": "A right-triangle calculation needs the sine of a 30° angle. What exact value should be used?",
+      "options": [
+        "\\(\\sqrt{3}/2\\)",
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(1/2\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "This is the sine value for sixty degrees, not thirty.",
+        "Zero is not the sine of thirty degrees.",
+        "Sine of thirty degrees is not one. This applies to the values in this question.",
+        "The unit-circle sine of thirty degrees is one half."
+      ]
+    },
+    {
+      "question": "A triangle problem uses a 60° angle. What exact value does its cosine have?",
+      "options": [
+        "\\(\\sqrt{3}/2\\)",
+        "\\(1/2\\)",
+        "\\(-1\\)",
+        "\\(0\\)"
+      ],
+      "correct": 1,
+      "reasons": [
+        "This is the cosine value for thirty degrees, not sixty.",
+        "One half is the standard cosine value at sixty degrees.",
+        "The cosine value is positive one half, not negative one.",
+        "Cosine of sixty degrees equals one half. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "At a 45° angle, the opposite and adjacent legs of an isosceles right triangle match. What is the tangent?",
+      "options": [
+        "\\(\\sqrt{3}\\)",
+        "\\(0\\)",
+        "\\(1/2\\)",
+        "\\(1\\)"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Square root of three is tangent of sixty degrees.",
+        "Tangent of forty-five degrees is not zero. This applies to the values in this question.",
+        "One half is not the tangent of forty-five degrees.",
+        "Equal legs give a forty-five-degree tangent ratio of one."
+      ]
+    },
+    {
+      "question": "For angle θ in a right triangle, which side-length ratio defines sin θ?",
+      "options": [
+        "Hypotenuse divided by opposite side",
+        "Adjacent side divided by hypotenuse",
+        "Opposite side divided by hypotenuse",
+        "Opposite side divided by adjacent side"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Opposite over adjacent is tangent, not sine. This applies to the values in this question.",
+        "Sine uses the opposite side over the hypotenuse.",
+        "Sine is defined as opposite side divided by hypotenuse.",
+        "Adjacent over hypotenuse is cosine, not sine. This applies to the values in this question."
+      ]
+    },
+    {
+      "question": "A student has the adjacent side and hypotenuse for angle θ. Which ratio gives cos θ?",
+      "options": [
+        "Opposite side divided by hypotenuse",
+        "Adjacent side divided by opposite side",
+        "Hypotenuse divided by adjacent side",
+        "Adjacent side divided by hypotenuse"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Opposite over hypotenuse is sine, not cosine. This applies to the values in this question.",
+        "Adjacent over opposite is cotangent, not cosine. This applies to the values in this question.",
+        "This reverses the cosine ratio’s numerator and denominator.",
+        "Cosine is defined as adjacent side divided by hypotenuse."
+      ]
+    },
+    {
+      "question": "A graph of sin θ repeats after one full cycle. How many radians separate corresponding points on successive cycles?",
+      "options": [
+        "\\(2\\pi\\)",
+        "\\(4\\pi\\)",
+        "\\(\\pi/2\\)",
+        "\\(\\pi\\)"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The full period is two pi, not pi over two.",
+        "Four pi is twice the sine period. This applies to the values in this question.",
+        "Pi is half the sine period, not the full period.",
+        "Sine completes a full cycle after two pi radians."
+      ]
+    },
+    {
+      "question": "A formula is proved for a base case and then shown to hold from n to n + 1. What proof method establishes it?",
+      "options": [
+        "A finite list contains no repeated terms",
+        "A proposition holds for every real number automatically",
+        "A graph has exactly one intercept",
+        "A proposition holds for all integers from a starting value onward"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Repeated values in a finite list are unrelated to induction.",
+        "Induction proves a sequence of integer cases, not every real number automatically.",
+        "An intercept claim is unrelated to the induction method.",
+        "Induction proves a base case and then each successor case."
+      ]
+    },
+    {
+      "question": "Before proving the n-to-n+1 implication, what must a student verify to begin an induction proof?",
+      "options": [
+        "List examples without stating a base case",
+        "Assume the conclusion is false for all cases",
+        "Differentiate both sides of the statement",
+        "Verify the statement for the base case"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Differentiation is not the first step of ordinary induction.",
+        "The base case must be checked before the induction step.",
+        "Assuming falsehood does not establish an induction proof.",
+        "A proof by induction begins by verifying its base case."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain the difference between union, intersection, and complement of sets, using a small example.",
+      "marks": 10,
+      "model_answer": "The union of two sets contains every element that belongs to either set. Their intersection contains only elements shared by both. A complement contains elements in the chosen universal set that are not in the set being complemented. For example, if the universal set is \\(U = \\{1, 2, 3, 4\\}\\) and \\(A = \\{1, 2\\}\\), then the complement of \\(A\\) is \\(\\{3, 4\\}\\). A Venn diagram can show these regions clearly."
+    },
+    {
+      "question": "Describe how the discriminant helps classify the roots of a quadratic equation.",
+      "marks": 10,
+      "model_answer": "For a quadratic equation \\(ax^{2} + bx + c = 0\\), the discriminant is \\(b^{2} - 4ac\\). If it is positive, the equation has two distinct real roots. If it is zero, there is one repeated real root. If it is negative, there are no real roots, though there are complex roots. This classification follows from the quadratic formula and assumes the coefficient \\(a\\) is nonzero."
+    },
+    {
+      "question": "Explain the difference between arithmetic and geometric sequences and give a term rule for each.",
+      "marks": 10,
+      "model_answer": "An arithmetic sequence adds the same fixed difference \\(d\\) at each step. Its nth term can be written as \\(a + (n - 1)d\\), where \\(a\\) is the first term. A geometric sequence multiplies by a fixed ratio \\(r\\) at each step. Its nth term is \\(ar^{n-1}\\). For example, \\(2, 5, 8\\) has difference \\(3\\), while \\(2, 6, 18\\) has ratio \\(3\\)."
+    },
+    {
+      "question": "State the sine, cosine, and tangent ratios for an acute angle in a right-angled triangle.",
+      "marks": 10,
+      "model_answer": "For an acute angle in a right-angled triangle, sine is the length of the opposite side divided by the hypotenuse. Cosine is the adjacent side divided by the hypotenuse. Tangent is the opposite side divided by the adjacent side. These ratios relate an angle to side lengths, so the learner must identify the sides relative to the selected angle."
+    },
+    {
+      "question": "Outline the steps in a proof by mathematical induction.",
+      "marks": 10,
+      "model_answer": "First state the proposition and the starting integer. Verify the base case directly. Then assume the proposition holds for an arbitrary integer \\(k\\) in the allowed range. Using that assumption, prove it holds for \\(k + 1\\). Finally, explain that the base case and implication together establish the proposition for all integers from the starting value onward."
+    },
+    {
+      "question": "Explain how complex numbers can be represented on an Argand diagram.",
+      "marks": 10,
+      "model_answer": "A complex number \\(a + bi\\) is represented by the point \\((a, b)\\) on a plane. The horizontal coordinate is the real part \\(a\\) and the vertical coordinate is the coefficient \\(b\\) of \\(i\\). The modulus is the distance from the origin, equal to the square root of \\(a^{2} + b^{2}\\). The conjugate \\(a - bi\\) reflects the point across the real axis."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "code": "ENT 211",
+  "title": "Entrepreneurship and Innovation",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Education-CCMAS-2023-New.pdf#page=627",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Several students complain that affordable lunch options near campus are limited. What should an aspiring founder do first?",
+      "options": [
+        "Rent a large restaurant before checking demand",
+        "Print adverts claiming the food is already popular",
+        "Interview potential buyers and observe existing choices"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A costly commitment before learning demand exposes the founder to avoidable financial risk.",
+        "Unsupported popularity claims mislead buyers and provide no evidence about customer needs.",
+        "Customer conversations and observation test whether the reported need is widespread and specific."
+      ]
+    },
+    {
+      "question": "A staff member designs a faster stock-counting process for the supermarket where she works. Which entrepreneurial activity is this?",
+      "options": [
+        "Intrapreneurship within an existing organisation",
+        "A joint venture between unrelated businesses",
+        "Consumer-to-consumer trading",
+        "A public sector procurement exercise"
+      ],
+      "correct": 0,
+      "reasons": [
+        "She is developing an improvement inside an organisation that already employs her.",
+        "A joint venture requires cooperating separate parties, which this workplace example does not show.",
+        "No consumers are selling or exchanging goods with one another here.",
+        "The example describes internal process improvement, not government purchasing."
+      ]
+    },
+    {
+      "question": "A graduate starts a phone-repair service after struggling to find paid work. What best explains the venture’s initial motivation?",
+      "options": [
+        "A guaranteed high-growth opportunity",
+        "A corporate acquisition strategy",
+        "Necessity-based entrepreneurship"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The scenario gives no evidence of unusually strong market growth or guaranteed demand.",
+        "No existing company is being purchased in this example.",
+        "Limited employment alternatives can motivate a person to create a livelihood through self-employment."
+      ]
+    },
+    {
+      "question": "A trader sees that market women spend hours tracking orders by hand and proposes a simple shared order service. What is she acting on?",
+      "options": [
+        "A market with no possible competitors",
+        "An opportunity identified through a customer problem",
+        "A guaranteed source of profit"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The scenario says nothing about whether competing services exist.",
+        "A recurring customer difficulty may point to a useful service if testing confirms demand.",
+        "A problem can suggest opportunity, but it cannot guarantee commercial success."
+      ]
+    },
+    {
+      "question": "Before buying equipment for a new delivery service, an entrepreneur compares likely demand, cost, and possible losses. What does this show?",
+      "options": [
+        "Risk avoidance at every cost",
+        "Certainty about future income",
+        "Informed risk-taking"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The founder is proceeding after assessment rather than refusing every uncertain choice.",
+        "Estimating outcomes cannot make future demand certain, so risk remains despite careful planning.",
+        "Considering evidence and possible downside helps make uncertainty more manageable."
+      ]
+    },
+    {
+      "question": "A company replaces paper receipts with a tested digital receipt system that reduces customer waiting. Which feature makes this innovation?",
+      "options": [
+        "An existing process is renamed without changing it",
+        "A new approach is applied to create practical value",
+        "A product is copied without adapting it"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The described process changes how receipts are delivered, not merely its name.",
+        "The company put a changed process into use and reports a customer benefit.",
+        "The scenario describes an applied improvement rather than simple copying."
+      ]
+    },
+    {
+      "question": "A mobile payment service makes cash-only ticket booths less common. Which economic idea does this illustrate?",
+      "options": [
+        "Price discrimination",
+        "A business partnership",
+        "Creative destruction"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Nothing indicates that different buyers are charged different prices.",
+        "The prompt describes market change, not an agreement between owners.",
+        "A new service can displace older ways of serving the same customer need."
+      ]
+    },
+    {
+      "question": "A maker of school bags explains that its product is lightweight, repairable, and designed for daily bus travel. What has the maker clarified?",
+      "options": [
+        "The value proposition for a defined customer need",
+        "The legal form of ownership",
+        "The firm’s complete annual budget",
+        "The location of every competitor"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The statement identifies practical benefits relevant to how intended buyers use the bags.",
+        "The maker has described product value rather than ownership arrangements.",
+        "No income, expense, or financial forecast appears in the description.",
+        "The statement contains no competitor locations or market map."
+      ]
+    },
+    {
+      "question": "A tutoring start-up has little time for promotion. Which group is the clearest initial target market?",
+      "options": [
+        "All people who have ever attended school",
+        "First-year students in two nearby departments who need introductory maths support",
+        "Any organisation regardless of its learning needs"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Past schooling does not show current interest in this tutoring service.",
+        "This group is specific by location, study stage, subject, and likely need.",
+        "Organisations with unrelated needs are not a coherent initial customer segment."
+      ]
+    },
+    {
+      "question": "A founder wants to sell rechargeable study lamps. Which research question would best help test demand?",
+      "options": [
+        "Which logo colour does the founder personally like most?",
+        "How can the founder avoid speaking with possible buyers?",
+        "How do students currently study during outages, and what would they pay for a lamp?"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Founder preference does not show whether customers need or value the product.",
+        "Avoiding buyers leaves the central demand assumptions untested.",
+        "The question investigates current behaviour and willingness to pay among intended users."
+      ]
+    },
+    {
+      "question": "A student surveys 40 traders herself about how they receive supplier orders. What kind of data is she collecting?",
+      "options": [
+        "Secondary data",
+        "A published index number",
+        "Primary data",
+        "A population parameter"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Secondary data were collected previously or by another party for another purpose.",
+        "An index number summarises relative change and is not these interview responses.",
+        "She is obtaining responses directly for the investigation she is conducting.",
+        "A parameter is a numerical characteristic of a population, not a response source."
+      ]
+    },
+    {
+      "question": "A founder reads an existing industry report on online grocery buying before interviewing local households. What kind of source is the report?",
+      "options": [
+        "Primary research",
+        "A revenue stream",
+        "Secondary research"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The founder’s later household interviews would be primary research instead.",
+        "The report is not a method through which the venture earns income.",
+        "The report already exists and was not collected directly for this founder’s study."
+      ]
+    },
+    {
+      "question": "A team is unsure whether students will use a low-data budgeting app. What is a sensible minimum viable product test?",
+      "options": [
+        "Build every planned feature before inviting any user",
+        "Claim that the app is proven because friends praised its idea",
+        "Offer a simple working budget tracker to a small group and observe use"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Building all features first delays learning and increases the cost of a wrong assumption.",
+        "Praise for an idea is weaker evidence than observed use and feedback.",
+        "A simple usable version can test important assumptions with real users at limited cost."
+      ]
+    },
+    {
+      "question": "Users repeatedly abandon a prototype because registration asks for unnecessary details. What should the team learn from this test?",
+      "options": [
+        "Ignore the feedback because the prototype is already built",
+        "Add more questions to make the form seem serious",
+        "Conclude that every digital service will fail",
+        "Reconsider the registration assumptions and remove avoidable friction"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The purpose of a test is to learn, even after work has been done.",
+        "Adding questions would likely increase the friction users already reported.",
+        "One prototype test cannot establish that all digital services are unwanted.",
+        "Observed abandonment points to a testable design problem in the current registration flow."
+      ]
+    },
+    {
+      "question": "A cooperative buys grain from members, processes it, and sells packaged flour. Which description best captures its business model?",
+      "options": [
+        "The founder’s personal biography",
+        "How it creates value for buyers and brings in income",
+        "A list of every social media comment"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A biography does not describe the venture’s customer offer or revenue logic.",
+        "The model explains the value created and how sales or other income support operations.",
+        "Comments may inform decisions but do not define the operating model."
+      ]
+    },
+    {
+      "question": "A software service charges subscribers monthly for access to its scheduling tool. What is this payment method in its model?",
+      "options": [
+        "A fixed asset",
+        "A customer acquisition cost",
+        "A recurring revenue stream"
+      ],
+      "correct": 3,
+      "reasons": [
+        "An asset is a resource owned or controlled, not the subscription income method.",
+        "The payment comes from customers rather than being an expense to attract them.",
+        "Monthly subscription payments are a repeated way the service earns income."
+      ]
+    },
+    {
+      "question": "A bakery pays for flour, wages, and electricity to produce orders. How should these be treated in a basic plan?",
+      "options": [
+        "As a target market definition",
+        "As operating costs that require estimation",
+        "As evidence that demand is guaranteed"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The items are expenses, not a description of intended buyers.",
+        "These resources and services require spending to operate and fulfil orders.",
+        "Paying costs does not establish that enough customers will buy."
+      ]
+    },
+    {
+      "question": "A founder’s plan says only, “We will become successful soon.” How could the objective be improved?",
+      "options": [
+        "Keep the statement broad so it cannot be evaluated",
+        "Change the target whenever progress is reviewed",
+        "Set a specific, measurable milestone with a time frame"
+      ],
+      "correct": 2,
+      "reasons": [
+        "An uncheckable statement gives little direction or basis for learning.",
+        "Moving targets prevent meaningful comparison with actual progress.",
+        "A clear milestone and time frame let the team guide and assess its work."
+      ]
+    },
+    {
+      "question": "Two friends agree to own and operate a printing shop together. Which ownership arrangement are they forming?",
+      "options": [
+        "A loan agreement",
+        "An employment contract",
+        "A customer relationship",
+        "A partnership"
+      ],
+      "correct": 3,
+      "reasons": [
+        "No lender or borrowed funds are mentioned, so this is not a financing arrangement.",
+        "Neither person is described as an employee working for an owner.",
+        "The prompt describes ownership and operation, not a buyer purchasing a service.",
+        "They are two owners agreeing to conduct the business together."
+      ]
+    },
+    {
+      "question": "Two partners both assume the other will manage supplier payments, and invoices are missed. What would have helped prevent this?",
+      "options": [
+        "Avoiding any discussion of roles",
+        "Allowing duties to change without telling each other",
+        "Agreeing on responsibilities and decision processes early"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Silence about roles leaves the same uncertainty that caused missed invoices.",
+        "Uncommunicated changes make accountability and supplier-payment tracking harder to maintain.",
+        "Clear responsibility for supplier payments reduces gaps and confusion between owners."
+      ]
+    },
+    {
+      "question": "A local farm and a food processor jointly develop a new packaged product while remaining separate organisations. What arrangement fits?",
+      "options": [
+        "A sole proprietorship",
+        "A customer refund",
+        "A joint venture"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A sole proprietorship has one owner rather than two separate organisations collaborating.",
+        "No cancelled purchase or repayment is described in this joint product-development example.",
+        "Separate parties are cooperating on a specific shared business undertaking."
+      ]
+    },
+    {
+      "question": "A new tailor meets fabric suppliers and other designers to learn about reliable materials and referrals. What is the main value of this activity?",
+      "options": [
+        "Collecting names without a business purpose",
+        "Building relationships that support learning and cooperation",
+        "Avoiding contact with customers and suppliers"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The tailor is seeking relevant information and referrals, not contacts for their own sake.",
+        "Useful professional relationships can provide information, referrals, and opportunities to work together.",
+        "The example explicitly involves interacting with suppliers and designers."
+      ]
+    },
+    {
+      "question": "A delivery company and a retailer coordinate order data so customers receive clearer updates. What does this cooperation illustrate?",
+      "options": [
+        "A business alliance",
+        "A sole-owner structure",
+        "A market survey",
+        "A consumer complaint"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Separate businesses are cooperating to improve a shared part of customer service.",
+        "Two organisations are participating, so this is not sole ownership.",
+        "They are coordinating operations rather than collecting research responses.",
+        "No dissatisfied customer or complaint process is involved."
+      ]
+    },
+    {
+      "question": "Before opening a food-processing business, an owner checks which formal registrations and permissions apply. Why is this prudent?",
+      "options": [
+        "Registration alone proves the product is safe",
+        "Every business faces identical requirements in every location",
+        "Requirements can apply and should be understood before trading"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Registration does not replace product safety practices or relevant approvals.",
+        "Requirements can depend on the activity, location, and applicable rules.",
+        "Checking applicable obligations helps the venture plan lawful and responsible operations."
+      ]
+    },
+    {
+      "question": "A designer wants to use another company’s protected logo on her packaging. What should she do first?",
+      "options": [
+        "Assume every popular logo is free to use",
+        "Use it because the business is still small",
+        "Check the rights and obtain permission if required"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Popularity does not remove another owner’s rights or grant a commercial-use licence.",
+        "Small businesses are not automatically exempt from intellectual-property obligations.",
+        "A protected identifier may require permission or a licence before commercial use."
+      ]
+    },
+    {
+      "question": "A customer orders and pays for a phone accessory through a seller’s website. What kind of commercial activity is this?",
+      "options": [
+        "A cash-only transaction",
+        "A business merger",
+        "E-commerce",
+        "A physical inventory count"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The customer pays online, so the example is not cash-only.",
+        "A customer purchase does not combine two businesses.",
+        "The purchase is conducted through an electronic network.",
+        "No stock-counting activity is described; the customer is buying through a website instead."
+      ]
+    },
+    {
+      "question": "A Nigerian online shop sells a school bag directly to a student buying for personal use. Which model is this?",
+      "options": [
+        "B2B",
+        "C2C",
+        "B2C"
+      ],
+      "correct": 3,
+      "reasons": [
+        "B2B requires both transaction parties to be businesses.",
+        "C2C describes two consumers trading, whereas this transaction has a business seller.",
+        "A business is selling directly to an individual consumer."
+      ]
+    },
+    {
+      "question": "A student lists a used calculator on a platform and another student buys it. Which transaction model applies?",
+      "options": [
+        "B2B",
+        "C2C",
+        "C2B"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Neither participant is a business, which rules out a business-to-business transaction here.",
+        "Both seller and buyer are consumers in this example.",
+        "The student is selling to another consumer, not offering work to a firm."
+      ]
+    },
+    {
+      "question": "A wholesaler sells cartons of bottled water to a supermarket through an online portal. Which model is this?",
+      "options": [
+        "B2C",
+        "C2C",
+        "B2B"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The buyer is a retailer, not an individual consumer.",
+        "Neither party is acting as a private consumer here.",
+        "Both the wholesaler and supermarket are businesses in this transaction."
+      ]
+    },
+    {
+      "question": "A new shop uses local radio and a referral offer to bring in first-time buyers. What business activity is it pursuing?",
+      "options": [
+        "Customer retention",
+        "Supplier networking",
+        "Customer acquisition"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Retention focuses on encouraging existing customers to continue buying.",
+        "The promotion targets buyers rather than supplier relationships.",
+        "The activity is intended to attract people who have not bought before."
+      ]
+    }
+  ],
+  "written": []
+}

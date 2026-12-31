@@ -1,0 +1,488 @@
+{
+  "code": "AUE-GST 201",
+  "title": "Philosophy of Education",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A curriculum gives extensive time to examination drills but little time to discussion or creative work. Which issue should educators examine?",
+      "options": [
+        "Whether all schools use the same wall paint",
+        "Whether the curriculum’s priorities match its stated educational aims",
+        "Whether the curriculum has enough page numbers"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Paint colour is unrelated to the balance of learning experiences.",
+        "Time allocation can reveal which forms of learning a curriculum actually values.",
+        "Page numbering cannot show whether learners develop the intended capabilities."
+      ]
+    },
+    {
+      "question": "A learner says a teacher is unfair because she gave a low mark. What evidence should the teacher review first?",
+      "options": [
+        "The learner’s friendship with classmates",
+        "The teacher’s preferred marking colour",
+        "The learner’s work and the stated assessment criteria"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Friendships do not establish whether the submitted work met learning standards.",
+        "Ink colour does not explain the academic basis of a mark.",
+        "Comparing work with clear criteria helps determine whether the judgement was consistent."
+      ]
+    },
+    {
+      "question": "A student memorises a definition of citizenship but cannot explain how it applies to a community dispute. What learning gap is evident?",
+      "options": [
+        "The student has demonstrated practical judgement",
+        "The student has disproved the value of definitions",
+        "The student can recall wording but has not shown application or understanding",
+        "The student has mastered the concept completely"
+      ],
+      "correct": 2,
+      "reasons": [
+        "No reasoned application to the dispute has been demonstrated.",
+        "A definition can help learning even when further application is needed.",
+        "Recall is present, but the learner has not yet connected the idea to a new case.",
+        "Mastery would require more than repeating a phrase without explaining its use."
+      ]
+    },
+    {
+      "question": "A lecturer asks students to compare two arguments and identify each premise before stating which conclusion follows. What skill is being taught?",
+      "options": [
+        "Reciting a conclusion without support",
+        "Avoiding conceptual distinctions",
+        "Analysing reasoning structure"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The task explicitly asks students to inspect support rather than merely repeat an outcome.",
+        "The activity clarifies distinctions instead of avoiding them.",
+        "Separating premises from conclusions helps learners judge how evidence supports a claim."
+      ]
+    },
+    {
+      "question": "A school chooses a digital learning platform because a vendor promises higher scores, but no evidence is supplied. What is the main problem?",
+      "options": [
+        "The platform is digital rather than printed",
+        "The school asked learners what they need",
+        "The decision relies on an unsupported claim about educational outcomes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Digital format alone neither proves nor disproves the platform’s effectiveness.",
+        "Learner consultation can provide useful information rather than create the problem.",
+        "A promise without relevant evidence does not justify expecting better learning outcomes."
+      ]
+    },
+    {
+      "question": "A classroom rule is applied to every learner, but one group loses access to a required activity because transport is unavailable. What should the teacher consider?",
+      "options": [
+        "Whether the activity should become secret",
+        "Whether the group should be blamed for missing the activity",
+        "Whether the rule’s equal wording creates unequal participation in practice",
+        "Whether uniform enforcement always settles fairness"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Secrecy would not improve access or explain the rule’s purpose.",
+        "Blame does not address the transport condition affecting participation.",
+        "Fairness includes real effects, so identical wording may still create an access barrier.",
+        "Uniform enforcement alone cannot show that burdens are distributed fairly."
+      ]
+    },
+    {
+      "question": "A teacher gives extra reading time to a learner who needs it, while keeping the same learning objective. Which distinction matters here?",
+      "options": [
+        "Fairness always means identical resources and timing",
+        "The learner has been excused from learning",
+        "Equity can require different support to pursue a shared standard"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Identical timing can disadvantage learners whose needs differ.",
+        "Additional time supports access; it does not remove the task.",
+        "Equitable support responds to different barriers without necessarily changing the common goal."
+      ]
+    },
+    {
+      "question": "A teacher wants a class debate to develop reasoning, not just reward quick answers. Which structure best fits that aim?",
+      "options": [
+        "Let the teacher supply every conclusion",
+        "Give preparation time and ask speakers to support claims with reasons",
+        "End discussion whenever a claim is challenged"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Learners need opportunities to construct and assess arguments themselves.",
+        "Preparation and reasons support thoughtful participation beyond speed or confidence.",
+        "Challenges can help test claims when handled respectfully."
+      ]
+    },
+    {
+      "question": "A teacher wants to know whether learners can transfer a science concept to a local water-quality problem. Which task is most suitable?",
+      "options": [
+        "Ask learners to use the concept to interpret a new water sample scenario",
+        "Ask them to list the textbook page number",
+        "Ask whether they like the classroom chairs",
+        "Ask them to copy the concept definition repeatedly"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Applying a concept to a new situation provides evidence of transfer.",
+        "A page number does not show conceptual understanding.",
+        "Furniture preference is unrelated to the science learning objective.",
+        "Repeated copying measures reproduction of words rather than application."
+      ]
+    },
+    {
+      "question": "A principal says a strict policy must be right because “successful schools use it.” What is the weakness in that support?",
+      "options": [
+        "It explains how the policy affects learners",
+        "It establishes that all schools share the same context",
+        "It appeals to examples of popularity or success without showing relevant reasons"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The statement does not describe actual effects on learners.",
+        "Different schools may have different needs and conditions.",
+        "Other schools’ use of a policy does not by itself show that it is justified here."
+      ]
+    },
+    {
+      "question": "A teacher hears one parent’s complaint and concludes that all families oppose a new reading programme. What should happen next?",
+      "options": [
+        "Assume silence from other families means agreement",
+        "Gather broader perspectives before making a claim about families generally",
+        "Stop collecting feedback"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Silence has many possible causes and is not proof of support.",
+        "A wider, fair inquiry is needed before generalising about a varied group.",
+        "Further feedback could clarify the range of views and concerns."
+      ]
+    },
+    {
+      "question": "A student says a policy is harmful because it caused one learner to miss class. What information would strengthen the argument?",
+      "options": [
+        "A guess about the principal’s motives",
+        "The number of words in the policy title",
+        "Relevant details about the policy, the barrier, and whether the effect recurs"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Speculating about motive does not establish what the policy did.",
+        "A title’s length has no bearing on policy effects.",
+        "Specific evidence can show how the policy produced the outcome and whether it is a pattern."
+      ]
+    },
+    {
+      "question": "A learner changes a claim after classmates point out a counterexample. What is the strongest interpretation?",
+      "options": [
+        "The learner has lost all ability to reason",
+        "The learner must agree with every classmate",
+        "The learner is revising a generalisation in response to relevant evidence"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Updating a belief after evidence is a feature of careful reasoning.",
+        "Revision follows the evidence rather than a duty to agree with peers.",
+        "A counterexample can reveal that a broad claim needs narrowing or correction."
+      ]
+    },
+    {
+      "question": "A teacher asks learners to consider who benefits and who may be burdened by a school policy. Which kind of reasoning is encouraged?",
+      "options": [
+        "Memorisation of the policy wording only",
+        "Measurement of classroom noise",
+        "Ethical evaluation of consequences and fairness",
+        "Prediction of the next school holiday"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The task goes beyond repeating words to assess the policy’s impact.",
+        "Noise measurement cannot show who benefits or bears a burden.",
+        "Considering benefits and burdens examines moral effects and fair treatment.",
+        "Holiday timing does not address the policy’s ethical consequences."
+      ]
+    },
+    {
+      "question": "A learner argues that a rule is unjust because it applies differently to students with documented access needs. What should the class examine?",
+      "options": [
+        "Whether all differences in treatment are automatically unfair",
+        "Whether the learner’s identity settles the argument",
+        "Whether the different treatment removes a barrier while preserving a fair goal"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Different treatment may be necessary to address unequal barriers.",
+        "Identity alone does not decide whether the policy is justified.",
+        "A justified accommodation can support equal access to a shared educational purpose."
+      ]
+    },
+    {
+      "question": "A learner says an idea is true because it appears in a respected source. What should a critical reader also check?",
+      "options": [
+        "Whether the claim is easy to memorise",
+        "The source’s evidence, reasoning, context, and possible limitations",
+        "How many pages the source has"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Memorability does not establish truth; evidence and reasoning must support the claim.",
+        "Authority can matter, but claims still need relevant evidence and careful interpretation.",
+        "Length is not a reliable measure of a claim’s quality."
+      ]
+    },
+    {
+      "question": "A student uses an example from personal experience to support a claim about every university learner. What limitation should be noted?",
+      "options": [
+        "Personal experience can never count as evidence",
+        "The claim is automatically true because it is firsthand",
+        "One experience may not represent the wider student population"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Experience can provide evidence when its scope and limits are recognised.",
+        "Firsthand knowledge does not make a broad generalisation automatically true.",
+        "A personal case can inform discussion but is too narrow for a universal conclusion alone."
+      ]
+    },
+    {
+      "question": "A teacher says learners should obey because “the rule is the rule.” What is missing from this argument?",
+      "options": [
+        "A louder repetition of the same statement",
+        "A different name for the rule",
+        "A reason explaining why the rule is justified or useful"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Repeating an unsupported claim does not add justification.",
+        "Renaming the rule would not supply a supporting reason.",
+        "The statement repeats authority but does not explain the rule’s educational purpose."
+      ]
+    },
+    {
+      "question": "A teacher wants to encourage learner agency but must also keep a laboratory safe. Which approach best balances these aims?",
+      "options": [
+        "Make every choice for learners without explanation",
+        "Remove every rule so learners can decide all risks",
+        "Treat safety and agency as impossible to combine",
+        "Offer meaningful choices within clear safety boundaries"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Explaining boundaries supports informed responsibility rather than passive compliance.",
+        "Unrestricted risk can expose learners to avoidable harm.",
+        "Learners can exercise agency within reasonable safety requirements.",
+        "Bounded choices allow participation while preserving protections needed for safe work."
+      ]
+    },
+    {
+      "question": "A lecturer’s lesson plan assumes every student has reliable internet at home. What should be examined before assigning online work?",
+      "options": [
+        "Whether internet access is a fashionable topic",
+        "Whether access conditions make the task fair and feasible",
+        "Whether the assignment title is short"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A trend does not replace checking practical conditions.",
+        "Access differences can affect whether learners have a fair chance to complete the task.",
+        "Title length does not address whether students can access required online materials."
+      ]
+    },
+    {
+      "question": "A teacher notices that boys are called on more often even though all learners raise their hands. What is a useful first response?",
+      "options": [
+        "Assume the pattern is harmless because no one complained",
+        "Conclude that every learner prefers silence",
+        "Review participation patterns and adjust turn-taking fairly"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Lack of complaint does not prove that participation is equitable.",
+        "The observed difference does not show that all learners want silence.",
+        "Observed participation data can reveal whether classroom practice gives learners fair voice."
+      ]
+    },
+    {
+      "question": "A class studies a disputed historical event. Which teacher action best reflects epistemic care?",
+      "options": [
+        "Declare one account correct without showing support",
+        "Treat every claim as equally evidenced",
+        "Present credible sources, distinguish evidence from interpretation, and note uncertainty"
+      ],
+      "correct": 3,
+      "reasons": [
+        "An unsupported declaration hides the grounds for accepting the account.",
+        "Claims can differ in quality and evidential support.",
+        "Source comparison helps learners understand what evidence supports and where interpretation remains."
+      ]
+    },
+    {
+      "question": "A student challenges a teacher’s conclusion but offers no supporting reason. What is the best next step in discussion?",
+      "options": [
+        "Accept the challenge as proven",
+        "Invite the student to explain the grounds for the challenge",
+        "Change topic to avoid uncertainty"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A challenge still needs support before it establishes a conclusion.",
+        "Asking for reasons keeps the exchange open while making the claim assessable.",
+        "Avoidance leaves the issue and its supporting reasoning unexamined by learners."
+      ]
+    },
+    {
+      "question": "A school praises students only for test scores, although it also claims to value creativity and cooperation. What inconsistency should be discussed?",
+      "options": [
+        "Creativity cannot be taught in a school",
+        "Cooperation has no educational meaning",
+        "Its rewards may conflict with its stated educational values",
+        "Its test results automatically measure every valuable outcome"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The claim is about institutional priorities, not whether creativity is teachable.",
+        "Cooperation can be an educational aim and deserves clear meaning.",
+        "What institutions reward can shape behaviour differently from what their statements proclaim.",
+        "Test scores may measure some learning but not every valued capability."
+      ]
+    },
+    {
+      "question": "A student asks whether education should prepare people only for employment. Which follow-up question broadens the philosophical inquiry?",
+      "options": [
+        "Which office prints the employment forms?",
+        "How many jobs are listed online today?",
+        "What other personal and civic purposes should schooling serve?"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Printing processes do not broaden the discussion of educational purpose.",
+        "Current vacancy counts describe labour conditions, not all schooling aims.",
+        "The question examines additional purposes rather than assuming work is education’s only aim."
+      ]
+    },
+    {
+      "question": "A teacher wants learners to disagree productively about a moral dilemma. What should she establish first?",
+      "options": [
+        "A rule that only one viewpoint may be spoken",
+        "A prize for the most forceful speaker",
+        "Shared expectations for listening, reasons, and respectful challenge"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Silencing views prevents learners from examining reasons or learning from disagreement.",
+        "Forcefulness does not indicate ethical insight or good evidence.",
+        "Clear discussion norms support inquiry and make disagreement safer and more useful."
+      ]
+    },
+    {
+      "question": "A student says a policy is fair because it has always existed. Which response is most philosophically useful?",
+      "options": [
+        "Reject the policy only because it is old",
+        "Ask whether its history provides reasons for keeping it now",
+        "Avoid checking who is affected"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Age alone is not evidence that a rule is harmful.",
+        "A policy’s age does not settle its present effects or justification.",
+        "Affected learners’ experiences are relevant to judging a policy."
+      ]
+    },
+    {
+      "question": "A class discusses a religiously sensitive topic and one learner feels misrepresented. What should the teacher do?",
+      "options": [
+        "Invite clarification, represent views carefully, and protect respectful participation",
+        "Ask the learner to speak for every person in that faith",
+        "End all discussion of religion permanently",
+        "Treat the complaint as proof that one side is correct"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Careful clarification can correct misrepresentation while keeping discussion respectful.",
+        "No learner can represent every diverse member of a tradition.",
+        "A concern calls for better facilitation, not automatic silence on the topic.",
+        "A complaint identifies a concern but does not settle every factual question."
+      ]
+    },
+    {
+      "question": "A teacher reviews a lesson and notices that examples consistently portray rural life as backward. What should be reconsidered?",
+      "options": [
+        "The learners’ ability to memorise the examples",
+        "The number of pages in the lesson plan",
+        "The assumptions and representations built into the teaching examples"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Memorisation does not address the examples’ social meaning.",
+        "Page count has no bearing on whether examples reinforce a stereotype.",
+        "Repeated framing can communicate a hidden judgement that deserves critical review."
+      ]
+    },
+    {
+      "question": "A student asks whether a lecturer’s authority makes every lecture claim correct. Which reply is strongest?",
+      "options": [
+        "Every claim from an authority is automatically false",
+        "Expertise matters, but claims should still be supported and open to scrutiny",
+        "Students should never ask for clarification"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Rejecting claims solely because of authority is also poor reasoning.",
+        "Expert knowledge can guide learning, while reasons and evidence still matter.",
+        "Questions can clarify claims and support deeper understanding."
+      ]
+    },
+    {
+      "question": "A school evaluates a new teaching method using only one enthusiastic volunteer class. What limitation should be reported?",
+      "options": [
+        "The method is proven for every school",
+        "Volunteers cannot provide any useful evidence",
+        "The small self-selected group may not represent other learners or settings"
+      ],
+      "correct": 3,
+      "reasons": [
+        "One class cannot establish effectiveness across every school context.",
+        "Volunteer feedback may be useful, though its limits should be stated.",
+        "Self-selection and one setting limit how confidently results can be generalised."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how a school’s stated aims can differ from the values shown by its daily practices. Use one example.",
+      "marks": 10,
+      "model_answer": "A school may state that it values creativity, fairness, or civic participation, while its routines reward different behaviours. For example, if it praises collaboration but grades only individual speed, learners may receive a mixed message about what matters. Philosophical reflection compares stated aims with actual teaching, assessment, discipline, and resource choices. Evidence from learners’ experiences can help the school decide whether practice should change."
+    },
+    {
+      "question": "Discuss how a teacher can make classroom assessment more fair while keeping clear learning standards.",
+      "marks": 10,
+      "model_answer": "The teacher should state the learning objective and criteria clearly, then use evidence from each learner’s work consistently. Fairness may require accessible formats, extra time, or different ways to demonstrate learning when barriers exist. Support should enable access to the shared standard rather than remove the educational goal. The teacher should review outcomes and feedback to see whether the assessment works as intended."
+    },
+    {
+      "question": "Describe how a facilitator can support respectful disagreement during a philosophical discussion.",
+      "marks": 10,
+      "model_answer": "A facilitator can establish norms for listening, giving reasons, asking clarifying questions, and criticising claims without attacking people. The facilitator should invite quieter participants to contribute through different formats and keep attention on evidence and assumptions. Disagreement should remain open to revision when new reasons appear. These practices help learners examine ideas while protecting dignity and participation."
+    },
+    {
+      "question": "Explain why a claim about all learners should be supported by more than one person’s experience.",
+      "marks": 10,
+      "model_answer": "One person’s experience can reveal an important possibility, but it may not represent the range of learners. Broad claims require evidence that fits the group and context being discussed. A teacher can gather varied perspectives, observe learning, and note limitations in the evidence. This reduces overgeneralisation and helps decisions respond to actual differences rather than assumptions."
+    },
+    {
+      "question": "Compare equality and equity in an educational setting and give an example of each idea.",
+      "marks": 10,
+      "model_answer": "Equality can mean applying the same rule or providing the same resource to everyone. Equity considers whether learners face different barriers and may need different support to access a shared educational goal. For example, giving every learner the same printed handout is equal treatment, while also providing an accessible format for a learner who needs it supports equitable access. Fairness requires examining outcomes and reasons."
+    },
+    {
+      "question": "Explain how philosophical reflection can connect an educational principle to a classroom decision.",
+      "marks": 10,
+      "model_answer": "A teacher can identify the principle, such as learner agency or fairness, then clarify what it means in context. The teacher considers who is affected, what reasons support a choice, and what consequences may follow. Evidence from classroom work and participation can show whether the decision serves its aim. Reflection allows the teacher to revise practice when the reasons or evidence change."
+    }
+  ]
+}

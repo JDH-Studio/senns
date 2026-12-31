@@ -1,0 +1,1016 @@
+{
+  "code": "BIO 101",
+  "title": "General Biology I",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2022/12/Agriculture-CCMAS.pdf#page=285",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A sample contains the smallest living structures that can carry out life processes. What are they?",
+      "options": [
+        "The tissue",
+        "The ecosystem",
+        "The organ",
+        "The cell"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Tissues combine related cells, so they are larger biological levels than individual living units.",
+        "Ecosystems include communities and physical surroundings, far beyond a single living unit.",
+        "Organs contain multiple tissues and therefore cannot be the smallest structures that remain alive.",
+        "Cells perform essential life processes, while tissues are coordinated groups of similar cells."
+      ]
+    },
+    {
+      "question": "A dissolved nutrient enters a cell while some harmful molecules remain outside. Which structure regulates this exchange?",
+      "options": [
+        "The nucleolus",
+        "The cell membrane",
+        "The chromosome",
+        "The ribosome"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The nucleolus assembles ribosomal components inside the nucleus rather than controlling exchange across the cell surface.",
+        "The cell membrane is selectively permeable, allowing some substances across while restricting others.",
+        "Chromosomes package genetic information, whereas membrane proteins and lipids regulate substances entering cells.",
+        "Ribosomes build proteins from amino acids; they do not form the cell’s outer selective boundary."
+      ]
+    },
+    {
+      "question": "A eukaryotic cell needs to extract usable energy from nutrients using oxygen. Which organelle is central to this process?",
+      "options": [
+        "The Golgi apparatus",
+        "The lysosome",
+        "The mitochondrion",
+        "The nucleolus"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The Golgi apparatus modifies and sorts cell products; most aerobic ATP production occurs in mitochondria.",
+        "Lysosomes digest cellular materials, rather than serving as the main site of oxygen-dependent energy release.",
+        "Mitochondria use products of nutrient breakdown in aerobic respiration to generate much of a cell’s ATP.",
+        "The nucleolus produces ribosomal subunits, not the ATP generated during aerobic cellular respiration."
+      ]
+    },
+    {
+      "question": "A cell is making an enzyme by joining amino acids according to an mRNA sequence. Which structure performs this assembly?",
+      "options": [
+        "The centrosome",
+        "The vacuole",
+        "The ribosome",
+        "The cell wall"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Centrosomes help organise microtubules during cell division, rather than decoding messages to assemble proteins.",
+        "Vacuoles store water and other materials; they do not translate mRNA into a polypeptide chain.",
+        "Ribosomes read mRNA codons and link the corresponding amino acids into a protein.",
+        "Cell walls provide support outside the membrane, while protein translation occurs on ribosomes."
+      ]
+    },
+    {
+      "question": "A cell must coordinate gene expression and preserve its DNA. Which structure has the main role in this control?",
+      "options": [
+        "It digests every substance entering the cell",
+        "It makes all cellular energy directly",
+        "It forms the outer boundary in every organism",
+        "It contains genetic material and helps regulate cell activities"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Lysosomes digest selected cellular materials, while the nucleus mainly stores DNA and helps regulate activity.",
+        "Mitochondria generate much cellular ATP; the nucleus does not directly produce all usable energy.",
+        "Animal cells lack cell walls, and plant cell walls—not nuclei—provide an outer rigid layer.",
+        "The nucleus houses most eukaryotic DNA and regulates many activities through control of gene expression."
+      ]
+    },
+    {
+      "question": "A leaf cell captures light and uses it to build sugar from carbon dioxide and water. Which organelle enables this?",
+      "options": [
+        "They carry out photosynthesis",
+        "They digest worn-out mitochondria only",
+        "They move water through xylem",
+        "They control inheritance by making genes"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Chloroplasts contain chlorophyll and carry out photosynthesis, converting light energy into chemical energy stored in sugars.",
+        "Some organelles recycle damaged components, but chloroplasts’ defining role is photosynthesis rather than exclusive mitochondrial digestion.",
+        "Xylem transports water through plant tissues; chloroplasts use light in carbon fixation and sugar synthesis.",
+        "Genes are DNA segments inherited through chromosomes; chloroplasts capture light energy for photosynthetic sugar production."
+      ]
+    },
+    {
+      "question": "A plant cell stays firm and keeps its shape under pressure. What provides much of this support beyond the membrane?",
+      "options": [
+        "The nuclear envelope",
+        "The nucleolus",
+        "The cell wall",
+        "The Golgi vesicle"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The nuclear envelope surrounds the nucleus, not the whole plant cell, and cannot provide external mechanical support.",
+        "The nucleolus is a region inside the nucleus involved in ribosome production, not cell-shape support.",
+        "Cellulose-rich walls resist pressure and help many plant cells maintain shape beyond their plasma membranes.",
+        "Golgi vesicles transport cell products internally; they do not form the rigid support layer around plant cells."
+      ]
+    },
+    {
+      "question": "Organelles are suspended in material where many cell reactions occur. What is this internal material called?",
+      "options": [
+        "The genetic code found only outside cells",
+        "A rigid layer around every animal cell",
+        "Cell material in which many structures and reactions occur",
+        "A reproductive cell of a flowering plant"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Genetic information is encoded in DNA, while cytoplasm is the internal cell material surrounding many organelles.",
+        "Animal cells have no rigid cell wall; cytoplasm lies inside the plasma membrane and is not a shell.",
+        "Cytoplasm includes the fluid and suspended components where many cellular reactions and transport processes occur.",
+        "A pollen grain or ovule is reproductive, whereas cytoplasm occurs within cells across many tissues."
+      ]
+    },
+    {
+      "question": "A biopsy shows similar cells cooperating to contract and move a limb. What organisational level do they form?",
+      "options": [
+        "A group of similar cells performing related functions",
+        "A group of unrelated ecosystems",
+        "A population containing several species",
+        "A single molecule carrying hereditary information"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Muscle tissue contains similar cells coordinated for contraction, a shared function within an organism.",
+        "Ecosystems combine organisms and physical conditions; they are ecological systems rather than body structures.",
+        "Populations contain members of one species; several species together form a community.",
+        "DNA stores hereditary information, but a tissue consists of many organised cells."
+      ]
+    },
+    {
+      "question": "The stomach contains muscle, epithelial, and connective tissues working together. Which organisational level is it?",
+      "options": [
+        "A collection of organisms from different habitats",
+        "A set of genes on one chromosome",
+        "A structure made of tissues working together",
+        "A cell part that makes proteins"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Organisms from different habitats describe an ecological collection, not a structure made from coordinated tissues.",
+        "A chromosome carries genes, whereas an organ is a functional structure within a multicellular body.",
+        "An organ contains different tissues coordinated for particular functions, including the stomach’s role in digestion.",
+        "Ribosomes build proteins inside cells; organs are larger anatomical structures composed of several tissues."
+      ]
+    },
+    {
+      "question": "A microorganism performs nutrition, respiration, and reproduction without specialised tissues. What does this indicate about its body plan?",
+      "options": [
+        "An organism with no genetic material",
+        "An organism that contains only plant tissues",
+        "An organism that lives in only one habitat",
+        "An organism consisting of one cell"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Living cells contain hereditary material, so absence of DNA does not define a single-celled body plan.",
+        "Unicellular organisms have one cell and therefore do not contain plant tissues made of many cells.",
+        "Habitat range concerns where an organism lives, not how many cells make up its body.",
+        "A unicellular organism carries out its life functions within one cell rather than specialised tissues."
+      ]
+    },
+    {
+      "question": "A fungus does not walk or photosynthesise, yet it grows and obtains nutrients. Which shared feature identifies it as living?",
+      "options": [
+        "They all make their own food",
+        "They carry out life processes such as metabolism",
+        "They all have a nervous system",
+        "They all move from place to place"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Many organisms obtain food from other sources, so making food independently is not a universal life trait.",
+        "Metabolism includes chemical processes that sustain life and occurs across very different groups of organisms.",
+        "Nervous systems occur in some animals, while fungi and plants lack them but remain alive.",
+        "Locomotion is not universal; plants and fungi remain living despite staying fixed in one place."
+      ]
+    },
+    {
+      "question": "A biologist groups organisms by shared traits and ancestry to compare them systematically. What purpose does this classification serve?",
+      "options": [
+        "Organise organisms into groups using shared characteristics",
+        "Describe only where an organism was found",
+        "Name every individual organism separately",
+        "Replace observation with personal preference"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Classification organises organisms using shared characteristics, helping biologists compare relationships and communicate consistently.",
+        "Location is ecological information, but classification groups organisms by characteristics and evolutionary relationships.",
+        "Naming every individual separately would obscure useful groups; classification organises kinds of organisms instead.",
+        "Scientific classification relies on observable evidence and agreed criteria, not personal preference replacing observation."
+      ]
+    },
+    {
+      "question": "Two populations can mate and produce fertile offspring, while a third similar-looking group cannot. Which biological grouping best fits the first two?",
+      "options": [
+        "Every organism in a food chain",
+        "A group of organisms able to interbreed and produce fertile offspring",
+        "Any two organisms with the same body size",
+        "All organisms living in one particular habitat"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A food chain links species through feeding relationships; it does not combine them into one species.",
+        "The biological species concept groups organisms that can interbreed naturally and produce fertile offspring.",
+        "Similar body size can occur in unrelated organisms and is not enough to define a species.",
+        "A habitat can contain many unrelated species, so shared location alone does not establish a species boundary."
+      ]
+    },
+    {
+      "question": "Researchers count all the frogs of one species living in a pond during one season. What ecological unit are they studying?",
+      "options": [
+        "Organisms of different species in a community",
+        "Members of one species in an area at a given time",
+        "One organism together with its internal organs",
+        "All species and physical factors on Earth"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Different species together form a community; a population contains members of one species in an area.",
+        "A population consists of members of one species occupying a particular area at a particular time.",
+        "One organism’s organs describe its internal organisation, not a group counted in ecological fieldwork.",
+        "All species and physical conditions make up a broad ecosystem, not a single-species group in one area."
+      ]
+    },
+    {
+      "question": "A grassland survey records grasses, insects, birds, and fungi living together. What level includes these interacting species?",
+      "options": [
+        "All non-living features of a habitat",
+        "Populations of different species living and interacting in an area",
+        "One species living in an area",
+        "A single organism and its offspring"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Non-living conditions are abiotic factors, which influence a community but do not constitute it.",
+        "A community comprises populations of different species that live and interact in a shared area.",
+        "One species in an area is a population; a community includes multiple interacting species’ populations.",
+        "An organism and its offspring remain within one population if they belong to the same species."
+      ]
+    },
+    {
+      "question": "A pond study includes fish, algae, water chemistry, sunlight, and their interactions. What system is being studied?",
+      "options": [
+        "A climate region without living organisms",
+        "A community of organisms interacting with their physical environment",
+        "A population of one species only",
+        "A food chain without non-living factors"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A region lacking organisms has no biological community, so it cannot be an ecosystem in this sense.",
+        "An ecosystem includes a community together with physical conditions and their interactions.",
+        "A single-species population omits other organisms and abiotic conditions that define a whole ecosystem.",
+        "Food chains show feeding links, but ecosystems also include abiotic factors and other interactions."
+      ]
+    },
+    {
+      "question": "A field ecologist notes where a lizard shelters, finds food, and experiences suitable temperatures. What is being described?",
+      "options": [
+        "The complete genetic makeup of an organism",
+        "The role a species performs in a food web",
+        "The process by which cells divide",
+        "The place and conditions where an organism lives"
+      ],
+      "correct": 3,
+      "reasons": [
+        "An organism’s genetic makeup is its genotype; it does not identify the environment it occupies.",
+        "A species’ role and resource use describe its niche, not the place and conditions where it lives.",
+        "Cell division is a biological process, while habitat refers to an organism’s living environment.",
+        "A habitat is the place and set of environmental conditions in which an organism lives."
+      ]
+    },
+    {
+      "question": "A desert plant has a waxy surface that reduces water loss and improves survival. How is this feature best interpreted?",
+      "options": [
+        "A feature that can help an organism survive or reproduce in its environment",
+        "A temporary change made by an organism’s decision",
+        "A structure that has no effect on survival or reproduction",
+        "A learned fact passed directly into genes"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Adaptations are inherited features that can improve survival or reproductive success in an organism’s environment.",
+        "An individual’s deliberate temporary response is not a heritable population trait shaped over generations.",
+        "A feature unrelated to survival or reproduction would not explain improved performance in a particular environment.",
+        "Learned information is not directly inserted into genes; inherited variation must be present across generations."
+      ]
+    },
+    {
+      "question": "A hawk catches and consumes a mouse, gaining food while the mouse dies. Which ecological interaction is shown?",
+      "options": [
+        "Competition between members of the same species only",
+        "An interaction where both organisms benefit equally",
+        "An interaction where one organism captures and eats another",
+        "A relationship where one organism benefits without affecting another"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Competition occurs when organisms seek limited resources, rather than one capturing and eating another.",
+        "Mutualism benefits both partners, whereas consumption here benefits the hawk and kills its prey.",
+        "Predation occurs when a predator captures and consumes prey, transferring matter and energy between organisms.",
+        "Commensalism benefits one species without significant effect on the other; prey is harmed in predation."
+      ]
+    },
+    {
+      "question": "A tapeworm gains nutrients inside a mammal and reduces the host’s health without usually killing it immediately. What interaction is this?",
+      "options": [
+        "An interaction where both organisms benefit",
+        "A relationship where neither organism is affected",
+        "A process in which decomposers make sunlight",
+        "An interaction where a parasite benefits while harming its host"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Mutualism benefits both partners; the described host instead loses nutrients and experiences harm.",
+        "An unaffected partner characterises commensalism, whereas the host’s health declines in this example.",
+        "Decomposers recycle nutrients from organic matter; no organism produces sunlight through that ecological process.",
+        "Parasitism benefits the parasite while imposing costs on its host, often without immediately killing it."
+      ]
+    },
+    {
+      "question": "A pollinator obtains nectar while a flowering plant receives pollen transfer. Which relationship benefits both species?",
+      "options": [
+        "An interaction in which both participating species benefit",
+        "An interaction in which one benefits and the other is harmed",
+        "A competition for exactly the same resource",
+        "A relationship where neither species benefits"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Mutualism is an interaction where both species benefit, as pollinators gain food and plants gain pollen transfer.",
+        "Parasitism benefits one organism at another’s expense, unlike the reciprocal gains from nectar and pollination.",
+        "Competition involves shared limited resources; the plant and pollinator exchange different benefits in this case.",
+        "If neither participant benefits, the interaction is not mutualistic and may instead be neutral or harmful."
+      ]
+    },
+    {
+      "question": "Small fish shelter among a larger animal’s spines, while the larger animal shows no measurable benefit or harm. What is this interaction?",
+      "options": [
+        "A process where one predator eats another",
+        "An interaction where one species benefits and the other is not significantly affected",
+        "A relationship where both species benefit equally",
+        "An interaction where both species are harmed"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Predation involves one organism consuming another, not shelter use without a measurable effect on the host.",
+        "Commensalism benefits one species while the other experiences no significant effect.",
+        "Mutualism requires benefits to both species; the larger animal receives no significant benefit in this example.",
+        "An interaction harming both partners is not commensalism because the larger animal is unaffected here."
+      ]
+    },
+    {
+      "question": "Two plant species grow densely and both have reduced growth because water and light are scarce. Which interaction explains this?",
+      "options": [
+        "A relationship where both species receive unlimited resources",
+        "A process where organisms exchange genetic material only",
+        "A relationship where one organism always benefits without effect",
+        "A struggle for limited resources such as food or space"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Unlimited resources would reduce competition because neither species would need to contend for them.",
+        "Genetic exchange can alter variation, but it does not describe the struggle over scarce light and water.",
+        "Commensalism benefits one partner without affecting the other; both plants lose growth under resource scarcity.",
+        "Competition occurs when organisms require limited resources such as light, water, food, or space."
+      ]
+    },
+    {
+      "question": "In a food chain, an organism uses light energy to build sugars that later feed consumers. What role does it play?",
+      "options": [
+        "An organism that receives energy from the Sun directly in all cases",
+        "An organism that breaks down dead matter only",
+        "An organism that eats only other consumers",
+        "An organism that makes organic food from simpler substances"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Some producers use chemical energy instead of sunlight, so direct solar capture is not universal.",
+        "Decomposers break down dead matter, recycling nutrients rather than acting as primary food producers.",
+        "Consumers obtain organic food by eating organisms; they do not produce it from simpler substances.",
+        "Producers build organic molecules from simpler substances, often using light, and form the base of many food chains."
+      ]
+    },
+    {
+      "question": "After leaves fall, fungi and bacteria break them into simpler materials that return to the soil. What role do these organisms perform?",
+      "options": [
+        "Breaking down dead organic matter and recycling materials",
+        "Hunting only the largest consumers",
+        "Preventing all nutrient movement in soil",
+        "Producing sunlight for plants"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Decomposers digest dead material and release nutrients that can be reused by organisms and plants.",
+        "Predators hunt prey, while decomposers act mainly on dead organisms and organic remains.",
+        "Nutrient recycling moves materials through ecosystems rather than stopping their movement through soil.",
+        "Sunlight comes from the Sun; decomposers obtain energy by breaking down organic matter."
+      ]
+    },
+    {
+      "question": "A grassland mouse eats seeds and insects, while several predators also eat the mouse. How can these links be represented together?",
+      "options": [
+        "A single linear feeding sequence only",
+        "A diagram of cell organelles in a plant",
+        "A map showing one species’ range only",
+        "A network of interconnected feeding relationships"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A food chain traces one route of energy flow, while webs combine many overlapping feeding links.",
+        "An organelle diagram shows cell structure and cannot represent who eats whom in an ecosystem.",
+        "A range map shows where a species occurs, but it does not display feeding interactions.",
+        "A food web connects multiple feeding relationships, showing that organisms may have several food sources and predators."
+      ]
+    },
+    {
+      "question": "Only a fraction of the energy in plants becomes new herbivore biomass. What accounts for much of the difference?",
+      "options": [
+        "Producers contain no stored chemical energy",
+        "Energy is created anew at every feeding step",
+        "Organisms use and lose some energy through life processes",
+        "All consumed energy becomes new body tissue"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Producers store chemical energy in organic molecules made through photosynthesis or chemosynthesis.",
+        "Energy is transformed and transferred, not newly created at each feeding step, consistent with conservation laws.",
+        "Respiration, movement, heat loss, and uneaten material leave less energy available to the next trophic level.",
+        "Organisms use food energy for metabolism and movement, so only part becomes new tissue."
+      ]
+    },
+    {
+      "question": "During cell division, a long DNA molecule is packaged so genes can be copied and separated reliably. What structure is this?",
+      "options": [
+        "A protein that always forms a cell wall",
+        "A DNA-containing structure that carries genes",
+        "A cell organelle that produces glucose",
+        "A habitat occupied by one population"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Cell walls contain structural materials such as cellulose, while chromosomes package genetic information.",
+        "Chromosomes are DNA-containing structures with associated proteins that carry many genes.",
+        "Chloroplasts make sugars in photosynthetic cells; they are organelles rather than DNA packages.",
+        "A habitat is an environment occupied by organisms, not a structure inside a dividing cell."
+      ]
+    },
+    {
+      "question": "A DNA segment influences a heritable characteristic by coding for a functional product. What is that segment called?",
+      "options": [
+        "A type of cell membrane lipid",
+        "A DNA sequence associated with a functional product or inherited trait",
+        "A complete organism’s entire habitat",
+        "A group of unrelated individuals"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Membrane lipids help form cell boundaries, whereas genes are DNA sequences carrying hereditary information.",
+        "A gene is a DNA sequence associated with producing a functional RNA or protein and influencing traits.",
+        "A habitat describes where an organism lives; it is not a DNA sequence inherited by offspring.",
+        "A collection of unrelated organisms does not describe a gene, which is a molecular segment of DNA."
+      ]
+    },
+    {
+      "question": "A researcher examines a eukaryotic cell and traces inherited traits to DNA packaged in chromosomes. Where are most of those genes found?",
+      "options": [
+        "Only in the cell wall",
+        "Inside the Golgi apparatus exclusively",
+        "Only in the cytoplasm of every cell",
+        "On chromosomes in the nucleus, with some DNA also in organelles"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Cell walls are outside the plasma membrane and do not contain the chromosomes that carry most nuclear genes.",
+        "The Golgi apparatus modifies and sorts products; it is not the exclusive storage site for genes.",
+        "Most eukaryotic genes are nuclear, so they are not located only in cytoplasm.",
+        "Most genes occur on chromosomes in the nucleus, although mitochondria and chloroplasts also contain some DNA."
+      ]
+    },
+    {
+      "question": "Two versions of a gene produce different flower colours in a plant population. What are the versions called?",
+      "options": [
+        "A complete chromosome pair",
+        "One of the alternative forms of a gene",
+        "A physical feature of a habitat",
+        "A type of cell division"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A chromosome pair carries many genes; an allele is one version at a particular gene locus.",
+        "Alleles are alternative forms of a gene that may contribute to different trait outcomes.",
+        "A habitat feature is environmental, whereas alleles are inherited variants in DNA.",
+        "Cell division distributes genetic material, but an allele is a gene variant rather than a process."
+      ]
+    },
+    {
+      "question": "A plant carries two alleles for seed shape, one inherited from each parent. What term describes this genetic combination?",
+      "options": [
+        "The number of populations in a community",
+        "The environment in which an organism lives",
+        "The genetic constitution or allele combination of an organism",
+        "The observable appearance of an organism only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Population counts describe ecological organisation, whereas genotype concerns inherited information within an organism.",
+        "An organism’s habitat is environmental context and is not its allele combination.",
+        "Genotype refers to an organism’s genetic constitution, including the alleles present at relevant loci.",
+        "Observable traits are phenotype; genotype describes the inherited genetic combination that can influence them."
+      ]
+    },
+    {
+      "question": "Identical-twin plants have the same alleles but differ in height after growing under different light levels. What is height here?",
+      "options": [
+        "A pair of alleles with no visible effects",
+        "Observable characteristics shaped by genes and environment",
+        "The entire sequence of an organism’s DNA only",
+        "The set of habitats occupied by a species"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An allele pair is a genotype description, not the expressed height measured in the plants.",
+        "Phenotype means observable characteristics, which can reflect both inherited alleles and growing conditions.",
+        "DNA sequence is part of genotype; phenotype includes characteristics expressed through genes and environment.",
+        "Species habitat range is an ecological property rather than an individual’s observable trait."
+      ]
+    },
+    {
+      "question": "At one gene locus, a diploid plant inherits the same allele from both parents. How is its genotype described?",
+      "options": [
+        "Having two different alleles at that gene locus",
+        "Having two identical alleles at that gene locus",
+        "Having two different species in a population",
+        "Having no chromosome in a cell"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Two different alleles at a locus define heterozygosity, rather than the matching copies described here.",
+        "Homozygous means both alleles at a gene locus are the same in a diploid organism.",
+        "Species diversity describes a community, while homozygosity compares alleles at one organism’s gene locus.",
+        "A diploid genotype normally has chromosomes; absence of a chromosome is unrelated to homozygosity."
+      ]
+    },
+    {
+      "question": "A diploid organism has allele A from one parent and allele a from the other at one locus. What is its status there?",
+      "options": [
+        "Having two identical alleles at that gene locus",
+        "Having only one cell in an organism",
+        "Having no genes on a chromosome",
+        "Having two different alleles at that gene locus"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Two identical alleles make a locus homozygous, while the stated A and a versions differ.",
+        "Cell number describes body organisation and says nothing about whether alleles at a locus match.",
+        "Genes are DNA sequences on chromosomes; heterozygosity does not mean a chromosome lacks genes.",
+        "Heterozygous describes having two different alleles at a gene locus in a diploid organism."
+      ]
+    },
+    {
+      "question": "A heterozygous pea plant shows the tall trait because allele T masks t. Which allele is dominant in this cross?",
+      "options": [
+        "An allele that cannot be inherited",
+        "An allele expressed in a heterozygote for the trait considered",
+        "An allele found only in every population member",
+        "An allele that is always more common"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Alleles are inherited from parents; inability to be inherited contradicts their role in heredity.",
+        "In simple Mendelian cases, a dominant allele affects the trait phenotype when paired with a different allele.",
+        "An allele need not occur in every population member; dominance concerns expression in heterozygotes.",
+        "Dominant does not mean common: a dominant allele may be rare in a population."
+      ]
+    },
+    {
+      "question": "A human germ cell completes meiosis before gamete formation. What chromosome state do the resulting cells usually have?",
+      "options": [
+        "All chromosomes are removed from the cell",
+        "Diploid cells with twice the chromosome number are produced",
+        "Identical body cells are made for growth",
+        "Haploid cells with half the chromosome number are produced"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Meiosis separates chromosome sets but retains one copy of each chromosome in haploid products.",
+        "Meiosis halves chromosome number; diploid somatic cells are restored after fertilisation, not produced as gametes.",
+        "Mitosis makes genetically similar body cells for growth; meiosis reduces chromosome number and reshuffles alleles.",
+        "Meiosis usually produces haploid gametes with one chromosome set, half the diploid number."
+      ]
+    },
+    {
+      "question": "A damaged patch of skin is replaced by cells that retain the tissue’s chromosome number. Which division supports this repair?",
+      "options": [
+        "Changing an organism’s habitat",
+        "Mixing alleles between two individuals",
+        "Production of gametes with half the chromosome number only",
+        "Growth and replacement of cells"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Habitat changes are ecological events, whereas mitosis is cell division within an organism.",
+        "Allele mixing through fertilisation and recombination is associated with sexual reproduction, not mitotic repair.",
+        "Meiosis forms haploid gametes; mitosis generally maintains chromosome number during growth and tissue repair.",
+        "Mitosis produces daughter cells that support growth and replace damaged or worn-out cells."
+      ]
+    },
+    {
+      "question": "A sperm cell and an egg cell combine their genetic material, beginning development of a new individual. What event occurred?",
+      "options": [
+        "Fusion of gametes to form a zygote",
+        "Breakdown of an organism by decomposers",
+        "Division of one body cell into two identical cells",
+        "Movement of pollen to a stigma only"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Fertilisation is gamete fusion that forms a zygote and combines parental genetic material.",
+        "Decomposition recycles dead material and is unrelated to the union of reproductive cells.",
+        "Mitosis divides one cell into daughter cells; fertilisation combines gametes from two parents.",
+        "Pollination moves pollen to a stigma, but fertilisation involves fusion of gamete nuclei."
+      ]
+    },
+    {
+      "question": "After fertilisation, the sperm and egg nuclei unite before the first cell division. What is the resulting cell called?",
+      "options": [
+        "The cell formed after the fusion of gametes",
+        "An allele found in a chromosome",
+        "A mature unfertilised egg in every organism",
+        "A group of cells forming a tissue"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A zygote is the first cell formed by gamete fusion and contains genetic material from both parents.",
+        "An allele is a gene variant carried on a chromosome, not the whole fertilised cell.",
+        "An unfertilised egg is a gamete; a zygote forms only after fertilisation occurs.",
+        "A tissue contains many organised cells, while a zygote is one newly formed cell."
+      ]
+    },
+    {
+      "question": "A child and parent share an inherited blood-group characteristic. Which biological process accounts for this resemblance?",
+      "options": [
+        "Acquisition of every learned behaviour by genes",
+        "Changes in weather across a habitat",
+        "Movement of organisms between communities",
+        "Transmission of biological characteristics from parents to offspring"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Learned behaviours are not all encoded in genes, though some behaviour tendencies can have inherited influences.",
+        "Weather varies with atmospheric conditions and does not transmit biological traits from parents to offspring.",
+        "Migration changes where organisms live; heredity concerns the passage of traits between generations.",
+        "Heredity is the transmission of biological characteristics from parents to their offspring through genetic information."
+      ]
+    },
+    {
+      "question": "A DNA sequence in a cell is altered, creating a variant that may be inherited. What kind of event occurred?",
+      "options": [
+        "A transfer of energy between trophic levels",
+        "A temporary change in body position",
+        "A change in genetic material",
+        "A normal pairing of identical cells"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Trophic energy transfer is an ecosystem process, unrelated to changes in genetic material.",
+        "A temporary posture change does not alter DNA and is not a genetic mutation.",
+        "A mutation is a change in DNA sequence or other genetic material that can create new variation.",
+        "Cell pairing is not the definition of mutation; mutations involve changes to hereditary material."
+      ]
+    },
+    {
+      "question": "Siblings receive different combinations of parental chromosomes, and new DNA changes sometimes occur. What explains their genetic differences?",
+      "options": [
+        "Mutation and recombination can produce different allele combinations",
+        "The environment always creates the same genotype",
+        "Every offspring receives identical DNA from both parents",
+        "Natural selection removes all genetic differences immediately"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Mutation introduces new variants, while recombination and chromosome assortment create different allele combinations.",
+        "Environmental conditions can affect phenotype, but they do not always create the same genotype.",
+        "Sexual offspring inherit distinct allele combinations rather than identical copies of both parents’ entire DNA.",
+        "Selection changes allele frequencies over generations and does not instantly erase every genetic difference."
+      ]
+    },
+    {
+      "question": "In a dry year, birds with deeper beaks leave more offspring because they crack hard seeds more effectively. What process is illustrated?",
+      "options": [
+        "A deliberate breeding programme by a farmer",
+        "Differences in survival and reproduction linked to heritable variation",
+        "An organism choosing useful genes during its lifetime",
+        "A sudden change in an individual’s needs"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Farmer-directed breeding is artificial selection, while natural selection arises through environmental differences in success.",
+        "Natural selection occurs when heritable differences affect survival or reproduction, changing trait frequencies across generations.",
+        "Individuals do not choose their genes; selection acts on existing heritable variation and reproductive outcomes.",
+        "A changing need alone cannot alter inherited population traits without differential reproduction across generations."
+      ]
+    },
+    {
+      "question": "Over many generations, a beetle population’s inherited colour variants shift in frequency. What biological process does this describe?",
+      "options": [
+        "A single organism changing its body by intention",
+        "A change in an ecosystem’s weather over one day",
+        "Daily movement of organisms within a habitat",
+        "Change in heritable characteristics of populations across generations"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Intentional body changes in one individual do not constitute population-level inherited change across generations.",
+        "Short-term weather shifts are abiotic changes, not evolutionary changes in inherited traits.",
+        "Daily movement is behaviour within an individual’s lifetime and does not itself show inherited population change.",
+        "Evolution is change in heritable characteristics of populations across generations, often measured through allele frequencies."
+      ]
+    },
+    {
+      "question": "A heritable colour variant helps some insects avoid predators, and those insects leave more offspring. What may happen to the variant?",
+      "options": [
+        "All individuals change equally when they need to",
+        "Traits acquired during life always pass to offspring",
+        "Evolution has a fixed goal for every species",
+        "Heritable variations linked to reproductive success can become more common"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Need does not make every individual change equally; selection depends on inherited differences in reproductive success.",
+        "Acquired traits are not automatically inherited; Darwinian selection acts on heritable variation among organisms.",
+        "Evolution has no predetermined goal; environmental conditions influence which heritable variants become more common.",
+        "A heritable variant associated with greater reproductive success can increase in frequency over generations."
+      ]
+    },
+    {
+      "question": "An athlete develops larger muscles through training, but the change does not alter offspring DNA. Why is this not enough to explain evolution?",
+      "options": [
+        "Organisms never change their behaviour during life",
+        "Natural selection requires organisms to stop reproducing",
+        "All inherited traits are caused only by learning",
+        "Changes acquired during life are not necessarily passed through genes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Organisms can change behaviour and physiology during life, but that observation alone does not establish inheritance.",
+        "Natural selection requires differential reproduction, not a complete halt to reproduction.",
+        "Traits arise from genes and environment; learning does not cause every inherited characteristic.",
+        "Acquired changes are not necessarily encoded in genes passed to offspring, so inheritance needs heritable variation."
+      ]
+    },
+    {
+      "question": "A sequence of dated rock layers contains changing forms of an organism across geological time. What can fossils help researchers infer?",
+      "options": [
+        "It shows an organism’s complete DNA in all cases",
+        "It provides evidence of past life and change through time",
+        "It proves every extinct organism had identical descendants",
+        "It identifies the exact behaviour of every ancient species"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Most fossils do not preserve complete DNA, so anatomy and context often provide the available evidence.",
+        "Fossils preserve evidence of past organisms and help reveal biological change through geological time.",
+        "Descendants vary, and many lineages end; fossil evidence does not show identical descendants for every extinct species.",
+        "Fossils rarely reveal every behaviour; researchers infer past life cautiously from preserved structures and context."
+      ]
+    },
+    {
+      "question": "A reserve protects many species, genetic variants within populations, and several habitat types. What broad property is being conserved?",
+      "options": [
+        "The total energy stored in one food chain",
+        "The number of cells inside one organism",
+        "The amount of rainfall in a habitat",
+        "The variety of life at genetic, species, and ecosystem levels"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Food-chain energy measures ecosystem functioning, not the variety of genetic, species, and ecosystem life.",
+        "Cell count describes one organism’s structure, while biodiversity concerns variation among life at broader levels.",
+        "Rainfall is an abiotic condition that affects habitats but is not itself biodiversity.",
+        "Biodiversity includes variation within genes, among species, and across ecosystems."
+      ]
+    },
+    {
+      "question": "A sudden temperature drop changes which organisms can survive in a pond, even though no species is added. What kind of factor changed?",
+      "options": [
+        "A non-living environmental condition such as temperature",
+        "A predator feeding on prey",
+        "A plant producing seeds",
+        "A parasite living on a host"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Temperature is non-living and can influence survival, making it an abiotic habitat factor.",
+        "Predation is a biotic interaction between living organisms, not a physical environmental condition.",
+        "A seed-producing plant is living, so it is a biotic component of the habitat.",
+        "A parasite and host are organisms involved in a biotic relationship rather than abiotic conditions."
+      ]
+    },
+    {
+      "question": "A field team records a food shortage caused by several herbivores eating the same plants. Which observation is biotic?",
+      "options": [
+        "The amount of sunlight",
+        "The pH of pond water",
+        "The soil temperature",
+        "Competition among organisms for food"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Sunlight is a non-living energy input, so it is an abiotic factor.",
+        "Water pH is a chemical condition of the environment and is classified as abiotic.",
+        "Soil temperature is physical and non-living, making it another abiotic environmental condition.",
+        "Competition among organisms is a living interaction and therefore counts as a biotic factor."
+      ]
+    },
+    {
+      "question": "A fish completes feeding, sheltering, and breeding within a lake. What kind of habitat supports these activities?",
+      "options": [
+        "A habitat in which water is the main living environment",
+        "A habitat found only inside a host organism",
+        "A place used only during migration",
+        "A dry region without living organisms"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Aquatic habitats are water-based environments such as lakes, rivers, wetlands, and oceans.",
+        "A host’s interior is an internal habitat, but it is not specifically an aquatic environment.",
+        "Migration describes seasonal movement; aquatic refers to the kind of environment where organisms live.",
+        "A dry region without organisms is not a water-based habitat supporting the fish’s life cycle."
+      ]
+    },
+    {
+      "question": "Removing an insect pollinator reduces seed production in a plant, which then affects animals that eat its fruit. Why did the effects spread?",
+      "options": [
+        "Each species lives without affecting any other",
+        "They affect one another through feeding and other interactions",
+        "All resources are unlimited in every habitat",
+        "Organisms do not respond to physical conditions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Species can affect one another through food, shelter, pollination, competition, and other ecological links.",
+        "Pollination and feeding links connect organisms, so a change in one population can affect others.",
+        "Resources are often limited, and their availability can shape relationships among organisms in a habitat.",
+        "Organisms respond to temperature, water, and other conditions, linking biotic and abiotic components."
+      ]
+    },
+    {
+      "question": "A population produces new individuals that can continue its lineage after older members die. Which life process makes this possible?",
+      "options": [
+        "The biological process by which organisms produce offspring",
+        "A form of competition between populations",
+        "A process that only increases an organism’s body size",
+        "A method for classifying ecosystems"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Reproduction is the biological process by which organisms produce offspring, sexually or asexually.",
+        "Competition concerns access to limited resources, not the production of new organisms.",
+        "Growth increases an individual’s size, while reproduction generates offspring that continue a lineage.",
+        "Classification groups ecosystems or organisms; it does not create offspring for a population."
+      ]
+    },
+    {
+      "question": "A bacterium divides and produces two descendants without joining with another cell. What reproductive mode is shown?",
+      "options": [
+        "A process that always involves two parents",
+        "Production of offspring from one parent without gamete fusion",
+        "Production of offspring through fusion of gametes",
+        "The transfer of pollen between flowers only"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Asexual reproduction can occur from one parent and does not require two parents.",
+        "Asexual reproduction produces offspring from one parent without fusion of gametes.",
+        "Gamete fusion defines sexual reproduction, whereas the bacterium divides without gametes joining.",
+        "Pollen transfer is pollination in flowering plants and precedes sexual reproduction there."
+      ]
+    },
+    {
+      "question": "Offspring from two parents show varied traits, so some may cope better if conditions change. What advantage can sexual reproduction provide?",
+      "options": [
+        "It can generate genetic variation among offspring",
+        "It removes all harmful alleles from a population",
+        "It always produces offspring faster than asexual reproduction",
+        "It guarantees every offspring survives"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Combining parental alleles and recombination can increase genetic variation among sexual offspring.",
+        "Sexual reproduction reshuffles alleles; it does not automatically remove every harmful variant from populations.",
+        "Sexual reproduction may require more time and partners, so it is not always faster than asexual reproduction.",
+        "Variation can improve population resilience, but it cannot guarantee survival for every offspring."
+      ]
+    },
+    {
+      "question": "A bee carries pollen from a flower’s anther to another flower’s receptive surface. Which process has occurred?",
+      "options": [
+        "Movement of seeds from fruit to soil",
+        "Absorption of minerals by the roots",
+        "Transfer of pollen from anther to stigma",
+        "Fusion of sperm and egg in the ovary"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Seed dispersal moves seeds away from the parent plant and occurs after fertilisation and development.",
+        "Roots absorb water and minerals from soil, unrelated to pollen movement between floral structures.",
+        "Pollination transfers pollen from an anther to a stigma, enabling later fertilisation in flowering plants.",
+        "Gamete fusion is fertilisation, which follows pollination rather than describing pollen transfer itself."
+      ]
+    },
+    {
+      "question": "Pollen grains land on the sticky tip of a flower’s carpel before growing toward the ovary. Which structure received them?",
+      "options": [
+        "It produces roots for the plant",
+        "It forms the plant’s vascular tissue",
+        "It receives pollen during pollination",
+        "It stores all food for the embryo"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Roots arise from root meristems, while the stigma is part of the flower’s female reproductive structure.",
+        "Vascular tissues transport water and sugars through plants, whereas the stigma participates in reproduction.",
+        "The stigma is the receptive surface that catches pollen during pollination.",
+        "Seeds store food for embryos; the stigma instead receives pollen on the carpel."
+      ]
+    },
+    {
+      "question": "After a volcanic eruption, lichens colonise bare rock, followed over time by grasses and shrubs. What process is occurring?",
+      "options": [
+        "A sudden change in an individual’s genotype",
+        "The daily movement of animals to feed",
+        "The transfer of pollen between two plants",
+        "A gradual change in a community’s composition over time"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A mutation changes genetic material in an individual, whereas succession tracks community changes over time.",
+        "Daily foraging is animal behaviour and does not explain gradual replacement of community members.",
+        "Pollen transfer is a reproductive event, not a sequence of ecological community changes.",
+        "Ecological succession is gradual change in community composition as species colonise and alter environments."
+      ]
+    },
+    {
+      "question": "A deer population levels off as food and shelter become limiting in its forest. What ecological quantity does this stable limit represent?",
+      "options": [
+        "The population size an environment can support under given conditions",
+        "The number of species that can ever evolve",
+        "The amount of food one organism consumes in a day",
+        "The total number of cells in a population"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Carrying capacity estimates the population size an environment can sustain under current conditions and resources.",
+        "Species evolution has no fixed maximum count; carrying capacity concerns populations supported by a particular environment.",
+        "An individual’s daily food intake is a rate of consumption, not a population-level ecological limit.",
+        "Cell number is a biological count, while carrying capacity estimates supportable individuals in an environment."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the relationship between cells, tissues, organs, and organ systems in a multicellular organism.",
+      "marks": 10,
+      "model_answer": "Cells are the basic structural and functional units of life. Similar cells can work together as a tissue. Different tissues combine to form an organ with particular functions. Organs coordinate within organ systems, and organ systems work together to support the whole organism. This organisation allows specialised tasks while keeping the organism’s activities connected."
+    },
+    {
+      "question": "Explain how genes, alleles, genotype, and phenotype are related.",
+      "marks": 10,
+      "model_answer": "A gene is a DNA sequence associated with a functional product or inherited characteristic. Alleles are alternative forms of a gene. An organism’s genotype describes its allele combination, while its phenotype describes observable characteristics. Phenotype can reflect both genotype and environmental influences. Inheritance passes genetic information from parents to offspring, but offspring may receive different allele combinations."
+    },
+    {
+      "question": "Compare mitosis and meiosis by purpose and outcome.",
+      "marks": 10,
+      "model_answer": "Mitosis commonly produces genetically similar body cells used in growth and cell replacement. It generally maintains the chromosome number of the parent cell. Meiosis produces haploid cells used in sexual reproduction and reduces chromosome number by half. It can contribute to genetic variation through processes that create different allele combinations. The two processes therefore have different roles in organisms."
+    },
+    {
+      "question": "Explain natural selection and how it can change a population over generations.",
+      "marks": 10,
+      "model_answer": "Individuals in a population may have heritable variations. If some variations are associated with greater survival or reproductive success in a particular environment, individuals carrying them may leave more offspring. Over generations, the associated alleles can become more common. Natural selection acts on variation already present or arising through genetic processes; it does not require individuals to develop traits simply because they need them."
+    },
+    {
+      "question": "Compare mutualism, commensalism, and parasitism with a description of who benefits.",
+      "marks": 10,
+      "model_answer": "In mutualism, both participating species benefit. In commensalism, one species benefits while the other is not significantly affected. In parasitism, the parasite benefits while the host is harmed. These terms describe ecological interactions and should be applied to the relationship being examined. The effects can depend on the organisms and conditions involved."
+    },
+    {
+      "question": "Explain how biotic and abiotic factors can affect organisms in a habitat.",
+      "marks": 10,
+      "model_answer": "Biotic factors are living influences such as predators, competitors, food organisms, and parasites. Abiotic factors are non-living conditions such as light, water, temperature, and soil properties. Both can affect where organisms survive and reproduce. For example, water availability can limit plant growth, while competition can affect access to space or nutrients. Organisms also interact with and sometimes change their surroundings."
+    }
+  ]
+}

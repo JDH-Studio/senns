@@ -1,0 +1,328 @@
+{
+  "code": "COS 202",
+  "title": "Computer Programming II",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=104",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A developer defines fields for name and price plus a method that applies a discount. What programming construct describes these objects?",
+      "options": [
+        "A definition describing data and behaviour for objects",
+        "A running instance that must be unique",
+        "A variable that stores only an integer",
+        "A network protocol for web requests"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A class defines the state and behaviour that its objects can share.",
+        "An object is an instance of a class and need not be unique across a program.",
+        "An integer variable stores one value and does not define a reusable type with methods.",
+        "HTTP is a web protocol and does not model program objects or their behaviour."
+      ]
+    },
+    {
+      "question": "A program creates a particular customer with a name and account balance from a reusable blueprint. What is the customer?",
+      "options": [
+        "A rule that defines a programming language",
+        "An instance created from a class",
+        "A collection of source files only",
+        "A value that cannot have state"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A language rule defines syntax or semantics, while the customer has data and behaviour at runtime.",
+        "An object is a runtime instance created from a class and can hold its own state.",
+        "Source files contain code and may define classes, but the customer instance is an object.",
+        "Objects commonly hold state such as a name or balance, so state is not excluded."
+      ]
+    },
+    {
+      "question": "A bank account exposes deposit and withdrawal methods but prevents other code from directly changing its balance field. What design principle is used?",
+      "options": [
+        "Copying one class into every program",
+        "Allowing every part of a program to change all fields",
+        "Bundling data with methods and controlling access to internal details",
+        "Converting source code directly into machine code"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Copying class definitions is code duplication and does not protect an object’s internal state.",
+        "Unrestricted field access weakens invariants because callers can create invalid object states.",
+        "Encapsulation groups data with methods and controls access to implementation details.",
+        "Compilation translates code for execution and is separate from object access design."
+      ]
+    },
+    {
+      "question": "Several specialised account types reuse a base account’s balance logic and add their own rules. Which object-oriented feature supports this?",
+      "options": [
+        "Preventing subclasses from using any parent features",
+        "Making every class unrelated to other classes",
+        "Turning a method into a database table",
+        "Defining a class that reuses or extends another class’s behaviour"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Subclasses can inherit accessible parent behaviour and extend it with specialised rules.",
+        "Making every class unrelated prevents reuse and does not explain shared base behaviour.",
+        "Mapping a method to a database table is unrelated to class relationships.",
+        "Inheritance lets a class reuse or extend another class’s behaviour and structure."
+      ]
+    },
+    {
+      "question": "A payment screen calls process() on card and cash objects, and each object handles the request differently. What feature is demonstrated?",
+      "options": [
+        "Storing multiple values in one array only",
+        "Using a variable without declaring its type",
+        "Using a common interface with different implementations",
+        "Calling a method only from a constructor"
+      ],
+      "correct": 2,
+      "reasons": [
+        "An array stores multiple values but does not itself provide type-specific behaviour through one interface.",
+        "Type declaration concerns variable typing and does not explain different method implementations.",
+        "Polymorphism lets a common interface invoke different implementations according to an object’s type.",
+        "Methods can be called outside constructors; constructor-only calls do not define polymorphism."
+      ]
+    },
+    {
+      "question": "Several shapes share colour and position fields, but each must provide its own area calculation. Why might a designer use an abstract class?",
+      "options": [
+        "To provide shared structure while leaving some behaviour for subclasses",
+        "To store only global constants",
+        "To create an object that cannot be extended",
+        "To avoid using methods in a class"
+      ],
+      "correct": 0,
+      "reasons": [
+        "They provide shared structure while leaving some behaviour, such as area calculation, to subclasses.",
+        "Abstract classes can hold fields and methods; they are not limited to global constants.",
+        "Abstract classes can be extended by concrete subclasses that implement required behaviour.",
+        "Methods define object behaviour, and abstract methods can require subclass implementations."
+      ]
+    },
+    {
+      "question": "A collection accepts any type that provides next() and hasNext(), without requiring a shared parent class. What does the interface specify?",
+      "options": [
+        "A contract of operations that implementing types provide",
+        "The exact source code of every method",
+        "A collection of user passwords",
+        "The private memory layout of every object"
+      ],
+      "correct": 0,
+      "reasons": [
+        "An interface defines a contract of operations that implementing types promise to provide.",
+        "An interface specifies required operations but generally does not dictate every implementation’s source code.",
+        "Password storage is application data and does not define a type’s required operations.",
+        "Memory layout is an implementation detail and is not required by a behavioural interface contract."
+      ]
+    },
+    {
+      "question": "A function solves a smaller version of a problem by invoking itself until the input reaches a simple case. What technique is used?",
+      "options": [
+        "A loop that cannot terminate",
+        "A method that can never return a value",
+        "A technique where a function solves a problem by calling itself on smaller cases",
+        "A class that inherits from itself directly"
+      ],
+      "correct": 2,
+      "reasons": [
+        "An infinite loop lacks a terminating step and is not required for recursive problem solving.",
+        "Recursive functions can return values after their base cases resolve.",
+        "Recursion solves a problem by calling the function on smaller cases until a base case is reached.",
+        "Class inheritance describes type relationships, whereas recursion concerns repeated function calls."
+      ]
+    },
+    {
+      "question": "A factorial function returns 1 when n reaches zero instead of calling itself again. What role does that condition play?",
+      "options": [
+        "A condition that stops further recursive calls",
+        "A loop that starts with the largest value",
+        "A variable shared by every class",
+        "A call that repeats without changing input"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A base case stops further recursive calls and supplies a direct result for the simplest input.",
+        "Loop starting values do not define the stopping condition of a recursive function.",
+        "A class-level variable is unrelated to the condition that ends a recursive process.",
+        "Repeating the same input without progress can cause unbounded recursion rather than termination."
+      ]
+    },
+    {
+      "question": "A browser’s back operation returns to the most recently visited page before earlier pages. What data structure matches this order?",
+      "options": [
+        "A last-in, first-out collection",
+        "A first-in, first-out collection",
+        "A table indexed only by text",
+        "A sorted collection that forbids duplicates"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A stack is last-in, first-out, matching retrieval of the most recent page first.",
+        "A queue is first-in, first-out, so it would return the earliest stored page first.",
+        "Text-indexed tables use keys and do not imply a last-in, first-out access rule.",
+        "A sorted set organises values by order and is not defined by last-in retrieval."
+      ]
+    },
+    {
+      "question": "Customers are served in the order they arrive at a help desk. Which data structure naturally models this order?",
+      "options": [
+        "A last-in, first-out collection",
+        "A collection that always removes the smallest item",
+        "A structure that cannot store multiple values",
+        "A first-in, first-out collection"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A stack removes the most recently added item, reversing the order in which customers arrived.",
+        "A priority queue can remove the smallest priority value, but ordinary arrival order uses FIFO.",
+        "Queues store multiple elements and manage their order through insertion and removal operations.",
+        "A queue is first-in, first-out, so the earliest arrival is served first."
+      ]
+    },
+    {
+      "question": "A program visits each item in a collection without depending on whether it is stored as a list or set. What abstraction enables this?",
+      "options": [
+        "To catch every exception automatically",
+        "To draw a graphical window",
+        "To compile a program into bytecode",
+        "To traverse elements in a collection using a consistent interface"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Exception handling responds to errors and is not the standard abstraction for visiting items.",
+        "A graphical window displays interface content but does not provide sequential collection access.",
+        "Compilation translates source into executable form and does not traverse collection elements.",
+        "An iterator traverses collection elements through a consistent interface independent of storage details."
+      ]
+    },
+    {
+      "question": "A search algorithm repeatedly discards half the remaining records based on key comparisons. What must be true of the records first?",
+      "options": [
+        "The data must contain no numeric values",
+        "The data must be sorted by the searched key",
+        "The data must be stored as a linked list only",
+        "Every value must appear exactly once"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Numeric values are allowed; the essential requirement is ordering by the searched key.",
+        "Binary search relies on ordered keys so each comparison can eliminate the correct half of the range.",
+        "Linked lists are inefficient for midpoint access, while binary search commonly uses random-access sorted data.",
+        "Duplicate keys can exist; uniqueness is not required to repeatedly halve a sorted search range."
+      ]
+    },
+    {
+      "question": "A sorting algorithm recursively splits a list, sorts the smaller lists, and combines their ordered results. Which algorithmic strategy is this?",
+      "options": [
+        "Divide data into smaller parts, sort them, then merge",
+        "Place all values into a stack without comparison",
+        "Compare each item only with the first item",
+        "Choose a random item and stop immediately"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Merge sort divides data into smaller parts, sorts them, then merges the ordered parts.",
+        "A stack alone provides access order but does not sort values without comparisons.",
+        "Comparing each item only with the first does not systematically order all elements.",
+        "Stopping after selecting a random item leaves the remaining data unsorted."
+      ]
+    },
+    {
+      "question": "A file-opening operation may fail because the file is missing; the program reports the problem and continues safely. What feature is used?",
+      "options": [
+        "Ensuring a program never receives invalid input",
+        "Making all logical errors impossible",
+        "Responding to exceptional runtime conditions in a controlled way",
+        "Replacing every conditional statement"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Invalid input can still occur; validation and exception handling help programs manage such cases safely.",
+        "Exception handling cannot prevent every logical bug; it provides controlled responses to exceptional runtime events.",
+        "Exception handling catches exceptional runtime conditions so programs can respond or recover in a controlled way.",
+        "Conditionals remain useful for ordinary decisions and are not replaced by exception mechanisms."
+      ]
+    },
+    {
+      "question": "A drawing app waits for clicks and keyboard input, then runs handlers when the user acts. What programming model is this?",
+      "options": [
+        "A program stores every event in an array without response",
+        "Program flow responds to events such as user actions",
+        "Programs execute only when a database changes",
+        "Program flow always runs each statement exactly once"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Storing events without handling them does not make program flow respond to user actions.",
+        "Event-driven programs respond to events such as user actions by dispatching handlers.",
+        "Events may include clicks, timers, or messages and are not limited to database changes.",
+        "Straight-line code can run without waiting for external events, unlike the app’s callback-based response."
+      ]
+    },
+    {
+      "question": "A click on a button is handled by the button and then by its parent panel. What does this path illustrate?",
+      "options": [
+        "How a class inherits fields from a parent",
+        "How data is sorted in ascending order",
+        "How an exception is converted into a return value",
+        "How an event travels through related interface elements"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Inheritance shares fields between classes and does not describe the path of a click event.",
+        "Sorting orders data values and is unrelated to event delivery through interface components.",
+        "Exception conversion concerns error handling rather than how interface elements receive events.",
+        "Event propagation describes how an interface event travels through related elements in a hierarchy."
+      ]
+    },
+    {
+      "question": "Two modules both define a class named Record, but their qualified names keep them distinct and organised. What programming feature helps?",
+      "options": [
+        "Organising related program elements and managing names",
+        "Changing the runtime value of every variable",
+        "Storing user interface events permanently",
+        "Replacing all classes with global functions"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Packages and namespaces group related program elements and help manage naming conflicts.",
+        "Namespaces do not mutate runtime values; they organise names to reduce collisions.",
+        "Event persistence is a storage concern, not the main purpose of a namespace.",
+        "Global functions can still be organised within namespaces; packages do not eliminate classes."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain encapsulation, inheritance, and polymorphism and how they can support software design.",
+      "marks": 10,
+      "model_answer": "Encapsulation groups state and behaviour and controls access to internal details. Inheritance allows a class to reuse or extend behaviour from a parent type. Polymorphism lets code use a shared interface while different implementations respond in their own way. Used carefully, these concepts can support modularity and reuse, though the design should still match the problem."
+    },
+    {
+      "question": "Describe how recursion works and explain why a base case is necessary.",
+      "marks": 10,
+      "model_answer": "A recursive function calls itself on a smaller or simpler version of a problem. The base case identifies a situation that can be answered directly and stops further calls. Each recursive step should move toward that case. Without a reachable base case, calls may continue until resources are exhausted. The function should also combine smaller results correctly."
+    },
+    {
+      "question": "Compare a stack and a queue and give one situation where each is useful.",
+      "marks": 10,
+      "model_answer": "A stack follows last-in, first-out order, so the most recently added item is removed first. It can support undo operations or function-call management. A queue follows first-in, first-out order, so the earliest added item is removed first. It can represent tasks waiting for service. The choice depends on the ordering required by the problem."
+    },
+    {
+      "question": "Explain the main idea of binary search and the condition needed for it.",
+      "marks": 10,
+      "model_answer": "Binary search compares the target with the middle item of a sorted collection. If they differ, it discards the half that cannot contain the target and repeats on the remaining range. Sorting is necessary because the comparison must show which half may contain the target. Each step reduces the search range substantially."
+    },
+    {
+      "question": "Describe how exception handling can improve a program’s behaviour.",
+      "marks": 10,
+      "model_answer": "Exception handling allows a program to detect and respond to exceptional runtime conditions, such as a file being unavailable. A handler can report the problem, attempt recovery, or safely release resources. It should not hide failures or replace ordinary validation. Clear handling helps prevent abrupt failure and gives users or maintainers useful information."
+    },
+    {
+      "question": "Explain how event-driven programming works in a graphical user interface.",
+      "marks": 10,
+      "model_answer": "An event-driven interface waits for events such as clicks, key presses, or completion of an operation. A handler associated with an event runs the relevant code. The interface may update in response and remain ready for later events. Developers should keep handlers focused and consider how events propagate through interface elements."
+    }
+  ]
+}

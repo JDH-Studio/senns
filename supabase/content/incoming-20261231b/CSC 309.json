@@ -1,0 +1,678 @@
+{
+  "code": "CSC 309",
+  "title": "Artificial Intelligence",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=78",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A program interprets inputs, chooses actions, and pursues a task such as diagnosing faults. Which broad field studies such systems?",
+      "options": [
+        "A method for storing files without computation",
+        "A type of computer hardware only",
+        "The study and engineering of systems that perform tasks associated with intelligence",
+        "A guarantee that software has human feelings"
+      ],
+      "correct": 2,
+    "reasons": ["File storage preserves data but does not model systems that perceive inputs and choose task-directed actions.", "Hardware alone is not artificial intelligence; the field studies computational behavior and decision-making.", "Artificial intelligence studies systems that perform tasks involving perception, reasoning, learning, or action.", "AI performance does not guarantee human feelings; software can act intelligently without subjective experience." ]
+    },
+    {
+      "question": "A robot senses obstacles and changes its movement to complete a delivery. What kind of system is it?",
+      "options": [
+        "An entity that perceives an environment and acts in it",
+        "A person who writes every algorithm manually",
+        "A database table that stores only labels",
+        "A program that cannot receive input"
+      ],
+      "correct": 0,
+    "reasons": ["An intelligent agent perceives its environment and selects actions that support its task.", "Manual algorithm authorship describes a developer's work, not an acting system that senses and responds.", "A static label table stores data but does not perceive conditions or choose actions.", "An agent needs percepts or other inputs to respond to its environment." ]
+    },
+    {
+      "question": "Given its percept history and available actions, a system chooses the action expected to score best. What agent property is this?",
+      "options": [
+        "An agent that knows the future with certainty",
+        "An agent that selects actions expected to best meet its performance measure",
+        "An agent that always imitates human actions",
+        "An agent that chooses actions randomly"
+      ],
+      "correct": 1,
+    "reasons": ["Rational agents need not know the future; they choose actions using available evidence and expected outcomes.", "A rational agent selects the action expected to maximise its performance measure given its percept history.", "Imitating people is not always rational because human behavior may not maximise the task's performance measure.", "Random choice ignores expected performance unless randomness is specifically useful for the task." ]
+    },
+    {
+      "question": "A warehouse robot is graded on safe deliveries per hour and energy use. What specifies how its success is judged?",
+      "options": [
+        "A list of every input symbol",
+        "A function that generates training data",
+        "A record of processor temperature only",
+        "A criterion for evaluating an agent’s success"
+      ],
+      "correct": 3,
+    "reasons": ["An input-symbol list defines possible observations, not the criteria used to score an agent's success.", "Training-data generation supports learning and does not by itself specify the task's success criteria.", "Processor temperature is one hardware reading and may not measure whether the agent completed its task.", "A performance measure specifies the criteria used to evaluate an agent's behavior and results." ]
+    },
+    {
+      "question": "A vacuum robot senses dirt, walls, and battery level while cleaning rooms. What surrounds and interacts with the agent?",
+      "options": [
+        "The source code inside an agent only",
+        "A set of model weights without inputs",
+        "A list of all possible programming languages",
+        "The external setting in which an agent perceives and acts"
+      ],
+      "correct": 3,
+    "reasons": ["Source code is part of an agent's implementation, not the external conditions with which it interacts.", "Model weights may shape decisions but are not the outside world that supplies percepts and consequences.", "Programming-language lists describe software tools, not the surroundings of a particular acting agent.", "An agent's environment includes the external conditions and objects it senses or affects through actions." ]
+    },
+    {
+      "question": "A board-game player can see every piece and the complete board state before moving. What type of environment is this?",
+      "options": [
+        "An environment that never changes",
+        "An environment that hides every observation",
+        "An environment with no possible actions",
+        "An environment where the agent can access all relevant state information"
+      ],
+      "correct": 3,
+    "reasons": ["A static environment does not necessarily reveal its state; observability concerns what the agent can perceive.", "Hiding the state is partial or absent observability, not full observability.", "The availability of actions is separate from whether the agent can observe the current state.", "A fully observable environment exposes all information relevant to the current state to the agent." ]
+    },
+    {
+      "question": "A delivery drone sees nearby obstacles but cannot know every wind condition. How is its environment classified?",
+      "options": [
+        "An environment with complete state access",
+        "An environment containing one fixed action",
+        "An environment where observations do not reveal the full state",
+        "An environment that cannot receive sensors"
+      ],
+      "correct": 2,
+    "reasons": ["Complete state access describes full observability, where the agent can perceive all relevant information.", "One fixed action limits choices but does not determine how much of the state is visible.", "Partial observability means the agent receives incomplete or noisy information about the environment's true state.", "An agent may have sensors yet still receive only incomplete information about the full state." ]
+    },
+    {
+      "question": "In a simulator, the same state and action always lead to the same next state. What property does it have?",
+      "options": [
+        "An environment with multiple agents necessarily",
+        "An environment where an action and state determine the next state",
+        "An environment where outcomes are always random",
+        "An environment whose state is never recorded"
+      ],
+      "correct": 1,
+    "reasons": ["Multiple agents may interact in deterministic or stochastic settings; their number does not define transition certainty.", "A deterministic environment gives the same next state for the same state and action.", "Random outcomes are stochastic because one action can produce different next states.", "Recording the state is an observability issue and does not determine whether outcomes are predictable." ]
+    },
+    {
+      "question": "A robot's movement can vary because wheel slip makes outcomes uncertain. What kind of environment is it operating in?",
+      "options": [
+        "An environment where each action has one guaranteed result",
+        "An environment without any possible states",
+        "An environment where the agent never acts",
+        "An environment where outcomes can involve uncertainty"
+      ],
+      "correct": 3,
+    "reasons": ["A guaranteed result for each state-action pair is deterministic rather than stochastic.", "An environment must have states to represent possible situations; their absence does not define stochasticity.", "Stochasticity concerns uncertain outcomes of actions, not whether the agent has actions at all.", "A stochastic environment allows outcomes to vary probabilistically even for the same action and state." ]
+    },
+    {
+      "question": "A camera classifies each submitted photo independently, without earlier classifications affecting later ones. What task structure is this?",
+      "options": [
+        "A task requiring a single lifetime plan",
+        "A task with no observations",
+        "A task where every action changes all future states",
+        "A task where each decision episode is largely independent"
+      ],
+      "correct": 3,
+    "reasons": ["A single lifetime plan links decisions across time rather than separating independent episodes.", "An episodic task can still provide observations; independence between episodes is the defining feature.", "Actions affecting later outcomes indicate a sequential task with dependent decisions.", "In an episodic task, each decision is evaluated independently and does not affect later episodes." ]
+    },
+    {
+      "question": "A chess move changes the position and affects which later moves are possible. What task structure does this require?",
+      "options": [
+        "A task that ends before any action",
+        "A task whose decisions are independent episodes",
+        "A task in which the environment has no memory",
+        "A task where current actions can affect later states and decisions"
+      ],
+      "correct": 3,
+    "reasons": ["A task ending before any action has no sequence of decisions to plan or evaluate.", "Independent episodes are episodic; prior actions do not shape later episodes in that task structure.", "Environment memory is not the criterion; sequential tasks link actions through their effects on later states.", "In a sequential task, an action can affect future states and the value of later choices." ]
+    },
+    {
+      "question": "A thermostat turns heating on whenever the current reading falls below a threshold. Which agent design is this?",
+      "options": [
+        "An agent that searches every future sequence",
+        "An agent that maintains a full probabilistic state model",
+        "An agent that selects actions from current percepts using condition-action rules",
+        "An agent that learns only from labelled examples"
+      ],
+      "correct": 2,
+    "reasons": ["Searching future sequences is planning and uses lookahead beyond a direct current-percept rule.", "A probabilistic state model represents hidden state, which is beyond a simple reflex design.", "A simple reflex agent selects an action from the current percept using condition-action rules.", "Learning from labelled examples is supervised learning, not a rule-based reflex architecture." ]
+    },
+    {
+      "question": "A robot remembers which rooms it has visited because its sensors reveal only nearby locations. Which design helps it act?",
+      "options": [
+        "An agent that can only classify images",
+        "An agent that maintains an internal state or model to handle incomplete observations",
+        "An agent that acts without using percepts",
+        "An agent that stores no information between actions"
+      ],
+      "correct": 1,
+    "reasons": ["Image classification is one possible task and does not describe maintaining an internal model of state.", "A model-based agent tracks aspects of the world not currently visible so it can choose actions.", "Agents use percepts to update beliefs; acting without observations is not model-based reasoning.", "A model-based agent retains internal state between actions, especially when observations are incomplete." ]
+    },
+    {
+      "question": "A route planner compares possible moves by whether they eventually reach the airport. What kind of agent is it?",
+      "options": [
+        "An agent that selects only the fastest action",
+        "An agent that maximises reward without a goal representation",
+        "An agent that considers whether actions help reach a goal",
+        "An agent that follows fixed rules without state"
+      ],
+      "correct": 2,
+    "reasons": ["Choosing the fastest action alone optimizes one measure and need not reason about reaching a specified goal.", "Reward maximization without a goal representation describes a utility-based approach rather than explicit goal testing.", "A goal-based agent evaluates actions by whether their predicted outcomes achieve a specified goal.", "Fixed percept-action rules describe a simple reflex agent, not planning toward a destination." ]
+    },
+    {
+      "question": "Two routes both reach the destination, but one is safer and faster. Which design can rank their desirability?",
+      "options": [
+        "An agent that always chooses the shortest action",
+        "An agent that has no way to compare outcomes",
+        "An agent that chooses goals alphabetically",
+        "An agent that evaluates outcomes using a utility measure"
+      ],
+      "correct": 3,
+    "reasons": ["The shortest action may not yield the best overall outcome when safety or other preferences matter.", "A utility-based agent needs a way to assign comparative value to alternative outcomes.", "Alphabetical ordering of goals does not evaluate the desirability or consequences of resulting states.", "A utility-based agent ranks outcomes with a utility function and can trade off competing preferences." ]
+    },
+    {
+      "question": "Before planning a route, an engineer defines the start, possible actions, transition results, goal, and costs. What is being specified?",
+      "options": [
+        "Specifying states, actions, transition model, initial state, and goal test",
+        "Training a model without defining its output",
+        "Listing every possible program in a language",
+        "Choosing a user interface colour scheme"
+      ],
+      "correct": 0,
+    "reasons": ["A search formulation defines an initial state, actions, transitions, goal test, and often path costs.", "Model training requires examples and a learning objective but does not define a state-space search task.", "Enumerating programs in a language is unrelated to describing states and actions for a search problem.", "Interface colour selection is a visual-design decision, not a definition of a search task."]
+    },
+    {
+      "question": "A planner lists every reachable configuration of a puzzle and the moves between them. What collection forms its search domain?",
+      "options": [
+        "A database of user permissions",
+        "A list of training labels only",
+        "The number of variables in source code",
+        "The set of states reachable or considered in a problem"
+      ],
+      "correct": 3,
+    "reasons": ["User permissions are access-control data and do not enumerate configurations reachable through actions.", "Training labels identify example outcomes, not the possible states in a search domain.", "Source-code variable count is a program measure and does not represent reachable problem configurations.", "A state space is the set of possible states that a search process may consider or reach."]
+    },
+    {
+      "question": "A solver expands a root state into branches representing action sequences. What structure records these generated paths?",
+      "options": [
+        "A grammar that generates natural language",
+        "A representation of paths explored from an initial state",
+        "A data structure used only for images",
+        "A map of physical computer networks"
+      ],
+      "correct": 1,
+    "reasons": ["A language grammar describes valid strings and does not show paths generated by expanding search states.", "A search tree represents generated states and the action sequences that lead from its root.", "Image data structures store pixels or features and do not represent branches of action sequences.", "A physical network map shows devices and links rather than alternative paths through a problem's states."]
+    },
+    {
+      "question": "A team needs the fewest-move solution when each move has equal cost. Which uninformed strategy explores shallow levels first?",
+      "options": [
+        "Following one random path indefinitely",
+        "Choosing a node with the smallest heuristic only",
+        "Expanding the deepest node first",
+        "Expanding the shallowest frontier nodes first"
+      ],
+      "correct": 3,
+    "reasons": ["Following one random path is not level-order expansion and can miss shallow solutions unpredictably.", "Choosing by a heuristic alone describes greedy best-first search, not breadth-first expansion.", "Expanding the deepest node first is depth-first search, which prioritizes depth rather than shallow levels.", "Breadth-first search expands nodes in increasing depth order, which finds a shallowest solution when step costs match."]
+    },
+    {
+      "question": "A memory-limited solver follows one branch deeply before backtracking to alternatives. Which search method is it using?",
+      "options": [
+        "Sorting nodes by their names",
+        "Expanding a deepest frontier node first",
+        "Expanding all nodes at one level first",
+        "Choosing the least costly full path necessarily"
+      ],
+      "correct": 1,
+    "reasons": ["Alphabetical node order is arbitrary and does not define the strategy of following a branch deeply.", "Depth-first search explores a branch deeply before backtracking to consider alternatives.", "Expanding all nodes at one depth first describes breadth-first search rather than depth-first search.", "Least path cost is the criterion for cost-based search, not depth-first traversal order."]
+    },
+    {
+      "question": "Road segments have different costs, so a planner expands the frontier path with the lowest accumulated cost. Which algorithm fits?",
+      "options": [
+        "Expanding a frontier path with lowest accumulated path cost",
+        "Expanding the shallowest node regardless of cost",
+        "Choosing the largest heuristic value",
+        "Expanding only goal states"
+      ],
+      "correct": 0,
+    "reasons": ["Uniform-cost search expands the frontier path with the lowest accumulated cost so far.", "Shallowest-first expansion ignores differing edge costs and describes breadth-first search.", "Uniform-cost search uses path cost rather than selecting the greatest heuristic estimate.", "Goal states are tested when reached; expanding only goals would prevent the search from finding them."]
+    },
+    {
+      "question": "A route finder expands the node that appears closest to the destination by its heuristic estimate alone. Which strategy is this?",
+      "options": [
+        "Selecting a node using an estimate of distance to a goal",
+        "Guaranteeing an optimal path for every heuristic",
+        "Expanding nodes by insertion order",
+        "Selecting the path with lowest accumulated cost only"
+      ],
+      "correct": 0,
+    "reasons": ["Greedy best-first search selects the node with the most promising heuristic estimate toward the goal.", "Greedy search is not generally optimal because it ignores cost already paid and heuristic quality can mislead.", "Insertion-order expansion is a queue-based strategy and does not prioritize estimated distance to the goal.", "Accumulated path cost alone is uniform-cost search; greedy best-first uses the heuristic estimate."]
+    },
+    {
+      "question": "A planner ranks each frontier node by cost already paid plus estimated remaining cost. Which search algorithm uses this score?",
+      "options": [
+        "Sorting actions alphabetically",
+        "Using only depth and ignoring costs",
+        "Ranking nodes using path cost plus heuristic estimate",
+        "Choosing random states until success"
+      ],
+      "correct": 2,
+    "reasons": ["Alphabetical action order has no path-cost or goal-distance information for ranking search nodes.", "Depth alone ignores both accumulated path cost and estimated remaining cost used by A*.", "A* ranks nodes using accumulated cost plus heuristic estimate of remaining cost.", "Random state selection does not prioritize nodes using path cost and an estimate to the goal."]
+    },
+    {
+      "question": "A route estimate never exceeds the true cheapest remaining travel cost. What property does this heuristic satisfy?",
+      "options": [
+        "A heuristic unrelated to the goal",
+        "A heuristic that never overestimates the true remaining cost",
+        "A rule that returns negative infinity for all states",
+        "A heuristic that always overestimates the true cost"
+      ],
+      "correct": 1,
+    "reasons": ["A goal-unrelated estimate may not guide search and does not guarantee the required lower-bound property.", "An admissible heuristic never overestimates the true remaining cost to reach a goal.", "A constant negative-infinity estimate is not a meaningful nonnegative estimate of remaining path cost.", "Overestimation violates admissibility and can cause A* to miss an optimal solution."]
+    },
+    {
+      "question": "An algorithm is guaranteed to find a solution whenever one exists. Which search quality is being described?",
+      "options": [
+        "Whether a state contains every variable",
+        "Whether a method always finds the cheapest solution",
+        "Whether a heuristic is easy to compute",
+        "Whether a search method finds a solution when one exists under stated conditions"
+      ],
+      "correct": 3,
+    "reasons": ["State-variable coverage concerns representation, not whether a search algorithm will find an existing solution.", "Finding the cheapest solution is optimality; completeness asks whether a solution will be found at all.", "Heuristic computation cost affects efficiency, not the guarantee of finding an existing solution.", "A search is complete if it finds a solution whenever one exists under its assumptions."]
+    },
+    {
+      "question": "Among all solutions, an algorithm is guaranteed to return one with minimum path cost. Which quality does it have?",
+      "options": [
+        "Whether a method always terminates without a solution",
+        "Whether all states are expanded",
+        "Whether a method returns a least-cost solution under stated conditions",
+        "Whether a heuristic returns an integer"
+      ],
+      "correct": 2,
+    "reasons": ["Termination without a solution concerns completeness and does not compare the costs of returned solutions.", "Expanding all states is an exploration behavior, not a guarantee about the cost of a solution.", "An optimal search algorithm returns a least-cost solution when the problem has a solution.", "Heuristic values need not be integers; optimality concerns whether the returned path has minimum cost."]
+    },
+    {
+      "question": "A planning problem gains several possible actions at every step, making explored paths grow rapidly with depth. What challenge is this?",
+      "options": [
+        "A method for compressing training data",
+        "Rapid growth in possible combinations as problem size increases",
+        "A guarantee that every branch reaches a goal",
+        "A reduction in the number of search states"
+      ],
+      "correct": 1,
+    "reasons": ["Data compression reduces storage needs and does not describe rapid growth in possible search paths.", "Combinatorial explosion is the rapid growth of possibilities as branching and search depth increase.", "A branch reaching a goal is a solution property and does not explain the growth in alternatives.", "Reducing states mitigates search growth rather than naming the explosion of possibilities."]
+    },
+    {
+      "question": "A solver repeatedly changes a candidate configuration to improve its score without storing full paths. Which technique is this?",
+      "options": [
+        "A technique for translating sentences",
+        "Search that focuses on a current candidate and neighbouring candidates",
+        "A breadth-first search on a finite tree only",
+        "A method that stores every path from the start"
+      ],
+      "correct": 1,
+    "reasons": ["Sentence translation is a natural-language task and does not improve a candidate state through neighboring changes.", "Local search iteratively improves a candidate solution using nearby alternatives, often without retaining full paths.", "Breadth-first search explores tree levels and retains a frontier rather than only adjusting one candidate.", "Storing every path is memory-intensive tree search, unlike local methods that focus on a current state."]
+    },
+    {
+      "question": "A diagnostic program stores facts and relations about symptoms and diseases so it can draw conclusions. What AI area is involved?",
+      "options": [
+        "Measuring the speed of a processor",
+        "Encoding facts and relationships so a system can reason with them",
+        "Collecting labels without storing relationships",
+        "Displaying all system files in a folder"
+      ],
+      "correct": 1,
+    "reasons": ["Processor speed is a hardware performance measure and does not encode domain facts for reasoning.", "Knowledge representation encodes facts, objects, and relations in a form an AI system can use.", "Labels without represented relations provide little structure for deriving conclusions about the domain.", "A file listing shows stored files, not a formal model of domain knowledge."]
+    },
+    {
+      "question": "A system represents facts such as AlarmOn and DoorOpen as true or false statements. Which logic is it using?",
+      "options": [
+        "A method for measuring image brightness",
+        "A database language for sorting values",
+        "A logic of propositions that can be true or false",
+        "A grammar that contains only numerical symbols"
+      ],
+      "correct": 2,
+    "reasons": ["Image brightness is a visual measurement and does not express truth-functional propositions.", "Sorting database values is a query operation, not reasoning over true-or-false statements.", "Propositional logic represents statements as true or false and combines them with logical connectives.", "A numeric-only grammar describes symbol syntax, not propositions and their truth conditions."]
+    },
+    {
+      "question": "A knowledge system expresses that every student has an ID using variables and relations. Which formalism supports this?",
+      "options": [
+        "A logic limited to single unstructured truth values",
+        "A search algorithm based only on path depth",
+        "A logic that represents objects, predicates, and quantified statements",
+        "A programming style that avoids variables"
+      ],
+      "correct": 2,
+    "reasons": ["Propositional logic treats statements as units and cannot express quantified relations among individual objects.", "Path-depth search orders nodes and does not provide variables, predicates, and quantifiers for facts.", "Predicate logic represents objects, properties, relations, and quantified statements such as rules about all students.", "Avoiding variables is unrelated; predicate logic uses variables to express facts about objects." ]
+    },
+    {
+      "question": "A rule says every registered user must verify an email address. Which quantifier expresses 'every'?",
+      "options": [
+        "A symbol for logical negation only",
+        "A symbol for probability of an event",
+        "A symbol meaning a statement applies to every object in a domain",
+        "A symbol meaning a statement applies to at least one object"
+      ],
+      "correct": 2,
+    "reasons": ["Negation reverses a proposition's truth value and does not express that a rule applies to every object.", "Probability symbols describe event likelihood rather than quantification over all objects in a domain.", "The universal quantifier states that a predicate applies to every object in the specified domain.", "The existential quantifier means at least one object satisfies a predicate, not every object." ]
+    },
+    {
+      "question": "A database rule says at least one employee is on call tonight. Which quantifier expresses this claim?",
+      "options": [
+        "A symbol for conjunction only",
+        "A symbol meaning at least one object satisfies a statement",
+        "A symbol identifying the goal state",
+        "A symbol meaning every object satisfies a statement"
+      ],
+      "correct": 1,
+    "reasons": ["Conjunction joins statements with 'and' but does not assert that some object satisfies a predicate.", "The existential quantifier states that at least one object in the domain satisfies a predicate.", "A goal-state marker belongs to search representations and is not a logical quantifier.", "The universal quantifier applies a predicate to every object, a stronger claim than existence." ]
+    },
+    {
+      "question": "A troubleshooting system stores domain facts and rules before answering a technician's query. What component holds them?",
+      "options": [
+        "A set of graphic files used to train a screen",
+        "A processor cache containing instructions only",
+        "A list of search states with no relationships",
+        "A collection of facts and rules used by a reasoning system"
+      ],
+      "correct": 3,
+    "reasons": ["Graphic assets support a user interface and do not store domain facts and rules for reasoning.", "A processor cache temporarily stores machine instructions and is not a repository of domain knowledge.", "Unrelated search states lack the facts and relations needed to answer a domain question.", "A knowledge base stores domain facts and rules that an inference process can use to answer queries." ]
+    },
+    {
+      "question": "From facts that a device is hot and overheating causes shutdowns, a system concludes shutdown risk. What process did it use?",
+      "options": [
+        "Compressing a file without examining its contents",
+        "Changing a variable name in source code",
+        "Collecting raw input without analysing it",
+        "Deriving a conclusion from known statements or rules"
+      ],
+      "correct": 3,
+    "reasons": ["Compression changes data encoding and does not derive conclusions from facts and rules.", "Renaming a variable is a source-code edit rather than drawing a conclusion from known information.", "Collecting input supplies evidence but does not apply rules to derive a new conclusion.", "Inference applies facts and rules to derive conclusions that were not explicitly stored." ]
+    },
+    {
+      "question": "A knowledge diagram links 'sparrow' to 'bird' and 'bird' to 'animal'. Which representation uses these relationships?",
+      "options": [
+        "A tree that stores only numeric keys",
+        "A list of unrelated terms in alphabetical order",
+        "A network cable standard",
+        "A graph representing concepts and relationships between them"
+      ],
+      "correct": 3,
+    "reasons": ["Numeric search trees organize keys and do not represent semantic relations such as 'is-a' between concepts.", "Alphabetized terms provide no links that encode relationships among the represented concepts.", "A cable standard defines physical communication and is unrelated to a graph of meaning.", "A semantic network represents concepts as nodes linked by meaningful relations such as category membership." ]
+    },
+    {
+      "question": "A system stores an object type with named slots for color, owner, and location. Which knowledge structure is this?",
+      "options": [
+        "A sequence of actions ordered by cost",
+        "A method for drawing a search tree only",
+        "A type of encryption used in web requests",
+        "A structured record of an object or concept and its attributes"
+      ],
+      "correct": 3,
+    "reasons": ["A cost-ordered action sequence is a plan and does not describe an object's named properties and values.", "Search-tree drawing shows alternative paths rather than structured records for concepts and their slots.", "Web encryption protects communications; it does not organize knowledge about objects.", "A frame represents a concept or object with slots for attributes and their values." ]
+    },
+    {
+      "question": "A program uses specialist rules to recommend likely equipment faults to a technician. What type of AI system is this?",
+      "options": [
+        "A robot that must have a physical body",
+        "A system that stores expert biographies only",
+        "A search engine that ranks web pages",
+        "A program that applies domain knowledge and rules to offer conclusions or advice"
+      ],
+      "correct": 3,
+    "reasons": ["Expert systems can be software-only and need not have a physical robot body.", "Biographies provide background but do not encode specialist rules to solve domain problems.", "Web-page ranking retrieves information and differs from reasoning with domain expertise and rules.", "An expert system uses encoded specialist knowledge and reasoning to advise or solve a domain task." ]
+    },
+    {
+      "question": "Software applies stored rules to known facts to derive a diagnosis. Which expert-system component performs this work?",
+      "options": [
+        "The component that applies rules to a knowledge base",
+        "A device that captures camera images",
+        "A processor that executes only arithmetic",
+        "A database index for product names"
+      ],
+      "correct": 0,
+    "reasons": ["An inference engine applies rules to known facts to derive conclusions from an expert system's knowledge base.", "A camera captures sensory input and does not perform rule-based reasoning over stored knowledge.", "Arithmetic execution is a low-level processor function, not applying domain rules to facts.", "A product-name index speeds retrieval but does not reason from facts to draw a diagnosis." ]
+    },
+    {
+      "question": "A rule system starts from observed symptoms and repeatedly fires matching rules to derive new facts. Which reasoning direction is used?",
+      "options": [
+        "Searching states by increasing depth",
+        "Reasoning from available facts toward conclusions",
+        "Converting a sentence to a bitmap",
+        "Starting with a goal and seeking supporting facts"
+      ],
+      "correct": 1,
+    "reasons": ["Depth-first search explores a tree and does not fire rules from currently known facts.", "Forward chaining starts with available facts and repeatedly applies matching rules to infer more facts.", "Bitmap conversion changes a sentence's representation and does not reason from rules and evidence.", "Starting from a target and seeking evidence describes backward chaining, the opposite reasoning direction." ]
+    },
+    {
+      "question": "A diagnostic system starts with a suspected fault and checks which supporting conditions must hold. Which reasoning direction is this?",
+      "options": [
+        "Reasoning from a goal toward facts that can support it",
+        "Searching only from the initial state",
+        "Sorting rules by their file size",
+        "Adding every possible fact regardless of a goal"
+      ],
+      "correct": 0,
+    "reasons": ["Backward chaining begins with a goal and works backward to determine which supporting facts or rules are needed.", "Forward exploration from initial facts describes forward chaining rather than reasoning backward from a target.", "Sorting rules by file size is storage management and does not test whether a goal can be proved.", "Adding all facts without a target is not goal-directed backward reasoning." ]
+    },
+    {
+      "question": "A support bot interprets customer messages and drafts replies in ordinary language. Which AI field enables this?",
+      "options": [
+        "A protocol for routing packets",
+        "A technique for image compression only",
+        "A method for assembling computer hardware",
+        "Methods for analysing or generating human language with computers"
+      ],
+      "correct": 3,
+    "reasons": ["Packet routing moves network data and does not interpret or generate human language.", "Image compression reduces visual file size and does not analyze language meaning or structure.", "Hardware assembly concerns physical components rather than computational processing of human language.", "Natural language processing enables computers to analyze, understand, or generate human language." ]
+    },
+    {
+      "question": "Before analysis, a text system splits 'Order arrived today' into manageable units. What preprocessing step is this?",
+      "options": [
+        "Breaking text into units such as words or subword pieces",
+        "Removing all punctuation from a database",
+        "Converting a sentence into a photograph",
+        "Encrypting a message for secure transfer"
+      ],
+      "correct": 0,
+    "reasons": ["Tokenisation splits text into units such as words or subwords so later language processing can operate on them.", "Removing punctuation is text cleaning and does not necessarily divide the text into analysis units.", "Turning a sentence into a photograph is image generation, not text segmentation into tokens.", "Encryption protects message confidentiality and does not identify words or subwords for language analysis." ]
+    },
+    {
+      "question": "A retailer labels product comments as positive, neutral, or negative. Which NLP task is being performed?",
+      "options": [
+        "Detecting a network connection failure",
+        "Finding objects in an image",
+        "Translating every word into another language",
+        "Estimating expressed opinion or emotion from text"
+      ],
+      "correct": 3,
+    "reasons": ["Connection monitoring detects technical faults and does not classify the opinion expressed in customer text.", "Image object detection identifies visual items, while sentiment analysis works with expressed attitudes or emotion.", "Translation changes language and does not by itself determine whether a message is positive or negative.", "Sentiment analysis classifies expressed opinion or emotional tone, often into positive, neutral, or negative labels." ]
+    },
+    {
+      "question": "Software converts a customer message from Spanish into English while preserving its meaning. What task is this?",
+      "options": [
+        "Classifying emails as spam or not spam",
+        "Automatically converting text or speech between languages",
+        "Transcribing speech into the same language only",
+        "Generating a database query from a table"
+      ],
+      "correct": 1,
+    "reasons": ["Spam classification assigns email categories and does not render a source-language message in another language.", "Machine translation automatically converts text or speech from one language into another while preserving meaning.", "Same-language transcription converts speech to text but does not translate between languages.", "Database-query generation produces structured instructions and is not translating natural language across languages." ]
+    },
+    {
+      "question": "A model learns from product photos paired with labels such as damaged or undamaged. Which learning setup is this?",
+      "options": [
+        "Learning a mapping from labelled examples",
+        "Searching a state graph for a path",
+        "Writing rules without data or evaluation",
+        "Finding patterns in unlabelled data only"
+      ],
+      "correct": 0,
+    "reasons": ["Supervised learning trains from examples paired with target labels or known outputs.", "Graph pathfinding searches possible routes and does not learn input-output mappings from labelled examples.", "Handwritten rules are symbolic programming and do not fit a model from labelled training examples.", "Finding structure without labels describes unsupervised learning rather than supervised learning." ]
+    },
+    {
+      "question": "A model groups shoppers by behavior without being given target labels. Which learning approach is used?",
+      "options": [
+        "Following a shortest path in a graph",
+        "Learning from examples with known outputs only",
+        "Executing a fixed expert rule base only",
+        "Finding structure in data without provided target labels"
+      ],
+      "correct": 3,
+    "reasons": ["Shortest-path planning is a graph-search task, not discovering structure in a collection of examples.", "Known output labels define supervised training, unlike the unlabelled examples used here.", "Applying fixed expert rules does not learn patterns from unlabelled data.", "Unsupervised learning searches unlabelled data for structure such as clusters or associations." ]
+    },
+    {
+      "question": "A model assigns each incoming review to spam or legitimate. What prediction task is it solving?",
+      "options": [
+        "Creating a language translation",
+        "Predicting a category label for an input",
+        "Predicting a numeric amount only",
+        "Grouping states by search depth"
+      ],
+      "correct": 1,
+    "reasons": ["Translation generates equivalent content in another language rather than assigning an input to a category.", "Classification predicts a discrete label or category for each input, such as spam or legitimate.", "Predicting a continuous numeric amount is regression rather than a categorical classification task.", "Search-depth grouping organizes states in a search tree, not examples by predicted label." ]
+    },
+    {
+      "question": "A model predicts a home's selling price as a numeric value from its features. Which task is this?",
+      "options": [
+        "Generating a symbolic proof only",
+        "Predicting a numerical value from input features",
+        "Searching for a goal state",
+        "Predicting one of several named categories only"
+      ],
+      "correct": 1,
+    "reasons": ["A symbolic proof establishes a logical result and does not predict a continuous numeric target.", "Regression predicts a numeric value, such as a price, from input features.", "Goal-state search explores actions toward a target configuration rather than fitting a numeric prediction.", "Predicting named categories is classification, while regression estimates numeric quantities." ]
+    },
+    {
+      "question": "A learner adjusts its parameters using examples before deployment. What is this dataset called?",
+      "options": [
+        "Examples reserved only for final reporting",
+        "A list of model predictions with no inputs",
+        "Examples used to fit a model’s parameters",
+        "A collection of database permissions"
+      ],
+      "correct": 2,
+    "reasons": ["Held-out examples are reserved for evaluation, not used to fit the model's parameters.", "Predictions without paired training inputs cannot provide the examples used to fit a learner.", "Training data supplies examples from which a model estimates its parameters or patterns.", "Database permissions control access and do not provide examples for model fitting." ]
+    },
+    {
+      "question": "After training, analysts score a model on held-out examples to estimate performance on unseen cases. Which data is used?",
+      "options": [
+        "A list of search actions",
+        "Data held out to evaluate a model’s performance",
+        "Data always used to choose every model parameter",
+        "A set of examples duplicated in training by definition"
+      ],
+      "correct": 1,
+    "reasons": ["Search actions are part of a planning problem and are not held-out examples for model evaluation.", "Test data is held out from training to estimate how a model performs on unseen examples.", "Parameter selection uses training or validation data; test data should remain held out for evaluation.", "Duplicating training examples in the test set leaks information and weakens the evaluation." ]
+    },
+    {
+      "question": "A model memorizes training examples but performs poorly on new customers. What problem has occurred?",
+      "options": [
+        "A model fits training data closely but generalises poorly",
+        "A database has too many tables",
+        "A model performs equally well on every future case",
+        "A model has too few features to train"
+      ],
+      "correct": 0,
+    "reasons": ["Overfitting occurs when a model fits training-specific details but performs poorly on new data.", "Database table count concerns schema design and does not describe a model's training behavior.", "Consistent performance on unseen cases indicates generalisation, not the poor transfer typical of overfitting.", "Too few features may limit learning, but overfitting means fitting training examples too specifically." ]
+    },
+    {
+      "question": "A model performs well on examples it never saw during training. What ability does this demonstrate?",
+      "options": [
+        "A method for sorting feature names",
+        "A guarantee that predictions are always correct",
+        "A model’s ability to perform on relevant unseen data",
+        "A model’s ability to memorise training examples only"
+      ],
+      "correct": 2,
+    "reasons": ["Sorting feature names changes their order and does not measure performance on unseen examples.", "Generalisation does not mean perfect prediction; it means learning patterns that transfer to new cases.", "Generalisation is a model's ability to perform on examples beyond those used during training.", "Memorizing training cases without transfer is overfitting rather than generalisation." ]
+    },
+    {
+      "question": "An evaluator tabulates true positives, false positives, true negatives, and false negatives. What tool is this?",
+      "options": [
+        "A graph of search tree depth",
+        "A table comparing predicted and actual class labels",
+        "A matrix that stores every model parameter only",
+        "A chart of continuous values over time"
+      ],
+      "correct": 1,
+    "reasons": ["Search-tree depth visualizes path structure and does not compare predicted labels with actual classes.", "A confusion matrix tabulates predicted versus actual classes, exposing true and false positive and negative counts.", "A parameter matrix stores learned weights and does not summarize classification outcomes against truth labels.", "A time-series chart shows values over time rather than classification outcome counts." ]
+    },
+    {
+      "question": "Of 40 orders flagged as fraudulent, 30 truly were fraudulent. Which metric is 30 divided by 40?",
+      "options": [
+        "The fraction of predicted positives that are truly positive",
+        "The average numerical prediction error",
+        "The fraction of all predictions that are wrong",
+        "The fraction of actual positives correctly identified"
+      ],
+      "correct": 0,
+    "reasons": ["Precision is the fraction of predicted positives that are truly positive, measuring how reliable positive alerts are.", "Average numeric prediction error is a regression metric and does not evaluate positive classification alerts.", "The fraction of all predictions that are wrong is an error rate, not precision.", "The fraction of actual positives found is recall; precision uses predicted positives as its denominator." ]
+    },
+    {
+      "question": "A detector finds 45 of 60 genuinely fraudulent orders. Which metric is 45 divided by 60?",
+      "options": [
+        "The fraction of actual positives correctly identified",
+        "The squared difference between two values",
+        "The fraction of predicted positives that are truly positive",
+        "The number of classes in the dataset"
+      ],
+      "correct": 0,
+    "reasons": ["Recall is the share of actual positive cases that the classifier correctly identifies.", "Squared difference measures numeric error and is not a ratio of detected positives to actual positives.", "The fraction of predicted positives that are correct is precision, not recall.", "Class count describes dataset structure and does not measure how many actual positives were found." ]
+    },
+    {
+      "question": "A judge chats through text with a person and a machine, then tries to identify which is which. Which test is this?",
+      "options": [
+        "A proposed test of whether a machine’s responses can appear human in conversation",
+        "A test that measures processor temperature",
+        "A proof that a machine has consciousness",
+        "A test of whether a computer can sort data"
+      ],
+      "correct": 0,
+    "reasons": ["The Turing test evaluates whether a machine's conversational behavior can be distinguished from a person's.", "Processor temperature is a hardware condition and says nothing about humanlike conversational behavior.", "The test does not prove consciousness; it assesses whether an evaluator can distinguish machine from human.", "Sorting data tests a computational task, not whether a machine can imitate human conversation." ]
+    },
+    {
+      "question": "A person follows symbol-manipulation rules to answer Chinese questions without understanding them. Which thought experiment raises this issue?",
+      "options": [
+        "An experiment measuring human memory in a room",
+        "A method for translating Chinese text",
+        "A test of natural language grammar accuracy",
+        "An argument questioning whether symbol manipulation alone demonstrates understanding"
+      ],
+      "correct": 3,
+    "reasons": ["A memory experiment studies recall and does not address whether rule-following symbol manipulation constitutes understanding.", "Translation produces text in another language and is not the argument illustrated by the room scenario.", "Grammar accuracy tests linguistic form and does not settle whether symbols are understood semantically.", "The Chinese Room argues that following symbol rules can mimic language without necessarily understanding meaning." ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the main components of an intelligent agent and explain how its performance is evaluated.",
+      "marks": 10,
+      "model_answer": "An agent perceives its environment through sensors or inputs and acts through available actions or outputs. Its design may include internal state, goals, utility, or learned behaviour depending on the task. A performance measure specifies what counts as success. Evaluation should consider the task conditions and relevant trade-offs, rather than assuming that human-like behaviour alone means the agent performs well."
+    },
+    {
+      "question": "Compare breadth-first search, depth-first search, and uniform-cost search.",
+      "marks": 10,
+      "model_answer": "Breadth-first search expands the shallowest frontier nodes first. Depth-first search expands a deepest frontier node first. Uniform-cost search expands a path with the lowest accumulated cost. Their completeness and optimality depend on conditions such as branching, path costs, and repeated-state handling. A suitable choice depends on problem structure and resource limits."
+    },
+    {
+      "question": "Explain how a heuristic can help search and define admissibility.",
+      "marks": 10,
+      "model_answer": "A heuristic estimates the remaining cost from a state to a goal and can guide which nodes a search explores first. An admissible heuristic never overestimates the true remaining cost. In A* search, the evaluation combines the cost already paid with the estimated remaining cost. Under suitable conditions, admissibility supports optimality, but a heuristic’s quality also affects efficiency."
+    },
+    {
+      "question": "Compare supervised and unsupervised learning and provide one typical task for each.",
+      "marks": 10,
+      "model_answer": "Supervised learning uses examples with target labels or values. Classification and regression are common supervised tasks. Unsupervised learning seeks patterns or structure without supplied target labels; clustering is one example. Data quality and evaluation design matter for both. A model should be assessed on appropriate data that was not used to fit it."
+    },
+    {
+      "question": "Explain how a knowledge base and inference engine work in an expert system.",
+      "marks": 10,
+      "model_answer": "A knowledge base stores domain facts and rules. An inference engine applies those rules to available information to derive conclusions or recommendations. Forward chaining starts from known facts and derives consequences, while backward chaining starts with a goal and seeks supporting facts. The usefulness of an expert system depends on the quality and scope of its knowledge and the way uncertainty is handled."
+    },
+    {
+      "question": "Discuss two risks that should be considered when deploying an AI system.",
+      "marks": 10,
+      "model_answer": "A system may produce biased or unfair outcomes if its data or design does not represent affected people appropriately. It may also make errors or perform poorly when real conditions differ from evaluation data. Developers should assess performance and limitations in context, protect data, communicate uncertainty where relevant, and provide suitable human review or recourse for consequential uses."
+    }
+  ]
+}

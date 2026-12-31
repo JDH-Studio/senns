@@ -1,0 +1,704 @@
+{
+  "code": "AUE-CSC 303",
+  "title": "E-Commerce",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A retailer takes orders through a website and accepts payment online. What kind of business activity is this?",
+      "options": [
+        "A paper-only record of store inventory",
+        "A method for calculating employee wages",
+        "The physical movement of goods between warehouses",
+        "Commercial activity conducted through electronic networks"
+      ],
+      "correct": 3,
+    "reasons": [
+      "Inventory records track stock quantities and do not represent buying or selling through electronic networks.",
+      "Payroll calculations determine employee compensation and are not transactions conducted through a digital commerce channel.",
+      "Warehouse transport is logistics; e-commerce refers to commercial transactions carried out electronically.",
+      "E-commerce covers commercial exchanges conducted through electronic networks, including online ordering and payment."
+    ]
+    },
+    {
+      "question": "A clothing company sells a jacket directly to an individual through its website. Which transaction model applies?",
+      "options": [
+        "A business sells to an individual consumer",
+        "Two consumers exchange a used item",
+        "A government agency sells to a ministry",
+        "One business supplies another business"
+      ],
+      "correct": 0,
+    "reasons": [
+      "Business-to-consumer describes a company selling goods or services directly to an individual customer.",
+      "A sale between two individuals is consumer-to-consumer commerce rather than business-to-consumer.",
+      "A government-to-government transaction does not describe a business selling directly to an individual consumer.",
+      "One company supplying another is business-to-business commerce, not a direct sale to a household buyer."
+    ]
+    },
+    {
+      "question": "A wholesaler supplies office chairs to a corporate buyer through an online portal. Which commerce model is this?",
+      "options": [
+        "A consumer sells a personal item to another consumer",
+        "A business sells directly to a household consumer",
+        "One business sells products or services to another business",
+        "A person buys a product from a local shop"
+      ],
+      "correct": 2,
+    "reasons": [
+      "A person selling a used item to another person is consumer-to-consumer activity, not a company transaction.",
+      "A business selling directly to a household is B2C; this example has a corporate buyer instead.",
+      "Business-to-business commerce occurs when one organisation supplies products or services to another organisation.",
+      "A local shop sale to an individual is a consumer transaction rather than a business-to-business exchange."
+    ]
+    },
+    {
+      "question": "A person lists a used bicycle for another individual to buy through a resale platform. Which model describes the sale?",
+      "options": [
+        "Consumers transact with other consumers, often through a platform",
+        "A government purchases office equipment",
+        "A manufacturer sells stock to a retailer",
+        "A company sells subscriptions to households"
+      ],
+      "correct": 0,
+    "reasons": ["Consumer-to-consumer describes individuals trading with other individuals, often through a resale platform.", "Government purchasing is a public-sector transaction rather than a sale between individual consumers.", "A manufacturer-to-retailer sale is business-to-business commerce because both parties are organisations.", "A company selling subscriptions to households is a business-to-consumer transaction, not C2C."]
+    },
+    {
+      "question": "A photographer licenses an image to a company that needs it for an advertisement. Which transaction model fits?",
+      "options": [
+        "A business offers a product to a household",
+        "A consumer buys from another consumer",
+        "Two companies exchange wholesale inventory",
+        "An individual offers value to a business"
+      ],
+      "correct": 3,
+    "reasons": ["A business selling to a household follows B2C direction, rather than an individual supplying a business.", "A consumer-to-consumer purchase involves two individuals and does not involve a company buyer.", "Wholesale exchanges between companies are B2B, with neither side acting as an individual provider.", "Consumer-to-business occurs when an individual supplies value, such as creative work, to a company."]
+    },
+    {
+      "question": "Several independent sellers list goods on one site, while shoppers search and compare offers there. What platform is this?",
+      "options": [
+        "A private ledger used only by one firm",
+        "A courier service that owns every listed product",
+        "A physical shop with no digital catalogue",
+        "A platform that connects multiple buyers and sellers"
+      ],
+      "correct": 3,
+    "reasons": ["A private ledger tracks one organisation's records and does not connect independent sellers with shoppers.", "A courier transports parcels; it does not provide a venue for buyers to compare independent sellers.", "A physical shop without digital listings is not an online venue for multiple sellers.", "An online marketplace connects multiple buyers and sellers so they can discover and transact offers."]
+    },
+    {
+      "question": "A brand wants a web page where shoppers can view products and place orders. Which site component should it build?",
+      "options": [
+        "A document listing only staff shifts",
+        "A digital interface where a seller presents and offers products",
+        "A warehouse used only to store returned items",
+        "A payment network that never displays products"
+      ],
+      "correct": 1,
+    "reasons": ["A staff-shift document organises work schedules and does not present merchandise for online ordering.", "A storefront presents products and gives customers a digital place to browse and place orders.", "A returns warehouse stores goods physically and is not the customer-facing product and ordering interface.", "A payment network processes transactions but does not serve as the seller's product display site."]
+    },
+    {
+      "question": "A buyer filters an online shop by size, price, and product details. Which store resource supplies those listings?",
+      "options": [
+        "A list of network passwords",
+        "A report of courier fuel consumption",
+        "A record of completed refunds only",
+        "An organised listing of items available for consideration or purchase"
+      ],
+      "correct": 3,
+    "reasons": ["Network passwords control access and do not describe items that a shop makes available to buyers.", "Courier fuel reports describe delivery operations rather than the products a store offers.", "Refund records document past returns and omit the current products shoppers can browse.", "A product catalogue organises available items with details that help shoppers compare and select them."]
+    },
+    {
+      "question": "Before paying, a customer saves three selected products and adjusts their quantities. Which store feature supports this?",
+      "options": [
+        "A feature that collects selected items before checkout",
+        "A database of supplier tax codes",
+        "A record of goods already delivered to customers",
+        "A storage area for returned physical products"
+      ],
+      "correct": 0,
+    "reasons": ["A shopping cart holds chosen items and quantities before the customer proceeds to payment.", "Supplier tax codes support accounting and do not collect products selected by a customer.", "Delivery records document completed orders, while a cart contains items awaiting purchase.", "A returns area stores physical goods and is separate from the online selection feature."]
+    },
+    {
+      "question": "A shopper enters a delivery address, chooses shipping, and reviews the total before paying. What stage is this?",
+      "options": [
+        "The process of confirming an order and providing required purchase details",
+        "A warehouse task for counting shelves",
+        "A method for calculating website traffic",
+        "The process of designing a product logo"
+      ],
+      "correct": 0,
+    "reasons": ["Checkout collects delivery and payment details and confirms the customer's intended online purchase.", "Counting warehouse shelves is inventory work and does not complete the buyer's online order.", "Traffic analytics measures visits; checkout is the purchase flow used by an individual shopper.", "Logo design concerns branding and does not gather purchase details or confirm an order."]
+    },
+    {
+      "question": "A shop needs to securely send a customer's payment details from its site to payment services. What component handles this?",
+      "options": [
+        "A courier tracking page for parcels",
+        "A catalogue that groups products by colour",
+        "A bank statement created by the customer",
+        "A service that securely passes payment information for processing"
+      ],
+      "correct": 3,
+    "reasons": ["Parcel tracking reports delivery progress and does not transmit card details for transaction processing.", "A colour catalogue helps shoppers browse goods, while a gateway securely routes payment information.", "A bank statement lists past account activity rather than connecting a store checkout to payment services.", "A payment gateway securely transfers transaction details from the shop to payment services for processing."]
+    },
+    {
+      "question": "After a card transaction is submitted, a service routes payment data between the merchant, bank, and card network. What service is this?",
+      "options": [
+        "A service that facilitates authorisation and settlement of payments",
+        "A tool that chooses a website domain",
+        "A system for designing online advertisements",
+        "A record of products in a shop window"
+      ],
+      "correct": 0,
+    "reasons": ["A payment processor routes and handles transaction data among merchants, banks, and card networks.", "Choosing a domain name is website administration and does not route card payment transactions.", "Advertisement design promotes products but does not obtain bank decisions or settle card payments.", "A product display record supports merchandising, not payment authorisation and settlement." ]
+    },
+    {
+      "question": "A bank checks a card transaction and returns approval or decline before settlement. What step occurred?",
+      "options": [
+        "Confirmation that a payment method may be charged for a transaction",
+        "A guarantee that a business will never issue a refund",
+        "Proof that goods have physically arrived",
+        "A customer’s agreement to receive advertising"
+      ],
+      "correct": 0,
+    "reasons": ["Authorisation checks with the payment provider whether a transaction may be charged before settlement.", "No authorisation decision can guarantee that a merchant will never refund a purchase.", "Delivery confirmation concerns fulfilment and does not decide whether a card charge is approved.", "Marketing consent concerns promotional messages and is separate from a bank's transaction approval." ]
+    },
+    {
+      "question": "A customer pays using a phone app that stores payment credentials and presents them at checkout. What tool is this?",
+      "options": [
+        "A website’s public product catalogue",
+        "A courier account used to deliver parcels",
+        "An electronic tool that stores payment credentials or value for transactions",
+        "A physical purse kept beside a computer"
+      ],
+      "correct": 2,
+    "reasons": ["A product catalogue lists merchandise; it does not hold credentials used to make a digital payment.", "Courier accounts manage parcel delivery rather than storing the buyer's payment credentials.", "A digital wallet stores payment credentials or value and presents them during an electronic transaction.", "A physical purse holds cash and cards, but the described phone app is an electronic payment tool." ]
+    },
+    {
+      "question": "A browser shows an encrypted connection while a shopper submits account and payment data. Which security protocol provides this protection?",
+      "options": [
+        "A standard for measuring package weight",
+        "A tool that ranks products by popularity",
+        "Protocols that help protect data in transit between systems",
+        "A method for making a website load without a server"
+      ],
+      "correct": 2,
+    "reasons": ["Package-weight standards concern shipping measurements and do not encrypt browser communications.", "Product ranking affects search results, not the protection of account data during transmission.", "SSL/TLS encrypts data in transit between systems, helping protect account and payment information.", "A website still requires servers; SSL/TLS secures the connection rather than removing them." ]
+    },
+    {
+      "question": "A merchant replaces a card number with a surrogate value for later transactions. What security technique is being used?",
+      "options": [
+        "Encrypting only product descriptions after delivery",
+        "Replacing sensitive payment data with a less sensitive token",
+        "Publishing payment credentials in a catalogue",
+        "Converting every order into a parcel barcode"
+      ],
+      "correct": 1,
+    "reasons": ["Encrypting product descriptions is unrelated to substituting a sensitive card number with a surrogate token.", "Tokenisation replaces sensitive payment data with a surrogate value that reduces exposure of the original.", "Publishing credentials would expose sensitive data; tokenisation is used to reduce that exposure.", "A parcel barcode tracks a shipment and does not substitute for a payment-card number." ]
+    },
+    {
+      "question": "A site checks a sign-in code and password to confirm who is attempting to access an account. What process is this?",
+      "options": [
+        "Verifying a user or system identity",
+        "Packing goods for shipment",
+        "Displaying a product image",
+        "Determining the price of an item"
+      ],
+      "correct": 0,
+    "reasons": ["Authentication verifies that a user or system is the identity it claims before access proceeds.", "Packing prepares an order for delivery and does not verify an account holder's identity.", "Displaying a product image is a presentation task, not an identity check.", "Pricing assigns a cost to goods and does not confirm who is signing in." ]
+    },
+    {
+      "question": "After login, a staff account is allowed to view orders but cannot issue refunds. Which access-control decision is this?",
+      "options": [
+        "Confirming that a customer can be identified",
+        "Determining whether an authenticated user may perform an action",
+        "Measuring product demand",
+        "Creating a shipping label"
+      ],
+      "correct": 1,
+    "reasons": ["Identifying an account holder is authentication; it does not decide the actions that identity may perform.", "Authorisation determines which actions an authenticated user is permitted to perform on a system.", "Demand measurement informs stock and marketing decisions rather than granting account permissions.", "A shipping label supports parcel dispatch and is unrelated to access privileges." ]
+    },
+    {
+      "question": "A login requires a password and a one-time code from a separate device. What security approach is used?",
+      "options": [
+        "Using one password several times",
+        "Asking a customer to repeat an email address",
+        "Sending every buyer a marketing message",
+        "Using more than one category of evidence to verify identity"
+      ],
+      "correct": 3,
+    "reasons": ["Reusing one password does not add a second independent category of identity evidence.", "Repeating an email address supplies no separate authentication factor beyond the same account detail.", "Marketing messages are promotional communications and do not verify a user's identity.", "Multi-factor authentication checks identity with evidence from more than one factor category." ]
+    },
+    {
+      "question": "A fake delivery email urges a shopper to enter credentials on a look-alike page. What attack is this?",
+      "options": [
+        "A process for shipping fish products",
+        "A deceptive attempt to obtain sensitive information by impersonation",
+        "A way to reduce website image size",
+        "A secure method for encrypting an order"
+      ],
+      "correct": 1,
+    "reasons": ["Shipping fish is a fulfilment activity and does not impersonate a trusted sender to steal credentials.", "Phishing deceives people into revealing sensitive information through impersonation or fraudulent messages.", "Image compression reduces file size and does not trick customers into exposing account details.", "Encryption protects data; a fake login page instead attempts to capture the user's credentials." ]
+    },
+    {
+      "question": "A cardholder disputes a transaction with their bank, which reverses the payment pending investigation. What is this called?",
+      "options": [
+        "A discount given before a purchase",
+        "A routine transfer from seller to courier",
+        "A payment reversal initiated through a cardholder’s issuer process",
+        "A product return accepted by a warehouse"
+      ],
+      "correct": 2,
+    "reasons": ["A discount lowers a purchase price before payment and is not a bank reversal after a dispute.", "Courier transfers concern delivery logistics, not a cardholder's dispute with the payment provider.", "A chargeback is a disputed card transaction reversed by the issuer while the claim is investigated.", "A warehouse return is a merchant fulfilment process and differs from a bank-led card dispute." ]
+    },
+    {
+      "question": "Before purchase, a store explains when buyers may return goods and how money will be returned. What policy is this?",
+      "options": [
+        "A courier’s fuel reimbursement method",
+        "A seller’s password reset process",
+        "A list of products available for preorder",
+        "The stated conditions and process for returning money to a buyer"
+      ],
+      "correct": 3,
+    "reasons": ["Fuel reimbursement addresses carrier expenses and does not tell buyers how returned purchases are handled.", "Password recovery helps customers regain account access and is separate from return terms.", "A preorder list advertises future stock, not the conditions for returning purchases or receiving money back.", "A refund policy states the conditions, timing, and method for returning a customer's payment." ]
+    },
+    {
+      "question": "Immediately after checkout, a buyer receives an email listing the items, amount, and order reference. What message is this?",
+      "options": [
+        "A request to open a customer account",
+        "A message acknowledging the details of a placed order",
+        "A proof of product quality inspection",
+        "A guarantee that a parcel has arrived"
+      ],
+      "correct": 1,
+    "reasons": ["Opening an account is a registration action and does not acknowledge a completed purchase.", "An order confirmation acknowledges checkout and typically lists the items, amount, and order reference.", "Quality inspection checks products and does not notify the buyer that their order was received.", "Delivery confirmation occurs after dispatch and arrival, later than the immediate post-checkout message." ]
+    },
+    {
+      "question": "A warehouse picks, packs, and dispatches the products after an order is placed. What operation is underway?",
+      "options": [
+        "The process of writing a company mission",
+        "The creation of an online payment password",
+        "The method for selecting website fonts",
+        "The processes that prepare and deliver an order"
+      ],
+      "correct": 3,
+    "reasons": ["A mission statement describes purpose and does not process a customer's placed order.", "A payment password supports account security but does not pick, pack, and dispatch goods.", "Font selection is a visual-design decision, not the operation that prepares sold items for delivery.", "Order fulfilment covers processing, picking, packing, and dispatching products after purchase." ]
+    },
+    {
+      "question": "A shop updates available quantities after sales and reorders goods when supplies run low. What activity is this?",
+      "options": [
+        "Choosing a product’s social media caption",
+        "Managing customers’ browser settings",
+        "Recording only completed refunds",
+        "Tracking stock quantities, movement, and availability"
+      ],
+      "correct": 3,
+    "reasons": ["A social-media caption promotes a product and does not keep track of quantities available for sale.", "Browser preferences personalise a customer's software and do not control warehouse stock levels.", "Refund records track returned payments, not the quantities on hand and replenishment needs.", "Inventory management monitors stock quantities and supports replenishment to meet expected orders." ]
+    },
+    {
+      "question": "A shopper tries to order a popular item, but the store has none available. What inventory condition occurred?",
+      "options": [
+        "A payment that has been authorised",
+        "A parcel sent to the correct address",
+        "A situation where an item is unavailable when demanded",
+        "A warehouse with excess stock"
+      ],
+      "correct": 2,
+    "reasons": ["Payment approval confirms a transaction and says nothing about whether an item is available in inventory.", "Correct delivery describes fulfilment success, not a period when the desired product is unavailable.", "A stockout occurs when demand cannot be met because the item is unavailable in inventory.", "Excess warehouse stock is surplus inventory, the opposite of having none available to sell." ]
+    },
+    {
+      "question": "A seller accepts an order, then a supplier ships the product directly to the buyer. Which fulfilment model is this?",
+      "options": [
+        "A seller arranges for a supplier to ship goods directly to the customer",
+        "A seller manufactures all goods after delivery",
+        "A courier purchases the goods for resale",
+        "A buyer collects every item from the seller’s home"
+      ],
+      "correct": 0,
+    "reasons": ["In dropshipping, the seller takes the order and a supplier ships the product directly to the customer.", "Manufacturing after delivery reverses the usual order flow and does not define supplier-direct fulfilment.", "Couriers carry parcels; they typically do not purchase and resell the seller's merchandise.", "Customer collection from the seller's home is local pickup, not supplier-direct shipping." ]
+    },
+    {
+      "question": "A parcel leaves a local depot and travels to the customer's home. Which delivery stage is this?",
+      "options": [
+        "The first order entered into a web catalogue",
+        "The international movement between manufacturers",
+        "The return of money after a cancelled order",
+        "The final delivery stage from a local distribution point to the recipient"
+      ],
+      "correct": 3,
+    "reasons": ["Entering an order records a purchase and occurs before parcels travel through the delivery network.", "International freight between manufacturers is upstream transport, not the final local leg to the recipient.", "Returning money after cancellation is a payment action, not a parcel's final delivery stage.", "Last-mile delivery is the final movement from a local depot or hub to the customer's address." ]
+    },
+    {
+      "question": "A buyer enters a code on a carrier site to view parcel progress. What identifier enables this?",
+      "options": [
+        "An identifier used to follow a shipment’s progress",
+        "A code that proves a product is genuine in every case",
+        "A password used to access a bank account",
+        "A tax rate assigned to a customer"
+      ],
+      "correct": 0,
+    "reasons": ["A tracking number identifies a shipment so a buyer can request its current carrier status.", "Authenticity codes verify products, while a tracking number follows a parcel's transport events.", "A bank password protects account access and should not be used to locate a delivery.", "A customer tax rate affects charges and does not identify a parcel with a carrier." ]
+    },
+    {
+      "question": "A campaign brings first-time buyers to a new online store. Which business goal is it serving?",
+      "options": [
+        "Processes that pack a completed order",
+        "Steps to calculate product cost",
+        "Activities intended to attract new customers",
+        "Activities that record staff attendance"
+      ],
+      "correct": 2,
+    "reasons": ["Packing happens after an order and supports fulfilment rather than attracting a new buyer to the store.", "Cost accounting sets prices and margins but does not bring first-time customers to a business.", "Customer acquisition is the work of attracting and converting people who have not bought before.", "Attendance records monitor employees and do not measure bringing new customers into the business." ]
+    },
+    {
+      "question": "A retailer offers reliable service and relevant follow-ups so existing buyers return. Which goal does this support?",
+      "options": [
+        "A method for retaining a payment card number",
+        "A rule requiring customers to buy once only",
+        "A process that removes old products from stock",
+        "Activities intended to maintain ongoing customer relationships"
+      ],
+      "correct": 3,
+    "reasons": ["Storing a payment card may ease checkout but does not itself encourage buyers to return.", "A one-time-only purchase rule prevents repeat buying rather than retaining existing customers.", "Removing old stock is inventory management and does not build repeat customer relationships.", "Customer retention focuses on keeping existing buyers engaged so they continue purchasing over time." ]
+    },
+    {
+      "question": "Out of 500 visitors, 25 complete a purchase. Which metric expresses the share who bought?",
+      "options": [
+        "The time required to dispatch one parcel",
+        "The number of products in a warehouse",
+        "The proportion of payments refunded",
+        "The share of a defined audience that completes a desired action"
+      ],
+      "correct": 3,
+    "reasons": ["Dispatch time measures fulfilment speed, not the share of site visitors who complete a desired action.", "Warehouse quantities are inventory counts and do not compare purchases with site visits.", "Refund proportion tracks payment reversals rather than the rate at which visitors convert.", "Conversion rate is the share of visitors or prospects who complete the target action, such as buying." ]
+    },
+    {
+      "question": "Many shoppers add products but leave before paying. What e-commerce problem does the store observe?",
+      "options": [
+        "A courier cannot find a delivery address",
+        "A customer requests a refund after delivery",
+        "A shopper leaves before completing a selected purchase",
+        "A seller removes an item from a catalogue"
+      ],
+      "correct": 2,
+    "reasons": ["A delivery-address failure occurs after or during fulfilment and does not describe shoppers leaving checkout.", "A refund follows a completed purchase; abandoned carts are left before the customer pays.", "Cart abandonment occurs when shoppers add products but leave before completing the purchase.", "Removing a catalogue item changes availability and is not a shopper leaving selected goods unpaid." ]
+    },
+    {
+      "question": "A store earns $4,000 from 100 orders during a week. Which metric is $40 per order?",
+      "options": [
+        "The average time to deliver a parcel",
+        "The average number of customer service agents",
+        "The average monetary value of orders over a defined period",
+        "The average number of products in inventory"
+      ],
+      "correct": 2,
+    "reasons": ["Delivery time measures shipping performance and does not divide sales revenue by completed orders.", "Staffing averages describe workforce levels rather than the monetary value of customer transactions.", "Average order value is revenue divided by the number of orders in the chosen period.", "Inventory count measures units on hand, not the average amount customers spend per order." ]
+    },
+    {
+      "question": "A retailer estimates the total revenue a buyer may generate across repeated purchases. Which measure is it calculating?",
+      "options": [
+        "The number of days a product remains in stock",
+        "An estimate of the value of a customer relationship over time",
+        "The cost of one website visit",
+        "The price of the most expensive item"
+      ],
+      "correct": 1,
+    "reasons": ["Stock duration measures inventory turnover and does not estimate revenue from a buyer over repeated purchases.", "Customer lifetime value estimates the total value a business expects from a customer relationship over time.", "Cost per visit measures acquisition spending and is not a customer's expected long-term contribution.", "An item's maximum price says nothing about the combined value of future customer purchases." ]
+    },
+    {
+      "question": "A shop improves page titles and useful content to appear higher in unpaid search results. What practice is this?",
+      "options": [
+        "Paying a courier to prioritise a shipment",
+        "Improving a site’s visibility in relevant unpaid search results",
+        "Encrypting customer payment details",
+        "Reducing product prices below cost"
+      ],
+      "correct": 1,
+    "reasons": ["Courier priority changes delivery handling and does not improve a page's organic search visibility.", "Search engine optimisation improves site content and structure to increase visibility in unpaid search results.", "Payment encryption protects sensitive transactions and has no direct role in ranking useful search pages.", "Below-cost pricing is a promotion decision rather than work on unpaid search visibility." ]
+    },
+    {
+      "question": "A retailer pays for its listing to appear above organic results for selected queries. Which marketing channel is this?",
+      "options": [
+        "Improving only a site’s server hardware",
+        "Paying for ads displayed in search contexts",
+        "Publishing an order confirmation message",
+        "Creating an unpaid customer referral"
+      ],
+      "correct": 1,
+    "reasons": ["Server hardware can improve performance, but it does not purchase sponsored search placement for queries.", "Paid search advertising buys visibility for selected search queries, commonly through sponsored listings.", "Order confirmations communicate a purchase outcome and are not advertisements that acquire search traffic.", "An unpaid referral is word-of-mouth promotion, not a paid search placement." ]
+    },
+    {
+      "question": "A store wants to send promotional emails. What should it obtain from recipients before sending them?",
+      "options": [
+        "A buyer’s approval of every future price change",
+        "Permission for promotional email communication under applicable rules",
+        "Proof that an email was delivered",
+        "An automatic entitlement to collect all personal data"
+      ],
+      "correct": 1,
+    "reasons": ["Agreeing to future prices is unrelated to permission for promotional messages by email.", "Marketing consent is permission from recipients to receive promotional email, subject to applicable rules.", "Delivery confirmation proves message transport but does not show the recipient agreed to marketing.", "Permission to email promotions does not create an unrestricted right to gather personal information." ]
+    },
+    {
+      "question": "Half of visitors see button A and half see button B, and the team compares purchases. What experiment is this?",
+      "options": [
+        "Comparing versions to learn which performs better for a defined outcome",
+        "Sending two orders to one customer",
+        "Comparing two suppliers without recording results",
+        "Testing whether a payment card is counterfeit"
+      ],
+      "correct": 0,
+    "reasons": ["A/B testing compares two controlled variants and measures which better achieves the selected outcome.", "Sending duplicate orders is an operational action and provides no controlled comparison of design variants.", "Supplier comparison without measured outcomes is procurement review, not a user-facing experiment.", "Card fraud checks assess payment risk and do not compare two page or campaign versions." ]
+    },
+    {
+      "question": "The team tracks completed orders each day to assess site performance. What kind of measurement is this?",
+      "options": [
+        "A defined measurement used to understand performance",
+        "A customer complaint copied into a database",
+        "A decorative icon on a webpage",
+        "A type of payment card"
+      ],
+      "correct": 0,
+    "reasons": ["An analytics metric is a measured value used to assess activity or performance, such as orders per day.", "A stored complaint is raw customer content, not a quantitative measure of performance by itself.", "A decorative icon is a visual interface element and does not quantify a business outcome.", "A payment-card type identifies a payment method rather than measuring site performance." ]
+    },
+    {
+      "question": "A retailer groups buyers by purchase frequency to tailor campaigns for each group. What marketing activity is this?",
+      "options": [
+        "Grouping every buyer into one identical category",
+        "Blocking customers who ask questions",
+        "Grouping customers by relevant shared characteristics or needs",
+        "Separating orders by parcel size only"
+      ],
+      "correct": 2,
+    "reasons": ["Treating all buyers identically creates no groups for tailored outreach or analysis.", "Blocking customer questions is a service decision and does not group buyers by shared traits.", "Customer segmentation groups buyers by common attributes or behavior so marketing can address each group.", "Sorting parcels by size is logistics categorisation, not grouping customers for targeted marketing." ]
+    },
+    {
+      "question": "Returning shoppers see product suggestions based on their past purchases. What customer experience technique is this?",
+      "options": [
+        "Hiding a product’s terms and conditions",
+        "Tailoring content or offers using relevant user context",
+        "Collecting every possible user detail without purpose",
+        "Displaying the same content to everyone by definition"
+      ],
+      "correct": 1,
+    "reasons": ["Hiding terms reduces transparency and does not tailor a customer's experience to their interests.", "Personalisation adapts content or recommendations to a customer's context, preferences, or past behavior.", "Collecting unnecessary details violates data minimisation and does not itself tailor an experience.", "Showing identical content to everyone is the opposite of adapting content to individual context." ]
+    },
+    {
+      "question": "A store removes optional profile fields and collects only details needed to ship an order. Which privacy principle is applied?",
+      "options": [
+        "Keeping customer data indefinitely",
+        "Collecting only personal data needed for a stated purpose",
+        "Asking for sensitive data during every purchase",
+        "Sharing every customer record with partners"
+      ],
+      "correct": 1,
+    "reasons": ["Keeping records indefinitely conflicts with limiting collection and retention to legitimate business needs.", "Data minimisation means collecting and retaining only information needed for a defined purpose.", "Requesting unnecessary sensitive details at every purchase collects more data than the transaction requires.", "Sharing all records broadly increases exposure and is not a strategy for limiting data collection." ]
+    },
+    {
+      "question": "A site explains what customer data it collects, why it uses it, and how long it keeps it. What document is this?",
+      "options": [
+        "A promise that data cannot ever be exposed",
+        "A product description written by a supplier",
+        "Explaining how an organisation handles personal information",
+        "A payment receipt sent after checkout"
+      ],
+      "correct": 2,
+    "reasons": ["No notice can promise that data is impossible to expose; a notice explains practices and user information.", "A product description tells shoppers about merchandise, not how their personal data is handled.", "A privacy notice explains what personal data is collected, why it is used, and related practices.", "A payment receipt confirms a transaction and does not explain broader data collection and use." ]
+    },
+    {
+      "question": "A merchant accepts card payments and must follow security requirements for payment-card data. Which standard applies?",
+      "options": [
+        "A format for product images",
+        "A delivery standard for parcel tracking",
+        "A law governing product warranty periods",
+        "A security standard for organisations handling payment card data"
+      ],
+      "correct": 3,
+    "reasons": ["Image formats encode visual files and do not set security controls for payment-card information.", "Parcel-tracking standards concern delivery visibility rather than the protection of cardholder data.", "Warranty rules govern product remedies and are not the payment-card data security standard.", "PCI DSS is a security standard for organisations that store, process, or transmit cardholder data." ]
+    },
+    {
+      "question": "A system flags an order with an unusual location and repeated payment attempts for review. What control is operating?",
+      "options": [
+        "Reviewing activity for patterns that may indicate fraudulent transactions",
+        "Measuring delivery speed only",
+        "Blocking every purchase by a new customer",
+        "Checking product colours before publication"
+      ],
+      "correct": 0,
+    "reasons": ["Fraud monitoring flags unusual or suspicious transaction patterns so they can be reviewed or challenged.", "Delivery speed measures logistics performance and does not identify suspicious payment activity.", "Rejecting every first-time buyer is indiscriminate and fails to assess transaction-specific fraud signals.", "Product-colour checks support merchandising quality, not detection of suspicious payment behavior." ]
+    },
+    {
+      "question": "A creator showcases products in a social app where followers can purchase without leaving. What model is this?",
+      "options": [
+        "A method for joining two warehouses",
+        "Using social platforms to support product discovery or transactions",
+        "Selling only through printed newspapers",
+        "A platform for managing staff payroll"
+      ],
+      "correct": 1,
+    "reasons": ["Warehouse integration coordinates inventory and logistics rather than shopping and purchasing through social platforms.", "Social commerce integrates product discovery and buying into social media experiences.", "Printed newspaper sales are traditional media commerce and lack the social-platform shopping interaction.", "Payroll software manages employee compensation and does not let social audiences discover or purchase goods." ]
+    },
+    {
+      "question": "A buyer browses and purchases goods through a smartphone app while travelling. What commerce category is this?",
+      "options": [
+        "A website that blocks small screens",
+        "A payment made only at a physical bank",
+        "A parcel delivered by motorbike necessarily",
+        "Commercial transactions conducted through mobile devices"
+      ],
+      "correct": 3,
+    "reasons": ["Blocking small screens prevents phone use instead of describing commerce conducted through mobile devices.", "A bank-counter payment is a physical banking activity, not shopping through a mobile device.", "A motorbike describes a delivery method and is not required for a mobile purchase.", "Mobile commerce is the buying or selling of goods and services through mobile devices." ]
+    },
+    {
+      "question": "Customers pay every month to receive continued access to a software service. Which revenue model is used?",
+      "options": [
+        "One payment for a single permanent transfer",
+        "A fee collected only when a parcel is returned",
+        "Recurring payment for ongoing access or delivery",
+        "A payment method limited to cash"
+      ],
+      "correct": 2,
+    "reasons": ["A one-time permanent payment is a single purchase and does not provide recurring access or billing.", "A return fee is conditional and does not represent regular payments for ongoing service access.", "A subscription charges recurring fees for continued access, service, or delivery over time.", "Subscriptions can use many payment methods; cash-only payment does not define the business model." ]
+    },
+    {
+      "question": "An app offers basic functions free and charges for advanced tools. Which business model describes it?",
+      "options": [
+        "A basic offering is free while advanced features may be paid",
+        "Every user pays the same price before access",
+        "A seller gives discounts without a paid tier",
+        "A product is free only during delivery"
+      ],
+      "correct": 0,
+    "reasons": ["Freemium offers a basic product tier at no cost and charges for advanced features or greater capacity.", "Requiring every user to pay removes the free tier central to freemium.", "Discounting alone does not provide a free basic offering paired with paid upgrades.", "Free delivery is a promotion and does not describe basic and premium product tiers." ]
+    },
+    {
+      "question": "A platform keeps 8 percent of each completed seller transaction. What type of platform revenue is this?",
+      "options": [
+        "A product price set by a manufacturer",
+        "A tax collected from all consumers equally",
+        "A refund paid by a buyer to a courier",
+        "A fee a platform earns from transactions or sellers"
+      ],
+      "correct": 3,
+    "reasons": ["A manufacturer's product price is set by a seller and is not a platform's fee on completed sales.", "A general consumer tax is collected for public revenue, not earned by the marketplace as transaction income.", "A buyer's courier refund is a delivery adjustment and not a platform's share of seller revenue.", "A marketplace commission is a fee or percentage the platform retains from seller transactions." ]
+    },
+    {
+      "question": "A domestic seller accepts an online order from a buyer in another country. What kind of trade is this?",
+      "options": [
+        "A cash purchase made within one neighbourhood",
+        "A shipment moved between shelves in a warehouse",
+        "A sale between two departments of one shop",
+        "Online trade involving buyers or sellers in different countries"
+      ],
+      "correct": 3,
+    "reasons": ["A neighborhood cash purchase is local commerce and does not cross a national border.", "Moving goods inside one warehouse is internal logistics, not a sale between countries.", "A transfer between departments of one shop is internal activity rather than international trade.", "Cross-border e-commerce is an online transaction where buyer and seller are in different countries." ]
+    },
+    {
+      "question": "An international parcel needs information about its contents, value, and origin for border processing. What paperwork provides it?",
+      "options": [
+        "Information required to process goods across an international border",
+        "A customer’s login record",
+        "A website’s terms of service",
+        "A local courier’s daily route sheet"
+      ],
+      "correct": 0,
+    "reasons": ["Customs documents report shipment contents, value, and origin to support border assessment and clearance.", "Login records support account security and do not declare goods for customs processing.", "Website terms describe customer and seller rules, not the details required to clear a shipment.", "A local route sheet guides deliveries after arrival and does not provide border declarations." ]
+    },
+    {
+      "question": "A buyer and seller need to specify who arranges shipping, insurance, and risk transfer. Which trade rules help?",
+      "options": [
+        "A method for measuring customer satisfaction",
+        "A payment card security code",
+        "Standard trade terms that define responsibilities in international sales",
+        "A set of rules for website typography"
+      ],
+      "correct": 2,
+    "reasons": ["Satisfaction measures customer opinion and does not allocate shipping responsibilities or delivery risk.", "A card security code protects payment authorization and is unrelated to international delivery terms.", "Incoterms clarify buyer and seller responsibilities for transport, costs, and transfer of risk.", "Typography rules guide visual presentation and do not govern international shipment responsibilities." ]
+    },
+    {
+      "question": "Shoppers judge a marketplace using seller reliability, buyer feedback, and dispute outcomes. What platform asset is this?",
+      "options": [
+        "A guarantee that every seller is honest",
+        "User perceptions shaped by experience, trust, and service signals",
+        "A count of all items in stock",
+        "A record of courier vehicle maintenance"
+      ],
+      "correct": 1,
+    "reasons": ["A reputation reflects accumulated trust signals and cannot guarantee every seller's honesty.", "Platform reputation reflects users' trust based on reliability, feedback, and the handling of disputes.", "Stock counts describe available inventory and do not show buyer confidence in a platform.", "Vehicle maintenance records concern courier operations rather than the marketplace's trustworthiness." ]
+    },
+    {
+      "question": "A marketplace removes abusive reviews while keeping genuine customer feedback visible. What process is being used?",
+      "options": [
+        "Deleting every review that is not positive",
+        "Displaying only reviews from staff",
+        "Writing customer reviews on behalf of buyers",
+        "Managing user reviews under clear and fair rules"
+      ],
+      "correct": 3,
+    "reasons": ["Removing all negative feedback biases ratings and does not preserve authentic customer reviews.", "Staff-only reviews exclude buyer feedback and undermine a marketplace's useful review system.", "Writing reviews for buyers fabricates feedback rather than reviewing and enforcing community standards.", "Review moderation screens content for policy violations while allowing genuine customer feedback to remain visible." ]
+    },
+    {
+      "question": "A vendor commits to 99.9 percent uptime and defines remedies if it misses the target. What agreement is this?",
+      "options": [
+        "An advertisement describing a discount",
+        "A list of customer passwords",
+        "A product warranty issued by a supplier",
+        "A documented commitment about service expectations or performance"
+      ],
+      "correct": 3,
+    "reasons": ["A discount advertisement promotes a purchase and does not commit a service provider to measured performance.", "Password lists are sensitive credentials, not terms defining service quality or remedies.", "A product warranty covers goods and differs from an agreement about service performance and availability.", "A service level agreement sets measurable service targets, responsibilities, and often remedies for missed targets." ]
+    },
+    {
+      "question": "Customers can browse online, buy in an app, and return in a physical shop with connected service. What approach is this?",
+      "options": [
+        "Selling products through only one social network",
+        "Using a separate brand for every product",
+        "Operating a web shop with no other contact method",
+        "Coordinating customer experiences across connected sales channels"
+      ],
+      "correct": 3,
+    "reasons": ["A single social channel is one-channel selling and does not connect experiences across customer touchpoints.", "Separate product brands concern portfolio strategy rather than joined shopping and service channels.", "A web-only shop lacks the connected online and physical channels described by omnichannel service.", "Omnichannel commerce connects customer experiences across channels such as web, apps, and physical stores." ]
+    },
+    {
+      "question": "After a server outage, a retailer restores ordering through backups and a recovery plan. What capability does this demonstrate?",
+      "options": [
+        "A way to avoid keeping transaction records",
+        "A guarantee that outages will never happen",
+        "A method for increasing cart abandonment",
+        "Planning to maintain or restore essential operations during disruption"
+      ],
+      "correct": 3,
+    "reasons": ["Avoiding records weakens recovery and does not help restore operations after a disruption.", "Continuity planning prepares for outages; it cannot guarantee that disruptions will never occur.", "Increasing abandoned carts harms sales and does not prepare a business to maintain essential operations.", "Business continuity plans help an organisation sustain or restore critical operations during disruptions." ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe the main stages a customer commonly experiences in an online purchase, from product discovery to delivery.",
+      "marks": 10,
+      "model_answer": "A customer may discover a product through search, an advert, or a marketplace. They review the listing, select an item, and place it in a cart. At checkout, they provide required order and delivery information and choose a payment method. The seller or platform confirms the order, processes payment, fulfils it, and provides delivery updates. Support and a clear return process remain relevant after delivery."
+    },
+    {
+      "question": "Explain how an e-commerce seller can protect customer trust during payment and account use.",
+      "marks": 10,
+      "model_answer": "The seller should use secure payment services and protect data in transit. The site should request only information needed for a clear purpose, explain privacy practices, and restrict access to customer records. Strong authentication and monitoring can help reduce account misuse. The seller should communicate accurately, provide clear receipts and policies, and respond promptly to suspected fraud or data incidents."
+    },
+    {
+      "question": "Compare B2B, B2C, C2C, and C2B e-commerce models.",
+      "marks": 10,
+      "model_answer": "B2B describes transactions between businesses. B2C describes a business selling to an individual consumer. C2C describes consumers transacting with other consumers, commonly through a platform. C2B describes individuals offering products or services to businesses. These labels identify the parties involved; they do not by themselves specify payment method, delivery model, or business success."
+    },
+    {
+      "question": "Explain two ways an online retailer can use performance measures to improve its customer journey.",
+      "marks": 10,
+      "model_answer": "A retailer can track conversion rate to understand how often visitors complete a desired action and investigate where shoppers leave the process. It can track cart abandonment and review checkout usability, delivery costs, and payment failures. Measures should have clear definitions and be considered alongside customer feedback. Testing a change and comparing results can help determine whether an improvement worked."
+    },
+    {
+      "question": "Describe how inventory and fulfilment decisions affect e-commerce customers.",
+      "marks": 10,
+      "model_answer": "Accurate inventory information helps prevent selling items that are unavailable. Fulfilment decisions affect order preparation, delivery time, tracking, and handling of returns. A stockout can disappoint customers and damage trust, while unclear delivery promises create uncertainty. Sellers should coordinate stock records with order processing and communicate delays or substitutions honestly."
+    },
+    {
+      "question": "Discuss why privacy and data minimisation matter for an e-commerce business.",
+      "marks": 10,
+      "model_answer": "An e-commerce business handles personal information such as contact and delivery details. It should explain its purposes for collecting information, limit collection to what is needed, protect records, and follow applicable privacy requirements. Minimising data can reduce exposure if a system is misused or breached. Customers should have clear information about relevant choices and how to contact the business."
+    }
+  ]
+}

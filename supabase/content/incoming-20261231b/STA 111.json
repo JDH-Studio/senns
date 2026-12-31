@@ -1,0 +1,1016 @@
+{
+  "code": "STA 111",
+  "title": "Descriptive Statistics",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Computing-CCMAS-2023-FINAL.pdf#page=99",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A university plans to estimate study habits for every enrolled first-year student. What statistical group is the target?",
+      "options": [
+        "A chart used to display categories",
+        "A numerical summary calculated from observations",
+        "A small subset selected from that group",
+        "The complete group a statistical study aims to describe"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A chart displays results after collection and is not the target group itself.",
+        "A calculated numerical summary describes data; it does not identify the people being studied.",
+        "A subset selected for measurement is a sample, not the full group of interest.",
+        "The population is the complete group about which the study intends to draw conclusions."
+      ]
+    },
+    {
+      "question": "Researchers survey 200 first-year students to learn about all first-year students. What are the 200 respondents?",
+      "options": [
+        "The title given to a frequency table",
+        "Every member of the population",
+        "A fixed value describing a population",
+        "A subset of a population observed in a study"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A table title labels a display and does not refer to surveyed individuals.",
+        "Every member would constitute a census; the study instead observes only a subset of students.",
+        "A fixed population value is a parameter, not the selected group of respondents.",
+        "A sample is the subset of a population from which observations are collected."
+      ]
+    },
+    {
+      "question": "A survey records every household in a town, then reports the town’s true average household size. What is that value?",
+      "options": [
+        "An error caused by rounding values",
+        "A numerical characteristic of a population",
+        "A numerical characteristic calculated from a sample",
+        "A graphical method of presenting data"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Rounding can introduce small numerical differences, but it is not a population characteristic.",
+        "A parameter is a numerical characteristic of a population, such as its true mean.",
+        "A sample-based numerical summary is a statistic; a parameter describes the entire population.",
+        "A graph presents information visually; it is not itself a population value."
+      ]
+    },
+    {
+      "question": "A poll interviews 500 voters and calculates their average age. What kind of numerical summary is the average?",
+      "options": [
+        "A category label in a table",
+        "A numerical summary calculated from sample data",
+        "A fixed population value known in advance",
+        "A type of sampling frame"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A category label names a group, while a statistic is a numerical summary from observations.",
+        "A statistic summarises sample data and can be used to estimate an unknown population parameter.",
+        "A fixed population value is a parameter; the poll’s average is calculated from sampled voters.",
+        "A sampling frame lists units available for selection and is not a computed summary."
+      ]
+    },
+    {
+      "question": "A municipal team measures the income of every household in its defined district. Which collection method is this?",
+      "options": [
+        "Selection of only the easiest members to contact",
+        "Collection of data from every member of a defined population",
+        "Estimation from an unrepresentative sample",
+        "Use of a graph instead of data collection"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Choosing convenient respondents is convenience sampling and can omit parts of the population.",
+        "A census collects information from every unit in the defined population rather than a subset.",
+        "An unrepresentative sample supports a biased estimate, whereas a census includes all defined units.",
+        "A graph organises or displays results; it does not replace collecting observations from households."
+      ]
+    },
+    {
+      "question": "Before drawing a random sample of registered businesses, an analyst obtains an updated directory of eligible firms. What is the directory?",
+      "options": [
+        "A chart showing values in ascending order",
+        "A list or representation of population units available for selection",
+        "A summary of the sample mean",
+        "A scale for measuring dispersion"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An ordered chart displays observations, while a sampling frame lists units eligible for selection.",
+        "A sampling frame represents population units from which the researcher can select a sample.",
+        "A sample mean summarises collected measurements; it cannot identify eligible businesses beforehand.",
+        "A dispersion measure describes spread in data, not the list used to select participants."
+      ]
+    },
+    {
+      "question": "An online poll about internet access excludes households without internet, so those households cannot respond. What problem is most likely?",
+      "options": [
+        "Random variation from one sample to another",
+        "A systematic tendency for some population members to be underrepresented",
+        "A rounding difference in a calculation",
+        "A chart whose bars touch each other"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Random sampling variation changes across samples, but exclusion systematically prevents some households from responding.",
+        "Sampling bias occurs when the selection process systematically underrepresents parts of the target population.",
+        "Rounding affects numerical precision and cannot explain why offline households were omitted from the survey.",
+        "Touching bars often display continuous intervals; their shape does not determine who enters a sample."
+      ]
+    },
+    {
+      "question": "A researcher interviews patients specifically for a new study on clinic waiting times. How should these observations be classified?",
+      "options": [
+        "Data previously collected for another purpose",
+        "Data arranged from smallest to largest",
+        "Data collected directly for the current study",
+        "Data that contain only numerical values"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Previously collected records are secondary data when reused for a new investigation.",
+        "Sorting values changes their order, not whether researchers collected them firsthand for this study.",
+        "Primary data are collected directly by researchers for the current investigation.",
+        "Primary data may be numerical or descriptive; the term refers to how the study obtained them."
+      ]
+    },
+    {
+      "question": "A student analyses census tables published by the national statistics office for a new assignment. What kind of data are these?",
+      "options": [
+        "A population parameter written in a report",
+        "Measurements taken firsthand for the current study",
+        "Data with no identifiable source",
+        "Data already collected by another party or for another purpose"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A parameter is a population summary, while secondary describes data origin and prior collection.",
+        "Measurements gathered firsthand for this assignment would be primary data, unlike published census tables.",
+        "Reliable secondary sources should have identifiable provenance; an unknown source is a quality concern.",
+        "Secondary data were collected previously by another party or for a purpose different from the current assignment."
+      ]
+    },
+    {
+      "question": "A questionnaire records each participant’s preferred language and type of transport. What kind of data are these?",
+      "options": [
+        "Observations describing categories or qualities",
+        "Measurements expressed only on a numerical scale",
+        "Data that must always be continuous",
+        "Values that can only be ratios"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Qualitative data classify observations by qualities or categories rather than measured amounts.",
+        "Numerical measurements are quantitative; language and transport labels are categorical descriptions.",
+        "Continuous values are numerical measurements, not a requirement for category-based responses.",
+        "Ratio scales require numeric values with a meaningful zero, unlike unordered category labels."
+      ]
+    },
+    {
+      "question": "A clinic records patient ages in years and the number of visits each month. What kind of data are these?",
+      "options": [
+        "Labels that identify categories only",
+        "Observations expressed as numerical amounts or counts",
+        "Names used as unordered groups",
+        "Opinions that cannot be classified"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Category labels such as blood type are qualitative, while ages and visit counts are numerical.",
+        "Quantitative data express amounts or counts numerically, allowing arithmetic summaries where appropriate.",
+        "Unordered names are nominal categories and do not represent numerical measurements or counts.",
+        "Opinions can often be coded into categories or scales; they are not inherently unclassifiable."
+      ]
+    },
+    {
+      "question": "A shop records the number of customers entering each hour; values are whole-number counts. How are these data classified?",
+      "options": [
+        "Categories with no numerical meaning",
+        "A list in which every value is missing",
+        "Any measurement that can take every value in an interval",
+        "Countable values that occur as separate outcomes"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Non-numeric categories are qualitative and do not describe countable numerical outcomes.",
+        "Missing values provide no observations to classify and are not a data type.",
+        "Measurements taking any value in an interval are continuous, unlike whole-number customer counts.",
+        "Discrete data take separate countable values, commonly whole-number counts such as customers per hour."
+      ]
+    },
+    {
+      "question": "A laboratory records liquid volume to increasing decimal precision as instruments improve. What data form can these measurements take?",
+      "options": [
+        "Data recorded only as yes or no",
+        "Counts that must be whole numbers",
+        "Measurements that can take values across an interval",
+        "Categories with a natural rank only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Yes-or-no responses are binary categories rather than continuous numerical measurements.",
+        "Whole-number counts are discrete because values between successive counts are not possible outcomes.",
+        "Continuous measurements can take any value within an interval, subject to measurement precision.",
+        "Ranked categories are ordinal data and do not represent measurements spanning a numeric interval."
+      ]
+    },
+    {
+      "question": "A dataset labels blood groups as A, B, AB, or O without ranking them. Which measurement scale is used?",
+      "options": [
+        "Measurements with equal intervals and a true zero",
+        "Categories with a meaningful ranking",
+        "Categories with names but no inherent order",
+        "Values where ratios have no meaning"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Equal intervals and a meaningful zero define ratio measurement, not category names.",
+        "Ordered categories are ordinal; blood-group labels have no natural ranking.",
+        "Nominal scales name categories without assigning an inherent order among them.",
+        "Nominal labels classify observations, so arithmetic ratios between category names are not meaningful."
+      ]
+    },
+    {
+      "question": "A satisfaction survey records responses from very dissatisfied to very satisfied. Which scale captures this ordered ranking?",
+      "options": [
+        "Categories with no meaningful ordering",
+        "Measurements with a true zero and equal intervals",
+        "Counts that cannot be ranked",
+        "Categories with a meaningful order but not necessarily equal gaps"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Nominal categories lack a ranking, whereas satisfaction responses progress from lower to higher levels.",
+        "A true zero with equal intervals is characteristic of ratio measurement, not ranked opinions.",
+        "Counts are numerical discrete observations; satisfaction levels are ordered categories rather than counts.",
+        "Ordinal categories have a meaningful order, although the gaps between ranks need not be equal."
+      ]
+    },
+    {
+      "question": "A study measures patients’ weights in kilograms, where zero means no weight and 60 kg is twice 30 kg. Which scale applies?",
+      "options": [
+        "A ranking scale with unknown gaps",
+        "A scale of unordered category names",
+        "A scale with equal intervals and a meaningful zero",
+        "A scale where negative values are impossible by definition"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Ranking with unequal or unknown gaps is ordinal measurement, not a scale with meaningful ratios.",
+        "Unordered names form a nominal scale and cannot support meaningful statements that one value is twice another.",
+        "Ratio scales have equal intervals and a meaningful zero, allowing meaningful comparisons of proportions.",
+        "A ratio scale has a meaningful zero, but some ratio-scale quantities can have negative values."
+      ]
+    },
+    {
+      "question": "A table shows that 18 students selected biology as their major. What does 18 represent for that category?",
+      "options": [
+        "The number of variables in a study",
+        "The width of a graph axis",
+        "The number of observations in a category or class",
+        "The average distance from the median"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The number of variables describes study design; frequency records observations within a category.",
+        "Axis width is a graphical scale feature and does not count observations in a category.",
+        "Frequency counts how many observations fall within a particular category or class.",
+        "A spread measure describes variability, whereas 18 is a count for the biology category."
+      ]
+    },
+    {
+      "question": "Out of 80 survey responses, 20 select option B. What summary expresses option B’s share of all responses?",
+      "options": [
+        "A category frequency expressed as a fraction or proportion of the total",
+        "The difference between maximum and minimum",
+        "The count in the largest class only",
+        "The position of the median observation"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Relative frequency is a category count divided by the total, expressing its fraction or proportion.",
+        "Maximum minus minimum is the range, describing spread rather than a category’s share of responses.",
+        "The largest-class count is one raw frequency and does not express the category’s proportion of all observations.",
+        "Median position identifies the dataset’s centre after ordering values, not a category proportion."
+      ]
+    },
+    {
+      "question": "A grouped table adds each class count to all counts in earlier classes. What does the resulting column show?",
+      "options": [
+        "A running total of frequencies through ordered classes",
+        "The sum of class midpoints",
+        "The total number of distinct variables",
+        "The frequency divided by the class width"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Cumulative frequency is a running total that includes the frequencies of preceding ordered classes.",
+        "Midpoints locate class centres; summing them does not count observations through the distribution.",
+        "The number of variables describes a dataset’s dimensions, not accumulated class observations.",
+        "Frequency density divides count by class width and is used with unequal-width histograms."
+      ]
+    },
+    {
+      "question": "A grouped table places exam scores from 60 through 69 in one row. What does this grouped range represent?",
+      "options": [
+        "A rank assigned to an observation",
+        "A gap between two separate studies",
+        "A measurement unit used for a rate",
+        "A range of values grouped together in a distribution"
+      ],
+      "correct": 3,
+      "reasons": [
+        "An observation’s rank indicates order, while a class interval specifies the values assigned together.",
+        "Separate studies may differ in design, but a class interval groups values within one distribution.",
+        "A rate’s measurement unit defines its scale, not a range of values grouped in a table.",
+        "A class interval is a range of values grouped into one class in a frequency distribution."
+      ]
+    },
+    {
+      "question": "A score class runs from 40 to 50. Which representative value is used as its centre for grouped calculations?",
+      "options": [
+        "The frequency of the middle class",
+        "The cumulative total at the final class",
+        "The central value of a class interval",
+        "The upper boundary of every class"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Frequency counts observations in a class; it is not the class’s representative measurement value.",
+        "The final cumulative total equals all observations and is unrelated to a single class centre.",
+        "The midpoint is halfway between a class’s lower and upper limits and represents its centre.",
+        "The upper boundary ends a class but does not represent its central value."
+      ]
+    },
+    {
+      "question": "A lecturer compares enrolment counts across separate departments, leaving visible spaces between category bars. Which display is appropriate?",
+      "options": [
+        "A curve connecting cumulative totals only",
+        "A display with separated bars for distinct categories",
+        "A diagram that must show two variables",
+        "A display of continuous intervals with touching bars"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An ogive connects cumulative frequencies; it is not the standard display for category counts.",
+        "Bar charts compare distinct categories with separated bars, making department counts easy to compare.",
+        "A bar chart can show one categorical variable and does not require two variables.",
+        "Touching bars usually indicate continuous intervals in a histogram, not distinct department categories."
+      ]
+    },
+    {
+      "question": "An analyst plots grouped test scores and wants adjacent bars because neighbouring score intervals are continuous. Which graph fits?",
+      "options": [
+        "A table listing only cumulative totals",
+        "A graph of categories with separated bars",
+        "A circle divided into labelled sectors",
+        "A graph of grouped quantitative data using adjacent bars"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A cumulative table lists running counts but is not a graphical distribution of adjacent intervals.",
+        "Separated bars are typical of categorical bar charts, not continuous grouped measurements.",
+        "A pie chart shows proportions of a whole and cannot display adjacent quantitative intervals.",
+        "Histograms display grouped quantitative data with adjoining bars representing neighbouring class intervals."
+      ]
+    },
+    {
+      "question": "A report shows how a household’s monthly budget is divided among food, rent, transport, and savings. Which display emphasizes parts of a whole?",
+      "options": [
+        "A plot of values against their ranks",
+        "A line graph showing change over time",
+        "A table of class limits and midpoints",
+        "A circle divided into sectors representing parts of a whole"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A rank plot compares ordered observations and does not divide a whole into category proportions.",
+        "A time-series line graph highlights change over time, not category shares of a monthly total.",
+        "Class limits and midpoints describe grouped distributions in a table, not budget shares visually.",
+        "Pie charts divide a circle into sectors whose sizes represent each category’s portion of the whole."
+      ]
+    },
+    {
+      "question": "An analyst marks each class midpoint at its frequency and joins the points with straight segments. What graph has been made?",
+      "options": [
+        "A cumulative curve that must decrease",
+        "A diagram that displays categories as separate bars",
+        "A circle divided according to class widths",
+        "A line graph connecting class midpoint frequencies"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Cumulative frequency generally increases through ordered classes, rather than forming a decreasing curve.",
+        "Separate category bars form a bar chart; a frequency polygon joins quantitative class points.",
+        "A circle divided into sectors displays proportions and does not connect class frequencies.",
+        "A frequency polygon connects class-midpoint frequency points to show a grouped distribution’s shape."
+      ]
+    },
+    {
+      "question": "To estimate how many exam scores fall below 70, a teacher plots running totals at class boundaries. Which graph is this?",
+      "options": [
+        "A chart of unordered category counts",
+        "A plot of each observation against itself",
+        "A graph of raw values against time only",
+        "A graph of cumulative frequency against class boundaries"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Unordered category counts are better shown by bar charts, not cumulative class-boundary curves.",
+        "Plotting values against themselves gives no useful distribution summary or cumulative count.",
+        "A time-series graph plots values over time, not accumulated counts across ordered class boundaries.",
+        "An ogive plots cumulative frequency against class boundaries and supports estimates of thresholds and quantiles."
+      ]
+    },
+    {
+      "question": "Five measurements are 2, 4, 6, 8, and 10. Which measure is calculated by adding them and dividing by five?",
+      "options": [
+        "The arithmetic average of observations",
+        "The middle ordered observation",
+        "The difference between the largest and smallest values",
+        "The most frequently occurring value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The arithmetic mean equals the sum of observations divided by their number.",
+        "The median is the central ordered value and is not computed by averaging all observations.",
+        "Maximum minus minimum gives the range, a measure of spread rather than centre.",
+        "The mode is the most frequent value; it may not equal the arithmetic average."
+      ]
+    },
+    {
+      "question": "A dataset is sorted from smallest to largest before its centre is reported. Which measure identifies that central position?",
+      "options": [
+        "The value appearing most often",
+        "The average of the first and last observations only",
+        "The central value after observations are ordered",
+        "The sum of observations divided by their count"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The mode is the most frequent value, which need not be located at the dataset’s centre.",
+        "Averaging extremes is not the median unless special data happen to make them coincide.",
+        "The median is the central ordered value, or the average of two central values for even counts.",
+        "The mean uses every value’s sum and count, while the median depends on ordered position."
+      ]
+    },
+    {
+      "question": "In a small survey, the response ‘bus’ appears more often than any other transport choice. Which summary identifies ‘bus’?",
+      "options": [
+        "The value or category occurring most frequently",
+        "The difference between the two extreme values",
+        "The central ordered observation in every dataset",
+        "The sum divided by the number of observations"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The mode is the value or category occurring most often, so it identifies the most common response.",
+        "The range compares maximum and minimum numeric values, not category frequencies.",
+        "The median depends on ordered position and does not necessarily identify the most common response.",
+        "The mean is a numerical average and is not generally defined for unordered categories like transport choice."
+      ]
+    },
+    {
+      "question": "Temperatures in a dataset span from 12°C to 31°C. What simple spread measure is found by subtracting the minimum from the maximum?",
+      "options": [
+        "The sum of all observations",
+        "The maximum value minus the minimum value",
+        "The average squared distance from the mean",
+        "The middle half of ordered observations"
+      ],
+      "correct": 1,
+      "reasons": [
+        "The total sum combines all observations and does not measure their overall spread.",
+        "Range is maximum minus minimum; here it measures the full span of observed temperatures.",
+        "Variance averages squared deviations from the mean and uses more information than just the extremes.",
+        "The middle half is summarised by the interquartile range, which is less sensitive to extremes."
+      ]
+    },
+    {
+      "question": "A sorted dataset is divided at its 25th, 50th, and 75th percent positions. What family of cut points is used?",
+      "options": [
+        "A value dividing data into ten equal parts",
+        "A value dividing ordered data into four parts",
+        "The most frequent observation",
+        "A class midpoint in every distribution"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Deciles divide ordered data into ten parts, whereas quartiles use four parts.",
+        "Quartiles are positional values that divide ordered data into four parts.",
+        "The mode identifies frequent observations and does not divide ordered data into sections.",
+        "A class midpoint represents a grouped interval and is not a general quartile cut point."
+      ]
+    },
+    {
+      "question": "A student’s score is at the 80th percentile in a reference group. Which type of position summary is being reported?",
+      "options": [
+        "A measure of spread based only on extremes",
+        "A frequency total that cannot be ranked",
+        "The average of category labels",
+        "A position measure dividing ordered data into one hundred parts"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Extreme-based spread measures such as range describe variability, not a score’s relative standing.",
+        "Frequency totals can be ordered by cumulative position, allowing percentile cut points to be identified.",
+        "Averaging labels is generally meaningless; percentiles locate observations within an ordered distribution.",
+        "Percentiles divide ordered data into one hundred parts and indicate relative position in a distribution."
+      ]
+    },
+    {
+      "question": "Two classes have equal ranges, but one has a much wider spread among its middle half. Which calculation measures that middle spread?",
+      "options": [
+        "The maximum minus the minimum",
+        "The third quartile minus the first quartile",
+        "The square root of the mean",
+        "The difference between the mean and mode"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Maximum minus minimum is range and can be dominated by unusually extreme observations.",
+        "Subtracting the first quartile from the third measures the spread of the central half of observations.",
+        "The square root of a mean is not a standard measure of middle-half dispersion.",
+        "Mean minus mode compares two location summaries and does not describe the central half’s spread."
+      ]
+    },
+    {
+      "question": "A statistician squares each observation’s distance from the mean and averages those values. What measure is being computed?",
+      "options": [
+        "The average position of ordered observations",
+        "The most common category in a dataset",
+        "The difference between two quartiles only",
+        "A measure based on squared deviations from a mean"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Average position describes a central tendency measure, whereas variance summarises dispersion around the mean.",
+        "The most common category is the mode and does not measure numerical spread.",
+        "The difference between quartiles is interquartile range, a robust spread measure without squared deviations.",
+        "Variance is based on squared deviations from a mean, with population and sample formulas differing in denominator."
+      ]
+    },
+    {
+      "question": "A report needs a spread measure that returns to the same units as the original measurements after variance is calculated. Which measure is used?",
+      "options": [
+        "The ratio of the maximum to the minimum",
+        "The square root of variance, expressed in original data units",
+        "The square of the median",
+        "The number of categories in a table"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Maximum divided by minimum is a ratio and may be undefined at zero, unlike standard deviation.",
+        "Standard deviation is the square root of variance, returning spread to the original measurement units.",
+        "Squaring the median changes a location statistic and does not reverse variance’s squared units.",
+        "Category count measures how many labels occur, not how dispersed numerical observations are."
+      ]
+    },
+    {
+      "question": "A lab compares relative variability in two measurements with different units and different means. Which unitless statistic can help?",
+      "options": [
+        "A relative dispersion measure comparing standard deviation with the mean",
+        "The difference between two means only",
+        "A count of observations in a class",
+        "A measure of central location in original units"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Coefficient of variation compares standard deviation with the mean, often as a dimensionless percentage.",
+        "Difference between means compares centres, not variability scaled to each dataset’s mean.",
+        "A class count is frequency and provides no comparison of variability relative to the mean.",
+        "A location measure describes centre and remains in original units rather than expressing relative spread."
+      ]
+    },
+    {
+      "question": "A few very high household incomes pull a distribution’s tail to the right. What shape characteristic does this show?",
+      "options": [
+        "A distribution with a longer tail toward smaller values",
+        "A distribution with no observations",
+        "A distribution with a longer tail toward larger values",
+        "A symmetric distribution with equal tails"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A longer tail toward smaller values indicates negative or left skewness.",
+        "Skewness describes an observed distribution’s asymmetry, so an empty dataset has no tail shape.",
+        "Positive skew means the distribution has a longer tail toward larger values, often from a few high observations.",
+        "Equal tails indicate symmetry, not a long right tail caused by unusually large values."
+      ]
+    },
+    {
+      "question": "Most test scores are high, but a small group of low scores stretches the left tail. What shape does the score distribution have?",
+      "options": [
+        "A distribution with a longer tail toward larger values",
+        "A distribution whose mean is always zero",
+        "A distribution with a longer tail toward smaller values",
+        "A perfectly uniform set of observations"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A longer tail toward larger values is positive skew, opposite the low-score tail in this example.",
+        "Skew direction concerns distribution shape; the mean need not equal zero.",
+        "Negative skew has a longer tail toward smaller values, even when most observations are high.",
+        "Uniform observations have roughly even frequencies across values and do not imply left skew."
+      ]
+    },
+    {
+      "question": "A histogram of measurement errors looks similar on either side of its centre. Which shape description fits?",
+      "options": [
+        "A distribution containing only categories",
+        "A distribution with similar shape on both sides of its centre",
+        "A distribution with all observations identical",
+        "A distribution with no central value"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Category-only data may be graphed, but symmetry is a shape description rather than a data type.",
+        "Symmetry means the distribution has similar shape on both sides of its centre.",
+        "Identical observations create no visible spread, but symmetry describes balance of shape around a centre.",
+        "A symmetric distribution has a centre, even if the data’s central value is not unique."
+      ]
+    },
+    {
+      "question": "Two distributions have similar centres and spreads, but one has heavier tails and more extreme values. Which feature is being compared?",
+      "options": [
+        "A count of categories in a dataset",
+        "A method of selecting a sample",
+        "A measure that always equals the median",
+        "A description of aspects of a distribution’s tail weight or peakedness"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Category count describes a dataset’s labels, not the distribution’s tail behaviour or concentration.",
+        "Sampling selects observations; kurtosis summarises aspects of the resulting distribution’s shape.",
+        "The median is a location measure and does not always equal any shape statistic.",
+        "Kurtosis describes tail weight or peakedness, with interpretation depending on the convention used."
+      ]
+    },
+    {
+      "question": "Most commute times cluster between 20 and 40 minutes, while one observation is 190 minutes. How might that value be classified?",
+      "options": [
+        "A cumulative total at the final class",
+        "An observation unusually distant from the main pattern of data",
+        "The most frequent value in a dataset",
+        "The midpoint of every class interval"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Final cumulative frequency counts all observations and is not an individual unusually distant value.",
+        "An outlier lies unusually far from the main pattern and may strongly affect some summaries.",
+        "The most frequent value is the mode, which can be typical rather than extreme.",
+        "A class midpoint represents a grouped interval and is not necessarily an unusual observation."
+      ]
+    },
+    {
+      "question": "When one extreme income is added, the median barely changes while the mean shifts markedly. Which property does the median show?",
+      "options": [
+        "A measure relatively resistant to extreme observations",
+        "A value calculated without using data",
+        "A chart that has no labels",
+        "A measure that changes greatly with one extreme value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A robust measure is relatively resistant to extreme observations, as the median often is.",
+        "A measure must use observed data; robustness concerns sensitivity to unusual observations.",
+        "Labels affect chart readability and do not determine whether a statistic resists outliers.",
+        "A statistic that shifts greatly under one extreme value is sensitive rather than robust."
+      ]
+    },
+    {
+      "question": "A clinic reports 12 new cases per 1,000 people each year. What kind of comparison is this?",
+      "options": [
+        "A comparison involving quantities measured relative to time or another denominator",
+        "A comparison of two quantities of the same kind only",
+        "A name assigned to a population",
+        "A count with no stated reference amount"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A rate compares quantities relative to time or another denominator, making populations more comparable.",
+        "A same-kind comparison is generally a ratio, while the stated cases are standardised by people and time.",
+        "A population name identifies a group and does not quantify events per reference amount.",
+        "A raw count lacks a denominator, whereas a rate specifies a reference amount or time."
+      ]
+    },
+    {
+      "question": "A school has 300 girls and 200 boys; an analyst compares the two counts as 3 to 2. What is this comparison?",
+      "options": [
+        "A measure of change per unit of time only",
+        "The average of ranked categories",
+        "A class interval with two endpoints",
+        "A comparison of one quantity with another quantity"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Change per unit time is a rate, while 3 to 2 compares two counts directly.",
+        "Averaging ranks requires ordinal data assumptions and does not express one count relative to another.",
+        "A class interval groups measurements between endpoints and is not a comparison of quantities.",
+        "A ratio compares one quantity with another, such as the two groups’ enrolment counts."
+      ]
+    },
+    {
+      "question": "A price index rises from 100 in the reference year to 115 this year. What does the index summarise?",
+      "options": [
+        "A graph of a single categorical variable",
+        "A measure showing relative change from a chosen reference period",
+        "A measure that can only describe population size",
+        "A count of all values in a frequency table"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A categorical graph displays group counts and does not quantify relative temporal change.",
+        "An index number shows relative change from a chosen reference period, commonly set to 100.",
+        "Index numbers can track prices, production, and other quantities, not only population size.",
+        "A frequency total counts observations, whereas an index compares values across periods."
+      ]
+    },
+    {
+      "question": "A consumer price series sets 2020 equal to 100 and compares later years with it. What role does 2020 play?",
+      "options": [
+        "A class with the highest cumulative frequency",
+        "The final period in every time series",
+        "The period with the greatest recorded value by definition",
+        "The reference period against which index values are compared"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Cumulative frequency is a grouped-data total and has no role in choosing an index reference year.",
+        "A base period can precede many later periods and is not necessarily the final observation.",
+        "The base period is selected as a reference and need not have the highest observed value.",
+        "Index values are compared against the chosen reference period, often assigned an index of 100."
+      ]
+    },
+    {
+      "question": "A cost index gives rent more influence than minor household items because rent takes a larger budget share. What feature is used?",
+      "options": [
+        "An index that gives components different importance weights",
+        "A graph whose bars have unequal widths",
+        "An index calculated only from category names",
+        "An index that ignores every component value"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A weighted index assigns different importance weights to components, such as budget shares.",
+        "Unequal bar widths concern graphical presentation and do not determine index weighting.",
+        "Category names alone cannot calculate an index; component values and relative importance are needed.",
+        "Ignoring component values would prevent an index from reflecting price or quantity changes."
+      ]
+    },
+    {
+      "question": "An analyst compares current prices with base prices while holding the base-year shopping basket fixed. Which price index is used?",
+      "options": [
+        "An index using no quantity information",
+        "A measure based on the sample median",
+        "A price index using base-period quantities as weights",
+        "A price index using current-period quantities as weights"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Laspeyres uses quantities as weights, so omitting all quantity information changes the index method.",
+        "The sample median summarises ordered observations and is unrelated to weighted price comparisons.",
+        "Laspeyres price index weights price relatives or aggregates using base-period quantities.",
+        "Current-period quantities are characteristic of a Paasche price index, not the fixed base basket."
+      ]
+    },
+    {
+      "question": "A price index weights each item using quantities purchased in the current period. Which formula family does this describe?",
+      "options": [
+        "A price index using base-period quantities as weights",
+        "A simple count of current prices",
+        "A price index using current-period quantities as weights",
+        "A cumulative frequency ratio"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Base-period quantities are used by Laspeyres, which holds an earlier basket’s weights fixed.",
+        "A count of prices ignores quantities and weighting, so it is not a Paasche index.",
+        "Paasche price index uses current-period quantities as weights when comparing prices across periods.",
+        "Cumulative frequency ratios summarise distributions and do not compare weighted price baskets."
+      ]
+    },
+    {
+      "question": "An analyst wants a price index that balances the Laspeyres and Paasche approaches by taking their geometric mean. Which index is this?",
+      "options": [
+        "The difference between current and base prices",
+        "A median of all price observations",
+        "The sum of the two indices divided by quantities",
+        "The geometric mean of Laspeyres and Paasche indices"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A price difference is an absolute change, while an index combines weighted relative comparisons.",
+        "A median of price observations ignores the two weighted index formulas used by Fisher.",
+        "Adding indices and dividing by quantities is not the defining combination of the Laspeyres and Paasche measures.",
+        "The Fisher ideal index is the geometric mean of Laspeyres and Paasche indices."
+      ]
+    },
+    {
+      "question": "A clerk adds all listed prices in the base year and current year, then compares the two totals. What index method is this?",
+      "options": [
+        "A weighted average of individual growth rates only",
+        "A ratio of two sample medians",
+        "A chart made from class midpoints",
+        "A comparison of summed prices across periods"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Weighted growth averages assign explicit importance weights, unlike comparing unweighted price totals.",
+        "Median ratios compare central observations and do not aggregate all listed prices.",
+        "Class midpoints support grouped-data graphs and are unrelated to a price index calculation.",
+        "A simple aggregate index compares summed prices across periods without item-specific quantity weights."
+      ]
+    },
+    {
+      "question": "A ministry records monthly inflation from January through December to examine change. What kind of dataset is this?",
+      "options": [
+        "A list of unrelated population names",
+        "A set of class boundaries without frequencies",
+        "Observations of a variable recorded across time",
+        "A single cross-section of categories only"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Population names are identifiers and do not form repeated measurements of a variable.",
+        "Class boundaries describe grouped distributions rather than dated observations.",
+        "A time series records observations of a variable across time, often at regular intervals.",
+        "A cross-section records units at one time, while the ministry observes monthly values across time."
+      ]
+    },
+    {
+      "question": "A report converts each running category total into a percentage of all survey responses. What summary does it show?",
+      "options": [
+        "Cumulative frequency expressed as a percentage of the total",
+        "A percentage calculated from the largest value only",
+        "The sample size divided by the median",
+        "The class width multiplied by the midpoint"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Cumulative percentage expresses the running frequency total as a percentage of all observations.",
+        "A percentage of only the largest value ignores preceding categories and does not accumulate counts.",
+        "Sample size divided by median has no standard cumulative-frequency interpretation.",
+        "Multiplying width by midpoint does not produce a cumulative share of observations."
+      ]
+    },
+    {
+      "question": "A measured length of 12.47 cm is reported to one decimal place as 12.5 cm. What kind of result is reported?",
+      "options": [
+        "An exact result with no uncertainty",
+        "A frequency total that excludes observations",
+        "A value close to a stated quantity under a rounding rule",
+        "A category label with no numerical value"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Rounded values are not exact representations of the original measurement and follow a stated precision rule.",
+        "A frequency total counts observations; it is not a rounded measurement estimate.",
+        "An approximation is close to the stated quantity, commonly produced by rounding to chosen precision.",
+        "A category label is qualitative and does not numerically approximate the measured length."
+      ]
+    },
+    {
+      "question": "A lab reports a measurement as 3.40 grams rather than 3.4 grams to preserve stated precision. What do the meaningful digits indicate?",
+      "options": [
+        "Every zero written before a decimal point",
+        "The number of classes in a frequency table",
+        "Digits used only to label graph axes",
+        "Digits that communicate the precision of a measured or calculated value"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Leading zeros locate a decimal point but are not generally counted as significant measurement digits.",
+        "Class count concerns grouping decisions, while significant figures communicate numeric precision.",
+        "Axis labels aid reading a graph; they do not define precision in reported measurements.",
+        "Significant figures are digits that communicate the precision of measured or calculated values."
+      ]
+    },
+    {
+      "question": "A calibrated scale reads 2.1 kg for a standard mass known to be 2.0 kg. What is the discrepancy called?",
+      "options": [
+        "A charting method for cumulative frequency",
+        "The difference between a measured value and the relevant true or accepted value",
+        "The number of observations collected",
+        "A deliberate change in the population"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An ogive graphs cumulative frequency; it does not describe instrument reading differences.",
+        "Measurement error is the difference between a measured value and a relevant true or accepted value.",
+        "Sample size counts measurements but does not quantify the difference in one reading.",
+        "Changing a population is not a measurement discrepancy between a reading and a reference value."
+      ]
+    },
+    {
+      "question": "Repeated readings of the same object fluctuate slightly above and below the accepted value without a pattern. What type of error is present?",
+      "options": [
+        "Unpredictable variation that can differ across repeated measurements",
+        "A bias caused by choosing only volunteers",
+        "An error caused solely by a wrong title",
+        "A consistent shift in every measurement"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Random error varies unpredictably among repeated measurements and may fall on either side of the accepted value.",
+        "Volunteer selection creates sampling bias, not random variation in repeated instrument readings.",
+        "A wrong title is a reporting mistake and does not explain fluctuating measured values.",
+        "A consistent directional shift indicates systematic error rather than unpredictable reading variation."
+      ]
+    },
+    {
+      "question": "A thermometer consistently reads 2°C too high because it was miscalibrated. What kind of error does this create?",
+      "options": [
+        "Unpredictable variation with no consistent direction",
+        "A variation caused only by sample size",
+        "A random selection of respondents",
+        "A consistent tendency to measure too high or too low"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Unpredictable fluctuations without a direction are random error, unlike a persistent calibration offset.",
+        "Sample size affects precision but does not by itself cause a fixed measurement offset.",
+        "Randomly selecting respondents concerns sampling design and does not create a thermometer calibration shift.",
+        "Systematic error consistently pushes measurements too high or too low, creating a directional bias."
+      ]
+    },
+    {
+      "question": "A survey divides employees by department and randomly selects participants from each department. What sampling design is used?",
+      "options": [
+        "A sample chosen by taking the first records listed",
+        "A sample selected from defined population subgroups",
+        "A sample that includes every population member",
+        "A sample made only of nearby volunteers"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Taking the first listed records is a systematic or convenience procedure, not stratified selection.",
+        "Stratified sampling divides a population into subgroups and selects units from each stratum.",
+        "Including everyone is a census, not a sample selected from subgroups.",
+        "Nearby volunteers form a convenience sample and may fail to represent all departments."
+      ]
+    },
+    {
+      "question": "A computer randomly selects student IDs from the full enrolment list, giving every student the same selection chance. What design is this?",
+      "options": [
+        "A sample selected only from one convenient subgroup",
+        "A sample made from every available record",
+        "A sample selected so each eligible unit has a known equal chance",
+        "A sample in which the researcher chooses preferred cases"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Selecting one convenient subgroup excludes other eligible students and creates a nonrandom sample.",
+        "Using every record is a census rather than selecting a sample.",
+        "A simple random sample gives each eligible unit a known equal chance of selection.",
+        "Researcher preference introduces judgement and does not give each eligible unit an equal chance."
+      ]
+    },
+    {
+      "question": "A city randomly selects several schools, then surveys students within those selected schools. What sampling design begins with groups?",
+      "options": [
+        "A sample with one member from each stratum necessarily",
+        "A sample containing only extreme values",
+        "A sample chosen by sorting observations by value",
+        "A sample formed by selecting groups or clusters of units"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Selecting from every stratum describes stratified sampling rather than selecting whole clusters.",
+        "Choosing only extreme observations is purposive selection and would not represent ordinary cluster sampling.",
+        "Sorting by value is an ordering step and does not define how groups are sampled.",
+        "Cluster sampling selects groups first, such as schools, then observes units within selected clusters."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain the difference between a population, a sample, a parameter, and a statistic.",
+      "marks": 10,
+      "model_answer": "A population is the complete group a study aims to describe. A sample is a subset observed from that group. A parameter is a numerical characteristic of the population, while a statistic is a numerical summary calculated from sample data. Researchers use sample statistics to learn about population parameters, while considering how sampling methods and data quality affect conclusions."
+    },
+    {
+      "question": "Compare the mean, median, and mode as measures of location.",
+      "marks": 10,
+      "model_answer": "The mean is the arithmetic average, found by dividing the sum of values by their number. The median is the central value after ordering observations. The mode is the most frequently occurring value or category. The mean uses all numerical values and can be affected by extremes; the median is often more resistant to outliers, while the mode can describe categorical data."
+    },
+    {
+      "question": "Describe how a histogram differs from a bar chart and state when each is useful.",
+      "marks": 10,
+      "model_answer": "A histogram represents grouped quantitative data with adjacent bars whose intervals touch, reflecting continuous ranges. A bar chart represents distinct categories with separated bars. Histograms help show the shape and spread of a numerical distribution, while bar charts compare counts or values across categories. The axes and labels should make the measured variable and scale clear."
+    },
+    {
+      "question": "Explain range, interquartile range, variance, and standard deviation as measures of dispersion.",
+      "marks": 10,
+      "model_answer": "The range is the maximum minus the minimum and uses only the extreme values. The interquartile range is the third quartile minus the first and describes the spread of the middle half of ordered data. Variance summarises squared deviations from a mean. Standard deviation is the square root of variance and is expressed in the original data units. Each measure communicates a different aspect of spread."
+    },
+    {
+      "question": "Distinguish a rate from a ratio and explain the purpose of an index number.",
+      "marks": 10,
+      "model_answer": "A ratio compares one quantity with another; the quantities may be of the same or different kinds. A rate is a comparison relative to a denominator such as time, often describing how quickly something occurs. An index number summarises relative change from a chosen reference period. Definitions, units, and the base period should be stated so interpretations are meaningful."
+    },
+    {
+      "question": "Describe two ways a data collection process can produce error or bias.",
+      "marks": 10,
+      "model_answer": "Sampling bias can occur when the selection process systematically underrepresents parts of the population, such as relying only on people who are easy to reach. Measurement error can arise from a faulty instrument or inconsistent recording. Random error varies unpredictably, while systematic error tends to shift measurements in a consistent direction. Researchers should explain collection methods and take steps to reduce these problems."
+    }
+  ]
+}

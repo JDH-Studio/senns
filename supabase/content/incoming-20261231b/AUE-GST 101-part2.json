@@ -1,0 +1,504 @@
+{
+  "code": "AUE-GST 101",
+  "title": "Use of Library",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A student finds one useful article and wants to see how current scholars discuss its topic. What is a strong next step?",
+      "options": [
+        "Copy its bibliography without checking the sources",
+        "Compare several relevant recent sources and follow useful references",
+        "Choose sources only by the number of pages"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A reference list is a path to sources, not proof that each is relevant.",
+        "Comparison can reveal agreement, disagreement, and gaps across the research literature.",
+        "Length does not show how well a source addresses the research question."
+      ]
+    },
+    {
+      "question": "Two articles disagree about a teaching intervention. Which response best supports a careful review?",
+      "options": [
+        "Choose the article with the more confident title",
+        "Average their conclusions without reading either",
+        "Compare their methods, participants, evidence, and context"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A confident title is not evidence of sound results.",
+        "Conclusions cannot be meaningfully averaged without understanding their evidence.",
+        "Differences in design and context can explain why findings do not match."
+      ]
+    },
+    {
+      "question": "A student needs scholarly articles rather than general web pages. Where should she search first?",
+      "options": [
+        "A suitable academic database",
+        "A random video comment section",
+        "A personal photo album",
+        "A shopping catalogue"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Academic databases organise scholarly records and often provide subject-focused search tools.",
+        "Comments are not a systematic source for scholarly literature.",
+        "A photo album does not index academic publications.",
+        "A shopping catalogue lists products rather than research articles."
+      ]
+    },
+    {
+      "question": "A database offers a filter for publication date and document type. When is it useful to apply these limits?",
+      "options": [
+        "Before deciding what the assignment is about",
+        "To avoid reading titles or abstracts",
+        "After choosing relevant search terms and reviewing the initial results"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Without a defined topic, filters cannot ensure relevance.",
+        "Titles and abstracts still help determine whether records answer the question.",
+        "Limits can refine a search once the topic and useful results are understood."
+      ]
+    },
+    {
+      "question": "A lecturer deposits a conference paper and dataset in the university’s online research collection. What kind of service is this?",
+      "options": [
+        "A physical atlas",
+        "An institutional repository",
+        "A citation style guide"
+      ],
+      "correct": 1,
+      "reasons": [
+        "An atlas is a geographic reference work, not a digital research collection.",
+        "An institutional repository preserves and provides access to an organisation’s scholarly outputs.",
+        "A style guide explains citation formatting but does not host research outputs."
+      ]
+    },
+    {
+      "question": "A journal article can be read online without a reader subscription, though reuse terms still apply. What access model is this?",
+      "options": [
+        "Open access",
+        "A private loan",
+        "A guaranteed public-domain work",
+        "A closed subscription service"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Open access removes the reader subscription barrier, while reuse conditions may still apply.",
+        "No individual borrowing transaction is required in this example.",
+        "Free reading does not automatically remove copyright or licence terms.",
+        "A closed subscription would restrict reading to authorised subscribers."
+      ]
+    },
+    {
+      "question": "A webpage uses an official-looking logo but gives no organisation address or publication details. What should a student do?",
+      "options": [
+        "Assume the logo proves the page is official",
+        "Cite the page because its colours look familiar",
+        "Verify the domain and responsible publisher before relying on it"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Logos can be copied and do not establish website ownership.",
+        "Visual familiarity cannot substitute for verifying a source.",
+        "Checking origin and publisher helps confirm who is responsible for the information."
+      ]
+    },
+    {
+      "question": "A journal requests a large fee, promises publication within days, and gives no clear review policy. What concern should a student investigate?",
+      "options": [
+        "The journal must be high quality because it charges money",
+        "The journal is a library catalogue",
+        "The publisher may lack reliable editorial or peer-review standards"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Payment alone does not demonstrate careful peer review.",
+        "The description concerns publication practices, not a resource catalogue.",
+        "Unclear review practices and rushed promises can signal weak editorial standards."
+      ]
+    },
+    {
+      "question": "An assignment asks how first-year students use library spaces. Which research question is most focused?",
+      "options": [
+        "What is everything about education everywhere?",
+        "Why are all libraries identical?",
+        "How do first-year students at this campus use library spaces for group study?"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The scope is too broad to investigate in one assignment.",
+        "The claim assumes sameness instead of asking an answerable question.",
+        "It identifies a population, location, behaviour, and context that can guide research."
+      ]
+    },
+    {
+      "question": "A topic spans every aspect of public health across the world. What change makes it more manageable for a short paper?",
+      "options": [
+        "Remove the question and keep only a broad title",
+        "Focus on one population, issue, and setting",
+        "Search without deciding what matters"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A title without an inquiry offers no direction for research.",
+        "A narrower scope helps the writer find evidence and develop a clear argument.",
+        "A search without scope tends to collect disconnected information."
+      ]
+    },
+    {
+      "question": "A catalogue uses a standard subject heading that differs from the student’s everyday phrase. Why try the heading?",
+      "options": [
+        "It proves the author agrees with the student",
+        "It guarantees every result will be current",
+        "It may retrieve records indexed under the library’s controlled vocabulary",
+        "It changes an item’s shelf location"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Index terms reveal subject classification, not author agreement.",
+        "Subject terms do not indicate the publication date.",
+        "Controlled headings connect records that use different wording for a shared topic.",
+        "A heading describes topic access and does not relocate an item."
+      ]
+    },
+    {
+      "question": "A student searches “teenage wellbeing” but relevant records appear under “adolescent mental health.” What should she learn?",
+      "options": [
+        "Conclude that the first search was complete",
+        "Assume the records are unrelated because wording differs",
+        "Try controlled headings and synonyms used by authors and databases"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The new wording shows that the first query missed relevant records.",
+        "Different labels do not necessarily mean different topics.",
+        "Different vocabulary can describe related concepts, so alternate terms improve retrieval."
+      ]
+    },
+    {
+      "question": "A library item is stored in a restricted section and the catalogue asks users to submit a request. What action is appropriate?",
+      "options": [
+        "Take a similar item without recording it",
+        "Ask another borrower to conceal the item",
+        "Use the request or call-slip process for that item"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Unrecorded removal bypasses library procedures and harms access for others.",
+        "Concealing an item prevents fair access by other readers.",
+        "The request process lets staff retrieve restricted materials while tracking their use."
+      ]
+    },
+    {
+      "question": "A catalogue says a needed book is available, but the shelf is empty. What should the student do next?",
+      "options": [
+        "Check the call number and ask library staff about access options",
+        "Take another book with a similar cover",
+        "Stop searching without checking the record",
+        "Assume the catalogue is always wrong"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Staff can verify shelving, circulation, or alternative copies using the item details.",
+        "A similar cover does not mean the other book answers the same need.",
+        "The record may point to a copy or access route the student has not checked.",
+        "A single mismatch does not show that the catalogue is generally unreliable."
+      ]
+    },
+    {
+      "question": "A journal database asks for a university login before opening an article. Why might this occur?",
+      "options": [
+        "The student now owns the article",
+        "The institution may provide access through a subscription",
+        "The article cannot be cited"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Reading through a subscription does not transfer copyright ownership.",
+        "Universities often authenticate users to resources licensed for their community.",
+        "Access method does not prevent proper academic citation."
+      ]
+    },
+    {
+      "question": "A citation includes a stable link to a specific database record. What benefit can that link provide?",
+      "options": [
+        "It guarantees the page will exist forever",
+        "It replaces the author and title details",
+        "It can help readers return to the identified resource"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Web addresses and services can change, so permanence is not guaranteed.",
+        "A link supplements rather than replaces bibliographic details.",
+        "A stable link can help readers retrieve the same record later."
+      ]
+    },
+    {
+      "question": "A student’s laptop fails after weeks of research notes. Which habit would have reduced the risk of losing the work?",
+      "options": [
+        "Use the same vague filename for all drafts",
+        "Delete source records after reading",
+        "Keep a second backup copy in a separate safe location",
+        "Store everything in one unsaved document"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Unclear names make it difficult to identify and recover the latest material.",
+        "Source records are needed to rebuild citations and verify claims.",
+        "A separate backup can preserve work if the main device or file is lost.",
+        "Unsaved work may disappear when a device fails."
+      ]
+    },
+    {
+      "question": "A student’s notes mix exact quotations with her own summaries. How should she organise them before drafting?",
+      "options": [
+        "Remove quotation marks so the notes look consistent",
+        "Keep only the final paragraph",
+        "Mark copied wording clearly and separate it from personal analysis"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Removing quotation marks makes exact source wording harder to identify.",
+        "Drafting requires organised evidence and analysis, not only a paragraph fragment.",
+        "Clear separation helps prevent accidental plagiarism and supports accurate citation."
+      ]
+    },
+    {
+      "question": "A student saves a direct quotation in a notes file. Which label helps prevent later confusion?",
+      "options": [
+        "Label it as an original idea",
+        "Delete the page number and author",
+        "Mark it as an exact quote and record its source details"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The source’s wording is not the student’s original contribution.",
+        "Author and location details help readers trace the quotation.",
+        "A clear quote label preserves wording and attribution for later accurate citation."
+      ]
+    },
+    {
+      "question": "A government website explains a new scholarship scheme. Which question helps evaluate the page’s purpose?",
+      "options": [
+        "Does the colour scheme look modern?",
+        "Which agency produced it, and what decision or action is it meant to support?",
+        "Can the text be copied quickly?"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Design style does not establish the page’s accuracy or purpose.",
+        "Publisher identity and purpose help a reader judge authority and relevance.",
+        "Copying convenience says nothing about the claim’s support."
+      ]
+    },
+    {
+      "question": "A news article quotes an official’s opinion about a policy but gives no data. How should a student treat the quotation?",
+      "options": [
+        "As measured data because an official said it",
+        "As a source with no author",
+        "As an attributed opinion that may need independent evidence"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A spoken opinion is not automatically a measured observation.",
+        "The article identifies a speaker, even if further evidence is needed.",
+        "The quotation documents a viewpoint but does not itself verify the policy’s effects."
+      ]
+    },
+    {
+      "question": "A student has searched the catalogue and two databases but cannot access an article needed for an assignment. What can a librarian help with?",
+      "options": [
+        "Guaranteeing the article’s conclusions are correct",
+        "Finding access routes and improving the search strategy",
+        "Choosing the student’s final opinion"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Access support does not certify a source’s scientific claims.",
+        "Library staff can suggest search terms, holdings, or legitimate access options.",
+        "A librarian can support research without deciding the argument’s conclusion."
+      ]
+    },
+    {
+      "question": "A student borrows a book and then realises the due date is unclear. What should she do?",
+      "options": [
+        "Wait until another borrower requests it",
+        "Assume the book can be kept indefinitely",
+        "Check her library account or ask staff to confirm the date",
+        "Change the due date on the book label"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The borrower should confirm the deadline before another person needs the item.",
+        "Borrowing rules still apply when a student is unsure of a date.",
+        "The account or library staff can provide the actual return deadline.",
+        "Users must not alter official circulation information; staff maintain the official record."
+      ]
+    },
+    {
+      "question": "A student spills water on a borrowed book. What is the responsible next action?",
+      "options": [
+        "Hide the damage and return it quietly",
+        "Replace the barcode with another book’s barcode",
+        "Tell library staff promptly and follow the library’s damage procedure"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Concealment prevents the library from managing damage fairly.",
+        "Changing identifiers corrupts the circulation record and creates further problems.",
+        "Prompt disclosure lets staff assess the material and apply the proper procedure."
+      ]
+    },
+    {
+      "question": "A student photographs a page containing personal information left in a library printer tray. What should she do?",
+      "options": [
+        "Keep a copy in case it becomes useful",
+        "Avoid sharing it and alert staff so the page can be handled privately",
+        "Read the details aloud to nearby students"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Keeping an unnecessary copy extends the privacy risk.",
+        "Personal information should be protected, and staff can return or dispose of it appropriately.",
+        "Reading the contents aloud increases exposure rather than protecting the person."
+      ]
+    },
+    {
+      "question": "A student finds two sources with similar titles but different authors and publication dates. What should she check before citing one?",
+      "options": [
+        "Only the title’s first word",
+        "Whether the source has the most pages",
+        "The full record, edition, and relevance to her question"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A shared first word cannot identify the correct work.",
+        "Page count does not show which source supports the claim.",
+        "Full record details distinguish editions and help confirm the source fits the assignment."
+      ]
+    },
+    {
+      "question": "A student wants to know whether an article’s conclusion is supported by its data. Which reading practice helps most?",
+      "options": [
+        "Read only the title and abstract",
+        "Look at the author’s photograph",
+        "Compare the findings and methods with the conclusion",
+        "Count the article’s references"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The abstract summarizes but may not provide enough detail for evaluation.",
+        "An author’s appearance is irrelevant to the evidence relationship.",
+        "Checking methods and findings shows whether the conclusion follows from the reported evidence.",
+        "Reference count alone does not show whether data support the claim."
+      ]
+    },
+    {
+      "question": "A lecturer recommends a source, but the student’s assignment concerns a different population. What should guide source selection?",
+      "options": [
+        "The lecturer’s recommendation alone",
+        "The source’s length by itself",
+        "Relevance of the evidence to the research question and population"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Recommendations are helpful leads but do not replace relevance checks.",
+        "Length cannot establish a source’s fit to the question.",
+        "A source must address the question and context to support the student’s argument."
+      ]
+    },
+    {
+      "question": "A student’s database results include conference papers, journal articles, and reports. What should she do before treating them alike?",
+      "options": [
+        "Assume every format has identical methods",
+        "Treat all records as primary sources",
+        "Check each item’s type, review process, and purpose"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A conference paper and a report may differ in review and evidence.",
+        "Source type depends on how the item relates to the research question.",
+        "Different formats have different purposes and editorial processes that affect evaluation."
+      ]
+    },
+    {
+      "question": "A student wants readers to find the source behind a statistic in her essay. What should accompany the claim?",
+      "options": [
+        "A citation with enough details to identify the source",
+        "A link to an unrelated home page",
+        "The student’s memory of the website colour",
+        "A vague phrase such as “research says”"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A complete citation lets readers trace and evaluate the evidence.",
+        "An unrelated link cannot verify the statistic’s origin.",
+        "Visual memory does not provide a retrievable source record.",
+        "Vague attribution hides which research supports the statement."
+      ]
+    },
+    {
+      "question": "A student needs to learn the library’s rules for borrowing reserve materials. Which source is most suitable?",
+      "options": [
+        "A dictionary definition of “reserve”",
+        "The library’s current borrowing guidance or staff",
+        "A random book review"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A dictionary will not specify this library’s circulation procedure.",
+        "Current library guidance or staff can explain the rules that apply locally.",
+        "A review does not describe local borrowing policy."
+      ]
+    },
+    {
+      "question": "A learner needs to consult a high-demand reserve book for one evening. What should she check before borrowing?",
+      "options": [
+        "Whether the book has the brightest cover",
+        "Whether another student can alter the catalogue record",
+        "The reserve borrowing period and return conditions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Cover brightness has no bearing on borrowing duration or return rules.",
+        "Catalogue records are managed by the library, not by other borrowers.",
+        "Reserve materials often have specific loan periods so more learners can access them."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Describe a search process for finding scholarly sources on how students use library spaces. Include at least three steps.",
+      "marks": 10,
+      "model_answer": "First, narrow the topic by specifying a student group, setting, and type of library use. Next, identify core concepts and synonyms, then search the catalogue and suitable academic databases. Use Boolean operators and relevant subject headings to refine results. Review titles and abstracts, then inspect methods and evidence in useful sources. Record full citation details and assess each item’s credibility and relevance."
+    },
+    {
+      "question": "Explain how a student can distinguish primary and secondary sources for a research question.",
+      "marks": 10,
+      "model_answer": "A primary source provides direct evidence related to the event or activity being studied, such as an original interview recording. A secondary source interprets or analyses other evidence, such as a review of several studies. Classification depends on the research question: a source may be primary for one project and secondary for another. Students should explain how each source supports their inquiry."
+    },
+    {
+      "question": "Discuss how a student can avoid plagiarism while using quotations and paraphrases in an assignment.",
+      "marks": 10,
+      "model_answer": "A student should mark exact borrowed wording with quotation marks and cite its source. A paraphrase should restate the idea genuinely in new wording, while still crediting the source. Keeping source details and separating quotations from personal notes helps prevent accidental misattribution. A citation should provide enough information for readers to locate the work. Changing only a few words is not a genuine paraphrase."
+    },
+    {
+      "question": "Explain four questions a student should ask when evaluating an online source.",
+      "marks": 10,
+      "model_answer": "The student should ask who created the source and whether the author or organisation is identifiable. They should examine the evidence and references supporting claims, the purpose of publication, and any interests that may affect presentation. The publication date matters when information can change. Finally, the student should compare important claims with credible independent sources and check relevance to the research question."
+    },
+    {
+      "question": "Describe how a library catalogue and a call number help a student locate a resource.",
+      "marks": 10,
+      "model_answer": "A catalogue lets users search records by title, author, subject, or keywords. A record provides identifying details and may show location and availability. The call number places a physical item in an organised shelving sequence. The student should follow that number and verify the current status, because a listed item may be on loan or temporarily unavailable. Staff can help when a record and shelf do not match."
+    },
+    {
+      "question": "Explain why organised research notes and backups support responsible academic work.",
+      "marks": 10,
+      "model_answer": "Organised notes distinguish exact quotations, paraphrases, and the student’s own analysis. Recording full source details at the time of research makes later citation more reliable. Clear file names help retrieve evidence, and a separate backup reduces the chance of losing work after a device or file problem. These habits support accuracy but do not replace evaluating sources or checking claims."
+    }
+  ]
+}

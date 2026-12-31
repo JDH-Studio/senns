@@ -1,0 +1,1016 @@
+{
+  "code": "AUE-GST 102",
+  "title": "God in Modern Society",
+  "outline_source": "AUE course; questions based on the course title, as directed in the supplied prompt.",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "A community gathers for worship, teaches shared beliefs, marks life events, and reflects on ultimate meaning. What broad social phenomenon is illustrated?",
+      "options": [
+        "A legal code accepted identically by every society",
+        "A scientific instrument for measuring rainfall",
+        "A single political party with uniform membership",
+        "A system of beliefs, practices, communities, and meanings concerning the sacred or ultimate questions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Legal systems vary across societies and are not equivalent to religious traditions or sacred commitments.",
+        "Rain gauges measure precipitation and do not explain a community’s beliefs or rituals.",
+        "Political parties organise political participation, whereas religious traditions address beliefs and sacred meanings.",
+        "Religions can include beliefs, practices, communities, and meanings related to sacred or ultimate concerns."
+      ]
+    },
+    {
+      "question": "A student says a tradition’s teaching about compassion guides how she interprets life. What kind of commitment is she expressing?",
+      "options": [
+        "A proposition or commitment a person or community accepts as true or meaningful",
+        "A building used only for public meetings",
+        "A ritual performed without any interpretation",
+        "A public rule that everyone must obey"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Belief refers to a proposition or commitment a person or community accepts as true or meaningful.",
+        "A meeting place is a physical setting and does not itself express a proposition or commitment.",
+        "Ritual is an enacted practice; beliefs can inform its meaning but are not identical to actions.",
+        "A public rule governs conduct, while a belief is accepted as true, meaningful, or important."
+      ]
+    },
+    {
+      "question": "During a festival, worshippers repeat a prayer that their community has used for generations. What aspect of religion is this?",
+      "options": [
+        "A law passed by a local council",
+        "An action or ritual connected with a religious tradition",
+        "An economic transaction between two businesses",
+        "A scientific measurement made in a laboratory"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Local legislation is civic governance, whereas prayer is a practice within a religious tradition.",
+        "Religious practice includes actions and rituals connected with a religious tradition.",
+        "A business exchange is economic activity and does not describe a religious observance.",
+        "Laboratory measurement is a scientific method, not a tradition-linked worship action."
+      ]
+    },
+    {
+      "question": "Members of different occupations meet regularly through shared worship and mutual support. What connects them as a community?",
+      "options": [
+        "A group that must have identical political views",
+        "People connected through shared religious identity or practice",
+        "A population defined only by one occupation",
+        "A collection of people who share no institutions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A religious community can include diverse political views while sharing religious connections.",
+        "Religious community refers to people connected through shared religious identity, practice, or institutions.",
+        "Occupation may bring people together, but shared work alone does not establish religious identity or practice.",
+        "Shared institutions, practices, or identity often help sustain communities across different backgrounds."
+      ]
+    },
+    {
+      "question": "Two people interpret social responsibility differently because they begin from different assumptions about human purpose. What shapes their interpretations?",
+      "options": [
+        "A list of laws from one court",
+        "A broad framework through which a person interprets life and society",
+        "A map showing only physical roads",
+        "A type of religious building"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Court laws regulate legal matters and may reflect a worldview, but they are not the whole framework.",
+        "A worldview is a broad framework of assumptions used to interpret life, society, and human purpose.",
+        "A road map represents physical routes, not ideas through which people interpret social questions.",
+        "A religious building is a physical place, whereas worldview is a way of interpreting experience."
+      ]
+    },
+    {
+      "question": "A community treats a text as holy and handles it according to special customs. What status does the community assign it?",
+      "options": [
+        "A resource with a market price only",
+        "Regarded as holy or set apart within a tradition",
+        "A scientific conclusion that cannot be questioned",
+        "A rule accepted by every citizen"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Market value concerns exchange and price, while sacred status involves religious or cultural significance.",
+        "Sacred things are regarded as holy or set apart within a particular tradition.",
+        "Scientific claims remain open to evidence and revision; sacredness describes a tradition’s special regard.",
+        "A civic rule may bind citizens, but that alone does not make it sacred."
+      ]
+    },
+    {
+      "question": "A community repeats a symbolic washing before a ceremony, using the same sequence at each gathering. What type of practice is this?",
+      "options": [
+        "A written law passed by a legislature",
+        "A random action with no repeated meaning",
+        "A measurement of a person’s income",
+        "A patterned symbolic practice performed in a community or tradition"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Legislation is a formal civic rule, not necessarily a symbolic community practice.",
+        "A ritual is patterned and meaningful within a tradition, unlike an action with no repeated significance.",
+        "Income measurement is economic data collection and has no required ritual meaning.",
+        "Rituals are patterned symbolic practices performed within communities or traditions."
+      ]
+    },
+    {
+      "question": "A town has several religious traditions whose members worship, meet, and interact in public life. What social condition is present?",
+      "options": [
+        "A rule that only one group may use public space",
+        "The presence and interaction of multiple religious traditions in a society",
+        "The absence of any religious belief from society",
+        "A requirement that all religions become identical"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Restricting public space to one group conflicts with meaningful interaction among several traditions.",
+        "Religious pluralism refers to the presence and interaction of multiple religious traditions in a society.",
+        "A society with no religious belief would lack the multiple traditions described in the town.",
+        "Pluralism allows traditions to remain distinct; it does not require them to become identical."
+      ]
+    },
+    {
+      "question": "Representatives from several traditions meet to discuss shared concerns while explaining their own beliefs. What activity are they undertaking?",
+      "options": [
+        "A debate intended to silence minority communities",
+        "A demand that participants abandon their beliefs",
+        "Respectful engagement between people from different religious traditions",
+        "A vote to select one tradition as universally correct"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Silencing minority participants prevents mutual exchange and contradicts respectful dialogue.",
+        "Participants can learn from one another without surrendering their own religious commitments.",
+        "Interfaith dialogue involves respectful engagement between people from different religious traditions.",
+        "A vote declaring one faith universally correct is adjudication, not conversation across traditions."
+      ]
+    },
+    {
+      "question": "A constitution protects private worship but does not establish an official religion for public institutions. What arrangement does this describe?",
+      "options": [
+        "A state whose institutions do not adopt one religion as the state religion",
+        "A government controlled by one religious institution",
+        "A state that must prohibit all private religious practice",
+        "A society where no one holds religious beliefs"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A secular state does not adopt one religion as the official state religion.",
+        "Control by one religious institution is theocratic governance rather than a secular institutional arrangement.",
+        "A secular state need not ban private religion; institutional neutrality can coexist with religious freedom.",
+        "People may hold religious beliefs in a secular state; secularism concerns public institutions."
+      ]
+    },
+    {
+      "question": "A person changes their faith and attends worship, while respecting others’ rights and applicable law. Which principle protects this choice?",
+      "options": [
+        "The ability to hold, change, or manifest belief subject to applicable rights limits",
+        "A requirement that every person practise the same faith",
+        "A rule that religious views cannot be discussed",
+        "An entitlement to force others to join a tradition"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Freedom includes holding, changing, or manifesting belief, with lawful limits on some outward conduct.",
+        "Compulsory uniform faith contradicts individual freedom to hold or change religious belief.",
+        "People may discuss religious views, subject to lawful limits protecting others’ rights and safety.",
+        "Freedom of belief protects choice and practice; it does not permit coercing others to convert."
+      ]
+    },
+    {
+      "question": "Neighbours disagree about religious teachings but allow each other to worship without threats or pressure. What principle guides their conduct?",
+      "options": [
+        "Agreeing that all beliefs make identical claims",
+        "Giving one group authority over every other group",
+        "Avoiding all contact with people of other traditions",
+        "Allowing others to hold or practise different beliefs without coercion"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Tolerance does not require claiming that distinct beliefs teach identical things.",
+        "Dominance by one group denies others the freedom to hold differing beliefs.",
+        "Avoiding all contact is separation and does not show respectful coexistence.",
+        "Religious tolerance allows people to hold or practise different beliefs without coercion."
+      ]
+    },
+    {
+      "question": "A qualified applicant is denied a place solely because of her religious identity. What kind of treatment is this?",
+      "options": [
+        "Unfair treatment linked to a person’s religion or belief",
+        "A respectful comparison of different traditions",
+        "A voluntary change of religious practice",
+        "A neutral rule applied fairly to everyone"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious discrimination is unfair treatment linked to a person’s religion or belief.",
+        "Respectful comparison examines traditions without denying someone equal opportunity or treatment.",
+        "Voluntary changes in practice are choices by the person, not unfair treatment imposed by others.",
+        "A genuinely neutral rule applied fairly differs from treatment targeted because of religious identity."
+      ]
+    },
+    {
+      "question": "A student studies different traditions, checks context, and avoids assuming all followers interpret a teaching alike. What skill is demonstrated?",
+      "options": [
+        "Memorising one tradition while dismissing all others",
+        "Treating all religious claims as political laws",
+        "Understanding religious diversity and interpreting religious ideas with care",
+        "Assuming every member of a faith acts identically"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Memorisation without openness or context can reinforce misunderstanding rather than develop literacy.",
+        "Religious claims can inform ethics and identity but are not all equivalent to political laws.",
+        "Religious literacy involves understanding diversity and interpreting beliefs and practices with attention to context.",
+        "Followers within one tradition may differ, so treating them as identical obscures internal diversity."
+      ]
+    },
+    {
+      "question": "A report claims every member of a large faith behaves the same way, despite evidence of varied practice. What reasoning error appears?",
+      "options": [
+        "A carefully qualified description of one person",
+        "A verified account of a specific event",
+        "A principle that protects individual differences",
+        "An oversimplified generalisation about a group"
+      ],
+      "correct": 3,
+      "reasons": [
+        "A qualified account about one person avoids claiming that an entire group shares one trait.",
+        "A verified event report is evidence-based and specific, unlike an unsupported broad group claim.",
+        "Protecting individual differences challenges overgeneralisation rather than producing it.",
+        "A stereotype is an oversimplified generalisation that treats group members as more alike than they are."
+      ]
+    },
+    {
+      "question": "Members of one religious tradition disagree about worship, leadership, and interpretation while retaining a shared identity. What does this illustrate?",
+      "options": [
+        "Differences among people or groups within one religious tradition",
+        "The absence of interpretation within a tradition",
+        "Differences only between religions",
+        "A requirement for one identical practice everywhere"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Intra-religious diversity means differences among people or groups within one religious tradition.",
+        "Traditions are interpreted in varied ways, so internal diversity can exist even with shared texts.",
+        "Differences between separate religions are inter-religious, not diversity within one tradition.",
+        "One identical practice everywhere would suppress the variation described among community members."
+      ]
+    },
+    {
+      "question": "A community relies on a teacher, a sacred text, and inherited customs when deciding how to worship. What guides its practice?",
+      "options": [
+        "A person, text, institution, or tradition regarded as guiding belief or practice",
+        "A government office that regulates all science",
+        "A rule with no source or community recognition",
+        "A market price set by a seller"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious authority can be located in people, texts, institutions, or traditions recognised as guiding practice.",
+        "A government science office regulates public policy, not necessarily the community’s religious teaching.",
+        "Authority generally depends on some recognised source or community acceptance rather than having no basis.",
+        "Market prices coordinate exchange and do not determine religious belief or observance."
+      ]
+    },
+    {
+      "question": "Two readers examine a sacred passage in historical context and discuss how it applies today. What process are they using?",
+      "options": [
+        "A measurement of the age of a building",
+        "A claim that every reader must reach one identical view",
+        "A process of explaining the meaning and application of a religious text",
+        "A method for removing texts from public access"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Building age is a historical measurement, not a reading of scripture or its application.",
+        "Readers may interpret passages differently, so identical conclusions are not required for interpretation to occur.",
+        "Interpretation explains a religious text’s meaning and considers how teachings may apply in context.",
+        "Restricting access is a policy decision and does not explain a text’s meaning."
+      ]
+    },
+    {
+      "question": "A faith community debates whether a charitable project should prioritise fairness or need, drawing on its teachings. What field of reflection is involved?",
+      "options": [
+        "A method for proving mathematical statements",
+        "A system that excludes values from every decision",
+        "A list of economic prices in a market",
+        "Reflection on moral questions informed by religious teachings or traditions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Mathematical proof tests logical validity and does not resolve value questions about fairness or need.",
+        "Ethical reasoning considers values and consequences rather than excluding values from decisions.",
+        "Market prices guide economic exchange, not deliberation about moral duties informed by a religious tradition.",
+        "Religious ethics reflects on moral questions using teachings, practices, and reasoning within traditions."
+      ]
+    },
+    {
+      "question": "A manager must explain how a staffing decision affected workers and address any harm it caused. What idea does this demonstrate?",
+      "options": [
+        "Being answerable for choices and their effects on others",
+        "Having authority to control another person’s belief",
+        "Receiving a reward for every action",
+        "Avoiding all decisions in difficult situations"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Moral responsibility means being answerable for choices and considering their effects on others.",
+        "Controlling another person’s belief violates autonomy and is not what accountability for one’s choices means.",
+        "Responsibility concerns accountability, not guaranteed rewards for every action.",
+        "Avoiding decisions does not remove obligations when choices affect other people."
+      ]
+    },
+    {
+      "question": "Before acting, a student weighs whether telling the truth will protect trust and reduce harm. What inner capacity is at work?",
+      "options": [
+        "A legal institution that hears court cases",
+        "A person’s capacity for moral reflection and judgement",
+        "A scientific method for collecting samples",
+        "A religious building used for worship"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Courts interpret and apply law through institutions, rather than serving as a person’s moral faculty.",
+        "Conscience involves moral reflection and judgement about choices, duties, and possible consequences.",
+        "Sampling methods collect research data and do not evaluate the moral meaning of a decision.",
+        "A worship building is a place, not the capacity to reflect morally before acting."
+      ]
+    },
+    {
+      "question": "A neighbourhood group provides food and transport to families facing hardship without expecting payment. What action is this?",
+      "options": [
+        "A political office responsible for taxation",
+        "Giving support or resources to people in need",
+        "A rule that forbids community cooperation",
+        "Charging a fee for every act of assistance"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Tax offices collect public revenue and are not the provision of direct aid to families.",
+        "Charity involves giving support or resources to people in need, often through community action.",
+        "Cooperation enables charitable work by organising people to meet needs together.",
+        "Charging a required fee makes assistance a paid transaction rather than charitable support."
+      ]
+    },
+    {
+      "question": "Students spend a weekend repairing a community centre used by older residents. What kind of contribution are they making?",
+      "options": [
+        "A method for excluding vulnerable people",
+        "Action intended to support others or a community",
+        "A product sold at a fixed price",
+        "A belief that no responsibility is shared"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Excluding vulnerable people conflicts with actions intended to help a community.",
+        "Service is action intended to support other people or a community.",
+        "A priced product is a commercial good, not volunteer work supporting community needs.",
+        "Shared responsibility can motivate service, while denying responsibility would discourage collective support."
+      ]
+    },
+    {
+      "question": "One class compares religions academically, while another teaches practices within a faith community. What can the term religious education include?",
+      "options": [
+        "A method of measuring school attendance",
+        "Learning about religion or learning within a religious tradition, depending on context",
+        "A course that teaches only government regulations",
+        "A requirement that students adopt one belief"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Attendance measurement is administrative and does not teach about or within a religious tradition.",
+        "Religious education may study religion academically or teach within a tradition, depending on context.",
+        "Government regulations may be part of civics, but they do not define the range of religious education.",
+        "Education about religion can be academic and need not require students to adopt a belief."
+      ]
+    },
+    {
+      "question": "A city consults faith groups about shelter services while protecting equal access for all residents. What topic does this illustrate?",
+      "options": [
+        "A claim that public decisions must follow one religion",
+        "A rule that religion has no social effects",
+        "A topic limited to private rituals only",
+        "The ways religious ideas, groups, and practices relate to civic institutions and society"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Public consultation need not privilege one religion; plural institutions can engage communities fairly.",
+        "Religious organisations can influence service, identity, debate, and civic life beyond private practice.",
+        "Private rituals are one part of religion, but public effects also shape social institutions.",
+        "Religion and public life concern how beliefs, groups, and practices interact with civic institutions and society."
+      ]
+    },
+    {
+      "question": "A faith leader urges voters to consider poverty policy, while candidates represent varied beliefs. What relationship is being studied?",
+      "options": [
+        "A claim that every politician shares one faith",
+        "The interaction of religious beliefs or institutions with political ideas and practice",
+        "A method for measuring election results",
+        "A rule that religious people cannot participate in civic life"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Politicians have diverse beliefs; religious influence in politics does not imply one shared faith.",
+        "Religion and politics interact when beliefs or institutions shape political ideas and civic practice.",
+        "Election measurement studies voting outcomes, not the broader interaction between religion and political ideas.",
+        "Religious citizens may participate in civic life, subject to the same general laws as others."
+      ]
+    },
+    {
+      "question": "A movement defines belonging to the nation partly through adherence to a particular faith tradition. What political idea is involved?",
+      "options": [
+        "A business model based on religious products",
+        "A form of nationalism that links national identity with religious identity",
+        "A personal ritual performed without public meaning",
+        "A policy separating all cultural identities"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Selling religious products is commercial activity and does not describe national identity claims.",
+        "Religious nationalism links national identity with religious identity, sometimes shaping ideas of citizenship.",
+        "Private ritual alone does not define a political movement about national membership.",
+        "Separating cultural identities does not link national belonging to a religious identity."
+      ]
+    },
+    {
+      "question": "A land dispute escalates, and leaders use religious identity to mobilise support alongside political grievances. What is the careful description?",
+      "options": [
+        "Disagreement or violence in which religious identity or claims may play a role",
+        "Every disagreement between people of different faiths",
+        "A situation where every community agrees",
+        "A dispute that has only one religious cause"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious conflict includes disputes or violence where religious identity or claims play a role.",
+        "Interfaith disagreement is not automatically conflict; differences can be peaceful and respectful.",
+        "Agreement describes cooperation, not a dispute involving mobilisation around identity.",
+        "Conflicts often have political, economic, and historical causes alongside religious claims or identity."
+      ]
+    },
+    {
+      "question": "Community leaders set up early meetings after rumours spread, creating ways to resolve tensions before violence begins. What are these efforts?",
+      "options": [
+        "Actions that reduce the likelihood of violence or escalation",
+        "A rule that removes communication channels",
+        "A response that punishes people without inquiry",
+        "A method for spreading rumours between groups"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Early communication and response can reduce the likelihood that tensions escalate into violence.",
+        "Removing communication channels makes clarification harder and can allow misunderstandings to grow.",
+        "Punishment without inquiry can deepen grievances and does not address escalation risks fairly.",
+        "Spreading rumours increases distrust and can intensify the tensions prevention efforts aim to reduce."
+      ]
+    },
+    {
+      "question": "Two neighbours in a dispute meet with an impartial facilitator who helps them explore a voluntary settlement. What process is this?",
+      "options": [
+        "A threat used to force an immediate outcome",
+        "A process where a neutral third party helps disputants seek agreement",
+        "A court ruling made without hearing participants",
+        "A public vote on a private disagreement"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Threats coerce participants and undermine the voluntary problem-solving central to mediation.",
+        "Mediation uses a neutral third party to help disputants communicate and explore possible agreement.",
+        "A court imposes legal decisions; mediation involves a facilitator and participants seeking their own agreement.",
+        "Public voting does not provide confidential, facilitated discussion between disputants."
+      ]
+    },
+    {
+      "question": "After a ceasefire, a programme addresses unequal access to services and creates joint local institutions. What longer-term work is this?",
+      "options": [
+        "Longer-term efforts to address causes of conflict and support peaceful relations",
+        "A process of excluding groups from public life",
+        "A method of preventing all cultural change",
+        "A single meeting that ends every disagreement permanently"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Peacebuilding addresses underlying conflict causes and supports peaceful relationships over the longer term.",
+        "Exclusion can reinforce grievances, while peacebuilding aims for more inclusive peaceful relations.",
+        "Culture changes over time; peacebuilding seeks safety and justice rather than freezing cultural life.",
+        "One meeting may help communication, but deep causes of conflict often require sustained institutional work."
+      ]
+    },
+    {
+      "question": "After violence, affected families and former opponents document harms, acknowledge responsibility, and rebuild local trust. What process is underway?",
+      "options": [
+        "A demand that affected people forget events immediately",
+        "A decision to repeat past grievances without dialogue",
+        "A process of addressing harm and rebuilding relationships after conflict",
+        "A process that avoids responsibility for harm"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Reconciliation does not require immediate forgetting; acknowledgement and healing may take substantial time.",
+        "Dialogue can address grievances constructively, while repeating blame without engagement deepens division.",
+        "Reconciliation addresses harm and seeks to rebuild relationships after conflict.",
+        "Avoiding accountability leaves harm unresolved and can block rebuilding trust."
+      ]
+    },
+    {
+      "question": "A survivor chooses to release some resentment but still seeks accountability and safety after wrongdoing. What response may this be?",
+      "options": [
+        "A response to wrongdoing that may involve releasing resentment",
+        "A legal ruling that always removes accountability",
+        "A claim that harmful actions have no consequences",
+        "A requirement imposed on every affected person"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Forgiveness may involve releasing resentment, but it can coexist with boundaries and accountability.",
+        "Legal accountability is separate from personal forgiveness and is not automatically removed by it.",
+        "Recognising wrongdoing does not erase consequences or the need to protect affected people.",
+        "Forgiveness cannot be compelled; affected people may choose different responses to harm."
+      ]
+    },
+    {
+      "question": "A city reviews a worship gathering’s fire plan and applies the same proportionate safety standards used for other events. What balance is shown?",
+      "options": [
+        "Allowing safety claims to justify every restriction",
+        "Removing all protections for public participation",
+        "Balancing protection of belief with proportionate responses to genuine safety needs",
+        "Treating every religious practice as a safety threat"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Safety claims should be evidence-based and proportionate rather than automatic reasons for broad restrictions.",
+        "Public safety should protect participation rather than eliminate the ability to gather.",
+        "Rights protection can coexist with proportionate measures addressing genuine safety risks.",
+        "Assuming every religious practice is dangerous unfairly targets people based on belief."
+      ]
+    },
+    {
+      "question": "A researcher compares how different congregations interpret gender roles and how members experience leadership opportunities. What relationship is examined?",
+      "options": [
+        "Claiming all members experience religion in the same way",
+        "Assuming every tradition has one identical gender view",
+        "Examining how religious teachings and institutions relate to gender roles and experiences",
+        "Treating gender as irrelevant to all religious life"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Members’ experiences vary by context, identity, and position rather than being uniform.",
+        "Religious traditions and communities can differ in their teachings and practices concerning gender.",
+        "Religion and gender studies examine how teachings and institutions relate to roles and experiences.",
+        "Gender can shape participation and experience, so dismissing it may hide important social patterns."
+      ]
+    },
+    {
+      "question": "A school debates how to teach about different religions while respecting students’ rights and the curriculum. What issue is under discussion?",
+      "options": [
+        "A claim that education has no ethical questions",
+        "The influence and role of religious beliefs and institutions in learning contexts",
+        "A rule that schools must teach only one tradition",
+        "A method for replacing all subjects with worship"
+      ],
+      "correct": 1,
+      "reasons": [
+        "School decisions raise ethical questions about fairness, rights, inclusion, and accurate teaching.",
+        "Religion and education concern how beliefs and institutions influence learning contexts and school policy.",
+        "Education about religion can present multiple traditions without requiring one tradition to be adopted.",
+        "Religious education does not require replacing other subjects with worship."
+      ]
+    },
+    {
+      "question": "A patient asks for spiritual support alongside medical treatment, and clinicians discuss the patient’s values respectfully. What relationship is considered?",
+      "options": [
+        "A method for diagnosing illness without evidence",
+        "A rule that healthcare should exclude patient values",
+        "The ways beliefs and communities can shape health meanings, choices, and support",
+        "A claim that religious belief always determines treatment"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Diagnosis requires clinical evidence and expertise, not unsupported assumptions based on religious identity.",
+        "Patient values can matter to respectful care, provided clinical decisions remain evidence-informed.",
+        "Beliefs and communities can shape health meanings, decisions, coping, and sources of support.",
+        "Religious beliefs may influence choices but do not determine every patient’s treatment decisions."
+      ]
+    },
+    {
+      "question": "A class compares how a laboratory tests hypotheses with how a tradition reflects on ultimate meaning. What relationship is being examined?",
+      "options": [
+        "Considering relationships and differences between religious inquiry and scientific methods",
+        "A statement that scientific evidence has no public value",
+        "A rule that one field must always replace the other",
+        "A claim that all religious and scientific statements use the same methods"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Studying religion and science includes examining their different methods, questions, and points of interaction.",
+        "Scientific evidence informs public decisions in areas such as health and environment.",
+        "Neither field must universally replace the other; their scope depends on the question being asked.",
+        "Scientific testing and religious reflection may ask different questions and need not use identical methods."
+      ]
+    },
+    {
+      "question": "A congregation streams services and debates privacy, access, and online participation. What area of study does this raise?",
+      "options": [
+        "A statement that religious communities never use media",
+        "Examining how technologies affect religious practice, communication, and ethics",
+        "A claim that technology removes every religious concern",
+        "A rule that online practice is always inauthentic"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Many religious communities use media, including broadcasts, messaging, and online resources.",
+        "Technology affects religious practice, communication, access, and ethical decisions in varied ways.",
+        "Technology can create new ethical concerns such as privacy rather than removing all concerns.",
+        "Online participation may be meaningful for some communities, though practices differ by tradition and setting."
+      ]
+    },
+    {
+      "question": "A news story focuses on one dramatic event and presents it as typical of an entire faith. What issue should a media analyst examine?",
+      "options": [
+        "A religious service broadcast without an audience",
+        "How media portray religious groups, ideas, and events",
+        "A guarantee that every media account is unbiased",
+        "A list of private beliefs that cannot be reported"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Broadcasting a service is one media practice, not the broader portrayal of religion in media.",
+        "Media representation concerns how religious groups, ideas, and events are portrayed to audiences.",
+        "News accounts can reflect selection or framing choices, so neutrality is not guaranteed automatically.",
+        "Media can report religious ideas and events; private belief does not make all representation impossible."
+      ]
+    },
+    {
+      "question": "A viral post falsely attributes a violent teaching to a minority tradition, without citing a source. What is the post spreading?",
+      "options": [
+        "False or misleading claims about a religious group or teaching",
+        "A careful explanation that notes uncertainty",
+        "A respectful question asked during dialogue",
+        "A verified quotation with clear attribution"
+      ],
+      "correct": 0,
+      "reasons": [
+        "False or misleading claims about a religious group or teaching can reinforce prejudice and misinformation.",
+        "A careful account signals uncertainty and avoids presenting unsupported claims as established facts.",
+        "A respectful question invites explanation and does not assert a false claim as fact.",
+        "Verified quotations with clear sources let readers assess context and accuracy."
+      ]
+    },
+    {
+      "question": "A researcher uses the term ‘extremism’ for a specific movement’s advocacy of violence and explains the criteria. Why is context important?",
+      "options": [
+        "A label that accurately describes every devout person",
+        "A context-dependent term for extreme positions or actions linked with religious claims",
+        "A neutral term for any public worship",
+        "A synonym for all minority religious practice"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Devotion alone does not imply extremism; broad labels can unfairly stigmatise ordinary believers.",
+        "Extremism is context-dependent and should refer to specified extreme positions or actions, not identity alone.",
+        "Public worship is a common religious activity and does not itself indicate extremism.",
+        "Minority practice is diverse and is not inherently extreme or harmful."
+      ]
+    },
+    {
+      "question": "After a false rumour, neighbours avoid a family and treat them as untrustworthy because of their faith. What social effect is shown?",
+      "options": [
+        "A mark of social disapproval attached to a person or group",
+        "A verified legal status",
+        "A type of worship service",
+        "A method for resolving a disagreement"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Stigma is a mark of social disapproval attached to a person or group.",
+        "Legal status is formally established by law, while the scenario concerns social disapproval and exclusion.",
+        "A worship service is a religious practice and does not describe negative social labelling.",
+        "Mediation helps disputants communicate; it does not name the social harm caused by prejudice."
+      ]
+    },
+    {
+      "question": "Residents from different backgrounds cooperate on neighbourhood projects while maintaining distinct identities. What quality is strengthened?",
+      "options": [
+        "A measure of how many religious buildings exist",
+        "A requirement that every member share one identity",
+        "The quality of relationships and shared participation within a community",
+        "A process for preventing all disagreement"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Building counts measure facilities, not the quality of relationships among residents.",
+        "Cohesion can coexist with diverse identities; uniformity is not required for cooperation.",
+        "Community cohesion concerns relationship quality, trust, and participation in shared community life.",
+        "Healthy communities can disagree; cohesion involves constructive relationships rather than eliminating all difference."
+      ]
+    },
+    {
+      "question": "Residents vote, volunteer, and help maintain shared spaces while respecting neighbours’ rights. What civic idea links these actions?",
+      "options": [
+        "A rule that only officials may help others",
+        "A requirement to follow every private opinion",
+        "Duties and participation that support a political community",
+        "An entitlement to avoid all community decisions"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Residents can contribute to community wellbeing; civic participation is not reserved for public officials.",
+        "Respect for rights does not require adopting every private opinion expressed by another person.",
+        "Civic responsibility includes participation and duties that support a political community and its shared life.",
+        "Avoiding every shared decision withdraws from civic participation rather than fulfilling civic responsibilities."
+      ]
+    },
+    {
+      "question": "A council checks whether residents with disabilities can access the same services and opportunities as others. What principle guides this review?",
+      "options": [
+        "A rule that outcomes must always be identical",
+        "A process reserved only for courtrooms",
+        "A system that ignores unequal barriers",
+        "Concern with fair treatment, rights, and access within society"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Fairness does not always require identical outcomes; it can require addressing different barriers.",
+        "Justice also involves policy and community life, not only decisions made in courtrooms.",
+        "Ignoring unequal barriers can preserve exclusion rather than support fair access.",
+        "Social justice concerns fair treatment, rights, and access within society."
+      ]
+    },
+    {
+      "question": "A person is treated respectfully despite poverty, disability, or social status. What underlying principle supports equal respect?",
+      "options": [
+        "A measure of a person’s social status",
+        "The inherent worth of persons that deserves respect",
+        "A reward given only to successful people",
+        "A title assigned by a religious institution"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Social status describes position or prestige, not a person’s inherent worth.",
+        "Human dignity is the inherent worth of persons and calls for respect regardless of status.",
+        "Dignity is not a prize earned through achievement; it is a basis for respecting every person.",
+        "Institutional titles vary and do not determine whether a person deserves basic respect."
+      ]
+    },
+    {
+      "question": "A neighbour recognises a family’s grief and organises practical help after a loss. What quality combines concern with response?",
+      "options": [
+        "A refusal to recognise another person’s needs",
+        "A method for proving a belief true",
+        "Concern for suffering accompanied by a desire to help",
+        "A requirement that every conflict be ignored"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Ignoring needs is indifference and does not motivate the supportive action described.",
+        "Logical proof evaluates claims, while compassion responds to suffering and need.",
+        "Compassion combines concern for suffering with a desire to help alleviate it.",
+        "Compassion can motivate constructive action; it does not require ignoring conflict or harm."
+      ]
+    },
+    {
+      "question": "A faith group debates stewardship, consumption, and obligations to future generations during a climate project. What subject is it engaging?",
+      "options": [
+        "Examining duties toward the natural world through religious and ethical perspectives",
+        "A claim that environmental issues have no moral dimension",
+        "A method for measuring rainfall only",
+        "A rule that every religion teaches one identical policy"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious and ethical perspectives can frame duties toward nature, consumption, and future generations.",
+        "Environmental decisions raise moral questions about harm, responsibility, and fairness across generations.",
+        "Rainfall measurement is a scientific observation and does not address the ethical meaning of environmental care.",
+        "Traditions differ in interpretation, so shared concern does not imply one identical environmental policy."
+      ]
+    },
+    {
+      "question": "Members contribute money and food to support a community’s worship and local relief work. What practice is illustrated?",
+      "options": [
+        "Donations or contributions connected with a religious community or practice",
+        "A transaction that cannot support community needs",
+        "A government fine for public worship",
+        "A required payment to every private business"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious giving includes donations and contributions connected with a tradition or its community needs.",
+        "Contributions can fund worship, mutual aid, education, or relief work when communities organise support.",
+        "A fine is a compulsory penalty imposed by government rather than a voluntary community contribution.",
+        "Payments to private businesses are commercial transactions, not contributions to religious community life."
+      ]
+    },
+    {
+      "question": "A council of elders maintains worship spaces, teaches the tradition, and organises community support. What kind of body is this?",
+      "options": [
+        "A school with no shared purpose",
+        "An organised body that supports religious teaching, practice, or community life",
+        "A company that sells only household goods",
+        "A court that handles every civic dispute"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A school without shared purpose does not meet the institutional role described in the example.",
+        "Religious institutions are organised bodies that sustain teaching, practice, or communal life.",
+        "A household-goods company is a commercial organisation and does not necessarily support religious practice.",
+        "Courts resolve legal disputes through civic authority, while religious institutions support traditions and communities."
+      ]
+    },
+    {
+      "question": "A community appoints elders who teach, organise services, and assist members during hardship. What role do they hold?",
+      "options": [
+        "A form of leadership that has no responsibilities",
+        "Roles that guide or serve a religious community",
+        "A guarantee that one person controls all members",
+        "A job that requires political office"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Leadership generally involves duties such as guidance, care, teaching, or organisation.",
+        "Religious leadership includes roles that guide or serve a religious community.",
+        "Religious leadership can be shared and does not necessarily give one person total control.",
+        "Religious leaders may serve without holding government office or political authority."
+      ]
+    },
+    {
+      "question": "After reflection, an adult freely adopts a different religious affiliation and begins participating in that community. What change occurred?",
+      "options": [
+        "A requirement that a community change its language",
+        "A change in a person’s religious affiliation or commitment",
+        "A method for settling a legal dispute",
+        "A process for translating a text"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Language change is a cultural shift and does not necessarily involve changing religious commitment.",
+        "Conversion refers to a change in religious affiliation or commitment, which may be voluntary and personal.",
+        "Legal dispute resolution is unrelated to adopting or changing a religious commitment.",
+        "Translation changes a text’s language, not a person’s religious affiliation."
+      ]
+    },
+    {
+      "question": "A person describes faith as important but also identifies with a profession and a local culture. How can religious identity be understood?",
+      "options": [
+        "A fixed category that cannot change",
+        "A legal document proving every belief",
+        "A label that determines every aspect of a person’s life",
+        "How a person or community understands and expresses religious belonging"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Identity may change or be expressed differently over time and across social settings.",
+        "No document can prove every belief; identity includes self-understanding and community relationships.",
+        "Religious belonging can matter deeply without determining every part of a person’s life.",
+        "Religious identity is how a person or community understands and expresses religious belonging."
+      ]
+    },
+    {
+      "question": "Children learn songs and customs from grandparents, while later adapting them to their own lives. What process is taking place?",
+      "options": [
+        "A process that guarantees children hold identical views",
+        "A rule that prevents traditions from changing",
+        "A method for transferring money between banks",
+        "How beliefs, practices, and values may be passed between generations"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Children may interpret inherited practices differently, so transmission does not guarantee identical beliefs.",
+        "Traditions can be transmitted and still adapt as communities respond to new circumstances.",
+        "Bank transfers move money between accounts and have no connection to passing cultural practices.",
+        "Intergenerational transmission describes how values, beliefs, and practices may pass between generations."
+      ]
+    },
+    {
+      "question": "A community keeps an old festival but changes its music and participation to suit new generations. What does this show?",
+      "options": [
+        "The way traditions, beliefs, or practices can develop over time",
+        "A process that affects only buildings",
+        "A requirement to abandon all inherited practices",
+        "A claim that every tradition is unchanging"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Religious beliefs and practices can develop over time as communities respond to history and context.",
+        "Religious change can involve beliefs, rituals, leadership, or institutions, not only physical buildings.",
+        "Change can adapt selected practices without requiring abandonment of every inherited custom.",
+        "Religious traditions can change over time even when communities preserve some inherited elements."
+      ]
+    },
+    {
+      "question": "A Nigerian city includes churches, mosques, and indigenous religious communities with varied local practices. What national feature does this demonstrate?",
+      "options": [
+        "A rule that regional differences do not exist",
+        "The presence of varied religious communities and practices across the country",
+        "A claim that all Nigerians follow one tradition",
+        "A statement that faith communities are identical everywhere"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Regional differences shape religious life and are part of the country’s diversity.",
+        "Nigeria includes varied religious communities and practices across regions and local settings.",
+        "The presence of several traditions contradicts the claim that everyone follows one faith.",
+        "Communities differ across regions and within traditions, so they should not be treated as identical."
+      ]
+    },
+    {
+      "question": "Two classmates challenge each other’s religious claims while listening and avoiding personal attacks. What makes their disagreement respectful?",
+      "options": [
+        "Silencing a person before hearing their reasons",
+        "Expressing different views while recognising others’ dignity and rights",
+        "Using insults to replace an argument",
+        "Pretending all people agree on every belief"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Silencing someone prevents their reasons from being heard and undermines constructive exchange.",
+        "Respectful disagreement allows different views while recognising each participant’s dignity and rights.",
+        "Insults attack people rather than assess reasons, reducing the possibility of understanding.",
+        "People can disagree without pretending to share identical beliefs."
+      ]
+    },
+    {
+      "question": "During a difficult discussion, participants explain evidence, consider possible harms, and treat one another fairly. What kind of dialogue is this?",
+      "options": [
+        "A process that forbids questions",
+        "A conversation that requires one side to surrender",
+        "A debate where the loudest speaker wins",
+        "Discussion that considers reasons, effects, and the dignity of participants"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Questions clarify assumptions and evidence, so forbidding them weakens thoughtful exchange.",
+        "Dialogue can seek understanding without requiring one side to abandon its position.",
+        "Volume does not establish a claim’s merit; ethical discussion weighs reasons and consequences.",
+        "Ethical dialogue considers reasons, effects, and the dignity of everyone participating."
+      ]
+    },
+    {
+      "question": "A government restricts a religious gathering, citing safety. What should be examined to assess whether the restriction is legitimate?",
+      "options": [
+        "A rule that applies to only one disfavoured group",
+        "A restriction that must be justified under applicable rights principles",
+        "Any rule a majority prefers",
+        "A ban on every public religious expression"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Selective restrictions can discriminate and require careful scrutiny under applicable rights protections.",
+        "Restrictions on religious freedom must be justified under applicable rights principles and proportionate to legitimate aims.",
+        "Majority preference alone does not establish a valid rights-based reason for restricting freedom.",
+        "A blanket ban may be disproportionate when narrower measures could address a specific risk."
+      ]
+    },
+    {
+      "question": "A country’s residents maintain different identities and perspectives while sharing public institutions. What kind of society is this?",
+      "options": [
+        "A society without any public institutions",
+        "A society containing different communities, identities, and perspectives",
+        "A society where everyone shares one culture",
+        "A community with no disagreement or change"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Public institutions can serve plural societies by providing shared civic structures.",
+        "A plural society contains different communities, identities, and perspectives within shared civic life.",
+        "One uniform culture would not reflect the coexistence of varied identities described.",
+        "Disagreement and change are compatible with pluralism; diversity does not require uniform consensus."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "Explain how religious pluralism and freedom of belief can matter in a diverse society.",
+      "marks": 10,
+      "model_answer": "Religious pluralism describes the presence and interaction of different religious traditions in society. Freedom of belief protects people’s ability to hold, change, or manifest beliefs subject to applicable rights limits. In a diverse society, these ideas support equal civic participation and reduce coercion. Respectful dialogue and fair institutions can help communities address disagreement while protecting human dignity."
+    },
+    {
+      "question": "Discuss two ways religious communities can contribute to public life while respecting diversity.",
+      "marks": 10,
+      "model_answer": "Religious communities may provide charitable support, education, health assistance, or opportunities for civic service. They can also contribute perspectives to public discussions about ethical questions. Participation should respect the rights and dignity of people with different beliefs and those with no religious affiliation. Cooperation can focus on shared community needs without requiring agreement on every doctrine."
+    },
+    {
+      "question": "Explain how a stereotype can harm understanding of a religious group and give a better approach.",
+      "marks": 10,
+      "model_answer": "A stereotype treats a diverse group as if all members think or behave alike. It can misrepresent people, encourage unfair treatment, and block useful discussion. A better approach is to use reliable information, distinguish a tradition’s teachings from individual practice, recognise internal diversity, and listen to people’s own accounts. Claims should be specific and supported rather than assumed from identity."
+    },
+    {
+      "question": "Describe how interfaith dialogue can help address community disagreement.",
+      "marks": 10,
+      "model_answer": "Interfaith dialogue creates a respectful setting for people from different traditions to explain perspectives, ask questions, and identify shared concerns. It can reduce misunderstanding and help participants address practical community issues. Dialogue does not require people to abandon their beliefs or pretend disagreements do not exist. Fair participation and attention to power differences help make the process more constructive."
+    },
+    {
+      "question": "Explain why religion and public policy may require careful ethical discussion.",
+      "marks": 10,
+      "model_answer": "Public policy affects people with varied beliefs and experiences. Religious traditions can contribute moral perspectives, while public institutions also have duties to protect rights and serve the public fairly. Discussion should make reasons clear, consider likely effects, and avoid treating one community as the whole population. Ethical analysis can help identify harms, responsibilities, and competing values."
+    },
+    {
+      "question": "Discuss how religious literacy can support respectful citizenship.",
+      "marks": 10,
+      "model_answer": "Religious literacy helps people understand religious ideas and practices without assuming that every member of a tradition is the same. It supports informed discussion, helps identify inaccurate claims, and encourages respectful engagement across difference. In civic life, this understanding can reduce stereotypes and help people cooperate on shared responsibilities while maintaining different beliefs."
+    }
+  ]
+}
