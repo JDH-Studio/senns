@@ -33,7 +33,7 @@ function OfferingsBrowser() {
     queryKey: ["admin", "faculty-catalogue"],
     queryFn: async () => {
       const { data, error } = await api.supabase.from("faculties")
-        .select("id,name,university:universities(name),departments(id,name)").order("name");
+        .select("id,name,university:universities!inner(name,shared_courses),departments(id,name)").eq("university.shared_courses", false).order("name");
       if (error) throw error;
       return data as unknown as { id: string; name: string; university: { name: string } | null; departments: { id: string; name: string }[] }[];
     },
