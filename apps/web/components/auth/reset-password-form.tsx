@@ -61,7 +61,7 @@ export function ResetPasswordForm({ changing = false }: { changing?: boolean }) 
   });
 
   const title = changing ? "Change password" : "Set a new password";
-  const back = changing ? "/profile" : "/sign-in";
+  const back = changing ? "/profile?view=security" : "/sign-in";
 
   if (session === "checking") return <AuthScreen title={title} back={back}>
     <Spinner label={changing ? "Checking your session..." : "Checking your reset link..."} />

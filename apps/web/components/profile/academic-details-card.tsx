@@ -12,7 +12,7 @@ function RequestChangeDialog() {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button variant="outline">Request a change</Button>
+        <Button variant="outline">Change semester or course</Button>
       </DialogTrigger>
       <DialogContent>
         <DialogTitle>Change your academic details</DialogTitle>

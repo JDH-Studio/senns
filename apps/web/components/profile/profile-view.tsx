@@ -1,8 +1,9 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { Award, Gauge, Pencil, School, UserPlus, Users } from "lucide-react";
 import { useFriends, useProfile, useXpProgress } from "@semms/api/react";
 import { formatNumber, NIGERIAN_UNIVERSITIES, xpProgress, type RegistrationAcademicInput } from "@semms/core";
@@ -11,7 +12,7 @@ import { ScreenBar } from "@/components/shell/screen-bar";
 import { Avatar } from "@/components/ui/avatar";
 import { Group, IconLead, MiniProgress, Row, RowValue, Screen } from "@/components/ui/list";
 import { ErrorState, LoadingState } from "@/components/ui/states";
-import { PROFILE_ACCOUNT, PROFILE_MORE, type ProfileSettingsSection } from "./profile-navigation";
+import { PROFILE_ACCOUNT, PROFILE_MORE, PROFILE_SETTINGS, type ProfileSettingsSection } from "./profile-navigation";
 import { ProfileBadges, ProfileOverview } from "./profile-panels";
 
 const ProfileSettings = dynamic(() => import("./profile-settings").then(m => m.ProfileSettings));
@@ -23,8 +24,13 @@ type LearningView = keyof typeof learningTitles;
 type View = "profile" | LearningView | ProfileSettingsSection;
 
 export function ProfileView({ registration = null, email = null }: { registration?: RegistrationAcademicInput | null; email?: string | null }) {
-  const [view, setView] = useState<View>("profile");
+  // The open section is part of the address, so Back (on the screen or on the phone) returns one step.
+  const asked = useSearchParams().get("view") ?? "";
+  const view: View = asked in learningTitles || PROFILE_SETTINGS.some(item => item.id === asked) ? asked as View : "profile";
   const opener = useRef("");
+  useEffect(() => {
+    if (view === "profile" && opener.current) document.getElementById(opener.current)?.querySelector("button")?.focus();
+  }, [view]);
   const profile = useProfile();
   const friends = useFriends();
   const xp = useXpProgress();
@@ -33,12 +39,12 @@ export function ProfileView({ registration = null, email = null }: { registratio
 
   const openView = (next: Exclude<View, "profile">) => {
     if (view === "profile") opener.current = `profile-open-${next}`;
-    setView(next);
+    window.history.pushState({ sennsProfileView: true }, "", `/profile?view=${next}`);
     window.scrollTo(0, 0);
   };
   const closeView = () => {
-    setView("profile");
-    requestAnimationFrame(() => document.getElementById(opener.current)?.querySelector("button")?.focus());
+    if (window.history.state?.sennsProfileView) window.history.back();
+    else window.history.replaceState(null, "", "/profile");
   };
   const p = profile.data;
   const progress = xpProgress(p.xp_total);
@@ -89,7 +95,7 @@ export function ProfileView({ registration = null, email = null }: { registratio
     </Group>
     <Group title="Account">
       {row("edit", "Edit profile", <IconLead icon={Pencil} tone="blue" />)}
-      {PROFILE_ACCOUNT.map(item => row(item.id, item.label, <IconLead icon={item.icon} tone={item.tone} />, item.id === "academic" && university ? <RowValue>{p.academic?.level.label}</RowValue> : undefined))}
+      {PROFILE_ACCOUNT.map(item => row(item.id, item.label, <IconLead icon={item.icon} tone={item.tone} />, item.id === "academic" && university && p.academic ? <RowValue>{p.academic.level.label.replace(" Level", "L")}, {p.academic.semester.label.replace(" semester", " sem.")}</RowValue> : undefined))}
     </Group>
     <Group title="More">
       {PROFILE_MORE.map(item => row(item.id, item.label, <IconLead icon={item.icon} tone={item.tone} />))}

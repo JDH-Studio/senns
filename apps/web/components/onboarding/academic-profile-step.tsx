@@ -25,7 +25,7 @@ export function AcademicProfileStep({ changeRequested }: { changeRequested: bool
   if (profile.isError) return <ErrorState error={profile.error} onRetry={() => void profile.refetch()} />;
   if (profile.isPending || skip || completed) return <LoadingState variant="form" label="Loading your profile…" />;
 
-  const bar = <ScreenBar title={changeMode ? "Change academic details" : "Your studies"} back={changeMode ? "/profile" : null} />;
+  const bar = <ScreenBar title={changeMode ? "Change academic details" : "Your studies"} back={changeMode ? "/profile?view=academic" : null} />;
 
   if (changeMode && academic?.self_change_used_this_period) {
     return <Screen narrow>{bar}<Group padded><ChangeLimitNotice /></Group></Screen>;
@@ -41,7 +41,7 @@ export function AcademicProfileStep({ changeRequested }: { changeRequested: bool
             changeMode={changeMode}
             onCompleted={() => {
               setCompleted(true);
-              router.push(changeMode ? "/profile" : "/onboarding/courses");
+              router.push(changeMode ? "/profile?view=academic" : "/onboarding/courses");
             }}
           /> : <RegistrationAcademicForm profile={profile.data} onCompleted={(hasCatalogueProfile = true) => {
             setCompleted(true);
