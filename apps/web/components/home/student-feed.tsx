@@ -3,19 +3,20 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { FileQuestion, Layers, Play } from "lucide-react";
+import { useQuery } from "@tanstack/react-query";
+import { UserRound } from "lucide-react";
 import type { HomeSummary } from "@semms/api";
-import { useMyAnnouncements, usePastPapers } from "@semms/api/react";
+import { useMyAnnouncements } from "@semms/api/react";
 import { FeedPage } from "@/components/feed/feed-page";
 import { SennsMotion } from "@/components/senns-motion";
 import { Button } from "@/components/ui/button";
 import { GroupReminders } from "@/components/groups/home-reminder";
 import { Screen } from "@/components/ui/list";
-import { Progress } from "@/components/ui/misc";
 import { tipOfTheDay } from "@/lib/daily-tips";
 import { useMyFeed } from "@/lib/feed";
+import { groupKeys, groupsApi } from "@/lib/groups";
 import { AnnouncementsFeed } from "./announcements-feed";
-import { courseSubject } from "./course-icon";
+import "@/components/mascot/mascot.css";
 import { TodayPanel } from "./today-panel";
 
 /** Home answers two questions: what do I study next, and what is on today. Everything else lives on Study, Play or Profile. */
@@ -39,22 +40,48 @@ export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: 
         <GroupReminders />
         <ContinueCard summary={summary} />
         <BattleCard />
-        <MascotCard name={summary.display_name} />
+        <QuoteSlides name={summary.display_name} />
+        <StudyGroupCard />
       </div>
       <TodayPanel summary={summary} owner={owner} quiz={quizCourse(summary)} />
     </>}
   </Screen>;
 }
 
-function MascotCard({ name }: { name: string }) {
-  const [tip] = useState(() => tipOfTheDay());
+/** Today's line beside Sennie, and a second one a swipe away. */
+function QuoteSlides({ name }: { name: string }) {
+  const [tips] = useState(() => [tipOfTheDay(), tipOfTheDay(Date.now() + 90 * 86_400_000)]);
+  const [at, setAt] = useState(0);
   const first = name.trim().split(/\s+/)[0];
-  return <section className="mascot-card">
-    {/* eslint-disable-next-line @next/next/no-img-element -- a still pose from the designer's robot */}
-    <img src="/mascot/two-fingers.webp" alt="" width={160} height={160} className="mascot" />
-    <div>
-      <blockquote>{tip}</blockquote>
-      <p>{first ? `Sennie says keep going, ${first}` : "Sennie says keep going"}</p>
+  return <section className="home-quotes">
+    <div className="home-slides" tabIndex={0} aria-label="Study tips" onScroll={(event) => setAt(Math.round(event.currentTarget.scrollLeft / event.currentTarget.clientWidth))}>
+      {tips.map((tip) => <div key={tip} className="mascot-card">
+        {/* eslint-disable-next-line @next/next/no-img-element -- a still pose from the designer's robot */}
+        <img src="/mascot/two-fingers.webp" alt="" width={176} height={176} className="mascot" />
+        <div>
+          <blockquote>“{tip}”</blockquote>
+          <p>{first ? `Keep going, ${first}` : "Keep going"}</p>
+        </div>
+      </div>)}
+    </div>
+    <span className="home-dots" aria-hidden>{tips.map((tip, index) => <i key={tip} data-on={index === at || undefined} />)}</span>
+  </section>;
+}
+
+function StudyGroupCard() {
+  const list = useQuery({ queryKey: groupKeys.list, queryFn: groupsApi.list, retry: false });
+  if (!list.data) return null;
+  const group = list.data.items[0];
+  return <section className="home-group">
+    <div className="home-group-head">
+      <div>
+        <h2>{group ? group.name : "Your study group"}</h2>
+        <p>{group ? `${group.members} ${group.members === 1 ? "member" : "members"}, ${group.streak} day streak` : "Learn together with friends"}</p>
+      </div>
+      <span className="home-faces" aria-hidden>{[0, 1, 2].map((face) => <i key={face}><UserRound size={18} /></i>)}</span>
+    </div>
+    <div className="home-group-actions">
+      {group ? <Link href={`/study/groups/${group.id}`}>Open group</Link> : <><Link href="/study/groups#create-group">Create group</Link><Link href="/study/groups#join-group" data-outline>Join</Link></>}
     </div>
   </section>;
 }
@@ -62,12 +89,6 @@ function MascotCard({ name }: { name: string }) {
 /** The course Home opens on: the one being read, else the first one not finished. */
 function suggestedCourse({ enrolled_courses: courses, continue_learning: resume }: HomeSummary) {
   return courses.find((item) => item.offering_id === resume?.offering_id) ?? courses.find((item) => item.lessons_completed < item.lessons_total) ?? courses[0];
-}
-
-/** Straight to the course's exam questions; the topic quiz when it has none. */
-function useQuizHref(offeringId = "") {
-  const paper = usePastPapers(offeringId).data?.[0];
-  return `/study/courses/${offeringId}/${paper ? `past-questions/${paper.id}` : "assessments"}`;
 }
 
 function quizCourse(summary: HomeSummary) {
@@ -81,7 +102,6 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
   const resume = summary.continue_learning;
   const suggested = suggestedCourse(summary);
   const course = courses.find((item) => item.offering_id === picked) ?? suggested;
-  const quizHref = useQuizHref(course?.offering_id);
   const lesson = resume && course?.offering_id === resume.offering_id ? resume : null;
   const isFirstDay = !picked && !courses.some((item) => item.lessons_completed > 0) && !lesson;
 
@@ -97,7 +117,6 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
   const href = lesson ? `/study/lessons/${lesson.lesson_id}` : base;
   const total = course.lessons_total;
   const done = course.lessons_completed;
-  const { Icon, letters } = courseSubject(course.code);
   // The suggested course comes first, so the one on the card is always in view.
   const chips = suggested ? [suggested, ...courses.filter((item) => item !== suggested)] : courses;
   return <section className="home-study">
@@ -108,20 +127,12 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
     {courses.length > 1 ? <div className="course-chips" role="group" aria-label="Choose a course">
       {chips.map((item) => <button key={item.offering_id} type="button" aria-pressed={item === course} aria-label={`${item.code}, ${item.title}`} onClick={() => setPicked(item.offering_id)}>{item.code}</button>)}
     </div> : null}
-    <div className="home-continue" data-tone="blue">
-      <div className="home-course">
-        <span className="home-course-icon" aria-hidden>{Icon ? <Icon size={28} strokeWidth={2} /> : <b>{letters}</b>}</span>
-        <div>
-          <h3>{course.title}</h3>
-          <p>{total ? done >= total ? `All ${total} lessons done` : `Lesson ${done + 1} of ${total}` : course.code}</p>
-          {total ? <Progress label="Course progress" value={(done / total) * 100} /> : null}
-        </div>
-      </div>
-      <div className="home-actions">
-        <Button asChild><Link href={href} data-tour="continue"><Play fill="currentColor" aria-hidden />{done || lesson ? "Continue" : "Start"}</Link></Button>
-        <Button asChild variant="outline"><Link href={`${base}/flashcards`}><Layers aria-hidden />Cards</Link></Button>
-        <Button asChild variant="outline"><Link href={quizHref}><FileQuestion aria-hidden />Quiz</Link></Button>
-      </div>
+    <div className="home-next">
+      <Link href={base} className="home-next-text">
+        <h3>{lesson?.title ?? course.title}</h3>
+        <p>{total ? `${lesson ? course.title : course.code} · ${done} of ${total}` : course.code}</p>
+      </Link>
+      <Link href={href} className="home-next-go" data-tour="continue">{done || lesson ? "Continue" : "Start"}</Link>
     </div>
   </section>;
 }

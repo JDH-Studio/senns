@@ -2,7 +2,7 @@
 
 import { Check, Plus } from "lucide-react";
 import Link from "next/link";
-import { type FormEvent, useState } from "react";
+import { type FormEvent, useState, useEffect } from "react";
 import { formatRelative, pluralize } from "@semms/core";
 import { Avatar } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
@@ -38,6 +38,8 @@ export function GroupsHome({ list, code, onCode, onJoin, joining, joinError, nam
   name: string; onName: (v: string) => void; onCreate: () => void; creating: boolean; createError?: string | null;
 }) {
   const full = list.items.length >= 5;
+  // Home's "Create group" and "Join" buttons land on their own box.
+  useEffect(() => { document.getElementById(window.location.hash.slice(1))?.focus(); }, []);
   return <Screen narrow>
     {list.items.length ? <Box title="Your groups">
       {list.items.map((group) => <Row key={group.id} href={`/study/groups/${group.id}`} title={group.name} sub={pluralize(group.members, "member")} trail={<RowValue strong>{days(group.streak)}</RowValue>} />)}
@@ -45,14 +47,14 @@ export function GroupsHome({ list, code, onCode, onJoin, joining, joinError, nam
     {full ? <p className="screen-pad text-sm text-ink-muted">You are in 5 groups, which is the most. Leave one to join another.</p> : <>
       <Box title="Join with a code" padded>
         <form className="flex flex-col gap-3" onSubmit={(event) => { event.preventDefault(); onJoin(); }}>
-          <Input aria-label="Group code" maxLength={12} autoCapitalize="characters" autoComplete="off" placeholder="The code your friend sent" value={code} onChange={(event) => onCode(event.target.value)} />
+          <Input id="join-group" aria-label="Group code" maxLength={12} autoCapitalize="characters" autoComplete="off" placeholder="The code your friend sent" value={code} onChange={(event) => onCode(event.target.value)} />
           {joinError ? <p role="alert" className="text-danger">{joinError}</p> : null}
           <Button type="submit" variant="outline" disabled={code.trim().length < 6} loading={joining}>Join group</Button>
         </form>
       </Box>
       <Box title="Start a group" padded>
         <form className="flex flex-col gap-3" onSubmit={(event) => { event.preventDefault(); onCreate(); }}>
-          <Input aria-label="Group name" maxLength={40} placeholder="Group name" value={name} onChange={(event) => onName(event.target.value)} />
+          <Input id="create-group" aria-label="Group name" maxLength={40} placeholder="Group name" value={name} onChange={(event) => onName(event.target.value)} />
           {createError ? <p role="alert" className="text-danger">{createError}</p> : null}
           <Button type="submit" disabled={name.trim().length < 3} loading={creating}>Create group</Button>
         </form>

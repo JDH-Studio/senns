@@ -5,7 +5,7 @@ import { Bell, Shield } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Streak } from "@semms/api";
-import { Logo } from "@/components/logo";
+import { Logo, LogoMark } from "@/components/logo";
 import { Avatar } from "@/components/ui/avatar";
 import { cn } from "@/lib/utils";
 import { isActive, studentNav } from "./nav-items";
@@ -35,7 +35,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
     <div className="shell-body">
       <header className={cn("app-header", isHome && "home-header")}>
         {bar.back ? <BackButton href={bar.back} /> : null}
-        {isHome ? <Link href="/profile" aria-label="Your profile" className="header-greeting-mark"><Avatar name={displayName} path={avatarPath} size={40} /></Link> : null}
+        {isHome ? <Link href="/profile" aria-label="Your profile" className="header-greeting-mark"><LogoMark /></Link> : null}
         <h1 className="screen-title">{isHome ? firstName ? `Hey, ${firstName}` : "Hey" : bar.title}</h1>
         <div className="header-account">
           <ScreenActionsSlot />

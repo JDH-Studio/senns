@@ -15,7 +15,7 @@ const steps: { text: string; robot: MascotName; target?: string; ask?: boolean }
   { text: "Your lessons start here. Senns remembers where you stopped.", robot: "pointing-left", target: "continue" },
   { text: "Try one. Which reading method helps you find one fact quickly?", robot: "resting", ask: true },
   { text: "This is your streak. Study a little every day to keep it going.", robot: "pointing-right", target: "streak" },
-  { text: "Lost? Tap me in the corner.", robot: "waving" },
+  { text: "Lost? Tap me in the corner of your course pages.", robot: "waving" },
 ];
 const options = ["Skimming", "Scanning", "Proofreading"];
 const size = 150;
