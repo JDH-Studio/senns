@@ -350,6 +350,24 @@ export function useMyMistakes() {
   return useQuery({ queryKey: qk.mistakes(), queryFn: api.getMyMistakes, retry: shouldRetry });
 }
 
+export function useDailyQuestions(questionVersionId?: string) {
+  const api = useSemmsApi();
+  return useQuery({ queryKey: qk.dailyQuestions(questionVersionId), queryFn: () => api.getDailyQuestions(questionVersionId), retry: shouldRetry });
+}
+
+/** Only the first answer counts, so sending it again is safe. */
+export function useAnswerDailyQuestion() {
+  const api = useSemmsApi();
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: api.answerDailyQuestion,
+    onSuccess: (data, sent) => {
+      qc.setQueryData(qk.dailyQuestions(sent.questionVersionId), data);
+      void qc.invalidateQueries({ queryKey: qk.dailyQuestions() });
+    },
+  });
+}
+
 export function useCheckMyMistake() {
   const api = useSemmsApi();
   return useKeyedMutation(api.checkMyMistake);

@@ -5,6 +5,7 @@ export const qk = {
   puzzles: (userId: string) => ["semms", "puzzles", userId] as const,
   profile: () => ["semms", "profile"] as const,
   mistakes: () => ["semms", "mistakes"] as const,
+  dailyQuestions: (id?: string) => ["semms", "daily-questions", id ?? "all"] as const,
   sharedQuizzes: () => ["semms", "shared-quizzes"] as const,
   sharedQuiz: (id: string) => ["semms", "shared-quiz", id] as const,
   /** Every course when no offering is given. */

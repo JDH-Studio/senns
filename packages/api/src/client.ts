@@ -212,6 +212,9 @@ export function createSemmsApi(supabase: AnySupabaseClient, options: SemmsApiOpt
         p_request_key: a.requestKey,
       }),
     /** Owner view of an attempt (active or finalized) according to the feedback policy. */
+    getDailyQuestions: (questionVersionId?: string) => rpc<T.DailyQuestions>("get_daily_questions_v1", { p_question_version_id: questionVersionId ?? null }),
+    answerDailyQuestion: (a: { questionVersionId: string; optionId?: string; textAnswer?: string }) =>
+      rpc<T.DailyQuestions>("answer_daily_question_v1", { p_question_version_id: a.questionVersionId, p_option_id: a.optionId ?? null, p_text_answer: a.textAnswer ?? null }),
     getMyMistakes: () => rpc<T.MyMistakes>("get_my_mistakes_v1"),
     checkMyMistake: (a: Keyed<{ questionVersionId: string; optionId?: string; textAnswer?: string }>) =>
       rpc<T.MistakeCheckResult>("check_my_mistake_v1", {

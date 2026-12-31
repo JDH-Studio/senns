@@ -1715,6 +1715,27 @@ export type MyMistakes = {
   /** Where the misses pile up. Missing until the newest database change is live. */
   topics?: { course_code: string; topic: string; lesson_id: Uuid | null; count: number }[];
 };
+/** A question that was sent in a daily notification. `answer` stays null until the student has answered. */
+export type DailyQuestion = {
+  question_version_id: Uuid;
+  course_code: string;
+  prompt: string;
+  answer_format: MistakeQuestion["answer_format"];
+  sent_at: string;
+  /** In a quiz or battle the student is still playing, so it waits. */
+  locked: boolean;
+  options: MistakeQuestion["options"];
+  answer: (PracticeCorrection & {
+    option_id: Uuid | null;
+    text_answer: string | null;
+    is_correct: boolean;
+    correct_option_id: Uuid | null;
+    correct_text_answer: string | null;
+    explanation: string;
+  }) | null;
+};
+export interface DailyQuestions extends Envelope { items: DailyQuestion[] }
+
 export interface MistakeCheckResult extends Envelope, PracticeCorrection {
   question_version_id: Uuid;
   is_correct: boolean;
