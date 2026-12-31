@@ -1,0 +1,1413 @@
+{
+ "courseCode": "BIO 101",
+ "questions": [
+  {
+   "id": "bio-101-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A sample contains the smallest living structures that can carry out life processes. What are they?",
+   "options": [
+    "The ecosystem",
+    "The tissue",
+    "The organ",
+    "The cell"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ecosystems include communities and physical surroundings, far beyond a single living unit.",
+    "1": "Tissues combine related cells, so they are larger biological levels than individual living units.",
+    "2": "Organs contain multiple tissues and therefore cannot be the smallest structures that remain alive.",
+    "3": "Cells perform essential life processes, while tissues are coordinated groups of similar cells."
+   },
+   "solution": {
+    "text": "Cells perform essential life processes, while tissues are coordinated groups of similar cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A dissolved nutrient enters a cell while some harmful molecules remain outside. Which structure regulates this exchange?",
+   "options": [
+    "The cell membrane",
+    "The chromosome",
+    "The ribosome",
+    "The nucleolus"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The cell membrane is selectively permeable, allowing some substances across while restricting others.",
+    "1": "Chromosomes package genetic information, whereas membrane proteins and lipids regulate substances entering cells.",
+    "2": "Ribosomes build proteins from amino acids; they do not form the cell’s outer selective boundary.",
+    "3": "The nucleolus assembles ribosomal components inside the nucleus rather than controlling exchange across the cell surface."
+   },
+   "solution": {
+    "text": "The cell membrane is selectively permeable, allowing some substances across while restricting others.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A eukaryotic cell needs to extract usable energy from nutrients using oxygen. Which organelle is central to this process?",
+   "options": [
+    "The mitochondrion",
+    "The nucleolus",
+    "The Golgi apparatus",
+    "The lysosome"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Mitochondria use products of nutrient breakdown in aerobic respiration to generate much of a cell’s ATP.",
+    "1": "The nucleolus produces ribosomal subunits, not the ATP generated during aerobic cellular respiration.",
+    "2": "The Golgi apparatus modifies and sorts cell products; most aerobic ATP production occurs in mitochondria.",
+    "3": "Lysosomes digest cellular materials, rather than serving as the main site of oxygen-dependent energy release."
+   },
+   "solution": {
+    "text": "Mitochondria use products of nutrient breakdown in aerobic respiration to generate much of a cell’s ATP.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A cell is making an enzyme by joining amino acids according to an mRNA sequence. Which structure performs this assembly?",
+   "options": [
+    "The cell wall",
+    "The vacuole",
+    "The ribosome",
+    "The centrosome"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Cell walls provide support outside the membrane, while protein translation occurs on ribosomes.",
+    "1": "Vacuoles store water and other materials; they do not translate mRNA into a polypeptide chain.",
+    "2": "Ribosomes read mRNA codons and link the corresponding amino acids into a protein.",
+    "3": "Centrosomes help organise microtubules during cell division, rather than decoding messages to assemble proteins."
+   },
+   "solution": {
+    "text": "Ribosomes read mRNA codons and link the corresponding amino acids into a protein.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A cell must coordinate gene expression and preserve its DNA. Which structure has the main role in this control?",
+   "options": [
+    "It forms the outer boundary in every organism",
+    "It digests every substance entering the cell",
+    "It makes all cellular energy directly",
+    "It contains genetic material and helps regulate cell activities"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Animal cells lack cell walls, and plant cell walls—not nuclei—provide an outer rigid layer.",
+    "1": "Lysosomes digest selected cellular materials, while the nucleus mainly stores DNA and helps regulate activity.",
+    "2": "Mitochondria generate much cellular ATP; the nucleus does not directly produce all usable energy.",
+    "3": "The nucleus houses most eukaryotic DNA and regulates many activities through control of gene expression."
+   },
+   "solution": {
+    "text": "The nucleus houses most eukaryotic DNA and regulates many activities through control of gene expression.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A leaf cell captures light and uses it to build sugar from carbon dioxide and water. Which organelle enables this?",
+   "options": [
+    "They carry out photosynthesis",
+    "They control inheritance by making genes",
+    "They move water through xylem",
+    "They digest worn-out mitochondria only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Chloroplasts contain chlorophyll and carry out photosynthesis, converting light energy into chemical energy stored in sugars.",
+    "1": "Genes are DNA segments inherited through chromosomes; chloroplasts capture light energy for photosynthetic sugar production.",
+    "2": "Xylem transports water through plant tissues; chloroplasts use light in carbon fixation and sugar synthesis.",
+    "3": "Some organelles recycle damaged components, but chloroplasts’ defining role is photosynthesis rather than exclusive mitochondrial digestion."
+   },
+   "solution": {
+    "text": "Chloroplasts contain chlorophyll and carry out photosynthesis, converting light energy into chemical energy stored in sugars.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A plant cell stays firm and keeps its shape under pressure. What provides much of this support beyond the membrane?",
+   "options": [
+    "The nuclear envelope",
+    "The Golgi vesicle",
+    "The nucleolus",
+    "The cell wall"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The nuclear envelope surrounds the nucleus, not the whole plant cell, and cannot provide external mechanical support.",
+    "1": "Golgi vesicles transport cell products internally; they do not form the rigid support layer around plant cells.",
+    "2": "The nucleolus is a region inside the nucleus involved in ribosome production, not cell-shape support.",
+    "3": "Cellulose-rich walls resist pressure and help many plant cells maintain shape beyond their plasma membranes."
+   },
+   "solution": {
+    "text": "Cellulose-rich walls resist pressure and help many plant cells maintain shape beyond their plasma membranes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "Organelles are suspended in material where many cell reactions occur. What is this internal material called?",
+   "options": [
+    "A reproductive cell of a flowering plant",
+    "The genetic code found only outside cells",
+    "A rigid layer around every animal cell",
+    "Cell material in which many structures and reactions occur"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A pollen grain or ovule is reproductive, whereas cytoplasm occurs within cells across many tissues.",
+    "1": "Genetic information is encoded in DNA, while cytoplasm is the internal cell material surrounding many organelles.",
+    "2": "Animal cells have no rigid cell wall; cytoplasm lies inside the plasma membrane and is not a shell.",
+    "3": "Cytoplasm includes the fluid and suspended components where many cellular reactions and transport processes occur."
+   },
+   "solution": {
+    "text": "Cytoplasm includes the fluid and suspended components where many cellular reactions and transport processes occur.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A biopsy shows similar cells cooperating to contract and move a limb. What organisational level do they form?",
+   "options": [
+    "A group of unrelated ecosystems",
+    "A group of similar cells performing related functions",
+    "A single molecule carrying hereditary information",
+    "A population containing several species"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Ecosystems combine organisms and physical conditions; they are ecological systems rather than body structures.",
+    "1": "Muscle tissue contains similar cells coordinated for contraction, a shared function within an organism.",
+    "2": "DNA stores hereditary information, but a tissue consists of many organised cells.",
+    "3": "Populations contain members of one species; several species together form a community."
+   },
+   "solution": {
+    "text": "Muscle tissue contains similar cells coordinated for contraction, a shared function within an organism.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "The stomach contains muscle, epithelial, and connective tissues working together. Which organisational level is it?",
+   "options": [
+    "A cell part that makes proteins",
+    "A set of genes on one chromosome",
+    "A collection of organisms from different habitats",
+    "A structure made of tissues working together"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Ribosomes build proteins inside cells; organs are larger anatomical structures composed of several tissues.",
+    "1": "A chromosome carries genes, whereas an organ is a functional structure within a multicellular body.",
+    "2": "Organisms from different habitats describe an ecological collection, not a structure made from coordinated tissues.",
+    "3": "An organ contains different tissues coordinated for particular functions, including the stomach’s role in digestion."
+   },
+   "solution": {
+    "text": "An organ contains different tissues coordinated for particular functions, including the stomach’s role in digestion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A microorganism performs nutrition, respiration, and reproduction without specialised tissues. What does this indicate about its body plan?",
+   "options": [
+    "An organism with no genetic material",
+    "An organism that lives in only one habitat",
+    "An organism consisting of one cell",
+    "An organism that contains only plant tissues"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Living cells contain hereditary material, so absence of DNA does not define a single-celled body plan.",
+    "1": "Habitat range concerns where an organism lives, not how many cells make up its body.",
+    "2": "A unicellular organism carries out its life functions within one cell rather than specialised tissues.",
+    "3": "Unicellular organisms have one cell and therefore do not contain plant tissues made of many cells."
+   },
+   "solution": {
+    "text": "A unicellular organism carries out its life functions within one cell rather than specialised tissues.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A fungus does not walk or photosynthesise, yet it grows and obtains nutrients. Which shared feature identifies it as living?",
+   "options": [
+    "They all have a nervous system",
+    "They all move from place to place",
+    "They all make their own food",
+    "They carry out life processes such as metabolism"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Nervous systems occur in some animals, while fungi and plants lack them but remain alive.",
+    "1": "Locomotion is not universal; plants and fungi remain living despite staying fixed in one place.",
+    "2": "Many organisms obtain food from other sources, so making food independently is not a universal life trait.",
+    "3": "Metabolism includes chemical processes that sustain life and occurs across very different groups of organisms."
+   },
+   "solution": {
+    "text": "Metabolism includes chemical processes that sustain life and occurs across very different groups of organisms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A biologist groups organisms by shared traits and ancestry to compare them systematically. What purpose does this classification serve?",
+   "options": [
+    "Describe only where an organism was found",
+    "Name every individual organism separately",
+    "Replace observation with personal preference",
+    "Organise organisms into groups using shared characteristics"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Location is ecological information, but classification groups organisms by characteristics and evolutionary relationships.",
+    "1": "Naming every individual separately would obscure useful groups; classification organises kinds of organisms instead.",
+    "2": "Scientific classification relies on observable evidence and agreed criteria, not personal preference replacing observation.",
+    "3": "Classification organises organisms using shared characteristics, helping biologists compare relationships and communicate consistently."
+   },
+   "solution": {
+    "text": "Classification organises organisms using shared characteristics, helping biologists compare relationships and communicate consistently.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "Two populations can mate and produce fertile offspring, while a third similar-looking group cannot. Which biological grouping best fits the first two?",
+   "options": [
+    "Any two organisms with the same body size",
+    "A group of organisms able to interbreed and produce fertile offspring",
+    "All organisms living in one particular habitat",
+    "Every organism in a food chain"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Similar body size can occur in unrelated organisms and is not enough to define a species.",
+    "1": "The biological species concept groups organisms that can interbreed naturally and produce fertile offspring.",
+    "2": "A habitat can contain many unrelated species, so shared location alone does not establish a species boundary.",
+    "3": "A food chain links species through feeding relationships; it does not combine them into one species."
+   },
+   "solution": {
+    "text": "The biological species concept groups organisms that can interbreed naturally and produce fertile offspring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "Researchers count all the frogs of one species living in a pond during one season. What ecological unit are they studying?",
+   "options": [
+    "All species and physical factors on Earth",
+    "Members of one species in an area at a given time",
+    "One organism together with its internal organs",
+    "Organisms of different species in a community"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "All species and physical conditions make up a broad ecosystem, not a single-species group in one area.",
+    "1": "A population consists of members of one species occupying a particular area at a particular time.",
+    "2": "One organism’s organs describe its internal organisation, not a group counted in ecological fieldwork.",
+    "3": "Different species together form a community; a population contains members of one species in an area."
+   },
+   "solution": {
+    "text": "A population consists of members of one species occupying a particular area at a particular time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A grassland survey records grasses, insects, birds, and fungi living together. What level includes these interacting species?",
+   "options": [
+    "All non-living features of a habitat",
+    "A single organism and its offspring",
+    "One species living in an area",
+    "Populations of different species living and interacting in an area"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Non-living conditions are abiotic factors, which influence a community but do not constitute it.",
+    "1": "An organism and its offspring remain within one population if they belong to the same species.",
+    "2": "One species in an area is a population; a community includes multiple interacting species’ populations.",
+    "3": "A community comprises populations of different species that live and interact in a shared area."
+   },
+   "solution": {
+    "text": "A community comprises populations of different species that live and interact in a shared area.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A pond study includes fish, algae, water chemistry, sunlight, and their interactions. What system is being studied?",
+   "options": [
+    "A population of one species only",
+    "A climate region without living organisms",
+    "A community of organisms interacting with their physical environment",
+    "A food chain without non-living factors"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A single-species population omits other organisms and abiotic conditions that define a whole ecosystem.",
+    "1": "A region lacking organisms has no biological community, so it cannot be an ecosystem in this sense.",
+    "2": "An ecosystem includes a community together with physical conditions and their interactions.",
+    "3": "Food chains show feeding links, but ecosystems also include abiotic factors and other interactions."
+   },
+   "solution": {
+    "text": "An ecosystem includes a community together with physical conditions and their interactions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A field ecologist notes where a lizard shelters, finds food, and experiences suitable temperatures. What is being described?",
+   "options": [
+    "The complete genetic makeup of an organism",
+    "The place and conditions where an organism lives",
+    "The process by which cells divide",
+    "The role a species performs in a food web"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An organism’s genetic makeup is its genotype; it does not identify the environment it occupies.",
+    "1": "A habitat is the place and set of environmental conditions in which an organism lives.",
+    "2": "Cell division is a biological process, while habitat refers to an organism’s living environment.",
+    "3": "A species’ role and resource use describe its niche, not the place and conditions where it lives."
+   },
+   "solution": {
+    "text": "A habitat is the place and set of environmental conditions in which an organism lives.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A desert plant has a waxy surface that reduces water loss and improves survival. How is this feature best interpreted?",
+   "options": [
+    "A temporary change made by an organism’s decision",
+    "A learned fact passed directly into genes",
+    "A structure that has no effect on survival or reproduction",
+    "A feature that can help an organism survive or reproduce in its environment"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An individual’s deliberate temporary response is not a heritable population trait shaped over generations.",
+    "1": "Learned information is not directly inserted into genes; inherited variation must be present across generations.",
+    "2": "A feature unrelated to survival or reproduction would not explain improved performance in a particular environment.",
+    "3": "Adaptations are inherited features that can improve survival or reproductive success in an organism’s environment."
+   },
+   "solution": {
+    "text": "Adaptations are inherited features that can improve survival or reproductive success in an organism’s environment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A hawk catches and consumes a mouse, gaining food while the mouse dies. Which ecological interaction is shown?",
+   "options": [
+    "An interaction where one organism captures and eats another",
+    "An interaction where both organisms benefit equally",
+    "A relationship where one organism benefits without affecting another",
+    "Competition between members of the same species only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Predation occurs when a predator captures and consumes prey, transferring matter and energy between organisms.",
+    "1": "Mutualism benefits both partners, whereas consumption here benefits the hawk and kills its prey.",
+    "2": "Commensalism benefits one species without significant effect on the other; prey is harmed in predation.",
+    "3": "Competition occurs when organisms seek limited resources, rather than one capturing and eating another."
+   },
+   "solution": {
+    "text": "Predation occurs when a predator captures and consumes prey, transferring matter and energy between organisms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A tapeworm gains nutrients inside a mammal and reduces the host’s health without usually killing it immediately. What interaction is this?",
+   "options": [
+    "An interaction where a parasite benefits while harming its host",
+    "A relationship where neither organism is affected",
+    "A process in which decomposers make sunlight",
+    "An interaction where both organisms benefit"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Parasitism benefits the parasite while imposing costs on its host, often without immediately killing it.",
+    "1": "An unaffected partner characterises commensalism, whereas the host’s health declines in this example.",
+    "2": "Decomposers recycle nutrients from organic matter; no organism produces sunlight through that ecological process.",
+    "3": "Mutualism benefits both partners; the described host instead loses nutrients and experiences harm."
+   },
+   "solution": {
+    "text": "Parasitism benefits the parasite while imposing costs on its host, often without immediately killing it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A pollinator obtains nectar while a flowering plant receives pollen transfer. Which relationship benefits both species?",
+   "options": [
+    "An interaction in which one benefits and the other is harmed",
+    "An interaction in which both participating species benefit",
+    "A competition for exactly the same resource",
+    "A relationship where neither species benefits"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Parasitism benefits one organism at another’s expense, unlike the reciprocal gains from nectar and pollination.",
+    "1": "Mutualism is an interaction where both species benefit, as pollinators gain food and plants gain pollen transfer.",
+    "2": "Competition involves shared limited resources; the plant and pollinator exchange different benefits in this case.",
+    "3": "If neither participant benefits, the interaction is not mutualistic and may instead be neutral or harmful."
+   },
+   "solution": {
+    "text": "Mutualism is an interaction where both species benefit, as pollinators gain food and plants gain pollen transfer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "Small fish shelter among a larger animal’s spines, while the larger animal shows no measurable benefit or harm. What is this interaction?",
+   "options": [
+    "An interaction where one species benefits and the other is not significantly affected",
+    "An interaction where both species are harmed",
+    "A relationship where both species benefit equally",
+    "A process where one predator eats another"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Commensalism benefits one species while the other experiences no significant effect.",
+    "1": "An interaction harming both partners is not commensalism because the larger animal is unaffected here.",
+    "2": "Mutualism requires benefits to both species; the larger animal receives no significant benefit in this example.",
+    "3": "Predation involves one organism consuming another, not shelter use without a measurable effect on the host."
+   },
+   "solution": {
+    "text": "Commensalism benefits one species while the other experiences no significant effect.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "Two plant species grow densely and both have reduced growth because water and light are scarce. Which interaction explains this?",
+   "options": [
+    "A process where organisms exchange genetic material only",
+    "A struggle for limited resources such as food or space",
+    "A relationship where both species receive unlimited resources",
+    "A relationship where one organism always benefits without effect"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Genetic exchange can alter variation, but it does not describe the struggle over scarce light and water.",
+    "1": "Competition occurs when organisms require limited resources such as light, water, food, or space.",
+    "2": "Unlimited resources would reduce competition because neither species would need to contend for them.",
+    "3": "Commensalism benefits one partner without affecting the other; both plants lose growth under resource scarcity."
+   },
+   "solution": {
+    "text": "Competition occurs when organisms require limited resources such as light, water, food, or space.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "In a food chain, an organism uses light energy to build sugars that later feed consumers. What role does it play?",
+   "options": [
+    "An organism that breaks down dead matter only",
+    "An organism that makes organic food from simpler substances",
+    "An organism that receives energy from the Sun directly in all cases",
+    "An organism that eats only other consumers"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Decomposers break down dead matter, recycling nutrients rather than acting as primary food producers.",
+    "1": "Producers build organic molecules from simpler substances, often using light, and form the base of many food chains.",
+    "2": "Some producers use chemical energy instead of sunlight, so direct solar capture is not universal.",
+    "3": "Consumers obtain organic food by eating organisms; they do not produce it from simpler substances."
+   },
+   "solution": {
+    "text": "Producers build organic molecules from simpler substances, often using light, and form the base of many food chains.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "After leaves fall, fungi and bacteria break them into simpler materials that return to the soil. What role do these organisms perform?",
+   "options": [
+    "Breaking down dead organic matter and recycling materials",
+    "Preventing all nutrient movement in soil",
+    "Hunting only the largest consumers",
+    "Producing sunlight for plants"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Decomposers digest dead material and release nutrients that can be reused by organisms and plants.",
+    "1": "Nutrient recycling moves materials through ecosystems rather than stopping their movement through soil.",
+    "2": "Predators hunt prey, while decomposers act mainly on dead organisms and organic remains.",
+    "3": "Sunlight comes from the Sun; decomposers obtain energy by breaking down organic matter."
+   },
+   "solution": {
+    "text": "Decomposers digest dead material and release nutrients that can be reused by organisms and plants.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A grassland mouse eats seeds and insects, while several predators also eat the mouse. How can these links be represented together?",
+   "options": [
+    "A diagram of cell organelles in a plant",
+    "A map showing one species’ range only",
+    "A single linear feeding sequence only",
+    "A network of interconnected feeding relationships"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An organelle diagram shows cell structure and cannot represent who eats whom in an ecosystem.",
+    "1": "A range map shows where a species occurs, but it does not display feeding interactions.",
+    "2": "A food chain traces one route of energy flow, while webs combine many overlapping feeding links.",
+    "3": "A food web connects multiple feeding relationships, showing that organisms may have several food sources and predators."
+   },
+   "solution": {
+    "text": "A food web connects multiple feeding relationships, showing that organisms may have several food sources and predators.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "Only a fraction of the energy in plants becomes new herbivore biomass. What accounts for much of the difference?",
+   "options": [
+    "Energy is created anew at every feeding step",
+    "Organisms use and lose some energy through life processes",
+    "All consumed energy becomes new body tissue",
+    "Producers contain no stored chemical energy"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Energy is transformed and transferred, not newly created at each feeding step, consistent with conservation laws.",
+    "1": "Respiration, movement, heat loss, and uneaten material leave less energy available to the next trophic level.",
+    "2": "Organisms use food energy for metabolism and movement, so only part becomes new tissue.",
+    "3": "Producers store chemical energy in organic molecules made through photosynthesis or chemosynthesis."
+   },
+   "solution": {
+    "text": "Respiration, movement, heat loss, and uneaten material leave less energy available to the next trophic level.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "During cell division, a long DNA molecule is packaged so genes can be copied and separated reliably. What structure is this?",
+   "options": [
+    "A cell organelle that produces glucose",
+    "A habitat occupied by one population",
+    "A protein that always forms a cell wall",
+    "A DNA-containing structure that carries genes"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Chloroplasts make sugars in photosynthetic cells; they are organelles rather than DNA packages.",
+    "1": "A habitat is an environment occupied by organisms, not a structure inside a dividing cell.",
+    "2": "Cell walls contain structural materials such as cellulose, while chromosomes package genetic information.",
+    "3": "Chromosomes are DNA-containing structures with associated proteins that carry many genes."
+   },
+   "solution": {
+    "text": "Chromosomes are DNA-containing structures with associated proteins that carry many genes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A DNA segment influences a heritable characteristic by coding for a functional product. What is that segment called?",
+   "options": [
+    "A DNA sequence associated with a functional product or inherited trait",
+    "A group of unrelated individuals",
+    "A type of cell membrane lipid",
+    "A complete organism’s entire habitat"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A gene is a DNA sequence associated with producing a functional RNA or protein and influencing traits.",
+    "1": "A collection of unrelated organisms does not describe a gene, which is a molecular segment of DNA.",
+    "2": "Membrane lipids help form cell boundaries, whereas genes are DNA sequences carrying hereditary information.",
+    "3": "A habitat describes where an organism lives; it is not a DNA sequence inherited by offspring."
+   },
+   "solution": {
+    "text": "A gene is a DNA sequence associated with producing a functional RNA or protein and influencing traits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A researcher examines a eukaryotic cell and traces inherited traits to DNA packaged in chromosomes. Where are most of those genes found?",
+   "options": [
+    "Only in the cell wall",
+    "On chromosomes in the nucleus, with some DNA also in organelles",
+    "Inside the Golgi apparatus exclusively",
+    "Only in the cytoplasm of every cell"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cell walls are outside the plasma membrane and do not contain the chromosomes that carry most nuclear genes.",
+    "1": "Most genes occur on chromosomes in the nucleus, although mitochondria and chloroplasts also contain some DNA.",
+    "2": "The Golgi apparatus modifies and sorts products; it is not the exclusive storage site for genes.",
+    "3": "Most eukaryotic genes are nuclear, so they are not located only in cytoplasm."
+   },
+   "solution": {
+    "text": "Most genes occur on chromosomes in the nucleus, although mitochondria and chloroplasts also contain some DNA.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "Two versions of a gene produce different flower colours in a plant population. What are the versions called?",
+   "options": [
+    "A type of cell division",
+    "A complete chromosome pair",
+    "One of the alternative forms of a gene",
+    "A physical feature of a habitat"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Cell division distributes genetic material, but an allele is a gene variant rather than a process.",
+    "1": "A chromosome pair carries many genes; an allele is one version at a particular gene locus.",
+    "2": "Alleles are alternative forms of a gene that may contribute to different trait outcomes.",
+    "3": "A habitat feature is environmental, whereas alleles are inherited variants in DNA."
+   },
+   "solution": {
+    "text": "Alleles are alternative forms of a gene that may contribute to different trait outcomes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A plant carries two alleles for seed shape, one inherited from each parent. What term describes this genetic combination?",
+   "options": [
+    "The environment in which an organism lives",
+    "The number of populations in a community",
+    "The observable appearance of an organism only",
+    "The genetic constitution or allele combination of an organism"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An organism’s habitat is environmental context and is not its allele combination.",
+    "1": "Population counts describe ecological organisation, whereas genotype concerns inherited information within an organism.",
+    "2": "Observable traits are phenotype; genotype describes the inherited genetic combination that can influence them.",
+    "3": "Genotype refers to an organism’s genetic constitution, including the alleles present at relevant loci."
+   },
+   "solution": {
+    "text": "Genotype refers to an organism’s genetic constitution, including the alleles present at relevant loci.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "Identical-twin plants have the same alleles but differ in height after growing under different light levels. What is height here?",
+   "options": [
+    "Observable characteristics shaped by genes and environment",
+    "The entire sequence of an organism’s DNA only",
+    "A pair of alleles with no visible effects",
+    "The set of habitats occupied by a species"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Phenotype means observable characteristics, which can reflect both inherited alleles and growing conditions.",
+    "1": "DNA sequence is part of genotype; phenotype includes characteristics expressed through genes and environment.",
+    "2": "An allele pair is a genotype description, not the expressed height measured in the plants.",
+    "3": "Species habitat range is an ecological property rather than an individual’s observable trait."
+   },
+   "solution": {
+    "text": "Phenotype means observable characteristics, which can reflect both inherited alleles and growing conditions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "At one gene locus, a diploid plant inherits the same allele from both parents. How is its genotype described?",
+   "options": [
+    "Having two different alleles at that gene locus",
+    "Having no chromosome in a cell",
+    "Having two identical alleles at that gene locus",
+    "Having two different species in a population"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Two different alleles at a locus define heterozygosity, rather than the matching copies described here.",
+    "1": "A diploid genotype normally has chromosomes; absence of a chromosome is unrelated to homozygosity.",
+    "2": "Homozygous means both alleles at a gene locus are the same in a diploid organism.",
+    "3": "Species diversity describes a community, while homozygosity compares alleles at one organism’s gene locus."
+   },
+   "solution": {
+    "text": "Homozygous means both alleles at a gene locus are the same in a diploid organism.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A diploid organism has allele A from one parent and allele a from the other at one locus. What is its status there?",
+   "options": [
+    "Having no genes on a chromosome",
+    "Having only one cell in an organism",
+    "Having two identical alleles at that gene locus",
+    "Having two different alleles at that gene locus"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Genes are DNA sequences on chromosomes; heterozygosity does not mean a chromosome lacks genes.",
+    "1": "Cell number describes body organisation and says nothing about whether alleles at a locus match.",
+    "2": "Two identical alleles make a locus homozygous, while the stated A and a versions differ.",
+    "3": "Heterozygous describes having two different alleles at a gene locus in a diploid organism."
+   },
+   "solution": {
+    "text": "Heterozygous describes having two different alleles at a gene locus in a diploid organism.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A heterozygous pea plant shows the tall trait because allele T masks t. Which allele is dominant in this cross?",
+   "options": [
+    "An allele expressed in a heterozygote for the trait considered",
+    "An allele that is always more common",
+    "An allele that cannot be inherited",
+    "An allele found only in every population member"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "In simple Mendelian cases, a dominant allele affects the trait phenotype when paired with a different allele.",
+    "1": "Dominant does not mean common: a dominant allele may be rare in a population.",
+    "2": "Alleles are inherited from parents; inability to be inherited contradicts their role in heredity.",
+    "3": "An allele need not occur in every population member; dominance concerns expression in heterozygotes."
+   },
+   "solution": {
+    "text": "In simple Mendelian cases, a dominant allele affects the trait phenotype when paired with a different allele.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A human germ cell completes meiosis before gamete formation. What chromosome state do the resulting cells usually have?",
+   "options": [
+    "Identical body cells are made for growth",
+    "All chromosomes are removed from the cell",
+    "Haploid cells with half the chromosome number are produced",
+    "Diploid cells with twice the chromosome number are produced"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Mitosis makes genetically similar body cells for growth; meiosis reduces chromosome number and reshuffles alleles.",
+    "1": "Meiosis separates chromosome sets but retains one copy of each chromosome in haploid products.",
+    "2": "Meiosis usually produces haploid gametes with one chromosome set, half the diploid number.",
+    "3": "Meiosis halves chromosome number; diploid somatic cells are restored after fertilisation, not produced as gametes."
+   },
+   "solution": {
+    "text": "Meiosis usually produces haploid gametes with one chromosome set, half the diploid number.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A damaged patch of skin is replaced by cells that retain the tissue’s chromosome number. Which division supports this repair?",
+   "options": [
+    "Mixing alleles between two individuals",
+    "Growth and replacement of cells",
+    "Changing an organism’s habitat",
+    "Production of gametes with half the chromosome number only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Allele mixing through fertilisation and recombination is associated with sexual reproduction, not mitotic repair.",
+    "1": "Mitosis produces daughter cells that support growth and replace damaged or worn-out cells.",
+    "2": "Habitat changes are ecological events, whereas mitosis is cell division within an organism.",
+    "3": "Meiosis forms haploid gametes; mitosis generally maintains chromosome number during growth and tissue repair."
+   },
+   "solution": {
+    "text": "Mitosis produces daughter cells that support growth and replace damaged or worn-out cells.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A sperm cell and an egg cell combine their genetic material, beginning development of a new individual. What event occurred?",
+   "options": [
+    "Movement of pollen to a stigma only",
+    "Breakdown of an organism by decomposers",
+    "Fusion of gametes to form a zygote",
+    "Division of one body cell into two identical cells"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Pollination moves pollen to a stigma, but fertilisation involves fusion of gamete nuclei.",
+    "1": "Decomposition recycles dead material and is unrelated to the union of reproductive cells.",
+    "2": "Fertilisation is gamete fusion that forms a zygote and combines parental genetic material.",
+    "3": "Mitosis divides one cell into daughter cells; fertilisation combines gametes from two parents."
+   },
+   "solution": {
+    "text": "Fertilisation is gamete fusion that forms a zygote and combines parental genetic material.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "After fertilisation, the sperm and egg nuclei unite before the first cell division. What is the resulting cell called?",
+   "options": [
+    "An allele found in a chromosome",
+    "The cell formed after the fusion of gametes",
+    "A group of cells forming a tissue",
+    "A mature unfertilised egg in every organism"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An allele is a gene variant carried on a chromosome, not the whole fertilised cell.",
+    "1": "A zygote is the first cell formed by gamete fusion and contains genetic material from both parents.",
+    "2": "A tissue contains many organised cells, while a zygote is one newly formed cell.",
+    "3": "An unfertilised egg is a gamete; a zygote forms only after fertilisation occurs."
+   },
+   "solution": {
+    "text": "A zygote is the first cell formed by gamete fusion and contains genetic material from both parents.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A child and parent share an inherited blood-group characteristic. Which biological process accounts for this resemblance?",
+   "options": [
+    "Transmission of biological characteristics from parents to offspring",
+    "Acquisition of every learned behaviour by genes",
+    "Changes in weather across a habitat",
+    "Movement of organisms between communities"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Heredity is the transmission of biological characteristics from parents to their offspring through genetic information.",
+    "1": "Learned behaviours are not all encoded in genes, though some behaviour tendencies can have inherited influences.",
+    "2": "Weather varies with atmospheric conditions and does not transmit biological traits from parents to offspring.",
+    "3": "Migration changes where organisms live; heredity concerns the passage of traits between generations."
+   },
+   "solution": {
+    "text": "Heredity is the transmission of biological characteristics from parents to their offspring through genetic information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A DNA sequence in a cell is altered, creating a variant that may be inherited. What kind of event occurred?",
+   "options": [
+    "A temporary change in body position",
+    "A normal pairing of identical cells",
+    "A change in genetic material",
+    "A transfer of energy between trophic levels"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A temporary posture change does not alter DNA and is not a genetic mutation.",
+    "1": "Cell pairing is not the definition of mutation; mutations involve changes to hereditary material.",
+    "2": "A mutation is a change in DNA sequence or other genetic material that can create new variation.",
+    "3": "Trophic energy transfer is an ecosystem process, unrelated to changes in genetic material."
+   },
+   "solution": {
+    "text": "A mutation is a change in DNA sequence or other genetic material that can create new variation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "Siblings receive different combinations of parental chromosomes, and new DNA changes sometimes occur. What explains their genetic differences?",
+   "options": [
+    "Mutation and recombination can produce different allele combinations",
+    "Natural selection removes all genetic differences immediately",
+    "The environment always creates the same genotype",
+    "Every offspring receives identical DNA from both parents"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Mutation introduces new variants, while recombination and chromosome assortment create different allele combinations.",
+    "1": "Selection changes allele frequencies over generations and does not instantly erase every genetic difference.",
+    "2": "Environmental conditions can affect phenotype, but they do not always create the same genotype.",
+    "3": "Sexual offspring inherit distinct allele combinations rather than identical copies of both parents’ entire DNA."
+   },
+   "solution": {
+    "text": "Mutation introduces new variants, while recombination and chromosome assortment create different allele combinations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "In a dry year, birds with deeper beaks leave more offspring because they crack hard seeds more effectively. What process is illustrated?",
+   "options": [
+    "A deliberate breeding programme by a farmer",
+    "Differences in survival and reproduction linked to heritable variation",
+    "A sudden change in an individual’s needs",
+    "An organism choosing useful genes during its lifetime"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Farmer-directed breeding is artificial selection, while natural selection arises through environmental differences in success.",
+    "1": "Natural selection occurs when heritable differences affect survival or reproduction, changing trait frequencies across generations.",
+    "2": "A changing need alone cannot alter inherited population traits without differential reproduction across generations.",
+    "3": "Individuals do not choose their genes; selection acts on existing heritable variation and reproductive outcomes."
+   },
+   "solution": {
+    "text": "Natural selection occurs when heritable differences affect survival or reproduction, changing trait frequencies across generations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "Over many generations, a beetle population’s inherited colour variants shift in frequency. What biological process does this describe?",
+   "options": [
+    "A change in an ecosystem’s weather over one day",
+    "A single organism changing its body by intention",
+    "Daily movement of organisms within a habitat",
+    "Change in heritable characteristics of populations across generations"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Short-term weather shifts are abiotic changes, not evolutionary changes in inherited traits.",
+    "1": "Intentional body changes in one individual do not constitute population-level inherited change across generations.",
+    "2": "Daily movement is behaviour within an individual’s lifetime and does not itself show inherited population change.",
+    "3": "Evolution is change in heritable characteristics of populations across generations, often measured through allele frequencies."
+   },
+   "solution": {
+    "text": "Evolution is change in heritable characteristics of populations across generations, often measured through allele frequencies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A heritable colour variant helps some insects avoid predators, and those insects leave more offspring. What may happen to the variant?",
+   "options": [
+    "Traits acquired during life always pass to offspring",
+    "All individuals change equally when they need to",
+    "Evolution has a fixed goal for every species",
+    "Heritable variations linked to reproductive success can become more common"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Acquired traits are not automatically inherited; Darwinian selection acts on heritable variation among organisms.",
+    "1": "Need does not make every individual change equally; selection depends on inherited differences in reproductive success.",
+    "2": "Evolution has no predetermined goal; environmental conditions influence which heritable variants become more common.",
+    "3": "A heritable variant associated with greater reproductive success can increase in frequency over generations."
+   },
+   "solution": {
+    "text": "A heritable variant associated with greater reproductive success can increase in frequency over generations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "An athlete develops larger muscles through training, but the change does not alter offspring DNA. Why is this not enough to explain evolution?",
+   "options": [
+    "All inherited traits are caused only by learning",
+    "Organisms never change their behaviour during life",
+    "Changes acquired during life are not necessarily passed through genes",
+    "Natural selection requires organisms to stop reproducing"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Traits arise from genes and environment; learning does not cause every inherited characteristic.",
+    "1": "Organisms can change behaviour and physiology during life, but that observation alone does not establish inheritance.",
+    "2": "Acquired changes are not necessarily encoded in genes passed to offspring, so inheritance needs heritable variation.",
+    "3": "Natural selection requires differential reproduction, not a complete halt to reproduction."
+   },
+   "solution": {
+    "text": "Acquired changes are not necessarily encoded in genes passed to offspring, so inheritance needs heritable variation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A sequence of dated rock layers contains changing forms of an organism across geological time. What can fossils help researchers infer?",
+   "options": [
+    "It proves every extinct organism had identical descendants",
+    "It provides evidence of past life and change through time",
+    "It shows an organism’s complete DNA in all cases",
+    "It identifies the exact behaviour of every ancient species"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Descendants vary, and many lineages end; fossil evidence does not show identical descendants for every extinct species.",
+    "1": "Fossils preserve evidence of past organisms and help reveal biological change through geological time.",
+    "2": "Most fossils do not preserve complete DNA, so anatomy and context often provide the available evidence.",
+    "3": "Fossils rarely reveal every behaviour; researchers infer past life cautiously from preserved structures and context."
+   },
+   "solution": {
+    "text": "Fossils preserve evidence of past organisms and help reveal biological change through geological time.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "A reserve protects many species, genetic variants within populations, and several habitat types. What broad property is being conserved?",
+   "options": [
+    "The variety of life at genetic, species, and ecosystem levels",
+    "The amount of rainfall in a habitat",
+    "The total energy stored in one food chain",
+    "The number of cells inside one organism"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Biodiversity includes variation within genes, among species, and across ecosystems.",
+    "1": "Rainfall is an abiotic condition that affects habitats but is not itself biodiversity.",
+    "2": "Food-chain energy measures ecosystem functioning, not the variety of genetic, species, and ecosystem life.",
+    "3": "Cell count describes one organism’s structure, while biodiversity concerns variation among life at broader levels."
+   },
+   "solution": {
+    "text": "Biodiversity includes variation within genes, among species, and across ecosystems.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A sudden temperature drop changes which organisms can survive in a pond, even though no species is added. What kind of factor changed?",
+   "options": [
+    "A parasite living on a host",
+    "A predator feeding on prey",
+    "A non-living environmental condition such as temperature",
+    "A plant producing seeds"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A parasite and host are organisms involved in a biotic relationship rather than abiotic conditions.",
+    "1": "Predation is a biotic interaction between living organisms, not a physical environmental condition.",
+    "2": "Temperature is non-living and can influence survival, making it an abiotic habitat factor.",
+    "3": "A seed-producing plant is living, so it is a biotic component of the habitat."
+   },
+   "solution": {
+    "text": "Temperature is non-living and can influence survival, making it an abiotic habitat factor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A field team records a food shortage caused by several herbivores eating the same plants. Which observation is biotic?",
+   "options": [
+    "The soil temperature",
+    "The pH of pond water",
+    "The amount of sunlight",
+    "Competition among organisms for food"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Soil temperature is physical and non-living, making it another abiotic environmental condition.",
+    "1": "Water pH is a chemical condition of the environment and is classified as abiotic.",
+    "2": "Sunlight is a non-living energy input, so it is an abiotic factor.",
+    "3": "Competition among organisms is a living interaction and therefore counts as a biotic factor."
+   },
+   "solution": {
+    "text": "Competition among organisms is a living interaction and therefore counts as a biotic factor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A fish completes feeding, sheltering, and breeding within a lake. What kind of habitat supports these activities?",
+   "options": [
+    "A habitat in which water is the main living environment",
+    "A dry region without living organisms",
+    "A habitat found only inside a host organism",
+    "A place used only during migration"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Aquatic habitats are water-based environments such as lakes, rivers, wetlands, and oceans.",
+    "1": "A dry region without organisms is not a water-based habitat supporting the fish’s life cycle.",
+    "2": "A host’s interior is an internal habitat, but it is not specifically an aquatic environment.",
+    "3": "Migration describes seasonal movement; aquatic refers to the kind of environment where organisms live."
+   },
+   "solution": {
+    "text": "Aquatic habitats are water-based environments such as lakes, rivers, wetlands, and oceans.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "Removing an insect pollinator reduces seed production in a plant, which then affects animals that eat its fruit. Why did the effects spread?",
+   "options": [
+    "They affect one another through feeding and other interactions",
+    "Each species lives without affecting any other",
+    "Organisms do not respond to physical conditions",
+    "All resources are unlimited in every habitat"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pollination and feeding links connect organisms, so a change in one population can affect others.",
+    "1": "Species can affect one another through food, shelter, pollination, competition, and other ecological links.",
+    "2": "Organisms respond to temperature, water, and other conditions, linking biotic and abiotic components.",
+    "3": "Resources are often limited, and their availability can shape relationships among organisms in a habitat."
+   },
+   "solution": {
+    "text": "Pollination and feeding links connect organisms, so a change in one population can affect others.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A population produces new individuals that can continue its lineage after older members die. Which life process makes this possible?",
+   "options": [
+    "A process that only increases an organism’s body size",
+    "A form of competition between populations",
+    "The biological process by which organisms produce offspring",
+    "A method for classifying ecosystems"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Growth increases an individual’s size, while reproduction generates offspring that continue a lineage.",
+    "1": "Competition concerns access to limited resources, not the production of new organisms.",
+    "2": "Reproduction is the biological process by which organisms produce offspring, sexually or asexually.",
+    "3": "Classification groups ecosystems or organisms; it does not create offspring for a population."
+   },
+   "solution": {
+    "text": "Reproduction is the biological process by which organisms produce offspring, sexually or asexually.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A bacterium divides and produces two descendants without joining with another cell. What reproductive mode is shown?",
+   "options": [
+    "Production of offspring from one parent without gamete fusion",
+    "A process that always involves two parents",
+    "The transfer of pollen between flowers only",
+    "Production of offspring through fusion of gametes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Asexual reproduction produces offspring from one parent without fusion of gametes.",
+    "1": "Asexual reproduction can occur from one parent and does not require two parents.",
+    "2": "Pollen transfer is pollination in flowering plants and precedes sexual reproduction there.",
+    "3": "Gamete fusion defines sexual reproduction, whereas the bacterium divides without gametes joining."
+   },
+   "solution": {
+    "text": "Asexual reproduction produces offspring from one parent without fusion of gametes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "Offspring from two parents show varied traits, so some may cope better if conditions change. What advantage can sexual reproduction provide?",
+   "options": [
+    "It guarantees every offspring survives",
+    "It always produces offspring faster than asexual reproduction",
+    "It can generate genetic variation among offspring",
+    "It removes all harmful alleles from a population"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Variation can improve population resilience, but it cannot guarantee survival for every offspring.",
+    "1": "Sexual reproduction may require more time and partners, so it is not always faster than asexual reproduction.",
+    "2": "Combining parental alleles and recombination can increase genetic variation among sexual offspring.",
+    "3": "Sexual reproduction reshuffles alleles; it does not automatically remove every harmful variant from populations."
+   },
+   "solution": {
+    "text": "Combining parental alleles and recombination can increase genetic variation among sexual offspring.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A bee carries pollen from a flower’s anther to another flower’s receptive surface. Which process has occurred?",
+   "options": [
+    "Fusion of sperm and egg in the ovary",
+    "Absorption of minerals by the roots",
+    "Transfer of pollen from anther to stigma",
+    "Movement of seeds from fruit to soil"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Gamete fusion is fertilisation, which follows pollination rather than describing pollen transfer itself.",
+    "1": "Roots absorb water and minerals from soil, unrelated to pollen movement between floral structures.",
+    "2": "Pollination transfers pollen from an anther to a stigma, enabling later fertilisation in flowering plants.",
+    "3": "Seed dispersal moves seeds away from the parent plant and occurs after fertilisation and development."
+   },
+   "solution": {
+    "text": "Pollination transfers pollen from an anther to a stigma, enabling later fertilisation in flowering plants.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "Pollen grains land on the sticky tip of a flower’s carpel before growing toward the ovary. Which structure received them?",
+   "options": [
+    "It receives pollen during pollination",
+    "It stores all food for the embryo",
+    "It produces roots for the plant",
+    "It forms the plant’s vascular tissue"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The stigma is the receptive surface that catches pollen during pollination.",
+    "1": "Seeds store food for embryos; the stigma instead receives pollen on the carpel.",
+    "2": "Roots arise from root meristems, while the stigma is part of the flower’s female reproductive structure.",
+    "3": "Vascular tissues transport water and sugars through plants, whereas the stigma participates in reproduction."
+   },
+   "solution": {
+    "text": "The stigma is the receptive surface that catches pollen during pollination.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "After a volcanic eruption, lichens colonise bare rock, followed over time by grasses and shrubs. What process is occurring?",
+   "options": [
+    "The daily movement of animals to feed",
+    "A gradual change in a community’s composition over time",
+    "A sudden change in an individual’s genotype",
+    "The transfer of pollen between two plants"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Daily foraging is animal behaviour and does not explain gradual replacement of community members.",
+    "1": "Ecological succession is gradual change in community composition as species colonise and alter environments.",
+    "2": "A mutation changes genetic material in an individual, whereas succession tracks community changes over time.",
+    "3": "Pollen transfer is a reproductive event, not a sequence of ecological community changes."
+   },
+   "solution": {
+    "text": "Ecological succession is gradual change in community composition as species colonise and alter environments.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "A deer population levels off as food and shelter become limiting in its forest. What ecological quantity does this stable limit represent?",
+   "options": [
+    "The amount of food one organism consumes in a day",
+    "The number of species that can ever evolve",
+    "The population size an environment can support under given conditions",
+    "The total number of cells in a population"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An individual’s daily food intake is a rate of consumption, not a population-level ecological limit.",
+    "1": "Species evolution has no fixed maximum count; carrying capacity concerns populations supported by a particular environment.",
+    "2": "Carrying capacity estimates the population size an environment can sustain under current conditions and resources.",
+    "3": "Cell number is a biological count, while carrying capacity estimates supportable individuals in an environment."
+   },
+   "solution": {
+    "text": "Carrying capacity estimates the population size an environment can sustain under current conditions and resources.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Describe the relationship between cells, tissues, organs, and organ systems in a multicellular organism.",
+   "marks": 10,
+   "rubric": "Cells are the basic structural and functional units of life. Similar cells can work together as a tissue. Different tissues combine to form an organ with particular functions. Organs coordinate within organ systems, and organ systems work together to support the whole organism. This organisation allows specialised tasks while keeping the organism’s activities connected.",
+   "solution": {
+    "text": "Cells are the basic structural and functional units of life. Similar cells can work together as a tissue. Different tissues combine to form an organ with particular functions. Organs coordinate within organ systems, and organ systems work together to support the whole organism. This organisation allows specialised tasks while keeping the organism’s activities connected.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Explain how genes, alleles, genotype, and phenotype are related.",
+   "marks": 10,
+   "rubric": "A gene is a DNA sequence associated with a functional product or inherited characteristic. Alleles are alternative forms of a gene. An organism’s genotype describes its allele combination, while its phenotype describes observable characteristics. Phenotype can reflect both genotype and environmental influences. Inheritance passes genetic information from parents to offspring, but offspring may receive different allele combinations.",
+   "solution": {
+    "text": "A gene is a DNA sequence associated with a functional product or inherited characteristic. Alleles are alternative forms of a gene. An organism’s genotype describes its allele combination, while its phenotype describes observable characteristics. Phenotype can reflect both genotype and environmental influences. Inheritance passes genetic information from parents to offspring, but offspring may receive different allele combinations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Compare mitosis and meiosis by purpose and outcome.",
+   "marks": 10,
+   "rubric": "Mitosis commonly produces genetically similar body cells used in growth and cell replacement. It generally maintains the chromosome number of the parent cell. Meiosis produces haploid cells used in sexual reproduction and reduces chromosome number by half. It can contribute to genetic variation through processes that create different allele combinations. The two processes therefore have different roles in organisms.",
+   "solution": {
+    "text": "Mitosis commonly produces genetically similar body cells used in growth and cell replacement. It generally maintains the chromosome number of the parent cell. Meiosis produces haploid cells used in sexual reproduction and reduces chromosome number by half. It can contribute to genetic variation through processes that create different allele combinations. The two processes therefore have different roles in organisms.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Explain natural selection and how it can change a population over generations.",
+   "marks": 10,
+   "rubric": "Individuals in a population may have heritable variations. If some variations are associated with greater survival or reproductive success in a particular environment, individuals carrying them may leave more offspring. Over generations, the associated alleles can become more common. Natural selection acts on variation already present or arising through genetic processes; it does not require individuals to develop traits simply because they need them.",
+   "solution": {
+    "text": "Individuals in a population may have heritable variations. If some variations are associated with greater survival or reproductive success in a particular environment, individuals carrying them may leave more offspring. Over generations, the associated alleles can become more common. Natural selection acts on variation already present or arising through genetic processes; it does not require individuals to develop traits simply because they need them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Compare mutualism, commensalism, and parasitism with a description of who benefits.",
+   "marks": 10,
+   "rubric": "In mutualism, both participating species benefit. In commensalism, one species benefits while the other is not significantly affected. In parasitism, the parasite benefits while the host is harmed. These terms describe ecological interactions and should be applied to the relationship being examined. The effects can depend on the organisms and conditions involved.",
+   "solution": {
+    "text": "In mutualism, both participating species benefit. In commensalism, one species benefits while the other is not significantly affected. In parasitism, the parasite benefits while the host is harmed. These terms describe ecological interactions and should be applied to the relationship being examined. The effects can depend on the organisms and conditions involved.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "bio-101-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "Explain how biotic and abiotic factors can affect organisms in a habitat.",
+   "marks": 10,
+   "rubric": "Biotic factors are living influences such as predators, competitors, food organisms, and parasites. Abiotic factors are non-living conditions such as light, water, temperature, and soil properties. Both can affect where organisms survive and reproduce. For example, water availability can limit plant growth, while competition can affect access to space or nutrients. Organisms also interact with and sometimes change their surroundings.",
+   "solution": {
+    "text": "Biotic factors are living influences such as predators, competitors, food organisms, and parasites. Abiotic factors are non-living conditions such as light, water, temperature, and soil properties. Both can affect where organisms survive and reproduce. For example, water availability can limit plant growth, while competition can affect access to space or nutrients. Organisms also interact with and sometimes change their surroundings.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1413 @@
+{
+ "courseCode": "AUE-CSC 104",
+ "questions": [
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "When a program runs, one component fetches instructions, executes operations, and coordinates processing. Which component performs these core tasks?",
+   "options": [
+    "A network cable connector",
+    "The component that executes instructions and controls processing",
+    "A permanent storage medium for files",
+    "A device that displays output"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A network connector links devices and carries signals rather than executing instructions.",
+    "1": "The CPU executes instructions and coordinates processing across a computer’s components.",
+    "2": "Persistent storage keeps files when power is off, while the CPU performs active computation.",
+    "3": "A monitor or display presents output but does not execute program instructions."
+   },
+   "solution": {
+    "text": "The CPU executes instructions and coordinates processing across a computer’s components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A processor adds two register values and compares them for equality. Which internal component carries out these operations?",
+   "options": [
+    "A device that stores files permanently",
+    "A circuit that displays images only",
+    "The CPU component that performs arithmetic and logical operations",
+    "A module that supplies electrical power"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Permanent storage retains files, whereas arithmetic and comparison happen inside processor execution hardware.",
+    "1": "A graphics circuit renders images and does not perform the processor’s general arithmetic operations.",
+    "2": "The arithmetic logic unit performs arithmetic calculations and logical comparisons within the CPU.",
+    "3": "A power supply provides electrical energy but does not evaluate operands."
+   },
+   "solution": {
+    "text": "The arithmetic logic unit performs arithmetic calculations and logical comparisons within the CPU.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "During an instruction cycle, signals tell registers when to load and the ALU which operation to perform. Which CPU component directs this sequence?",
+   "options": [
+    "A unit that prints documents",
+    "A memory chip that stores user files",
+    "A port used to connect a keyboard",
+    "The CPU component that directs instruction execution and data movement"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A printer produces hard-copy output and does not control the CPU’s instruction cycle.",
+    "1": "Storage chips preserve files, but they do not sequence processor operations through control signals.",
+    "2": "A keyboard port receives input and does not coordinate execution inside the CPU.",
+    "3": "The control unit directs instruction execution and data movement by issuing control signals."
+   },
+   "solution": {
+    "text": "The control unit directs instruction execution and data movement by issuing control signals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A processor needs to hold an operand briefly while the ALU works on it. Where can this value be stored for fastest access?",
+   "options": [
+    "A small, fast storage location inside the processor",
+    "A cable carrying network traffic",
+    "A removable storage device",
+    "A graphics display technology"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Registers are small, fast storage locations inside a processor for values and control information.",
+    "1": "Network cables carry communication signals and cannot serve as CPU operand storage.",
+    "2": "Removable drives provide persistent storage and are much slower than internal processor registers.",
+    "3": "Display technologies present images and do not hold temporary values for processor operations."
+   },
+   "solution": {
+    "text": "Registers are small, fast storage locations inside a processor for values and control information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "After one instruction completes, the processor must know where to fetch the next one. Which register tracks that location?",
+   "options": [
+    "A register that indicates the address of the next instruction to fetch",
+    "A register that stores the last printed character",
+    "A counter measuring fan rotation",
+    "A memory region holding only pictures"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The program counter holds the address of the next instruction to fetch, subject to control-flow changes.",
+    "1": "A print buffer may hold characters, but it does not track instruction addresses.",
+    "2": "Fan speed is monitored by hardware sensors and is unrelated to program sequencing.",
+    "3": "Picture storage contains data, whereas the program counter identifies the next instruction location."
+   },
+   "solution": {
+    "text": "The program counter holds the address of the next instruction to fetch, subject to control-flow changes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "An instruction has been fetched and is being decoded before execution. Which register holds its current encoded contents?",
+   "options": [
+    "A register holding the instruction currently being processed",
+    "A memory address for the first file",
+    "A disk area storing the operating system permanently",
+    "A keyboard buffer containing typed words"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The instruction register contains the instruction currently being processed by the CPU.",
+    "1": "A file address locates stored data and is not necessarily the instruction being decoded.",
+    "2": "A disk stores software persistently, while the instruction register holds an instruction during processing.",
+    "3": "A keyboard buffer holds user input rather than the fetched machine instruction."
+   },
+   "solution": {
+    "text": "The instruction register contains the instruction currently being processed by the CPU.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "Digital components change state in step with repeating electrical pulses. What signal coordinates this timing?",
+   "options": [
+    "A timing signal used to coordinate operations in digital circuits",
+    "A measure of storage capacity in bytes",
+    "A way to cool the processor",
+    "A type of file permission"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A clock signal provides recurring timing pulses that coordinate operations in digital circuits.",
+    "1": "Bytes measure storage capacity; they do not synchronise state changes in digital circuits.",
+    "2": "Cooling removes heat, while the clock signal coordinates when circuit operations occur.",
+    "3": "File permissions govern access rights and do not set circuit timing."
+   },
+   "solution": {
+    "text": "A clock signal provides recurring timing pulses that coordinate operations in digital circuits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "Two processors run at 2 GHz and 3 GHz. What rate is this specification comparing?",
+   "options": [
+    "A rate describing clock cycles per unit time",
+    "The amount of memory installed",
+    "The maximum monitor brightness",
+    "The number of files on a disk"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Clock speed states the number of clock cycles per unit time, commonly in hertz.",
+    "1": "Memory capacity measures how much data can be held, not how frequently timing cycles occur.",
+    "2": "Monitor brightness is a display property, unrelated to the CPU’s timing frequency.",
+    "3": "File count reflects disk contents and does not measure processor timing."
+   },
+   "solution": {
+    "text": "Clock speed states the number of clock cycles per unit time, commonly in hertz.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A system board provides sockets and pathways that connect the CPU, memory, and expansion devices. What component is this?",
+   "options": [
+    "A portable drive used to back up files",
+    "A cooling fan attached to the case",
+    "A processor instruction set",
+    "The main circuit board connecting system components"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A portable drive stores backups externally and does not interconnect internal components.",
+    "1": "A fan cools components but does not provide the system’s main interconnection board.",
+    "2": "An instruction set defines operations a processor supports, not the board joining hardware.",
+    "3": "The motherboard is the main circuit board that connects major system components."
+   },
+   "solution": {
+    "text": "The motherboard is the main circuit board that connects major system components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "The processor exchanges addresses, data, and control information with memory over shared pathways. What general interconnection is involved?",
+   "options": [
+    "A communication pathway linking components",
+    "A storage device for system settings",
+    "A power switch on the case",
+    "A software program used for word processing"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A system bus provides communication pathways linking components such as CPU, memory, and devices.",
+    "1": "Configuration storage holds settings but does not transmit signals among system components.",
+    "2": "A power switch controls startup and does not carry addresses or data between components.",
+    "3": "Word-processing software manipulates documents and does not carry signals between hardware components."
+   },
+   "solution": {
+    "text": "A system bus provides communication pathways linking components such as CPU, memory, and devices.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "During a memory read, the requested value travels between memory and the processor on one set of pathways. Which bus carries it?",
+   "options": [
+    "A pathway carrying control signals only",
+    "A cooling channel for the CPU",
+    "A pathway carrying addresses only",
+    "A pathway carrying data between components"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Control buses carry timing and command signals rather than the payload value itself.",
+    "1": "Cooling channels move heat or air, not binary values between system components.",
+    "2": "Address buses identify locations, but the requested memory value travels on data pathways.",
+    "3": "A data bus carries data between components such as the processor and memory."
+   },
+   "solution": {
+    "text": "A data bus carries data between components such as the processor and memory.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "The CPU selects a particular memory location before reading its contents. Which bus communicates the location identifier?",
+   "options": [
+    "A cable used only for electrical power",
+    "A pathway carrying addresses that identify locations",
+    "A pathway carrying text data to a display",
+    "A pathway carrying audio signals only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Power cables deliver electrical energy rather than encoded location values.",
+    "1": "An address bus carries addresses used to identify memory or input-output locations.",
+    "2": "Display text is data payload and does not identify which memory location the CPU should access.",
+    "3": "Audio signals carry sound information and do not specify memory addresses."
+   },
+   "solution": {
+    "text": "An address bus carries addresses used to identify memory or input-output locations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A read signal and timing information coordinate when memory should provide data. Which bus carries these commands?",
+   "options": [
+    "A pathway carrying control and timing signals",
+    "A connector for headphones",
+    "A pathway used only for permanent storage",
+    "A collection of files on a hard drive"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The control bus carries control and timing signals that coordinate component operations.",
+    "1": "A headphone jack carries audio output, not memory control and timing signals.",
+    "2": "Permanent storage is a device function, not a signal pathway for coordinating memory reads.",
+    "3": "Files on a drive are stored data and do not transmit processor control commands."
+   },
+   "solution": {
+    "text": "The control bus carries control and timing signals that coordinate component operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "When several applications are open, their active instructions and data occupy temporary memory that clears after shutdown. Which memory is this?",
+   "options": [
+    "Volatile memory used for active data and instructions",
+    "A network protocol for data transfer",
+    "Nonvolatile storage for long-term files only",
+    "A processor arithmetic unit"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "RAM holds active data and instructions and typically loses contents when power is removed.",
+    "1": "Network protocols govern communication and do not provide local working memory.",
+    "2": "Nonvolatile storage retains files without power; the described active memory is temporary and volatile.",
+    "3": "An arithmetic logic unit computes values and is not the workspace for whole applications."
+   },
+   "solution": {
+    "text": "RAM holds active data and instructions and typically loses contents when power is removed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A device retains startup firmware even while powered off, allowing it to begin booting when switched on. Which memory supports this?",
+   "options": [
+    "Volatile working memory that clears when power is removed",
+    "A type of processor register only",
+    "Nonvolatile memory commonly holding firmware",
+    "A cable that connects a printer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Volatile RAM loses contents without power, whereas startup firmware must persist across shutdowns.",
+    "1": "Registers are small processor storage locations and are not generally the persistent firmware store.",
+    "2": "ROM is nonvolatile memory commonly used to retain firmware needed during startup.",
+    "3": "Printer cables connect peripherals and do not preserve startup instructions."
+   },
+   "solution": {
+    "text": "ROM is nonvolatile memory commonly used to retain firmware needed during startup.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A running program’s working data disappear after power is removed. What property describes this kind of memory?",
+   "options": [
+    "Memory that generally loses stored contents without power",
+    "Memory that is outside the computer",
+    "Memory that retains contents without power",
+    "Memory that can only store read-only files"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Volatile memory generally loses stored contents when power is removed, as RAM typically does.",
+    "1": "Volatility concerns data retention after power loss, not whether a device is inside the computer.",
+    "2": "Memory that retains data without power is nonvolatile rather than volatile.",
+    "3": "Read-only describes access permissions and does not determine whether memory loses contents without power."
+   },
+   "solution": {
+    "text": "Volatile memory generally loses stored contents when power is removed, as RAM typically does.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "Firmware remains available after a laptop is shut down and unplugged. What memory property makes this possible?",
+   "options": [
+    "A memory location inside the ALU only",
+    "Memory that loses every bit when power is removed",
+    "Memory that retains stored contents without power",
+    "A signal used to synchronise processors"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An ALU location performs computation and does not describe persistence across shutdown.",
+    "1": "Memory that loses contents when power ends is volatile, unlike persistent firmware storage.",
+    "2": "Nonvolatile memory retains its stored contents without continuous electrical power.",
+    "3": "Clock signals synchronise operations but do not retain data when power is absent."
+   },
+   "solution": {
+    "text": "Nonvolatile memory retains its stored contents without continuous electrical power.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "Repeated instructions and data are kept close to the CPU so later requests can be served faster. What memory is serving them?",
+   "options": [
+    "A backup drive connected over a network",
+    "Small, fast memory that keeps data likely to be reused by the CPU",
+    "A display buffer used only for printing",
+    "A register that stores the program counter only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A network backup drive provides persistent storage and is not the CPU’s fast reuse store.",
+    "1": "Cache is small, fast memory that keeps likely-to-be-reused data near the processor.",
+    "2": "A display buffer holds image data and is not the general CPU cache hierarchy.",
+    "3": "The program counter is one register, whereas cache stores blocks of instructions and data."
+   },
+   "solution": {
+    "text": "Cache is small, fast memory that keeps likely-to-be-reused data near the processor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "The processor requests a value and finds it in its nearby cache without consulting main memory. What occurred?",
+   "options": [
+    "A processor instruction is rejected",
+    "A memory module loses power",
+    "A requested item is found in the cache",
+    "A requested item is missing from all storage"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Instruction rejection is an execution or validation issue, not successful cache lookup.",
+    "1": "Power loss concerns volatile memory retention and does not describe a lookup result.",
+    "2": "A cache hit occurs when requested data or instructions are found in the cache.",
+    "3": "A missing item would require fetching it from another memory level, which is a cache miss."
+   },
+   "solution": {
+    "text": "A cache hit occurs when requested data or instructions are found in the cache.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A requested data block is absent from the CPU cache, so the system must fetch it from a lower memory level. What happened?",
+   "options": [
+    "A requested item is not found in the cache",
+    "A requested item is found in the cache",
+    "A clock cycle is skipped",
+    "A file is deleted from permanent storage"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A cache miss means the requested item is absent and must be fetched from elsewhere.",
+    "1": "Finding the block in cache is a hit and avoids retrieving it from a lower level.",
+    "2": "A skipped clock cycle concerns timing, not whether requested data were present in cache.",
+    "3": "Deleting a file changes persistent storage and is unrelated to a cache lookup outcome."
+   },
+   "solution": {
+    "text": "A cache miss means the requested item is absent and must be fetched from elsewhere.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A user saves documents to a device that retains them after shutdown and is larger than working memory. What storage category is this?",
+   "options": [
+    "A register used for current calculations",
+    "Nonvolatile storage for long-term data and programs",
+    "A bus carrying addresses",
+    "A short-term CPU cache"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Registers hold small values temporarily during processing rather than storing users’ files long term.",
+    "1": "Secondary storage is nonvolatile and holds long-term data and programs.",
+    "2": "An address bus carries location identifiers and does not retain files.",
+    "3": "Cache speeds access to likely-needed data but is not the usual user file archive."
+   },
+   "solution": {
+    "text": "Secondary storage is nonvolatile and holds long-term data and programs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A laptop stores files on flash chips and has no spinning storage platter. Which device is installed?",
+   "options": [
+    "A volatile memory module for active programs",
+    "A chip that executes arithmetic",
+    "Storage using flash memory and no spinning magnetic platters",
+    "Storage using a rotating magnetic disk only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "RAM is volatile working memory, while an SSD retains files without power.",
+    "1": "A processor executes arithmetic; storage devices preserve data for later access.",
+    "2": "Solid-state drives use flash memory and have no spinning magnetic platters.",
+    "3": "Rotating magnetic platters characterise hard disk drives rather than solid-state storage."
+   },
+   "solution": {
+    "text": "Solid-state drives use flash memory and have no spinning magnetic platters.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "A desktop stores large files on a drive with spinning magnetic platters and moving read heads. What type of drive is it?",
+   "options": [
+    "A volatile cache inside the CPU",
+    "A flash drive with no moving parts",
+    "Storage using rotating magnetic platters and read/write heads",
+    "Storage using only processor registers"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "CPU cache is fast volatile memory and does not use rotating magnetic platters.",
+    "1": "Flash drives have no moving platters; their storage mechanism differs from magnetic disks.",
+    "2": "Hard disk drives store data magnetically on rotating platters accessed by read/write heads.",
+    "3": "Registers are tiny fast CPU storage locations and cannot provide ordinary large-file secondary storage."
+   },
+   "solution": {
+    "text": "Hard disk drives store data magnetically on rotating platters accessed by read/write heads.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "A desktop receives wall electricity, but its internal components require stable voltages at lower levels. Which component provides them?",
+   "options": [
+    "A controller that routes network packets",
+    "A component that processes graphics only",
+    "Hardware that stores the boot instructions",
+    "Hardware that supplies regulated electrical power to components"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Network controllers route communications and do not convert incoming electrical power.",
+    "1": "A graphics processor renders images and relies on the power supply for energy.",
+    "2": "Firmware storage preserves startup code but does not convert and regulate electrical power for components.",
+    "3": "A power supply unit converts incoming power into regulated outputs required by computer components."
+   },
+   "solution": {
+    "text": "A power supply unit converts incoming power into regulated outputs required by computer components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "A metal fin assembly attached to a processor spreads heat so airflow can carry it away. What component is this?",
+   "options": [
+    "A cable that carries video data",
+    "A component that transfers heat away from an electronic part",
+    "A device that stores backup files",
+    "A chip that interprets keyboard input"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Video cables carry display signals and do not transfer heat away from a chip.",
+    "1": "A heat sink transfers heat away from electronic components, often using fins to increase surface area.",
+    "2": "Backup drives preserve files and do not dissipate heat from processors.",
+    "3": "Keyboard controllers handle input signals rather than cooling an electronic component."
+   },
+   "solution": {
+    "text": "A heat sink transfers heat away from electronic components, often using fins to increase surface area.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A case-mounted component pushes warm air out and draws cooler air across internal parts. What is its function?",
+   "options": [
+    "A component that moves air to help remove heat",
+    "A memory device for firmware",
+    "A processor register for data",
+    "A circuit that encrypts files"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A fan moves air to help remove heat from components and maintain safe operating temperatures.",
+    "1": "Firmware memory stores startup instructions and does not move air through a computer case.",
+    "2": "Registers hold temporary data inside the CPU and do not cool the system.",
+    "3": "Encryption protects information, whereas airflow reduces heat accumulation inside hardware."
+   },
+   "solution": {
+    "text": "A fan moves air to help remove heat from components and maintain safe operating temperatures.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A graphics application performs many similar calculations in parallel to render a scene. Which processor is designed for this work?",
+   "options": [
+    "A processor designed to handle graphics and parallel workloads",
+    "A type of mechanical storage",
+    "A device that stores the operating system permanently",
+    "A controller used only for network addresses"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A GPU handles graphics and many parallel workloads efficiently through numerous processing units.",
+    "1": "Mechanical drives store data and do not execute graphics workloads as processors.",
+    "2": "A storage drive retains the operating system but does not perform parallel graphics calculations.",
+    "3": "Network controllers manage communication addressing and are not graphics-processing devices."
+   },
+   "solution": {
+    "text": "A GPU handles graphics and many parallel workloads efficiently through numerous processing units.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A computer needs an Ethernet port to exchange frames with other devices on a local network. Which hardware provides the connection?",
+   "options": [
+    "A device that displays images",
+    "Hardware that converts AC power to DC",
+    "A memory chip that stores firmware",
+    "Hardware that connects a computer to a network"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A display presents visual output and does not provide an Ethernet network interface.",
+    "1": "Power conversion is performed by a power supply, not by the component that connects to a network.",
+    "2": "Firmware memory stores startup code and does not send or receive network frames.",
+    "3": "A network interface controller connects a computer to a network and handles link communication."
+   },
+   "solution": {
+    "text": "A network interface controller connects a computer to a network and handles link communication.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A user types a command that the computer must receive before processing. What category describes the keyboard?",
+   "options": [
+    "Hardware used to send data or commands to a computer",
+    "A circuit that executes instructions",
+    "Hardware that presents results from a computer",
+    "Hardware used only for long-term storage"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Input devices send data or commands into a computer for processing.",
+    "1": "The CPU executes instructions; the keyboard supplies information to the system.",
+    "2": "Output devices present processed results, while a keyboard sends user commands inward.",
+    "3": "Long-term storage retains files and is not the keyboard’s primary input role."
+   },
+   "solution": {
+    "text": "Input devices send data or commands into a computer for processing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "After processing a report, a computer sends the result to a screen for a person to read. What category is the screen?",
+   "options": [
+    "A chip that stores active program data",
+    "Hardware that enters commands only",
+    "A cable that connects two processors",
+    "Hardware that presents information from a computer"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Memory chips store active instructions and data rather than displaying results to users.",
+    "1": "Input hardware supplies commands to a computer, while a screen presents processed information.",
+    "2": "Processor interconnects carry signals internally and are not the display device itself.",
+    "3": "Output devices present information from a computer in forms people can perceive."
+   },
+   "solution": {
+    "text": "Output devices present information from a computer in forms people can perceive.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A scanner is plugged into a computer to digitise documents, adding a function beyond the core system. What category is it?",
+   "options": [
+    "A value used in an arithmetic operation",
+    "A CPU instruction stored in a register",
+    "A permanent file inside ROM",
+    "A device connected to a computer to provide additional functions"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An arithmetic operand is a value used by the processor, not an attached device.",
+    "1": "An instruction is processed within the CPU and is not an external device that adds a function.",
+    "2": "ROM may contain firmware, but a stored file is not a connected hardware device.",
+    "3": "A peripheral is a device connected to a computer to provide additional functions."
+   },
+   "solution": {
+    "text": "A peripheral is a device connected to a computer to provide additional functions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A router stores low-level instructions in a chip so it can start and manage its hardware. What software is stored there?",
+   "options": [
+    "Software stored in hardware memory to control low-level operations",
+    "A user document saved to a hard drive",
+    "A temporary value held only in the ALU",
+    "A browser page displayed on a monitor"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Firmware is software stored in hardware memory to control low-level device operations.",
+    "1": "User documents are application data and do not control a device’s low-level hardware functions.",
+    "2": "An ALU operand is temporary working data, not persistent instructions controlling hardware.",
+    "3": "A displayed web page is application content rather than embedded control software."
+   },
+   "solution": {
+    "text": "Firmware is software stored in hardware memory to control low-level device operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "At startup, firmware checks components and then locates a bootable operating system. Which firmware interface is involved?",
+   "options": [
+    "A memory module for running applications",
+    "Firmware that helps initialise hardware and start the boot process",
+    "A word processor used to edit documents",
+    "A type of network switch"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "RAM holds active applications, whereas BIOS or UEFI provides startup firmware functions.",
+    "1": "BIOS or UEFI firmware initialises hardware and helps begin the computer’s boot process.",
+    "2": "A word processor edits documents after startup and is not system firmware.",
+    "3": "A network switch forwards network traffic and does not initialise a computer’s local hardware."
+   },
+   "solution": {
+    "text": "BIOS or UEFI firmware initialises hardware and helps begin the computer’s boot process.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "After power-on, firmware checks hardware and then loads the operating system into working memory. What sequence is occurring?",
+   "options": [
+    "The process of cooling the CPU after shutdown",
+    "The sequence that starts a computer and loads an operating system",
+    "The process of saving a file to a USB drive",
+    "The method for printing a document"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cooling after shutdown manages temperature and does not load system software.",
+    "1": "Booting starts a computer and loads its operating system so applications can run.",
+    "2": "Saving a file copies user data and is unrelated to starting the system after power-on.",
+    "3": "Printing sends content to a peripheral after the computer has already started."
+   },
+   "solution": {
+    "text": "Booting starts a computer and loads its operating system so applications can run.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "Immediately after power-on, a computer checks memory and other components before loading the operating system. What is this check called?",
+   "options": [
+    "A protocol for transferring web pages",
+    "A program that edits system photos",
+    "A command that permanently formats every disk",
+    "A startup check that tests or initialises hardware"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "HTTP transfers web resources and does not test hardware during startup.",
+    "1": "Photo editing is application work and occurs after the system has booted.",
+    "2": "Disk formatting erases or prepares storage and is not a routine startup hardware check.",
+    "3": "POST performs startup checks that test or initialise hardware before normal operation."
+   },
+   "solution": {
+    "text": "POST performs startup checks that test or initialise hardware before normal operation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "An operating system needs instructions to communicate with a newly connected printer. What software enables this communication?",
+   "options": [
+    "A processor component that controls arithmetic",
+    "A physical cable connecting two devices",
+    "A permanent storage chip for firmware",
+    "Software enabling an operating system to communicate with hardware"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The ALU performs arithmetic and does not manage peripheral-specific communication.",
+    "1": "A cable provides a physical connection but does not tell the operating system how to use the printer.",
+    "2": "Firmware memory stores low-level code and is not the operating system’s printer communication software.",
+    "3": "A device driver lets an operating system communicate with and control particular hardware."
+   },
+   "solution": {
+    "text": "A device driver lets an operating system communicate with and control particular hardware.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A technician plugs a mouse into a USB socket on the computer’s case. What is that socket?",
+   "options": [
+    "A program that stores user passwords",
+    "A measure of CPU temperature",
+    "A connection point or interface for attaching a device",
+    "A file system for removable media"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Password software protects credentials and does not provide a physical device connection.",
+    "1": "CPU temperature is a sensor reading and is not the interface where a mouse connects.",
+    "2": "A port is a connection point or interface for attaching a peripheral to a computer.",
+    "3": "A file system organises stored data, not the socket used to attach a device."
+   },
+   "solution": {
+    "text": "A port is a connection point or interface for attaching a peripheral to a computer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A webcam connects to a laptop through a standard cable that carries data and may supply power. Which interface is used?",
+   "options": [
+    "A processor architecture for graphics only",
+    "A storage format limited to magnetic disks",
+    "A common interface standard for connecting peripherals and transferring data",
+    "A type of cache replacement algorithm"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Graphics processors execute parallel workloads and do not define a peripheral connection standard.",
+    "1": "Magnetic-disk formats organise storage and do not specify a general device interface.",
+    "2": "USB is a common interface standard for connecting peripherals and transferring data.",
+    "3": "Cache replacement determines which memory block to evict and is unrelated to external devices."
+   },
+   "solution": {
+    "text": "USB is a common interface standard for connecting peripherals and transferring data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A laptop sends a digital picture and sound to a television through one cable. Which interface commonly carries both?",
+   "options": [
+    "A power supply connector only",
+    "A memory technology used for main RAM",
+    "An interface commonly carrying digital audio and video",
+    "A processor instruction format"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A power connector supplies energy but does not transmit the audiovisual content.",
+    "1": "RAM stores active data and does not carry a television’s digital audio and video signal.",
+    "2": "HDMI is an interface commonly used to carry digital audio and video between devices.",
+    "3": "Instruction formats encode CPU operations and are unrelated to external display connections."
+   },
+   "solution": {
+    "text": "HDMI is an interface commonly used to carry digital audio and video between devices.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A graphics card plugs into a motherboard slot designed for high-bandwidth communication with the CPU. Which interface is this?",
+   "options": [
+    "A keyboard communication protocol only",
+    "A type of volatile memory cell",
+    "A high-speed expansion interface used to connect components",
+    "A file system for optical discs"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Keyboard protocols carry input signals but are not the high-speed expansion interface for cards.",
+    "1": "Volatile memory cells store temporary bits and do not connect expansion cards to a motherboard.",
+    "2": "PCI Express is a high-speed expansion interface used to connect cards and components.",
+    "3": "Optical-disc file systems organise content on media and are not motherboard expansion connections."
+   },
+   "solution": {
+    "text": "PCI Express is a high-speed expansion interface used to connect cards and components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A desktop receives a new network adapter through a board inserted into an expansion slot. What is the add-on board called?",
+   "options": [
+    "A tool used to clean a processor",
+    "A software patch that changes a document",
+    "A permanent file stored in firmware",
+    "A circuit board added to provide or extend system functions"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Cleaning tools maintain hardware but do not add new computer capabilities.",
+    "1": "A software patch changes program code and is not a physical board inserted into a slot.",
+    "2": "Firmware files reside in memory and do not add a physical network interface.",
+    "3": "An expansion card is a circuit board added to provide or extend system functions."
+   },
+   "solution": {
+    "text": "An expansion card is a circuit board added to provide or extend system functions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A tiny chip contains transistors and other components fabricated together to perform a defined electronic function. What is it?",
+   "options": [
+    "A file containing circuit diagrams only",
+    "A set of electronic components fabricated on a semiconductor chip",
+    "A group of programs installed on a computer",
+    "A bundle of cables in a case"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A circuit diagram documents a design but does not itself implement the circuit electronically.",
+    "1": "An integrated circuit combines electronic components on a semiconductor chip to perform functions.",
+    "2": "Installed programs are software and are not electronic components fabricated on a semiconductor substrate.",
+    "3": "Cables connect components externally, whereas integrated circuits contain components within one chip."
+   },
+   "solution": {
+    "text": "An integrated circuit combines electronic components on a semiconductor chip to perform functions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A tiny semiconductor component turns current on and off in a digital circuit. What component is performing this switching?",
+   "options": [
+    "An electronic component that can switch or amplify signals",
+    "A connector used for network cables",
+    "A cooling device for a laptop",
+    "A storage device for user documents"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A transistor is an electronic component that can switch or amplify signals.",
+    "1": "Network connectors provide physical links and do not switch current as semiconductor components.",
+    "2": "Cooling devices remove heat and do not perform electronic switching or amplification.",
+    "3": "Document storage preserves files but does not control current in electronic circuits."
+   },
+   "solution": {
+    "text": "A transistor is an electronic component that can switch or amplify signals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A computer encodes text and image data using patterns made from only 0 and 1. What representation is being used?",
+   "options": [
+    "Representing all information only with decimal digits",
+    "A system for naming computer ports",
+    "Representing information using two-valued digits",
+    "A method for cooling digital circuits"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Decimal uses ten digit symbols; digital systems commonly encode information with two-valued binary digits.",
+    "1": "Port names identify interfaces and are unrelated to representing information as bit patterns.",
+    "2": "Binary representation encodes information using digits with two possible values, conventionally 0 and 1.",
+    "3": "Cooling manages heat and does not encode information into digital values."
+   },
+   "solution": {
+    "text": "Binary representation encodes information using digits with two possible values, conventionally 0 and 1.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A storage measurement is counted in ones and zeros, with each position holding one binary value. What is one position called?",
+   "options": [
+    "A group of eight bytes",
+    "A binary digit, the basic unit of digital information",
+    "A physical memory module",
+    "A processor clock cycle"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Eight bits form a byte; eight bytes are a much larger quantity.",
+    "1": "A bit is one binary digit and the basic unit used to represent digital information.",
+    "2": "A memory module is hardware containing many storage cells, not one information unit.",
+    "3": "A clock cycle is a timing interval and does not name a binary digit."
+   },
+   "solution": {
+    "text": "A bit is one binary digit and the basic unit used to represent digital information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A file size is reported in units commonly made from eight binary digits. What unit is being counted?",
+   "options": [
+    "A group of eight processors",
+    "A network cable standard",
+    "A common unit of digital storage consisting of eight bits",
+    "A single binary digit only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Processor count is unrelated to the grouping of binary digits in storage.",
+    "1": "Cable standards describe connections and do not measure digital information size.",
+    "2": "A byte is a common digital storage unit consisting of eight bits.",
+    "3": "A single binary digit is a bit; a byte conventionally contains eight bits."
+   },
+   "solution": {
+    "text": "A byte is a common digital storage unit consisting of eight bits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A 64-bit CPU processes 64-bit values efficiently in its core operations. What does 64 bits describe?",
+   "options": [
+    "The physical size of a memory chip",
+    "The length of a text document",
+    "The number of bits a processor handles as a natural unit",
+    "The number of programs in RAM"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Chip dimensions are physical measurements, not the number of bits handled per operation.",
+    "1": "Document length measures text content and does not describe the processor’s natural data width.",
+    "2": "Word size is the number of bits a processor handles as a natural unit.",
+    "3": "Program count in RAM depends on memory capacity and software size, not CPU word width."
+   },
+   "solution": {
+    "text": "Word size is the number of bits a processor handles as a natural unit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A signed integer uses a fixed-width binary pattern where the most significant bit indicates negative values. Which representation is common?",
+   "options": [
+    "A method for storing decimal fractions in text",
+    "A memory technology for firmware",
+    "A circuit that converts video to audio",
+    "A common binary representation for signed integers"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Text storage for decimal fractions is not a signed binary integer encoding scheme.",
+    "1": "Firmware memory technology concerns persistence, not how signed numbers are encoded.",
+    "2": "Audio and video conversion is signal processing, unrelated to representing signed integer values.",
+    "3": "Two’s complement is a common binary representation for signed integers in computer systems."
+   },
+   "solution": {
+    "text": "Two’s complement is a common binary representation for signed integers in computer systems.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A communication system adds one extra bit so the receiver can notice some single-bit changes. What is the extra bit for?",
+   "options": [
+    "A byte used only for graphics",
+    "A signal that increases clock speed",
+    "An added bit used for simple error detection",
+    "A bit that stores a processor address"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Graphics bytes encode image data and are not necessarily used for parity checking.",
+    "1": "Clock speed is a timing frequency, not a data integrity check.",
+    "2": "A parity bit is added to a group of bits for simple error detection.",
+    "3": "Address bits identify locations and do not calculate parity over a data group."
+   },
+   "solution": {
+    "text": "A parity bit is added to a group of bits for simple error detection.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "A memory system stores extra redundant bits so it can recover from some corrupted data. What technique is being used?",
+   "options": [
+    "A cache policy that removes old entries",
+    "A coding method that can detect and correct some data errors",
+    "A file format for source code",
+    "A circuit that performs floating-point division"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Cache eviction decides which block to remove and does not repair corrupted data.",
+    "1": "Error-correcting codes add structured redundancy that can detect and correct some data errors.",
+    "2": "Source-code file formats store program text and do not add redundancy to repair transmission errors.",
+    "3": "Floating-point division performs arithmetic and is unrelated to recovering corrupted bits."
+   },
+   "solution": {
+    "text": "Error-correcting codes add structured redundancy that can detect and correct some data errors.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A keyboard signals the processor that a key was pressed, so the CPU can pause its current sequence and respond. What mechanism is used?",
+   "options": [
+    "A permanent shutdown of the CPU",
+    "A memory cell that stores a file name",
+    "A bus that carries only addresses",
+    "A signal that requests processor attention for an event"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An interrupt requests service from the processor and does not permanently shut it down.",
+    "1": "A filename is data stored in memory and does not notify the CPU of an event.",
+    "2": "Address buses carry location identifiers rather than event notifications.",
+    "3": "An interrupt is a signal requesting processor attention so it can handle an event."
+   },
+   "solution": {
+    "text": "An interrupt is a signal requesting processor attention so it can handle an event.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A disk controller transfers a large block directly to RAM while the CPU performs other work. What mechanism enables this?",
+   "options": [
+    "A method allowing a device to transfer data to or from memory with limited CPU involvement",
+    "A process where the CPU copies every bit itself",
+    "A method for naming memory locations",
+    "A type of processor cache"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Direct memory access permits a device to transfer data with limited CPU involvement.",
+    "1": "DMA reduces CPU copying work by letting a device transfer blocks directly to or from memory.",
+    "2": "Addressing names locations, whereas DMA moves data between a device and memory.",
+    "3": "Cache stores likely-to-be-reused data near the CPU and does not describe device transfer control."
+   },
+   "solution": {
+    "text": "Direct memory access permits a device to transfer data with limited CPU involvement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A system uses tiny fast registers, larger caches, RAM, and slower disks. What design principle organises these levels?",
+   "options": [
+    "A collection of processors with identical speed",
+    "An organisation of storage levels with different speed, size, and cost",
+    "A list of files sorted by date",
+    "A table of keyboard shortcuts"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Processor collections concern parallel computing, not the layered arrangement of memory.",
+    "1": "Memory hierarchy organises storage levels by differences in speed, size, and cost.",
+    "2": "Sorting files by date is a file-management operation and does not describe storage levels.",
+    "3": "Keyboard shortcuts are user-interface commands and are unrelated to storage organisation."
+   },
+   "solution": {
+    "text": "Memory hierarchy organises storage levels by differences in speed, size, and cost.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "When RAM is limited, an operating system uses part of a storage device to let programs address a larger apparent memory space. What is this?",
+   "options": [
+    "A method for increasing monitor resolution",
+    "A cache located inside every CPU core",
+    "A type of read-only firmware",
+    "A system that uses storage to extend the apparent memory available to programs"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Screen resolution changes display detail and does not affect the memory space programs can address.",
+    "1": "CPU caches are fast physical memories and do not extend the address space using storage.",
+    "2": "Read-only firmware stores startup instructions and is not a paging system for applications.",
+    "3": "Virtual memory uses storage to extend the apparent memory available to programs, though it is slower than RAM."
+   },
+   "solution": {
+    "text": "Virtual memory uses storage to extend the apparent memory available to programs, though it is slower than RAM.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A motherboard’s platform logic helps coordinate communication among the CPU, memory, and peripheral interfaces. What is this logic called?",
+   "options": [
+    "A graphics program used for video editing",
+    "A power cable connected to a monitor",
+    "A set of application files stored on disk",
+    "Logic that helps coordinate communication among platform components"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Video-editing software processes media but does not provide platform-level hardware interconnection logic.",
+    "1": "A monitor power cable supplies electricity and does not coordinate data communication on the board.",
+    "2": "Application files are software data and do not coordinate communication among motherboard components.",
+    "3": "A motherboard chipset provides logic that coordinates communication among platform components and interfaces."
+   },
+   "solution": {
+    "text": "A motherboard chipset provides logic that coordinates communication among platform components and interfaces.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A builder checks whether a motherboard will fit a case and align with mounting points. Which specification is relevant?",
+   "options": [
+    "A method for measuring processor speed",
+    "A file compression ratio",
+    "A type of program instruction",
+    "A standard describing physical dimensions and layout compatibility"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Processor frequency measures cycles per time and does not determine board dimensions or mounting.",
+    "1": "Compression ratios describe file size reduction and do not establish case compatibility.",
+    "2": "Instructions define processor operations and do not specify physical hardware dimensions.",
+    "3": "Form factor standardises physical dimensions and layout so compatible components can fit together."
+   },
+   "solution": {
+    "text": "Form factor standardises physical dimensions and layout so compatible components can fit together.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "A processor approaches an unsafe temperature and automatically lowers its operating rate. What protective response is occurring?",
+   "options": [
+    "Turning off all memory protection",
+    "Increasing voltage whenever the CPU is idle",
+    "Reducing performance to manage excessive temperature",
+    "Moving files into cache automatically"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Memory protection isolates processes and is unrelated to temperature management.",
+    "1": "Increasing voltage can raise heat and is not the usual protective response to overheating.",
+    "2": "Thermal throttling reduces performance to limit heat and protect components from excessive temperature.",
+    "3": "Cache placement affects data access speed and does not lower a processor’s heat output directly."
+   },
+   "solution": {
+    "text": "Thermal throttling reduces performance to limit heat and protect components from excessive temperature.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A technician touches a sensitive circuit after building up static charge and the component stops working. What likely damaged it?",
+   "options": [
+    "A normal data transfer between RAM and CPU",
+    "A method for grounding a network address",
+    "A transfer of static electricity that can damage components",
+    "A routine cache miss"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "RAM transfers are normal digital operations and do not describe a sudden static discharge through a component.",
+    "1": "Network addresses are logical identifiers; grounding concerns electrical charge, not address assignment.",
+    "2": "Electrostatic discharge transfers static electricity and can damage sensitive electronic components.",
+    "3": "A cache miss affects data access time and does not physically damage hardware."
+   },
+   "solution": {
+    "text": "Electrostatic discharge transfers static electricity and can damage sensitive electronic components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "A power strip is designed to divert or limit brief voltage spikes before they reach a computer. What device is it?",
+   "options": [
+    "A device intended to limit voltage spikes reaching equipment",
+    "A device that stores system backups",
+    "A circuit that increases CPU frequency",
+    "A method for cooling a hard disk"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A surge protector is intended to limit voltage spikes reaching connected equipment.",
+    "1": "Backup storage preserves files and does not limit electrical voltage spikes.",
+    "2": "Overclocking circuitry may raise CPU frequency but does not protect equipment from surges.",
+    "3": "Disk cooling reduces temperature and cannot prevent excess voltage from reaching a computer."
+   },
+   "solution": {
+    "text": "A surge protector is intended to limit voltage spikes reaching connected equipment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q60",
+   "type": "mcq",
+   "prompt": "A server uses multiple power supply modules so the system can remain powered if one module fails. What arrangement is this?",
+   "options": [
+    "A processor with duplicate instruction registers",
+    "A backup copy of system firmware",
+    "A supply with extra storage capacity",
+    "A setup with multiple supplies to improve power availability"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Duplicate registers support processor operation but do not provide backup electrical power.",
+    "1": "Firmware backups preserve startup code and cannot keep a server powered during supply failure.",
+    "2": "Power supplies provide electrical output; extra storage capacity does not create power redundancy.",
+    "3": "A redundant supply uses multiple power modules to improve availability if one fails."
+   },
+   "solution": {
+    "text": "A redundant supply uses multiple power modules to improve availability if one fails.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q61",
+   "type": "mcq",
+   "prompt": "Before installing new RAM, a technician checks the motherboard’s supported type, capacity, and speed. What is being assessed?",
+   "options": [
+    "The ability of software to display a logo",
+    "The number of files a user can store",
+    "The ability of components to work together under their standards and requirements",
+    "The speed of an internet connection"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Displaying a logo is software behaviour and does not determine whether RAM fits the board.",
+    "1": "File capacity concerns storage space, not whether system components meet interface requirements.",
+    "2": "Compatibility concerns whether hardware components work together under supported standards and requirements.",
+    "3": "Internet speed measures network performance and is unrelated to physical RAM compatibility."
+   },
+   "solution": {
+    "text": "Compatibility concerns whether hardware components work together under supported standards and requirements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Describe the roles of the CPU, RAM, and secondary storage while a program is running.",
+   "marks": 10,
+   "rubric": "The CPU fetches and executes instructions and processes data. RAM holds active instructions and data for quick access while the system is operating, and it is generally volatile. Secondary storage retains programs and files when power is off. The operating system and program data are typically loaded from secondary storage into RAM for execution.",
+   "solution": {
+    "text": "The CPU fetches and executes instructions and processes data. RAM holds active instructions and data for quick access while the system is operating, and it is generally volatile. Secondary storage retains programs and files when power is off. The operating system and program data are typically loaded from secondary storage into RAM for execution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Explain how the memory hierarchy balances speed, capacity, and cost.",
+   "marks": 10,
+   "rubric": "Registers and cache are small and fast, while main memory is larger but generally slower. Secondary storage offers much greater capacity and persistence but has higher access latency. A hierarchy keeps frequently needed data in faster levels and less frequently used data in larger levels. The design balances performance, capacity, and cost rather than making all storage equally fast.",
+   "solution": {
+    "text": "Registers and cache are small and fast, while main memory is larger but generally slower. Secondary storage offers much greater capacity and persistence but has higher access latency. A hierarchy keeps frequently needed data in faster levels and less frequently used data in larger levels. The design balances performance, capacity, and cost rather than making all storage equally fast.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Describe the purpose of firmware and the boot process.",
+   "marks": 10,
+   "rubric": "Firmware provides low-level instructions stored in nonvolatile memory. During startup, firmware initialises or checks hardware, then locates a bootable device and starts the operating system loader. The operating system then establishes its services and prepares the computer for applications. Exact steps vary by system, but firmware plays an early role before the main operating system is running.",
+   "solution": {
+    "text": "Firmware provides low-level instructions stored in nonvolatile memory. During startup, firmware initialises or checks hardware, then locates a bootable device and starts the operating system loader. The operating system then establishes its services and prepares the computer for applications. Exact steps vary by system, but firmware plays an early role before the main operating system is running.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Compare volatile and nonvolatile memory with one example of each.",
+   "marks": 10,
+   "rubric": "Volatile memory generally requires power to retain its contents; RAM is a common example used for active work. Nonvolatile memory retains contents without power; flash storage and ROM are examples. A computer uses different kinds for different purposes. The terms describe retention behaviour and do not alone indicate how fast or large a memory is.",
+   "solution": {
+    "text": "Volatile memory generally requires power to retain its contents; RAM is a common example used for active work. Nonvolatile memory retains contents without power; flash storage and ROM are examples. A computer uses different kinds for different purposes. The terms describe retention behaviour and do not alone indicate how fast or large a memory is.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q66",
+   "type": "written",
+   "prompt": "Explain how buses support communication among computer components.",
+   "marks": 10,
+   "rubric": "Buses provide pathways for communication among components. A data bus carries data, an address bus carries location information, and a control bus carries signals coordinating operations. Actual architectures may combine or organise these functions differently. Communication pathways allow the processor, memory, and devices to exchange information under system control.",
+   "solution": {
+    "text": "Buses provide pathways for communication among components. A data bus carries data, an address bus carries location information, and a control bus carries signals coordinating operations. Actual architectures may combine or organise these functions differently. Communication pathways allow the processor, memory, and devices to exchange information under system control.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-104-exam-questions-add-20261231-q67",
+   "type": "written",
+   "prompt": "State two safe practices when handling computer hardware and explain why they matter.",
+   "marks": 10,
+   "rubric": "Power down and disconnect equipment before installing or removing components, following the device instructions. Use appropriate anti-static precautions, such as grounding yourself, because electrostatic discharge can damage electronics. Handle boards by their edges and avoid forcing connectors. These practices reduce risks to the hardware and the person doing the work.",
+   "solution": {
+    "text": "Power down and disconnect equipment before installing or removing components, following the device instructions. Use appropriate anti-static precautions, such as grounding yourself, because electrostatic discharge can damage electronics. Handle boards by their edges and avoid forcing connectors. These practices reduce risks to the hardware and the person doing the work.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

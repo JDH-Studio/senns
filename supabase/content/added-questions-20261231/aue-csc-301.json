@@ -1,0 +1,1325 @@
+{
+ "courseCode": "AUE-CSC 301",
+ "questions": [
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A finite automaton accepts symbols 0 and 1 as input characters. What set contains these allowed symbols?",
+   "options": [
+    "A sequence of states with no symbols",
+    "A single accepting computation",
+    "A finite nonempty set of symbols",
+    "A language containing every possible string"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "States describe a machine’s internal conditions and are not input symbols by themselves.",
+    "1": "A computation is a machine’s processing path and is not its input vocabulary.",
+    "2": "An alphabet is a finite nonempty set of symbols from which strings are formed.",
+    "3": "A language is a set of strings over an alphabet, not the symbol set itself."
+   },
+   "solution": {
+    "text": "An alphabet is a finite nonempty set of symbols from which strings are formed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "Using alphabet {a,b}, a machine receives the input ‘abba’ as four symbols in order. What is ‘abba’?",
+   "options": [
+    "A rule that maps states to states",
+    "A set of all states in a machine",
+    "An infinite collection of grammars",
+    "A finite sequence of symbols from an alphabet"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A transition rule maps a state and input symbol to another state, not a symbol sequence.",
+    "1": "A set of states describes an automaton, whereas ‘abba’ is an input sequence over symbols.",
+    "2": "A grammar generates strings but is not itself one finite string.",
+    "3": "A string is a finite sequence of symbols drawn from an alphabet."
+   },
+   "solution": {
+    "text": "A string is a finite sequence of symbols drawn from an alphabet.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A recogniser receives no input symbols at all. Which string represents this input, and what is its length?",
+   "options": [
+    "A string outside every alphabet",
+    "A language with no accepted words",
+    "A string containing one blank symbol",
+    "The string with length zero"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "The empty string uses no symbols but is defined relative to any alphabet.",
+    "1": "An empty language contains no strings; the empty string is one particular string.",
+    "2": "A blank symbol is still one character, so it produces a length-one string rather than no input.",
+    "3": "The empty string has length zero and is commonly written ε."
+   },
+   "solution": {
+    "text": "The empty string has length zero and is commonly written ε.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A grammar generates ε, a, and abb but not every possible string over its symbols. What mathematical set does it define?",
+   "options": [
+    "A set containing only machine states",
+    "A finite list of transition rules necessarily",
+    "A set of strings over an alphabet",
+    "A single symbol repeated forever"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "States belong to an automaton’s definition, while a language contains strings over an alphabet.",
+    "1": "Transition rules describe a machine; they are not the set of generated strings.",
+    "2": "A language is a set of strings over a specified alphabet.",
+    "3": "An infinite repeated symbol sequence is one string and does not define the whole language."
+   },
+   "solution": {
+    "text": "A language is a set of strings over a specified alphabet.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A program combines the strings ‘data’ and ‘base’ in that order to form ‘database’. Which operation is applied?",
+   "options": [
+    "Joining two strings in order",
+    "Removing every symbol from both strings",
+    "Sorting symbols alphabetically",
+    "Replacing all symbols with states"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Concatenation joins strings in sequence, preserving the order of each string’s symbols.",
+    "1": "Removing symbols produces shorter or empty strings rather than joining the originals.",
+    "2": "Alphabetical sorting changes symbol order and is not concatenation.",
+    "3": "States represent machine conditions and do not replace characters during string joining."
+   },
+   "solution": {
+    "text": "Concatenation joins strings in sequence, preserving the order of each string’s symbols.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A language contains ‘x’; applying the star operation allows ε, x, xx, and xxx. What set operation is this?",
+   "options": [
+    "All finite repetitions of strings from a language, including empty string",
+    "Exactly one repetition of every language string",
+    "The complement of a language",
+    "Only strings of positive odd length"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Kleene star includes all finite repetitions of language strings, including zero repetitions and ε.",
+    "1": "Exactly one repetition omits ε and repeated copies, so it is not Kleene star.",
+    "2": "Complement includes strings outside a language relative to a universe, unlike repeated concatenation.",
+    "3": "Odd-length restriction is a separate language property and excludes some valid repetitions."
+   },
+   "solution": {
+    "text": "Kleene star includes all finite repetitions of language strings, including zero repetitions and ε.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A device has a fixed set of states and reads one input symbol at each step, without an unbounded tape. What model is it?",
+   "options": [
+    "A machine with an unbounded tape and writable cells",
+    "A program that accepts every infinite input",
+    "A machine with finitely many states that reads input symbols",
+    "A grammar that must use two stacks"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An unbounded writable tape is characteristic of a Turing machine, which is more powerful than a finite automaton.",
+    "1": "Ordinary finite automata process finite input strings rather than accepting arbitrary infinite input.",
+    "2": "A finite automaton has finitely many states and reads input symbols to change state.",
+    "3": "Two-stack grammars describe a different computational model and are not required for finite automata."
+   },
+   "solution": {
+    "text": "A finite automaton has finitely many states and reads input symbols to change state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "For every current state and input symbol, a machine’s transition table lists exactly one next state. What automaton type is this?",
+   "options": [
+    "An automaton with exactly one next state for each state-symbol pair",
+    "A grammar with ambiguous productions",
+    "A machine whose transitions read two symbols at once",
+    "An automaton that may choose any number of next states"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A DFA has exactly one next state for every state-symbol pair in its transition function.",
+    "1": "Grammar ambiguity concerns multiple parses and is unrelated to deterministic finite-state transitions.",
+    "2": "A standard DFA transition consumes one symbol per transition, not two at once.",
+    "3": "Choosing multiple possible next states is nondeterministic behaviour, unlike the single choice in a DFA."
+   },
+   "solution": {
+    "text": "A DFA has exactly one next state for every state-symbol pair in its transition function.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "Before reading any input, an automaton is positioned at one designated state. What is that state called?",
+   "options": [
+    "A symbol that appears only at the end of input",
+    "The state where an automaton begins processing input",
+    "The state reached after every input string",
+    "A state that must be rejecting"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An end marker is an input symbol convention, not the machine’s starting state.",
+    "1": "The initial state is where an automaton begins processing input.",
+    "2": "The ending state depends on the input and need not be the same for every string.",
+    "3": "An initial state can also be accepting, as with a machine accepting ε."
+   },
+   "solution": {
+    "text": "The initial state is where an automaton begins processing input.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "After reading the entire input, a DFA finishes in one of its designated success states. What kind of state is it in?",
+   "options": [
+    "A symbol that defines an alphabet",
+    "A state entered only when input is empty",
+    "A state that makes the input accepted when processing ends there",
+    "A state that is never reachable"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Alphabet symbols label input transitions and are not machine states.",
+    "1": "Acceptance can occur after nonempty input too; it is not restricted to ε.",
+    "2": "An accepting state makes an input accepted when processing ends there.",
+    "3": "An unreachable state cannot be the final state reached for an accepted input."
+   },
+   "solution": {
+    "text": "An accepting state makes an input accepted when processing ends there.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A DFA’s table maps state q2 and symbol ‘1’ to state q4. What formal rule does that table encode?",
+   "options": [
+    "A rule specifying the next state for a state and input symbol",
+    "A rule assigning a grammar terminal to every state",
+    "A list of accepted strings only",
+    "A method for counting symbols in a tape"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A transition function specifies the next state for a given state and input symbol.",
+    "1": "Grammar terminals are symbols in productions, not the next-state result for a DFA input pair.",
+    "2": "A list of accepted strings describes a language, not how transitions update state.",
+    "3": "Counting tape symbols is not a finite automaton’s state-transition rule."
+   },
+   "solution": {
+    "text": "A transition function specifies the next state for a given state and input symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A machine reads every symbol in a word and then stops in a designated final state. When does it accept the word?",
+   "options": [
+    "The machine has no transition on any symbol",
+    "The machine visits any state at least once",
+    "The input contains the alphabet’s first symbol",
+    "The machine ends in an accepting state after reading the whole input"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A machine with no usable transitions cannot process arbitrary input to an accepting state.",
+    "1": "Visiting a state during processing is insufficient; acceptance depends on the final state after all input.",
+    "2": "A word’s first symbol does not determine acceptance without processing the full string.",
+    "3": "A DFA accepts when it finishes reading the whole input in an accepting state."
+   },
+   "solution": {
+    "text": "A DFA accepts when it finishes reading the whole input in an accepting state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "After reading one symbol, a machine may be in either of two possible states and accepts if one path succeeds. What model is this?",
+   "options": [
+    "An automaton that may have several possible next states",
+    "A deterministic machine with one transition per input pair",
+    "A tape machine that cannot read input",
+    "A grammar that has no nonterminals"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An NFA may have several possible next states for a state and input symbol.",
+    "1": "A DFA has exactly one next state for each state-symbol pair.",
+    "2": "A tape machine is a different computational model and can read input.",
+    "3": "Grammar nonterminals describe derivations and do not determine automaton nondeterminism."
+   },
+   "solution": {
+    "text": "An NFA may have several possible next states for a state and input symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "An NFA changes state without consuming the next character, then continues reading from the same input position. What transition occurred?",
+   "options": [
+    "A transition that consumes no input symbol",
+    "A transition that accepts all strings",
+    "A transition that writes to an unbounded tape",
+    "A transition that consumes every remaining symbol"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An epsilon transition changes state without consuming any input symbol.",
+    "1": "Acceptance depends on reaching a final state, not on the existence of an epsilon transition.",
+    "2": "Writing on an unbounded tape is a Turing-machine action, not an epsilon move.",
+    "3": "An epsilon transition consumes no input symbol and does not skip the remaining input."
+   },
+   "solution": {
+    "text": "An epsilon transition changes state without consuming any input symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A language is accepted by an NFA; subset construction can produce a DFA for the same language. What does this show about their power?",
+   "options": [
+    "A DFA recognises only finite languages",
+    "An NFA recognises every language a Turing machine can recognise",
+    "They recognise the same class of regular languages",
+    "They recognise disjoint language classes"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "DFAs recognise infinite regular languages as well as finite ones.",
+    "1": "NFAs recognise regular languages, not every language a Turing machine can recognise.",
+    "2": "DFAs and NFAs recognise the same class of regular languages despite differing in convenience.",
+    "3": "Their language classes coincide, so they are not disjoint in expressive power."
+   },
+   "solution": {
+    "text": "DFAs and NFAs recognise the same class of regular languages despite differing in convenience.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "An NFA’s reachable sets of states are treated as individual states in a new deterministic machine. Which conversion method is applied?",
+   "options": [
+    "A method for converting an NFA to an equivalent DFA",
+    "A method for converting every grammar to a PDA",
+    "A proof that a language is undecidable",
+    "A method for adding a tape to a finite automaton"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Subset construction converts an NFA to an equivalent DFA using sets of NFA states.",
+    "1": "Converting grammars to pushdown automata is a separate equivalence construction.",
+    "2": "Undecidability proofs concern decision limits, not finite automaton conversion.",
+    "3": "Adding an unbounded tape changes the machine model rather than determinising an NFA."
+   },
+   "solution": {
+    "text": "Subset construction converts an NFA to an equivalent DFA using sets of NFA states.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "The pattern (a|b)* describes every finite string of a’s and b’s, including ε. What formal object does this notation specify?",
+   "options": [
+    "A notation that describes only context-sensitive languages",
+    "A notation that describes a regular language",
+    "A finite automaton with a stack",
+    "A proof of non-computability"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Context-sensitive languages exceed regular-expression expressive power in general.",
+    "1": "Regular expressions describe regular languages, including patterns such as all finite strings over {a,b}.",
+    "2": "A stack is used by a pushdown automaton and is not part of regular expression notation.",
+    "3": "Non-computability proofs address undecidable problems rather than pattern languages."
+   },
+   "solution": {
+    "text": "Regular expressions describe regular languages, including patterns such as all finite strings over {a,b}.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A validator accepts strings that are in language L1 or language L2, including those in both. What set operation combines them?",
+   "options": [
+    "Strings formed by reversing every word",
+    "Strings that belong to neither language",
+    "Strings that belong to at least one of the languages",
+    "Strings that belong to both languages only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Reversal is a separate language operation and does not combine memberships by ‘or.’",
+    "1": "Belonging to neither language describes the complement of their union over a universe.",
+    "2": "The union contains every string belonging to at least one of the languages.",
+    "3": "Belonging to both languages is their intersection, not their union."
+   },
+   "solution": {
+    "text": "The union contains every string belonging to at least one of the languages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A checker accepts a word only when both independent pattern rules accept it. What operation defines the resulting language?",
+   "options": [
+    "Strings that belong to exactly one language",
+    "Strings that belong to either language",
+    "Strings that contain no alphabet symbols",
+    "Strings that belong to both languages"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Exactly one membership is symmetric difference, not intersection.",
+    "1": "Membership in either language defines union, which accepts words satisfying only one rule too.",
+    "2": "The empty string may be in an intersection, but it is not the definition of the operation.",
+    "3": "The intersection contains strings that belong to both languages."
+   },
+   "solution": {
+    "text": "The intersection contains strings that belong to both languages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "Over alphabet {0,1}, a machine accepts precisely the strings it previously rejected. What language relation describes this set?",
+   "options": [
+    "Strings that appear in every language",
+    "Strings formed by doubling accepted words",
+    "Strings that have odd length only",
+    "Strings over the stated alphabet that are not in the language"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Strings common to every language describe a universal intersection, not the complement of one language.",
+    "1": "Doubling accepted words constructs a different language and does not select rejected strings.",
+    "2": "Odd length is one possible language property, not a general complement operation.",
+    "3": "The complement contains strings over the stated alphabet that are not in the language."
+   },
+   "solution": {
+    "text": "The complement contains strings over the stated alphabet that are not in the language.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "Two regular-language recognisers are combined to accept a word accepted by either one. Why is the result still regular?",
+   "options": [
+    "Regular languages remain regular under operations such as union and concatenation",
+    "Only finite languages are closed under concatenation",
+    "Complement is not defined for any language",
+    "Regular languages become nonregular after every union"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Regular languages are closed under operations including union, concatenation, and complement.",
+    "1": "Infinite regular languages are also closed under concatenation, not only finite languages.",
+    "2": "Complement is defined relative to an alphabet and preserves regularity for regular languages.",
+    "3": "Union of regular languages remains regular; combining recognisers can construct a finite automaton."
+   },
+   "solution": {
+    "text": "Regular languages are closed under operations including union, concatenation, and complement.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A grammar production replaces one variable at a time, such as S → aSb. Which formal grammar type permits this rule shape?",
+   "options": [
+    "A grammar whose rules have only terminals on the left",
+    "A set of regular expressions without variables",
+    "A grammar with productions having one nonterminal on the left side",
+    "A machine with exactly one state"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Context-free production left sides contain one nonterminal, not only terminal symbols.",
+    "1": "Regular expressions may describe regular languages but do not define context-free production variables.",
+    "2": "A context-free grammar has productions with a single nonterminal on the left-hand side.",
+    "3": "A one-state machine is an automaton description, not a grammar production system."
+   },
+   "solution": {
+    "text": "A context-free grammar has productions with a single nonterminal on the left-hand side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "In a grammar derivation, symbols a and b remain in the final output while S is repeatedly rewritten. What are a and b?",
+   "options": [
+    "A state used only to begin a computation",
+    "A stack marker that is never read",
+    "A symbol that appears in generated strings and is not expanded",
+    "A variable that must be replaced in a derivation"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An initial state belongs to a machine and is not a grammar symbol role.",
+    "1": "A stack marker is part of a machine configuration, not a terminal in the output word.",
+    "2": "Terminal symbols appear in generated strings and are not expanded by grammar productions.",
+    "3": "A variable that is expanded is a nonterminal, not a final output symbol."
+   },
+   "solution": {
+    "text": "Terminal symbols appear in generated strings and are not expanded by grammar productions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "A production S → aSb replaces S with a longer sentential form during generation. What kind of symbol is S?",
+   "options": [
+    "A final input symbol that cannot be rewritten",
+    "A grammar variable that can be expanded by productions",
+    "A character that is outside the alphabet",
+    "A state that accepts every input"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A terminal remains in the generated string and is not expanded by a production.",
+    "1": "A nonterminal is a grammar variable that can be expanded by applying productions.",
+    "2": "Symbols outside the grammar’s defined sets are not valid nonterminals.",
+    "3": "An accepting state is part of an automaton, not a grammar variable."
+   },
+   "solution": {
+    "text": "A nonterminal is a grammar variable that can be expanded by applying productions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "Starting from S, a student repeatedly applies grammar productions until the word aabb is produced. What sequence has been constructed?",
+   "options": [
+    "A path through a DFA without reading symbols",
+    "A list of states that cannot repeat",
+    "A method for complementing a language",
+    "A sequence of production applications generating a string"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "DFA paths describe state transitions and do not apply grammar production rules.",
+    "1": "States may repeat during computation, and a state list alone is not a grammar derivation.",
+    "2": "Complement changes language membership and is not a sequence of production applications.",
+    "3": "A derivation is a sequence of production applications that generates a string from a grammar’s start symbol."
+   },
+   "solution": {
+    "text": "A derivation is a sequence of production applications that generates a string from a grammar’s start symbol.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A diagram branches from S through production choices and ends at the generated word’s terminals. What does this tree show?",
+   "options": [
+    "A proof that a grammar is finite",
+    "A graph of states in a deterministic automaton",
+    "A diagram of tape movement only",
+    "A tree showing how grammar productions generate a string"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Grammar finiteness is a language property and is not shown by one parse tree.",
+    "1": "Automaton graphs show machine states and transitions, not how productions generate a word.",
+    "2": "Tape movement diagrams describe machine execution and do not display grammar derivation structure.",
+    "3": "A parse tree shows how grammar productions generate a string through hierarchical substitutions."
+   },
+   "solution": {
+    "text": "A parse tree shows how grammar productions generate a string through hierarchical substitutions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "The word ‘a+a*a’ can be generated by a grammar with two distinct parse trees. What property does this demonstrate?",
+   "options": [
+    "A grammar with exactly one production",
+    "A grammar whose terminals are all unique",
+    "A grammar that generates no strings",
+    "A grammar that gives some string more than one parse tree"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Production count alone does not determine whether a grammar is ambiguous.",
+    "1": "Unique terminal symbols do not prevent multiple parse structures for the same string.",
+    "2": "A grammar generating no strings cannot give one string multiple parse trees.",
+    "3": "A grammar is ambiguous if some string it generates has more than one parse tree."
+   },
+   "solution": {
+    "text": "A grammar is ambiguous if some string it generates has more than one parse tree.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A compiler team restricts a context-free grammar so production rules have tightly limited forms. Which normal form are they using?",
+   "options": [
+    "A form of a Turing machine tape",
+    "A CFG form with restricted binary-variable or single-terminal productions",
+    "A notation for deterministic automata",
+    "A grammar form allowing arbitrary-length left sides only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A Turing machine tape stores symbols during computation and has no grammar production restrictions.",
+    "1": "This production restriction defines Chomsky normal form for context-free grammars.",
+    "2": "Deterministic automata use transition rules over states; they are not a normal form for context-free grammars.",
+    "3": "Chomsky normal form restricts productions to a variable pair or one terminal, not arbitrary-length left sides."
+   },
+   "solution": {
+    "text": "This production restriction defines Chomsky normal form for context-free grammars.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A machine must recognize balanced parentheses while reading input. Which model adds the needed memory to a finite automaton?",
+   "options": [
+    "A finite automaton with no memory states",
+    "A grammar with no nonterminals",
+    "A Turing machine with two read-only inputs",
+    "An automaton equipped with a stack"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A finite automaton has only finite control and cannot store an unbounded count of nested parentheses.",
+    "1": "A grammar generates strings; it is not itself the automaton model with stack memory.",
+    "2": "Two read-only inputs do not supply the stack memory used by a pushdown automaton.",
+    "3": "A pushdown automaton combines finite control with a stack, which can track nested dependencies."
+   },
+   "solution": {
+    "text": "A pushdown automaton combines finite control with a stack, which can track nested dependencies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A PDA pushes an opening symbol and later removes the most recent unmatched symbol. Which memory behavior enables this?",
+   "options": [
+    "A last-in, first-out memory structure",
+    "A finite alphabet with no order",
+    "An unbounded tape that can move both ways",
+    "A first-in, first-out queue only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A PDA stack follows last-in, first-out behavior, so the latest unmatched symbol is removed first.",
+    "1": "A finite alphabet defines available symbols and does not describe ordered stack storage.",
+    "2": "A two-way unbounded tape is a Turing machine memory model, not a PDA stack.",
+    "3": "A queue removes the oldest stored item first, unlike the stack discipline used by a PDA."
+   },
+   "solution": {
+    "text": "A PDA stack follows last-in, first-out behavior, so the latest unmatched symbol is removed first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A grammar generates strings with balanced nested structure. What class contains every language generated by a context-free grammar?",
+   "options": [
+    "A language that must be finite",
+    "A language accepted only by a DFA",
+    "A language containing only one symbol",
+    "A language generated by some context-free grammar"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Context-free languages can be infinite, including the language of balanced parentheses.",
+    "1": "DFA-recognized languages are regular, a proper subset of the context-free languages.",
+    "2": "A language may contain many strings and need not be limited to a single symbol.",
+    "3": "A context-free language is generated by at least one context-free grammar."
+   },
+   "solution": {
+    "text": "A context-free language is generated by at least one context-free grammar.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A researcher proves a language is context-free. Which machine model is guaranteed to recognize it?",
+   "options": [
+    "PDAs recognise exactly all decidable languages",
+    "PDAs cannot accept the empty string",
+    "Nondeterministic PDAs recognise context-free languages",
+    "PDAs recognise only regular languages"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Pushdown automata recognize context-free languages, which do not include every decidable language.",
+    "1": "A PDA can accept the empty string when its acceptance conditions permit it.",
+    "2": "Nondeterministic pushdown automata recognize exactly the context-free languages.",
+    "3": "A stack lets a PDA recognize some nonregular languages, such as balanced parentheses."
+   },
+   "solution": {
+    "text": "Nondeterministic pushdown automata recognize exactly the context-free languages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A proof uses the pumping lemma to show a language is not regular. What property must every regular language satisfy?",
+   "options": [
+    "A construction that turns any language into a DFA",
+    "A proof that every infinite language is regular",
+    "A method for minimising every grammar",
+    "A property used to show certain languages are not regular"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "No construction can turn every language into a DFA, because some languages are nonregular.",
+    "1": "Infinite languages need not be regular; for example, balanced parentheses form an infinite nonregular language.",
+    "2": "The pumping lemma concerns regular-language structure, not a universal grammar-minimization method.",
+    "3": "The pumping lemma gives a necessary property of regular languages and can disprove regularity when violated."
+   },
+   "solution": {
+    "text": "The pumping lemma gives a necessary property of regular languages and can disprove regularity when violated.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "A theoretical machine reads and writes symbols while moving a head across an unbounded tape. What model is this?",
+   "options": [
+    "An abstract computation model with a read-write tape and control states",
+    "A finite automaton with no input",
+    "A regular expression with a start symbol",
+    "A context-free grammar with a stack only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A Turing machine uses control states and a read-write tape to model computation.",
+    "1": "A finite automaton has finite control and does not provide the general read-write tape computation model.",
+    "2": "A regular expression describes a regular language rather than a machine with writable memory.",
+    "3": "A context-free grammar generates strings and is not the general tape-based computational model."
+   },
+   "solution": {
+    "text": "A Turing machine uses control states and a read-write tape to model computation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "During a computation, a machine stores symbols and can revisit earlier positions. Which component provides this workspace?",
+   "options": [
+    "A set of accepting states",
+    "A storage medium whose cells can be read and written by the machine",
+    "A fixed finite input string that cannot be changed",
+    "A collection of grammar terminals only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Accepting states belong to finite control and do not provide storage for symbols.",
+    "1": "A Turing machine reads and writes tape cells while its head moves across them.",
+    "2": "The tape is writable and can extend beyond the original input, allowing later computation to use stored data.",
+    "3": "Grammar terminals are symbols in a production system, not the machine's writable workspace."
+   },
+   "solution": {
+    "text": "A Turing machine reads and writes tape cells while its head moves across them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "To simulate one machine step, an analyst records tape contents, head location, and current state. What has been recorded?",
+   "options": [
+    "A description of the current state, tape contents, and head position",
+    "A transition function with no state",
+    "A parse tree without terminal leaves",
+    "A list of all strings in a language"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A Turing machine configuration records its control state, tape contents, and head position.",
+    "1": "A transition function specifies possible updates but is not a snapshot of the entire machine state.",
+    "2": "A parse tree represents a grammar derivation, not a machine's tape and head status.",
+    "3": "A configuration describes one computation moment, not an enumeration of every accepted string."
+   },
+   "solution": {
+    "text": "A Turing machine configuration records its control state, tape contents, and head position.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A program always halts and correctly reports whether an input belongs to a language. How is that language classified?",
+   "options": [
+    "A language with infinitely many strings",
+    "A language whose complement is empty",
+    "A language accepted only by an NFA",
+    "A language for which a Turing machine halts on every input and answers correctly"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Having infinitely many strings says nothing by itself about whether membership is decidable.",
+    "1": "An empty complement would mean every string belongs, not that decidability is established.",
+    "2": "An NFA recognizes only regular languages, while decidability applies to a wider class.",
+    "3": "A decider halts on every input and correctly determines membership in the language."
+   },
+   "solution": {
+    "text": "A decider halts on every input and correctly determines membership in the language.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A machine accepts every member of a language but may run forever on nonmembers. What class does the language belong to?",
+   "options": [
+    "A language whose members are accepted by a Turing machine, which may not halt on nonmembers",
+    "A language that is always finite",
+    "A language whose machine must reject every input",
+    "A language recognised only by a regular expression"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A recognizer accepts every member, though it may run forever on a nonmember.",
+    "1": "Recognizable languages may be infinite, including many languages accepted by Turing machines.",
+    "2": "A recognizer must accept members; it need not reject nonmembers or halt on them.",
+    "3": "Regular expressions describe only regular languages, a narrower class than all recognizable languages."
+   },
+   "solution": {
+    "text": "A recognizer accepts every member, though it may run forever on a nonmember.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A tool is claimed to decide for every program and input whether execution eventually stops. Which classic problem challenges that claim?",
+   "options": [
+    "The problem of parsing a finite grammar",
+    "The problem of finding a DFA’s initial state",
+    "The problem of deciding whether an arbitrary program halts on a given input",
+    "The problem of sorting an alphabet"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Parsing a finite grammar is a different task and does not ask whether arbitrary execution stops.",
+    "1": "A DFA's start state is specified in its definition and does not pose the halting problem.",
+    "2": "The halting problem asks whether an arbitrary program eventually stops on a specified input.",
+    "3": "Sorting symbols is a finite ordering task, unrelated to deciding program termination."
+   },
+   "solution": {
+    "text": "The halting problem asks whether an arbitrary program eventually stops on a specified input.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "No algorithm can always halt with the correct answer for every instance of a decision task. What is the task called?",
+   "options": [
+    "A problem that has no input strings",
+    "A problem that is difficult but always has a known fast algorithm",
+    "A decision problem with no algorithm that always halts and answers correctly",
+    "A finite search with a guaranteed answer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Having no input strings is not the definition of undecidability for a decision problem.",
+    "1": "A difficult problem may still be decidable; undecidability means no always-correct halting algorithm exists.",
+    "2": "A problem is undecidable when no algorithm always halts and answers every instance correctly.",
+    "3": "A finite search with a guaranteed answer is decidable by checking the available cases."
+   },
+   "solution": {
+    "text": "A problem is undecidable when no algorithm always halts and answers every instance correctly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A solver maps each instance of problem A to one instance of B while preserving yes/no answers. What technique is used?",
+   "options": [
+    "A proof that two grammars have the same parse tree",
+    "A construction that removes all accepting states",
+    "A method for minimising states without changing transitions",
+    "A computable mapping that transforms instances while preserving yes-or-no answers"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A reduction preserves yes-or-no membership, not parse-tree identity between grammars.",
+    "1": "Removing accepting states changes a machine's language rather than providing a problem reduction.",
+    "2": "State minimization reduces a machine's states; it does not translate instances between decision problems.",
+    "3": "A many-one reduction computably maps each source instance to one target instance while preserving its answer."
+   },
+   "solution": {
+    "text": "A many-one reduction computably maps each source instance to one target instance while preserving its answer.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A proposed algorithm decides a nontrivial property of the language recognized by any program. Which theorem rules out such general deciders?",
+   "options": [
+    "Every nontrivial semantic property of Turing-recognisable languages is undecidable",
+    "Every finite language is not recognisable",
+    "Every syntactic property of a DFA is undecidable",
+    "Every context-free language is ambiguous"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Rice's theorem makes every nontrivial semantic property of Turing-recognizable languages undecidable.",
+    "1": "Every finite language is decidable and recognizable, so this claim is false.",
+    "2": "Rice's theorem concerns semantic properties of recognized languages, not every syntactic property of finite automata.",
+    "3": "Some context-free languages are unambiguous; ambiguity is not universal."
+   },
+   "solution": {
+    "text": "Rice's theorem makes every nontrivial semantic property of Turing-recognizable languages undecidable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A student compares regular, context-free, context-sensitive, and recursively enumerable languages. What framework organizes these classes?",
+   "options": [
+    "A ranking of programs by execution time",
+    "A method for translating source code to machine code",
+    "A classification of formal languages by grammar restrictions",
+    "A list of automaton states in alphabetical order"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Execution-time rankings do not classify languages by the grammars that generate them.",
+    "1": "Source translation is compilation, not a classification of formal-language families.",
+    "2": "The Chomsky hierarchy organizes language classes according to grammar restrictions and expressive power.",
+    "3": "Alphabetical state order is unrelated to classes of formal languages."
+   },
+   "solution": {
+    "text": "The Chomsky hierarchy organizes language classes according to grammar restrictions and expressive power.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A grammar uses productions with at most one nonterminal at an edge and terminals elsewhere. Which grammar class fits?",
+   "options": [
+    "A grammar that requires two stacks",
+    "A grammar with arbitrary nested dependencies",
+    "A restricted grammar generating a regular language",
+    "A grammar whose language is always empty"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Two-stack power is far beyond the restricted productions used by regular grammars.",
+    "1": "Arbitrary nested dependencies generally require context-free power beyond regular grammars.",
+    "2": "Regular grammars use restricted productions and generate exactly regular languages.",
+    "3": "A regular grammar can generate nonempty languages; emptiness is not required."
+   },
+   "solution": {
+    "text": "Regular grammars use restricted productions and generate exactly regular languages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A language contains exactly the strings ε, a, and ba. How should its size be classified?",
+   "options": [
+    "A language recognised only by a PDA",
+    "A language containing only finitely many strings",
+    "A language with a finite alphabet necessarily only",
+    "A language that contains every possible string"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Many machine models recognize finite languages; a PDA is not required.",
+    "1": "A finite language has only finitely many strings, regardless of how its members are represented.",
+    "2": "A finite alphabet can generate infinitely many strings, so it does not force a finite language.",
+    "3": "The set of all strings over a nonempty alphabet is infinite, not finite."
+   },
+   "solution": {
+    "text": "A finite language has only finitely many strings, regardless of how its members are represented.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A language contains a, aa, aaa, and every longer string made only of a symbols. Is it finite or infinite?",
+   "options": [
+    "A language containing infinitely many strings",
+    "A language with infinitely many alphabet symbols necessarily",
+    "A language that no machine can recognise",
+    "A language accepted only by a DFA"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An infinite language contains infinitely many distinct strings, regardless of recognizability.",
+    "1": "An infinite language can use a finite alphabet, as the set of all unary strings demonstrates.",
+    "2": "Some infinite languages are recognizable, so infinite size alone does not imply unrecognizability.",
+    "3": "DFAs recognize some infinite languages, including all unary strings of even length."
+   },
+   "solution": {
+    "text": "An infinite language contains infinitely many distinct strings, regardless of recognizability.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "For every regular language L, a team reverses every string and forms Lᴿ. Which closure property predicts the result remains regular?",
+   "options": [
+    "Reversing every string in a regular language yields a regular language",
+    "Reversal makes every regular language undecidable",
+    "Reversal removes all accepting strings",
+    "Reversal is defined only for finite languages"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Regular languages remain regular when each member string is reversed.",
+    "1": "Reversal changes string order but does not make a regular language undecidable.",
+    "2": "Reversal transforms each string and does not automatically remove members from the resulting language.",
+    "3": "Reversal is defined for strings of any finite length, and languages may contain infinitely many strings."
+   },
+   "solution": {
+    "text": "Regular languages remain regular when each member string is reversed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A DFA has redundant states but must accept exactly the same strings after simplification. What process should be applied?",
+   "options": [
+    "Converting a grammar into an ambiguous grammar",
+    "Finding an equivalent DFA with the fewest states",
+    "Adding states until every string is accepted",
+    "Removing the alphabet from a machine"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Grammar ambiguity concerns derivations, not reducing the number of states in an automaton.",
+    "1": "Minimization finds an equivalent DFA with as few states as possible.",
+    "2": "Adding states cannot be the goal of minimization and could change the accepted language.",
+    "3": "An automaton must retain its input alphabet to process strings after simplification."
+   },
+   "solution": {
+    "text": "Minimization finds an equivalent DFA with as few states as possible.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "Two machines accept precisely the same set of strings despite having different state diagrams. How are they related?",
+   "options": [
+    "Automata that have the same number of states",
+    "Automata that use identical transition diagrams",
+    "Automata that accept exactly the same language",
+    "Automata that accept the same input length only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Equal state counts do not guarantee that machines accept the same strings.",
+    "1": "Different transition diagrams can encode the same accepted language, so diagram identity is unnecessary.",
+    "2": "Equivalent automata recognize the same language even when their states and diagrams differ.",
+    "3": "Matching only accepted string lengths does not ensure the actual strings are the same."
+   },
+   "solution": {
+    "text": "Equivalent automata recognize the same language even when their states and diagrams differ.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "From states p and q, some suffix makes one path accept and the other reject. What can be concluded about the states?",
+   "options": [
+    "States that cannot be reached from the start",
+    "States that both reject the empty string",
+    "States that have identical names",
+    "States for which some suffix leads to different acceptance outcomes"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Unreachable states may be equivalent or distinguishable; reachability alone does not decide it.",
+    "1": "Both states can reject ε yet differ on another suffix, so this condition is insufficient.",
+    "2": "State names are arbitrary labels and do not determine whether states behave differently.",
+    "3": "A distinguishing suffix makes exactly one of the states lead to acceptance."
+   },
+   "solution": {
+    "text": "A distinguishing suffix makes exactly one of the states lead to acceptance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A language has infinitely many equivalence classes of prefixes under future suffix behavior. What does the Myhill-Nerode theorem imply?",
+   "options": [
+    "A Turing machine is minimal when it halts",
+    "A CFG is regular if it has two terminals",
+    "Every language has exactly two DFA states",
+    "Language equivalence classes characterise regular languages and minimal DFA states"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Halting describes a computation and says nothing about minimal deterministic automata.",
+    "1": "The number of terminals in a grammar does not determine regularity under this theorem.",
+    "2": "Minimal DFA size depends on a language's distinguishable prefix classes, not a fixed number of states.",
+    "3": "Myhill-Nerode equivalence classes characterize regularity and determine the minimal DFA state count."
+   },
+   "solution": {
+    "text": "Myhill-Nerode equivalence classes characterize regularity and determine the minimal DFA state count.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A recognizer accepts no strings at all, including ε. Which language does it recognize?",
+   "options": [
+    "The language containing no strings",
+    "A language with one accepting word",
+    "The language containing only the empty string",
+    "The set of all strings over an alphabet"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The empty language contains no strings, including the empty string ε.",
+    "1": "One accepted word makes a language nonempty, even if it has only that member.",
+    "2": "The language containing ε has one member, so it is not the empty language.",
+    "3": "All strings over an alphabet form the universal language, not the set with no members."
+   },
+   "solution": {
+    "text": "The empty language contains no strings, including the empty string ε.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A set contains only the string 101 and no other strings. What kind of language is this?",
+   "options": [
+    "A language containing no strings",
+    "A language with one nonterminal",
+    "A language containing exactly one string",
+    "A language containing every finite string"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A language with no members is empty and cannot be a singleton.",
+    "1": "A nonterminal is a grammar symbol; it does not count the language's member strings.",
+    "2": "A singleton language contains exactly one member string, here 101.",
+    "3": "Containing every finite string gives infinitely many members over a nonempty alphabet."
+   },
+   "solution": {
+    "text": "A singleton language contains exactly one member string, here 101.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "Two regular languages are joined by taking each string from the first followed by one from the second. What closure result applies?",
+   "options": [
+    "Concatenation always produces an undecidable language",
+    "Concatenation removes every empty string",
+    "Concatenating two regular languages produces a regular language",
+    "Only finite languages can be concatenated"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Concatenating regular languages preserves regularity and does not inherently cause undecidability.",
+    "1": "Concatenation may include ε when either input language contains it; it does not erase it universally.",
+    "2": "The concatenation of any two regular languages is regular, so the class is closed under it.",
+    "3": "Infinite regular languages can be concatenated just as finite ones can."
+   },
+   "solution": {
+    "text": "The concatenation of any two regular languages is regular, so the class is closed under it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A regular language is extended to include every finite repetition of its strings, including zero repetitions. What closure property applies?",
+   "options": [
+    "Kleene star removes all finite repetitions",
+    "Applying Kleene star to a regular language yields a regular language",
+    "Kleene star applies only to a single symbol",
+    "Kleene star makes a language non-context-free"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Kleene star includes every finite repetition rather than removing repetitions.",
+    "1": "Regular languages are closed under Kleene star, including the zero-repetition string ε.",
+    "2": "Kleene star applies to a language containing strings, not only to one symbol.",
+    "3": "Star applied to a regular language remains regular, so it does not force non-context-freeness."
+   },
+   "solution": {
+    "text": "Regular languages are closed under Kleene star, including the zero-repetition string ε.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A tester asks whether two DFAs accept exactly the same strings. Is this decision problem decidable?",
+   "options": [
+    "It can be solved only by a Turing machine that never halts",
+    "It is undecidable whether a DFA accepts any string",
+    "It is decidable whether two given DFAs accept the same language",
+    "It requires comparing every possible string one by one"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The equivalence algorithm terminates because the product of two finite state sets is finite.",
+    "1": "DFA equivalence is decidable by checking reachability in a product construction for a differing outcome.",
+    "2": "Two DFA languages can be compared algorithmically, so their equivalence is decidable.",
+    "3": "A finite product-automaton analysis avoids checking infinitely many strings individually."
+   },
+   "solution": {
+    "text": "Two DFA languages can be compared algorithmically, so their equivalence is decidable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "A DFA’s accepting states cannot be reached from its start state. What conclusion follows about its language?",
+   "options": [
+    "It requires generating infinitely many strings",
+    "Reachability can determine whether any accepting state is reachable",
+    "It is undecidable for every finite automaton",
+    "It depends on whether the alphabet is empty"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Reachability through finitely many states decides emptiness without generating every possible string.",
+    "1": "A DFA language is empty exactly when no accepting state is reachable from the start state.",
+    "2": "DFA emptiness is decidable by a finite graph search from the start state.",
+    "3": "Emptiness depends on reachable accepting states, not simply on the alphabet's size."
+   },
+   "solution": {
+    "text": "A DFA language is empty exactly when no accepting state is reachable from the start state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q58",
+   "type": "written",
+   "prompt": "Compare deterministic and nondeterministic finite automata and explain their relationship in language recognition.",
+   "marks": 10,
+   "rubric": "A deterministic finite automaton has one defined next state for each state and input symbol. A nondeterministic finite automaton may have several possible next states and may include transitions that consume no input. An input is accepted by an NFA if at least one possible computation ends in an accepting state. DFAs and NFAs recognise exactly the regular languages; subset construction can convert an NFA to an equivalent DFA.",
+   "solution": {
+    "text": "A deterministic finite automaton has one defined next state for each state and input symbol. A nondeterministic finite automaton may have several possible next states and may include transitions that consume no input. An input is accepted by an NFA if at least one possible computation ends in an accepting state. DFAs and NFAs recognise exactly the regular languages; subset construction can convert an NFA to an equivalent DFA.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q59",
+   "type": "written",
+   "prompt": "Explain how a context-free grammar and a pushdown automaton relate to context-free languages.",
+   "marks": 10,
+   "rubric": "A context-free grammar uses productions with a single nonterminal on the left side to generate strings. A pushdown automaton adds stack memory to finite control. Nondeterministic pushdown automata recognise the context-free languages. The stack can represent nested structure, which finite-state memory alone cannot generally track, such as matching arbitrarily many opening and closing symbols.",
+   "solution": {
+    "text": "A context-free grammar uses productions with a single nonterminal on the left side to generate strings. A pushdown automaton adds stack memory to finite control. Nondeterministic pushdown automata recognise the context-free languages. The stack can represent nested structure, which finite-state memory alone cannot generally track, such as matching arbitrarily many opening and closing symbols.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q60",
+   "type": "written",
+   "prompt": "Distinguish a decidable language from a recognisable language.",
+   "marks": 10,
+   "rubric": "A language is decidable if a Turing machine halts on every input and correctly accepts members and rejects nonmembers. A language is recognisable if a Turing machine accepts every member, but it may run forever on some nonmembers. Every decidable language is recognisable, while not every recognisable language is decidable. The difference concerns guaranteed termination on inputs outside the language.",
+   "solution": {
+    "text": "A language is decidable if a Turing machine halts on every input and correctly accepts members and rejects nonmembers. A language is recognisable if a Turing machine accepts every member, but it may run forever on some nonmembers. Every decidable language is recognisable, while not every recognisable language is decidable. The difference concerns guaranteed termination on inputs outside the language.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q61",
+   "type": "written",
+   "prompt": "Describe the role of a reduction in proving that a decision problem is undecidable.",
+   "marks": 10,
+   "rubric": "A reduction transforms instances of a known problem into instances of a target problem in a computable way while preserving yes-or-no answers. If the target problem had a decision algorithm, the transformation could solve the known problem as well. Therefore, reducing a known undecidable problem to a target problem shows that the target cannot be decidable. The mapping and answer preservation must be explained carefully.",
+   "solution": {
+    "text": "A reduction transforms instances of a known problem into instances of a target problem in a computable way while preserving yes-or-no answers. If the target problem had a decision algorithm, the transformation could solve the known problem as well. Therefore, reducing a known undecidable problem to a target problem shows that the target cannot be decidable. The mapping and answer preservation must be explained carefully.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Explain what a regular expression represents and name operations used to build regular languages.",
+   "marks": 10,
+   "rubric": "A regular expression is a notation for describing a regular language over an alphabet. Basic constructions include union, concatenation, and Kleene star. Union allows strings from either language, concatenation joins strings in order, and Kleene star allows finite repetition including zero repetitions. These operations can describe many patterns that finite automata recognise.",
+   "solution": {
+    "text": "A regular expression is a notation for describing a regular language over an alphabet. Basic constructions include union, concatenation, and Kleene star. Union allows strings from either language, concatenation joins strings in order, and Kleene star allows finite repetition including zero repetitions. These operations can describe many patterns that finite automata recognise.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-301-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "What does the pumping lemma for regular languages establish, and how is it used?",
+   "marks": 10,
+   "rubric": "The pumping lemma states a necessary property of every regular language: sufficiently long strings can be split into parts so that a middle section can be repeated while the resulting strings remain in the language. To prove a language is not regular, one assumes it is regular and uses the property to derive a contradiction for a carefully chosen string. Satisfying the lemma alone does not prove that a language is regular.",
+   "solution": {
+    "text": "The pumping lemma states a necessary property of every regular language: sufficiently long strings can be split into parts so that a middle section can be repeated while the resulting strings remain in the language. To prove a language is not regular, one assumes it is regular and uses the property to derive a contradiction for a carefully chosen string. Satisfying the lemma alone does not prove that a language is regular.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

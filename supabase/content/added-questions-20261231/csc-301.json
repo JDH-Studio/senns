@@ -1,0 +1,1303 @@
+{
+ "courseCode": "CSC 301",
+ "questions": [
+  {
+   "id": "csc-301-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A program stores a week’s temperatures in one sequence and retrieves Tuesday’s value by position. What structure is being used?",
+   "options": [
+    "A collection of indexed elements stored in a sequence",
+    "A record of network requests",
+    "A graph with no vertices",
+    "A function that calls itself"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Arrays store elements in an indexed sequence, allowing a position to locate a value.",
+    "1": "A request record is an application data object rather than an indexed sequence.",
+    "2": "A graph models vertices and edges, not a sequence accessed by numeric position.",
+    "3": "A function calling itself is recursion and does not describe indexed collection storage."
+   },
+   "solution": {
+    "text": "Arrays store elements in an indexed sequence, allowing a position to locate a value.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A program reads the third item from a list by referring to its numbered position. What is that position called?",
+   "options": [
+    "A position used to access an element in an array",
+    "A memory address for the whole program",
+    "A value that describes algorithm speed",
+    "A pointer to a class definition"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An array index is a position used to access a particular element.",
+    "1": "A program’s memory address is not the element’s position within an array.",
+    "2": "Algorithm speed is measured with complexity analysis, not by the index of an element.",
+    "3": "A class reference identifies a type or object, not an array position."
+   },
+   "solution": {
+    "text": "An array index is a position used to access a particular element.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "An array contains ten values, and the language numbers its positions from zero through nine. What range is being specified?",
+   "options": [
+    "The range of keys in a hash table",
+    "The number of child nodes in a tree",
+    "The valid range of indices for an array",
+    "The maximum number of functions in a program"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Hash-table keys can be values of many forms, unlike an array’s bounded index range.",
+    "1": "Tree child counts describe branching structure and do not constrain array indexing.",
+    "2": "Array bounds specify the valid range of indices that can access its elements.",
+    "3": "Function count does not set the valid positions for an array’s elements."
+   },
+   "solution": {
+    "text": "Array bounds specify the valid range of indices that can access its elements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A student profile stores name, registration number, and programme together under one variable. What data structure groups these fields?",
+   "options": [
+    "A pointer that cannot be dereferenced",
+    "A sequence where only one value can exist",
+    "A composite value containing named fields",
+    "A tree with no root"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An unusable pointer cannot provide the student profile’s component values.",
+    "1": "A sequence stores multiple ordered values, but the profile groups fields with distinct names.",
+    "2": "A record is a composite value containing multiple named fields, possibly with different types.",
+    "3": "A rootless tree is a malformed or different hierarchical structure, not a group of named fields."
+   },
+   "solution": {
+    "text": "A record is a composite value containing multiple named fields, possibly with different types.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A program stores the name ‘Amina’ as a sequence of letters and punctuation. What data type represents this text?",
+   "options": [
+    "A sequence of characters represented as data",
+    "A record containing only Boolean fields",
+    "A queue that removes the newest element",
+    "A collection restricted to numeric values"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A string is a sequence of characters represented as data.",
+    "1": "A Boolean record stores truth values in fields and does not represent a name string.",
+    "2": "A queue defines removal order and is not itself a text sequence type.",
+    "3": "Numeric-only collections cannot directly represent arbitrary text characters."
+   },
+   "solution": {
+    "text": "A string is a sequence of characters represented as data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A collection grows as nodes are added, with each node storing a link to the next rather than requiring adjacent memory. What structure is used?",
+   "options": [
+    "A table indexed by a hash function",
+    "A tree where every node has two children",
+    "A sequence of nodes connected by links",
+    "A contiguous block whose elements cannot move"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A hash table uses keys to locate entries and is not a linked sequence.",
+    "1": "A binary tree branches hierarchically instead of connecting nodes as one linear sequence.",
+    "2": "A linked list is a sequence of nodes connected through links.",
+    "3": "A contiguous array stores values by adjacent positions and typically has a fixed allocation."
+   },
+   "solution": {
+    "text": "A linked list is a sequence of nodes connected through links.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A node stores a value and one link that leads toward the next node, with no link back. What node type is this?",
+   "options": [
+    "A node with no stored data",
+    "A node that links to its next node",
+    "A node that always represents the list head",
+    "A node that must link to both previous and next nodes"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "List nodes usually store an element as well as one or more links.",
+    "1": "A singly linked node stores a link to its next node but not necessarily a previous link.",
+    "2": "Only the first node is the head; other nodes can have the same structure.",
+    "3": "A doubly linked node stores references to both previous and next nodes."
+   },
+   "solution": {
+    "text": "A singly linked node stores a link to its next node but not necessarily a previous link.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A playlist supports moving both forward and backward because each node points to its neighbours. Which list structure enables this?",
+   "options": [
+    "A queue stored only in a tree",
+    "A list that can only be traversed in one direction",
+    "A list whose nodes link to previous and next nodes",
+    "An array whose index starts at two"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Queue behaviour concerns insertion and removal order, not bidirectional node connections.",
+    "1": "A singly linked list normally follows next links only and cannot move directly backward.",
+    "2": "Doubly linked nodes link to both previous and next nodes, supporting traversal in either direction.",
+    "3": "An array’s starting index convention does not define neighbour links between nodes."
+   },
+   "solution": {
+    "text": "Doubly linked nodes link to both previous and next nodes, supporting traversal in either direction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A traversal begins at the first node and follows links through the list. Which reference provides the starting node?",
+   "options": [
+    "A reference to the final array index",
+    "A pointer that stores the list length only",
+    "A reference to the first node in a linked list",
+    "A pointer to every node at once"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An array index is numeric position and is not the reference to a list’s first node.",
+    "1": "List length is a count and may be stored separately from the head reference.",
+    "2": "A head pointer refers to the first node in a linked list and starts traversal.",
+    "3": "A single head reference points to the first node; links reach later nodes one by one."
+   },
+   "solution": {
+    "text": "A head pointer refers to the first node in a linked list and starts traversal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A linked-list traversal reaches its final node, whose next field indicates there is no following object. What pointer value is stored?",
+   "options": [
+    "A pointer to the first element in every array",
+    "A pointer guaranteed to contain a memory address",
+    "A pointer value that refers to no valid object",
+    "A reference to the last tree leaf"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A first-element pointer refers to a valid object, unlike a null value marking no target.",
+    "1": "A guaranteed valid address points somewhere; null explicitly signals absence of a target.",
+    "2": "A null pointer represents no valid object or location to dereference.",
+    "3": "A tree leaf is a real node, while null may mark a missing child or next link."
+   },
+   "solution": {
+    "text": "A null pointer represents no valid object or location to dereference.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A variable stores the location of a dynamically allocated node so the program can access that node later. What is the variable holding?",
+   "options": [
+    "A variable that always stores a whole number",
+    "A class with no fields or methods",
+    "A method for sorting linked records",
+    "A value that refers to a memory location or object"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An integer may represent a number but does not necessarily refer to an object’s memory location.",
+    "1": "An empty class is a type definition and is unrelated to storing a node reference.",
+    "2": "Sorting records is an algorithmic operation and does not define a pointer value.",
+    "3": "A pointer is a value that refers to a memory location or object."
+   },
+   "solution": {
+    "text": "A pointer is a value that refers to a memory location or object.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "Two variables provide access to the same existing object, so changing it through one is visible through the other. What does each hold?",
+   "options": [
+    "A queue that stores duplicate values only",
+    "A copied source-code comment",
+    "An access path to an existing object or value",
+    "A special form of array sorting"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Queue contents and duplicate policy do not determine whether variables share an object.",
+    "1": "A comment documents code and does not provide access to a shared object.",
+    "2": "A reference provides an access path to an existing object or value rather than a separate copy.",
+    "3": "Sorting rearranges values and is not an access path to an existing object."
+   },
+   "solution": {
+    "text": "A reference provides an access path to an existing object or value rather than a separate copy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A text editor reverses recent changes by undoing the latest action before earlier ones. Which collection order fits this behaviour?",
+   "options": [
+    "A structure that returns the smallest key",
+    "A last-in, first-out structure",
+    "A graph with one vertex",
+    "A first-in, first-out structure"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Returning the smallest key describes priority ordering rather than the order of recent actions.",
+    "1": "A stack is last-in, first-out, so the most recent action is undone first.",
+    "2": "A graph with one vertex has no ordering rule for undo operations.",
+    "3": "A queue is first-in, first-out, which would undo the earliest action first."
+   },
+   "solution": {
+    "text": "A stack is last-in, first-out, so the most recent action is undone first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A new browser page is added to the current navigation history so it becomes the most recent item. What stack operation occurred?",
+   "options": [
+    "Finding a key in a tree",
+    "Adding an item to the top of a stack",
+    "Removing the oldest item from a queue",
+    "Sorting a list in place"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Tree search locates a value and is not insertion into a stack.",
+    "1": "Push adds an item to the top of a stack, making it the newest entry.",
+    "2": "Removing the oldest queue item is dequeue and does not add a new stack item.",
+    "3": "Sorting reorders a collection and does not perform a stack insertion."
+   },
+   "solution": {
+    "text": "Push adds an item to the top of a stack, making it the newest entry.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A program removes the most recently stored expression from its evaluation stack. Which operation is being performed?",
+   "options": [
+    "Removing the top item from a stack",
+    "Adding an item to the back of a queue",
+    "Inserting a node at a tree root",
+    "Comparing two array elements"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Pop removes the top item from a stack, following last-in, first-out order.",
+    "1": "Adding to a queue’s back is enqueue, not removal from the stack’s top.",
+    "2": "Tree insertion changes a hierarchy and does not remove a stack element.",
+    "3": "Comparisons inspect values and do not remove the most recently stored item."
+   },
+   "solution": {
+    "text": "Pop removes the top item from a stack, following last-in, first-out order.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A printer handles jobs in the order they were submitted. Which data structure models this service order?",
+   "options": [
+    "A structure that removes the largest value",
+    "An array that cannot change size",
+    "A first-in, first-out structure",
+    "A last-in, first-out structure"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Removing the largest value describes a priority rule rather than ordinary arrival order.",
+    "1": "Array size is an implementation detail and does not define queue behaviour.",
+    "2": "A queue is first-in, first-out, so the earliest submitted job is handled first.",
+    "3": "A stack removes the newest item first and would reverse the printer’s submission order."
+   },
+   "solution": {
+    "text": "A queue is first-in, first-out, so the earliest submitted job is handled first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A new customer joins the end of a waiting line represented in software. What queue operation adds them?",
+   "options": [
+    "Adding an item to the back of a queue",
+    "Returning the smallest hash key",
+    "Removing the front item from a queue",
+    "Adding a node to a binary search tree"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Enqueue adds a new item to the back of a queue, preserving arrival order.",
+    "1": "Hash-key ordering is unrelated to adding a waiting item.",
+    "2": "Removing the front item is dequeue, the opposite direction of this action.",
+    "3": "Tree insertion updates a search structure and does not join a queue."
+   },
+   "solution": {
+    "text": "Enqueue adds a new item to the back of a queue, preserving arrival order.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "The first customer in a software-managed line is served and removed. What operation did the system perform?",
+   "options": [
+    "Balancing a tree",
+    "Reversing an array in place",
+    "Removing an item from the front of a queue",
+    "Adding an item to the back of a queue"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Tree balancing restructures nodes and is not a queue removal operation.",
+    "1": "Array reversal changes order but does not remove the first queued item.",
+    "2": "Dequeue removes the item at the front of a first-in, first-out queue.",
+    "3": "Enqueue adds at the back; it does not remove the customer being served."
+   },
+   "solution": {
+    "text": "Dequeue removes the item at the front of a first-in, first-out queue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A fixed-size buffer reuses empty slots at its beginning after the rear reaches the final slot. What queue design is used?",
+   "options": [
+    "A tree whose root is also every leaf",
+    "A queue where the end can wrap to the beginning of storage",
+    "A stack whose top pointer never changes",
+    "A queue that removes items from both ends only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Tree roots and leaves describe hierarchy and do not represent a wrapping linear buffer.",
+    "1": "A circular queue lets its end wrap to the beginning of storage to reuse freed slots.",
+    "2": "A stack top changes as items are pushed or popped and does not wrap a queue buffer.",
+    "3": "A deque can support both-end operations, but circular indexing specifically reuses buffer positions."
+   },
+   "solution": {
+    "text": "A circular queue lets its end wrap to the beginning of storage to reuse freed slots.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A hospital triage system serves the most urgent case before someone who arrived earlier with a minor issue. What structure models this?",
+   "options": [
+    "A queue that always removes the oldest item only",
+    "A stack where every item has equal priority",
+    "A structure that removes items according to priority",
+    "A linked list sorted by insertion time only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ordinary FIFO service removes the oldest item, regardless of urgency.",
+    "1": "A stack with equal priorities provides no rule for serving the most urgent case first.",
+    "2": "A priority queue removes items according to their priority rather than arrival time alone.",
+    "3": "Insertion-time ordering ignores severity and cannot prioritise urgent cases."
+   },
+   "solution": {
+    "text": "A priority queue removes items according to their priority rather than arrival time alone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "An organisation chart starts with a director and branches into departments and teams. What data structure naturally represents this hierarchy?",
+   "options": [
+    "A hierarchical structure made of nodes and edges",
+    "A graph with no connections",
+    "A table where every key is identical",
+    "A sequence with one predecessor and successor per element"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A tree is a hierarchical structure made of nodes connected by edges.",
+    "1": "A graph with no edges cannot show reporting or parent-child relationships.",
+    "2": "Identical table keys violate typical key uniqueness and do not model hierarchy.",
+    "3": "A linear sequence has predecessor and successor links but does not branch into levels."
+   },
+   "solution": {
+    "text": "A tree is a hierarchical structure made of nodes connected by edges.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "When traversing an organisation tree, the search begins at the director and proceeds to departments below. What is the director node?",
+   "options": [
+    "A node with no parent that must be a leaf",
+    "The topmost node of a rooted tree",
+    "The final node visited in every traversal",
+    "A node with exactly two children"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A root has no parent but can have children, so it need not be a leaf.",
+    "1": "The root is the topmost node of a rooted tree and starts traversal.",
+    "2": "Traversal order varies, so the root is not necessarily visited last.",
+    "3": "A node can have exactly two children without being the root."
+   },
+   "solution": {
+    "text": "The root is the topmost node of a rooted tree and starts traversal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "A branch ends at a team with no subteams beneath it. What kind of node is this?",
+   "options": [
+    "A tree node with no children",
+    "The root of every nonempty tree",
+    "A node that must have two parents",
+    "A node that has at least one child"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A leaf node has no children, so the team ends that branch.",
+    "1": "The root is the tree’s topmost node and may have children.",
+    "2": "Trees generally assign each non-root node one parent, not two.",
+    "3": "A node with children is internal rather than a leaf."
+   },
+   "solution": {
+    "text": "A leaf node has no children, so the team ends that branch.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "A search structure allows each node to have a left child, a right child, both, or neither. What structure is this?",
+   "options": [
+    "A tree containing only two nodes",
+    "A tree in which each node has at most two children",
+    "A tree where all nodes have two parents",
+    "A tree with exactly two roots"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A binary tree can contain any number of nodes, including one or none.",
+    "1": "A binary tree allows each node to have at most two children.",
+    "2": "Nodes in a tree generally have one parent, while binary limits their number of children.",
+    "3": "A rooted tree has one root; ‘binary’ refers to the maximum children per node."
+   },
+   "solution": {
+    "text": "A binary tree allows each node to have at most two children.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "A search tree places smaller keys left of a node and larger keys right, so comparisons guide the next branch. What property is used?",
+   "options": [
+    "Every node must have exactly two children",
+    "Values are stored without any comparison",
+    "All leaves occur at different depths",
+    "Keys in left and right subtrees follow an ordering relative to each node"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A binary tree node may have zero, one, or two children; exactly two is not required.",
+    "1": "The ordering property depends on comparisons between keys, not comparison-free storage.",
+    "2": "Leaves may occur at different depths unless the tree is specifically balanced.",
+    "3": "Binary search trees order keys in left and right subtrees relative to each node."
+   },
+   "solution": {
+    "text": "Binary search trees order keys in left and right subtrees relative to each node.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "A scheduler estimates the longest chain from a tree’s root to a terminal node. Which structural measure is it finding?",
+   "options": [
+    "The total number of values in an array",
+    "The length of a longest root-to-leaf path under a stated convention",
+    "The number of children of the root only",
+    "The position of a node in an inorder traversal"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Array length counts stored values and does not measure a tree’s longest path.",
+    "1": "Tree height is the length of a longest root-to-leaf path under a stated convention.",
+    "2": "Root degree counts immediate children but ignores deeper levels in the tree.",
+    "3": "Inorder position is an ordering location and does not describe path length."
+   },
+   "solution": {
+    "text": "Tree height is the length of a longest root-to-leaf path under a stated convention.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "A traversal records a directory before visiting any of its subdirectories. Which tree traversal order is being used?",
+   "options": [
+    "Visit all leaves before the root",
+    "Visit nodes by insertion time",
+    "Visit a node before its subtrees",
+    "Visit a node between its left and right subtrees"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Leaves-first traversal is not preorder because preorder visits each node before descendants.",
+    "1": "Insertion time is not the defining order for a tree traversal.",
+    "2": "Preorder visits a node before its subtrees, enabling parent-first processing.",
+    "3": "Visiting between left and right subtrees is inorder, not root-first preorder."
+   },
+   "solution": {
+    "text": "Preorder visits a node before its subtrees, enabling parent-first processing.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "In a binary search tree, a traversal visits keys in sorted order by processing the left side, current node, then right side. Which order is this?",
+   "options": [
+    "Visit right subtree, then left subtree, then node",
+    "Visit node, then left subtree, then right subtree",
+    "Visit left subtree, node, then right subtree",
+    "Visit nodes in level order only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Right-left-node reverses subtree order and is a variant of postorder, not inorder.",
+    "1": "Node-left-right order is preorder and does not place the current node between subtrees.",
+    "2": "Inorder visits the left subtree, then node, then right subtree; BST keys appear sorted.",
+    "3": "Level order uses a queue to visit depths and does not recursively process left then node then right."
+   },
+   "solution": {
+    "text": "Inorder visits the left subtree, then node, then right subtree; BST keys appear sorted.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A program deletes a directory only after clearing all its child directories. Which traversal order supports this?",
+   "options": [
+    "Visit node before its left subtree",
+    "Visit a node after its subtrees",
+    "Visit nodes in breadth-first order",
+    "Visit each node by key size only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Visiting the node before its left subtree is preorder behaviour.",
+    "1": "Postorder processes a node after its subtrees, so children can be handled first.",
+    "2": "Breadth-first traversal visits level by level rather than completing children before their parent.",
+    "3": "Sorting by key size is not a tree traversal and may ignore parent-child structure."
+   },
+   "solution": {
+    "text": "Postorder processes a node after its subtrees, so children can be handled first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "A network graph search visits all nodes one edge away before moving to nodes two edges away. What traversal is used?",
+   "options": [
+    "Visit nodes in descending key order",
+    "Visit nodes level by level",
+    "Visit each node before descending left",
+    "Visit leaves before their parents only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Descending key order sorts values and may not follow graph distance from a start node.",
+    "1": "Breadth-first traversal visits nodes level by level, commonly using a queue.",
+    "2": "Preorder visits a node then descends, rather than completing an entire level first.",
+    "3": "Leaves-first order does not guarantee that all nodes at each depth are visited together."
+   },
+   "solution": {
+    "text": "Breadth-first traversal visits nodes level by level, commonly using a queue.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A scheduler stores tasks in a complete binary tree and keeps each parent at least as urgent as its children. What structure is used?",
+   "options": [
+    "A binary search tree with all keys unique",
+    "A linked list whose nodes have two parents",
+    "A sorted array that supports constant-time insertion",
+    "A complete binary tree satisfying a heap-order property"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A BST orders left and right keys, while a heap orders parents relative to children.",
+    "1": "A linked list is linear and nodes ordinarily have one predecessor, not two parents.",
+    "2": "A sorted array does not generally support constant-time insertion because elements may need shifting.",
+    "3": "A binary heap is a complete binary tree satisfying a heap-order property."
+   },
+   "solution": {
+    "text": "A binary heap is a complete binary tree satisfying a heap-order property.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "A priority queue needs the greatest key available at its root after each insertion. What relationship must hold between parents and children?",
+   "options": [
+    "Each parent key is smaller than every descendant",
+    "The root is always the smallest key",
+    "Leaves are always sorted from left to right",
+    "Each parent key is at least as large as its children"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A max-heap places parent keys no smaller than their children, rather than smaller.",
+    "1": "A smallest root characterises a min-heap, opposite the required maximum.",
+    "2": "Heap order does not sort leaves from left to right across the tree.",
+    "3": "In a max-heap, each parent key is at least as large as its children."
+   },
+   "solution": {
+    "text": "In a max-heap, each parent key is at least as large as its children.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A dictionary computes a function from each word to a storage slot for quick lookup. What data structure is being used?",
+   "options": [
+    "An array requiring all keys to be integers",
+    "A queue ordered by insertion time",
+    "A structure that uses a hash function to map keys to slots",
+    "A tree where every node stores a hash value only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Hash tables can support many key types; keys need not be integers.",
+    "1": "Queue order is based on insertion or priority, not a hash of the lookup key.",
+    "2": "A hash table uses a hash function to map keys to storage slots for efficient access.",
+    "3": "A tree organises nodes hierarchically and need not map each key directly to a slot."
+   },
+   "solution": {
+    "text": "A hash table uses a hash function to map keys to storage slots for efficient access.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "Two different usernames produce the same table index after hashing. What event has occurred?",
+   "options": [
+    "A key is found at its expected table location",
+    "A table is resized before insertion",
+    "Two distinct keys map to the same table location",
+    "A node has two children with equal values"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Finding a key at its expected slot is a successful lookup, not two keys competing for one slot.",
+    "1": "Resizing may reduce future collisions but is not itself the collision event.",
+    "2": "A hash collision occurs when distinct keys map to the same table location.",
+    "3": "Tree child values do not determine whether two hash keys share an index."
+   },
+   "solution": {
+    "text": "A hash collision occurs when distinct keys map to the same table location.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "When several keys hash to one index, the table stores a small linked collection at that slot. Which collision strategy is used?",
+   "options": [
+    "Handling hash collisions by storing a collection at a slot",
+    "Using a stack to reverse all table keys",
+    "Moving every item into a binary heap",
+    "Rejecting every key that maps to an occupied slot"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Separate chaining handles collisions by storing a collection, often a linked list, at each slot.",
+    "1": "A stack can reverse a sequence but does not provide the usual per-slot collision structure.",
+    "2": "A heap orders priorities and does not store colliding keys in per-slot collections.",
+    "3": "Rejecting every colliding key would lose data rather than resolve collisions."
+   },
+   "solution": {
+    "text": "Separate chaining handles collisions by storing a collection, often a linked list, at each slot.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A hash table keeps all entries inside its array and checks later slots when the computed slot is occupied. What method is this?",
+   "options": [
+    "Allowing duplicate slot addresses without resolution",
+    "Changing every key into a tree node",
+    "Resolving hash collisions by probing other table slots",
+    "Storing colliding values in external linked lists only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Two entries cannot occupy one slot without a collision-resolution rule.",
+    "1": "Tree nodes are an alternative structure and are not required for open addressing.",
+    "2": "Open addressing resolves collisions by probing other slots within the table.",
+    "3": "External per-slot lists describe separate chaining, not probing through the table array."
+   },
+   "solution": {
+    "text": "Open addressing resolves collisions by probing other slots within the table.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "An unsorted list is checked from the first item onward until the target is found or no items remain. What search method is used?",
+   "options": [
+    "Visiting tree nodes in inorder only",
+    "Comparing keys using a hash function",
+    "Repeatedly halving a sorted search interval",
+    "Checking elements in sequence until a match or end is found"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Inorder traversal follows a tree’s structure and is not a general sequential search of a list.",
+    "1": "Hash lookup computes a location rather than examining items one by one.",
+    "2": "Halving an ordered range is binary search and requires sorted data.",
+    "3": "Linear search checks elements in sequence until it finds a match or reaches the end."
+   },
+   "solution": {
+    "text": "Linear search checks elements in sequence until it finds a match or reaches the end.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "A sorted list has 1,024 records; each comparison discards half the remaining range. Which algorithm is applied?",
+   "options": [
+    "Following every link in a linked list",
+    "Checking each element from the beginning",
+    "Sorting data before each individual comparison",
+    "Repeatedly halving a sorted search range"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Following links visits list nodes sequentially and does not halve the candidate set.",
+    "1": "Checking each element sequentially is linear search and may inspect all records.",
+    "2": "Sorting once may be required, but sorting before every comparison is unnecessary.",
+    "3": "Binary search repeatedly halves a sorted search range, requiring ordered data."
+   },
+   "solution": {
+    "text": "Binary search repeatedly halves a sorted search range, requiring ordered data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A sorting routine scans the unsorted suffix, finds its smallest value, and places it at the next position. Which algorithm is used?",
+   "options": [
+    "Building a hash table from all keys",
+    "Partitioning around a pivot and recursing",
+    "Merging sorted halves recursively",
+    "Repeatedly selecting the smallest remaining item into place"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Hashing maps keys to slots and does not order values through repeated selection.",
+    "1": "Pivot partitioning describes quicksort and does not select the next smallest suffix value.",
+    "2": "Merging sorted halves is merge sort’s central operation rather than selecting one minimum per pass.",
+    "3": "Selection sort repeatedly selects the smallest remaining item and places it into its final position."
+   },
+   "solution": {
+    "text": "Selection sort repeatedly selects the smallest remaining item and places it into its final position.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "A nearly sorted list is updated by taking each next value and shifting larger earlier values right. Which algorithm follows this method?",
+   "options": [
+    "Selecting the minimum from the unsorted suffix",
+    "Using a stack to store every comparison",
+    "Splitting the list into equal halves",
+    "Inserting each next item into its place in a sorted prefix"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Selecting the minimum on each pass is selection sort, not inserting each next item into a prefix.",
+    "1": "A stack is not required to maintain the sorted prefix during insertion sort.",
+    "2": "Splitting into halves is characteristic of divide-and-conquer methods such as merge sort.",
+    "3": "Insertion sort inserts each next item into its correct position within a sorted prefix."
+   },
+   "solution": {
+    "text": "Insertion sort inserts each next item into its correct position within a sorted prefix.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "A routine splits a list into smaller lists, sorts them, and combines the sorted results. Which algorithm is being applied?",
+   "options": [
+    "Comparing only adjacent items once",
+    "Sorting smaller parts and merging them",
+    "Placing each value in a hash bucket",
+    "Choosing one pivot and partitioning around it"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "One adjacent pass is insufficient to fully sort general data and is not merge sort.",
+    "1": "Merge sort divides data into smaller parts, sorts them, and merges sorted parts.",
+    "2": "Hash buckets group keys for lookup rather than producing sorted partitions.",
+    "3": "Choosing a pivot and partitioning describes quicksort’s divide strategy."
+   },
+   "solution": {
+    "text": "Merge sort divides data into smaller parts, sorts them, and merges sorted parts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "A sorting algorithm chooses a pivot, separates smaller and larger values, then sorts the resulting sections. Which algorithm is this?",
+   "options": [
+    "Searching a tree without comparing keys",
+    "Merging two sorted linked lists only",
+    "Selecting the minimum item on every pass",
+    "Partitioning around a pivot and sorting the partitions"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Searching a tree locates values and does not sort an array around a pivot.",
+    "1": "Merging sorted lists is central to merge sort rather than pivot-based partitioning.",
+    "2": "Selecting the minimum repeatedly is selection sort, not pivot partitioning.",
+    "3": "Quicksort partitions around a pivot and recursively sorts the resulting subarrays."
+   },
+   "solution": {
+    "text": "Quicksort partitions around a pivot and recursively sorts the resulting subarrays.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "Two records have the same last name, and after sorting by last name they remain in their original relative order. What property does the sort have?",
+   "options": [
+    "An algorithm that always runs in constant time",
+    "An algorithm that uses no comparisons",
+    "An algorithm that preserves the order of equal-key items",
+    "An algorithm that cannot sort duplicate values"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Constant runtime is a complexity claim and says nothing about preserving equal-key order.",
+    "1": "Comparison count does not determine stability; some stable algorithms use comparisons.",
+    "2": "A stable sort preserves the order of items with equal keys.",
+    "3": "Stable algorithms can sort duplicates; stability preserves their prior relative order."
+   },
+   "solution": {
+    "text": "A stable sort preserves the order of items with equal keys.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "A routine rearranges its input array using only a few temporary variables instead of allocating another array of equal size. What property is shown?",
+   "options": [
+    "An algorithm that stores all data in a new file",
+    "An algorithm that must run on a single processor",
+    "An algorithm using only a limited amount of extra storage",
+    "An algorithm that cannot modify its input"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Writing all data to a new file requires substantial extra storage rather than operating in place.",
+    "1": "Processor count concerns parallelism and does not define auxiliary memory use.",
+    "2": "An in-place algorithm typically uses only a limited amount of extra storage.",
+    "3": "In-place algorithms commonly modify their input while using limited auxiliary storage."
+   },
+   "solution": {
+    "text": "An in-place algorithm typically uses only a limited amount of extra storage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "An analyst compares how operation counts change as input size grows from 100 records to 10,000. What algorithm property is studied?",
+   "options": [
+    "The amount of memory available in a machine",
+    "The number of values in the output only",
+    "A description of how running time grows with input size",
+    "The exact time a program takes on every computer"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Available memory is a resource constraint and is studied through space complexity.",
+    "1": "Output size may affect work but does not alone define an algorithm’s growth rate.",
+    "2": "Time complexity describes how running time or operation count grows as input size increases.",
+    "3": "Exact elapsed time varies by hardware and implementation; complexity models growth instead."
+   },
+   "solution": {
+    "text": "Time complexity describes how running time or operation count grows as input size increases.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "A recursive algorithm stores additional frames as input grows, so its memory use increases with problem size. What is analysed?",
+   "options": [
+    "The size of the largest key in an array",
+    "A description of how memory use grows with input size",
+    "The elapsed time required to read input",
+    "The number of branches in a source file"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Key magnitude does not directly measure the algorithm’s memory growth.",
+    "1": "Space complexity describes how memory use grows with input size, including relevant auxiliary storage.",
+    "2": "Input-reading time is a runtime cost, while the scenario concerns additional memory consumption.",
+    "3": "Source branches count code structure and do not measure memory required during execution."
+   },
+   "solution": {
+    "text": "Space complexity describes how memory use grows with input size, including relevant auxiliary storage.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "A report states an algorithm’s worst-case growth is bounded by a constant multiple of n squared for large inputs. What notation expresses this?",
+   "options": [
+    "A guarantee that an algorithm is optimal",
+    "An exact count of processor cycles in every run",
+    "An asymptotic upper-bound description of growth",
+    "A notation used only for memory addresses"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An upper bound does not prove an algorithm is optimal compared with all alternatives.",
+    "1": "Big-O abstracts growth rates and does not give an exact cycle count for every execution.",
+    "2": "Big-O notation describes an asymptotic upper bound on resource growth.",
+    "3": "Memory addresses use hexadecimal or binary representations, not asymptotic growth notation."
+   },
+   "solution": {
+    "text": "Big-O notation describes an asymptotic upper bound on resource growth.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "If input doubles and an algorithm’s main operation count roughly doubles under the model, what growth class is suggested?",
+   "options": [
+    "Growth proportional to the square of input size",
+    "Constant growth regardless of input size",
+    "Growth proportional to input size under the model used",
+    "Growth proportional to input size factorial"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Quadratic growth increases roughly fourfold when input doubles, unlike the observed doubling.",
+    "1": "Constant growth remains about the same as input grows, unlike the measured increase.",
+    "2": "Linear-time growth is proportional to input size under the operation-count model.",
+    "3": "Factorial growth rises far faster than input size and is not proportional to n."
+   },
+   "solution": {
+    "text": "Linear-time growth is proportional to input size under the operation-count model.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A search halves its candidate set after every comparison, so doubling the data adds about one step. What growth pattern does it have?",
+   "options": [
+    "Growth that is always exponential",
+    "Growth by a logarithm of input size under the model used",
+    "Growth proportional to all pairs of inputs",
+    "A fixed number of operations independent of data"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Exponential growth multiplies rapidly with input size and is not the pattern described.",
+    "1": "Logarithmic growth increases by a small amount when input size multiplies, as repeated halving shows.",
+    "2": "Pairwise comparisons are typically quadratic and grow much faster than one extra step per doubling.",
+    "3": "Constant time uses a fixed number of operations, while this search needs more steps for larger data."
+   },
+   "solution": {
+    "text": "Logarithmic growth increases by a small amount when input size multiplies, as repeated halving shows.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "A factorial function solves n! by computing n times the result for n−1 until it reaches a simple input. What technique is used?",
+   "options": [
+    "A class storing two parent pointers",
+    "A pointer referring to an array index",
+    "A function calling itself on a smaller problem",
+    "A loop that never changes state"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Parent pointers describe a node structure and are unrelated to a function’s self-call.",
+    "1": "Array references locate elements and do not describe repeated function calls.",
+    "2": "Recursion is a function calling itself on a smaller problem until a base case applies.",
+    "3": "A loop that never progresses can fail to terminate and does not solve smaller subproblems."
+   },
+   "solution": {
+    "text": "Recursion is a function calling itself on a smaller problem until a base case applies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A recursive sum function returns zero when no values remain, preventing another self-call. What role does that condition serve?",
+   "options": [
+    "A call that repeats with identical input forever",
+    "A tree traversal visiting only the root",
+    "A condition that terminates recursive calls",
+    "A global variable shared across all functions"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Repeating identical input makes no progress and can cause unbounded recursive calls.",
+    "1": "Visiting a root is a traversal action, not necessarily the stopping condition of a recursive function.",
+    "2": "A base case is a condition that terminates recursive calls with a direct result.",
+    "3": "A global variable may hold state but does not define when recursion stops."
+   },
+   "solution": {
+    "text": "A base case is a condition that terminates recursive calls with a direct result.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A program requests space for a variable-sized collection after learning how many records were received. What memory operation is this?",
+   "options": [
+    "Converting a pointer into a string",
+    "Declaring all memory at compile time only",
+    "Sorting all records before execution",
+    "Requesting memory during program execution"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Pointer formatting changes representation and does not request memory from a runtime allocator.",
+    "1": "Compile-time allocation fixes storage requirements earlier and cannot adapt to the runtime record count.",
+    "2": "Sorting changes data order and is unrelated to obtaining memory for a collection.",
+    "3": "Dynamic memory allocation requests storage during program execution when size becomes known."
+   },
+   "solution": {
+    "text": "Dynamic memory allocation requests storage during program execution when size becomes known.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "A program allocates memory for each request but loses every reference without freeing it, so available memory shrinks. What defect is present?",
+   "options": [
+    "A compiler warning about variable names",
+    "Allocated memory that is no longer needed but not released or reachable for reuse",
+    "A stack item removed by pop",
+    "A valid pointer to an active object"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Variable-name warnings concern code quality and do not explain unreleased allocations.",
+    "1": "A memory leak occurs when allocated memory is no longer needed but is not released or reusable.",
+    "2": "Popping a stack item removes a data element and does not inherently leak allocated memory.",
+    "3": "A reachable active object can still be used and is not necessarily leaked."
+   },
+   "solution": {
+    "text": "A memory leak occurs when allocated memory is no longer needed but is not released or reusable.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "A function call creates local variables and a return address that disappear automatically when the function returns. What allocation commonly supports this?",
+   "options": [
+    "A queue operation that removes an element",
+    "A hashing strategy for collisions",
+    "Memory management commonly used for automatic local storage and call frames",
+    "A method for placing all objects on a heap"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Queue removal changes collection contents and is unrelated to memory for local variables.",
+    "1": "Hash collision resolution concerns keys and slots, not function-call memory management.",
+    "2": "Stack allocation commonly manages automatic local storage and function call frames.",
+    "3": "Heap allocation provides dynamic lifetime and is not the usual automatic call-frame storage."
+   },
+   "solution": {
+    "text": "Stack allocation commonly manages automatic local storage and function call frames.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A program creates an object whose lifetime may extend beyond the current function call and requests storage at runtime. What allocation is used?",
+   "options": [
+    "Dynamic memory allocation from a managed or runtime heap",
+    "A tree traversal order",
+    "An array sort that uses a pivot",
+    "A fixed-size local array in every function"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Heap allocation requests dynamic memory from a managed or runtime heap.",
+    "1": "Tree traversal orders determine node visitation and do not allocate an object’s storage.",
+    "2": "Pivot-based sorting rearranges data and has no relation to object lifetime allocation.",
+    "3": "A fixed local array typically has automatic scope and is not general runtime heap allocation."
+   },
+   "solution": {
+    "text": "Heap allocation requests dynamic memory from a managed or runtime heap.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "A stack is specified by push, pop, and peek operations, while implementations may use arrays or linked lists. What concept is this?",
+   "options": [
+    "A source file with no executable statements",
+    "A pointer that does not refer to an object",
+    "A specification of values and operations independent of implementation",
+    "A specific memory layout required for all languages"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A non-executable file is not a specification of values and supported operations.",
+    "1": "A null pointer is a runtime value and does not define an abstract collection interface.",
+    "2": "An abstract data type specifies values and operations independently of implementation choices.",
+    "3": "An abstract data type specifies behaviour without requiring one physical memory layout."
+   },
+   "solution": {
+    "text": "An abstract data type specifies values and operations independently of implementation choices.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q57",
+   "type": "written",
+   "prompt": "Compare arrays and linked lists in terms of access and storage organisation.",
+   "marks": 10,
+   "rubric": "An array stores elements in indexed sequence locations and can provide direct access by index, subject to its implementation. A linked list stores nodes connected by references, so reaching a later node generally requires following links. Arrays may be convenient for indexed access, while linked lists can support certain insertions and removals without shifting a contiguous sequence. Each structure has memory and performance trade-offs.",
+   "solution": {
+    "text": "An array stores elements in indexed sequence locations and can provide direct access by index, subject to its implementation. A linked list stores nodes connected by references, so reaching a later node generally requires following links. Arrays may be convenient for indexed access, while linked lists can support certain insertions and removals without shifting a contiguous sequence. Each structure has memory and performance trade-offs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q58",
+   "type": "written",
+   "prompt": "Explain how stacks and queues differ and describe one application for each.",
+   "marks": 10,
+   "rubric": "A stack follows last-in, first-out order; push adds to the top and pop removes the top. It can support undo history or function-call management. A queue follows first-in, first-out order; enqueue adds at the back and dequeue removes from the front. It can represent jobs waiting for service. The required order determines which structure fits.",
+   "solution": {
+    "text": "A stack follows last-in, first-out order; push adds to the top and pop removes the top. It can support undo history or function-call management. A queue follows first-in, first-out order; enqueue adds at the back and dequeue removes from the front. It can represent jobs waiting for service. The required order determines which structure fits.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q59",
+   "type": "written",
+   "prompt": "Describe the binary search tree ordering property and explain how inorder traversal uses it.",
+   "marks": 10,
+   "rubric": "In a binary search tree, keys in the left subtree are ordered below the node’s key and keys in the right subtree above it, according to the chosen duplicate policy. Inorder traversal visits the left subtree, then the node, then the right subtree. Under the ordering property, this traversal lists keys in sorted order. A badly shaped tree can still have inefficient operations.",
+   "solution": {
+    "text": "In a binary search tree, keys in the left subtree are ordered below the node’s key and keys in the right subtree above it, according to the chosen duplicate policy. Inorder traversal visits the left subtree, then the node, then the right subtree. Under the ordering property, this traversal lists keys in sorted order. A badly shaped tree can still have inefficient operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q60",
+   "type": "written",
+   "prompt": "Compare merge sort and quicksort at a high level.",
+   "marks": 10,
+   "rubric": "Merge sort divides data into smaller parts, sorts them, and merges sorted parts. Quicksort partitions data around a pivot and recursively sorts the partitions. Both use divide-and-conquer ideas. Their time and extra-space behaviour depends on implementation and input conditions; a good analysis should state assumptions rather than treating one as universally faster.",
+   "solution": {
+    "text": "Merge sort divides data into smaller parts, sorts them, and merges sorted parts. Quicksort partitions data around a pivot and recursively sorts the partitions. Both use divide-and-conquer ideas. Their time and extra-space behaviour depends on implementation and input conditions; a good analysis should state assumptions rather than treating one as universally faster.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q61",
+   "type": "written",
+   "prompt": "Explain what Big-O notation communicates and why it is useful.",
+   "marks": 10,
+   "rubric": "Big-O notation describes an asymptotic upper-bound pattern for how an algorithm’s resource use grows with input size, under a stated model. It helps compare approaches as inputs become large while abstracting away many machine-specific details. It does not give the exact runtime on every computer. Complexity analysis should identify the resource being discussed, such as time or space.",
+   "solution": {
+    "text": "Big-O notation describes an asymptotic upper-bound pattern for how an algorithm’s resource use grows with input size, under a stated model. It helps compare approaches as inputs become large while abstracting away many machine-specific details. It does not give the exact runtime on every computer. Complexity analysis should identify the resource being discussed, such as time or space.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "csc-301-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Explain how hashing handles keys and what happens when a collision occurs.",
+   "marks": 10,
+   "rubric": "A hash function maps a key to a table location. Different keys can map to the same location, producing a collision. Separate chaining stores colliding entries in a collection associated with that location, while open addressing probes other table slots. Good performance depends on the hash function, table capacity, and collision strategy; a collision does not mean the key is lost.",
+   "solution": {
+    "text": "A hash function maps a key to a table location. Different keys can map to the same location, producing a collision. Separate chaining stores colliding entries in a collection associated with that location, while open addressing probes other table slots. Good performance depends on the hash function, table capacity, and collision strategy; a collision does not mean the key is lost.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

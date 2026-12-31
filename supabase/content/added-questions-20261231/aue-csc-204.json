@@ -1,0 +1,489 @@
+{
+ "courseCode": "AUE-CSC 204",
+ "questions": [
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A developer marks a title, paragraph, and list so a browser can interpret the page structure. Which language supplies these tags?",
+   "options": [
+    "A database language used to query tables",
+    "The markup language used to structure web page content",
+    "A programming language executed only by a server",
+    "A protocol that encrypts network traffic"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "SQL queries relational databases and does not define a web document’s content structure.",
+    "1": "HTML uses markup elements to structure page content such as headings, paragraphs, and lists.",
+    "2": "JavaScript can execute in browsers and servers, but HTML supplies document structure.",
+    "3": "TLS protects data in transit; it is not a language for marking page elements."
+   },
+   "solution": {
+    "text": "HTML uses markup elements to structure page content such as headings, paragraphs, and lists.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A page already has headings and links, but a designer changes their spacing, colour, and layout. Which language describes these visual rules?",
+   "options": [
+    "A protocol for transferring email",
+    "A language used to describe the presentation of web documents",
+    "A format for storing relational database rows",
+    "A tool used only to compile JavaScript"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Email transfer protocols move messages between systems, not style web elements.",
+    "1": "CSS describes presentation such as colour, spacing, typography, and layout of web content.",
+    "2": "Database formats store structured records and do not set presentation rules for web documents.",
+    "3": "CSS styles documents and is not a compiler restricted to JavaScript."
+   },
+   "solution": {
+    "text": "CSS describes presentation such as colour, spacing, typography, and layout of web content.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A button click opens a menu and updates the page without reloading. Which language commonly implements this behaviour?",
+   "options": [
+    "A database management system",
+    "A markup language for defining page headings",
+    "A network cable standard",
+    "A programming language commonly used to add behaviour to web pages"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A database system stores and queries data, whereas JavaScript can respond to user events.",
+    "1": "HTML marks up headings and page structure, while scripts commonly implement interactive behaviour.",
+    "2": "Cable standards define physical networking and do not provide page interaction logic.",
+    "3": "JavaScript is a programming language often used in browsers to add behaviour to web pages."
+   },
+   "solution": {
+    "text": "JavaScript is a programming language often used in browsers to add behaviour to web pages.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "A browser requests a page and the host sends a response containing the requested resource. Which protocol governs this exchange?",
+   "options": [
+    "A programming language for browser styling",
+    "An application protocol used for web communication",
+    "A hardware interface for displays",
+    "A file compression algorithm"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "CSS controls visual presentation and does not define the browser-server request and response protocol.",
+    "1": "HTTP is an application protocol used for communication between web clients and servers.",
+    "2": "Display interfaces connect hardware components and do not transport web resource requests.",
+    "3": "Compression reduces data size and can operate alongside HTTP, but it is not the web exchange protocol."
+   },
+   "solution": {
+    "text": "HTTP is an application protocol used for communication between web clients and servers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A browser establishes an encrypted connection before sending an HTTP request to a site. What protocol form is being used?",
+   "options": [
+    "A browser extension language",
+    "HTTP communication protected using TLS",
+    "A database backup format",
+    "A version of HTML with extra tags"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Extension APIs add browser features, while HTTPS secures web protocol communication.",
+    "1": "HTTPS is HTTP protected by TLS, which provides encryption and server authentication in transit.",
+    "2": "Database backups preserve stored data and do not encrypt browser-server HTTP sessions.",
+    "3": "HTML defines page structure; adding tags does not secure network communication."
+   },
+   "solution": {
+    "text": "HTTPS is HTTP protected by TLS, which provides encryption and server authentication in transit.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A user enters an address that identifies a scheme, host, and path to a document. What kind of string is this?",
+   "options": [
+    "An address identifying a resource on a network",
+    "A unique password for a web server",
+    "A data type for storing a colour",
+    "A style rule applied to a page element"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A URL identifies a resource location and may specify scheme, host, path, or query.",
+    "1": "Passwords authenticate access and should not be treated as resource addresses.",
+    "2": "Colour data represent styling values and are unrelated to locating a web resource.",
+    "3": "A CSS declaration styles an element and does not identify a network resource’s location."
+   },
+   "solution": {
+    "text": "A URL identifies a resource location and may specify scheme, host, path, or query.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A browser looks up a human-readable domain and receives the address needed to contact its host. Which service performed the lookup?",
+   "options": [
+    "A language used to style document layouts",
+    "A protocol that stores browser history",
+    "A system for encrypting local files",
+    "A system that maps domain names to network addresses"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "CSS styles page layout rather than translating host names into addresses.",
+    "1": "Browser history records visited resources and is not the domain-name resolution service.",
+    "2": "Local file encryption protects stored content and does not resolve domain names to network addresses.",
+    "3": "DNS maps domain names to network addresses so clients can locate services."
+   },
+   "solution": {
+    "text": "DNS maps domain names to network addresses so clients can locate services.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A machine receives HTTP requests and sends page files or generated responses back to clients. What provides this service?",
+   "options": [
+    "A database row used for one visitor",
+    "A stylesheet that defines page colours",
+    "Software or a computer that responds to web requests",
+    "A browser feature that edits local images"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A database row stores data, whereas a web server handles requests and returns responses.",
+    "1": "A stylesheet controls presentation and is content a server may deliver, not the server itself.",
+    "2": "A web server is software or a computer that responds to web requests.",
+    "3": "Image editing happens in a browser or graphics tool and does not answer client web requests."
+   },
+   "solution": {
+    "text": "A web server is software or a computer that responds to web requests.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A user’s application requests a web page, interprets its HTML and CSS, and displays the result. What software is this?",
+   "options": [
+    "A programming language for page layout",
+    "Client software that requests and renders web resources",
+    "A server process that assigns domain names",
+    "A service that stores DNS records only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "CSS describes layout and appearance, not the application that requests and displays resources.",
+    "1": "Browsers act as clients by requesting resources and rendering them for users.",
+    "2": "DNS servers resolve names; they do not render pages for people.",
+    "3": "DNS stores or serves name records, while browsers interpret web documents."
+   },
+   "solution": {
+    "text": "Browsers act as clients by requesting resources and rendering them for users.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A document contains a paragraph marked with opening and closing tags, and the browser treats it as one component. What is it?",
+   "options": [
+    "A compiled instruction in a database",
+    "A browser setting for font size",
+    "A document component identified by markup",
+    "A network connection between two routers"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Database instructions and compiled code are unrelated to markup elements in a web document.",
+    "1": "Font size is a style property, not the structural component identified by HTML markup.",
+    "2": "An HTML element is a document component represented by markup, often with tags and content.",
+    "3": "Router links connect networks and are not components marked within an HTML document."
+   },
+   "solution": {
+    "text": "An HTML element is a document component represented by markup, often with tags and content.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "An image tag includes src and alt values that specify its file and text alternative. What are these values called?",
+   "options": [
+    "A browser history entry",
+    "Additional information specified on an element",
+    "A separate server required for every tag",
+    "A CSS file stored in a database"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "History entries record navigation and do not specify an image’s source or text alternative.",
+    "1": "Attributes provide additional information or settings on an HTML element.",
+    "2": "HTML tags do not each require a dedicated server; attributes add information to elements.",
+    "3": "A CSS file contains style rules and is not the name for element metadata values."
+   },
+   "solution": {
+    "text": "Attributes provide additional information or settings on an HTML element.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A page uses nav for navigation, main for primary content, and article for an independent story. What quality does this markup provide?",
+   "options": [
+    "Markup whose elements communicate the meaning of content",
+    "Markup that uses only visual styling",
+    "Markup that hides all page content",
+    "Markup that runs database queries"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Semantic HTML uses elements whose names communicate content meaning and document structure.",
+    "1": "Visual styling is primarily handled by CSS; semantic elements express the roles of content.",
+    "2": "Semantic markup identifies content structure rather than hiding it from readers and tools.",
+    "3": "Database queries retrieve data and are not executed by semantic HTML elements."
+   },
+   "solution": {
+    "text": "Semantic HTML uses elements whose names communicate content meaning and document structure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A site rearranges its navigation and columns on a phone while keeping content usable on a desktop. What design approach is shown?",
+   "options": [
+    "Design that always uses one fixed pixel width",
+    "Design that adapts a layout to different screen sizes",
+    "Design that removes content on mobile devices",
+    "Design that works only without a browser"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A fixed-width layout may overflow small screens and does not adapt to viewport changes.",
+    "1": "Responsive design adapts layouts to different viewport sizes while preserving access to content.",
+    "2": "Removing content can reduce access rather than make the layout respond to device constraints.",
+    "3": "Responsive web design is intended to work in browsers across screen sizes."
+   },
+   "solution": {
+    "text": "Responsive design adapts layouts to different viewport sizes while preserving access to content.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A stylesheet applies the same colour rule to every element with class notice. What part identifies the targeted elements?",
+   "options": [
+    "A pattern that identifies elements for styling",
+    "A tool that selects a web hosting provider",
+    "A method for choosing database indexes",
+    "A command that removes HTML from a server"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A CSS selector matches elements so style declarations can be applied to them.",
+    "1": "Choosing a hosting provider concerns deployment, not targeting document elements for styling.",
+    "2": "Database indexes speed queries and do not identify HTML elements for CSS rules.",
+    "3": "Removing server HTML is not the role of a selector in a stylesheet."
+   },
+   "solution": {
+    "text": "A CSS selector matches elements so style declarations can be applied to them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A script finds a paragraph node, changes its text, and inserts a new list item. What document model is it manipulating?",
+   "options": [
+    "A structured object representation of a web document",
+    "A stylesheet file format",
+    "A server-side encryption standard",
+    "A domain name registration system"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The DOM represents a web document as structured objects that scripts can inspect and modify.",
+    "1": "CSS files contain style rules, while the DOM represents the page’s document structure.",
+    "2": "Encryption standards protect data in transit and do not represent page nodes for scripts.",
+    "3": "Domain registration links names to ownership and is separate from a document’s internal structure."
+   },
+   "solution": {
+    "text": "The DOM represents a web document as structured objects that scripts can inspect and modify.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "Before submitting a form, the browser checks that an email field contains a plausible address. Where is this validation performed?",
+   "options": [
+    "A database backup performed by the browser",
+    "A guarantee that server data is always valid",
+    "A method for hiding all form fields",
+    "Checks performed in the user’s browser before submission"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Database backups preserve data and are unrelated to checking a form before submission.",
+    "1": "Browser checks can be bypassed, so they cannot guarantee that server-received data is valid.",
+    "2": "Hiding fields changes presentation and does not check submitted values.",
+    "3": "Client-side validation runs in the user’s browser before data is submitted to a server."
+   },
+   "solution": {
+    "text": "Client-side validation runs in the user’s browser before data is submitted to a server.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A server rejects a form submission whose account number is invalid, even if browser checks were bypassed. What protection is being applied?",
+   "options": [
+    "A domain name lookup performed by CSS",
+    "Checks performed by the server on received data",
+    "A visual effect that highlights invalid text only",
+    "A browser cache control directive"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "DNS resolution maps names to addresses and is not performed by CSS or form validation.",
+    "1": "Server-side validation checks data on the receiving server and remains necessary even when browser checks exist.",
+    "2": "A visual warning improves usability but cannot enforce rules on the server’s stored data.",
+    "3": "Cache directives control storage behaviour and do not verify submitted account values."
+   },
+   "solution": {
+    "text": "Server-side validation checks data on the receiving server and remains necessary even when browser checks exist.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A site stores a small preference in the browser so it can remember the user’s language on a later visit. What is stored?",
+   "options": [
+    "A small piece of data stored by a browser for a site",
+    "A program that compiles HTML into CSS",
+    "A database table containing every web page",
+    "A network packet that always contains a password"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A cookie is a small piece of data a browser stores for a website.",
+    "1": "HTML and CSS are separate technologies; cookies are data values rather than compilers.",
+    "2": "A cookie does not contain every page; it stores limited site-related state or preferences.",
+    "3": "Cookies may hold identifiers but do not always contain passwords, which should not be stored carelessly."
+   },
+   "solution": {
+    "text": "A cookie is a small piece of data a browser stores for a website.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A site adds keyboard navigation, captions, and text alternatives so more people can use its content. What design goal is this?",
+   "options": [
+    "Designing web content so people with varied abilities can use it",
+    "Reducing every page to one colour",
+    "Removing text alternatives from images",
+    "Making a website available only to registered staff"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Accessibility designs content so people with varied abilities can perceive, navigate, and use it.",
+    "1": "Using one colour does not ensure readable contrast or support people with diverse needs.",
+    "2": "Text alternatives help convey image information to people using assistive technology.",
+    "3": "Restricting access limits who can use a site and contradicts inclusive design."
+   },
+   "solution": {
+    "text": "Accessibility designs content so people with varied abilities can perceive, navigate, and use it.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q20",
+   "type": "written",
+   "prompt": "Explain how HTML, CSS, and JavaScript commonly work together in a web page.",
+   "marks": 10,
+   "rubric": "HTML gives a page its structure and identifies content such as headings, links, and forms. CSS describes presentation, including layout and visual styles. JavaScript can respond to events and update page behaviour. A browser processes these resources together to present an interactive document. Clear separation of responsibilities can make a site easier to maintain.",
+   "solution": {
+    "text": "HTML gives a page its structure and identifies content such as headings, links, and forms. CSS describes presentation, including layout and visual styles. JavaScript can respond to events and update page behaviour. A browser processes these resources together to present an interactive document. Clear separation of responsibilities can make a site easier to maintain.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q21",
+   "type": "written",
+   "prompt": "Describe the steps that occur when a browser requests a page using a domain name.",
+   "marks": 10,
+   "rubric": "The browser resolves the domain name through DNS to obtain a network address. It then makes a request to the relevant server using a web protocol such as HTTPS. The server processes the request and returns a response, often containing HTML and references to other resources. The browser reads those resources and renders the page. Exact details can vary with caching and application design.",
+   "solution": {
+    "text": "The browser resolves the domain name through DNS to obtain a network address. It then makes a request to the relevant server using a web protocol such as HTTPS. The server processes the request and returns a response, often containing HTML and references to other resources. The browser reads those resources and renders the page. Exact details can vary with caching and application design.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q22",
+   "type": "written",
+   "prompt": "Explain why responsive design and accessibility should be considered in web development.",
+   "marks": 10,
+   "rubric": "Responsive design helps a layout remain usable across different screen sizes and devices. Accessibility considers how people with varied abilities interact with content, including keyboard use and assistive technologies. Developers can use meaningful structure, readable contrast, text alternatives, and flexible layouts. These practices improve access and usability for a broader range of users.",
+   "solution": {
+    "text": "Responsive design helps a layout remain usable across different screen sizes and devices. Accessibility considers how people with varied abilities interact with content, including keyboard use and assistive technologies. Developers can use meaningful structure, readable contrast, text alternatives, and flexible layouts. These practices improve access and usability for a broader range of users.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q23",
+   "type": "written",
+   "prompt": "Distinguish client-side and server-side validation and explain why both may be useful.",
+   "marks": 10,
+   "rubric": "Client-side validation runs in the browser and can give users quick feedback before they submit a form. Server-side validation checks data after it reaches the server and is necessary because browser checks can be bypassed. Both can improve the user experience and protect application logic. The server must treat received input as untrusted and validate it independently.",
+   "solution": {
+    "text": "Client-side validation runs in the browser and can give users quick feedback before they submit a form. Server-side validation checks data after it reaches the server and is necessary because browser checks can be bypassed. Both can improve the user experience and protect application logic. The server must treat received input as untrusted and validate it independently.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q24",
+   "type": "written",
+   "prompt": "Describe the role of HTTP and HTTPS in web communication.",
+   "marks": 10,
+   "rubric": "HTTP is an application protocol used for requests and responses between web clients and servers. HTTPS protects HTTP communication using TLS, helping provide confidentiality and integrity in transit and authentication of the server. HTTPS does not prove that a site’s content is truthful or safe, so users and developers still need other checks.",
+   "solution": {
+    "text": "HTTP is an application protocol used for requests and responses between web clients and servers. HTTPS protects HTTP communication using TLS, helping provide confidentiality and integrity in transit and authentication of the server. HTTPS does not prove that a site’s content is truthful or safe, so users and developers still need other checks.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "aue-csc-204-exam-questions-add-20261231-q25",
+   "type": "written",
+   "prompt": "Explain what the DOM is and how a script can use it.",
+   "marks": 10,
+   "rubric": "The Document Object Model is a structured object representation of a web document. Browser scripts can use it to find elements, read or change content, and respond to events. For example, a script may update a status message after a form action. Developers should keep the page usable and avoid relying only on visual changes to communicate important information.",
+   "solution": {
+    "text": "The Document Object Model is a structured object representation of a web document. Browser scripts can use it to find elements, read or change content, and respond to events. For example, a script may update a status message after a form action. Developers should keep the page usable and avoid relying only on visual changes to communicate important information.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

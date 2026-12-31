@@ -1,0 +1,1369 @@
+{
+ "courseCode": "INS 204",
+ "questions": [
+  {
+   "id": "ins-204-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A team studies current workflows, user needs, and constraints before deciding what a new solution must do. Which activity is this?",
+   "options": [
+    "Testing only the final interface",
+    "Writing source code before meeting users",
+    "Installing hardware without identifying a need",
+    "Studying a system and its needs to understand what it should do"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Interface testing occurs after design and does not establish the system's requirements and constraints.",
+    "1": "Coding before understanding users risks implementing assumptions instead of analysing the business problem.",
+    "2": "Installing equipment without defining a need is implementation, not investigation of the problem to solve.",
+    "3": "Systems analysis investigates current processes, user needs, and constraints to establish what a solution must support."
+   },
+   "solution": {
+    "text": "Systems analysis investigates current processes, user needs, and constraints to establish what a solution must support.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "After requirements are approved, architects specify components, data, and interfaces for the new application. Which activity is this?",
+   "options": [
+    "Collecting data without analysing it",
+    "Operating a system after retirement",
+    "Listing complaints without proposing a solution",
+    "Specifying how a proposed system will meet requirements"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Collecting evidence is fact-finding; design turns approved requirements into a solution structure.",
+    "1": "Post-retirement operation is outside design work, which plans the structure before implementation.",
+    "2": "Listing complaints without proposing a solution remains problem discovery rather than system design.",
+    "3": "Systems design specifies how components, data, and interfaces will meet approved requirements."
+   },
+   "solution": {
+    "text": "Systems design specifies how components, data, and interfaces will meet approved requirements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A project team decides which processes belong to a new payroll system and which remain external. What are they defining?",
+   "options": [
+    "The physical edge of a computer screen",
+    "A database field separating first and last names",
+    "A rule that forbids users from giving feedback",
+    "The line that defines what is inside a system and what is external"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A screen's physical edge is a display property, not the boundary separating system responsibilities.",
+    "1": "A name field structures stored data and does not decide which processes are inside project scope.",
+    "2": "Suppressing user feedback is a governance choice, not a definition of the system's scope edge.",
+    "3": "A system boundary defines which functions and elements are inside the system and which are external."
+   },
+   "solution": {
+    "text": "A system boundary defines which functions and elements are inside the system and which are external.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "An employee, customer, or manager can affect a system project or be affected by it. What role do they have?",
+   "options": [
+    "A database record with no user relationship",
+    "A software licence key",
+    "A person or group affected by or able to affect a system",
+    "A programmer who never interacts with the system"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An unrelated database record is data, not a person or group with an interest in the project.",
+    "1": "A licence key grants software use and is not itself an interested party.",
+    "2": "A stakeholder can affect the system project or experience effects from its development or operation.",
+    "3": "A programmer can be a stakeholder through project involvement even without using the finished system."
+   },
+   "solution": {
+    "text": "A stakeholder can affect the system project or experience effects from its development or operation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "Analysts gather user needs through workshops, interviews, and observation. What requirements activity are they performing?",
+   "options": [
+    "Deploying a system before investigation",
+    "Gathering stakeholder needs and expectations",
+    "Removing features after release",
+    "Writing interface code from assumptions only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Deploying before investigation bypasses requirements discovery and risks delivering an unsuitable solution.",
+    "1": "Requirements elicitation gathers stakeholder needs and constraints through methods such as interviews and observation.",
+    "2": "Removing features after release is change or maintenance work, not discovering user needs beforehand.",
+    "3": "Coding from assumptions skips gathering evidence about stakeholder requirements and current workflows."
+   },
+   "solution": {
+    "text": "Requirements elicitation gathers stakeholder needs and constraints through methods such as interviews and observation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "An analyst asks a cashier follow-up questions about exceptions in the checkout process. Which fact-finding method is this?",
+   "options": [
+    "Observing only system logs without speaking to anyone",
+    "Drawing a database without requirements",
+    "Asking stakeholders questions to learn about their work and needs",
+    "Testing a program with random values only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Logs reveal system events but cannot provide the follow-up explanations gathered in a conversation.",
+    "1": "Database design without requirements skips elicitation rather than interviewing a knowledgeable user.",
+    "2": "Interviews let analysts ask users questions and probe answers about needs and exceptions.",
+    "3": "Random-value testing checks software behavior and does not ask a stakeholder about work practices."
+   },
+   "solution": {
+    "text": "Interviews let analysts ask users questions and probe answers about needs and exceptions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "An analyst watches warehouse staff process real orders to uncover steps they did not mention. Which method is being used?",
+   "options": [
+    "Asking users to predict every future requirement",
+    "Checking whether a program compiles",
+    "Reviewing only the system’s colour palette",
+    "Watching users perform work to understand actual processes"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Predicting future needs is speculative elicitation and is not direct observation of current workflow.",
+    "1": "Compilation checks syntax and build success, not the sequence of real user activities.",
+    "2": "A colour-palette review evaluates interface styling and does not observe how staff perform work.",
+    "3": "Observation reveals actual work steps and exceptions by watching users perform tasks in their normal setting."
+   },
+   "solution": {
+    "text": "Observation reveals actual work steps and exceptions by watching users perform tasks in their normal setting.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A team needs comparable feedback from hundreds of users across several branches. Which elicitation tool fits?",
+   "options": [
+    "A structured set of questions used to collect responses",
+    "A tool for executing database transactions",
+    "A diagram showing data movement through a system",
+    "A table that stores application passwords"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A questionnaire collects structured responses from many people using a consistent set of prompts.",
+    "1": "A transaction tool executes database operations and does not collect comparable answers from users.",
+    "2": "A data-flow diagram models information movement, not survey responses from stakeholders.",
+    "3": "A password table stores credentials and is not a fact-finding instrument for user feedback."
+   },
+   "solution": {
+    "text": "A questionnaire collects structured responses from many people using a consistent set of prompts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "An analyst reviews existing invoices and policy manuals to learn current data fields and business rules. Which method is this?",
+   "options": [
+    "Deleting old files before studying the process",
+    "Testing a server’s physical power supply",
+    "Writing new code without inspecting current materials",
+    "Reviewing existing forms, reports, and records to understand work"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Deleting records removes evidence instead of studying forms, policies, and reports for system requirements.",
+    "1": "Power-supply testing is hardware maintenance and does not examine records to learn existing business rules.",
+    "2": "Coding without inspecting current documents skips analysis of existing fields and procedures.",
+    "3": "Document analysis reviews existing records and forms to discover data, rules, and workflow details."
+   },
+   "solution": {
+    "text": "Document analysis reviews existing records and forms to discover data, rules, and workflow details.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A client states that a new portal must let members view their balances. What kind of project statement is this?",
+   "options": [
+    "A diagram that shows staff hierarchy",
+    "A needed capability, quality, or constraint of a system",
+    "A programming language keyword only",
+    "A hardware component used to store data"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A hierarchy chart shows reporting relationships and does not state a needed system capability or condition.",
+    "1": "A requirement states a needed capability, quality, or constraint for the proposed system.",
+    "2": "A keyword is syntax in a programming language and does not necessarily express a project need.",
+    "3": "Storage hardware is a physical component, not a stakeholder need or system constraint."
+   },
+   "solution": {
+    "text": "A requirement states a needed capability, quality, or constraint for the proposed system.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "A booking system must allow a clerk to cancel a reservation. What kind of requirement describes this behavior?",
+   "options": [
+    "A description of the user’s physical office",
+    "A record of the project budget only",
+    "A statement of what a system must do",
+    "A statement about performance or security quality"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Office location is contextual information and does not specify a system function.",
+    "1": "A budget record is a project constraint, not a behavior performed by the application.",
+    "2": "A functional requirement states a service or behavior the system must provide to users or other systems.",
+    "3": "Performance and security qualities are nonfunctional requirements rather than specific behaviors the system must provide."
+   },
+   "solution": {
+    "text": "A functional requirement states a service or behavior the system must provide to users or other systems.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A service must respond to 95 percent of searches within two seconds. What requirement category is this?",
+   "options": [
+    "A list of database table names",
+    "A quality or constraint such as security, usability, or performance",
+    "A feature that specifies a user task only",
+    "A description of the project sponsor"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Table names are database design details and do not state a quality constraint such as response time.",
+    "1": "A nonfunctional requirement specifies qualities or constraints such as performance, security, or availability.",
+    "2": "A user task describes system behavior, which is functional rather than nonfunctional.",
+    "3": "A sponsor description identifies a stakeholder but does not define a system quality or constraint."
+   },
+   "solution": {
+    "text": "A nonfunctional requirement specifies qualities or constraints such as performance, security, or availability.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "Before design begins, users review requirements for ambiguity, conflicts, and missing cases. What process is underway?",
+   "options": [
+    "Testing only the system’s colour scheme",
+    "Removing stakeholder review from a project",
+    "Checking that requirements are correct, complete, and agreed",
+    "Converting all requirements directly into code"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Colour review evaluates interface appearance and does not validate completeness or feasibility of requirements.",
+    "1": "Stakeholder review is a key way to confirm requirements reflect actual business needs.",
+    "2": "Requirements validation checks that documented needs are correct, clear, complete, consistent, and feasible.",
+    "3": "Coding immediately implements assumptions and does not check requirements for correctness or consistency."
+   },
+   "solution": {
+    "text": "Requirements validation checks that documented needs are correct, clear, complete, consistent, and feasible.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A specification describes how a customer searches for an item and completes a purchase to reach a goal. What is this?",
+   "options": [
+    "A description of interactions between an actor and a system to achieve a goal",
+    "A chart of staff reporting lines",
+    "A table of hardware prices",
+    "A list of server IP addresses"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A use case describes interactions between an actor and system to achieve a particular goal.",
+    "1": "Reporting lines show organisational structure, not steps by which an actor achieves a system goal.",
+    "2": "Hardware prices support procurement estimates and do not specify an interaction scenario.",
+    "3": "IP addresses are network configuration data and do not describe user goals and interactions."
+   },
+   "solution": {
+    "text": "A use case describes interactions between an actor and system to achieve a particular goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "In a loan application scenario, the applicant interacts with the system to submit information. What is the applicant modeled as?",
+   "options": [
+    "A process that never has external interaction",
+    "A data store in a DFD",
+    "A database field used as a primary key",
+    "A role that interacts with the system"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A process with no external participant has no actor initiating or interacting in that scenario.",
+    "1": "A DFD data store holds information; it does not play a role interacting with a use case.",
+    "2": "A primary-key field identifies a record and is not a person or external system participant.",
+    "3": "A use-case actor is a person or external system that interacts with the system to pursue a goal."
+   },
+   "solution": {
+    "text": "A use-case actor is a person or external system that interacts with the system to pursue a goal.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A model shows processes, data stores, outside entities, and movements of information through an application. What diagram is this?",
+   "options": [
+    "A screen layout specification",
+    "A diagram showing class inheritance only",
+    "A chart of project task durations",
+    "A model showing processes, data flows, data stores, and external entities"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A screen layout specifies interface presentation, not how information moves between system elements.",
+    "1": "Class inheritance describes object-oriented structure rather than processes, stores, and data movement.",
+    "2": "A task-duration chart schedules project work and does not model the movement and transformation of information.",
+    "3": "A data-flow diagram models processes, data stores, external entities, and the flows connecting them."
+   },
+   "solution": {
+    "text": "A data-flow diagram models processes, data stores, external entities, and the flows connecting them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A payroll model transforms time-sheet data into calculated wages. Which DFD element represents that transformation?",
+   "options": [
+    "An external person or system",
+    "A passive store where data rests",
+    "An activity that transforms input data into output data",
+    "A labelled arrow between two actors"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "An external entity supplies or receives information but is outside the process element itself.",
+    "1": "A data store holds information at rest, while a process changes or uses data.",
+    "2": "A DFD process transforms incoming data into an output or performs a business activity.",
+    "3": "A labelled arrow is a data flow showing movement, not the transformation that handles it."
+   },
+   "solution": {
+    "text": "A DFD process transforms incoming data into an output or performs a business activity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A process saves customer details so they can be retrieved later. Which DFD symbol represents the saved collection?",
+   "options": [
+    "An actor outside the system",
+    "A place where data is held for later use",
+    "A process that calculates an output",
+    "A flow showing a user action"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An external actor interacts with a system but is distinct from its internal data repository.",
+    "1": "A DFD data store represents information held for later retrieval or update by processes.",
+    "2": "A calculating process transforms data rather than representing information retained for later use.",
+    "3": "A flow represents data moving between elements, not a persistent collection of stored data."
+   },
+   "solution": {
+    "text": "A DFD data store represents information held for later retrieval or update by processes.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "A bank sends payment status to an online store but lies outside the store's system boundary. How is it shown in a DFD?",
+   "options": [
+    "A process operating inside the system",
+    "A person or system outside the model that sends or receives data",
+    "A decision made by a manager",
+    "A repository of stored application data"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An internal process transforms data within the system boundary and is not an outside participant.",
+    "1": "A DFD external entity is an outside person, organisation, or system that sends or receives data.",
+    "2": "A manager's decision is an action or rule, not an external source or destination in the diagram.",
+    "3": "A repository is a data store inside the model, not an outside entity exchanging information."
+   },
+   "solution": {
+    "text": "A DFD external entity is an outside person, organisation, or system that sends or receives data.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "A project brief needs one top-level view showing the proposed system and its external interactions. Which diagram should analysts use?",
+   "options": [
+    "A detailed view of every database field",
+    "A schedule of project milestones",
+    "A high-level view of a system and its interactions with external entities",
+    "A class diagram with method signatures"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Field-level database detail is far more specific than the high-level system context view.",
+    "1": "Milestone schedules track project timing and do not depict system boundaries or external interactions.",
+    "2": "A context diagram shows the whole system as one process and its connections to external entities.",
+    "3": "A class diagram shows object structure and methods rather than the system's external context and exchanges."
+   },
+   "solution": {
+    "text": "A context diagram shows the whole system as one process and its connections to external entities.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A decomposed process exposes inputs and outputs that differ from its parent diagram. Which modeling rule has been violated?",
+   "options": [
+    "Making every data store contain the same records",
+    "Ensuring every process has identical execution time",
+    "Keeping external inputs and outputs consistent between DFD levels",
+    "Matching screen colours across user interfaces"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Balancing does not duplicate records; it preserves equivalent inputs and outputs across parent and child diagrams.",
+    "1": "Execution times are performance properties and do not define consistency of data-flow diagram boundaries.",
+    "2": "Data-flow balancing keeps the inputs and outputs of a decomposed process consistent with its parent diagram.",
+    "3": "Screen colour consistency is visual design and has no relation to data-flow input and output matching."
+   },
+   "solution": {
+    "text": "Data-flow balancing keeps the inputs and outputs of a decomposed process consistent with its parent diagram.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "Database designers map customers, orders, and their associations before creating tables. Which model supports this work?",
+   "options": [
+    "A report of system response time",
+    "A diagram of program control flow",
+    "A representation of data entities and relationships among them",
+    "A list of user permissions only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Response-time reports measure performance and do not define a data structure model.",
+    "1": "Control-flow diagrams show execution paths rather than database concepts and their associations.",
+    "2": "An entity-relationship model represents data entities, their attributes, and the relationships among them.",
+    "3": "Permissions describe access control and do not model data entities and their relationships."
+   },
+   "solution": {
+    "text": "An entity-relationship model represents data entities, their attributes, and the relationships among them.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q23",
+   "type": "mcq",
+   "prompt": "A university database stores information about each course as a distinct kind of thing. What database concept is Course?",
+   "options": [
+    "A button on a screen",
+    "A program instruction",
+    "A distinguishable object or concept about which data is stored",
+    "A relationship connecting two database tables only"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A button is an interface control and is not necessarily a data object in the domain model.",
+    "1": "A program instruction is executable code rather than a domain object stored in the database.",
+    "2": "An entity is a distinct kind of object or concept about which the database stores information.",
+    "3": "A relationship connects entities; it is not itself one of the represented object types."
+   },
+   "solution": {
+    "text": "An entity is a distinct kind of object or concept about which the database stores information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q24",
+   "type": "mcq",
+   "prompt": "Each customer record includes a name, email, and join date. What are these descriptive fields called?",
+   "options": [
+    "A data flow arrow",
+    "A system boundary",
+    "A property that describes an entity or relationship",
+    "A connection between two actors in a use case"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A data-flow arrow represents movement of information between DFD elements, not an entity's stored property.",
+    "1": "A system boundary separates scope and is not a descriptive value belonging to a data entity.",
+    "2": "An attribute is a property or field that stores descriptive information about an entity.",
+    "3": "An actor association links a participant to a use case and does not describe a data field."
+   },
+   "solution": {
+    "text": "An attribute is a property or field that stores descriptive information about an entity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q25",
+   "type": "mcq",
+   "prompt": "Two customers may share a name, so the database assigns each a unique customer number. What is that field?",
+   "options": [
+    "An attribute or set of attributes that uniquely identifies a record",
+    "A key used to encrypt all files",
+    "A label describing a relationship only",
+    "A field that may repeat without constraint"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A primary key uniquely identifies each row in its table and must distinguish one record from another.",
+    "1": "An encryption key protects confidentiality and is not the database identifier for a row.",
+    "2": "A relationship label explains how entities connect and does not uniquely identify a customer record.",
+    "3": "A repeating unconstrained field cannot reliably distinguish rows as a primary key must."
+   },
+   "solution": {
+    "text": "A primary key uniquely identifies each row in its table and must distinguish one record from another.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q26",
+   "type": "mcq",
+   "prompt": "Each order row stores the customer number of its purchaser to link to the customer table. What is that reference?",
+   "options": [
+    "A password used to access a database",
+    "An attribute that references a key in another table",
+    "A key that uniquely identifies every table without exception",
+    "A field that cannot contain a value"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A database password authenticates access, while a foreign key connects related records.",
+    "1": "A foreign key stores a reference to a key in another table to represent a relationship.",
+    "2": "A primary key uniquely identifies a row; a foreign key references a key in a related table.",
+    "3": "A nullable field concerns whether a value is required and does not link a row to another table."
+   },
+   "solution": {
+    "text": "A foreign key stores a reference to a key in another table to represent a relationship.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q27",
+   "type": "mcq",
+   "prompt": "One department has many employees, while each employee belongs to one department. What relationship cardinality is this?",
+   "options": [
+    "Each record on both sides must match one only",
+    "Every record must relate to every record",
+    "A relationship with no participating entities",
+    "One record in a first entity can relate to several records in another"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "One-to-one means each record on both sides matches at most one counterpart.",
+    "1": "All-to-all pairing describes a many-to-many pattern rather than one parent linked to many children.",
+    "2": "A relationship with no participating entities is not the described one-to-many cardinality.",
+    "3": "One department can relate to multiple employees, while each employee's department association is singular."
+   },
+   "solution": {
+    "text": "One department can relate to multiple employees, while each employee's department association is singular.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q28",
+   "type": "mcq",
+   "prompt": "A student can take several courses, and each course can include several students. What relationship type is this?",
+   "options": [
+    "Records on each side may relate to several records on the other",
+    "A relationship with exactly one entity",
+    "A relationship that cannot be represented in data",
+    "One record may relate to only one record total"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Many-to-many means each side can relate to multiple records on the other side.",
+    "1": "A single entity is not a relationship between multiple members on both sides.",
+    "2": "A many-to-many association can be represented with a junction table that stores pairs of related keys.",
+    "3": "A one-to-one relationship limits each record to at most one counterpart."
+   },
+   "solution": {
+    "text": "Many-to-many means each side can relate to multiple records on the other side.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q29",
+   "type": "mcq",
+   "prompt": "A designer splits repeating customer and order details into related tables to reduce update errors. What database process is this?",
+   "options": [
+    "Adding duplicate fields to every table",
+    "Structuring relational data to reduce redundancy and update anomalies",
+    "Combining every entity into one large record",
+    "Encrypting data before storage"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Duplicating fields across tables creates redundancy, the problem normalisation is intended to limit.",
+    "1": "Normalisation organises relational tables to reduce unnecessary duplication and improve data consistency.",
+    "2": "Combining all entities into one record increases repeated data and makes updates less reliable.",
+    "3": "Encryption protects confidentiality, while normalisation structures tables to reduce redundancy and update anomalies."
+   },
+   "solution": {
+    "text": "Normalisation organises relational tables to reduce unnecessary duplication and improve data consistency.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q30",
+   "type": "mcq",
+   "prompt": "Analysts need a shared catalogue of field names, formats, meanings, and allowed values. What documentation resource should they maintain?",
+   "options": [
+    "A catalogue defining data elements and their meanings",
+    "A list of user passwords and access tokens",
+    "A sequence of UI screen mockups",
+    "A chart of system execution time"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A data dictionary documents data elements, their meanings, formats, and permitted values for shared understanding.",
+    "1": "Passwords and tokens are credentials; listing them would be unsafe and is not a data-definition catalogue.",
+    "2": "Screen mockups illustrate interface appearance and do not define data element names, formats, and meanings.",
+    "3": "Execution-time charts measure performance and are not a catalogue of data definitions."
+   },
+   "solution": {
+    "text": "A data dictionary documents data elements, their meanings, formats, and permitted values for shared understanding.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q31",
+   "type": "mcq",
+   "prompt": "A team diagrams activities, decisions, and movement of work in a claims workflow. Which analysis activity is this?",
+   "options": [
+    "Recording the organisation’s annual budget",
+    "Choosing a programming language before analysis",
+    "Representing activities and how they transform information",
+    "Representing only physical network cables"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Budget recording tracks finances and does not show the activities, decisions, and handoffs in a workflow.",
+    "1": "Language selection is an implementation choice and does not model how business work proceeds.",
+    "2": "Process modelling represents workflow activities and decisions so analysts can examine how work is performed.",
+    "3": "Cable diagrams show network infrastructure, not business steps and decisions that process a claim."
+   },
+   "solution": {
+    "text": "Process modelling represents workflow activities and decisions so analysts can examine how work is performed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q32",
+   "type": "mcq",
+   "prompt": "Designers start with the whole order system and progressively break it into smaller components. Which approach are they using?",
+   "options": [
+    "Starting with hardware purchases before requirements",
+    "Combining small modules into one unstructured program",
+    "Testing the finished product without a design",
+    "Decomposing a large system into progressively smaller parts"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Buying hardware before requirements is procurement without analysis, not a design decomposition method.",
+    "1": "Combining modules without structure is not a disciplined breakdown of a system into components.",
+    "2": "Testing without prior design does not describe decomposition from a system-level view.",
+    "3": "Top-down design begins with the whole system and decomposes it into progressively smaller components."
+   },
+   "solution": {
+    "text": "Top-down design begins with the whole system and decomposes it into progressively smaller components.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q33",
+   "type": "mcq",
+   "prompt": "A team first builds reusable validation and storage components, then combines them into larger services. Which design approach is this?",
+   "options": [
+    "Building larger structures from smaller components",
+    "Ignoring reusable components during development",
+    "Breaking the system goal into smaller objectives",
+    "Starting with a user guide before analysis"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Bottom-up design starts with smaller reusable components and combines them into larger subsystems.",
+    "1": "Ignoring reusable low-level components misses the approach of assembling larger systems from working parts.",
+    "2": "Breaking a whole goal into subgoals is top-down decomposition rather than bottom-up assembly.",
+    "3": "Writing a guide before analysis does not build from basic components toward a complete system."
+   },
+   "solution": {
+    "text": "Bottom-up design starts with smaller reusable components and combines them into larger subsystems.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q34",
+   "type": "mcq",
+   "prompt": "A project moves through planning, analysis, design, development, testing, and support. What framework describes these stages?",
+   "options": [
+    "A structured set of activities from planning through maintenance",
+    "A process limited to writing code",
+    "A type of data model",
+    "A method for measuring user satisfaction only"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The software development life cycle organises work from planning and analysis through design, implementation, testing, and maintenance.",
+    "1": "Coding is only one phase and omits planning, analysis, design, testing, deployment, and ongoing support.",
+    "2": "A data model is a design artifact, not a framework for the entire development process.",
+    "3": "User satisfaction measurement can support evaluation but does not define the project's full development stages."
+   },
+   "solution": {
+    "text": "The software development life cycle organises work from planning and analysis through design, implementation, testing, and maintenance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q35",
+   "type": "mcq",
+   "prompt": "Before funding a project, managers assess costs, technology, business fit, and practical constraints. What study are they conducting?",
+   "options": [
+    "Measuring only a system’s font size",
+    "Writing detailed program code before approval",
+    "Assessing whether a proposed system is practical and worthwhile",
+    "Removing all cost estimates from a project"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Font size is a narrow interface detail and cannot show whether the overall project is viable.",
+    "1": "Detailed coding before approval skips the evaluation of viability and project constraints.",
+    "2": "A feasibility study evaluates whether a proposal is practical and worthwhile across relevant constraints.",
+    "3": "A feasibility study needs cost estimates to judge whether expected value justifies project spending."
+   },
+   "solution": {
+    "text": "A feasibility study evaluates whether a proposal is practical and worthwhile across relevant constraints.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q36",
+   "type": "mcq",
+   "prompt": "A team checks whether current servers and staff skills can support a proposed application. Which feasibility dimension is this?",
+   "options": [
+    "Assessing whether required technology and skills are available",
+    "Checking whether users like a logo",
+    "Estimating only the system’s marketing cost",
+    "Deciding whether the organisation needs any system"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Technical feasibility assesses whether available technology, infrastructure, and skills can support the proposed solution.",
+    "1": "Logo preference is a design preference and does not test technical capability or infrastructure fit.",
+    "2": "Marketing cost belongs to economic planning and does not establish whether technology can deliver the system.",
+    "3": "Whether a system is needed is a business justification question, not a technology capability check."
+   },
+   "solution": {
+    "text": "Technical feasibility assesses whether available technology, infrastructure, and skills can support the proposed solution.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q37",
+   "type": "mcq",
+   "prompt": "A sponsor compares expected project benefits with implementation and operating costs. Which feasibility question is being answered?",
+   "options": [
+    "Choosing a database column name",
+    "Assessing expected costs and benefits of a proposal",
+    "Checking whether a data flow has an arrow",
+    "Testing whether users can read a button"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Column naming is a database design choice, not an assessment of whether benefits justify project expense.",
+    "1": "Economic feasibility compares anticipated benefits against implementation, operation, and other project costs.",
+    "2": "A diagram arrow is a modelling notation detail and says nothing about financial value.",
+    "3": "Button readability is a usability concern and does not compare expected project benefits with costs."
+   },
+   "solution": {
+    "text": "Economic feasibility compares anticipated benefits against implementation, operation, and other project costs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q38",
+   "type": "mcq",
+   "prompt": "Managers assess whether staff can use the proposed workflow and whether it fits daily operations. What feasibility aspect is this?",
+   "options": [
+    "Comparing screen resolutions",
+    "Measuring database storage capacity only",
+    "Checking if a programming language supports recursion",
+    "Assessing whether the system can work within the organisation"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Resolution comparison is a display compatibility issue and does not assess organisational acceptance or process fit.",
+    "1": "Storage capacity is a technical resource check and does not determine whether staff can use the proposed workflow.",
+    "2": "Language recursion support is technical feasibility, not fit with daily business operations.",
+    "3": "Operational feasibility asks whether the proposed system can work within the organisation's people and procedures."
+   },
+   "solution": {
+    "text": "Operational feasibility asks whether the proposed system can work within the organisation's people and procedures.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q39",
+   "type": "mcq",
+   "prompt": "A project charter lists included features and explicitly excludes payroll integration. What boundary is being set?",
+   "options": [
+    "The boundaries of work and deliverables included in a project",
+    "The list of program variables",
+    "The size of a data field",
+    "The number of users who log in each day"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Project scope defines the work, features, and limits included in the project's deliverables.",
+    "1": "Program variables are implementation details and do not define project deliverables or limits.",
+    "2": "A field's size is a technical design property, not the overall boundary of project work.",
+    "3": "Daily login counts measure usage and do not state which project features are included or excluded."
+   },
+   "solution": {
+    "text": "Project scope defines the work, features, and limits included in the project's deliverables.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q40",
+   "type": "mcq",
+   "prompt": "Users test an early clickable mock-up and provide feedback before the final system is built. Which development technique is this?",
+   "options": [
+    "Removing stakeholder involvement",
+    "Creating an early model to explore or validate a design",
+    "Deploying a final product without evaluation",
+    "Copying an existing system without analysis"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Prototyping relies on stakeholder feedback rather than excluding users from design decisions.",
+    "1": "Prototyping creates an early model users can review to clarify requirements before final development.",
+    "2": "Final deployment without evaluation skips the early feedback that a prototype is intended to gather.",
+    "3": "Copying an old system without feedback does not create an early model for validating new requirements."
+   },
+   "solution": {
+    "text": "Prototyping creates an early model users can review to clarify requirements before final development.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q41",
+   "type": "mcq",
+   "prompt": "An auditor follows each approved requirement to its design element, test case, and release. Which project practice enables this?",
+   "options": [
+    "Mapping data fields to screen colours only",
+    "Keeping project tasks in alphabetical order",
+    "Linking requirements to design, implementation, and tests",
+    "Storing requirements without unique identifiers"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Colour mapping is a visual-design detail and does not link requirements to deliverables and tests.",
+    "1": "Alphabetical task order does not show which work item implements or verifies each requirement.",
+    "2": "Traceability links each requirement through design, implementation, and tests to verify coverage and impact.",
+    "3": "Without stable identifiers, teams cannot reliably connect a requirement to its design and test evidence."
+   },
+   "solution": {
+    "text": "Traceability links each requirement through design, implementation, and tests to verify coverage and impact.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q42",
+   "type": "mcq",
+   "prompt": "An architect documents major components, their responsibilities, and how they interact. What system view is being defined?",
+   "options": [
+    "The physical decoration of a computer room",
+    "The text shown on one button",
+    "The high-level structure of components and their interactions",
+    "The order of rows in a spreadsheet"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Room decoration is physical environment design, not the structure of software components and interfaces.",
+    "1": "One button's label is an interface detail and does not describe the system's major components and relationships.",
+    "2": "System architecture defines major components, their responsibilities, and how they interact.",
+    "3": "Spreadsheet row order is a data presentation choice, not a blueprint of system structure."
+   },
+   "solution": {
+    "text": "System architecture defines major components, their responsibilities, and how they interact.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q43",
+   "type": "mcq",
+   "prompt": "A team divides an application into components with clear responsibilities and interfaces. What design principle is this?",
+   "options": [
+    "Dividing a system into components with defined responsibilities",
+    "Duplicating every data field in every module",
+    "Combining all functions into one inseparable unit",
+    "Avoiding interfaces between components"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Modular design separates a system into components with focused responsibilities and explicit interfaces.",
+    "1": "Duplicating every field across modules increases redundancy rather than organising responsibilities into modules.",
+    "2": "One inseparable unit is monolithic and prevents the separation that modular design aims for.",
+    "3": "Interfaces help define how modules interact; eliminating them makes component boundaries unclear."
+   },
+   "solution": {
+    "text": "Modular design separates a system into components with focused responsibilities and explicit interfaces.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q44",
+   "type": "mcq",
+   "prompt": "Changing one module forces edits across many other modules because they depend on its internals. What design quality is high?",
+   "options": [
+    "The number of records in a database",
+    "The clarity of a module’s single responsibility",
+    "The time users spend on a home page",
+    "The degree of dependency between system modules"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Database record count is a data-volume measure, not a relationship among software modules.",
+    "1": "Responsibility focus describes cohesion; coupling measures how strongly components depend on one another.",
+    "2": "Time on a page is a user-engagement measure and does not describe dependencies among modules.",
+    "3": "Coupling measures the degree of dependency between modules; lower coupling usually makes changes easier to isolate."
+   },
+   "solution": {
+    "text": "Coupling measures the degree of dependency between modules; lower coupling usually makes changes easier to isolate.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q45",
+   "type": "mcq",
+   "prompt": "A module's functions all support one focused responsibility, such as generating invoices. Which design quality is strong?",
+   "options": [
+    "How closely related the responsibilities within a module are",
+    "The number of modules connected to a network",
+    "The speed of a processor",
+    "The amount of data stored in memory"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Cohesion measures how closely a module's responsibilities belong together; focused modules have strong cohesion.",
+    "1": "Network module count is topology information and does not measure whether each module has a focused role.",
+    "2": "Processor speed is a hardware performance measure, unrelated to the unity of module responsibilities.",
+    "3": "Memory volume is resource use and does not show whether a module's tasks support one purpose."
+   },
+   "solution": {
+    "text": "Cohesion measures how closely a module's responsibilities belong together; focused modules have strong cohesion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q46",
+   "type": "mcq",
+   "prompt": "Designers decide how users navigate screens, enter data, and receive feedback. Which design area are they addressing?",
+   "options": [
+    "Planning how users interact with system functions",
+    "Choosing server hardware without user input",
+    "Writing system logs after an error",
+    "Defining only database indexes"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Interface design determines how users navigate, enter information, and receive feedback from the system.",
+    "1": "Hardware selection is infrastructure planning and does not define the user's screen interactions.",
+    "2": "System logs support diagnosis and do not design the controls and navigation users interact with.",
+    "3": "Database indexes improve data retrieval and do not specify the interface presented to users."
+   },
+   "solution": {
+    "text": "Interface design determines how users navigate, enter information, and receive feedback from the system.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q47",
+   "type": "mcq",
+   "prompt": "New staff complete common tasks accurately with little training and few errors. Which quality does this demonstrate?",
+   "options": [
+    "The number of features in a software package",
+    "How effectively and satisfactorily intended users can use a system",
+    "The amount of code written by a team",
+    "The physical size of a database server"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Feature count does not show whether users can learn and operate the product successfully.",
+    "1": "Usability concerns how effectively, efficiently, and satisfactorily people can use a system to achieve goals.",
+    "2": "Code volume measures implementation size and does not indicate whether users can complete tasks effectively.",
+    "3": "Server dimensions concern physical infrastructure and do not describe the quality of user interactions."
+   },
+   "solution": {
+    "text": "Usability concerns how effectively, efficiently, and satisfactorily people can use a system to achieve goals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q48",
+   "type": "mcq",
+   "prompt": "A form supports keyboard navigation and screen readers for users with different abilities. Which quality is being addressed?",
+   "options": [
+    "Limiting system use to users with the newest devices",
+    "Using colour as the only way to convey information",
+    "Removing text labels from controls",
+    "Designing interactions to work for people with varied abilities"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Restricting use to the newest devices creates barriers instead of accommodating varied technology and user needs.",
+    "1": "Colour-only cues exclude users who cannot distinguish those colours and reduce access to essential information.",
+    "2": "Removing labels makes controls harder to understand and prevents screen readers from identifying their purpose.",
+    "3": "Accessibility makes systems usable by people with diverse abilities, including support for assistive technologies."
+   },
+   "solution": {
+    "text": "Accessibility makes systems usable by people with diverse abilities, including support for assistive technologies.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q49",
+   "type": "mcq",
+   "prompt": "A registration form uses clear labels, required-field checks, and suitable controls. Which system design area is this?",
+   "options": [
+    "Planning how a system archives old reports",
+    "Planning how users or devices enter data into a system",
+    "Choosing the project’s organisation chart",
+    "Designing only the system’s network cables"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Archiving reports concerns retention and output records, not entering data into the system.",
+    "1": "Input design specifies how data is captured accurately through fields, labels, controls, and validation.",
+    "2": "An organisation chart describes reporting relationships and does not define form controls or input validation.",
+    "3": "Cable design concerns network infrastructure rather than how users provide data to an application."
+   },
+   "solution": {
+    "text": "Input design specifies how data is captured accurately through fields, labels, controls, and validation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q50",
+   "type": "mcq",
+   "prompt": "Managers need a readable report showing monthly sales totals and exceptions. Which design concern is this?",
+   "options": [
+    "Deciding which requirements to ignore",
+    "Defining how users enter all data",
+    "Planning how system results are presented to users",
+    "Choosing a project sponsor"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Ignoring requirements is scope control and does not design the information users receive.",
+    "1": "Data-entry controls belong to input design, while output design addresses reports and results.",
+    "2": "Output design specifies how system information is presented, such as reports, alerts, and summaries.",
+    "3": "Selecting a sponsor is project governance and does not determine reports or information delivered by the system."
+   },
+   "solution": {
+    "text": "Output design specifies how system information is presented, such as reports, alerts, and summaries.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q51",
+   "type": "mcq",
+   "prompt": "A team defines tables, relationships, constraints, and indexes for a new service. What design activity is this?",
+   "options": [
+    "Structuring data storage, relationships, and access",
+    "Designing the colour theme of a screen",
+    "Choosing only the system’s help text",
+    "Scheduling meetings for the project team"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Database design defines tables, relationships, constraints, and indexes to support system data requirements.",
+    "1": "Screen colours are interface styling and do not specify the structure or integrity of stored data.",
+    "2": "Help text explains system use and does not determine the data schema or constraints.",
+    "3": "Meeting schedules coordinate project work but do not model how information is stored and related."
+   },
+   "solution": {
+    "text": "Database design defines tables, relationships, constraints, and indexes to support system data requirements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q52",
+   "type": "mcq",
+   "prompt": "A form rejects a delivery date earlier than the order date. What control enforces this condition?",
+   "options": [
+    "A constraint that checks whether input satisfies defined conditions",
+    "A method for granting every user administrator rights",
+    "A diagram that shows organisational reporting",
+    "A process that sends data to a printer"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A validation rule checks that data meets required format, range, or logical conditions before acceptance.",
+    "1": "Granting all users administrator rights is an access-control decision and does not check input correctness.",
+    "2": "An organisation chart displays reporting structure rather than conditions that submitted values must satisfy.",
+    "3": "Printing sends output to a device and does not verify whether input values are valid."
+   },
+   "solution": {
+    "text": "A validation rule checks that data meets required format, range, or logical conditions before acceptance.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q53",
+   "type": "mcq",
+   "prompt": "Testers check that integrated modules work together across the complete application. Which testing level is this?",
+   "options": [
+    "Evaluating an integrated system against specified requirements",
+    "Checking one function in isolation only",
+    "Installing the system without testing",
+    "Reviewing the project’s marketing brochure"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "System testing evaluates the integrated application as a whole against its specified requirements.",
+    "1": "Testing one isolated function is unit testing rather than evaluating integrated system behavior.",
+    "2": "Installation without verification skips the testing needed to find defects before release.",
+    "3": "Brochure review checks marketing content and does not exercise the application behavior."
+   },
+   "solution": {
+    "text": "System testing evaluates the integrated application as a whole against its specified requirements.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q54",
+   "type": "mcq",
+   "prompt": "Business users verify that the finished product supports their agreed tasks before go-live. Which testing stage is this?",
+   "options": [
+    "Reviewing a database schema without users",
+    "Checking whether a system meets user or business acceptance criteria",
+    "Measuring CPU temperature after shutdown",
+    "Testing a single source-code statement only"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Schema review examines database structure, not whether business users can complete agreed tasks.",
+    "1": "Acceptance testing lets intended users confirm the system meets agreed business needs before operational release.",
+    "2": "CPU temperature is a hardware measure unrelated to user approval of business functionality.",
+    "3": "A single statement check is a code-level test and does not validate user acceptance."
+   },
+   "solution": {
+    "text": "Acceptance testing lets intended users confirm the system meets agreed business needs before operational release.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q55",
+   "type": "mcq",
+   "prompt": "A sponsor reviews a request, assesses impact, and approves or rejects a scope change. What process is this?",
+   "options": [
+    "Making production changes without records",
+    "Controlling and communicating changes to a system or project",
+    "Changing requirements without impact review",
+    "Removing user training after deployment"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Unrecorded production edits bypass impact assessment and make system changes difficult to audit.",
+    "1": "Change management records requests, reviews effects, and controls approval and implementation of modifications.",
+    "2": "Requirement changes need impact review to assess cost, schedule, risk, and affected components.",
+    "3": "Removing training is a support decision and does not control proposed system changes."
+   },
+   "solution": {
+    "text": "Change management records requests, reviews effects, and controls approval and implementation of modifications.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q56",
+   "type": "mcq",
+   "prompt": "After launch, a team fixes defects and updates the application for new business rules. What lifecycle work is this?",
+   "options": [
+    "Activities that keep or improve a system after deployment",
+    "The design of a single data-entry form",
+    "The initial collection of requirements only",
+    "A one-time project feasibility check"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "System maintenance corrects defects, adapts software to changes, and improves it after deployment.",
+    "1": "Designing a form is a specific design activity rather than ongoing support of a live system.",
+    "2": "Initial elicitation gathers needs before design and does not describe post-launch maintenance.",
+    "3": "Feasibility is assessed before development and does not cover ongoing fixes and updates after release."
+   },
+   "solution": {
+    "text": "System maintenance corrects defects, adapts software to changes, and improves it after deployment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q57",
+   "type": "mcq",
+   "prompt": "Analysts use integrated tools to model processes, manage designs, and document a software project. What tool category is this?",
+   "options": [
+    "A method of selecting project sponsors",
+    "A standard for shipping computers",
+    "Tools that support software analysis, design, development, or maintenance",
+    "Hardware used only for gaming"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Sponsor selection is a governance activity rather than a software-engineering tool category.",
+    "1": "Shipping standards govern logistics and do not assist teams in modelling or documenting software systems.",
+    "2": "CASE tools support software development tasks such as modelling, documentation, and project consistency.",
+    "3": "Gaming hardware runs applications but does not provide integrated tools for software analysis and design work."
+   },
+   "solution": {
+    "text": "CASE tools support software development tasks such as modelling, documentation, and project consistency.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q58",
+   "type": "mcq",
+   "prompt": "A manager chooses whether to release a new solution all at once or in staged phases. What plan is being selected?",
+   "options": [
+    "A method for changing a user’s password",
+    "A planned approach for building or introducing a system",
+    "A diagram of a single user screen",
+    "A process for counting database rows"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Password changes are account administration, not a plan for releasing a replacement system.",
+    "1": "An implementation strategy sets how a solution is introduced, for example by phased or direct deployment.",
+    "2": "A screen diagram is a design artifact and does not schedule system rollout.",
+    "3": "Counting rows is database analysis and does not decide how a system will be introduced to users."
+   },
+   "solution": {
+    "text": "An implementation strategy sets how a solution is introduced, for example by phased or direct deployment.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q59",
+   "type": "mcq",
+   "prompt": "An organisation moves users and data from its old application to a replacement. What transition activity is this?",
+   "options": [
+    "Moving from an existing system to a replacement system",
+    "Converting a data value from text to a number only",
+    "Backing up one user’s documents",
+    "Changing the colour of a single interface button"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "System conversion transitions users, processes, and often data from an existing system to a new one.",
+    "1": "Changing a single field's type is data transformation, not transition from an old system to a replacement.",
+    "2": "Backing up documents protects files but does not transition the organisation to a replacement application.",
+    "3": "Changing a button colour is a user-interface edit and does not move operations from one system to another."
+   },
+   "solution": {
+    "text": "System conversion transitions users, processes, and often data from an existing system to a new one.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q60",
+   "type": "written",
+   "prompt": "Explain how requirements elicitation and validation contribute to a successful information system.",
+   "marks": 10,
+   "rubric": "Elicitation gathers needs and constraints from stakeholders using methods such as interviews, observation, questionnaires, and document analysis. Validation checks that requirements are clear, feasible, consistent, and agreed by relevant people. Together, these activities reduce misunderstandings and help the team build a system that addresses real work needs. Requirements should remain traceable to design choices and tests.",
+   "solution": {
+    "text": "Elicitation gathers needs and constraints from stakeholders using methods such as interviews, observation, questionnaires, and document analysis. Validation checks that requirements are clear, feasible, consistent, and agreed by relevant people. Together, these activities reduce misunderstandings and help the team build a system that addresses real work needs. Requirements should remain traceable to design choices and tests.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q61",
+   "type": "written",
+   "prompt": "Compare data flow diagrams and entity-relationship models.",
+   "marks": 10,
+   "rubric": "A data flow diagram models processes, data flows, data stores, and external entities, showing how information moves and is transformed. An entity-relationship model describes data entities, their attributes, and relationships. The two models answer different questions: how work and data move, and how persistent data is structured. They can complement each other during analysis and design.",
+   "solution": {
+    "text": "A data flow diagram models processes, data flows, data stores, and external entities, showing how information moves and is transformed. An entity-relationship model describes data entities, their attributes, and relationships. The two models answer different questions: how work and data move, and how persistent data is structured. They can complement each other during analysis and design.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q62",
+   "type": "written",
+   "prompt": "Describe the purpose of feasibility analysis and name three dimensions it may consider.",
+   "marks": 10,
+   "rubric": "Feasibility analysis helps determine whether a proposed system is practical and worthwhile before major investment. Technical feasibility considers technology and skills. Economic feasibility compares expected costs and benefits. Operational feasibility considers whether the system can function in the organisation and be accepted by its users. Other project constraints may also matter.",
+   "solution": {
+    "text": "Feasibility analysis helps determine whether a proposed system is practical and worthwhile before major investment. Technical feasibility considers technology and skills. Economic feasibility compares expected costs and benefits. Operational feasibility considers whether the system can function in the organisation and be accepted by its users. Other project constraints may also matter.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q63",
+   "type": "written",
+   "prompt": "Explain how modular design, coupling, and cohesion relate to system architecture.",
+   "marks": 10,
+   "rubric": "Modular design divides a system into components with defined responsibilities. Cohesion describes how closely related a module’s responsibilities are; higher cohesion is generally desirable. Coupling describes dependencies between modules; lower unnecessary coupling can make change and testing easier. Architecture defines the high-level components and their interactions, so these qualities influence maintainability.",
+   "solution": {
+    "text": "Modular design divides a system into components with defined responsibilities. Cohesion describes how closely related a module’s responsibilities are; higher cohesion is generally desirable. Coupling describes dependencies between modules; lower unnecessary coupling can make change and testing easier. Architecture defines the high-level components and their interactions, so these qualities influence maintainability.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q64",
+   "type": "written",
+   "prompt": "Discuss two principles of usable and accessible user-interface design.",
+   "marks": 10,
+   "rubric": "A usable interface makes common tasks understandable and gives clear feedback about system state. An accessible interface supports people with varied abilities, including keyboard access, readable content, and alternatives to colour-only cues. Designers should involve intended users, test prototypes, and revise based on observed difficulties. Consistent controls and clear error messages can also help.",
+   "solution": {
+    "text": "A usable interface makes common tasks understandable and gives clear feedback about system state. An accessible interface supports people with varied abilities, including keyboard access, readable content, and alternatives to colour-only cues. Designers should involve intended users, test prototypes, and revise based on observed difficulties. Consistent controls and clear error messages can also help.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ins-204-exam-questions-add-20261231-q65",
+   "type": "written",
+   "prompt": "Describe how a prototype can support analysis and design.",
+   "marks": 10,
+   "rubric": "A prototype is an early model used to explore requirements or a proposed design. Stakeholders can react to screens or workflows and reveal missing needs or misunderstandings. The team can revise the model before full implementation. A prototype is not automatically a finished system, and its purpose and limitations should be clear to participants.",
+   "solution": {
+    "text": "A prototype is an early model used to explore requirements or a proposed design. Stakeholders can react to screens or workflows and reveal missing needs or misunderstandings. The team can revise the model before full implementation. A prototype is not automatically a finished system, and its purpose and limitations should be clear to participants.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

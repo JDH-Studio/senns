@@ -1,0 +1,555 @@
+{
+ "courseCode": "GST 212",
+ "questions": [
+  {
+   "id": "gst-212-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A seminar asks what counts as knowledge, examines reasons for competing answers, and clarifies key terms. What kind of inquiry is this?",
+   "options": [
+    "A method for memorising conclusions without reasons",
+    "A critical inquiry into fundamental questions, reasons, and concepts",
+    "The study of only physical objects",
+    "A list of opinions that cannot be questioned"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Memorising conclusions does not assess the arguments or concepts supporting them.",
+    "1": "Philosophy critically examines fundamental questions, concepts, and reasons rather than accepting conclusions without analysis.",
+    "2": "Philosophy also studies abstract questions about knowledge, values, and reasoning beyond physical objects.",
+    "3": "Unquestionable opinions avoid critical inquiry, which is central to philosophical examination."
+   },
+   "solution": {
+    "text": "Philosophy critically examines fundamental questions, concepts, and reasons rather than accepting conclusions without analysis.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A student checks whether evidence genuinely supports a conclusion before accepting an argument. Which field studies these standards?",
+   "options": [
+    "A study limited to human emotions",
+    "The study of principles used to assess reasoning",
+    "A rule that makes every conclusion true",
+    "A method for measuring population size"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Emotions influence thinking, but logic evaluates patterns and principles of reasoning.",
+    "1": "Logic studies principles used to assess whether reasoning supports its conclusions.",
+    "2": "Valid reasoning can still have false premises; logic does not make every conclusion true.",
+    "3": "Population measurement belongs to statistics and does not test an argument’s structure."
+   },
+   "solution": {
+    "text": "Logic studies principles used to assess whether reasoning supports its conclusions.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A writer states that the road should be repaired because inspection found cracks and heavy use. What structure is the writer presenting?",
+   "options": [
+    "A question followed by an unrelated statement",
+    "A set of claims in which premises support a conclusion",
+    "A list of terms without a claim",
+    "A disagreement without any stated reasons"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Unrelated sentences do not form a connected chain of support for a conclusion.",
+    "1": "An argument contains premises offered as support for a conclusion.",
+    "2": "A list of terms states no conclusion that reasons could support.",
+    "3": "Disagreement alone gives no support for a claim and therefore lacks the structure of an argument."
+   },
+   "solution": {
+    "text": "An argument contains premises offered as support for a conclusion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "In ‘The road is unsafe because the bridge has cracks,’ which role does the crack claim play?",
+   "options": [
+    "The claim an argument is intended to establish",
+    "A question that ends a discussion",
+    "A statement offered as a reason for a conclusion",
+    "An example unrelated to the argument"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "The claim being established is the conclusion; the crack evidence is offered in support of it.",
+    "1": "A question requests information and is not itself the stated reason in this argument.",
+    "2": "A premise is a statement offered as a reason for accepting an argument’s conclusion.",
+    "3": "An irrelevant example would not support the road-safety claim."
+   },
+   "solution": {
+    "text": "A premise is a statement offered as a reason for accepting an argument’s conclusion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A report gives two reasons about flood risk, then recommends moving the clinic. Which statement is the conclusion?",
+   "options": [
+    "The claim an argument’s premises are meant to support",
+    "An example that replaces all premises",
+    "A reason offered before any claim",
+    "A definition that cannot be assessed"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The conclusion is the claim the supporting premises are meant to establish, here the recommendation to move.",
+    "1": "An example may support a claim but does not replace the argument’s premises.",
+    "2": "A supporting reason functions as a premise rather than the claim the argument aims to establish.",
+    "3": "Definitions can be assessed for clarity or accuracy and are not automatically conclusions."
+   },
+   "solution": {
+    "text": "The conclusion is the claim the supporting premises are meant to establish, here the recommendation to move.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "Given ‘All registered voters may enter’ and ‘Mina is a registered voter,’ a speaker says Mina may enter. What inference is intended?",
+   "options": [
+    "A list of premises without a conclusion",
+    "An argument based only on emotional appeal",
+    "An argument that generalises from observed cases",
+    "An argument that aims for its conclusion to follow necessarily from premises"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Without a conclusion, premises do not form a completed argument.",
+    "1": "Emotional appeal may persuade but does not establish a necessary logical connection.",
+    "2": "Generalising from examples is inductive reasoning and supports probability rather than necessity.",
+    "3": "A deductive argument aims for its conclusion to follow necessarily if its premises are true."
+   },
+   "solution": {
+    "text": "A deductive argument aims for its conclusion to follow necessarily if its premises are true.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "After observing many mornings when the bus arrives late, a commuter predicts it will probably be late tomorrow. What reasoning is used?",
+   "options": [
+    "An argument that is valid only by definition",
+    "An argument whose premises support a probable conclusion",
+    "An argument that contains no evidence",
+    "An argument whose conclusion follows with logical necessity"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Validity applies to deductive form and does not make an inductive conclusion certain.",
+    "1": "Inductive premises support a conclusion as probable, not logically guaranteed.",
+    "2": "Inductive reasoning relies on evidence from observed cases rather than making a claim without support.",
+    "3": "Logical necessity is deduction’s aim; repeated observations usually support a probable prediction instead."
+   },
+   "solution": {
+    "text": "Inductive premises support a conclusion as probable, not logically guaranteed.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "Suppose every premise is true, and the structure makes it impossible for the conclusion to be false. What property does the argument have?",
+   "options": [
+    "An argument that has many premises",
+    "An argument whose conclusion is popular",
+    "An argument with premises that are actually true",
+    "An argument where true premises cannot lead to a false conclusion"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Premise count does not establish validity; even a short argument can have a valid form.",
+    "1": "Popularity does not determine whether an argument’s structure preserves truth.",
+    "2": "True premises concern factual soundness; validity depends on whether the conclusion follows from premises.",
+    "3": "A deductive argument is valid when true premises cannot lead to a false conclusion."
+   },
+   "solution": {
+    "text": "A deductive argument is valid when true premises cannot lead to a false conclusion.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A deductive argument has a valid form, and each premise is factually true. How is it classified?",
+   "options": [
+    "A valid deductive argument with true premises",
+    "An invalid argument with one true premise",
+    "An inductive argument with a certain conclusion",
+    "Any argument that has a persuasive conclusion"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Soundness requires both deductive validity and true premises.",
+    "1": "One true premise cannot rescue an invalid form that allows false conclusions.",
+    "2": "Inductive conclusions are probabilistic, while soundness is a property of deductive arguments.",
+    "3": "Persuasiveness can come from rhetoric and does not guarantee true premises or a valid form."
+   },
+   "solution": {
+    "text": "Soundness requires both deductive validity and true premises.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "Someone claims all birds fly, but another person points to a penguin. What role does this example play?",
+   "options": [
+    "A definition with two synonyms",
+    "A conclusion repeated in different words",
+    "A case that shows a general claim or inference fails",
+    "A supporting reason that proves every premise"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Synonyms clarify word meaning but do not supply a case against a generalisation.",
+    "1": "Repeating a conclusion adds no new instance that could demonstrate the claim’s failure.",
+    "2": "Penguins are birds that cannot fly, so this case refutes the universal claim.",
+    "3": "A supporting premise offers evidence; a counterexample challenges a general claim with a case it misses."
+   },
+   "solution": {
+    "text": "Penguins are birds that cannot fly, so this case refutes the universal claim.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "If the alarm is armed, its light flashes. The alarm is armed, so the light flashes. Which valid form is used?",
+   "options": [
+    "From Q and if P then Q, infer P",
+    "From P and if P then Q, infer Q",
+    "From not P infer Q",
+    "From P or Q infer both"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Inferring P from Q and if P then Q affirms the consequent, an invalid reversal.",
+    "1": "Modus ponens affirms the antecedent of a conditional and validly infers its consequent.",
+    "2": "Negating P alone does not establish Q because a conditional says nothing about other causes.",
+    "3": "A disjunction does not permit inferring both alternatives from the compound premise."
+   },
+   "solution": {
+    "text": "Modus ponens affirms the antecedent of a conditional and validly infers its consequent.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "If a file is encrypted, it requires a key. The file needs no key, so it is not encrypted. Which form is applied?",
+   "options": [
+    "From P and if P then Q, infer not Q",
+    "From not Q and if P then Q, infer not P",
+    "From if P then Q infer P without another premise",
+    "From P or Q infer P"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Affirming P supports Q by modus ponens; it does not infer that Q is false.",
+    "1": "Modus tollens denies the consequent and validly infers that the antecedent is false.",
+    "2": "A conditional by itself does not establish its antecedent; an additional premise is required.",
+    "3": "A disjunction alone does not identify which alternative is true."
+   },
+   "solution": {
+    "text": "Modus tollens denies the consequent and validly infers that the antecedent is false.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "‘If the road is icy, it is slippery. The road is slippery, therefore it is icy.’ What error does this reasoning make?",
+   "options": [
+    "The valid form: P and Q; therefore P",
+    "The valid form: not Q; therefore not P, given if P then Q",
+    "The valid form: if P then Q; P; therefore Q",
+    "The invalid form: if P then Q; Q; therefore P"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Conjunction elimination infers one conjunct from P and Q, not from a conditional.",
+    "1": "Denying Q to infer not P is modus tollens, not the pattern shown.",
+    "2": "Affirming P and inferring Q is modus ponens, a valid conditional inference.",
+    "3": "The argument affirms Q and infers P, although other causes can make the road slippery."
+   },
+   "solution": {
+    "text": "The argument affirms Q and infers P, although other causes can make the road slippery.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "‘If the shop is open, the sign is lit. The shop is not open, therefore the sign is not lit.’ Why is the inference invalid?",
+   "options": [
+    "The valid form: if P then Q; P; therefore Q",
+    "The valid form: P and Q; therefore Q",
+    "The invalid form: if P then Q; not P; therefore not Q",
+    "The valid form: P or Q; not P; therefore Q"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Affirming the antecedent supports the consequent, but the example instead denies the antecedent.",
+    "1": "Conjunction elimination follows from P and Q together, not from denying a conditional’s antecedent.",
+    "2": "Denying P does not rule out Q because the sign could be lit for another reason.",
+    "3": "Disjunctive syllogism uses an either-or premise, which this conditional argument lacks."
+   },
+   "solution": {
+    "text": "Denying P does not rule out Q because the sign could be lit for another reason.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A report claims both ‘the bridge is open’ and ‘the road is dry.’ What logical connective combines these claims?",
+   "options": [
+    "The claim that at least one component is true",
+    "The compound claim that both component claims are true",
+    "The negation of one component claim",
+    "The conditional relation from one claim to another"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "At least one true component describes disjunction, commonly represented by ‘or.’",
+    "1": "Conjunction joins component claims with ‘and’ and is true only when both are true.",
+    "2": "Negation denies a proposition rather than joining two claims affirmatively.",
+    "3": "A conditional connects an antecedent with a consequent rather than asserting both together."
+   },
+   "solution": {
+    "text": "Conjunction joins component claims with ‘and’ and is true only when both are true.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A student says ‘I will submit the essay or the presentation,’ meaning either option is acceptable. What logical form is used?",
+   "options": [
+    "The compound claim that at least one component is true",
+    "The negation of both component claims",
+    "The conditional claim that one causes another",
+    "The claim that both components must be false"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Disjunction is a compound claim that is true when at least one component is true.",
+    "1": "Negating both claims denies them, while disjunction joins them with an ‘or.’",
+    "2": "A conditional expresses an if-then relation and does not simply list alternatives.",
+    "3": "A disjunction is not the claim that both alternatives are false; it asserts at least one."
+   },
+   "solution": {
+    "text": "Disjunction is a compound claim that is true when at least one component is true.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A safety manual says, ‘If the alarm sounds, leave the building.’ What logical structure does this instruction use?",
+   "options": [
+    "A statement with no truth conditions",
+    "A statement that joins two claims with and",
+    "A statement with an if-part and a then-part",
+    "A statement that denies every alternative"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Conditionals have truth conditions determined by the relationship between antecedent and consequent.",
+    "1": "Conjunction joins claims with ‘and’ rather than setting a condition and result.",
+    "2": "A conditional statement connects an if-part, the antecedent, with a then-part, the consequent.",
+    "3": "Denying alternatives is not the structure expressed by an if-then sentence."
+   },
+   "solution": {
+    "text": "A conditional statement connects an if-part, the antecedent, with a then-part, the consequent.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "A figure can be a square only if it has four sides. Having four sides is what kind of condition for being a square?",
+   "options": [
+    "A condition that alone guarantees another condition",
+    "A condition that is unrelated to an outcome",
+    "A condition that must hold for another condition to hold",
+    "A condition that can never be tested"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A condition that alone guarantees an outcome is sufficient, which may require more than four sides.",
+    "1": "An unrelated fact does not have the required logical connection to squarehood.",
+    "2": "A necessary condition must hold whenever the outcome holds, though it may not guarantee that outcome alone.",
+    "3": "Necessary conditions can be tested by checking whether the outcome occurs without them."
+   },
+   "solution": {
+    "text": "A necessary condition must hold whenever the outcome holds, though it may not guarantee that outcome alone.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q19",
+   "type": "mcq",
+   "prompt": "If a number is divisible by four, it is even. Divisibility by four guarantees evenness. What kind of condition is it?",
+   "options": [
+    "A condition that is neither required nor relevant",
+    "A condition that makes an outcome impossible",
+    "A condition required in every possible case",
+    "A condition that guarantees another condition when it holds"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "An irrelevant condition cannot guarantee evenness and has no logical role in the inference.",
+    "1": "A sufficient condition supports an outcome rather than making it impossible.",
+    "2": "A required condition is necessary; divisibility by four is stronger than needed for being even.",
+    "3": "A sufficient condition guarantees the outcome whenever that condition holds."
+   },
+   "solution": {
+    "text": "A sufficient condition guarantees the outcome whenever that condition holds.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q20",
+   "type": "mcq",
+   "prompt": "An argument uses ‘light’ first to mean low weight and later to mean bright, treating the two meanings as identical. What fallacy occurs?",
+   "options": [
+    "A conclusion supported by a relevant example",
+    "A fallacy that shifts the meaning of a key term",
+    "A statement that clearly defines its terms",
+    "A valid inference from two universal premises"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A relevant example can support a claim when the terms remain consistently used.",
+    "1": "Equivocation shifts a key term’s meaning during reasoning, creating an apparent but invalid support.",
+    "2": "Clarifying a term prevents ambiguity instead of exploiting it.",
+    "3": "A valid syllogism preserves a term’s meaning across premises rather than switching definitions."
+   },
+   "solution": {
+    "text": "Equivocation shifts a key term’s meaning during reasoning, creating an apparent but invalid support.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q21",
+   "type": "mcq",
+   "prompt": "A speaker dismisses a proposal by insulting its author’s appearance instead of examining the evidence. What fallacy is this?",
+   "options": [
+    "Showing that premises entail a conclusion",
+    "Offering relevant evidence for a claim",
+    "Attacking a person instead of addressing their argument",
+    "Clarifying a disputed term’s meaning"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Showing entailment examines logical support and addresses the argument rather than its author.",
+    "1": "Relevant evidence can strengthen or weaken a claim without attacking the speaker personally.",
+    "2": "Ad hominem attacks a person instead of evaluating the reasons supporting that person’s argument.",
+    "3": "Clarifying a term improves analysis and does not substitute personal insult for argument."
+   },
+   "solution": {
+    "text": "Ad hominem attacks a person instead of evaluating the reasons supporting that person’s argument.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q22",
+   "type": "mcq",
+   "prompt": "A politician says citizens must either support the plan or oppose progress, ignoring several other possible positions. What reasoning error is used?",
+   "options": [
+    "Presenting too few options as if they were the only choices",
+    "Drawing a conclusion from representative evidence",
+    "Showing a valid relation between premises and conclusion",
+    "Using a term consistently throughout an argument"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "A false dilemma presents too few options as though they were the only possible choices.",
+    "1": "Representative evidence can support induction and does not necessarily restrict the available choices.",
+    "2": "A valid inference preserves support between premises and conclusion; this example distorts the options instead.",
+    "3": "Consistent terminology avoids equivocation and does not force a limited set of alternatives."
+   },
+   "solution": {
+    "text": "A false dilemma presents too few options as though they were the only possible choices.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q23",
+   "type": "written",
+   "prompt": "Distinguish validity from soundness in deductive reasoning.",
+   "marks": 10,
+   "rubric": "A deductive argument is valid when it is impossible for its premises to be true and its conclusion false at the same time. Validity concerns the relationship between premises and conclusion, not whether the premises are actually true. A sound argument is valid and has true premises. Therefore, every sound deductive argument is valid, but a valid argument with a false premise is not sound.",
+   "solution": {
+    "text": "A deductive argument is valid when it is impossible for its premises to be true and its conclusion false at the same time. Validity concerns the relationship between premises and conclusion, not whether the premises are actually true. A sound argument is valid and has true premises. Therefore, every sound deductive argument is valid, but a valid argument with a false premise is not sound.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q24",
+   "type": "written",
+   "prompt": "Explain the difference between deductive and inductive arguments.",
+   "marks": 10,
+   "rubric": "A deductive argument aims to make its conclusion follow necessarily if its premises are true. An inductive argument uses premises to support a conclusion as probable, often by generalising from observations or identifying patterns. Deductive arguments are assessed for validity and soundness. Inductive arguments are assessed by the strength and relevance of their evidence, and their conclusions remain open to revision.",
+   "solution": {
+    "text": "A deductive argument aims to make its conclusion follow necessarily if its premises are true. An inductive argument uses premises to support a conclusion as probable, often by generalising from observations or identifying patterns. Deductive arguments are assessed for validity and soundness. Inductive arguments are assessed by the strength and relevance of their evidence, and their conclusions remain open to revision.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q25",
+   "type": "written",
+   "prompt": "Identify the error in affirming the consequent and give its general form.",
+   "marks": 10,
+   "rubric": "Affirming the consequent is the invalid form: if P then Q; Q; therefore P. The fact that Q occurred does not show that P caused it or that P is the only possible explanation. Other conditions may also lead to Q. A valid related form is modus ponens: if P then Q; P; therefore Q.",
+   "solution": {
+    "text": "Affirming the consequent is the invalid form: if P then Q; Q; therefore P. The fact that Q occurred does not show that P caused it or that P is the only possible explanation. Other conditions may also lead to Q. A valid related form is modus ponens: if P then Q; P; therefore Q.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q26",
+   "type": "written",
+   "prompt": "Explain how a counterexample can help assess a general claim.",
+   "marks": 10,
+   "rubric": "A counterexample is a specific case that contradicts a universal or general claim. To test a claim that every item in a group has a property, one case in the group without that property is enough to show the claim is false. A counterexample does not prove the opposite universal claim; it only defeats the original generalisation.",
+   "solution": {
+    "text": "A counterexample is a specific case that contradicts a universal or general claim. To test a claim that every item in a group has a property, one case in the group without that property is enough to show the claim is false. A counterexample does not prove the opposite universal claim; it only defeats the original generalisation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q27",
+   "type": "written",
+   "prompt": "Describe two informal fallacies and explain why each weakens reasoning.",
+   "marks": 10,
+   "rubric": "An ad hominem fallacy attacks the person making a claim instead of addressing the claim’s reasons. A false dilemma presents a restricted set of options as if no other possibilities exist. Both weaken reasoning because they distract from relevant evidence or omit alternatives. A careful response examines premises and asks whether the stated choices are complete.",
+   "solution": {
+    "text": "An ad hominem fallacy attacks the person making a claim instead of addressing the claim’s reasons. A false dilemma presents a restricted set of options as if no other possibilities exist. Both weaken reasoning because they distract from relevant evidence or omit alternatives. A careful response examines premises and asks whether the stated choices are complete.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "gst-212-exam-questions-add-20261231-q28",
+   "type": "written",
+   "prompt": "Explain the roles of premises and conclusions in an argument.",
+   "marks": 10,
+   "rubric": "Premises are statements offered as reasons or evidence. The conclusion is the claim those reasons are intended to support. To assess an argument, identify the conclusion, list the premises, and ask whether they are clear, relevant, and adequate. A conclusion may be true while the argument for it is weak; the support relation must be evaluated separately.",
+   "solution": {
+    "text": "Premises are statements offered as reasons or evidence. The conclusion is the claim those reasons are intended to support. To assess an argument, identify the conclusion, list the premises, and ask whether they are clear, relevant, and adequate. A conclusion may be true while the argument for it is weak; the support relation must be evaluated separately.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "courseCode": "COS 202",
+ "questions": [
+  {
+   "id": "cos-202-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A developer defines fields for name and price plus a method that applies a discount. What programming construct describes these objects?",
+   "options": [
+    "A network protocol for web requests",
+    "A variable that stores only an integer",
+    "A running instance that must be unique",
+    "A definition describing data and behaviour for objects"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "HTTP is a web protocol and does not model program objects or their behaviour.",
+    "1": "An integer variable stores one value and does not define a reusable type with methods.",
+    "2": "An object is an instance of a class and need not be unique across a program.",
+    "3": "A class defines the state and behaviour that its objects can share."
+   },
+   "solution": {
+    "text": "A class defines the state and behaviour that its objects can share.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "A program creates a particular customer with a name and account balance from a reusable blueprint. What is the customer?",
+   "options": [
+    "An instance created from a class",
+    "A rule that defines a programming language",
+    "A collection of source files only",
+    "A value that cannot have state"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An object is a runtime instance created from a class and can hold its own state.",
+    "1": "A language rule defines syntax or semantics, while the customer has data and behaviour at runtime.",
+    "2": "Source files contain code and may define classes, but the customer instance is an object.",
+    "3": "Objects commonly hold state such as a name or balance, so state is not excluded."
+   },
+   "solution": {
+    "text": "An object is a runtime instance created from a class and can hold its own state.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "A bank account exposes deposit and withdrawal methods but prevents other code from directly changing its balance field. What design principle is used?",
+   "options": [
+    "Copying one class into every program",
+    "Converting source code directly into machine code",
+    "Allowing every part of a program to change all fields",
+    "Bundling data with methods and controlling access to internal details"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Copying class definitions is code duplication and does not protect an object’s internal state.",
+    "1": "Compilation translates code for execution and is separate from object access design.",
+    "2": "Unrestricted field access weakens invariants because callers can create invalid object states.",
+    "3": "Encapsulation groups data with methods and controls access to implementation details."
+   },
+   "solution": {
+    "text": "Encapsulation groups data with methods and controls access to implementation details.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "Several specialised account types reuse a base account’s balance logic and add their own rules. Which object-oriented feature supports this?",
+   "options": [
+    "Making every class unrelated to other classes",
+    "Turning a method into a database table",
+    "Preventing subclasses from using any parent features",
+    "Defining a class that reuses or extends another class’s behaviour"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Making every class unrelated prevents reuse and does not explain shared base behaviour.",
+    "1": "Mapping a method to a database table is unrelated to class relationships.",
+    "2": "Subclasses can inherit accessible parent behaviour and extend it with specialised rules.",
+    "3": "Inheritance lets a class reuse or extend another class’s behaviour and structure."
+   },
+   "solution": {
+    "text": "Inheritance lets a class reuse or extend another class’s behaviour and structure.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "A payment screen calls process() on card and cash objects, and each object handles the request differently. What feature is demonstrated?",
+   "options": [
+    "Calling a method only from a constructor",
+    "Storing multiple values in one array only",
+    "Using a variable without declaring its type",
+    "Using a common interface with different implementations"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Methods can be called outside constructors; constructor-only calls do not define polymorphism.",
+    "1": "An array stores multiple values but does not itself provide type-specific behaviour through one interface.",
+    "2": "Type declaration concerns variable typing and does not explain different method implementations.",
+    "3": "Polymorphism lets a common interface invoke different implementations according to an object’s type."
+   },
+   "solution": {
+    "text": "Polymorphism lets a common interface invoke different implementations according to an object’s type.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "Several shapes share colour and position fields, but each must provide its own area calculation. Why might a designer use an abstract class?",
+   "options": [
+    "To store only global constants",
+    "To avoid using methods in a class",
+    "To create an object that cannot be extended",
+    "To provide shared structure while leaving some behaviour for subclasses"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Abstract classes can hold fields and methods; they are not limited to global constants.",
+    "1": "Methods define object behaviour, and abstract methods can require subclass implementations.",
+    "2": "Abstract classes can be extended by concrete subclasses that implement required behaviour.",
+    "3": "They provide shared structure while leaving some behaviour, such as area calculation, to subclasses."
+   },
+   "solution": {
+    "text": "They provide shared structure while leaving some behaviour, such as area calculation, to subclasses.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A collection accepts any type that provides next() and hasNext(), without requiring a shared parent class. What does the interface specify?",
+   "options": [
+    "The exact source code of every method",
+    "A contract of operations that implementing types provide",
+    "The private memory layout of every object",
+    "A collection of user passwords"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "An interface specifies required operations but generally does not dictate every implementation’s source code.",
+    "1": "An interface defines a contract of operations that implementing types promise to provide.",
+    "2": "Memory layout is an implementation detail and is not required by a behavioural interface contract.",
+    "3": "Password storage is application data and does not define a type’s required operations."
+   },
+   "solution": {
+    "text": "An interface defines a contract of operations that implementing types promise to provide.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A function solves a smaller version of a problem by invoking itself until the input reaches a simple case. What technique is used?",
+   "options": [
+    "A class that inherits from itself directly",
+    "A loop that cannot terminate",
+    "A method that can never return a value",
+    "A technique where a function solves a problem by calling itself on smaller cases"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Class inheritance describes type relationships, whereas recursion concerns repeated function calls.",
+    "1": "An infinite loop lacks a terminating step and is not required for recursive problem solving.",
+    "2": "Recursive functions can return values after their base cases resolve.",
+    "3": "Recursion solves a problem by calling the function on smaller cases until a base case is reached."
+   },
+   "solution": {
+    "text": "Recursion solves a problem by calling the function on smaller cases until a base case is reached.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A factorial function returns 1 when n reaches zero instead of calling itself again. What role does that condition play?",
+   "options": [
+    "A variable shared by every class",
+    "A condition that stops further recursive calls",
+    "A call that repeats without changing input",
+    "A loop that starts with the largest value"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A class-level variable is unrelated to the condition that ends a recursive process.",
+    "1": "A base case stops further recursive calls and supplies a direct result for the simplest input.",
+    "2": "Repeating the same input without progress can cause unbounded recursion rather than termination.",
+    "3": "Loop starting values do not define the stopping condition of a recursive function."
+   },
+   "solution": {
+    "text": "A base case stops further recursive calls and supplies a direct result for the simplest input.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q10",
+   "type": "mcq",
+   "prompt": "A browser’s back operation returns to the most recently visited page before earlier pages. What data structure matches this order?",
+   "options": [
+    "A first-in, first-out collection",
+    "A last-in, first-out collection",
+    "A sorted collection that forbids duplicates",
+    "A table indexed only by text"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A queue is first-in, first-out, so it would return the earliest stored page first.",
+    "1": "A stack is last-in, first-out, matching retrieval of the most recent page first.",
+    "2": "A sorted set organises values by order and is not defined by last-in retrieval.",
+    "3": "Text-indexed tables use keys and do not imply a last-in, first-out access rule."
+   },
+   "solution": {
+    "text": "A stack is last-in, first-out, matching retrieval of the most recent page first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q11",
+   "type": "mcq",
+   "prompt": "Customers are served in the order they arrive at a help desk. Which data structure naturally models this order?",
+   "options": [
+    "A last-in, first-out collection",
+    "A structure that cannot store multiple values",
+    "A first-in, first-out collection",
+    "A collection that always removes the smallest item"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "A stack removes the most recently added item, reversing the order in which customers arrived.",
+    "1": "Queues store multiple elements and manage their order through insertion and removal operations.",
+    "2": "A queue is first-in, first-out, so the earliest arrival is served first.",
+    "3": "A priority queue can remove the smallest priority value, but ordinary arrival order uses FIFO."
+   },
+   "solution": {
+    "text": "A queue is first-in, first-out, so the earliest arrival is served first.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q12",
+   "type": "mcq",
+   "prompt": "A program visits each item in a collection without depending on whether it is stored as a list or set. What abstraction enables this?",
+   "options": [
+    "To draw a graphical window",
+    "To traverse elements in a collection using a consistent interface",
+    "To catch every exception automatically",
+    "To compile a program into bytecode"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "A graphical window displays interface content but does not provide sequential collection access.",
+    "1": "An iterator traverses collection elements through a consistent interface independent of storage details.",
+    "2": "Exception handling responds to errors and is not the standard abstraction for visiting items.",
+    "3": "Compilation translates source into executable form and does not traverse collection elements."
+   },
+   "solution": {
+    "text": "An iterator traverses collection elements through a consistent interface independent of storage details.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q13",
+   "type": "mcq",
+   "prompt": "A search algorithm repeatedly discards half the remaining records based on key comparisons. What must be true of the records first?",
+   "options": [
+    "The data must be stored as a linked list only",
+    "The data must contain no numeric values",
+    "Every value must appear exactly once",
+    "The data must be sorted by the searched key"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Linked lists are inefficient for midpoint access, while binary search commonly uses random-access sorted data.",
+    "1": "Numeric values are allowed; the essential requirement is ordering by the searched key.",
+    "2": "Duplicate keys can exist; uniqueness is not required to repeatedly halve a sorted search range.",
+    "3": "Binary search relies on ordered keys so each comparison can eliminate the correct half of the range."
+   },
+   "solution": {
+    "text": "Binary search relies on ordered keys so each comparison can eliminate the correct half of the range.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q14",
+   "type": "mcq",
+   "prompt": "A sorting algorithm recursively splits a list, sorts the smaller lists, and combines their ordered results. Which algorithmic strategy is this?",
+   "options": [
+    "Place all values into a stack without comparison",
+    "Choose a random item and stop immediately",
+    "Compare each item only with the first item",
+    "Divide data into smaller parts, sort them, then merge"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A stack alone provides access order but does not sort values without comparisons.",
+    "1": "Stopping after selecting a random item leaves the remaining data unsorted.",
+    "2": "Comparing each item only with the first does not systematically order all elements.",
+    "3": "Merge sort divides data into smaller parts, sorts them, then merges the ordered parts."
+   },
+   "solution": {
+    "text": "Merge sort divides data into smaller parts, sorts them, then merges the ordered parts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q15",
+   "type": "mcq",
+   "prompt": "A file-opening operation may fail because the file is missing; the program reports the problem and continues safely. What feature is used?",
+   "options": [
+    "Making all logical errors impossible",
+    "Replacing every conditional statement",
+    "Ensuring a program never receives invalid input",
+    "Responding to exceptional runtime conditions in a controlled way"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Exception handling cannot prevent every logical bug; it provides controlled responses to exceptional runtime events.",
+    "1": "Conditionals remain useful for ordinary decisions and are not replaced by exception mechanisms.",
+    "2": "Invalid input can still occur; validation and exception handling help programs manage such cases safely.",
+    "3": "Exception handling catches exceptional runtime conditions so programs can respond or recover in a controlled way."
+   },
+   "solution": {
+    "text": "Exception handling catches exceptional runtime conditions so programs can respond or recover in a controlled way.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q16",
+   "type": "mcq",
+   "prompt": "A drawing app waits for clicks and keyboard input, then runs handlers when the user acts. What programming model is this?",
+   "options": [
+    "Program flow always runs each statement exactly once",
+    "A program stores every event in an array without response",
+    "Programs execute only when a database changes",
+    "Program flow responds to events such as user actions"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Straight-line code can run without waiting for external events, unlike the app’s callback-based response.",
+    "1": "Storing events without handling them does not make program flow respond to user actions.",
+    "2": "Events may include clicks, timers, or messages and are not limited to database changes.",
+    "3": "Event-driven programs respond to events such as user actions by dispatching handlers."
+   },
+   "solution": {
+    "text": "Event-driven programs respond to events such as user actions by dispatching handlers.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q17",
+   "type": "mcq",
+   "prompt": "A click on a button is handled by the button and then by its parent panel. What does this path illustrate?",
+   "options": [
+    "How an exception is converted into a return value",
+    "How an event travels through related interface elements",
+    "How data is sorted in ascending order",
+    "How a class inherits fields from a parent"
+   ],
+   "correct": 1,
+   "option_explanations": {
+    "0": "Exception conversion concerns error handling rather than how interface elements receive events.",
+    "1": "Event propagation describes how an interface event travels through related elements in a hierarchy.",
+    "2": "Sorting orders data values and is unrelated to event delivery through interface components.",
+    "3": "Inheritance shares fields between classes and does not describe the path of a click event."
+   },
+   "solution": {
+    "text": "Event propagation describes how an interface event travels through related elements in a hierarchy.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q18",
+   "type": "mcq",
+   "prompt": "Two modules both define a class named Record, but their qualified names keep them distinct and organised. What programming feature helps?",
+   "options": [
+    "Replacing all classes with global functions",
+    "Storing user interface events permanently",
+    "Changing the runtime value of every variable",
+    "Organising related program elements and managing names"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Global functions can still be organised within namespaces; packages do not eliminate classes.",
+    "1": "Event persistence is a storage concern, not the main purpose of a namespace.",
+    "2": "Namespaces do not mutate runtime values; they organise names to reduce collisions.",
+    "3": "Packages and namespaces group related program elements and help manage naming conflicts."
+   },
+   "solution": {
+    "text": "Packages and namespaces group related program elements and help manage naming conflicts.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q19",
+   "type": "written",
+   "prompt": "Explain encapsulation, inheritance, and polymorphism and how they can support software design.",
+   "marks": 10,
+   "rubric": "Encapsulation groups state and behaviour and controls access to internal details. Inheritance allows a class to reuse or extend behaviour from a parent type. Polymorphism lets code use a shared interface while different implementations respond in their own way. Used carefully, these concepts can support modularity and reuse, though the design should still match the problem.",
+   "solution": {
+    "text": "Encapsulation groups state and behaviour and controls access to internal details. Inheritance allows a class to reuse or extend behaviour from a parent type. Polymorphism lets code use a shared interface while different implementations respond in their own way. Used carefully, these concepts can support modularity and reuse, though the design should still match the problem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q20",
+   "type": "written",
+   "prompt": "Describe how recursion works and explain why a base case is necessary.",
+   "marks": 10,
+   "rubric": "A recursive function calls itself on a smaller or simpler version of a problem. The base case identifies a situation that can be answered directly and stops further calls. Each recursive step should move toward that case. Without a reachable base case, calls may continue until resources are exhausted. The function should also combine smaller results correctly.",
+   "solution": {
+    "text": "A recursive function calls itself on a smaller or simpler version of a problem. The base case identifies a situation that can be answered directly and stops further calls. Each recursive step should move toward that case. Without a reachable base case, calls may continue until resources are exhausted. The function should also combine smaller results correctly.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q21",
+   "type": "written",
+   "prompt": "Compare a stack and a queue and give one situation where each is useful.",
+   "marks": 10,
+   "rubric": "A stack follows last-in, first-out order, so the most recently added item is removed first. It can support undo operations or function-call management. A queue follows first-in, first-out order, so the earliest added item is removed first. It can represent tasks waiting for service. The choice depends on the ordering required by the problem.",
+   "solution": {
+    "text": "A stack follows last-in, first-out order, so the most recently added item is removed first. It can support undo operations or function-call management. A queue follows first-in, first-out order, so the earliest added item is removed first. It can represent tasks waiting for service. The choice depends on the ordering required by the problem.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q22",
+   "type": "written",
+   "prompt": "Explain the main idea of binary search and the condition needed for it.",
+   "marks": 10,
+   "rubric": "Binary search compares the target with the middle item of a sorted collection. If they differ, it discards the half that cannot contain the target and repeats on the remaining range. Sorting is necessary because the comparison must show which half may contain the target. Each step reduces the search range substantially.",
+   "solution": {
+    "text": "Binary search compares the target with the middle item of a sorted collection. If they differ, it discards the half that cannot contain the target and repeats on the remaining range. Sorting is necessary because the comparison must show which half may contain the target. Each step reduces the search range substantially.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q23",
+   "type": "written",
+   "prompt": "Describe how exception handling can improve a program’s behaviour.",
+   "marks": 10,
+   "rubric": "Exception handling allows a program to detect and respond to exceptional runtime conditions, such as a file being unavailable. A handler can report the problem, attempt recovery, or safely release resources. It should not hide failures or replace ordinary validation. Clear handling helps prevent abrupt failure and gives users or maintainers useful information.",
+   "solution": {
+    "text": "Exception handling allows a program to detect and respond to exceptional runtime conditions, such as a file being unavailable. A handler can report the problem, attempt recovery, or safely release resources. It should not hide failures or replace ordinary validation. Clear handling helps prevent abrupt failure and gives users or maintainers useful information.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "cos-202-exam-questions-add-20261231-q24",
+   "type": "written",
+   "prompt": "Explain how event-driven programming works in a graphical user interface.",
+   "marks": 10,
+   "rubric": "An event-driven interface waits for events such as clicks, key presses, or completion of an operation. A handler associated with an event runs the relevant code. The interface may update in response and remain ready for later events. Developers should keep handlers focused and consider how events propagate through interface elements.",
+   "solution": {
+    "text": "An event-driven interface waits for events such as clicks, key presses, or completion of an operation. A handler associated with an event runs the relevant code. The interface may update in response and remain ready for later events. Developers should keep handlers focused and consider how events propagate through interface elements.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}

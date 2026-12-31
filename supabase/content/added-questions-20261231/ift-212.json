@@ -1,0 +1,269 @@
+{
+ "courseCode": "IFT 212",
+ "questions": [
+  {
+   "id": "ift-212-exam-questions-add-20261231-q1",
+   "type": "mcq",
+   "prompt": "A processor fetches both program instructions and data from a shared memory system. Which computer architecture does this illustrate?",
+   "options": [
+    "A design where each instruction is permanently wired into a separate circuit",
+    "A network model using only distributed storage",
+    "A stored-program design in which instructions and data share memory in a common model",
+    "A system with no processor or memory"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Hardwired instruction circuits describe a different fixed-function design, not shared stored-program memory.",
+    "1": "Distributed storage describes a network arrangement rather than the processor-memory organisation in this model.",
+    "2": "Von Neumann design stores instructions and data in a shared memory model accessible to the processor.",
+    "3": "A processor and memory are central components in a stored-program computer architecture."
+   },
+   "solution": {
+    "text": "Von Neumann design stores instructions and data in a shared memory model accessible to the processor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q2",
+   "type": "mcq",
+   "prompt": "An instruction word contains an opcode field and fields identifying source and destination registers. What is this layout called?",
+   "options": [
+    "The arrangement of fields such as operation code and operands",
+    "The layout of a motherboard connector",
+    "The physical size of a computer case",
+    "The sequence of bytes in a user document"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "Instruction format defines fields such as opcode and operands within an encoded instruction.",
+    "1": "Connector layout affects hardware assembly, not the encoding structure interpreted by a processor.",
+    "2": "Computer-case dimensions describe physical packaging and do not specify how instruction bits are organised.",
+    "3": "Document bytes contain user data and are not the defined fields of a machine instruction."
+   },
+   "solution": {
+    "text": "Instruction format defines fields such as opcode and operands within an encoded instruction.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q3",
+   "type": "mcq",
+   "prompt": "An instruction uses a register’s contents as the location of an operand rather than storing the value directly. What does this illustrate?",
+   "options": [
+    "The method an instruction uses to identify an operand",
+    "The method a computer uses to connect to Wi-Fi",
+    "The way a monitor selects its resolution",
+    "The sequence for installing an operating system"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "An addressing mode specifies how an instruction identifies or computes the location of an operand.",
+    "1": "Wi-Fi connection settings configure networking and do not determine how an instruction locates its operand.",
+    "2": "Display resolution controls pixels on a monitor, not operand access during instruction execution.",
+    "3": "Operating-system installation is unrelated to how a machine instruction identifies data."
+   },
+   "solution": {
+    "text": "An addressing mode specifies how an instruction identifies or computes the location of an operand.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q4",
+   "type": "mcq",
+   "prompt": "Registers, an arithmetic logic unit, and buses cooperate to move and transform values during execution. What processor part is this?",
+   "options": [
+    "The cable that connects a keyboard",
+    "The software used to manage files",
+    "The list of instructions stored in a manual",
+    "The hardware units and connections that process and move data"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "A keyboard cable carries input signals and is not the processor’s internal data-processing structure.",
+    "1": "File-management software organises stored documents and is not processor hardware for computation.",
+    "2": "An instruction manual describes operations but does not execute or route data inside the processor.",
+    "3": "A datapath contains hardware units and connections that process and move data through a processor."
+   },
+   "solution": {
+    "text": "A datapath contains hardware units and connections that process and move data through a processor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q5",
+   "type": "mcq",
+   "prompt": "During a fetch-decode-execute cycle, signals coordinate register transfers and arithmetic operations. Which component issues these directions?",
+   "options": [
+    "The component that generates signals to direct processor operations",
+    "A component that displays graphical output",
+    "A memory device that stores files permanently",
+    "A unit that supplies electrical power"
+   ],
+   "correct": 0,
+   "option_explanations": {
+    "0": "The control unit generates signals that direct processor operations and coordinate component activity.",
+    "1": "A display adapter renders graphical output and does not coordinate instruction execution inside the CPU.",
+    "2": "Permanent file storage is secondary storage, not the unit that sequences processor control signals.",
+    "3": "A power supply delivers electrical energy but does not issue instruction-control signals."
+   },
+   "solution": {
+    "text": "The control unit generates signals that direct processor operations and coordinate component activity.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q6",
+   "type": "mcq",
+   "prompt": "A processor looks up stored microinstructions to produce the control signals for a complex machine instruction. What control design is used?",
+   "options": [
+    "A program running in a web browser",
+    "A method for writing data to a hard drive",
+    "Control signals generated using stored microinstructions",
+    "Control signals generated only by fixed logic gates"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Browser software runs applications and is unrelated to a processor’s internal control store.",
+    "1": "Writing disk data concerns storage operations, not how a control unit sequences micro-operations.",
+    "2": "Microprogrammed control uses stored microinstructions to generate the signals for machine operations.",
+    "3": "Hardwired control derives signals directly from logic circuits rather than consulting stored microinstructions."
+   },
+   "solution": {
+    "text": "Microprogrammed control uses stored microinstructions to generate the signals for machine operations.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q7",
+   "type": "mcq",
+   "prompt": "A processor repeatedly needs recently used instructions, so a small memory near the CPU serves them faster than main memory. What is it?",
+   "options": [
+    "A device that converts instructions into source code",
+    "A method for routing network packets",
+    "A permanent archive for all user documents",
+    "A small, fast memory that can reduce average access time"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Source-code translation is a compiler task and does not describe a fast memory hierarchy level.",
+    "1": "Packet routing moves network traffic between nodes and is unrelated to local processor memory.",
+    "2": "Long-term document archives belong in persistent storage, while cache holds data for faster processor access.",
+    "3": "Cache is small and fast; it reduces average access time by keeping likely-needed data near the processor."
+   },
+   "solution": {
+    "text": "Cache is small and fast; it reduces average access time by keeping likely-needed data near the processor.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q8",
+   "type": "mcq",
+   "prompt": "A timer signals the CPU that a scheduled event needs service, temporarily redirecting execution. What signal mechanism is used?",
+   "options": [
+    "A register that stores every program permanently",
+    "A command that always shuts down a computer",
+    "A memory location used only for graphics",
+    "A signal that requests processor attention for an event"
+   ],
+   "correct": 3,
+   "option_explanations": {
+    "0": "Registers are fast storage locations and cannot permanently hold every program on a system.",
+    "1": "An interrupt requests attention but does not inherently shut down the computer.",
+    "2": "Graphics memory stores display data and does not signal the processor about scheduled events.",
+    "3": "An interrupt is a signal requesting processor attention so an event can be handled."
+   },
+   "solution": {
+    "text": "An interrupt is a signal requesting processor attention so an event can be handled.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q9",
+   "type": "mcq",
+   "prompt": "A program jumps to a reusable procedure, saves where it should continue, and resumes afterward. What operation is this?",
+   "options": [
+    "A comparison of two processor clock speeds",
+    "A deletion of the current program from memory",
+    "A transfer of control to reusable code with a way to return",
+    "A method for copying a file between disks"
+   ],
+   "correct": 2,
+   "option_explanations": {
+    "0": "Clock-speed comparison evaluates processor performance, not control flow within a running program.",
+    "1": "Deleting a program removes code rather than temporarily transferring execution to a procedure.",
+    "2": "A subroutine call transfers control to reusable code and preserves a return address for continuation.",
+    "3": "File copying transfers data between storage devices and does not invoke reusable instructions."
+   },
+   "solution": {
+    "text": "A subroutine call transfers control to reusable code and preserves a return address for continuation.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q10",
+   "type": "written",
+   "prompt": "Describe the major functional units in a classical stored-program computer.",
+   "marks": 10,
+   "rubric": "A processor includes a control unit, an arithmetic logic unit, and registers. Main memory holds instructions and data. Input and output units communicate with external devices. The processor fetches instructions from memory, interprets them, and carries out operations, transferring data through suitable pathways. The exact organisation varies among computer designs.",
+   "solution": {
+    "text": "A processor includes a control unit, an arithmetic logic unit, and registers. Main memory holds instructions and data. Input and output units communicate with external devices. The processor fetches instructions from memory, interprets them, and carries out operations, transferring data through suitable pathways. The exact organisation varies among computer designs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q11",
+   "type": "written",
+   "prompt": "Explain how instruction format and addressing mode help determine how an instruction is executed.",
+   "marks": 10,
+   "rubric": "An instruction format defines fields such as an operation code and operand information. The operation code identifies the operation, while addressing modes specify how operands are located or represented. The processor decodes these fields and uses its control and datapath to perform the operation. Different formats and modes support different instructions and trade-offs.",
+   "solution": {
+    "text": "An instruction format defines fields such as an operation code and operand information. The operation code identifies the operation, while addressing modes specify how operands are located or represented. The processor decodes these fields and uses its control and datapath to perform the operation. Different formats and modes support different instructions and trade-offs.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q12",
+   "type": "written",
+   "prompt": "Explain why cache memory can improve processor performance and state one limitation.",
+   "marks": 10,
+   "rubric": "A cache keeps copies of data or instructions likely to be used again near the processor. If a request is a cache hit, access can be faster than retrieving the item from a slower level. A miss requires looking elsewhere in the memory hierarchy. Cache capacity is limited, and performance depends on access patterns and design.",
+   "solution": {
+    "text": "A cache keeps copies of data or instructions likely to be used again near the processor. If a request is a cache hit, access can be faster than retrieving the item from a slower level. A miss requires looking elsewhere in the memory hierarchy. Cache capacity is limited, and performance depends on access patterns and design.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q13",
+   "type": "written",
+   "prompt": "Describe the basic steps in handling an interrupt.",
+   "marks": 10,
+   "rubric": "A device or event signals that processor attention is needed. The processor completes or pauses suitable current work, saves relevant execution state, and transfers control to an interrupt handler. The handler services the event and acknowledges it as required. The saved state is restored so execution can resume. Details depend on the architecture and interrupt system.",
+   "solution": {
+    "text": "A device or event signals that processor attention is needed. The processor completes or pauses suitable current work, saves relevant execution state, and transfers control to an interrupt handler. The handler services the event and acknowledges it as required. The saved state is restored so execution can resume. Details depend on the architecture and interrupt system.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q14",
+   "type": "written",
+   "prompt": "Compare hardwired and microprogrammed control at a high level.",
+   "marks": 10,
+   "rubric": "Hardwired control generates control signals through fixed logic circuits. Microprogrammed control uses stored microinstructions to generate sequences of control signals. Hardwired designs can be fast but may be harder to modify, while microprogrammed designs can be more flexible. The trade-offs depend on the processor design and implementation goals.",
+   "solution": {
+    "text": "Hardwired control generates control signals through fixed logic circuits. Microprogrammed control uses stored microinstructions to generate sequences of control signals. Hardwired designs can be fast but may be harder to modify, while microprogrammed designs can be more flexible. The trade-offs depend on the processor design and implementation goals.",
+    "provenance": "authored"
+   }
+  },
+  {
+   "id": "ift-212-exam-questions-add-20261231-q15",
+   "type": "written",
+   "prompt": "Explain how a subroutine call and return use processor state.",
+   "marks": 10,
+   "rubric": "A subroutine call transfers control to reusable code. The processor or program saves a return address, often using a stack or another agreed mechanism, so execution can resume after the call. The subroutine performs its work and returns to that address. Arguments, local state, and registers may also need agreed handling by the calling convention.",
+   "solution": {
+    "text": "A subroutine call transfers control to reusable code. The processor or program saves a return address, often using a stack or another agreed mechanism, so execution can resume after the call. The subroutine performs its work and returns to that address. Arguments, local state, and registers may also need agreed handling by the calling convention.",
+    "provenance": "authored"
+   }
+  }
+ ]
+}
