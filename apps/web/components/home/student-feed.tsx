@@ -54,7 +54,7 @@ function MascotCard({ name }: { name: string }) {
     <img src="/mascot/two-fingers.webp" alt="" width={160} height={160} className="mascot" />
     <div>
       <blockquote>{tip}</blockquote>
-      <p>{first ? `Keep going, ${first}` : "Keep going"}</p>
+      <p>{first ? `Sennie says keep going, ${first}` : "Sennie says keep going"}</p>
     </div>
   </section>;
 }

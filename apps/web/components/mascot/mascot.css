@@ -9,6 +9,7 @@
 .mascot-bot { position: fixed; right: 0.5rem; bottom: calc(4.6rem + env(safe-area-inset-bottom)); z-index: 30; }
 .mascot-bot > button { display: block; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 50%; filter: drop-shadow(0 3px 6px rgb(0 0 0 / 0.2)); }
 .mascot-menu { position: absolute; right: 0; bottom: calc(100% + 0.35rem); width: 13rem; display: grid; padding: 0.35rem; border: 1px solid var(--color-border-subtle, #e3e7ee); border-radius: 14px; background: var(--color-surface-card); box-shadow: 0 8px 28px rgb(0 0 0 / 0.16); }
+.mascot-menu p { padding: 0.5rem 0.75rem 0.2rem; font-size: 0.8125rem; font-weight: 700; color: var(--color-ink-muted); }
 .mascot-menu a { padding: 0.7rem 0.75rem; border-radius: 9px; font-weight: 500; color: var(--color-ink); }
 .mascot-menu a:hover { background: var(--color-surface-tint); }
 /* Room under the page, so the bot never sits on the last button. */

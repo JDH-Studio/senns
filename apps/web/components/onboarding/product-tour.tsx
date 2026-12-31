@@ -11,7 +11,7 @@ import styles from "./product-tour.module.css";
 
 /** The robot shows a new student around Home: hello, first lesson, first question, streak, goodbye. */
 const steps: { text: string; robot: MascotName; target?: string; ask?: boolean }[] = [
-  { text: "Hi, I’m your Senns study buddy. Let me show you around.", robot: "waving" },
+  { text: "Hi, I’m Sennie, your study buddy. Let me show you around.", robot: "waving" },
   { text: "Your lessons start here. Senns remembers where you stopped.", robot: "pointing-left", target: "continue" },
   { text: "Try one. Which reading method helps you find one fact quickly?", robot: "resting", ask: true },
   { text: "This is your streak. Study a little every day to keep it going.", robot: "pointing-right", target: "streak" },

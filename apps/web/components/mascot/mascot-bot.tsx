@@ -38,10 +38,11 @@ function Bot() {
   }, [shown, greeted]);
   if (!shown) return null;
   return <div className="mascot-bot">
-    {open ? <nav className="mascot-menu" aria-label="Quick help">
+    {open ? <nav className="mascot-menu" aria-label="Sennie's quick help">
+      <p>Hi, I’m Sennie</p>
       {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpenAt(null)}>{link.label}</Link>)}
     </nav> : null}
-    <button type="button" aria-expanded={open} aria-label="Help me find my way" onClick={() => setOpenAt(open ? null : pathname)}>
+    <button type="button" aria-expanded={open} aria-label="Ask Sennie for help" onClick={() => setOpenAt(open ? null : pathname)}>
       <Mascot name={greeted ? "mini-resting-and-blinking" : "mini-waving"} size={84} />
     </button>
   </div>;
