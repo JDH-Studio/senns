@@ -172,15 +172,32 @@ export function setFeedbackSoundEnabled(on: boolean): void {
 }
 
 /** The robot's sounds (public/sounds/mascot), each timed to its animation. They follow the app's sound switch. */
-export function playMascotSound(name: "thumbs" | "sad" | "hello" | "point" | "dance"): () => void {
+type MascotSound = "thumbs" | "sad" | "hello" | "point" | "dance";
+const mascotSounds = new Map<MascotSound, Promise<AudioBuffer>>();
+
+/** Fetches and unpacks a sound before it is needed, so it starts with the movement. */
+export function loadMascotSound(name: MascotSound): Promise<AudioBuffer> | null {
   const context = enabled() ? ctx() : null;
-  if (!context) return () => {};
+  if (!context) return null;
+  let pending = mascotSounds.get(name);
+  if (!pending) {
+    pending = fetch(`/sounds/mascot/${name}.mp3?v=2`)
+      .then((response) => response.arrayBuffer())
+      .then((bytes) => context.decodeAudioData(bytes));
+    mascotSounds.set(name, pending);
+    pending.catch(() => mascotSounds.delete(name));
+  }
+  return pending;
+}
+
+export function playMascotSound(name: MascotSound): () => void {
+  const context = enabled() ? ctx() : null;
+  const pending = loadMascotSound(name);
+  if (!context || !pending) return () => {};
   const source = context.createBufferSource();
   let stopped = false;
   void context.resume()
-    .then(() => fetch(`/sounds/mascot/${name}.mp3`))
-    .then((response) => response.arrayBuffer())
-    .then((bytes) => context.decodeAudioData(bytes))
+    .then(() => pending)
     .then((buffer) => {
       if (stopped) return;
       source.buffer = buffer;

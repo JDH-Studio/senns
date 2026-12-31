@@ -1,8 +1,9 @@
 "use client";
 
+import { preloadMascot } from "@/components/mascot/mascot";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { isApiError, qk, type MistakeCheckResult, type MistakeQuestion, type MyMistakes } from "@semms/api";
 import { useCheckMyMistake, useLearningInsights, useMyMistakes } from "@semms/api/react";
 import { pluralize } from "@semms/core";
@@ -18,6 +19,7 @@ import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 
 export default function MyMistakesPage() {
+  useEffect(() => preloadMascot("thumbs-up", "sad"), []);
   const mistakes = useMyMistakes();
   const qc = useQueryClient();
   // The round keeps its own questions, so refreshing the list never changes the one on screen.

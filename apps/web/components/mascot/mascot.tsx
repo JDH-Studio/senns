@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { playMascotSound } from "@/lib/feedback-sounds";
+import { loadMascotSound, playMascotSound } from "@/lib/feedback-sounds";
 import "./mascot.css";
 
 /** The designer's animations (public/mascot). Every one is a 512 square with the feet in the same spot. */
@@ -18,6 +18,29 @@ const length = {
 } as const;
 export type MascotName = keyof typeof length;
 const sounds: Partial<Record<MascotName, "thumbs" | "sad" | "hello" | "point" | "dance">> = { "thumbs-up": "thumbs", sad: "sad", dancing: "dance", waving: "hello", "pointing-left": "point", "pointing-right": "point" };
+
+/** Changed animations and sounds get a new number, so a phone does not keep the old file. */
+const version = "2";
+const files = new Map<MascotName, Promise<Blob>>();
+function film(name: MascotName) {
+  let file = files.get(name);
+  if (!file) {
+    file = fetch(`/mascot/${name}.webp?v=${version}`).then((response) => (response.ok ? response.blob() : Promise.reject(new Error("Missing animation"))));
+    files.set(name, file);
+    file.catch(() => files.delete(name));
+  }
+  return file;
+}
+
+/** Fetches what a screen is about to show, so the robot answers at once. */
+export function preloadMascot(...names: MascotName[]) {
+  if (still()) return;
+  for (const name of names) {
+    void film(name).catch(() => undefined);
+    const effect = sounds[name];
+    if (effect) loadMascotSound(effect);
+  }
+}
 
 /** Students who ask for less motion, or are saving data, get the still picture. */
 function still() {
@@ -37,7 +60,7 @@ export function Mascot({ name, size, className, sound = false }: { name: MascotN
     let stopped = false;
     let url = "";
     let timer = 0;
-    void fetch(`/mascot/${name}.webp`).then((response) => (response.ok ? response.blob() : Promise.reject())).then((blob) => {
+    void film(name).then((blob) => {
       if (stopped) return;
       url = URL.createObjectURL(blob);
       setShown({ name, src: url });

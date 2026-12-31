@@ -5,7 +5,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Check, X } from "lucide-react";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
-import { Mascot, type MascotName } from "@/components/mascot/mascot";
+import { Mascot, preloadMascot, type MascotName } from "@/components/mascot/mascot";
 import { Button } from "@/components/ui/button";
 import styles from "./product-tour.module.css";
 
@@ -79,6 +79,8 @@ export function ProductTour({ owner, ready }: { owner: string; ready: boolean })
   const current = steps[step] ?? steps[0]!;
   const last = step === steps.length - 1;
   const target = open ? current.target : undefined;
+  // Everything the tour shows is fetched as it opens, so no step waits for its picture.
+  useEffect(() => { if (open) preloadMascot("waving", "pointing-left", "pointing-right", "thumbs-up", "sad"); }, [open]);
   // Follows the lit part of Home. Where there is none (no courses yet), the robot just talks.
   useEffect(() => {
     if (!target) return;

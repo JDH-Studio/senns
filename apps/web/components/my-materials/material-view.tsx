@@ -1,7 +1,8 @@
 "use client";
 
+import { preloadMascot } from "@/components/mascot/mascot";
 import { Headphones } from "lucide-react";
-import { type FormEvent, useMemo, useRef, useState } from "react";
+import { type FormEvent, useMemo, useRef, useState, useEffect } from "react";
 import type { Lesson } from "@semms/api";
 import { pluralize } from "@semms/core";
 import { AnswerFeedback } from "@/components/attempt/answer-feedback";
@@ -53,6 +54,7 @@ export function MaterialLesson({ material, onTab, sharedBy }: { material: MyMate
 }
 
 export function MaterialQuiz({ material, onTab, onFinish, sharedBy }: { material: MyMaterial; onTab: (tab: MaterialTab) => void; onFinish: (answers: Record<number, number>) => void; sharedBy?: string }) {
+  useEffect(() => preloadMascot("thumbs-up", "sad"), []);
   const all = material.questions;
   const heading = useRef<HTMLHeadingElement>(null);
   const [round, setRound] = useState(() => all.map((_, index) => index));

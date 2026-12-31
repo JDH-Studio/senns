@@ -1,7 +1,8 @@
 "use client";
 
+import { preloadMascot } from "@/components/mascot/mascot";
 import { ArrowLeft } from "lucide-react";
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { type Attempt, type AttemptQuestion, isApiError, newRequestKey, type ReviewCheckResult } from "@semms/api";
 import { useCheckReviewAnswer } from "@semms/api/react";
 import { COPY, errorMessage, pluralize } from "@semms/core";
@@ -36,6 +37,7 @@ interface QuestionView {
 
 /** Review: one question at a time with immediate, server-checked feedback. The first checked answer is locked. */
 export function ReviewPlayer({ attempt, onRefetch }: { attempt: Attempt; onRefetch: RefetchAttempt }) {
+  useEffect(() => preloadMascot("thumbs-up", "sad", "dancing"), []);
   const attemptId = attempt.attempt_id;
   const questions = attempt.questions;
   const check = useCheckReviewAnswer();
