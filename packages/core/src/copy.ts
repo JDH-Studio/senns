@@ -31,5 +31,5 @@ export const COPY = {
     serviceUnavailable: "The service is unavailable right now. Please retry.",
   },
   academicChange:
-    "You can change your academic profile once per academic period. Your lifetime XP stays the same and your history is kept, and your academic details update to your new faculty. Courses outside your new department, level or semester will be unenrolled. After this change, further corrections need an administrator.",
+    "You can change your academic profile once per academic period. Your lifetime XP stays the same and your history is kept, and your academic details update to your new faculty. Courses outside your new department or level will be unenrolled. Changing only your semester is free. After this change, further corrections need an administrator.",
 } as const;

@@ -119,7 +119,7 @@ try {
   await page.getByText('Display name',{exact:true}).waitFor();
   await back('account');
   await openView('academic');
-  await page.getByRole('button',{name:'Change semester or course',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Change course or level',exact:true}).waitFor();
   await back('academic');
   await openView('courses');
   await page.getByRole('heading',{name:'Request additional courses',exact:true}).waitFor();
