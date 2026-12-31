@@ -1,0 +1,1016 @@
+{
+  "code": "ENT 211",
+  "title": "Entrepreneurship and Innovation",
+  "outline_source": "https://www.nuc.edu.ng/wp-content/uploads/2026/03/Education-CCMAS-2023-New.pdf#page=627",
+  "lessons": [],
+  "multiple_choice": [
+    {
+      "question": "Several students complain that affordable lunch options near campus are limited. What should an aspiring founder do first?",
+      "options": [
+        "Print adverts claiming the food is already popular",
+        "Choose the restaurant menu before finding any potential buyers",
+        "Rent a large restaurant before checking demand",
+        "Interview potential buyers and observe existing choices"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Unsupported popularity claims mislead buyers and provide no evidence about customer needs.",
+        "A menu does not establish that a problem exists or that buyers will pay for a solution.",
+        "A costly commitment before learning demand exposes the founder to avoidable financial risk.",
+        "Customer conversations and observation test whether the reported need is widespread and specific."
+      ]
+    },
+    {
+      "question": "A staff member designs a faster stock-counting process for the supermarket where she works. Which entrepreneurial activity is this?",
+      "options": [
+        "A joint venture between unrelated businesses",
+        "A public sector procurement exercise",
+        "Intrapreneurship within an existing organisation",
+        "Consumer-to-consumer trading"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A joint venture requires cooperating separate parties, which this workplace example does not show.",
+        "The example describes internal process improvement, not government purchasing.",
+        "She is developing an improvement inside an organisation that already employs her.",
+        "No consumers are selling or exchanging goods with one another here."
+      ]
+    },
+    {
+      "question": "A graduate starts a phone-repair service after struggling to find paid work. What best explains the venture’s initial motivation?",
+      "options": [
+        "A guaranteed high-growth opportunity",
+        "A corporate acquisition strategy",
+        "Necessity-based entrepreneurship",
+        "A planned merger between two established corporations"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The scenario gives no evidence of unusually strong market growth or guaranteed demand.",
+        "No existing company is being purchased in this example.",
+        "Limited employment alternatives can motivate a person to create a livelihood through self-employment.",
+        "A corporate merger is an acquisition or strategy event, not the founder��y��y�s reason for starting a venture."
+      ]
+    },
+    {
+      "question": "A trader sees that market women spend hours tracking orders by hand and proposes a simple shared order service. What is she acting on?",
+      "options": [
+        "A market with no possible competitors",
+        "A guaranteed source of profit",
+        "An opportunity identified through a customer problem",
+        "A production process selected without customer information"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The scenario says nothing about whether competing services exist.",
+        "A problem can suggest opportunity, but it cannot guarantee commercial success.",
+        "A recurring customer difficulty may point to a useful service if testing confirms demand.",
+        "A production choice without customer evidence is not an opportunity grounded in a market problem."
+      ]
+    },
+    {
+      "question": "Before buying equipment for a new delivery service, an entrepreneur compares likely demand, cost, and possible losses. What does this show?",
+      "options": [
+        "Borrow as much as possible because all ventures succeed",
+        "Risk avoidance at every cost",
+        "Informed risk-taking",
+        "Certainty about future income"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Borrowing without evaluating uncertainty ignores the possibility of losses and market failure.",
+        "The founder is proceeding after assessment rather than refusing every uncertain choice.",
+        "Considering evidence and possible downside helps make uncertainty more manageable.",
+        "Estimating outcomes cannot make future demand certain, so risk remains despite careful planning."
+      ]
+    },
+    {
+      "question": "A company replaces paper receipts with a tested digital receipt system that reduces customer waiting. Which feature makes this innovation?",
+      "options": [
+        "An existing process is renamed without changing it",
+        "A visual rebrand with no change to customer value",
+        "A new approach is applied to create practical value",
+        "A product is copied without adapting it"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The described process changes how receipts are delivered, not merely its name.",
+        "Changing a name or appearance alone does not create practical value for users.",
+        "The company put a changed process into use and reports a customer benefit.",
+        "The scenario describes an applied improvement rather than simple copying."
+      ]
+    },
+    {
+      "question": "A mobile payment service makes cash-only ticket booths less common. Which economic idea does this illustrate?",
+      "options": [
+        "Economies of scale",
+        "Price discrimination",
+        "Creative destruction",
+        "A business partnership"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Scale economies concern lower unit cost, not a new service displacing old business practices.",
+        "Nothing indicates that different buyers are charged different prices.",
+        "A new service can displace older ways of serving the same customer need.",
+        "The prompt describes market change, not an agreement between owners."
+      ]
+    },
+    {
+      "question": "A maker of school bags explains that its product is lightweight, repairable, and designed for daily bus travel. What has the maker clarified?",
+      "options": [
+        "The value proposition for a defined customer need",
+        "The legal form of ownership",
+        "The firm’s complete annual budget",
+        "The location of every competitor"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The statement identifies practical benefits relevant to how intended buyers use the bags.",
+        "The maker has described product value rather than ownership arrangements.",
+        "No income, expense, or financial forecast appears in the description.",
+        "The statement contains no competitor locations or market map."
+      ]
+    },
+    {
+      "question": "A tutoring start-up has little time for promotion. Which group is the clearest initial target market?",
+      "options": [
+        "Any organisation regardless of its learning needs",
+        "First-year students in two nearby departments who need introductory maths support",
+        "All people who have ever attended school",
+        "Everyone who might someday consider learning mathematics"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Organisations with unrelated needs are not a coherent initial customer segment.",
+        "This group is specific by location, study stage, subject, and likely need.",
+        "Past schooling does not show current interest in this tutoring service.",
+        "An audience that broad gives little guidance about immediate needs or reachable buyers."
+      ]
+    },
+    {
+      "question": "A founder wants to sell rechargeable study lamps. Which research question would best help test demand?",
+      "options": [
+        "How do students currently study during outages, and what would they pay for a lamp?",
+        "How can the founder avoid speaking with possible buyers?",
+        "What colour should the founder paint the office?",
+        "Which logo colour does the founder personally like most?"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The question investigates current behaviour and willingness to pay among intended users.",
+        "Avoiding buyers leaves the central demand assumptions untested.",
+        "Office d�cor does not test student{�u���Y current study problem or willingness to pay.",
+        "Founder preference does not show whether customers need or value the product."
+      ]
+    },
+    {
+      "question": "A student surveys 40 traders herself about how they receive supplier orders. What kind of data is she collecting?",
+      "options": [
+        "A published index number",
+        "A population parameter",
+        "Primary data",
+        "Secondary data"
+      ],
+      "correct": 2,
+      "reasons": [
+        "An index number summarises relative change and is not these interview responses.",
+        "A parameter is a numerical characteristic of a population, not a response source.",
+        "She is obtaining responses directly for the investigation she is conducting.",
+        "Secondary data were collected previously or by another party for another purpose."
+      ]
+    },
+    {
+      "question": "A founder reads an existing industry report on online grocery buying before interviewing local households. What kind of source is the report?",
+      "options": [
+        "Primary research",
+        "A revenue stream",
+        "Secondary research",
+        "A forecast the founder created before research"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The founder’s later household interviews would be primary research instead.",
+        "The report is not a method through which the venture earns income.",
+        "The report already exists and was not collected directly for this founder’s study.",
+        "A founde{�u���Ys forecast is original analysis, not an existing report produced by another source."
+      ]
+    },
+    {
+      "question": "A team is unsure whether students will use a low-data budgeting app. What is a sensible minimum viable product test?",
+      "options": [
+        "Build every planned feature before inviting any user",
+        "Claim that the app is proven because friends praised its idea",
+        "Buy advertising nationwide before showing a prototype",
+        "Offer a simple working budget tracker to a small group and observe use"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Building all features first delays learning and increases the cost of a wrong assumption.",
+        "Praise for an idea is weaker evidence than observed use and feedback.",
+        "Large-scale promotion commits resources before testing whether users will adopt the product.",
+        "A simple usable version can test important assumptions with real users at limited cost."
+      ]
+    },
+    {
+      "question": "Users repeatedly abandon a prototype because registration asks for unnecessary details. What should the team learn from this test?",
+      "options": [
+        "Ignore the feedback because the prototype is already built",
+        "Add more questions to make the form seem serious",
+        "Conclude that every digital service will fail",
+        "Reconsider the registration assumptions and remove avoidable friction"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The purpose of a test is to learn, even after work has been done.",
+        "Adding questions would likely increase the friction users already reported.",
+        "One prototype test cannot establish that all digital services are unwanted.",
+        "Observed abandonment points to a testable design problem in the current registration flow."
+      ]
+    },
+    {
+      "question": "A cooperative buys grain from members, processes it, and sells packaged flour. Which description best captures its business model?",
+      "options": [
+        "How it creates value for buyers and brings in income",
+        "A list of the owner�w^~)�us favourite business books",
+        "The founder’s personal biography",
+        "A list of every social media comment"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The model explains the value created and how sales or other income support operations.",
+        "Personal reading preferences do not explain how the firm creates and captures customer value.",
+        "A biography does not describe the venture’s customer offer or revenue logic.",
+        "Comments may inform decisions but do not define the operating model."
+      ]
+    },
+    {
+      "question": "A software service charges subscribers monthly for access to its scheduling tool. What is this payment method in its model?",
+      "options": [
+        "A customer acquisition cost",
+        "A fixed asset",
+        "A one-time capital purchase",
+        "A recurring revenue stream"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The payment comes from customers rather than being an expense to attract them.",
+        "An asset is a resource owned or controlled, not the subscription income method.",
+        "Buying equipment is an asset investment, not recurring income from monthly subscriptions.",
+        "Monthly subscription payments are a repeated way the service earns income."
+      ]
+    },
+    {
+      "question": "A bakery pays for flour, wages, and electricity to produce orders. How should these be treated in a basic plan?",
+      "options": [
+        "As evidence that demand is guaranteed",
+        "As guaranteed profit that needs no tracking",
+        "As a target market definition",
+        "As operating costs that require estimation"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Paying costs does not establish that enough customers will buy.",
+        "Expenses reduce available funds and should be estimated rather than treated as proof of demand.",
+        "The items are expenses, not a description of intended buyers.",
+        "These resources and services require spending to operate and fulfil orders."
+      ]
+    },
+    {
+      "question": "A founder’s plan says only, “We will become successful soon.” How could the objective be improved?",
+      "options": [
+        "Change the target whenever progress is reviewed",
+        "Keep the statement broad so it cannot be evaluated",
+        "Set a specific, measurable milestone with a time frame",
+        "Describe success as an attitude with no deadline"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Moving targets prevent meaningful comparison with actual progress.",
+        "An uncheckable statement gives little direction or basis for learning.",
+        "A clear milestone and time frame let the team guide and assess its work.",
+        "An unmeasurable aspiration gives no way to assess progress or completion."
+      ]
+    },
+    {
+      "question": "Two friends agree to own and operate a printing shop together. Which ownership arrangement are they forming?",
+      "options": [
+        "An employment contract",
+        "A customer relationship",
+        "A loan agreement",
+        "A partnership"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Neither person is described as an employee working for an owner.",
+        "The prompt describes ownership and operation, not a buyer purchasing a service.",
+        "No lender or borrowed funds are mentioned, so this is not a financing arrangement.",
+        "They are two owners agreeing to conduct the business together."
+      ]
+    },
+    {
+      "question": "Two partners both assume the other will manage supplier payments, and invoices are missed. What would have helped prevent this?",
+      "options": [
+        "Avoiding any discussion of roles",
+        "Allowing duties to change without telling each other",
+        "Agreeing on responsibilities and decision processes early",
+        "Assuming both partners will infer the same tasks"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Silence about roles leaves the same uncertainty that caused missed invoices.",
+        "Uncommunicated changes make accountability and supplier-payment tracking harder to maintain.",
+        "Clear responsibility for supplier payments reduces gaps and confusion between owners.",
+        "Unstated expectations can leave essential financial responsibilities unattended."
+      ]
+    },
+    {
+      "question": "A local farm and a food processor jointly develop a new packaged product while remaining separate organisations. What arrangement fits?",
+      "options": [
+        "A franchise agreement with a national brand",
+        "A joint venture",
+        "A sole proprietorship",
+        "A customer refund"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A franchise is a licensing arrangement and is not the described collaboration between separate organisations.",
+        "Separate parties are cooperating on a specific shared business undertaking.",
+        "A sole proprietorship has one owner rather than two separate organisations collaborating.",
+        "No cancelled purchase or repayment is described in this joint product-development example."
+      ]
+    },
+    {
+      "question": "A new tailor meets fabric suppliers and other designers to learn about reliable materials and referrals. What is the main value of this activity?",
+      "options": [
+        "Building relationships that support learning and cooperation",
+        "Using networking only to avoid selling to customers",
+        "Avoiding contact with customers and suppliers",
+        "Collecting names without a business purpose"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Useful professional relationships can provide information, referrals, and opportunities to work together.",
+        "Avoiding customers prevents learning about demand and does not capture the cooperative value of relationships.",
+        "The example explicitly involves interacting with suppliers and designers.",
+        "The tailor is seeking relevant information and referrals, not contacts for their own sake."
+      ]
+    },
+    {
+      "question": "A delivery company and a retailer coordinate order data so customers receive clearer updates. What does this cooperation illustrate?",
+      "options": [
+        "A sole-owner structure",
+        "A business alliance",
+        "A consumer complaint",
+        "A market survey"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Two organisations are participating, so this is not sole ownership.",
+        "Separate businesses are cooperating to improve a shared part of customer service.",
+        "No dissatisfied customer or complaint process is involved.",
+        "They are coordinating operations rather than collecting research responses."
+      ]
+    },
+    {
+      "question": "Before opening a food-processing business, an owner checks which formal registrations and permissions apply. Why is this prudent?",
+      "options": [
+        "Requirements can apply and should be understood before trading",
+        "Registration alone proves the product is safe",
+        "Assume registration makes the business exempt from product standards",
+        "Every business faces identical requirements in every location"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Checking applicable obligations helps the venture plan lawful and responsible operations.",
+        "Registration does not replace product safety practices or relevant approvals.",
+        "Registration does not automatically remove safety, licensing, or operating obligations.",
+        "Requirements can depend on the activity, location, and applicable rules."
+      ]
+    },
+    {
+      "question": "A designer wants to use another company’s protected logo on her packaging. What should she do first?",
+      "options": [
+        "Copy it and remove the logn��y��y�s registered colour",
+        "Assume every popular logo is free to use",
+        "Check the rights and obtain permission if required",
+        "Use it because the business is still small"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Changing a colour does not necessarily remove intellectual-property rights or permission requirements.",
+        "Popularity does not remove another owner’s rights or grant a commercial-use licence.",
+        "A protected identifier may require permission or a licence before commercial use.",
+        "Small businesses are not automatically exempt from intellectual-property obligations."
+      ]
+    },
+    {
+      "question": "A customer orders and pays for a phone accessory through a seller’s website. What kind of commercial activity is this?",
+      "options": [
+        "E-commerce",
+        "A business merger",
+        "A cash-only transaction",
+        "A physical inventory count"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The purchase is conducted through an electronic network.",
+        "A customer purchase does not combine two businesses.",
+        "The customer pays online, so the example is not cash-only.",
+        "No stock-counting activity is described; the customer is buying through a website instead."
+      ]
+    },
+    {
+      "question": "A Nigerian online shop sells a school bag directly to a student buying for personal use. Which model is this?",
+      "options": [
+        "A university buys bags in bulk for resale",
+        "B2B",
+        "B2C",
+        "C2C"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A university purchasing for institutional use is a business or organisation buyer, not B2C.",
+        "B2B requires both transaction parties to be businesses.",
+        "A business is selling directly to an individual consumer.",
+        "C2C describes two consumers trading, whereas this transaction has a business seller."
+      ]
+    },
+    {
+      "question": "A student lists a used calculator on a platform and another student buys it. Which transaction model applies?",
+      "options": [
+        "B2B",
+        "A platform sells new calculators directly to schools",
+        "C2B",
+        "C2C"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Neither participant is a business, which rules out a business-to-business transaction here.",
+        "That is an organisation-to-organisation sale rather than a consumer-to-consumer resale.",
+        "The student is selling to another consumer, not offering work to a firm.",
+        "Both seller and buyer are consumers in this example."
+      ]
+    },
+    {
+      "question": "A wholesaler sells cartons of bottled water to a supermarket through an online portal. Which model is this?",
+      "options": [
+        "C2C",
+        "A student sells a used water bottle to a friend",
+        "B2B",
+        "B2C"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Neither party is acting as a private consumer here.",
+        "An individual resale between consumers is C2C rather than a wholesale business sale.",
+        "Both the wholesaler and supermarket are businesses in this transaction.",
+        "The buyer is a retailer, not an individual consumer."
+      ]
+    },
+    {
+      "question": "A new shop uses local radio and a referral offer to bring in first-time buyers. What business activity is it pursuing?",
+      "options": [
+        "Reducing staff turnover among current employees",
+        "Customer retention",
+        "Supplier networking",
+        "Customer acquisition"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Staff retention concerns employees, while acquisition brings new customers to the business.",
+        "Retention focuses on encouraging existing customers to continue buying.",
+        "The promotion targets buyers rather than supplier relationships.",
+        "The activity is intended to attract people who have not bought before."
+      ]
+    },
+    {
+      "question": "A first seller of solar lanterns enters a rural market, but later sellers improve reliability and service. What does this show about early entry?",
+      "options": [
+        "Later competitors cannot improve an existing product",
+        "First entry guarantees customers will never switch",
+        "Being first removes the need to understand buyers",
+        "Early entry can help, but it does not guarantee lasting success"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Competitors can improve products or delivery and attract dissatisfied buyers.",
+        "Later entrants can compete through improved reliability, service, or value.",
+        "Customer needs remain important even for the first entrant.",
+        "An early position may create benefits, yet buyers still judge value and service."
+      ]
+    },
+    {
+      "question": "A small design team works from different towns and uses shared online tools for meetings and files. Which arrangement supports this work?",
+      "options": [
+        "A physical franchise",
+        "A joint venture",
+        "A virtual office",
+        "A pop-up stall that must operate in one fixed location"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A franchise concerns a business format or brand arrangement, not remote coordination itself.",
+        "A joint venture involves cooperating parties pursuing a business undertaking.",
+        "Digital communication tools let staff coordinate work without one shared office building.",
+        "A single physical stall does not provide the remote, digitally connected workspace described."
+      ]
+    },
+    {
+      "question": "A shop starts taking orders through social media but shares customer phone numbers in a public group. What should the owner change?",
+      "options": [
+        "Collect even more personal details before fulfilling each order",
+        "Keep no record of orders or consent",
+        "Limit access to customer details and use them only for stated business needs",
+        "Post the numbers again so buyers can verify the list"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Unneeded collection increases risk without improving order fulfilment.",
+        "Accurate private records can support fulfilment while respecting data protection duties.",
+        "Restricting personal data to necessary uses reduces privacy exposure for customers.",
+        "Publicly reposting contact details exposes customers to unwanted contact."
+      ]
+    },
+    {
+      "question": "A founder wants to build a venture that earns income while improving access to clean water in a community. Which description fits best?",
+      "options": [
+        "A social enterprise pursuing a social purpose through organised activity",
+        "A grant application that guarantees impact",
+        "A one-time charity gift without an organised trading activity",
+        "A venture that must avoid all revenue"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A social enterprise combines an organised activity with a stated social purpose.",
+        "Funding approval alone cannot guarantee meaningful social outcomes.",
+        "A donation may support a cause but does not describe a venture earning revenue through organised activity.",
+        "Revenue can support a social enterprise’s continued operations and services."
+      ]
+    },
+    {
+      "question": "A food processor considers water use, worker conditions, and long-term operating costs before expanding. What kind of planning is this?",
+      "options": [
+        "A fixed-asset inventory",
+        "Purely short-term sales planning",
+        "Sustainable entrepreneurship",
+        "Increase output while ignoring worker and environmental effects"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The decision considers impacts and costs, not only a list of assets.",
+        "The scenario explicitly considers effects beyond the next sale.",
+        "The founder is weighing longer-term economic, social, and environmental effects together.",
+        "Ignoring broader consequences is not sustainable planning across social, environmental, and financial concerns."
+      ]
+    },
+    {
+      "question": "A delivery app works well in central Abuja but often fails where network coverage and addresses differ. What should its founders do?",
+      "options": [
+        "Copy the same launch plan without testing",
+        "Assume all Nigerian communities have identical needs",
+        "Blame users for not following the original design",
+        "Adapt the service after studying local infrastructure and customer conditions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Repeating an untested plan ignores the problems already observed.",
+        "Infrastructure and customer circumstances vary across communities, so founders need local testing.",
+        "The app’s design may not fit the setting, so user blame misses useful evidence.",
+        "Local conditions can affect access, addresses, and how customers use a service."
+      ]
+    },
+    {
+      "question": "A start-up receives coaching, workspace, and introductions to possible suppliers through a structured support programme. What is this programme likely providing?",
+      "options": [
+        "A product warranty for customers",
+        "A customer refund service",
+        "Business incubation support",
+        "A market monopoly"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Warranties cover product remedies; an incubator provides structured venture development support.",
+        "No buyer is returning a purchase or requesting repayment.",
+        "Incubators commonly support early ventures with guidance, resources, or networks.",
+        "The listed services do not create exclusive control of a market."
+      ]
+    },
+    {
+      "question": "A founder asks an experienced operator to review a launch plan and point out overlooked risks. What role is the operator playing?",
+      "options": [
+        "Distributor",
+        "A supplier competing for the same customers",
+        "Mentor",
+        "Competitor"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A distributor moves or sells products through a supply channel.",
+        "A competitor seeks the same market rather than advising the founder on risks.",
+        "A mentor offers guidance and questions based on experience.",
+        "The operator is advising the founder rather than competing for buyers."
+      ]
+    },
+    {
+      "question": "A caterer starts with personal savings, rents equipment by the day, and reinvests early sales. Which funding approach is shown?",
+      "options": [
+        "Bootstrapping",
+        "A franchise purchase",
+        "A guaranteed bank grant",
+        "A public listing"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The founder is building with limited resources and money generated internally.",
+        "The scenario does not describe purchasing another firm’s branded format.",
+        "The money comes from savings and sales, not a confirmed grant.",
+        "No shares are being offered to public investors."
+      ]
+    },
+    {
+      "question": "A shop owner records daily sales, supplier invoices, and cash withdrawals. Why are these records useful?",
+      "options": [
+        "They eliminate the need to prepare a forecast",
+        "They help track transactions and understand business performance",
+        "They ensure no surprise expense can occur",
+        "They remove the need to monitor cash"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Records provide evidence for forecasting but cannot guarantee that future estimates are unnecessary.",
+        "Transaction records help the owner see income, expenses, and patterns over time.",
+        "Records reveal expenses but cannot prevent every unexpected event.",
+        "Cash monitoring is one reason to keep records, not something records replace."
+      ]
+    },
+    {
+      "question": "A wholesaler records a sale today, but the retailer will pay in thirty days. What should the wholesaler monitor closely?",
+      "options": [
+        "When cash is expected and when bills are due",
+        "Only the number of social media followers",
+        "The colour of the invoice paper",
+        "Only the total number of invoices issued"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Timing receipts against obligations helps the business manage available cash.",
+        "Follower counts do not show whether funds will arrive before bills fall due.",
+        "Paper colour has no meaningful effect on payment timing.",
+        "Invoice counts do not show the timing of incoming cash and upcoming payment obligations."
+      ]
+    },
+    {
+      "question": "A business reports sales above its costs but cannot pay rent this week because customers have not settled invoices. What explains this?",
+      "options": [
+        "Delayed payment means the business made no sale",
+        "Costs disappear when a sale is recorded",
+        "Revenue and cash always arrive on the sale date",
+        "Profit and cash availability occur on different timing schedules"
+      ],
+      "correct": 3,
+      "reasons": [
+        "The sale can be real while payment is still outstanding.",
+        "Expenses remain obligations even after a sale is recorded.",
+        "Credit sales can be recognised before cash is collected, creating a short-term liquidity gap.",
+        "Recorded profit can precede cash receipt, leaving a short-term liquidity gap."
+      ]
+    },
+    {
+      "question": "A shop pays the same monthly rent whether it sells 100 or 200 exercise books. How is rent treated in this simple analysis?",
+      "options": [
+        "A revenue stream",
+        "A cost that rises with every additional book printed",
+        "A variable cost per book",
+        "A fixed cost"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Rent is an expense paid by the shop, not income it receives.",
+        "Monthly rent generally stays fixed over the relevant output range, unlike a per-unit variable cost.",
+        "A variable cost rises or falls with activity or units produced.",
+        "The rent amount is not changing directly with each book sold in this example."
+      ]
+    },
+    {
+      "question": "A bakery buys more flour when it produces more loaves. How should flour spending usually be classified?",
+      "options": [
+        "An ownership share",
+        "A variable cost",
+        "A customer retention measure",
+        "A fixed cost unrelated to output"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Buying flour does not change who owns the bakery.",
+        "Flour use changes with production volume, so the related cost varies with output.",
+        "Ingredient spending does not measure whether existing customers return.",
+        "The example links flour purchases to how many loaves are made."
+      ]
+    },
+    {
+      "question": "A student estimates the sales needed for a campus printing kiosk to cover its relevant costs. What is she estimating?",
+      "options": [
+        "A customer lifetime value",
+        "A network alliance",
+        "The number of competitors in the market",
+        "The break-even point"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Customer lifetime value estimates value over a customer relationship.",
+        "An alliance is cooperation between organisations, not a sales threshold.",
+        "Competitor counts do not calculate when revenue covers the venture�w^~)�us relevant costs.",
+        "Break-even analysis identifies the activity level at which revenue covers relevant costs."
+      ]
+    },
+    {
+      "question": "A tailor tests one sample uniform with students before ordering cloth for a full class set. Why is this useful?",
+      "options": [
+        "A promise that no quality problems can occur",
+        "A prototype can reveal design issues before wider production",
+        "Testing means later quality checks are unnecessary",
+        "A prototype removes all production costs"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A sample can expose defects but cannot guarantee that every future unit will be fault-free.",
+        "A sample lets intended users respond before the tailor commits to larger production.",
+        "Later production still needs quality control and reliable delivery.",
+        "Creating and testing a sample still uses time and resources."
+      ]
+    },
+    {
+      "question": "A seller offers two price points to comparable customer groups and records their responses. What is the seller learning?",
+      "options": [
+        "Whether customers prefer a specific business name",
+        "Whether accounting records are legally required",
+        "How to eliminate all business risk",
+        "How customers respond to different proposed prices"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Name preference does not test how willingness to pay changes across proposed price levels.",
+        "A price test does not answer legal bookkeeping requirements.",
+        "Testing reduces uncertainty but cannot eliminate every risk.",
+        "Comparing responses can provide evidence about willingness to buy at each price."
+      ]
+    },
+    {
+      "question": "A new laundry service learns that nearby competitors offer same-day pickup but poor status updates. How can this information help?",
+      "options": [
+        "It reveals alternatives and a possible service gap to investigate",
+        "It guarantees the new service will dominate",
+        "It makes customer interviews unnecessary",
+        "A guarantee that the start-up has no competitors"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Competitor information can show what buyers already have and where service may be weak.",
+        "A service gap is a possibility, not proof of future market leadership.",
+        "Customers can explain whether the observed gap matters to them.",
+        "Competitor research identifies alternatives and gaps; it cannot guarantee market dominance."
+      ]
+    },
+    {
+      "question": "A phone-repair shop earns repeat business because it gives clear estimates and returns devices when promised. What may be its competitive advantage?",
+      "options": [
+        "A high rent bill that competitors also pay",
+        "Reliable service that matters to customers",
+        "A permanent ban on other repair shops",
+        "A claim of superiority without customer benefit"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Rent is a cost, not a customer-valued reason to choose this repair shop.",
+        "Trustworthy estimates and delivery can distinguish the shop in a way buyers value.",
+        "No legal restriction on other shops is described.",
+        "An unsupported claim does not show a meaningful customer benefit."
+      ]
+    },
+    {
+      "question": "An online seller advertises a power bank as lasting “all day” despite having no test results. What should ethical marketing require?",
+      "options": [
+        "Use claims that the seller can support and explain clearly",
+        "Keep the claim because stronger wording gets attention",
+        "Copy a competitor’s claim without checking it",
+        "Hide uncertainty in small print after payment"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Accurate, supportable claims let buyers make informed decisions about the product.",
+        "Attention does not justify promising performance without evidence.",
+        "A competitor’s statement is not evidence that the claim is true.",
+        "Disclosing limitations only after payment prevents informed choice before purchase."
+      ]
+    },
+    {
+      "question": "Several customers complain that a delivery service gives no notice when riders are delayed. What is a useful response?",
+      "options": [
+        "Review the complaints for a recurring service gap and improve updates",
+        "Assume every complainant is dishonest",
+        "Promise delivery times that cannot be met",
+        "Send a discount without checking the cause"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Repeated complaints can identify a process problem worth investigating and correcting.",
+        "Dismissing every report prevents the business from learning about real failures.",
+        "Unsupported promises can create more disappointment and weaken trust.",
+        "A discount may not solve missing communication about delays and can obscure the service problem."
+      ]
+    },
+    {
+      "question": "A founder is unsure whether students will pay for a second-hand textbook delivery service. What is the most sensible next move?",
+      "options": [
+        "Run a small test and compare stated interest with actual behaviour",
+        "Treat one friend’s praise as proof of broad demand",
+        "Spend all available funds on a national launch",
+        "Use a national campaign as the first demand test"
+      ],
+      "correct": 0,
+      "reasons": [
+        "A limited test gathers evidence while reducing the cost of an untested assumption.",
+        "One person’s opinion cannot represent a broad customer group.",
+        "A large launch commits resources before the demand question is answered.",
+        "A costly broad launch tests after major spending rather than with a limited experiment."
+      ]
+    },
+    {
+      "question": "A first batch of reusable bottles sells poorly because the lids leak. What can the founder usefully take from the setback?",
+      "options": [
+        "The product design and quality assumptions need review",
+        "The next product will certainly fail too",
+        "The market must accept the unchanged design",
+        "Keep the same design because the first batch sold once"
+      ],
+      "correct": 0,
+      "reasons": [
+        "The observed defect gives concrete evidence about what needs redesign or testing.",
+        "One unsuccessful batch cannot predict every future product outcome.",
+        "Buyers’ rejection is evidence to address, not a command to ignore.",
+        "A single sale does not excuse a recurring defect that undermines customer value."
+      ]
+    },
+    {
+      "question": "A bookshop sends existing buyers a useful reading list and lets them know when requested titles arrive. Which goal is this most likely supporting?",
+      "options": [
+        "Customer retention",
+        "Market entry",
+        "Customer acquisition only",
+        "Supplier registration"
+      ],
+      "correct": 0,
+      "reasons": [
+        "Helpful follow-up encourages current buyers to maintain a relationship with the shop.",
+        "The shop is serving existing customers rather than entering a market for the first time.",
+        "The activity focuses on people who already bought, not only attracting new ones.",
+        "The message concerns buyers rather than formalising suppliers."
+      ]
+    },
+    {
+      "question": "A food vendor gets many first-time orders from a campus event but few repeat purchases. Which next question best supports improvement?",
+      "options": [
+        "Which new logo colour will guarantee loyalty?",
+        "What part of the product or service failed to meet repeat buyers’ needs?",
+        "Whether the vendor can avoid hearing from repeat buyers",
+        "How can all customer feedback be removed?"
+      ],
+      "correct": 1,
+      "reasons": [
+        "A logo change cannot guarantee that customers will buy again.",
+        "Understanding the experience can reveal reasons customers did not return.",
+        "Avoiding feedback prevents diagnosis of product or service problems behind low retention.",
+        "Removing feedback would hide evidence needed to improve service."
+      ]
+    },
+    {
+      "question": "A cooperative is considering a loan to buy processing equipment. Which comparison should members make before deciding?",
+      "options": [
+        "Whether the lender is popular on social media",
+        "Choose the largest loan because it buys more equipment",
+        "How many unrelated products other firms sell",
+        "Expected added capacity and income against repayment costs and risks"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Online popularity does not show whether repayment terms fit the cooperative.",
+        "A larger loan raises repayment obligations and risk, so members should compare benefits and costs.",
+        "Unrelated products do not inform this equipment-financing decision.",
+        "The investment should be judged against expected benefits, obligations, and uncertainty."
+      ]
+    },
+    {
+      "question": "A women-led food business wants to grow but has limited access to equipment finance and distribution contacts. Which response is most useful?",
+      "options": [
+        "Stop learning about customers until funding arrives",
+        "Identify relevant support institutions and networks, then assess their terms",
+        "Assume no support can ever be available",
+        "Accept funding terms without reviewing restrictions"
+      ],
+      "correct": 1,
+      "reasons": [
+        "Customer learning can continue even while financing options are explored.",
+        "Relevant support networks may offer resources or connections, but terms need evaluation.",
+        "The scenario identifies barriers, not proof that support is impossible.",
+        "Support may impose conditions; assessing the terms protects the venture from unsuitable obligations."
+      ]
+    },
+    {
+      "question": "A shop sells through a website and a physical kiosk but gives different prices and return information on each channel. What should it improve?",
+      "options": [
+        "Treat each customer as unrelated to the business",
+        "Close every channel except the website",
+        "Coordinate customer information and policies across channels",
+        "Hide the return policy until a dispute occurs"
+      ],
+      "correct": 2,
+      "reasons": [
+        "Recognising customer relationships can help provide coherent service.",
+        "The problem is coordination, not evidence that the physical kiosk should close.",
+        "Consistent information reduces confusion for buyers moving between sales channels.",
+        "Late disclosure prevents customers from understanding terms before purchase."
+      ]
+    },
+    {
+      "question": "An online seller’s ordering system goes offline during a busy period. What planning would best support continuity?",
+      "options": [
+        "Rely on the same unavailable system during an outage",
+        "Wait until customers complain before considering recovery",
+        "Prepare backup procedures and a way to restore essential operations",
+        "Assume outages can never happen"
+      ],
+      "correct": 2,
+      "reasons": [
+        "A single failed system cannot preserve essential operations without backups or recovery steps.",
+        "Waiting until harm occurs delays a response to an avoidable operational risk.",
+        "A continuity plan helps the venture maintain or restore important work during disruption.",
+        "Systems can fail, so assuming perfect availability leaves the business unprepared."
+      ]
+    },
+    {
+      "question": "A founder keeps changing the product after every individual comment, even when comments conflict. What should guide the next revision?",
+      "options": [
+        "Add every requested feature regardless of cost",
+        "Ignore all feedback and keep the first version",
+        "Select the most recent comment as the only evidence",
+        "Look for patterns across relevant users and test the strongest assumptions"
+      ],
+      "correct": 3,
+      "reasons": [
+        "Unfiltered feature additions can increase cost without proving customer value.",
+        "The purpose of feedback is to inform decisions, not to be discarded wholesale.",
+        "One comment may be atypical; repeated patterns and tested assumptions should guide product revisions.",
+        "Patterns and focused tests help distinguish recurring needs from isolated preferences."
+      ]
+    },
+    {
+      "question": "A founder tells investors that projected sales are certain even though no customers have tested the product. What is the main problem?",
+      "options": [
+        "The founder has identified a customer segment",
+        "Treat the projection as a confirmed sale",
+        "The claim presents an uncertain forecast as established evidence",
+        "The statement proves the venture has a revenue stream"
+      ],
+      "correct": 2,
+      "reasons": [
+        "The statement does not define a group of intended buyers.",
+        "A forecast remains uncertain until customer evidence supports it; it is not realised revenue.",
+        "Untested projections are assumptions and should not be represented as guaranteed outcomes.",
+        "A forecast does not itself show that customers are paying."
+      ]
+    }
+  ],
+  "written": [
+    {
+      "question": "A student notices that nearby market traders struggle to receive orders reliably. Describe how the student could test whether a delivery service is a viable opportunity.",
+      "marks": 10,
+      "model_answer": "The student should speak with traders to understand current ordering and delivery problems, then identify a focused customer group. They can study existing alternatives and estimate what buyers might pay. A simple pilot with a few traders can test order handling, timing, and costs. The student should compare observed use and feedback with the original assumptions, then revise the service before expanding."
+    },
+    {
+      "question": "Explain how a small venture can prepare a useful business plan without treating its forecasts as certain.",
+      "marks": 10,
+      "model_answer": "A useful plan describes the customer problem, target buyers, value offered, operating approach, revenue sources, costs, and major risks. The founder should label estimates as assumptions, state how they were formed, and test them with market evidence. A plan can guide decisions and communicate the venture to partners, but it should be updated when customer behaviour or conditions differ from expectations."
+    },
+    {
+      "question": "Compare necessity-driven and opportunity-driven entrepreneurship and explain why both require evidence-based decisions.",
+      "marks": 10,
+      "model_answer": "Necessity-driven entrepreneurship may begin because a person needs income and has limited alternatives. Opportunity-driven entrepreneurship begins from a perceived need or promising possibility. Neither motivation guarantees success. Both founders should understand customers, estimate resources and costs, test assumptions, and respond to evidence. Responsible decisions help limit avoidable harm and improve the chance that the venture offers useful value."
+    },
+    {
+      "question": "Describe two ways a venture can protect customer trust when selling online.",
+      "marks": 10,
+      "model_answer": "A venture should describe products, prices, delivery timing, and return conditions accurately so customers can make informed choices. It should also protect personal and payment information by limiting collection, restricting access, and using suitable secure services. Clear order confirmation and prompt responses to problems can strengthen confidence. Trust depends on reliable conduct after payment as well as attractive advertising."
+    },
+    {
+      "question": "Explain why cash-flow planning matters even when a venture expects sales to exceed its costs.",
+      "marks": 10,
+      "model_answer": "Sales may be recorded before customers pay, while rent, suppliers, and wages can be due sooner. Cash-flow planning tracks the timing of expected receipts and payments so the owner can identify shortfalls. It helps the venture follow up on invoices, plan purchases, and consider funding needs. Profitability and available cash are related but not identical measures."
+    },
+    {
+      "question": "Discuss how customer feedback and competitor research can inform a venture’s competitive advantage.",
+      "marks": 10,
+      "model_answer": "Customer feedback can show which benefits matter and where current service disappoints buyers. Competitor research helps identify alternatives and areas that may be underserved. A venture can use these findings to develop a meaningful strength, such as dependable delivery or a product suited to local needs. The proposed advantage should be tested with customers and supported by reliable operations."
+    }
+  ]
+}
