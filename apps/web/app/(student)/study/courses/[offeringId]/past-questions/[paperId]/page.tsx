@@ -1,5 +1,6 @@
 "use client";
 
+import { Mascot } from "@/components/mascot/mascot";
 import Link from "next/link";
 import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { ExplicitMathText } from "@/components/math/math-text";
@@ -127,6 +128,7 @@ function Exam({ paper: opened, offeringId }: { paper: Paper; offeringId: string 
   if (ended) return <Screen narrow>
     <section className="group-box result-head" aria-live="polite">
       {scoredQuestions ? <ScoreRing value={score} max={scoredQuestions} tone={score * 2 >= scoredQuestions ? "good" : "low"} /> : <DoneTick />}
+      <Mascot sound name={scoredQuestions && score * 2 < scoredQuestions ? "sad" : "dancing"} size={180} className="mascot-center" />
       <h2>Exam finished</h2>
       {scoredQuestions ? scoredQuestions < paper.questions.length ? <p>Only objective questions with verified answers count in this score. Check your written answers yourself.</p> : null : <p>This paper is not marked automatically. Go through the solutions to check your written answers.</p>}
       {streakSync === "failed" ? <p role="status">Reconnect to update your streak. <button type="button" className="text-action" onClick={() => void syncActivity()}>Retry</button></p> : null}

@@ -1,5 +1,6 @@
 "use client";
 
+import { Mascot } from "@/components/mascot/mascot";
 import { ArrowLeft, ArrowRight, CheckCircle2, Layers, ListChecks, NotebookPen, RefreshCw, Volume2 } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -16,12 +17,10 @@ import { ReportDialog } from "@/components/report-dialog";
 import { ScreenActions, ScreenBar } from "@/components/shell/screen-bar";
 import { Alert } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
-import { DoneTick } from "@/components/ui/done-tick";
 import { CenterStage, FooterBar, Group, IconLead, Row, Screen } from "@/components/ui/list";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
 import { useAnalytics } from "@/lib/analytics";
 import { buildExamFlashcards, lessonCardText } from "@/lib/lesson-exam-cards";
-import { playLessonCompleteSound } from "@/lib/feedback-sounds";
 import { emitStreakCelebrationForActivity } from "@/lib/emit-streak-celebration";
 import { shouldCelebrateStreak } from "@/lib/streak-celebration";
 
@@ -111,7 +110,6 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
       }
       if (!r.already_completed) {
         analytics.track({ name: "lesson_completed", lesson_id: r.lesson_id, xp_awarded: r.xp_awarded });
-        if (!shouldCelebrateStreak(r)) playLessonCompleteSound();
       }
     }).catch(() => undefined);
   };
@@ -203,7 +201,7 @@ function LessonDone({ title, result, done, reviewHref, nextHref, courseHref, onR
     <Screen narrow className="lesson-done">
       <ScreenBar title="Lesson done" back={courseHref} />
       <CenterStage>
-        <DoneTick />
+        <Mascot sound name="dancing" size={220} className="mascot-center" />
         <h2>Lesson done</h2>
         <p>{title}</p>
         <dl className="stat-strip stat-box">

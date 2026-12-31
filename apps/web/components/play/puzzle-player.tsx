@@ -1,4 +1,5 @@
 "use client";
+import { Mascot } from "@/components/mascot/mascot";
 import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { newRequestKey, qk, SemmsApiError } from "@semms/api";
@@ -7,7 +8,6 @@ import { isBoardGame, puzzleReward, replayAyo, replayPuzzle, type PuzzleGame, ty
 import { CircleHelp, Volume2, VolumeX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { DoneTick } from "@/components/ui/done-tick";
 import { NativeSelect } from "@/components/ui/input";
 import { FooterBar } from "@/components/ui/list";
 import { EmptyState, ErrorState, LoadingState } from "@/components/ui/states";
@@ -319,7 +319,7 @@ export function Game({ level, userId, cloud, hasNext, next, best, save, question
     <section className="stage pairs-stage">
       <div className="pairs-counts"><span>{found} of {level.cells.length / 2} pairs</span><span>{Math.floor(run.moves.length / 2)} moves{best ? `, best ${best / 2}` : ""}</span></div>
       {state.complete ? <div className="pairs-message">
-        <DoneTick />
+        <Mascot sound name="dancing" size={180} className="mascot-center" />
         <h2>All pairs found</h2>
         {level.extra?.cards ? <dl className="pairs-learned">{pairsOf(level).map(([term, meaning]) => <div key={term}><dt>{term}</dt><dd>{meaning}</dd></div>)}</dl> : null}
         <p>{puzzleReward(level)} XP the first time you clear this level. {status.includes("verified") ? "Your result is saved." : "Your result saves when you are online."}</p>

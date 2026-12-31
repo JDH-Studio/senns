@@ -1,8 +1,8 @@
 "use client";
+import { Mascot } from "@/components/mascot/mascot";
 import { type CSSProperties, type KeyboardEvent, type PointerEvent, useEffect, useRef, useState } from "react";
 import { ayoHint, ayoLegal, ayoPlay, ayoReply, canUndo, calculate, OPERATIONS, puzzleReward, replayAyo, replayLights, replayPour, replayTarget, replayWords, solveLights, solvePour, solveTarget, targetMove, UNDO, type AyoFrame, type BoardGame, type PuzzleLevel } from "@semms/core";
 import { Button } from "@/components/ui/button";
-import { DoneTick } from "@/components/ui/done-tick";
 import { FooterBar } from "@/components/ui/list";
 import { EndTimer, Moves, type BoardProps } from "./board-parts";
 import type { CourseQuestions } from "./course-question";
@@ -85,7 +85,7 @@ export function BoardGamePlay({ level, moves, complete, play, restart, next, has
   return <>
     <section className="stage pairs-stage board-stage" data-game={game}>
       {over && result ? <div className="pairs-message">
-        {complete ? <DoneTick /> : <GameIcon game={game} size="lg" />}
+        {complete ? <Mascot sound name="dancing" size={180} className="mascot-center" /> : <GameIcon game={game} size="lg" />}
         <h2>{complete ? winTitle(level, moves) : ayo!.stores[0] === ayo!.stores[1] ? "It ended level" : "The computer won this one"}</h2>
         {ayo ? <p>You have {ayo.stores[0]} seeds and the computer has {ayo.stores[1]}.</p> : null}
         {complete ? <p>{puzzleReward(level)} XP the first time you clear this level. {saved ? "Your result is saved." : "Your result saves when you are online."}</p> : <p>Win with more seeds to clear this level.</p>}

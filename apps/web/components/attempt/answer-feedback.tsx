@@ -1,3 +1,4 @@
+import { Mascot } from "@/components/mascot/mascot";
 import { PracticeCorrection } from "./practice-correction";
 import type { PracticeCorrection as Correction } from "@semms/core";
 import type { StudyReport } from "@/lib/shared-study";
@@ -40,6 +41,7 @@ export function AnswerFeedback({
       <p className="feedback-title">
         {correct ? <span className={animate ? "answer-correct-tick" : undefined} aria-hidden><CheckCircle2 className="size-5" /></span> : null}
         {correct ? "Correct" : "Not quite"}
+        <Mascot key={String(correct)} sound name={correct ? "thumbs-up" : "sad"} size={144} className="mascot-answer" />
       </p>
       <PracticeCorrection correction={correction ?? { explanation, steps }} options={options} correctOptionId={correctOptionId} selectedOptionId={selectedOptionId} report={report} />
     </div>

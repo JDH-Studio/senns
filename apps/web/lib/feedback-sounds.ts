@@ -170,3 +170,23 @@ export function setFeedbackSoundEnabled(on: boolean): void {
     // ignore
   }
 }
+
+/** The robot's sounds (public/sounds/mascot), each timed to its animation. They follow the app's sound switch. */
+export function playMascotSound(name: "thumbs" | "sad" | "hello" | "point" | "dance"): () => void {
+  const context = enabled() ? ctx() : null;
+  if (!context) return () => {};
+  const source = context.createBufferSource();
+  let stopped = false;
+  void context.resume()
+    .then(() => fetch(`/sounds/mascot/${name}.mp3`))
+    .then((response) => response.arrayBuffer())
+    .then((bytes) => context.decodeAudioData(bytes))
+    .then((buffer) => {
+      if (stopped) return;
+      source.buffer = buffer;
+      source.connect(context.destination);
+      source.start();
+    })
+    .catch(() => { /* Sound is a bonus; the screen works without it. */ });
+  return () => { stopped = true; try { source.stop(); } catch { /* Not started yet. */ } };
+}

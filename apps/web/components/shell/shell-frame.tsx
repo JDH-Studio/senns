@@ -1,5 +1,6 @@
 "use client";
 
+import { MascotBot } from "@/components/mascot/mascot-bot";
 import { Bell, Shield } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -39,7 +40,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
         <div className="header-account">
           <ScreenActionsSlot />
           {findsPeople ? <NavbarPeopleSearch /> : null}
-          {isHome && streak ? <StreakBadge streak={streak} /> : null}
+          {isHome && streak ? <span data-tour="streak"><StreakBadge streak={streak} /></span> : null}
           {isHome ? <Link href="/notification-settings" className="notification-button" aria-label={unread ? `Notifications, ${unread} unread` : "Notifications"}>
             <Bell size={23} strokeWidth={1.9} aria-hidden />
             {unread > 0 ? <span aria-hidden className="notification-badge">{unread > 9 ? "9+" : unread}</span> : null}
@@ -51,6 +52,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
         <ScreenBarProvider onChange={bar.setCustom}>{children}</ScreenBarProvider>
       </main>
     </div>
+    <MascotBot />
     <nav aria-label="Main" className="mobile-navigation"><ul>{nav.map(({ href, label, icon: Icon, active }) => <li key={href}><Link href={href} aria-current={active ? "page" : undefined}><Icon /><span>{label}</span></Link></li>)}</ul></nav>
   </div>;
 }

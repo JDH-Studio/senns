@@ -1,44 +1,42 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Check, Clock3 } from "lucide-react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Check, X } from "lucide-react";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
-import { GameIcon } from "@/components/play/game-icon";
+import { Mascot, type MascotName } from "@/components/mascot/mascot";
 import { Button } from "@/components/ui/button";
-import { CourseTile, IconLead, Row, RowValue } from "@/components/ui/list";
 import styles from "./product-tour.module.css";
 
-const games = ["ayo", "words", "pour", "lights", "arrows", "pairs"] as const;
-/** The same four pages as the introduction in the mobile app (src/app/intro.tsx there). The pictures are examples. */
-const steps: { title: string; text: string; picture: ReactNode }[] = [
-  { title: "Learn your courses", text: "Short lessons for the courses you take. Senns remembers where you stopped.", picture: <div className={styles.box}>
-    <div className={styles.course}><CourseTile code="BIO 101" /><div><strong>General Biology I</strong><span className={styles.bar}><i /></span></div></div>
-    <Row lead={<span className="step-mark" data-state="completed"><Check size={16} strokeWidth={3} /></span>} title="What living things share" />
-    <Row lead={<span className="step-mark" data-state="completed"><Check size={16} strokeWidth={3} /></span>} title="Parts of a cell" />
-    <Row highlight lead={<span className="step-mark">3</span>} title="Cell membranes" trail={<RowValue strong>Continue</RowValue>} />
-  </div> },
-  { title: "Practise before the exam", text: "Take topic quizzes and timed mock exams, and see why each answer is right or wrong.", picture: <div className={`${styles.box} ${styles.quiz}`}>
-    <strong>Which part of the cell releases most of its energy?</strong>
-    <div className="answer"><span className="answer-letter">A</span><span className="answer-text">Nucleus</span></div>
-    <div className="answer" data-state="right"><span className="answer-letter"><Check size={17} strokeWidth={3} /></span><span className="answer-text">Mitochondrion</span></div>
-    <div className="answer"><span className="answer-letter">C</span><span className="answer-text">Ribosome</span></div>
-  </div> },
-  { title: "Plan your day", text: "Add your tasks and count down to your next exam, all on your Home page.", picture: <div className={styles.box}>
-    <Row lead={<span className="step-mark" />} title="Read cell division notes" trail={<RowValue>Today</RowValue>} />
-    <Row lead={<span className="step-mark" />} title="Finish GST 111 essay" trail={<RowValue>Tomorrow</RowValue>} />
-    <Row lead={<IconLead icon={Clock3} tone="amber" />} title="BIO 101 exam" trail={<RowValue strong>9 days left</RowValue>} />
-  </div> },
-  { title: "Learn through play", text: "Play games made from your courses, or battle a classmate on the same questions.", picture: <div className={`${styles.box} ${styles.games}`}>{games.map(game => <GameIcon key={game} game={game} />)}</div> },
+/** The robot shows a new student around Home: hello, first lesson, first question, streak, goodbye. */
+const steps: { text: string; robot: MascotName; target?: string; ask?: boolean }[] = [
+  { text: "Hi, I’m your Senns study buddy. Let me show you around.", robot: "waving" },
+  { text: "Your lessons start here. Senns remembers where you stopped.", robot: "pointing-left", target: "continue" },
+  { text: "Try one. Which part of the cell releases most of its energy?", robot: "resting", ask: true },
+  { text: "This is your streak. Study a little every day to keep it going.", robot: "pointing-right", target: "streak" },
+  { text: "Lost? Tap me in the corner.", robot: "waving" },
 ];
+const options = ["Nucleus", "Mitochondrion", "Ribosome"];
+const size = 150;
+/** Stands the robot so that its finger touches the lit part. The numbers are where the finger is in the designer's 512 picture. */
+function beside(name: MascotName, box: { top: number; left: number; width: number; height: number }): CSSProperties {
+  const up = name === "pointing-right"; // the streak sits at the top, so this one reaches up to it
+  const x = ((up ? 394 : 117) / 512) * size;
+  const y = (265 / 512) * size;
+  const toX = up ? box.left + 6 : box.left + box.width - 2;
+  const toY = up ? box.top + box.height - 4 : box.top + box.height / 2;
+  return { position: "fixed", left: toX - x, top: toY - y, transformOrigin: `${x}px ${y}px`, transform: up ? "rotate(-35deg)" : undefined };
+}
 
 export function ProductTour({ owner, ready }: { owner: string; ready: boolean }) {
   const router = useRouter();
   const client = useQueryClient();
+  const asked = useSearchParams().get("tour") === "1";
   const [step, setStep] = useState(0);
+  const [answer, setAnswer] = useState<number | null>(null);
+  const [spot, setSpot] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
   const [closed, setClosed] = useState(false);
-  const [replay, setReplay] = useState(false);
   const [locallyDone, setLocallyDone] = useState(true);
   const dialog = useRef<HTMLDialogElement>(null);
   const key = `scholau.tour.v1:${owner}`;
@@ -63,35 +61,58 @@ export function ProductTour({ owner, ready }: { owner: string; ready: boolean })
   });
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      setReplay(new URLSearchParams(window.location.search).get("tour") === "1");
       try { setLocallyDone(localStorage.getItem(key) === "done"); } catch { setLocallyDone(false); }
     }, 0);
     return () => window.clearTimeout(timer);
   }, [key]);
-  const open = ready && !closed && status.data?.profile_ready === true && (replay || (!locallyDone && !status.data.completed));
+  const open = ready && status.data?.profile_ready === true && (asked || (!closed && !locallyDone && !status.data.completed));
   function dismiss() {
     setClosed(true);
     try { localStorage.setItem(key, "done"); } catch { /* Account persistence remains available. */ }
     finish.mutate();
-    if (replay) router.replace("/home", { scroll: false });
+    setStep(0);
+    setAnswer(null);
+    if (asked) router.replace("/home", { scroll: false });
   }
   // The browser keeps the keyboard inside an open dialog and gives the focus back when it closes.
   useEffect(() => { if (open && dialog.current && !dialog.current.open) { dialog.current.showModal(); dialog.current.focus(); } }, [open]);
-  if (!open) return null;
   const current = steps[step] ?? steps[0]!;
   const last = step === steps.length - 1;
-  return <dialog ref={dialog} tabIndex={-1} className={styles.tour} aria-label="Introduction to Senns" onCancel={event => { event.preventDefault(); dismiss(); }}>
-    <div className={styles.top}>
-      {step ? <button type="button" className="text-action" onClick={() => setStep(step - 1)}>Back</button> : <span />}
-      {last ? null : <button type="button" className="text-action" onClick={dismiss}>Skip</button>}
+  const target = open ? current.target : undefined;
+  // Follows the lit part of Home. Where there is none (no courses yet), the robot just talks.
+  useEffect(() => {
+    if (!target) return;
+    const element = document.querySelector<HTMLElement>(`[data-tour="${target}"]`);
+    element?.scrollIntoView({ block: "nearest" });
+    const measure = () => {
+      const box = element?.getBoundingClientRect();
+      setSpot(box?.width ? { top: box.top - 6, left: box.left - 6, width: box.width + 12, height: box.height + 12 } : null);
+    };
+    const frame = window.requestAnimationFrame(measure);
+    window.addEventListener("resize", measure);
+    return () => { window.cancelAnimationFrame(frame); window.removeEventListener("resize", measure); };
+  }, [target]);
+  if (!open) return null;
+  const lit = current.target ? spot : null;
+  // The robot takes whichever half of the screen the lit part is not in.
+  const high = lit ? lit.top + lit.height / 2 > window.innerHeight / 2 : false;
+  const robot = current.ask && answer !== null ? (answer === 1 ? "thumbs-up" : "sad") : current.robot;
+  const text = current.ask && answer !== null ? (answer === 1 ? "Correct! It is the mitochondrion." : "Not quite. It is the mitochondrion. You’ll get the next one.") : current.text;
+  return <dialog ref={dialog} tabIndex={-1} className={styles.tour} data-lit={lit ? true : undefined} data-high={high || undefined} aria-label="Introduction to Senns" onCancel={event => { event.preventDefault(); dismiss(); }}>
+    {lit ? <div className={styles.spot} style={lit as CSSProperties} aria-hidden /> : null}
+    <button type="button" className={styles.skip} onClick={dismiss}>{last ? <X size={20} aria-label="Close" /> : "Skip"}</button>
+    <div className={styles.guide}>
+      <div className={styles.bubble} aria-live="polite" aria-atomic="true">
+        <p>{text}</p>
+        {current.ask ? <div className={styles.options}>{options.map((option, index) => <button key={option} type="button" disabled={answer !== null} data-state={answer === null ? undefined : index === 1 ? "right" : index === answer ? "wrong" : undefined} onClick={() => setAnswer(index)}>{option}{answer !== null && index === 1 ? <Check size={16} aria-label="correct" /> : null}</button>)}</div> : null}
+        <div className={styles.foot}>
+          {step ? <button type="button" className="text-action" onClick={() => setStep(step - 1)}>Back</button> : <span />}
+          <span className={styles.dots} role="img" aria-label={`Step ${step + 1} of ${steps.length}`}>{steps.map((item, index) => <i key={item.text} data-on={index === step || undefined} />)}</span>
+          <Button size="sm" onClick={() => { if (last) dismiss(); else setStep(step + 1); }}>{last ? "Start learning" : "Next"}</Button>
+        </div>
+      </div>
+      {lit && current.robot.startsWith("pointing") ? null : <Mascot key={`${step}-${robot}`} sound name={robot} size={190} />}
     </div>
-    <div className={styles.page}>
-      <div className={styles.picture} aria-hidden>{current.picture}</div>
-      <div aria-live="polite" aria-atomic="true"><h2>{current.title}</h2><p>{current.text}</p></div>
-    </div>
-    <div className={styles.foot}>
-      <div className={styles.dots} role="img" aria-label={`Page ${step + 1} of ${steps.length}`}>{steps.map((item, index) => <i key={item.title} data-on={index === step || undefined} />)}</div>
-      <Button block onClick={() => { if (last) dismiss(); else setStep(step + 1); }}>{last ? "Start learning" : "Next"}</Button>
-    </div>
+    {lit && current.robot.startsWith("pointing") ? <div style={beside(current.robot, lit)}><Mascot key={step} sound name={current.robot} size={size} /></div> : null}
   </dialog>;
 }

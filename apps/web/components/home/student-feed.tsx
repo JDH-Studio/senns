@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import { GroupReminders } from "@/components/groups/home-reminder";
 import { Screen } from "@/components/ui/list";
 import { Progress } from "@/components/ui/misc";
+import { tipOfTheDay } from "@/lib/daily-tips";
 import { useMyFeed } from "@/lib/feed";
 import { AnnouncementsFeed } from "./announcements-feed";
 import { courseSubject } from "./course-icon";
@@ -38,10 +39,24 @@ export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: 
         <GroupReminders />
         <ContinueCard summary={summary} />
         <BattleCard />
+        <MascotCard name={summary.display_name} />
       </div>
       <TodayPanel summary={summary} owner={owner} quiz={quizCourse(summary)} />
     </>}
   </Screen>;
+}
+
+function MascotCard({ name }: { name: string }) {
+  const [tip] = useState(() => tipOfTheDay());
+  const first = name.trim().split(/\s+/)[0];
+  return <section className="mascot-card">
+    {/* eslint-disable-next-line @next/next/no-img-element -- a still pose from the designer's robot */}
+    <img src="/mascot/hands-up.webp" alt="" width={160} height={160} className="mascot" />
+    <div>
+      <blockquote>{tip}</blockquote>
+      <p>{first ? `Keep going, ${first}` : "Keep going"}</p>
+    </div>
+  </section>;
 }
 
 /** The course Home opens on: the one being read, else the first one not finished. */
@@ -103,7 +118,7 @@ function ContinueCard({ summary }: { summary: HomeSummary }) {
         </div>
       </div>
       <div className="home-actions">
-        <Button asChild><Link href={href}><Play fill="currentColor" aria-hidden />{done || lesson ? "Continue" : "Start"}</Link></Button>
+        <Button asChild><Link href={href} data-tour="continue"><Play fill="currentColor" aria-hidden />{done || lesson ? "Continue" : "Start"}</Link></Button>
         <Button asChild variant="outline"><Link href={`${base}/flashcards`}><Layers aria-hidden />Cards</Link></Button>
         <Button asChild variant="outline"><Link href={quizHref}><FileQuestion aria-hidden />Quiz</Link></Button>
       </div>

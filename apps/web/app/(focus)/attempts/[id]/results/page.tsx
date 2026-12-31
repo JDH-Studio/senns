@@ -1,5 +1,6 @@
 "use client";
 
+import { Mascot } from "@/components/mascot/mascot";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -158,6 +159,7 @@ function Results({ attempt }: { attempt: Attempt }) {
       <FocusBar title="Results" closeHref={`/study/courses/${attempt.offering_id}`} closeLabel="Back to course" />
       <Screen narrow className="focus-screen">
         <section className="group-box result-head">
+          {attempt.status === "voided" ? null : <Mascot sound name={percent >= 50 ? "dancing" : "sad"} size={190} className="mascot-center" />}
           <ScoreRing value={correct} max={total} tone={percent >= 50 ? "good" : "low"} />
           <h2>{headline}</h2>
           <p>{ASSESSMENT_KIND_LABEL[attempt.kind]}: {attempt.title}</p>
