@@ -269,7 +269,6 @@ button.row:disabled { cursor: not-allowed; opacity: .6; }
   .study-tools nav { padding: 0; }
 }
 @media (min-width: 1024px) {
-  .screen.home-screen:not(.screen-narrow) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; align-content: start; gap: 2.5rem 4rem; }
   .home-screen > :is(.home-tabs, .notices, .state) { grid-column: 1 / -1; }
   .home-screen .group-head { min-height: 0; margin-bottom: 0.75rem; }
   .screen.study-screen { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; gap: 4rem; }
@@ -751,7 +750,7 @@ input[type="file"] { padding-block: 0.6875rem; }
 .home-header .notification-button { border-radius: 50%; background: var(--color-surface-page); }
 .screen.home-screen { gap: 1.25rem; padding-bottom: 1rem; }
 .home-column { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
-@media (min-width: 1024px) { .screen.home-screen:not(.screen-narrow) { column-gap: 2rem; } }
+@media (min-width: 768px) { .home-column { width: 100%; max-width: 44rem; } }
 .home-section-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .home-section-head a { display: inline-flex; min-height: var(--tap); align-items: center; padding: 0 var(--edge); color: var(--color-brand-primary); font-weight: 600; }
 .home-screen .course-chips { margin-top: 0.25rem; }
@@ -793,7 +792,7 @@ input[type="file"] { padding-block: 0.6875rem; }
 .home-screen #plan-your-day .planner-row { padding-left: var(--edge); }
 .home-screen #plan-your-day .planner-row > .row { padding-inline: 0.875rem var(--edge); }
 .home-screen #plan-your-day .planner-row > .icon-lead { flex: none; }
-@media (min-width: 1024px) { .screen.home-screen #plan-your-day { padding-top: 0.875rem; } .screen.home-screen:not(.screen-narrow) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+@media (min-width: 1024px) { .screen.home-screen #plan-your-day { padding-top: 0.875rem; } }
 /* On a phone a task's date goes under its name, so a long name keeps the width. */
 @media (max-width: 479.98px) { .home-screen .planner-row > .row { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; } .home-screen .planner-row > .row > .row-copy { flex: none; width: 100%; } }
 

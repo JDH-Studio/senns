@@ -209,7 +209,7 @@ export function TimetablePage() {
     </Screen>
   </StandaloneScreen>;
 
-  return <StandaloneScreen title="Timetable" back="/home#plan-your-day" actions={<button type="button" className="text-action" onClick={() => startEditing()}>Edit</button>}>
+  return <StandaloneScreen title="Timetable" back="/home" actions={<button type="button" className="text-action" onClick={() => startEditing()}>Edit</button>}>
     <Screen>
       {slots.length ? null : <Group title="No classes added yet" note="Add your weekly classes and we remind you 1 hour before each lecture." action={<button type="button" onClick={() => startEditing()}>Add classes</button>} />}
       <div className={styles.sheet}>{scheduleGrid}</div>

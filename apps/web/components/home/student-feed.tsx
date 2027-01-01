@@ -17,10 +17,9 @@ import { useMyFeed } from "@/lib/feed";
 import { groupKeys, groupsApi } from "@/lib/groups";
 import { AnnouncementsFeed } from "./announcements-feed";
 import "@/components/mascot/mascot.css";
-import { TodayPanel } from "./today-panel";
 
-/** Home answers two questions: what do I study next, and what is on today. Everything else lives on Study, Play or Profile. */
-export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: string }) {
+/** Home shows what to study next. Everything else lives on Study, Play or Profile. */
+export function StudentFeed({ summary }: { summary: HomeSummary; owner?: string }) {
   const tab = useSearchParams().get("tab");
   // Closed, or not released yet: no tab.
   const feedOpen = useMyFeed().data?.open === true;
@@ -43,7 +42,6 @@ export function StudentFeed({ summary, owner }: { summary: HomeSummary; owner?: 
         <QuoteSlides name={summary.display_name} />
         <StudyGroupCard />
       </div>
-      <TodayPanel summary={summary} owner={owner} quiz={quizCourse(summary)} />
     </>}
   </Screen>;
 }
@@ -89,11 +87,6 @@ function StudyGroupCard() {
 /** The course Home opens on: the one being read, else the first one not finished. */
 function suggestedCourse({ enrolled_courses: courses, continue_learning: resume }: HomeSummary) {
   return courses.find((item) => item.offering_id === resume?.offering_id) ?? courses.find((item) => item.lessons_completed < item.lessons_total) ?? courses[0];
-}
-
-function quizCourse(summary: HomeSummary) {
-  const course = suggestedCourse(summary);
-  return course ? { offeringId: course.offering_id, title: course.title } : undefined;
 }
 
 function ContinueCard({ summary }: { summary: HomeSummary }) {
