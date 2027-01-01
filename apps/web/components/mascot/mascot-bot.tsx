@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import { Mascot } from "./mascot";
 
@@ -13,17 +13,18 @@ const links = [
   { href: "/home?tour=1", label: "Show me around" },
 ];
 
-/** The small robot in the corner of Play and course pages. Never on exams or long reading. */
+/** The small robot in the corner of Home, Play and course pages. Never on exams or long reading. */
 export function MascotBot() {
   return <Suspense fallback={null}><Bot /></Suspense>;
 }
 
 function Bot() {
   const pathname = usePathname();
+  const tab = useSearchParams().get("tab");
   const [openAt, setOpenAt] = useState<string | null>(null);
   const [greeted, setGreeted] = useState(false);
   const open = openAt === pathname;
-  const shown = pathname === "/battles" || /^\/study\/courses\/[^/]+$/.test(pathname);
+  const shown = (pathname === "/home" && !tab) || pathname === "/battles" || /^\/study\/courses\/[^/]+$/.test(pathname);
   useEffect(() => {
     if (!open) return;
     const close = (event: KeyboardEvent) => { if (event.key === "Escape") setOpenAt(null); };
